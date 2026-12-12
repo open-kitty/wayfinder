@@ -763,7 +763,7 @@ It is walked through on
   this fuller text is the delegate's and is not a ruling. Recorded
   verbatim by the dispatching session on its working branch (wayfinder
   `claude/confident-sagan-5q30br` at `fc97a0b`,
-  `dispatch/2026-12-12-k4-architectural-response-afternoon-full.md`) and
+  `dispatch/2026-12-12-[designation]-architectural-response-afternoon-full.md`) and
   read there; the rulings themselves were recorded on the same branch
   at `1cec262`.
 - [The Architect's revised rulings of 12 December 2026 on the afternoon
@@ -806,6 +806,6 @@ It is walked through on
   `claude/e1-applicable-environments` at `4072725`, not read here). It
   takes an item's force as an input and leaves its source open.
 - The design preparation these contracts come from, kept as research:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/claude/wayfarer-charter-openpacks/docs/research/wayfarer-charter-open-packs/README.md),
+  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   page 5 with the corrections of section F.2.4. That branch is not merged.
   The earlier identifiers W-1 to W-7 there are X-73 to X-79 here.

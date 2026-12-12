@@ -692,7 +692,7 @@ detail; generated-client integration; release readiness.
 
 - The design preparation and assessments this page summarises, kept as
   research and not as guidance:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/claude/wayfarer-charter-openpacks/docs/research/wayfarer-charter-open-packs/README.md),
+  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   pages 1, 6, 7 and 9 (that branch is not merged), and the
   [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md)
   with the two specialists' findings.

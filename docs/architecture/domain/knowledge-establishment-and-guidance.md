@@ -994,7 +994,7 @@ the direction of 12 December 2026. It has not been carried out.
   this fuller text is the delegate's and is not a ruling. Recorded
   verbatim by the dispatching session on its working branch (wayfinder
   `claude/confident-sagan-5q30br` at `fc97a0b`,
-  `dispatch/2026-12-12-k4-architectural-response-afternoon-full.md`) and
+  `dispatch/2026-12-12-[designation]-architectural-response-afternoon-full.md`) and
   read there; the rulings themselves were recorded on the same branch
   at `1cec262`.
 - Two debriefs of 12 December 2026 by the Architect's delegate, conveying
@@ -1008,5 +1008,5 @@ the direction of 12 December 2026. It has not been carried out.
   statements this page builds on.
 - The design preparation this page is drawn from, kept as research and
   not as guidance:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/claude/wayfarer-charter-openpacks/docs/research/wayfarer-charter-open-packs/README.md),
+  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   pages 5 and 9 and section F.2. That branch is not merged.
