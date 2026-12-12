@@ -68,12 +68,12 @@ nothing so marked is a ruling.
   evolutionary choices. It is not a retrospective justification of the
   repositories we happen to own." This page is part of the map. It
   justifies none of the things it lists.
-- **Who the ecosystem must serve** (**Decided**, the Architect's rulings of 12 December 2026 on the afternoon decision sheet,
-  general direction). "The intended ecosystem must support organisations
-  that establish their preferred ways of working using Charter, document
-  them using Doc Kitty, and distribute the resulting material through
-  their own infrastructure or proprietary AI systems, without requiring
-  Spec Kitty." "Preserve meaningful user journeys and guarantees, not
+- **Who the ecosystem must serve** (**Decided**, [the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose),
+  section 9). "The ecosystem must support organisations that establish
+  their preferred ways of working using Charter, document them using Doc
+  Kitty, and distribute the resulting material through their own
+  infrastructure or proprietary AI systems, without requiring Spec
+  Kitty." "Preserve meaningful user journeys and guarantees, not
   historical interface or implementation equivalence."
 - **No implementation is an invariant.** The existing command-line tool
   "is presently the principal distribution point and a significant
@@ -90,40 +90,46 @@ nothing so marked is a ruling.
 
 ## Guidance for further work on the realisations
 
-*Architect-endorsed direction, relayed*: from the design transfer by the
-Architect's delegate (see [Sources](#sources)); the delegate's wording,
-"design investigation input", not a specification. The distinctions
-themselves are on
+From the design transfer by the Architect's delegate (see
+[Sources](#sources)); the delegate's wording, "design investigation
+input", not a specification. A bullet marked *Architect-endorsed
+direction, relayed* is among what the transfer's
+[provenance section](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+says the Architect endorsed: the distinction of philosophy, practice and
+procedure, the guidance on avoiding and adapting, the normative
+distinctions, open composition, Principle as a concept and the definition
+of Paradigm. A bullet marked *Direction, as relayed* is not among them.
+The distinctions themselves are on
 [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
-- **Recover before inventing.** "Assess existing expressive capabilities
+- **Recover before inventing** (*Direction, as relayed*, not among the distinctions §11 lists as endorsed; transfer §4). "Assess existing expressive capabilities
   and recover intent first." The existing kinds (directives, paradigms,
   examples, templates, anti-patterns, procedures, profiles) and the
   relationships between them are the starting point. A paradigm is
   composed by relationship, "not necessarily physical containment".
-- **Principle exists as a concept; whether it is a kind is open.**
+- **Principle exists as a concept; whether it is a kind is open** (*Architect-endorsed direction, relayed*).
   "Whether Principle warrants a distinct technical artefact type remains
   open. Do not silently replace existing paradigm semantics or require
   all artefacts to fit one uniform shape."
-- **Composer-added relationships are a first-class use.** "The Architect
+- **Composer-added relationships are a first-class use** (*Architect-endorsed direction, relayed*). "The Architect
   identifies the existing Charter add-relationship capability as intended
   support." Its "current endpoint behaviour, authority, scope, persistence
   and resolution effects have not been independently verified". The
   published contract has a relationships resource on a pack (*read*, as a
   path name only); nothing more was examined here.
-- **Normative character is five concerns, not one field.** An author's
+- **Normative character is five concerns, not one field** (*Architect-endorsed direction, relayed*). An author's
   recommendation, the adopter's force, applicability, discretion and
   enforcement are distinct, and an obligation may govern an outcome or a
   manner. Today one author-set value stands for several of these (see
   [Open Packs](#open-packs)).
-- **What to investigate**, in the transfer's list: the actual kinds and
+- **What to investigate** (*Direction, as relayed*, not among the distinctions §11 lists as endorsed; transfer §10), in the transfer's list: the actual kinds and
   relationship grammar; expressive fidelity, as "genuine gaps rather than
   missing mandatory fields"; the effect of traversing relationships on
   normative force; composition of five collections with added
   relationships, provenance, authority and conflict; principles and
   paradigms against values, creeds and applicable environments; and
   scenarios that "assess meaningful capability, not just schema presence".
-- **What it does not do.** It "does not expand" the scope of the first
+- **What it does not do** (*Direction, as relayed*; transfer §1). It "does not expand" the scope of the first
   increment "automatically or reopen its approval", and commissions "no
   implementation or publication".
 
@@ -354,14 +360,14 @@ A collection of packs and the tooling to check and publish them (*read*).
   none" was not checked here. Either
   way that does not bar an authority from granting an exception.
 - **Identity and incompatibility are different** (**Decided**,
-  the Architect's rulings of 12 December 2026 on the afternoon decision sheet, B3 and B1). The Architect endorses "the distinction
+  [the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#3-authority-and-security), section 3, B3 and B1). The Architect endorses "the distinction
   between valid offering identity and composition incompatibility", and:
   "Do not globally reject legitimate intellectual offerings merely
   because they are incompatible with one established Charter." The
   precise direction for the reported collision of identifiers is still to
   be supplied for decision.
 - **Declared strength.** 50 of 63 directives declare `enforcement:
-  required` (*read*; confirmed by E3, with 29 of 35 in the base pack, 28
+  required` (*read*; E3's figures, *relayed*, agree, with 29 of 35 in the base pack, 28
   of them without stated allowances). The share was high from the start
   and has neither risen steadily nor fallen. The first schema had only
   "required" and "advisory"; a requester's own setting for strictness
@@ -483,7 +489,8 @@ profile selection and ranking (*read*; *relayed*, E2, from the sources at
   and reconcile the inapplicable-override limitation L22 against the
   intended distinction between replacement and conditional applicability.
   Do not accept it indefinitely merely because it has been documented."
-  Publication is separately authorised.
+  Publication needs its own authorisation ("Publication remains separately
+  authorised").
 - **Facets and considerations** (**Decided**, D5 and D7). Conditions refer
   to facets that packs declare, under a grammar with nothing specific to
   a domain in it; considerations are optional and are served without
@@ -546,7 +553,7 @@ the supplementary commission of 12 December 2026).
 
 ### Doc Kitty
 
-**Decided** ([the Architect's rulings of 12 December 2026 on the afternoon decision sheet](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md#general-direction), general direction): organisations
+**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose), section 9): organisations
 "document them using Doc Kitty". Documenting established ways of working
 is therefore one of the three things the ecosystem offers an organisation
 that uses no coordinating tool, beside establishing them and distributing
@@ -620,10 +627,10 @@ Two undertakings run in parallel and meet later. Not a schedule.*
   governance in the existing tool impedes its evolution is "a working
   hypothesis, not established causation".
 
-**Decided** (the Architect's rulings of 12 December 2026 on the afternoon decision sheet, E-D4): "Retire the proxy/shadow
+**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
 approach as the intended target architecture. This does not prohibit
-justified temporary transition mechanisms." The revised rulings repeat it
-and refine N1: "Preserve reviewable and attributable governance changes,
+justified temporary transition mechanisms." The revised rulings also
+refine N1: "Preserve reviewable and attributable governance changes,
 including the Git-based PR-review journey. Distinguish proposals,
 established governance and historical evidence. A committed export is a
 promising realisation, not a universal domain requirement." They add:

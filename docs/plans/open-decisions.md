@@ -416,7 +416,8 @@ which waits on compatibility and migration evidence.
 
 **Decided since, as transitional**
 ([authorisation of the first applicable-environment increment](../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md),
-12 December 2026). The existing language mechanism is
+12 December 2026; superseded in part the same day, see "Revised the
+same day"). The existing language mechanism is
 retained temporarily, with its inconsistency with D4 documented and
 generalised applicability as the intended successor: "The transitional
 arrangement is not the intended permanent architecture." A known limit
@@ -474,21 +475,26 @@ scope and persistence, and what they do to resolution. How the five
 concerns, and outcome against procedural obligations, are represented.
 
 **Decided since, on the afternoon decision sheet**
-([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md)). In the rulings' words:
+([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md);
+wording since revised where marked, and see below). In the rulings' words:
 
 - A2: "Distinguish profile availability, adoption, operational
   applicability, suitability and actor allocation."
 - V-B: "Refusal requires a legitimately established binding constraint
   applicable to the attempted composition, not merely an attributed
   statement."
-- V-D: "Specificity may determine an effective preference for the
-  narrowly defined display/calculation policy", which "does not constitute
-  universal governance precedence or permission to override obligations".
+- V-D, in the [revised record](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles),
+  section 4 (wording since revised): "Specificity may determine an
+  effective preference for a narrowly defined display or calculation
+  policy", which "does not constitute universal governance precedence or
+  permission to override obligations".
 - N1: "Preserve reviewable and attributable governance changes"; "A
   committed export is a promising realisation, not a universal domain
   requirement."
-- N2: "Preserve synthesis as an intellectual authoring capability".
-- E-D4: "Retire the proxy/shadow approach as the intended target
+- N2: "Preserve synthesis as an intellectual authoring capability"
+  (wording since revised; see below).
+- E-D4, labelled E7-D4 in the [revised record](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation),
+  section 6: "Retire the proxy/shadow approach as the intended target
   architecture. This does not prohibit justified temporary transition
   mechanisms." This bears on D-L above.
 - A1: the language mechanism is retained for the first increment and

@@ -218,12 +218,12 @@ they do to resolution.
 
 ## Who this is for
 
-**Decided** ([the Architect's rulings of 12 December 2026 on the afternoon decision sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md#general-direction), general direction; see
-[Sources](#sources)). "The intended ecosystem must support organisations
-that establish their preferred ways of working using Charter, document
-them using Doc Kitty, and distribute the resulting material through their
-own infrastructure or proprietary AI systems, without requiring Spec
-Kitty." "Preserve meaningful user journeys and guarantees, not historical
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose), section 9, "Governing purpose"; see
+[Sources](#sources)). "The ecosystem must support organisations that
+establish their preferred ways of working using Charter, document them
+using Doc Kitty, and distribute the resulting material through their own
+infrastructure or proprietary AI systems, without requiring Spec Kitty."
+"Preserve meaningful user journeys and guarantees, not historical
 interface or implementation equivalence."
 
 **Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), section 9, "Governing purpose"). "Enable
@@ -458,13 +458,13 @@ rulings'; the rest of each point is this page's reading.
 - **Saying how things are is not asking for less.** "Providing accurate
   information about the current environment does not inherently constitute
   an attempt to relax governance."
-- **Established and operational information are combined.** "Combine
-  established and operational environmental information. Distinguish:
-  Refinement of established information. Contradiction. Unauthorised
-  alteration of established facts or constraints. Do not impose a
-  universal rule that requester-supplied information may only tighten
-  applicability." How established information is protected "remains
-  open". A fourth thing is told apart from these three: deliberate
+- **Established and operational information are combined.** The ruling
+  opens: "Combine established and operational environmental information."
+  It then lists what to distinguish: refinement of established
+  information, contradiction, and unauthorised alteration of established
+  facts or constraints. It adds: "Do not impose a universal rule that
+  requester-supplied information may only tighten applicability." How
+  established information is protected "remains open". A fourth thing is told apart from these three: deliberate
   circumvention. "Charter must not infer intent from contradictory
   information" (the authorisation of the first increment, section 5), so
   a contradiction is never taken for an attempt to evade.
@@ -473,7 +473,7 @@ rulings'; the rest of each point is this page's reading.
   activity. Changing activities need not change the activation."
 
 - **Five things about a profile are distinct** (**Decided**,
-  the Architect's rulings of 12 December 2026 on the afternoon decision sheet, A2). "Distinguish profile availability, adoption,
+  [the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#2-scope-and-applicability), section 2, A2). "Distinguish profile availability, adoption,
   operational applicability, suitability and actor allocation. An adopted
   profile may remain part of a Charter whilst being inapplicable to a
   particular activity. Operational candidate selection must respect the
@@ -658,7 +658,7 @@ artefacts may be in *tension*, may *support* one another, or may
 *exclude* one another. A tension warns and never refuses. What an
 exclusion does depends on whose it is:
 
-**Decided** (the Architect's rulings of 12 December 2026 on the afternoon decision sheet, V-B). "Intellectual incompatibility,
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), section 4, V-B). "Intellectual incompatibility,
 organisational preference and established binding exclusion are distinct.
 Refusal requires a legitimately established binding constraint applicable
 to the attempted composition, not merely an attributed statement." So an
@@ -700,8 +700,8 @@ and a reason, and they have different subjects and different effects.
 Where strictness belongs is part of the open matter on normative force.
 
 **An effective preference may be shown, narrowly** (**Decided**,
-the Architect's rulings of 12 December 2026 on the afternoon decision sheet, V-D). "Specificity may determine an effective preference
-for the narrowly defined display/calculation policy, provided provenance
+[the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), section 4, V-D). "Specificity may determine an effective preference
+for a narrowly defined display or calculation policy, provided provenance
 and tensions remain intelligible. This does not constitute universal
 governance precedence or permission to override obligations." A more
 specific preference may stand for the less specific one when something is

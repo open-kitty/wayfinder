@@ -263,7 +263,7 @@ recorded and those affected told, or nothing changed.
 
 - *The selection cannot be composed* (a required item is missing, or a
   binding exclusion applies to it): the answer says so. Nothing is
-  recorded. **Decided** (the Architect's rulings of 12 December 2026 on the afternoon decision sheet, V-B): "Refusal requires a
+  recorded. **Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), section 4, V-B): "Refusal requires a
   legitimately established binding constraint applicable to the attempted
   composition, not merely an attributed statement." An author's statement
   that two things are incompatible, and an organisation's preference
@@ -276,7 +276,11 @@ recorded and those affected told, or nothing changed.
 - *Those affected were not told*: the establishment stands. Whoever next
   asks what applies learns of the change from the answer's reference.
 
-*Guarantees asked.* Selecting puts nothing in force (**Decided**). What is
+*Guarantees asked.* Selecting puts nothing in force (**Decided** as to the
+distinction of selection from activation, in the
+[direction of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md#offering-selection-and-activation);
+that selecting therefore puts nothing in force is this page's reading, a
+**Candidate**). What is
 in force is attributable to a decider and a stated basis. A change says
 what changed.
 
@@ -339,7 +343,7 @@ authorisation of the first increment, section 5):
 | **Deliberate circumvention** | Evading an applicable obligation on purpose | It is a matter of conduct, for people to judge on evidence |
 
 "Charter must not infer intent from contradictory information"
-(**Decided**). The first three can be told from the information itself.
+(**Decided**, [the authorisation of the first increment](../../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md), section 5). The first three can be told from the information itself.
 The fourth cannot: it is never concluded by the deterministic part, and a
 contradiction is never reported as one.
 
@@ -416,7 +420,10 @@ the knowledge declare, under a grammar that knows nothing of any domain
 
 A binding item is never left out because its suitability is in doubt:
 suitability does not remove an obligation, and the absence of suitability
-does not create a prohibition (**Decided**).
+does not create a prohibition. **Decided** ([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 1):
+"Suitability does not imply obligation. Unfavourable circumstances do not
+automatically imply prohibition." That suitability does not remove an
+obligation is this page's reading of it (**Candidate**).
 
 *Adoption and operational applicability are separate* (**Decided**,
 [ruling D4](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d4--adoption-and-operational-applicability)). "An adopted artefact may remain part of an established
@@ -464,7 +471,9 @@ reference is computed; whether the asker is a person reading a page.
 
 *Purpose.* Where two expectations that bind cannot both be met, the
 conflict reaches someone who may judge it. It is not settled by the
-performer, by a tool or by reading order (**Decided**).
+performer, by a tool or by reading order (**Candidate**). **Decided**
+([disposition of 11 December 2026](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
+section 3.2): "Surface unresolved conflicts for appropriate judgement."
 
 ```mermaid
 sequenceDiagram
@@ -563,8 +572,11 @@ sequenceDiagram
 before it says anything: it sends the notice X-40 and the fact X-18, and
 the offering sends neither.
 
-*Meaning.* **Decided:** governance is live, and neither universal pinning
-nor universal immediate adoption is assumed. Read here as: taking a
+*Meaning.* **Decided**
+([interview of 1 December 2026](../../context/architect-interview-2026-12-01.md), question 5:
+"Intended: governance is live"; [direction of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md), work package D:
+"Do not assume universal revision pinning or universal immediate
+adoption."). Read here as: taking a
 revision up at once is a standing decision that an authority holder may
 make in advance, and it is the default. Holding is also a decision.
 Neither happens by nobody deciding.
@@ -631,15 +643,17 @@ sequenceDiagram
     Note over Rd: Whether the old evidence assures anything now is a separate judgement
 ```
 
-*Meaning.* Four things stay distinct (**Decided**): what applies now, what
-applied then, the evidence of what was done, and the recipe the work
-followed.
+*Meaning.* Four things stay distinct (**Decided**, [direction of 1 December 2026](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md#3-live-governance-and-historical-reproducibility),
+section 3): what applies now, what applied then, the evidence of what was
+done, and the recipe the work followed. The direction's fourth is "The
+definition of the Mission being undertaken"; reading it as the recipe is
+this page's (**Candidate**).
 
 *Proportion.* What applied "stays knowable in proportion". A correction of
 six misprints needs a reference and no more. A regulated release may need
 the content kept. How long and by whom is governance for the environment.
-**No mechanism is chosen** (**Decided**: none is to be selected
-prematurely). The collaboration asks one thing of any mechanism: an honest
+**No mechanism is chosen** (**Decided**, same direction: "Do not
+prematurely select mechanisms for historical reconstruction."). The collaboration asks one thing of any mechanism: an honest
 answer to X-76, including "no longer retrievable".
 
 *Fails when.* A reference is presented as reproducibility while what it
@@ -699,20 +713,20 @@ keeps, it can be told which representation is authoritative
 | | Guarantee | From | Provided by |
 |---|---|---|---|
 | G-K1 | The material is intelligible on its own, and tells "not said" apart from "does not matter". | K-1 | Authors and publishers |
-| G-K2 | Selecting puts nothing in force. (**Decided**) | K-2 | The keeper of what is established |
+| G-K2 | Selecting puts nothing in force. (**Decided** as to the distinction of selection from activation: [direction of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md#offering-selection-and-activation); the consequence stated here is a **Candidate**) | K-2 | The keeper of what is established |
 | G-K3 | What is in force has one authority, an attributable decider and a stated basis. A change to it can be reviewed and attributed, and a proposal, what is established and the historical record are told apart (**Decided** as to that: the revised afternoon rulings, N1; the realisation is not fixed). | K-2 | The keeper; the decider for the basis |
-| G-K15 | A composition is refused only by a binding constraint that was legitimately established and applies to it. (**Decided**: the afternoon rulings, V-B) | K-2 | Resolution |
+| G-K15 | A composition is refused only by a binding constraint that was legitimately established and applies to it. (**Decided**: [the revised rulings](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), V-B) | K-2 | Resolution |
 | G-K4 | An answer says, for each item, its source, its force here and why it pertains, and gives its author's account unjudged. It is one of three answers, never a disguised failure. | K-3 | Resolution |
-| G-K5 | Suitability never removes a binding item and never adds force. An obligation is applicable, inapplicable or undetermined by its own conditions; what is undetermined is neither dropped nor treated as applicable; inapplicability is not an exemption. (**Decided**) | K-3 | Resolution |
+| G-K5 | Suitability never removes a binding item and never adds force. An obligation is applicable, inapplicable or undetermined by its own conditions; what is undetermined is neither dropped nor treated as applicable; inapplicability is not an exemption. (**Decided** as to: suitability does not imply obligation ([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md)); the five states ([D1](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d1--conditional-obligations)); undetermined is neither dropped nor assumed ([D3](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d3--undetermined-applicability)). The rest is **Candidate**.) | K-3 | Resolution |
 | G-K14 | A relationship confers no authority. Adopting a principle does not adopt every derived practice, and adopting a practice does not prescribe every associated procedure. An author's relationships and a composer's are told apart. (*Architect-endorsed direction, relayed*) | K-2, K-3 | Resolution; whoever composes |
 | G-K13 | An asker's accurate statement about the environment is used, whichever way it moves the answer. A contradiction of what was established is surfaced, and an unauthorised alteration has no effect. Intent is never inferred from contradictory information. (**Decided** as to the distinctions; the mechanism is open) | K-3 | Resolution; whoever establishes |
 | G-K6 | A pointer from another item is never presented as a selection, and an unmet requirement is never silent. | K-3 | Resolution |
-| G-K7 | A binding conflict reaches someone who may judge it. (**Decided** as to surfacing) | K-4 | Resolution surfaces; coordination refers |
+| G-K7 | A binding conflict reaches someone who may judge it. (**Decided** as to surfacing: "Surface unresolved conflicts for appropriate judgement.", [disposition of 11 December 2026](../../context/architect-disposition-2026-12-11-hidden-treasure.md), section 3.2; the rest is **Candidate**) | K-4 | Resolution surfaces; coordination refers |
 | G-K8 | Nothing is silently switched and nothing is silently held. | K-5 | The keeper of what is established |
 | G-K9 | A change says what changed and whose decision it was. | K-2, K-5 | The keeper of what is established |
 | G-K10 | A reference either resolves or says honestly that it no longer does. | K-6 | The keepers of content and of what is established |
-| G-K11 | A consumer's copy never competes. (**Decided**) | K-7 | Each consumer |
-| G-K12 | No part of this that is carried by a machine reads the environment, ranks approaches by merit or decides. (**Decided**) | All | Whoever realises resolution |
+| G-K11 | A consumer's copy never competes. (**Decided**: "It does not constitute a competing source of authority.", [direction of 1 December 2026](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2) | K-7 | Each consumer |
+| G-K12 | Charter, as a deterministic service, does not interpret environmental forces, determine suitability or exercise judgement. (**Decided**: [direction of 12 December 2026, part 2](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md#part-2--final-operator-clarification--research-transfer-and-architectural-boundary): "Charter shall remain a purely deterministic service. It shall not contain an AI or reasoning component responsible for interpreting environmental forces, determining practical suitability or exercising judgement.") **Candidate:** nothing carried by a machine here ranks approaches by merit. | All | Whoever realises resolution |
 
 ## Applicability and resolution scenarios
 

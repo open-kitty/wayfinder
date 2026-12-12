@@ -219,10 +219,15 @@ Values inform judgement. They do not by themselves prohibit a technique.
 
 *Direction, as relayed.* These terms come from the
 [design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
-by the Architect's delegate. The Architect endorsed the distinctions that
-transfer names; **Principle** and **Paradigm** are Architect-endorsed
-concepts. The quoted meanings are the delegate's wording, not rulings,
-and none implies a field or a kind of artefact. They are described on
+by the Architect's delegate. Its
+[provenance section](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+lists what the Architect endorsed: the distinction of philosophy,
+practice and procedure, the guidance on avoiding and adapting, the
+normative distinctions, open composition, Principle as a concept and the
+definition of Paradigm. Permissibility, Competence and Axiom are the
+delegate's terms and are not among them. The quoted meanings are the
+delegate's wording, not rulings, and none implies a field or a kind of
+artefact. They are described on
 [knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
 | Term | Meaning |
