@@ -530,6 +530,8 @@ under way".
 | X-45 | Value or creed declaration | Whoever may declare them → Charter domain | Command: authorised decision | Values and creeds that inform selection were declared or changed. Who may declare is not settled. Each declared statement records who stated it and how: expressed by the holder, inferred by a model and confirmed by the holder, or a default the holder accepted. An inferred statement the holder has not confirmed is not a declaration. (Provenance wording added 12 December 2026, as a proposal.) |
 | X-46 | Offering annotation | Offering authors or assessors → Charter domain | Fact | An impact assessment, or a relationship between offering elements, changed. May be a form of X-31. |
 
+**Candidate**, a note on X-36: read with [the Architect's clarification of 12 December 2026](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a), X-36 offers material to draw on; it does not fix what is asked.
+
 **Restated on 12 December 2026, as a proposal.** X-37, X-38, X-39, X-40
 and X-42 were written before the Architect confirmed that Charter is a
 purely deterministic service and that actors judge suitability

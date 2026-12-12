@@ -127,9 +127,13 @@ session through its dispatcher.
 
 ## Not changed
 
-No research record was edited. The glossary, the Sense-making meta model
-page, the methodology and the plans were not touched. No decision record
-was added or changed.
+No research record was edited, except one row: the J1 row of the
+[Charter realisations evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+changed with the reconciliation with the Architect's clarification on
+AI-assisted establishment. The glossary, the Sense-making meta model page
+and the methodology were not touched; of the plans, only
+[open decisions](../plans/open-decisions.md) was changed, by the same
+reconciliation. No decision record was added or changed.
 
 ## Limits
 
@@ -167,3 +171,6 @@ reviewed.
   [candidate realisations](../architecture/candidate-realisations.md).
 - A designation in a cited file name is neutralised, and links to a working
   branch are pinned to a commit.
+- The reconciliation with the Architect's clarification on AI-assisted
+  establishment was overwritten by force-pushes during this landing and
+  restored in pull request #39.

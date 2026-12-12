@@ -381,7 +381,7 @@ decisions belong to actors. External consumers may detect and supply
 facts." The boundary is not "a ban on deterministic evaluation or on AI
 actors exercising delegated judgement".
 
-**Decided** (the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds, sections 1 and 7; see [Sources](#sources)).
+**Decided** ([the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md), sections [1](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#1-immediate-correction-of-interpretation), [7](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#7-operational-guidance) and [8](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#8-requested-reconciliation), and [the image given with it](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#the-image-given-with-it); see [Sources](#sources)).
 "The deterministic nature of Charter does not imply that AI should be
 excluded from the establishment or operational guidance journeys."
 "Charter itself does not require an LLM. Its consumers are not subject to
@@ -667,8 +667,8 @@ values and fundamental laws are reflected in it.
 Whether a profile's creed may carry numbers as well as tenets is for a
 ruling.
 
-**Values and tenets are complementary** (**Decided**, the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds,
-section 4). "Do not interpret the introduction of tenets as a replacement
+**Values and tenets are complementary** (**Decided**, [the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
+section [4](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#4-values-and-tenets--v-a)). "Do not interpret the introduction of tenets as a replacement
 for value preferences."
 
 | | Expresses |
@@ -686,7 +686,7 @@ under particular circumstances". No representation follows from this:
 the clarification ratifies none.
 
 **Four states of a preference are distinct** (**Decided**, same
-clarification, section 5). "Unknown, neutral, conflicting and
+clarification, section [5](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence)). "Unknown, neutral, conflicting and
 deliberately unexpressed preferences are meaningfully distinct. Do not
 infer agreement from the absence of an objection." And a creed is not
 measured by its length: "tenet coverage must not incentivise the
@@ -720,8 +720,8 @@ this composition, refuses it.
 **What may be calculated.** This bounds what the deterministic service
 calculates. It does not bound a consumer: recommending "suitable
 intellectual material and candidate compositions" is an intended
-capability of an interviewing or working agent (**Decided**, same
-clarification, sections 1 and 2). A calculation by the service is
+capability of an interviewing agent (**Decided**, same
+clarification, sections [1](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#1-immediate-correction-of-interpretation) and [2](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#2-intended-incremental-interview)). A calculation by the service is
 information for an actor's assessment, and not a recommendation, when
 all four hold:
 
@@ -1038,16 +1038,15 @@ the direction of 12 December 2026. It has not been carried out.
   `claude/e1-applicable-environments` at `24ec4c3`, and as revised at
   `b1adb45`, sections 3.1 and 3.2, `i1-specification.md`), quoted as
   that session relayed it and not read at source here. The convergence item is Charter issue 712.
-- The Architect's clarification of 12 December 2026, "Architectural
-  clarification — AI-assisted establishment, values and Creeds", for the
+- [The Architect's clarification of 12 December 2026, "Architectural
+  clarification — AI-assisted establishment, values and Creeds"](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md), for the
   statements marked with it. Headed "From: Architect, with" the
   Architect's delegate, addressed to the dispatching session and two
   design strands, and given by the Architect directly in the conversation
   of the session that prepared this page. Its own limit: it "establishes
   the responsibility boundary and intended capabilities. It does not
   prematurely ratify unexamined technical representations or calculation
-  policies." A source record has been requested, and this citation will
-  then point to it.
+  policies." The linked page is its source record.
 - [The Architect's revised rulings of 12 December 2026 on the afternoon
   decision sheet and the journey analysis](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
   for the statements marked with them. They supersede the
