@@ -1,0 +1,1012 @@
+---
+title: Knowledge, establishment and guidance
+description: "The problem around ways of working - knowledge and offerings, establishment, applicability, authority and judgement, with responsibilities, capabilities and ownership."
+doc_status: draft
+updated: 2026-12-12T00:00:00Z
+type: Architecture
+kind: Explanation
+tags: [domain-architecture, charter, knowledge, establishment, applicability, suitability, environmental-forces, intended-architecture]
+audience:
+  - profile: architect
+    guidance_text: Everything not marked Decided is a Candidate proposed for your approval. Three places lean on decisions you have left open (where force comes from, the semantic contracts, workflow artefacts); each says so and gives the alternative.
+  - profile: kitty-maintainer
+    guidance_text: A description of the problem, with no component in it. Nothing here asks for a field, a schema or an endpoint. What exists today is on the realisations page.
+  - profile: software-engineer
+    guidance_text: Read "Deterministic mechanism or judgement" and the capability map. They say which parts a machine may carry and which stay with a person or an agent.
+  - profile: innocent-bystander
+    guidance_text: How shared know-how gets written down, chosen, put in force and used, and who decides what along the way. The examples have no software in them.
+related:
+  - architecture/domain
+  - architecture/domain/charter-domain
+  - architecture/domain/contextual-governance
+  - architecture/domain/organisational-domain
+  - architecture/domain/guidance-collaborations
+  - architecture/charter-realisations
+  - context/sense-making-meta-model
+  - context/glossary
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/architect-rulings-2026-12-12-applicable-environment-semantics
+  - plans/open-decisions
+sidebar:
+  order: 6
+---
+
+# Knowledge, establishment and guidance
+
+*View: domain decomposition.*
+
+This page describes one part of the problem space more closely than the
+[Charter domain](./charter-domain.md) page does: how knowledge about ways
+of working comes to bear on a piece of work. It starts from the problem
+and names no software. The collaborations that follow from it are on
+[collaborations around ways of working](./guidance-collaborations.md), and
+what exists today is on
+[realisations of the Charter responsibilities](../charter-realisations.md).
+
+Statements marked **Decided** are the Architect's direction, with the
+source. Everything else is **Candidate**: proposed, and waiting for the
+Architect's approval. The marks are explained on the
+[domain hub](./README.md#standing-of-statements). Terms are in the
+[glossary](../../context/glossary.md#environmental-forces-and-judgement).
+
+## The problem
+
+People who work together know things about how to do it well. Some of it
+is written down: practices, rules, procedures, reusable recipes for kinds
+of work, vocabulary. For any piece of work four questions arise.
+
+1. What is known that could help here?
+2. Which of it have we agreed to work by, and how strongly?
+3. Which of that pertains to this work, in these circumstances?
+4. Of what pertains, what is the right thing to do now?
+
+The first three can be answered from what has been written and decided.
+The fourth needs judgement. Keeping the fourth apart from the first three
+is the main thing this page does.
+
+## A library, as a way of seeing it
+
+*Direction, as relayed.* This section and others so marked follow two
+debriefs by the Architect's delegate on the Architect's clarification of
+12 December 2026 (see [Sources](#sources)). The words quoted are the
+delegate's. Nothing so marked is a ruling, and none of it adds a step of
+approval to anyone's work.
+
+The purpose is "to solve actual problems in agent-enabled and human
+collaborative development, and to provide a sensible way of distributing
+organisational knowledge, ways of working and governance to heterogeneous
+actors". The investment is in capabilities, "not pledging allegiance to
+their current implementations".
+
+The Architect's example is a library.
+
+| In the library | Here |
+|---|---|
+| Books: "independently authored collections of recommendations, recipes, ways of working and suggested governance" | Packs, and what their authors wrote (R1, R2) |
+| The library that offers the books | Charter, as offering (R2) |
+| A patron chooses which books to take, "and decides to live according to their teachings" | Selecting, then establishing (R4, R5) |
+| The patron consults "the relevant teachings as activities change" | Asking what pertains, during work (R6, R8) |
+| "The librarian does not decide how the patron lives" | The deterministic part judges nothing; suitability is the actor's |
+| "Borrowing a book does not make every sentence a binding obligation" | Adoption is not normative force, and is not applicability to every activity |
+
+The analogy tells five acts apart: publishing, offering, selection,
+establishment and consultation during work. It has a stated limit:
+"Actual authority determines who can establish obligations or grant
+exceptions; the analogy does not grant every consumer such authority."
+Who may establish is still located by the
+[organisational domain](./organisational-domain.md).
+
+*Direction, as relayed* (the delegate's fuller afternoon response; see [Sources](#sources)): "The publisher's books, the library's offering, the adopter's
+composition and the actor's operational use are not the same concern."
+Publishing, offering, composing and using are kept as four concerns
+here, with "independent publication and consumer-authored cross-pack
+relationships" preserved.
+
+Two things follow for this page. The knowledge "must remain useful beyond
+software engineering and beyond Spec Kitty", so nothing here may depend on
+one field or one tool. And "a problem domain does not automatically imply
+a dedicated service": the responsibilities below are not a list of things
+to deploy.
+
+## Philosophy, practice and procedure
+
+*Architect-endorsed direction, relayed.* This section, and others so marked, follow a
+design transfer by the Architect's delegate (see [Sources](#sources)).
+The Architect endorsed the distinctions; the words quoted, the tables and
+the examples are the delegate's. None of it is a ruling or a
+specification.
+
+**Knowing a technique is not a reason to use it.** A way of working has a
+philosophy behind it, practices that realise the philosophy, and
+procedures that prescribe how a practice is carried out. The three come
+apart. The Architect "explicitly endorses establishing when NOT to use a
+technique, when to adapt it, and when to retain its philosophy without
+its procedures".
+
+The reference case is test-driven development, on experience the
+Architect reports and nobody has reproduced. For some coding tasks,
+writing the test first "is excellent". During a refactoring, agents
+asserted the removal of private methods, and the resulting structural
+coupling "obstructed the intended removal". Writing documentation under a
+universal rule, agents "invented unit tests asserting that the document
+contained the document they were trying to write". "The lesson is not
+that TDD is bad. It is that the desired outcome, recommended practice and
+prescribed mechanism were conflated."
+
+One orientation, "establish expectations early, make assumptions explicit,
+seek feedback, assess evidence and adapt", is realised differently by
+kind of work. The delegate's illustration:
+
+| Activity | A realisation | Meaningful evidence |
+|---|---|---|
+| New software behaviour | Test-first behavioural development | Expected behaviour demonstrated |
+| Refactoring | Existing behavioural tests; characterisation tests where needed | Behaviour preserved and the intended structural improvement achieved |
+| Documentation | Audience needs, learning objectives, editorial criteria | Accuracy, completeness, intelligibility, useful review |
+| Architecture | Quality attribute scenarios, intended guarantees | Design assessment and relevant evidence |
+| Research | Questions, competing hypotheses, assessment criteria | Corroboration, counterevidence and explicit uncertainty |
+
+"Illustrative intellectual relationships, not normative inheritance."
+Fidelity to a philosophy may mean declining its usual technique.
+
+### Kinds of knowledge
+
+*Architect-endorsed direction, relayed.* "Do not invent a replacement taxonomy merely
+because current formalisation has lost nuance." The existing vocabulary
+is kept, and two things are added by the Architect's approval:
+**Principle** as a concept of the domain, and a definition of
+**Paradigm**.
+
+| Concept | Working meaning, in the transfer's words |
+|---|---|
+| Value | "What is considered important" |
+| Principle | "Foundational proposition guiding reasoning and behaviour, expressing the philosophy behind a technique, practice or ideology" |
+| Paradigm | "Collection of principles, directives and supporting intellectual material" |
+| Directive | "Guidance or prescription concerning behaviour" |
+| Procedure | "Described or prescribed manner of performing an activity" |
+| Example | "Concrete illustration" |
+| Anti-pattern | "Recognisable detrimental approach or recurring misapplication" |
+| Template | "Reusable form supporting production of an artefact" |
+| Profile | "Reusable description of actor competencies, behaviour and ways of working" |
+| Creed | "Formal statement of beliefs or tenets, distinct from a numerical preference vector" |
+| Axiom | "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle" |
+
+- "A paradigm may be composed through relationships, not necessarily
+  physical containment. Principles can be shared across paradigms;
+  competing paradigms may coexist in the offering."
+- These are "conceptual descriptions, not an exhaustive type hierarchy".
+  "Whether Principle warrants a distinct technical artefact type remains
+  open."
+- A principle is chosen; an axiom is not. That is the distinction the
+  [Sense-making meta model](../../context/sense-making-meta-model.md)
+  draws between what is held and what holds regardless, and that model is
+  unchanged.
+- What material may express, none of it mandatory: "intent, rationale,
+  benefits, enabling and resisting forces, contraindications, adaptations,
+  alternatives, misapplications and evidence". "Preserve rich prose where
+  it communicates distinctions better than machine-evaluable structure."
+
+## Composing knowledge, adopting it, applying it
+
+*Architect-endorsed direction, relayed.* "Intellectual knowledge should be composable
+independently of adoption, and adoptable independently of operational
+application." Five acts are told apart: "authorship (express knowledge),
+composition (connect material), adoption (establish expectations),
+activation and operational consultation".
+
+- **Authors cannot foresee every reader.** "Authors cannot anticipate every
+  future publication or every organisation's needs." An organisation that
+  takes five independently published collections may need to connect
+  them. Adding relationships between material one did not write is "a
+  first-class composition use case, not an incidental administrative
+  feature".
+- **Whose relationship it is stays visible.** "Preserve source provenance
+  and distinguish publisher relationships from adopter-authored
+  relationships." The adopter connects "without forking all source
+  material".
+- **Connection is not authority.** "Do not make mere graph connectivity a
+  source of authority." "Adopting a principle does not automatically
+  adopt every derived practice; adopting a practice does not automatically
+  prescribe every associated procedure. Intellectual relationships do not
+  themselves imply normative inheritance. Explicit dependency and
+  governance semantics may carry legitimate consequences."
+- **Not every composition is valid.** "Explicit constraints, incompatible
+  identities and conflicts must remain intelligible."
+
+Open, by the transfer's own account: the layering and persistence of an
+adopter's relationships, who may add them and with what scope, and what
+they do to resolution.
+
+## Who this is for
+
+**Decided** ([the Architect's rulings of 12 December 2026 on the afternoon decision sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md#general-direction), general direction; see
+[Sources](#sources)). "The intended ecosystem must support organisations
+that establish their preferred ways of working using Charter, document
+them using Doc Kitty, and distribute the resulting material through their
+own infrastructure or proprietary AI systems, without requiring Spec
+Kitty." "Preserve meaningful user journeys and guarantees, not historical
+interface or implementation equivalence."
+
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), section 9, "Governing purpose"). "Enable
+purposeful collaborative work through accessible intellectual knowledge,
+contextual governance and delegated judgement, whilst reducing
+unnecessary coordination and administrative burdens." "Independent
+utility and optional composition are success criteria."
+
+So the reader of this page is not assumed to use any coordinating tool.
+An organisation that writes down how it works, establishes it and hands
+it to its own people and systems is a complete case.
+
+## Six concerns
+
+The problem divides into six concerns. They are concerns of the problem,
+not parts of a system.
+
+| Concern | What it is about | Seated with | Its nature |
+|---|---|---|---|
+| **Intellectual knowledge and offerings** | Knowing how to do work well, writing it down, keeping it true, and making it available to others. | Authors and publishers; the [Charter domain](./charter-domain.md) for what an offering is. | Knowledge. People write it. |
+| **Establishing governance expectations** | Choosing which ways of working a group will work by, deciding how strongly each binds, and putting that in force. | Whoever holds the authority, located by the [organisational domain](./organisational-domain.md); the Charter domain keeps what was established. | Authorised decisions. |
+| **Applicability and operational guidance** | Finding, for a piece of work, what pertains to it among what is in force, and giving it to whoever does the work. | The Charter domain. | Deterministic, from what was written and established. |
+| **Organisational authority and delegated judgement** | Who may establish, relax or waive an expectation; how much discretion an actor has; where a question goes when it exceeds that. | The organisational domain. | Allocation by people. |
+| **Values, creeds and environmental forces** | What a group holds important; what it states it believes; the circumstances that favour or hinder an approach. | Values and creeds: whoever holds them, with the Charter domain keeping what is declared. Environmental forces: the world, as actors read it. | What is declared is a fact; what it means for this work is a judgement. |
+| **Collaboration with coordination and performing actors** | How those who coordinate and perform work ask, are told, keep a reference, use discretion and say what they did. | [Operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). | Work. |
+
+A problem domain, a bounded context, a logical responsibility, a
+capability and a deployed component are five different things
+([logical architecture](../logical-architecture.md#semantic-boundaries)).
+This page describes concerns of the problem and proposes responsibilities
+and capabilities. It draws no bounded context and names no component.
+
+## The foundation: how people come to act
+
+The Architect's
+[Sense-making meta model](../../context/sense-making-meta-model.md) is the
+conceptual foundation (**Decided**,
+[direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+part 1). In it, circumstances, values and fundamental laws drive what
+people believe and do, and effects follow from behaviour, circumstances
+and laws together. Three things in that model shape this page.
+
+- **Written guidance is not yet behaviour.** An offering holds guidelines,
+  practices and procedures as descriptions. They become behaviour when an
+  actor acts.
+- **Values and circumstances act on behaviour directly**, and not only
+  through what has been written or agreed. So an account of what applies
+  is never the whole account of what an actor should do.
+- **Effects are not chosen.** Following a practice does not by itself bring
+  its benefit. A practice can say what benefit it intends, and only the
+  work shows whether it came
+  ([Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
+
+## Seven things kept apart
+
+**Decided**
+([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+parts 1 and 2): environment, environmental forces, applicability,
+suitability, values and preferences, normative force and enforcement are
+distinct, and are not used interchangeably. Their meanings are in the
+[glossary](../../context/glossary.md#environmental-forces-and-judgement).
+
+**Candidate:** for each, who states it, and how it is settled for a piece
+of work.
+
+| | Who states it | How it is settled for this work |
+|---|---|---|
+| **Environment** | Nobody; it is the case. | An actor describes the part that matters. |
+| **Environmental forces**, enabling and resisting | An author says which forces favour or hinder an approach in general. An actor says which are present. | By the actor's reading of the circumstances. |
+| **Applicability** | An author, as the conditions under which the material pertains. Whoever establishes, as the scope of what they adopt. | Where the condition is explicit, by evaluating it against what was established and what the actor stated. Where that cannot be done, it is undetermined, and the actor resolves it or refers it. |
+| **Suitability** | Nobody states it in advance. An author may give considerations that bear on it: forces for and against, benefits, disadvantages, rationale, qualifications, alternatives. None is required. | By the actor's judgement, within their delegated authority. The considerations are made available and not interpreted. |
+| **Values and preferences** | Whoever holds them: an organisation, a project, a profile's author. | They inform the actor's judgement. A declared preference may be used in a [stated calculation](#values-creeds-and-what-may-be-calculated). |
+| **Normative force** | Whoever establishes the expectation, with the authority to do so. | It is read from what was established. It is not judged. |
+| **Enforcement** | Whoever operates a control, and whoever may respond to a deviation. | By participants, coordinators, reviewers and external controls ([external controls](./charter-domain.md#external-controls)). |
+
+Four consequences are **Decided**: applicability and suitability are
+distinct; suitability does not imply obligation; unfavourable
+circumstances do not automatically imply prohibition; recommendations do
+not independently confer authority.
+
+### Five normative concerns
+
+*Architect-endorsed direction, relayed.* "Distinguish five concerns: authorial
+recommendation; adopter-established normative force; operational
+applicability; actor discretion; verification/enforcement. An author's
+strong conviction does not itself establish governance authority over
+consumers."
+
+The same subject can be said five ways, and they are different
+statements. The delegate's illustration:
+
+| Statement | What it is |
+|---|---|
+| "TDD can improve design and feedback." | Intellectual guidance |
+| "Prefer TDD for new behaviour." | Preference |
+| "Normally use TDD; explain material departures." | Expectation with discretion |
+| "Demonstrate intended behavioural correctness." | Outcome obligation |
+| "Write a failing behavioural test before implementing designated new functionality." | Procedural obligation |
+
+- **An obligation governs an outcome or a manner.** The last two "can be
+  equally binding while governing different things. A strictness score
+  alone cannot express this distinction." A manner is prescribed "when it
+  serves an identifiable purpose, including legitimate safety, legal,
+  security or independent approval requirements"; procedural requirements
+  are not undesirable as such.
+- **An author's "do not" is a reason, not a ban.** "An authorial
+  contraindication is not automatically an adopter prohibition. A
+  resisting force reduces suitability; a contraindication supplies a
+  reason to avoid a practice in particular circumstances."
+- **Neither side overwrites the other.** "Preserve authorial position and
+  adopter decisions without silently overwriting either."
+
+This gives the direction for the matter the Architect left open as
+"normative force, contextual preferences and requester discretion":
+force is established by whoever adopts, and an author's conviction is not
+force. How each of the five is represented, and what a person asking for
+work may say about strictness, remain
+[open](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+
+### Four questions an actor asks
+
+*Direction, as relayed.* The transfer's provenance section does not list
+this distinction among those the Architect endorsed; the dispatching
+session's relay does. It is given here as the delegate's. Reading a book
+that teaches a technique does not make the technique right for the
+moment. The delegate's table, from the
+Architect's example of a self-defence manual:
+
+| Assessment | Question |
+|---|---|
+| Applicability | "Does this material pertain to the circumstances?" |
+| Suitability | "Would the approach serve the intended purpose under prevailing forces and values?" |
+| Permissibility | "Is the action allowed under established authority and constraints?" |
+| Competence | "Can the actor perform it effectively?" |
+
+Permissibility and competence are "useful additional conceptual
+distinctions, not mandated schema fields". Only the first can be settled
+by evaluating explicit conditions. The third is read from what was
+established. The second and fourth are the actor's. Charter "does not
+infer a licence to act from the presence of a technique".
+
+## Deterministic mechanism or judgement
+
+**Decided** (same direction, part 2): Charter remains a purely
+deterministic service, and "Actors, whether human or agent, remain
+responsible for interpreting the circumstances, assessing applicability
+and suitability where judgement is required, and deciding which approaches
+to use within their delegated authority"
+([Charter domain](./charter-domain.md#a-deterministic-service-judgement-with-actors)).
+
+*Direction, as relayed* (the delegate's fuller afternoon response; see [Sources](#sources)): deterministic does not mean inert. Charter "may evaluate explicit
+conditions and calculate declared value relationships; interpretation of
+environmental forces, suitability, competence and discretionary
+decisions belong to actors. External consumers may detect and supply
+facts." The boundary is not "a ban on deterministic evaluation or on AI
+actors exercising delegated judgement".
+
+**Candidate.** Between what is known and what is done there is an act of
+**assessment**, and it is an actor's. It happens twice: when a group
+decides what to adopt, and when someone decides how to proceed with a
+piece of work. The diagram places it.
+
+```mermaid
+flowchart TD
+    subgraph KN["Written and declared: facts"]
+        OF["The offering<br/>practices, rules, recipes, vocabulary,<br/>with what their authors say of them"]
+        RE["Relationships between them<br/>requires, supports, in tension with, excludes"]
+        VA["Declared values and creeds"]
+    end
+    EN["The environment<br/>and its forces"]
+    subgraph AC["Actors: judgement"]
+        AS1["Assessment at establishment<br/>What should we adopt?"]
+        AS2["Assessment during work<br/>How should we proceed?"]
+    end
+    subgraph AU["Authority: decision"]
+        ES["Establishment<br/>in force here, with this force"]
+    end
+    subgraph DE["Deterministic: evaluation"]
+        RS["Resolution<br/>what is in force and pertains<br/>to the stated circumstances"]
+    end
+    WK["Work performed,<br/>and an honest account of it"]
+
+    OF --> AS1
+    RE --> AS1
+    VA --> AS1
+    EN -- "as the actor reads it" --> AS1
+    AS1 -- "a proposal" --> ES
+    ES --> RS
+    OF --> RS
+    EN -- "as the actor states it" --> RS
+    RS -- "applicable items, each with its source,<br/>its force and what its author says" --> AS2
+    VA --> AS2
+    EN -- "as the actor reads it" --> AS2
+    AS2 -- "within what binds" --> WK
+```
+
+*After the derived assessment model kept as a candidate on the
+[Sense-making meta model](../../context/sense-making-meta-model.md#a-derived-model-as-a-candidate)
+page, with the four kinds of act told apart. Conceptual relationships: no
+box is a component and no arrow is a message. The Architect's own model is
+the one on that page.*
+
+What each kind of act may and may not do:
+
+| Kind | May | May not |
+|---|---|---|
+| **Facts**, written and declared | Say what a practice asks, why, what it intends, what favours and hinders it, what it relates to. | Put anything in force. Decide suitability for a case. |
+| **Deterministic evaluation** | Traverse relationships. Evaluate explicit conditions against stated circumstances. Combine what was established by stated rules. Calculate from declared numbers. Say that something cannot be determined. | Read the environment. Weigh forces. Rank approaches by merit. Decide. |
+| **Judgement** | Read the circumstances. Weigh forces, benefits, costs and values. Choose among what advises. Propose what to adopt. Report honestly. | Relax what binds. Treat a recommendation as authority. |
+| **Authorised decision** | Establish, change, relax or waive an expectation, within the authority held. | Be inferred from permission, silence or a tool's output. |
+
+"Cannot be determined" is a full answer of the deterministic part.
+**Decided**
+([rulings of 12 December 2026 on applicable-environment semantics](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d3--undetermined-applicability),
+D3): "Preserve uncertainty explicitly. Do not silently discard potentially
+applicable obligations when information is insufficient. Equally, do not
+automatically treat undetermined applicability as established
+applicability. Provide sufficient information for actors to resolve
+uncertainty or refer decisions where necessary."
+
+## Conditional obligations, and adoption
+
+**Decided**
+([the same rulings](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md), D1, D2 and D4). The quoted words are the
+rulings'; the rest of each point is this page's reading.
+
+- **An obligation has a scope.** "Applicability conditions may define the
+  scope of binding obligations." Five states are kept distinct: an
+  applicable obligation; an inapplicable one; one whose applicability is
+  undetermined; an authorised exception to an applicable obligation; and
+  unauthorised circumvention. "Inapplicability is not an exemption."
+- **Saying how things are is not asking for less.** "Providing accurate
+  information about the current environment does not inherently constitute
+  an attempt to relax governance."
+- **Established and operational information are combined.** "Combine
+  established and operational environmental information. Distinguish:
+  Refinement of established information. Contradiction. Unauthorised
+  alteration of established facts or constraints. Do not impose a
+  universal rule that requester-supplied information may only tighten
+  applicability." How established information is protected "remains
+  open". A fourth thing is told apart from these three: deliberate
+  circumvention. "Charter must not infer intent from contradictory
+  information" (the authorisation of the first increment, section 5), so
+  a contradiction is never taken for an attempt to evade.
+- **Adopting is not the same as pertaining.** "An adopted artefact may
+  remain part of an established Charter without pertaining to every
+  activity. Changing activities need not change the activation."
+
+- **Five things about a profile are distinct** (**Decided**,
+  the Architect's rulings of 12 December 2026 on the afternoon decision sheet, A2). "Distinguish profile availability, adoption,
+  operational applicability, suitability and actor allocation. An adopted
+  profile may remain part of a Charter whilst being inapplicable to a
+  particular activity. Operational candidate selection must respect the
+  meaning of the requested operation." That a profile is on offer, that
+  it was adopted, that it pertains to this activity, that it suits, and
+  that a particular actor was given the work are five facts with five
+  different authors. The last is coordination's, not Charter's.
+
+The rulings give the meaning: "Do not interpret these rulings as approval
+of a particular schema, facet grammar, migration mechanism or API
+change." The contract that follows from them is under
+[asking what applies](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work).
+
+*Direction, as relayed* (the delegate's fuller afternoon response; see [Sources](#sources)): "Distinguish an established Charter from its operational
+activation/consultation; current activation records may combine
+responsibilities, but do not assume that this is the intended conceptual
+identity." What a group has established and the arrangement through
+which it is consulted during work are two things, R5 and R8 here. That
+one record serves both today is evidence about the realisation, not the
+meaning.
+
+## Representing what is known
+
+**Decided**
+([rulings of 12 December 2026 on intellectual representation](../../context/architect-rulings-2026-12-12-intellectual-representation.md),
+D5 to D10). The quoted words are the rulings'; the rest of each point is
+this page's reading. Three things are kept visibly apart here: approved
+direction, candidate mechanisms and compromises for a particular release.
+
+**Approved direction.**
+
+- **The things conditions refer to are declared by those who write the
+  knowledge** (D5). "Support pack-declared facets and a domain-independent
+  Charter grammar." A facet is a named aspect of the environment that an
+  applicability condition may refer to, such as the kind of activity or
+  the medium worked in. "Independently authored packs must be able to
+  refer to shared facets without inadvertently assigning incompatible
+  meanings to identical names", so a facet has an identity, and reuse and
+  composition have stated meanings. "Charter must not require
+  domain-specific implementation changes whenever a new intellectual
+  domain is introduced": a publisher on book production adds its own
+  facets without anyone changing the capability.
+- **Applicability is general; a language is one case of it** (D6).
+  "Generalise language applicability as a particular application of the
+  broader applicability capability."
+- **Considerations are optional, distinct and uninterpreted** (D7).
+  "Support optional actor-interpretable considerations across relevant
+  intellectual artefact kinds. Preserve meaningful distinctions, including
+  enabling and resisting environmental forces, benefits, disadvantages,
+  rationale, qualifications and alternatives. Do not require every
+  artefact to populate every intellectual category. Charter makes this
+  information available without interpreting its intellectual meaning or
+  determining suitability."
+- **What an author allows, and what an authority may grant, are two
+  things** (D10). Three states of an author's allowances are kept
+  distinct: "Unspecified allowances. Explicitly no declared allowances.
+  Specified allowances." Authors are not required to declare. "Do not
+  interpret the absence of author-declared allowances as establishing that
+  no governing authority can authorise an exception. Artefact authorship
+  and governance authority are distinct responsibilities, even where
+  exercised by the same actor." And the representation is not to become
+  "an unverifiable attestation of intellectual diligence": a filled-in
+  category shows that something was written, not that it was thought
+  through.
+
+**Deferred, by decision.**
+
+- **No deriving of forces** (D8). "Do not introduce automatic force
+  derivation, implicit inference or automated suitability judgement in the
+  immediate increment. Explicit deterministic relationships may be
+  investigated subsequently where they provide meaningful utility." Until
+  then an author's account of forces is given to the actor as written and
+  is not related to stated facts.
+- **No conditional steps and forms yet** (D9), while avoiding
+  "unnecessarily restricting subsequent reuse of the applicability
+  mechanism".
+
+**Candidate mechanisms, not approved.** The grammar of conditions; how a
+facet is identified and shared; how considerations are carried in an
+artefact; how the existing language mechanism is replaced. "Require
+compatibility and migration evidence before approving the concrete
+replacement mechanism. Distinguish intentional behavioural changes from
+representation migration."
+
+**Two arrangements first accepted as transitional, and since revised.**
+Both were accepted for a first increment on 12 December 2026 as "not the
+intended permanent architecture". The Architect's revised rulings of the
+same day withdraw that acceptance as a resting place. **Decided**
+([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), sections 1 and 2): "do not deliberately retain known
+conceptual inconsistencies merely to achieve a narrower release
+increment."
+
+- *The language mechanism converges now.* "Converge language applicability
+  with the general environmental facet mechanism within the current
+  constructive undertaking, before qualifying the coherent resulting
+  capability. Supersede staging B as the intended qualification baseline."
+  "Do not preserve the temporary language-specific mechanism for
+  hypothetical backwards compatibility." What made it inconsistent with
+  the ruling on adoption, as the design of the increment stated it:
+  "Language is still a filter inside adoption, set by the activation's
+  `languages` and not by the request. A language mismatch therefore makes
+  an item not adopted (`language_filtered`), where a mismatch on any other
+  facet leaves it adopted but inapplicable. A change of language between
+  activities is followed only by changing the activation. Locked and
+  floor items bypass the filter silently." The earlier arrangement, kept
+  here as history: the first authorisation retained the mechanism
+  temporarily, and the first afternoon sheet placed its convergence in a
+  second increment. As specified since, relayed by the design of the
+  increment and not read at source here: language is an ordinary facet,
+  with no language filter in adoption.
+- *The limit on overriding is to be investigated, not lived with.*
+  "Investigate and reconcile the inapplicable-override limitation L22
+  against the intended distinction between replacement and conditional
+  applicability. Do not accept it indefinitely merely because it has been
+  documented." The limit, as the design of the increment states it: "An
+  override is decided at adoption, before the environment is considered.
+  So an overriding item that is inapplicable to the current activity
+  still hides the item it overrides, and no applicable guidance may
+  remain on that point. The same holds for an enhancer that does not
+  pertain, which still contributes its fragments, and for a floor item
+  satisfied only by such an overrider." It had been accepted "as a
+  bounded limitation, not ratified as the intended final semantics".
+  A reconciliation is specified in the design of the increment, relayed
+  and not read at source here, and it is a specification, not a ruling:
+  "An overrider without conditions is a replacement: its target is hidden
+  at adoption and never pertains. An overrider with conditions is a
+  conditional specialisation: its target stays adopted, and is replaced
+  only where the overrider is applicable. Where the overrider is
+  inapplicable the target is judged on its own conditions, and where it
+  is undetermined so is the target. Adoption still never depends on the
+  environment."
+- *What the first increment does with request information.* A
+  contradiction is reported with both values, and the fact concerned
+  counts as undetermined, so neither value wins and no intent is
+  inferred. Unauthorised alteration is not detected in it, because no
+  mechanism for protecting established information is approved.
+
+D10 bears on [responsibilities](#responsibilities) R1 and R5: what an
+author says a practice allows is part of the practice, and granting an
+exception is an act of whoever governs. It does not settle where
+normative force comes from, which remains open.
+
+## Values, creeds and what may be calculated
+
+**Decided** as direction for the domain's elaboration: Charter supports
+selection with values, and "Values inform contextual judgement. They do
+not automatically prohibit techniques"
+([Charter domain](./charter-domain.md#values-and-creeds)). What follows is
+**Candidate**, from the interim results of the strand recovering the
+earlier design work on values and creeds. Several points in it are being
+referred for a ruling and are marked.
+
+**Four things are kept apart**, as the direction of 8 December 2026 asks:
+a holder's *value preferences*; an artefact's *impact* on a value;
+*interactions between values*; and *relationships between artefacts*. The
+third is the least developed and is treated as research.
+
+**A creed is one concept with several holders and two homes.** A creed is
+a holder's formal statement of tenets. In the Sense-making meta model both
+values and fundamental laws are reflected in it.
+
+| Holder | Who states it | Where it lives |
+|---|---|---|
+| A profile | The author of the profile | With the profile, as offered content. The existing service calls it an "ethos" |
+| A project or repository | Whoever holds authority for it | With what is established for that environment |
+| An organisation | Whoever holds authority for it | With what is established for that environment |
+
+Whether a profile's creed may carry numbers as well as tenets is for a
+ruling.
+
+**Values and fundamental laws are different in kind.** A value is held,
+learned and may be preferred more or less. A law is discovered and holds
+whatever anyone prefers. A tenet may reflect either. Laws take no
+preference and are never weighed.
+
+**An impact is an author's or an assessor's statement**, with its
+provenance. It may hold only under a stated condition. No entry means
+*unknown*; an explicit zero means *neutral*. The two are not the same.
+
+**Relationships between artefacts** are stated, never derived. Two
+artefacts may be in *tension*, may *support* one another, or may
+*exclude* one another. A tension warns and never refuses. What an
+exclusion does depends on whose it is:
+
+**Decided** (the Architect's rulings of 12 December 2026 on the afternoon decision sheet, V-B). "Intellectual incompatibility,
+organisational preference and established binding exclusion are distinct.
+Refusal requires a legitimately established binding constraint applicable
+to the attempted composition, not merely an attributed statement." So an
+author's statement that two things do not go together is information; an
+organisation's preference against combining them is a preference; and
+only an exclusion that was established as binding, and that pertains to
+this composition, refuses it.
+
+**What may be calculated.** A calculation is information for an actor's
+assessment, and not a recommendation, when all four hold:
+
+1. it is a function of declared inputs only, by a published formula;
+2. its result carries its inputs and their rationales;
+3. it never fills in an unknown, derives a relationship, breaks a tie or
+   applies a threshold the actor did not state;
+4. nothing is put in force, and nothing is ordered by default, because of
+   it.
+
+| | Examples |
+|---|---|
+| **Within the boundary** | For a proposed selection, per value: what enables it, what deters it, what is neutral, what is unknown, with reasons. Whether stated impacts point the same way as stated preferences. Findings of exclusion, tension and support. Whether what binds is still met. Which compositions satisfy constraints the actor stated. Which candidates no other candidate beats on every value |
+| **Needs the actor to ask for it** | Ordering candidates by a single score. Permissible only as "sort by the formula and weights I state" |
+| **Outside it** | Inferring an impact. Deriving a tension from impacts. Judging suitability |
+
+**A creed is not a set of numbers** (*direction, as relayed*; the
+delegate's working meaning).
+A creed is a "formal statement of beliefs or tenets, distinct from a
+numerical preference vector". Values, creeds and their calculations
+"remain prospective capabilities, not delivered functionality", and
+values are not "a prerequisite for all composition". "Distinguish unknown
+from neutral, alignment from permission, and recommendation from
+authorisation."
+
+**A requester's strictness is not a value preference.** How closely a
+person asking for work wants a form followed is a statement about
+adherence, bounded by what binds. A value preference says what is
+worthwhile. The two may be stated in the same way, with a scope, a holder
+and a reason, and they have different subjects and different effects.
+Where strictness belongs is part of the open matter on normative force.
+
+**An effective preference may be shown, narrowly** (**Decided**,
+the Architect's rulings of 12 December 2026 on the afternoon decision sheet, V-D). "Specificity may determine an effective preference
+for the narrowly defined display/calculation policy, provided provenance
+and tensions remain intelligible. This does not constitute universal
+governance precedence or permission to override obligations." A more
+specific preference may stand for the less specific one when something is
+displayed or calculated. It is not a rule of precedence between
+expectations, and
+[neither "most specific wins" nor "most restrictive wins" is universal](./contextual-governance.md#establishing-what-applies).
+
+**Values are optional.** An environment may establish ways of working
+with no values declared. Declaring them informs establishment and work;
+it is never a precondition of either.
+
+## Responsibilities
+
+**Candidate.** Eight logical responsibilities. None is assumed to be a
+service, a repository or a component; one party may carry several, and
+each can be done with no software. They elaborate
+*establishing what applies* in the
+[logical architecture](../logical-architecture.md#the-responsibilities)
+and do not replace it.
+
+| | Responsibility | Decides | Authority for | Does not own | With no software |
+|---|---|---|---|---|---|
+| R1 | **Authoring and maintaining** ways of working | What a practice says; its rationale; the benefit intended; the circumstances and forces it is written for and against; alternatives; when it is revised or retired | The content, its revisions, and where it came from | Whether anyone adopts it. Its force anywhere | A handbook and its editor |
+| R2 | **Representing and offering** | The form, and what a publisher states for material to be offered | That a given revision was offered, and by whom | The meaning of the kinds and relations, which is the Charter domain's. The material | A shelf of handbooks with a catalogue card each |
+| R3 | **Discovering and assessing** what is offered | Nothing; it is a reader's act of judgement | Nothing | Selection | Browsing the shelf |
+| R4 | **Selecting and composing** | Which ways of working to propose for an environment, and why; which relationships to add between material from different authors | The proposal, and the relationships the composer added | Putting anything in force. The relationships authors stated | A draft staff handbook, circulated, with cross-references between the manuals it draws on |
+| R5 | **Establishing** | That a selection is in force for an environment; the force of each item there; what may relax it; which revision is taken up and when | What is in force where, with the decision and its stated basis | Who holds the authority: the organisational domain locates that | The director signs the handbook into effect from Monday |
+| R6 | **Resolving** what pertains | Nothing about the work. How established items combine, by stated rules | The answer for the stated circumstances, and its reference | Content. Force. Suitability. Compliance. Enforcement | Someone who knows the handbook says which chapters concern you |
+| R7 | **Keeping history intelligible** | Nothing | Three things with three keepers: see [information ownership](#information-ownership) | Judging past work | Old editions in the archive; the minute book; the job file |
+| R8 | **Using** what applies during work | How to do the work; what suits; whether to report a deviation; when to ask again | Its own account of what it asked, was told and did | The answer. Any copy that competes with it | A worker who asks, weighs, acts and says honestly what they did |
+
+R3, R4 and R8 are judgement. R5 is authorised decision. R6 is the only one
+that is purely deterministic. R1 is knowledge work, and R2 and R7 are
+keeping.
+
+**The tool that uses material need not own or publish it** (**Decided**,
+direction of 12 December, part 3). R1 and R2 are therefore not tied to R8:
+a recipe followed by one coordinating tool may be written and published by
+anyone. Who authors, publishes and may carry over such workflow artefacts
+is
+[open](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+
+## Capability map
+
+**Candidate.** What must be possible, by whom it is needed, and of which
+kind it is. The last column relates each to the
+[capability view](./capabilities-and-realisations.md#capabilities), which
+this map elaborates and does not renumber. A capability need not mean
+software.
+
+| Capability | Needed by | Kind | Capability view |
+|---|---|---|---|
+| Write a practice so that it can be understood alone: what, why, for which circumstances, with which forces for and against, at what cost, instead of what | Authors | Knowledge | UCap-18, for recipes |
+| Record where a practice came from and what it replaced | Authors; later readers | Keeping | — |
+| Offer a revision of material, identifiably | Publishers | Keeping | — |
+| Find and read what is offered, with nothing but the material | Anyone | Judgement, on knowledge | UCap-03 |
+| See what a proposed selection would bring into force, what it requires and which stated tensions it contains | Whoever selects | Deterministic | UCap-03 |
+| Declare values and creeds, and see stated relationships between them and what is offered | Whoever holds them; whoever selects | Fact; deterministic calculation | — |
+| Put a selection in force, stating each item's force and the basis of one's authority | Whoever may establish | Authorised decision | UCap-03 |
+| Say what is in force for an environment, and under whose decision | Anyone | Deterministic | UCap-03 |
+| Say what pertains to stated circumstances, each item with source, force and its author's account, or say that it cannot be determined | Coordinators; performers; anyone | Deterministic | UCap-03 |
+| Surface two binding expectations that cannot both be met | Coordinators; performers | Deterministic to find; judgement and authority to settle | UCap-03 |
+| Put what pertains into the form a performer takes | Performers | Deterministic | [Delivering guidance](../logical-architecture.md#the-responsibilities) |
+| Take up, hold or schedule a new revision, by decision | Whoever may establish | Authorised decision | — |
+| Say what changed, and whose decision it was | Those affected | Deterministic | — |
+| Say what a kept reference named, or that it can no longer be said | Later readers | Keeping | UCap-03, "stays knowable in proportion" |
+| Weigh what pertains against the circumstances and choose | Performers; coordinators | Judgement | — |
+| Relax or waive what binds, for a case | Whoever made it binding | Authorised decision | — |
+
+How an applicable environment is represented, and which conditions are
+explicit enough to evaluate, is being designed separately; this map says
+only that both kinds of information exist: conditions a mechanism can
+evaluate, and an account that supports an actor's judgement.
+
+## Information ownership
+
+**Candidate.** One authority per fact, with author, keeper and witness
+told apart as on
+[information ownership](./information-ownership.md#author-holder-keeper-witness).
+
+| Fact | Author | Keeper | Witness | A copy elsewhere is |
+|---|---|---|---|---|
+| What a practice says at a revision, with its author's account of circumstances, forces, benefits and costs | Its author | Wherever its publisher keeps it | The revision's identity | A derived representation |
+| Where a practice came from, and what it replaced | Its author | With the practice | — | — |
+| That a revision was offered | The publisher | The offering | The published revision | — |
+| Declared values and creeds | Whoever holds them | With what is established for that environment | — | Derived |
+| A proposed selection | Whoever selects | Whoever holds the draft | None; it binds no one | A draft |
+| A relationship between two pieces of material | Its author if stated in the material; whoever composes if added afterwards. The two are told apart | With the material, or with what is established | — | Derived |
+| What is in force for an environment, with each item's force | Whoever holds authority to establish | The record of what is established | That record's revision | Derived. It names its revision and claims no currency (**Decided**: a local copy never competes) |
+| The basis of an establishment | The same authority holder, as their statement | With what is established | The organisational domain, if asked | — |
+| The circumstances of a piece of work | The actor who states them | The record of the work | — | — |
+| What pertains to those circumstances | Resolution, derived from the facts above | No one need keep it | It can be derived again from what its reference names | — |
+| The reference to that answer | Resolution | The record of the work: with the attempt, and with any acceptance | The reference, if it still resolves | — |
+| What the actor judged suitable, and why | The actor | The record of the work, in proportion | — | — |
+| What was done, and any deviation | The performer | The record of the work | The work's results | — |
+
+Two rules follow. The answer is derived and only its reference is kept, by
+whoever keeps the work's record. And a consumer never becomes the keeper
+of what is in force.
+
+## Authoring by synthesis, reviewable change, and revisions
+
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), section 6: N1, N2 and N3, in their refined
+wording, which supersedes that of the earlier sheet).
+
+- **Synthesis is authoring, and serves learning.** "Preserve and broaden
+  synthesis as an intellectual authoring capability supporting
+  organisational learning. Organisational and project packs are possible
+  outputs." Drawing an organisation's own knowledge out of what it does is
+  part of R1, and its result is knowledge with an author like any other.
+- **Changes to what is established can be reviewed and attributed.**
+  "Preserve reviewable and attributable governance changes, including the
+  Git-based PR-review journey. Distinguish proposals, established
+  governance and historical evidence. A committed export is a promising
+  realisation, not a universal domain requirement." A proposal, what is
+  established and the record of what was established earlier are three
+  things; this is the reading R4, R5 and R7 already give.
+- **Four things about a revision are distinct.** "Distinguish availability
+  of offering revisions, authorised adoption of revisions, operational use
+  of established governance and preservation of historical evidence.
+  Deployment-level availability control and consumer-level revision
+  adoption are complementary responsibilities." That a revision can be
+  had, that someone with authority took it up, that work is done under
+  it, and that what applied earlier can still be known, are R2, R5, R8
+  and R7 in turn. Suitable realisations and how long things are kept are
+  to be investigated.
+  *Direction, as relayed* (the delegate's fuller afternoon response; see [Sources](#sources)): publication is not
+  adoption. "Publication of a third edition does not by itself mean an
+  organisation adopted it in place of its second edition. Explicitly
+  established live-update policies may legitimately choose that
+  behaviour; the architecture must not silently equate publication with
+  adoption in every case." And "A pin that silently ceases to hold is
+  not a pin."
+
+## Fidelity when knowledge is reorganised
+
+**Candidate**, proposed from the review of an existing collection.
+Written knowledge is moved, split, merged and re-expressed over time.
+Three kinds of fidelity vary independently, and a successful move of
+files establishes only the first.
+
+| Fidelity | Is kept when | An example of losing it |
+|---|---|---|
+| **Artefact** | The artefact, or a declared successor, persists and can be found. | A practice disappears with no record of where it went. |
+| **Semantic** | What it asks, its scope, its conditions and its rationale survive. | A check written for architectural changes comes to apply "to small additions too". |
+| **Expressive** | Its register and form survive: may, should or must; a question for reflection or a gate; its examples and voice. | "If five boxes cannot be checked, pause and reassess" becomes "proceed only if five of seven apply". |
+
+The examples are one practice against over-building, traced through two
+reorganisations: its artefact was retired with a successor, its scope
+widened, and a prompt for reflection became a gate. Expressive fidelity
+bears on normative force: a change of register can turn advice into what
+reads as an obligation without anyone having decided it.
+
+## Example
+
+A publisher commissions a book on moving a bank's systems from COBOL to
+Java. The house has an editorial handbook, a libel policy and a way of
+taking a manuscript to print. The author's team has its own practices for
+reading old code and for writing new.
+
+- *Knowledge and offerings.* The handbook, the policy, the manuscript
+  recipe and the team's coding practices are four collections by four
+  authors. None was written for this book.
+- *Establishment.* The publishing director put the handbook and the libel
+  policy in force for every title, and the policy binds. The team lead
+  adopted the coding practices for the worked examples, as advice.
+- *Adoption and applicability.* The house and the team adopted all of this
+  once. While old COBOL is read, the guidance for reading legacy code
+  pertains. While the new Java listing is written, the Java guidance
+  does. While chapter 4 is drafted, the editorial guidance does, and
+  neither of the others. Nothing was re-established in between: the
+  activity changed, and with it what pertains. Each of the three remains
+  adopted throughout (**Decided**: adoption and operational applicability
+  are separate).
+- *Inapplicable is not exempt.* The libel policy's rule on naming living
+  people does not pertain to a chapter that names nobody. Nobody waived
+  it; it is outside its own scope there. If chapter 7 names the bank's
+  former director, it pertains, and leaving the name in without the
+  director's clearance would need an exception from the publishing
+  director, or be a circumvention.
+- *Suitability.* The handbook advises short chapters. Chapter 4 explains
+  one long migration and reads worse cut in two. Whether to keep it whole
+  is the editor's judgement; the handbook can say what short chapters are
+  for and when they do not serve.
+- *Force.* The author would like to name the bank. The libel policy binds
+  whatever the author prefers; only the director may relax it.
+- *Cannot be determined.* A practice for "safety-critical code" may or may
+  not pertain to listings in a book. Nothing stated settles it. It goes to
+  the editor with what its author wrote, undecided.
+
+The scenario is the representative mixed-domain collaboration named in
+the direction of 12 December 2026. It has not been carried out.
+
+## Open
+
+- **The semantic contracts** by which these responsibilities collaborate
+  are proposed on [collaborations around ways of working](./guidance-collaborations.md)
+  and are open with the Architect.
+- **Normative character.** The direction is endorsed: five concerns, with
+  force established by whoever adopts. How each is represented, outcome
+  against procedural obligations included, and what a requester may say
+  about strictness: open.
+- **Principle as a kind of artefact**, and how an adopter's relationships
+  are layered, authorised and persisted: open.
+- **Workflow artefacts**: who authors and publishes a tool's recipes and
+  their configuration, and whether they carry over between tools: open.
+- **How an applicable environment is represented**, and how established
+  information is protected from unauthorised alteration: in design
+  elsewhere. The direction is decided, and so is converging the
+  language mechanism within the current undertaking; no further
+  mechanism is.
+- **Values and creeds**: two points are decided (what refuses a
+  composition, and a narrow effective preference). Two remain open and
+  await a revised conceptual assessment: "Do not prematurely settle
+  representation." The first (V-A in the rulings) is the shape of a
+  creed: whether it holds tenets only, with value preferences as separate
+  statements by the same holder, and whether a profile carries numbers.
+  The second (V-C) is where judgements about values are kept: as
+  attributed assessment statements, with an author's considerations as
+  their prose. The mapping of these labels is as the dispatching session
+  relayed it from the values strand's referral.
+- All are on the
+  [worklist](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+
+## Sources
+
+- [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
+  the deterministic boundary, the seven distinctions, environmental forces
+  as the term, independent deployment, and that a consuming tool need not
+  own what it consumes.
+- The Architect's
+  [Sense-making meta model](../../context/sense-making-meta-model.md), and
+  the derived assessment model kept there as a candidate.
+- [The commission of 12 December 2026 for extending the reference](../../context/architect-direction-2026-12-12-operation-enlightened-kitty.md#7-e5--wayfinder-architectural-evolution)
+  (Operation Enlightened Kitty, strand E5): the six concerns and the
+  artefacts asked for.
+- The three kinds of fidelity and their example: the review of Open Packs
+  content by strand E3 of the same commission
+  (`spec-kitty/spec-kitty-open-packs`, branch
+  `claude/open-packs-content-review` at `f6ed0b7`), relayed by that
+  session and not read at source here.
+- Values, creeds and what may be calculated: interim results of strand E4
+  of the same commission, given as recommendations with their own marks
+  of what is documented and what is interpretation; relayed by that
+  session on 12 December 2026. Its record is to be on
+  `spec-kitty/spec-kitty-charter`, branch `claude/e4-values-creeds` at
+  `8794627`, `docs/plans/engineering-notes/e4-values-and-creeds-2026-12-12.md`,
+  not read here; its section 9 lists nine decisions it refers. It cites the Architect's direction of 8 December 2026 for
+  the four things kept apart.
+- [The Architect's authorisation of 12 December 2026 to construct the
+  first applicable-environment increment](../../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md), sections 2, 4 and 5.
+- [The Architect's rulings of 12 December 2026 on intellectual
+  representation](../../context/architect-rulings-2026-12-12-intellectual-representation.md), D5 to D10.
+- [The Architect's rulings of 12 December 2026 on applicable-environment
+  semantics](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md), D1 to D4.
+- The two transitional arrangements as stated, and what the first
+  increment does with request information: the specification by strand
+  E1 of the same commission (`spec-kitty/spec-kitty-charter`, branch
+  `claude/e1-applicable-environments` at `24ec4c3`, and as revised at
+  `b1adb45`, sections 3.1 and 3.2, `i1-specification.md`), quoted as
+  that session relayed it and not read at source here. The convergence item is Charter issue 712.
+- [The Architect's revised rulings of 12 December 2026 on the afternoon
+  decision sheet and the journey analysis](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
+  for the statements marked with them. They supersede the
+  [earlier afternoon decision sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md)
+  where the two differ, "notably A1, N1–N3"; the earlier record is cited
+  here only as history.
+- [The Architect's rulings of 12 December 2026 on the afternoon decision
+  sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md), for the statements marked with them: section A
+  (A1, A2), section B (B1, B3), section C (V-B, V-D), section E (E-D4,
+  N1, N2) and the general direction. Prepared by the Architect's delegate
+  as proposed rulings and given by the Architect.
+- [The design transfer of 12 December 2026 by the Architect's delegate](../../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md),
+  "Charter: knowledge, composition and delegated judgement", for
+  everything marked *Architect-endorsed direction, relayed* or
+  *direction, as relayed*. Its own status: "Architect-endorsed conceptual
+  direction and design investigation input. Not an implementation
+  specification". Its
+  [provenance section](../../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+  names what the Architect endorsed: the distinction of philosophy,
+  practice and procedure, the guidance on avoiding and adapting, the
+  normative distinctions, open composition, Principle as a concept and
+  the definition of Paradigm. The wording, diagrams and examples are the
+  delegate's.
+- The fuller afternoon response of 12 December 2026 by the Architect's
+  delegate, "Architectural response — Afternoon decision sheet and E7
+  journey analysis", for the statements marked *direction, as relayed*
+  with it. Its own status: "Consolidated proposed rulings for the
+  Architect to relay". The Architect's rulings are the record above;
+  this fuller text is the delegate's and is not a ruling. Recorded
+  verbatim by the dispatching session on its working branch (wayfinder
+  `claude/confident-sagan-5q30br` at `fc97a0b`,
+  `dispatch/2026-12-12-k4-architectural-response-afternoon-full.md`) and
+  read there; the rulings themselves were recorded on the same branch
+  at `1cec262`.
+- Two debriefs of 12 December 2026 by the Architect's delegate, conveying
+  the Architect's clarification of that day, for everything marked
+  *direction, as relayed*:
+  ["Capability before integration"](../../context/design-debrief-2026-12-12-capability-before-integration.md) and
+  ["Recover the purpose"](../../context/operational-debrief-2026-12-12-recover-the-purpose.md). They are the delegate's
+  wording; the Architect's own words are not in them.
+- [Charter domain](./charter-domain.md) and
+  [contextual governance](./contextual-governance.md): the Decided
+  statements this page builds on.
+- The design preparation this page is drawn from, kept as research and
+  not as guidance:
+  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/claude/wayfarer-charter-openpacks/docs/research/wayfarer-charter-open-packs/README.md),
+  pages 5 and 9 and section F.2. That branch is not merged.
