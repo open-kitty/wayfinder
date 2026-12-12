@@ -9,7 +9,7 @@ tags: [charter, open-packs, collaboration, environmental-forces, realisation]
 related:
   - architecture/domain/knowledge-establishment-and-guidance
   - architecture/domain/guidance-collaborations
-  - architecture/charter-realisations
+  - architecture/candidate-realisations
   - architecture/domain/charter-domain
   - plans/open-decisions
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
@@ -47,12 +47,16 @@ session through its dispatcher.
   exchange as X-37 (restated); fifteen guarantees, G-K1 to G-K15, whose ids
   are stable and not in sequence; seven applicability and resolution
   scenarios.
-- [Realisations of the Charter responsibilities](../architecture/charter-realisations.md):
-  the Charter service, Open Packs, the relationship graph, activation
-  management, deterministic resolution, consumer interfaces and generated
-  clients, relevant Core capabilities and Doc Kitty, read against those
-  responsibilities and guarantees, with six evolutionary alternatives.
-  Evidence and candidates.
+- [Charter realisations against the guidance responsibilities](../architecture/candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities),
+  a section of the candidate realisations page: what carries the
+  responsibilities R1 to R8 today, what is a consumer's own and six
+  evolutionary alternatives, read against the guarantees. Candidate. The
+  evidence behind it (the Charter service, Open Packs, the relationship graph,
+  activation management, deterministic resolution, consumer interfaces and
+  generated clients, relevant Core capabilities and Doc Kitty, and the consumer
+  journeys) lives in research, as
+  [Realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+  moved there at landing on the Architect's decision.
 
 ## Changed
 

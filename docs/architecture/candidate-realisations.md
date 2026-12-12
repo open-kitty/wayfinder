@@ -11,6 +11,8 @@ related:
   - architecture/invariants
   - architecture/domain/undertakings-and-coordination
   - adr/0005-problem-space-direction-and-authority-over-meanings
+  - architecture/domain/knowledge-establishment-and-guidance
+  - architecture/domain/guidance-collaborations
   - context/architect-disposition-2026-12-11-hidden-treasure
 sidebar:
   order: 8
@@ -268,6 +270,96 @@ one of the first two; the arrangement says which.
 | Operation intent before the first effect, in the Coordination role | A successor finds everything in one place. Undo is possible, since the intent says what was expected and what will be left. | The Coordination role must be reachable before any effect. An intent can outlive its truth and needs discharge. |
 | Self-identifying effects: each names its work and attempt | Works when the Coordination role cannot be reached. An orphan misleads nobody. | The successor asks every destination. Nothing says what was about to happen. Every contribution needs the convention. |
 | Both, by class of operation | An attempt handing in its own contribution writes nothing extra. An operation on several places is recoverable. An effect that cannot be undone has two witnesses. | Two rules, and a judgement about which class an operation is in. |
+
+## Charter realisations against the guidance responsibilities
+
+Existing software and one publisher's content read against the responsibilities
+R1 to R8 and the guarantees G-K1 to G-K15 on
+[knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
+and [collaborations around ways of working](./domain/guidance-collaborations.md).
+**Candidate** throughout: a responsibility is not a component, and nothing here
+transfers operational authority (ADR-0006). The evidence, at pinned revisions,
+the realisations one by one and the consumer journeys are kept as research:
+[Realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
+Marks: *read* is read in the repository at the pinned revision; *relayed* is
+reported by another session and not read at source; *dated* is older research,
+not re-checked. The readings (retain, adapt, compose, introduce) are advice on
+the [evolutionary assessment](../handbook/evolutionary-assessment.md)
+vocabulary.
+
+### What carries the responsibilities today
+
+| Responsibility | Carried today by | Reading |
+|---|---|---|
+| **R1 Authoring and maintaining** | Pack authors in Open Packs, and any organisation for its own packs. 19 packs, all for software work (*read*); a practice's purpose, applicability and remedies sit partly in relationship reasons and prose nothing evaluates (*relayed*) | **Adapt**, in content: a practice should be understood from itself |
+| **R2 Representing and offering** | The pack form (schemas owned by Charter), Open Packs as one publisher, registration in the Charter service. No released version of either pairing (*read*) | **Retain** the division. **Adapt**: a named, paired release |
+| **R3 Discovering and assessing** | Pack files and generated pack pages; the service's offering reads (*read*) | **Retain**; R1 limits it |
+| **R4 Selecting and composing** | Presets in packs; a consumer's interview; a dry run of a write (Charter ADR-0081, *read*). No selection apart from its activation (*dated*, *relayed*) | **Compose**: a dry run with the tension read gives the consequences of a selection (X-75) |
+| **R5 Adopting** | Activation management in the Charter service, as intended authority (Charter ADR-0084, *read*); Core's activation ledger, as operational authority today (*relayed*). No decider or basis on an activation, no history of one (*read*, *relayed*): G-K3 is not yet served; G-K11 is, by ADR-0084 | **Retain** as intended authority. **Introduce**: a stated decider and basis; the record's own history. No operational authority moves |
+| **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally. The code reads only its arguments; the register and pack store enter through two ports (*relayed*). Keyed by Mission Type and action (*read*) | **Retain** the mechanism. **Adapt** what the question may state and what the answer says of each item. **Introduce**: a way to resolve without the register |
+| **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen |
+| **R8 Using what applies** | Generated clients, Core, a person reading. A Java client generated from the published contract (*read*); Core does not consume the service (*relayed*) | Per consumer, in the research page |
+| *Delivering guidance to the performer* | Prompt rendering, profile selection and model recommendation in the Charter service (*read*) | **Retain** the separation from the neutral answer |
+
+### What is a consumer's own
+
+**Candidate.** Mechanisms that belong to a consumer, the need behind each, and
+how the intended design meets the need without placing the mechanism in the
+provider.
+
+| A consumer's mechanism | The need behind it | Met by |
+|---|---|---|
+| A local file as the authority for what is in force | Offline work; recovery | A copy that names its revision (G-K11) |
+| A service lifecycle owned by the consumer's launcher | An answer where the work is | Any arrangement the deployer chooses (**Decided**) |
+| The consumer's state and step names as fixed vocabulary | A recipe the consumer can follow | The recipe states them, as content |
+| Fixed guard names | A recipe can require a check | The recipe names a check; whoever follows it binds it |
+| "Everything applies" where nothing was selected | A useful start with no decisions | A named, deliberately small starting selection; the default is an [open policy point](../plans/open-decisions.md#how-expectations-from-several-contexts-combine) |
+| The consumer's file layout | Interchange | Alignment of content, not of file shape |
+
+### Evolutionary alternatives
+
+*Direction, as relayed* (the Architect's delegate's debriefs of 12 December
+2026). Two tracks do not wait for each other: a working tool for existing users,
+and an intended architecture that evolves Charter and Open Packs on their own.
+Charter "is currently unwired and pre-stabilisation"; "Backwards compatibility
+with earlier RCs is not a present architectural requirement". Integration is a
+transfer: "Do not permanently run duplicate governance authorities." That
+governance entanglement impedes the tool's evolution is "a working hypothesis,
+not established causation".
+
+**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
+approach as the intended target architecture. This does not prohibit
+justified temporary transition mechanisms." The revised rulings also
+refine N1: "Preserve reviewable and attributable governance changes,
+including the Git-based PR-review journey. Distinguish proposals,
+established governance and historical evidence. A committed export is a
+promising realisation, not a universal domain requirement." They add:
+"Core integration remains a later coherent undertaking."
+
+Six alternatives for how the collaborations could come into use, none ratified.
+One consumer usefully asking what applies needs no decision about meaning; a
+full transfer of operational responsibility needs most of the open decisions and
+the Architect's authorisation. The release planning assumption is unchanged.
+
+| | Alternative | Gives | Costs |
+|---|---|---|---|
+| AA-1 | **Content first.** People and agents read the material and a rendered selection | Use with no service | No narrowing, force or change notice |
+| AA-2 | **New work first.** Used by work with no governance mechanism to displace | One authority per piece of work | Says little about existing coordinated work |
+| AA-3 | **Read beside.** A consumer asks and records the reference while following its own engine | The reference appears early | Two answers for one piece of work; no natural end |
+| AA-4 | **By kind of content.** Some kinds from the capability, others from the consumer's ledger | Early dependence at low stakes | "What applies" assembled from two sources |
+| AA-5 | **One transfer.** Authority moves once, at a release boundary | No coexistence | Late feedback; everything true at once |
+| AA-6 | **By responsibility.** Resolution first, against a document the consumer supplies; the record later | One authority per fact throughout | Needs a single place on the consumer's side where resolution is asked, and a read on the provider's side that stores nothing (today a stored document becomes the record, by ADR-0084) |
+
+Interpretation, not ratified. A proxy or shadow beside the consumer's own engine
+is AA-3 in standing form: retired as a target by decision, not prohibited as a
+bounded transition. AA-1 and AA-2 are what "independently useful and qualified"
+asks for first; AA-5, executed in increments, is the shape the direction gives
+to integration; AA-4 and AA-6 are ways of cutting increments. AA-6 was first
+proposed on a relayed reading of Core that has since been corrected, and is
+dearer than it first appeared. The choice for existing work is the open "initial
+integration responsibility and transitional activation arrangement"; the six are
+set out with their trade-offs and thresholds in the
+[research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
 
 ## Open design questions
 
