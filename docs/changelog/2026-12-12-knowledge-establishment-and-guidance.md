@@ -137,3 +137,28 @@ representation of applicable environments, the service's functional
 structure, Open Packs content, values and creeds) had not reported when
 they were written; the pages say where they will need reconciling. Not
 reviewed.
+
+## Landing
+
+- History regrouped from thirty-four commits into five; the tree was
+  byte-identical to the branch before the landing fixes.
+- Reviewed at landing by three reviewer subagents of the landing session,
+  each with a fresh brief and one lens (decision marks, coherence and
+  buildability, publish safety with the site build), and the fixes checked
+  by a fourth. They share a model and a session and are not independent of
+  each other or of the writing session.
+- Decision marks: quotes now come from the revised afternoon rulings where
+  they differ from the first sheet; Decided marks without a source are cited
+  or made Candidate; "endorsed" is kept to what section 11 of the design
+  transfer lists.
+- Coherence, all Candidate: X-80 is in the catalogue; X-75 is withdrawn as
+  the same exchange as X-37; the K-5 collaboration runs end to end and its
+  guarantee no longer contradicts X-79; the eight responsibilities are
+  mapped to the logical architecture's ten, and R5 is renamed Adopting.
+- On the Architect's decision at landing
+  ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34#issuecomment-7655766360)), the Charter realisations evidence moved to
+  [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+  and its short reading is in
+  [candidate realisations](../architecture/candidate-realisations.md).
+- A designation in a cited file name is neutralised, and links to a working
+  branch are pinned to a commit.
