@@ -358,6 +358,184 @@ structured information and deterministic consequences only, and the actor
 assesses suitability. Other pages that conflate applicability and
 suitability are read the same way until revised.
 
+**Proposed since, for the Architect to confirm or correct.** The reading
+above is now written out as a restatement of X-37, X-38, X-39, X-40 and
+X-42 on the
+[Charter domain](../architecture/domain/charter-domain.md#charter-composition-exchanges)
+page, with the earlier wording kept beside it. Candidate contracts for
+"D-A: semantic collaboration contracts" are proposed on
+[collaborations around ways of working](../architecture/domain/guidance-collaborations.md),
+and the problem they serve on
+[knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md).
+Existing realisations are read against them on
+[realisations of the Charter responsibilities](../architecture/charter-realisations.md).
+All are drafts.
+
+**Referred with the same decision support, and not addressed by the
+direction.** Each has its question, evidence, alternatives and a
+recommendation in the record named above. They are listed so that the
+worklist is complete, not because anything waits on them today.
+
+| | Question | The proposed pages assume |
+|---|---|---|
+| D-B | May asking what applies require a recipe and a step as its address? | No: a recipe and a step are one stated circumstance among others. |
+| D-D | May an item declare its own precedence over others? | No: precedence is stated by whoever establishes. |
+| D-E | Which sources of established expectations does Charter combine, for now? | Those held as packs in layers, said openly. See [how expectations combine](#how-expectations-from-several-contexts-combine). |
+| D-F | Is a selection that is not in force a thing in Charter, and does an establishment record its decider and basis? | The proposal is the selector's; an establishment records a stated decider and basis. |
+| D-H | Which is the centre as the components evolve: the service, the answer on what applies, or the catalogue as something people read? | Nothing; the pages are written so as not to depend on the answer. |
+| D-I | Is "live by default, or an explicit hold" an acceptable reading of revision uptake, and is a hold that cannot be kept told and never dropped? | Yes to both, as Candidate. |
+| D-K | Should the intended contract be free of any one consumer's mechanisms? | Yes. Bounded removal of some is already authorised in Charter. |
+| D-L | For work a consumer already governs, does authority move once, by responsibility, or by kind? | Nothing. This is the direction's "initial integration responsibility and transitional activation arrangement". |
+
+**Decided since, on applicable environments**
+([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-applicable-environment-semantics.md),
+D1 to D4). In the rulings' words: "Applicability conditions may define
+the scope of binding obligations", and "Inapplicability is not an
+exemption"; "Combine established and operational environmental
+information", and "Do not impose a universal rule that requester-supplied
+information may only tighten applicability"; "Preserve uncertainty
+explicitly"; "Separate established adoption from operational
+applicability". They are reflected on
+[knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#conditional-obligations-and-adoption).
+"Do not interpret these rulings as approval of a particular schema, facet
+grammar, migration mechanism or API change."
+
+**Decided since, on intellectual representation**
+([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-intellectual-representation.md),
+D5 to D10). Pack-declared facets under a
+domain-independent grammar; language applicability as one application of
+a general capability, as direction; optional considerations that Charter
+does not interpret; three states of an author's allowances, with
+authorship and governance authority distinct. Deferred by decision:
+deriving forces, and conditional steps and forms. They are reflected on
+[knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#representing-what-is-known).
+Not approved by them: the mechanism that replaces the language filter,
+which waits on compatibility and migration evidence.
+
+**Decided since, as transitional**
+([authorisation of the first applicable-environment increment](../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md),
+12 December 2026). The existing language mechanism is
+retained temporarily, with its inconsistency with D4 documented and
+generalised applicability as the intended successor: "The transitional
+arrangement is not the intended permanent architecture." A known limit
+where an overriding item does not pertain is "accepted as a bounded
+limitation, not ratified as the intended final semantics". Request
+information is told apart as refinement, contradiction, unauthorised
+alteration and deliberate circumvention, and "Charter must not infer
+intent from contradictory information".
+
+**Opened by it.** The distinction between one item *replacing* another and
+being a *conditional specialisation* of it, as part of later work on what
+relationships mean. A tracked item for converging the language mechanism
+on generalised applicability. "D-C and the values-and-Creeds decisions
+remain under architectural consideration."
+
+**Still open there.** "The concrete mechanism for protecting established
+information remains open. Protected and releasable facets are candidate
+mechanisms, not approved architectural requirements."
+
+**Direction since, as relayed** (two debriefs of 12 December 2026 by the
+Architect's delegate on the Architect's clarification of that day; the
+delegate's wording, not a ruling:
+[capability before integration](../context/design-debrief-2026-12-12-capability-before-integration.md) and
+[recover the purpose](../context/operational-debrief-2026-12-12-recover-the-purpose.md)).
+Capabilities are what is invested in, not their current implementations.
+Capability comes before integration: Charter and Open Packs are evolved
+and qualified on their own, in parallel with the delivery of a working
+tool to existing users; integration follows as a later undertaking that
+transfers governance responsibilities and removes redundant mechanisms,
+with no permanent duplicate authority. Compatibility with earlier release
+candidates is not required while nothing depends on them. This bears on
+D-L above and on the "initial integration responsibility and transitional
+activation arrangement": it gives their direction and settles neither.
+It is reflected on
+[realisations of the Charter responsibilities](../architecture/charter-realisations.md#capability-before-integration).
+
+**Architect-endorsed direction since, relayed** (the design transfer of
+12 December 2026 by the Architect's delegate,
+["Charter: knowledge, composition and delegated judgement"](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md);
+the delegate's wording, not a ruling). On D-C: five normative concerns are distinct
+(authorial recommendation, adopter-established force, applicability,
+discretion, enforcement), "An author's strong conviction does not itself
+establish governance authority over consumers", and an obligation may
+govern an outcome or a manner. On D-D: an author's contraindication "is
+not automatically an adopter prohibition", and relationships "do not
+themselves imply normative inheritance". Also endorsed: the distinction
+of philosophy, practice and procedure; Principle as a concept and
+Paradigm as a collection composed by relationship; open composition with
+relationships added by whoever adopts. Reflected on
+[knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
+
+**Opened by it.** Whether Principle is a distinct kind of artefact. Who
+may add relationships between independently authored material, with what
+scope and persistence, and what they do to resolution. How the five
+concerns, and outcome against procedural obligations, are represented.
+
+**Decided since, on the afternoon decision sheet**
+([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md)). In the rulings' words:
+
+- A2: "Distinguish profile availability, adoption, operational
+  applicability, suitability and actor allocation."
+- V-B: "Refusal requires a legitimately established binding constraint
+  applicable to the attempted composition, not merely an attributed
+  statement."
+- V-D: "Specificity may determine an effective preference for the
+  narrowly defined display/calculation policy", which "does not constitute
+  universal governance precedence or permission to override obligations".
+- N1: "Preserve reviewable and attributable governance changes"; "A
+  committed export is a promising realisation, not a universal domain
+  requirement."
+- N2: "Preserve synthesis as an intellectual authoring capability".
+- E-D4: "Retire the proxy/shadow approach as the intended target
+  architecture. This does not prohibit justified temporary transition
+  mechanisms." This bears on D-L above.
+- A1: the language mechanism is retained for the first increment and
+  converged in the second. (Superseded the same day; see below.)
+- General direction: organisations establish ways of working with
+  Charter, document them with Doc Kitty and distribute them through their
+  own means, "without requiring Spec Kitty".
+
+**Left open by them.** V-A and V-C, awaiting a revised conceptual
+assessment: "Do not prematurely settle representation." N3:
+revision-selection decisions, deferred (since ruled; see below). B2 and
+the sub-decisions of B3, to be supplied for assessment.
+
+**Revised the same day** ([the Architect's revised rulings of 12 December
+2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md)). They supersede the sheet above
+where the two differ. In their words:
+
+- A1, reversed: "Converge language applicability with the general
+  environmental facet mechanism within the current constructive
+  undertaking"; "Supersede staging B as the intended qualification
+  baseline." The transitional arrangement recorded above no longer stands
+  as the baseline.
+- The limit on overriding: "Do not accept it indefinitely merely because
+  it has been documented." It is under investigation.
+- N1, refined: "Distinguish proposals, established governance and
+  historical evidence."
+- N2, refined: "Preserve and broaden synthesis as an intellectual
+  authoring capability supporting organisational learning."
+- N3, no longer deferred: "Distinguish availability of offering
+  revisions, authorised adoption of revisions, operational use of
+  established governance and preservation of historical evidence."
+  Suitable realisations and retention are to be investigated.
+- Design direction for twelve consumer journeys, J1 to J12, set out on
+  [realisations of the Charter responsibilities](../architecture/charter-realisations.md#design-direction-for-twelve-consumer-journeys).
+  J2, "Prefer explicit adoption over implicit universal inclusion", bears
+  on the policy point "what applies where nothing was selected" under
+  [how expectations combine](#how-expectations-from-several-contexts-combine);
+  that entry is not changed here. J4, "Publisher authority must not be
+  conflated with adopter authority", bears on D-C.
+- Development posture: "do not deliberately retain known conceptual
+  inconsistencies merely to achieve a narrower release increment."
+- Governing purpose: "Independent utility and optional composition are
+  success criteria."
+
+**Still substantive work, by the same account.** Normative character
+(D-C); values and creeds; the design of authority and of security; the
+integration contract and its compatibility commitment, when a consumer
+is to be integrated.
+
 **Depends on it.** The first integration of Charter with a consumer;
 carrying force in Charter's answers; the recalibration of Open-Packs
 content; separating one tool's workflow content from shared offerings.
