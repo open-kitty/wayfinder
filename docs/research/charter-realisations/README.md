@@ -24,7 +24,7 @@ related:
 # Realisations of the Charter responsibilities
 
 > [!NOTE]
-> Moved from the architecture reference at landing, on the Architect's decision ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34)): evidence and candidates at pinned revisions, kept as research. The short reading of responsibilities against carriers, what is a consumer's own and the evolutionary alternatives are in [candidate realisations](../../architecture/candidate-realisations.md).
+> Moved from the architecture reference at landing, on the Architect's decision ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34#issuecomment-7655766360)): evidence and candidates at pinned revisions, kept as research. The short reading of responsibilities against carriers, what is a consumer's own and the evolutionary alternatives are in [candidate realisations](../../architecture/candidate-realisations.md).
 
 *View: logical architecture, read against existing and candidate
 realisations.*
