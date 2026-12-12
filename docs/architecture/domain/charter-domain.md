@@ -21,6 +21,8 @@ related:
   - architecture/domain/organisational-domain
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/collaboration-catalogue
+  - architecture/domain/knowledge-establishment-and-guidance
+  - architecture/domain/guidance-collaborations
   - architecture/domain/scenarios
   - architecture/logical-architecture
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
@@ -518,15 +520,42 @@ under way".
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
 | X-36 | Interview definition | Charter domain → whoever selects; a facilitator | Query: the answer | The questions relevant to establishing a Charter here, with permitted answers, defaults and unanswered states. |
-| X-37 | Candidate Charter | Charter domain → whoever selects | Query: the answer, as advice | A proposed selection with rationale, alternatives, conflicts and what it would bring into force. Inspectable, not in force. |
-| X-38 | Approach recommendation | Charter domain → whoever selects during work | Query: the answer, as advice | Which applicable approaches suit the situation, and why, with trade-offs. |
-| X-39 | Tension explanation | Charter domain → whoever selects or activates | Notification, or part of X-37 and X-38 | Where selected elements compete, support or exclude one another, and what each choice would cost. |
-| X-40 | Reassessment notice | Charter domain → whoever selected or activated; the authority holder | Notification | A relevant change may make a selection or activation unsuitable. A request for attention. |
-| X-42 | Selection advice request | Whoever selects ways of working → Charter domain | Query | "Which ways of working suit this context?", when a Charter is established or during work. |
+| X-37 | Consequences of a selection | Charter domain → whoever selects | Query: the answer | For a selection the asker proposes: what it would bring into force, what it requires, which stated tensions and exclusions it contains, and what would change against what is in force. Deterministic. Inspectable, not in force. The proposal and its rationale are the selector's. |
+| X-38 | Applicable approaches, with their authors' accounts | Charter domain → whoever selects during work | Query: the answer | The approaches that pertain to the circumstances the asker stated, each with what its author says of where it serves: favourable and unfavourable circumstances, benefits, costs, alternatives and stated relationships. Not ranked, and not a recommendation. Which suits is the actor's judgement. |
+| X-39 | Tension explanation | Charter domain → whoever selects or activates | Notification, or part of X-37 and X-38 | Where selected elements compete, support or exclude one another, in the words their authors gave. What each choice would cost here is for the actor to weigh. |
+| X-40 | Reassessment notice | Charter domain → whoever selected or activated; the authority holder | Notification | Something a selection or activation draws on has changed, and what changed. A request for attention. Whether the selection still suits is the holder's judgement. |
+| X-42 | Selection information request | Whoever selects ways of working → Charter domain | Query | "What is offered that pertains to these circumstances, and what do its authors say of it?", when a Charter is established or during work. The asker states the circumstances. |
 | X-43 | Preference answers | The person whose preferences they are → Charter domain | Query: an answer supplied by its owner | Answers to an interview, each with its provenance. Unanswered stays unanswered. |
 | X-44 | Charter selection decision | Whoever may establish the Charter → Charter domain | Command: authorised decision | Ways of working are selected from the offering and identified as a Charter. Puts nothing in force. |
-| X-45 | Value or creed declaration | Whoever may declare them → Charter domain | Command: authorised decision | Values and creeds that inform selection were declared or changed. Who may declare is not settled. |
+| X-45 | Value or creed declaration | Whoever may declare them → Charter domain | Command: authorised decision | Values and creeds that inform selection were declared or changed. Who may declare is not settled. Each declared statement records who stated it and how: expressed by the holder, inferred by a model and confirmed by the holder, or a default the holder accepted. An inferred statement the holder has not confirmed is not a declaration. (Provenance wording added 12 December 2026, as a proposal.) |
 | X-46 | Offering annotation | Offering authors or assessors → Charter domain | Fact | An impact assessment, or a relationship between offering elements, changed. May be a form of X-31. |
+
+**Restated on 12 December 2026, as a proposal.** X-37, X-38, X-39, X-40
+and X-42 were written before the Architect confirmed that Charter is a
+purely deterministic service and that actors judge suitability
+([above](#a-deterministic-service-judgement-with-actors)). As first
+written, three of them gave the Charter domain a share in that judgement.
+The rows above are restated to sit within the boundary: the Charter domain
+returns what was written and what follows deterministically from a
+selection or from stated circumstances, and the actor assesses. The
+restatement is a **Candidate** for the Architect to confirm. The earlier
+wording, kept so that the change is visible:
+
+| Id | Earlier name | Earlier meaning |
+|---|---|---|
+| X-37 | Candidate Charter (kind: "the answer, as advice") | "A proposed selection with rationale, alternatives, conflicts and what it would bring into force. Inspectable, not in force." |
+| X-38 | Approach recommendation (kind: "the answer, as advice") | "Which applicable approaches suit the situation, and why, with trade-offs." |
+| X-39 | Tension explanation | "Where selected elements compete, support or exclude one another, and what each choice would cost." |
+| X-40 | Reassessment notice | "A relevant change may make a selection or activation unsuitable. A request for attention." |
+| X-42 | Selection advice request | "\"Which ways of working suit this context?\", when a Charter is established or during work." |
+
+A Charter that is proposed and not yet in force is still a thing: it is
+the selector's proposal (X-44 identifies it). What changed is who composes
+it. The collaborations these exchanges take part in, with sequence
+diagrams and seven further candidate exchanges (X-73 to X-79), are on
+[collaborations around ways of working](./guidance-collaborations.md); the
+problem they belong to is on
+[knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md).
 
 A Charter may be established with an interview. The person owns their
 answers; a facilitator, human or agent, helps by asking and explaining and

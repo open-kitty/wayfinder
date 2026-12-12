@@ -202,6 +202,9 @@ Most of the exchanges are shown in sequence in the
 | X-29 | Contextual guidance request | Any participant → Charter domain | Query | "What applies to this work, here, now?" |
 | X-16 | Applicable guidance | Charter domain → whoever asked | Query: the answer | What applies, with its source and its force. |
 | X-19 | Resolution diagnostics | Charter domain → whoever asked; offering authors | Notification | Why guidance resolved as it did, or could not be resolved. |
+| X-73 | Statement of circumstances | The asker → Charter domain | Part of the query X-29 | **Candidate.** What the asker knows of the work and of the environmental forces that bear on it. The asker's reading; what is unknown stays unknown. |
+| X-75 | Consequences of a selection | Charter domain → whoever selects | Query: the answer | **Candidate.** What a proposed selection would bring into force, require and contain. Puts nothing in force. |
+| X-76 | Reference resolution | Anyone holding a reference → the keepers of content and of what is in force | Query | **Candidate.** "What did this reference name?" The content, or *no longer retrievable* with the reason. |
 
 The exchanges by which a Charter is composed and selected (X-36 to X-39,
 X-42 and X-43) are listed on the
@@ -234,9 +237,22 @@ X-42 and X-43) are listed on the
 | X-31 | Offering revision | Offering authors → Charter domain | Fact | What could be selected has changed. |
 | X-17 | Definition revision | Charter domain → operational coordination; users of the offering | Fact | A reusable definition, such as a Mission Type, has changed. |
 | X-18 | Governance change | Charter domain → operational coordination; performers; operational awareness | Fact | The governance in force has changed. |
+| X-74 | Statement of force and basis | Whoever holds authority → Charter domain | Part of the command X-30 | **Candidate.** For what is put in force: whether it binds or advises here, what may relax it, and the basis of the decider's authority as they state it. |
+| X-77 | Change description | Charter domain → whoever asks; those affected | Fact (X-18, with content) | **Candidate.** Between two references: what entered, what left, what changed in force, and whose decision it was. |
+| X-78 | Uptake decision | Whoever holds authority → Charter domain | Command: authorised decision | **Candidate.** A published revision is taken up at once, at a stated boundary, or held. |
+| X-79 | Hold cannot be kept | Charter domain → whoever made the uptake decision | Notification; a request for a decision | **Candidate.** A held revision is no longer available. Nothing is taken up in its place until someone decides. |
 
 The exchanges that select, annotate and reassess a Charter (X-40, X-44 to
 X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
+
+Both interactions are worked through as seven collaborations, with
+sequence diagrams, failure and interruption semantics and six
+applicability scenarios, on
+[collaborations around ways of working](./guidance-collaborations.md).
+X-73 to X-79 are defined there. Charter is a purely deterministic service
+and actors judge suitability (**Decided**,
+[Charter domain](./charter-domain.md#a-deterministic-service-judgement-with-actors));
+the contracts above are read within that boundary.
 
 ### 4. Requesting work and reporting what happened
 
