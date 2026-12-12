@@ -23,15 +23,17 @@ related:
 > Architect typed it directly into the conversation of the agent session
 > working on Wayfinder's architectural evolution, as the first human
 > message there, with one image. That session relayed it to the curator
-> session, which checked it against the session's transcript and copied
-> the text and the image from there. The text is unchanged, with these
+> session, and the curator session reports that it checked it against
+> the session's transcript and copied the text and the image from there.
+> The text is unchanged, with these
 > exceptions: its title is a heading; its eight numbered section lines are
 > headings, so that they can be linked; each line of the message is its
 > own paragraph, as it was typed; and the adviser's designation is
 > replaced by a neutral phrase in square brackets, as for earlier records
 > ([pull request
 > #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
-> The image is committed unchanged, with a transcription. This page
+> The addressee line ("To: Dispatcher, E4, E5") and the strand names are
+> kept as written. The image is committed unchanged, with a transcription. This page
 > ratifies nothing, changes no status and is not edited to track later
 > decisions.
 >
@@ -40,14 +42,17 @@ related:
 > operational guidance. Charter provides deterministic knowledge,
 > resolution, calculation, composition and governance capabilities;
 > consumers may use AI to interpret, interview, explore, recommend and act
-> within authority; legitimate authority decides. Then the intended
+> within authority; legitimate authority governs decisions, directly or
+> through delegation. Then the intended
 > adaptive interview, authored interview material (I-A), values and tenets
 > (V-A), trade-offs and acquiescence, provenance and establishment (CR-6),
 > operational guidance and the requested reconciliation. It bears on how
 > the [direction of 12 December
 > 2026](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md)
 > is read; in its own words: "Charter itself does not require an LLM. Its
-> consumers are not subject to that restriction."
+> consumers are not subject to that restriction." It carries its own limit:
+> it "does not prematurely ratify unexamined technical representations or
+> calculation policies."
 
 ## Architectural clarification — AI-assisted establishment, values and Creeds
 
@@ -180,14 +185,31 @@ Charter provides structured knowledge and deterministic capabilities. Consumers 
 
 ![The distinction I particularly want preserved: Charter service, deterministic capabilities; intelligent consumer, contextual reasoning; decision authority, independent of whether the participating actor is human, AI-assisted or autonomous within delegated limits](./assets/enlightened-kitty/distinction-to-preserve.png)
 
-*The image, as given, committed unchanged. Its text, transcribed:*
+*The image, as given, committed unchanged. Its text, transcribed. Two boxes
+sit side by side, each with a small label above a heading and a text; a
+third box, full width beneath them, has a heading and a text and no small
+label:*
 
 **The distinction I particularly want preserved**
 
-| | | |
-|---|---|---|
-| Charter service | **Deterministic capabilities** | Knowledge retrieval, graph traversal, explicit calculations, validation, composition and governance records. |
-| Intelligent consumer | **Contextual reasoning** | Interpretation, adaptive questioning, discovery, assessment, recommendation and authorised action. |
-| | **Decision authority** | Independent of whether the participating actor is human, AI-assisted or autonomous within delegated limits. |
+*Box 1, left. Small label:* Charter service
 
-"We're trying to make intelligence more useful by providing it with reliable machinery and meaningful knowledge."
+**Deterministic capabilities**
+
+Knowledge retrieval, graph traversal, explicit calculations, validation, composition and governance records.
+
+*Box 2, right. Small label:* Intelligent consumer
+
+**Contextual reasoning**
+
+Interpretation, adaptive questioning, discovery, assessment, recommendation and authorised action.
+
+*Box 3, full width beneath the two above. No small label.*
+
+**Decision authority**
+
+Independent of whether the participating actor is human, AI-assisted or autonomous within delegated limits.
+
+*Beneath the boxes, outside them, as a closing sentence:*
+
+We're trying to make intelligence more useful by providing it with reliable machinery and meaningful knowledge.
