@@ -22,7 +22,8 @@ related:
 > the conversation of [the dispatching session], which relayed the rulings
 > to the curator session; the curator session copied the full message from
 > that session's transcript, since the relay left out its opening and
-> closing paragraphs. The text is unchanged. The decision pack it answers
+> closing paragraphs. The text is unchanged, as the curator session reports;
+> the transcript is not published. The decision pack it answers
 > is evidence in the Charter repository (spec-kitty-charter branch
 > `claude/b2-b3-decision-pack` at `bc0b91b`); it is not reproduced here.
 > B2 and B3 were asked for in the [revised rulings on the afternoon
@@ -33,13 +34,27 @@ related:
 > message. This page ratifies nothing, changes no status and is not edited
 > to track later decisions.
 >
-> **What it holds.** B2-1: discoverability apart from access, and the
-> actual trust boundary documented; B2-2: plain scoped bearer tokens, no
-> identity-provider infrastructure; B2-3: offering publication authority
-> apart from activation composition and modification authority; B3-1:
-> composition incompatibility assessed within the relevant closure; B3-4:
-> root packs selected explicitly, and registering an offering never
-> silently alters established governance.
+> **What it holds.** B2-1: discoverability apart from access, the actual
+> trust boundary documented, and no claim of isolation between mutually
+> untrusted consumers where it is not implemented; visibility and
+> entitlement machinery deferred where appropriate. B2-2: plain scoped
+> bearer tokens, proportionate to current needs; OAuth or
+> identity-provider infrastructure not required. B2-3: offering
+> publication authority apart from activation composition and
+> modification authority; modification must not circumvent establishment
+> or replacement restrictions; selection, exclusion and preset application
+> can be consequential governance changes; scope names and implementation
+> delegated. B3-1: composition incompatibility assessed within the
+> relevant closure; independent publication need not be compatible with
+> every other offering; pack validation continues. B3-4: root packs
+> selected explicitly; registering an offering never silently alters
+> established governance; declared transitive dependencies may resolve
+> deterministically; revision adoption and dependency evolution stay
+> separate. Also: standing permission for appropriately scoped branches
+> and PRs within authorised undertakings, without expanding merge,
+> publication, destructive-operation or architectural decision authority;
+> construction to proceed; no reports that merely restate the rulings;
+> the resulting capabilities to be demonstrated.
 
 Approved, with the qualifications below.
 
