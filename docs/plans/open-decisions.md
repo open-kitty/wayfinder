@@ -506,7 +506,9 @@ wording since revised where marked, and see below). In the rulings' words:
 **Left open by them.** V-A and V-C, awaiting a revised conceptual
 assessment: "Do not prematurely settle representation." N3:
 revision-selection decisions, deferred (since ruled; see below). B2 and
-the sub-decisions of B3, to be supplied for assessment.
+the sub-decisions of B3, to be supplied for assessment (B2-1 to B2-3,
+B3-1 and B3-4 since ruled, the rest left to engineering judgement; see
+below).
 
 **Revised the same day** ([the Architect's revised rulings of 12 December
 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md)). They supersede the sheet above
@@ -562,6 +564,36 @@ judgement, and "Actor independence remains an architectural objective"
 to be brought together with representative interview scenarios, and so
 still open as representations: "the substantive V-A, I-A, C5, CR-6 and
 I8 design decisions" (section [8](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#8-requested-reconciliation)).
+
+**B2 and B3, ruled the same day** ([the Architect's rulings of 12 December
+2026 on B2 and B3](../context/architect-rulings-2026-12-12-b2-b3.md)).
+**Decided**, in their words:
+
+- B2-1: "Defer activation-specific visibility and entitlement machinery
+  where appropriate for the current deployment model. Distinguish
+  discoverability from access. Do not claim isolation between mutually
+  untrusted consumers where it is not implemented. Document the actual
+  trust boundary."
+- B2-2: "Plain scoped bearer tokens are proportionate to the current
+  needs. No OAuth or identity-provider infrastructure is required."
+- B2-3: "Separate offering publication authority from activation
+  composition and modification authority. Ensure that modification
+  permissions cannot circumvent establishment or replacement
+  restrictions. Selection, exclusion and preset application can
+  themselves constitute consequential governance changes. Delegate exact
+  scope names and implementation."
+- B3-1: "Assess composition incompatibilities within the relevant
+  closure. Independent publication must not require compatibility with
+  every other available offering. Continue meaningful pack validation."
+- B3-4: "Require explicit selection of root packs for an activation.
+  Registration of additional offerings must not silently alter
+  established governance. Declared transitive dependencies may be
+  resolved deterministically without manual enumeration. Revision
+  adoption and dependency evolution remain separate concerns."
+
+The same reply also directs "Proceed with construction" and "Demonstrate
+the resulting capabilities"; see the record for these and its other
+qualifications.
 
 **Still substantive work, by the same account.** Normative character
 (D-C); values and creeds; the design of authority and of security; the
