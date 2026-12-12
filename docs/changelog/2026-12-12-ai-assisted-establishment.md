@@ -22,13 +22,21 @@ related:
 - **One source record** under context: the
   [clarification on AI-assisted establishment, values and Creeds](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
   which the Architect typed directly into an agent session's conversation.
-  It was checked against that session's transcript. The image given with
-  it is committed unchanged, with a transcription. It is entered in the
+  The curator session reports that it checked the text against that
+  session's transcript and copied the text and the image from there. The
+  image is committed unchanged, with a transcription. It is entered in the
   Context hub, the [source records](../context/founding-sources.md) and
   the site navigation.
 
 ## Not reflected yet
 
-The clarification asks for the corresponding Wayfinder material to be
-reconciled with it; that work is under way separately and is not part of
+The clarification asks for Charter PR #727 and the corresponding Wayfinder
+material to be reconciled with it, and carries its own limit: it does not
+prematurely ratify unexamined technical representations or calculation
+policies. That work is under way separately and is not part of
 this change.
+
+## Landing
+
+- Reviewed at landing by one reviewer subagent of the landing session: the image transcription matches the image; the image carries no metadata. The transcript the text was copied from is not published, so the copy is as the curator session reports it.
+- The note now carries the clarification's own limit and attributes the transcript check to the curator session.
