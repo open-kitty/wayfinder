@@ -135,6 +135,12 @@ worklist:
 and
 [who keeps an established dependency available](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
 
+UCap-03 and UCap-18 are elaborated, without renumbering, in the capability
+map on
+[knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md#capability-map),
+which says of each capability whether it is knowledge, deterministic
+evaluation, an actor's judgement or an authorised decision. **Candidate.**
+
 ## Capabilities by domain concern
 
 The "whose concern" column places each capability. Three things it shows.

@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-12 — Knowledge, establishment and guidance](./2026-12-12-knowledge-establishment-and-guidance.md)
 - [2026-12-12 — Rulings on the afternoon decision sheet](./2026-12-12-afternoon-decision-sheet.md)
 - [2026-12-12 — Rulings and authorisation of Operation Enlightened Kitty](./2026-12-12-rulings-enlightened-kitty.md)
 - [2026-12-12 — Sense-making foundation and Charter's deterministic boundary](./2026-12-12-sense-making-and-charter-boundary.md)

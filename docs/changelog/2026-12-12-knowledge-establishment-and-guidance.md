@@ -1,0 +1,132 @@
+---
+title: Knowledge, establishment and guidance
+description: "Three draft pages on ways of working: the problem domain, its collaborations and existing realisations. Five candidate exchanges restated within the deterministic boundary."
+doc_status: draft
+updated: 2026-12-12T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [charter, open-packs, collaboration, environmental-forces, realisation]
+related:
+  - architecture/domain/knowledge-establishment-and-guidance
+  - architecture/domain/guidance-collaborations
+  - architecture/charter-realisations
+  - architecture/domain/charter-domain
+  - plans/open-decisions
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+---
+
+# 2026-12-12 — Knowledge, establishment and guidance
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page touched is a draft; nothing was marked `active` or
+> `Accepted` and no approval stamp was added. The new statements are
+> Candidates for the Architect's approval.
+
+The Architect commissioned an extension of the reference on 12 December
+2026
+([Operation Enlightened Kitty](../context/architect-direction-2026-12-12-operation-enlightened-kitty.md#7-e5--wayfinder-architectural-evolution),
+strand E5): problem-domain and
+solution-domain descriptions around Charter and Open Packs, with
+capability maps, semantic collaboration contracts, information ownership,
+diagrams and scenarios, and a reconciliation of three candidate exchanges
+with the deterministic boundary. The commission reached the writing
+session through its dispatcher.
+
+## Added
+
+- [Knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md):
+  the problem around ways of working. Six concerns; seven distinctions and
+  who states each; what is fact, deterministic evaluation, judgement and
+  authorised decision; eight responsibilities; a capability map;
+  information ownership; a mixed-domain example.
+- [Collaborations around ways of working](../architecture/domain/guidance-collaborations.md):
+  seven collaborations as semantic contracts with sequence diagrams,
+  failure and interruption semantics and guarantees; seven candidate
+  exchanges, X-73 to X-79; six applicability and resolution scenarios.
+- [Realisations of the Charter responsibilities](../architecture/charter-realisations.md):
+  the Charter service, Open Packs, the relationship graph, activation
+  management, deterministic resolution, consumer interfaces and generated
+  clients, relevant Core capabilities and Doc Kitty, read against those
+  responsibilities and guarantees, with six evolutionary alternatives.
+  Evidence and candidates.
+
+## Changed
+
+- [Charter domain](../architecture/domain/charter-domain.md#charter-composition-exchanges):
+  the Candidate exchanges X-37, X-38, X-39, X-40 and X-42 are restated so
+  that the Charter domain returns what was written and what follows
+  deterministically, and the actor judges suitability. The earlier wording
+  is kept in a table beside the restatement.
+- [Collaboration catalogue](../architecture/domain/collaboration-catalogue.md):
+  X-73 to X-79 added as Candidate rows under asking what applies and
+  changing what applies, with a pointer to the collaborations.
+- [Open decisions](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026):
+  the entry on Charter matters gains the proposed pages and the eight
+  referred questions that the direction did not address.
+- Pointers on the [capability view](../architecture/domain/capabilities-and-realisations.md),
+  [information ownership](../architecture/domain/information-ownership.md),
+  the two architecture hubs and the site navigation.
+
+## Reconciled the same day
+
+- With the Architect's rulings on applicable-environment semantics (D1 to
+  D4): conditional obligations and their five states, combined
+  established and operational information, undetermined applicability
+  kept explicit, and adoption apart from operational applicability are
+  stated as Decided on the two domain pages. An interim rule that an
+  asker's statement may only tighten was removed, as the rulings direct.
+- With the Architect's rulings on intellectual representation (D5 to
+  D10): declared facets, general applicability, optional considerations
+  and the three states of allowances are stated as Decided, with what was
+  deferred and with candidate mechanisms and release-specific matters
+  kept apart from the direction.
+- With the Architect's authorisation of the first applicable-environment
+  increment: four kinds of request information, with intent never
+  inferred; the retained language mechanism and a limit on overriding
+  recorded as transitional arrangements and not as intended architecture.
+- With two debriefs by the Architect's delegate on the Architect's
+  clarification of the same day, marked throughout as direction relayed
+  and not as rulings: the library example; capabilities over
+  implementations; capability before integration, with two parallel
+  undertakings; evolving before stabilising.
+- With a design transfer by the Architect's delegate, marked throughout
+  as Architect-endorsed direction relayed: philosophy, practice and
+  procedure; Principle and Paradigm among the kinds of knowledge; five
+  normative concerns, with outcome and procedural obligations told apart;
+  four questions an actor asks; open composition with relationships added
+  by whoever adopts, as a candidate exchange X-80.
+- With the Architect's rulings on the afternoon decision sheet, stated as
+  Decided in the rulings' words: five distinct things about a profile;
+  what may refuse a composition; a narrow effective preference; synthesis
+  as authoring; reviewable and attributable change; the proxy or shadow
+  approach retired as a target; and the organisations the ecosystem must
+  serve without Spec Kitty.
+- With the Architect's revised rulings of the same afternoon, which
+  supersede the earlier sheet where they differ: the language mechanism
+  converges now and is no longer a transitional baseline; the limit on
+  overriding is under investigation; the refined wording on reviewable
+  change, synthesis and revisions; design direction for twelve consumer
+  journeys; the development posture; and the governing purpose.
+- With the interim results of the other strands of the commission, each
+  attributed where used: the service's machinery and release readiness,
+  Open Packs content, values and creeds, generated clients and Core's
+  boundaries.
+
+## Not changed
+
+No research record was edited. The glossary, the Sense-making meta model
+page, the methodology and the plans were not touched. No decision record
+was added or changed.
+
+## Limits
+
+Written by one agent session, building on an open pull request (the
+Sense-making foundation and the direction of 12 December 2026) that is not
+yet merged. Nothing was executed. Rows about existing software are
+evidence at pinned revisions, many relayed and not read at source. Four
+strands of the same commission that bear on these pages (the
+representation of applicable environments, the service's functional
+structure, Open Packs content, values and creeds) had not reported when
+they were written; the pages say where they will need reconciling. Not
+reviewed.

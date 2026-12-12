@@ -116,6 +116,12 @@ Work and attempt are two identities, which one value may carry; the rule
 is on
 [Work Packages and execution](./work-packages-and-execution.md#execution-attempt).
 
+The same four parties are applied to the facts around ways of working
+(what a practice says, what is in force, the answer on what applies and
+its reference) on
+[knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md#information-ownership).
+**Candidate.**
+
 ## Author, holder, keeper, witness
 
 Every operational fact has up to four parts. Most confusion about "who

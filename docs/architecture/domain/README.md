@@ -142,6 +142,7 @@ responsibilities, collaboration and an example. Terms are defined in the
 | [Operational coordination](./operational-coordination.md) | Carrying an Undertaking through under any arrangement: Work Packages, allocation, dependencies, what follows each ending, referral. |
 | [Organisational and accountability domain](./organisational-domain.md) | Who answers, who decides and who acts; delegation and referral; what an assurance claim means. |
 | [Charter domain](./charter-domain.md) | Ways of working: what is offered, selected and in force; values; proportionate enforcement. |
+| [Knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md) | The problem around ways of working, more closely: six concerns, what is deterministic and what is judgement, eight responsibilities, a capability map and information ownership. Elaborates the Charter domain with its neighbours; it is not a further domain. |
 | [Collaborative execution](./collaborative-execution.md) | Performing work: what the performer of an Execution attempt owes. |
 | [Work context](./work-context.md) | What work needs and what it produces; custody of contributions and results. |
 | [Operational awareness](./operational-awareness.md) | Making what happens intelligible, without claiming more than is known. |
@@ -176,6 +177,7 @@ Four pages cut across all of them:
 |---|---|
 | [Information ownership and worked collaborations](./information-ownership.md) | Who is the authority for each operational fact, and three collaborations walked step by step. |
 | [Capability view](./capabilities-and-realisations.md) | What the architecture must be able to do, whose concern each capability is, and how existing realisations stand. |
+| [Collaborations around ways of working](./guidance-collaborations.md) | Seven collaborations as semantic contracts with sequence diagrams, and six applicability and resolution scenarios. |
 | [Collaboration view and catalogue](./collaboration-catalogue.md) | The exchanges between domains, grouped into principal interactions, each with its semantic contract. |
 | [Representative scenarios](./scenarios.md) | Ten scenarios, most of them outside software, and the index of journeys UJ-01 to UJ-17. |
 

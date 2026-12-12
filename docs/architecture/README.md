@@ -81,10 +81,17 @@ Problem before solution; what must hold before how it might be built.
 8. [Arrangement statements](./arrangement-statements.md). What an
    arrangement declares it provides, the faults in scope, and the existing
    Git arrangement as evidence.
-9. [Candidate realisation](./candidate-realisations.md). A lifecycle
-   interpreter with event-mediated execution, as one candidate design, with
-   the arrangements it fits and those it does not.
-10. [Observed implementation](./observed-implementation.md). Pointers to
+9. [Realisations of the Charter responsibilities](./charter-realisations.md).
+   The Charter service, Open Packs and their neighbours read against the
+   responsibilities around ways of working. Evidence and candidates.
+   With it, for the problem:
+   [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
+   and
+   [collaborations around ways of working](./domain/guidance-collaborations.md).
+10. [Candidate realisation](./candidate-realisations.md). A lifecycle
+    interpreter with event-mediated execution, as one candidate design, with
+    the arrangements it fits and those it does not.
+11. [Observed implementation](./observed-implementation.md). Pointers to
     evidence about existing software. Evidence, not architecture.
 
 Terms are defined once, in the [glossary](../context/glossary.md).
