@@ -115,6 +115,11 @@ session through its dispatcher.
   overriding is under investigation; the refined wording on reviewable
   change, synthesis and revisions; design direction for twelve consumer
   journeys; the development posture; and the governing purpose.
+- With the Architect's clarification on AI-assisted establishment,
+  values and Creeds: the deterministic boundary allocates
+  responsibilities and does not exclude AI from a consumer's side; the
+  interview is adaptive, with authored material to draw on; values and
+  tenets are complementary; five kinds of statement are attributed.
 - With the interim results of the other strands of the commission, each
   attributed where used: the service's machinery and release readiness,
   Open Packs content, values and creeds, generated clients and Core's

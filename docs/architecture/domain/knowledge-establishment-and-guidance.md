@@ -381,6 +381,29 @@ decisions belong to actors. External consumers may detect and supply
 facts." The boundary is not "a ban on deterministic evaluation or on AI
 actors exercising delegated judgement".
 
+**Decided** (the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds, sections 1 and 7; see [Sources](#sources)).
+"The deterministic nature of Charter does not imply that AI should be
+excluded from the establishment or operational guidance journeys."
+"Charter itself does not require an LLM. Its consumers are not subject to
+that restriction." The boundary allocates responsibilities; it does not
+say who may reason.
+
+| | Whose | What |
+|---|---|---|
+| Deterministic capabilities | The Charter service | "Knowledge retrieval, graph traversal, explicit calculations, validation, composition and governance records." |
+| Contextual reasoning | An intelligent consumer | "Interpretation, adaptive questioning, discovery, assessment, recommendation and authorised action." |
+| Decision authority | The appropriate authority | "Independent of whether the participating actor is human, AI-assisted or autonomous within delegated limits." |
+
+"Charter provides structured knowledge and deterministic capabilities.
+Consumers exercise intelligence. Legitimate authority governs decisions."
+The same holds after establishment: an agent "may use Charter's
+deterministic responses alongside its own reasoning to assess
+suitability, select techniques, identify alternatives and act within
+delegated authority". Charter "should provide the information necessary
+to support this judgement. It should not attempt to replace it, nor
+require that judgement be performed exclusively by a human." "Actor
+independence remains an architectural objective."
+
 **Candidate.** Between what is known and what is done there is an act of
 **assessment**, and it is an actor's. It happens twice: when a group
 decides what to adopt, and when someone decides how to proceed with a
@@ -644,6 +667,33 @@ values and fundamental laws are reflected in it.
 Whether a profile's creed may carry numbers as well as tenets is for a
 ruling.
 
+**Values and tenets are complementary** (**Decided**, the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds,
+section 4). "Do not interpret the introduction of tenets as a replacement
+for value preferences."
+
+| | Expresses |
+|---|---|
+| Values | "what matters" |
+| Value preferences | "relative importance or directional preference" |
+| Tenets | "beliefs and positions to which an actor subscribes" |
+| Principles | "foundational guidance for reasoning and behaviour" |
+| Environmental forces | What "influence the applicability and suitability of particular approaches" |
+
+"Numerical assessments can support deterministic calculations and
+comparison. They must not be mistaken for a complete representation of a
+Creed." A holder may also say "what an actor is willing to deprioritise
+under particular circumstances". No representation follows from this:
+the clarification ratifies none.
+
+**Four states of a preference are distinct** (**Decided**, same
+clarification, section 5). "Unknown, neutral, conflicting and
+deliberately unexpressed preferences are meaningfully distinct. Do not
+infer agreement from the absence of an objection." And a creed is not
+measured by its length: "tenet coverage must not incentivise the
+production of platitudes merely to populate a Creed. A sparse but
+considered Creed may be more informative than a comprehensive collection
+of agreeable statements."
+
 **Values and fundamental laws are different in kind.** A value is held,
 learned and may be preferred more or less. A law is discovered and holds
 whatever anyone prefers. A tenet may reflect either. Laws take no
@@ -667,8 +717,13 @@ organisation's preference against combining them is a preference; and
 only an exclusion that was established as binding, and that pertains to
 this composition, refuses it.
 
-**What may be calculated.** A calculation is information for an actor's
-assessment, and not a recommendation, when all four hold:
+**What may be calculated.** This bounds what the deterministic service
+calculates. It does not bound a consumer: recommending "suitable
+intellectual material and candidate compositions" is an intended
+capability of an interviewing or working agent (**Decided**, same
+clarification, sections 1 and 2). A calculation by the service is
+information for an actor's assessment, and not a recommendation, when
+all four hold:
 
 1. it is a function of declared inputs only, by a published formula;
 2. its result carries its inputs and their rationales;
@@ -983,6 +1038,16 @@ the direction of 12 December 2026. It has not been carried out.
   `claude/e1-applicable-environments` at `24ec4c3`, and as revised at
   `b1adb45`, sections 3.1 and 3.2, `i1-specification.md`), quoted as
   that session relayed it and not read at source here. The convergence item is Charter issue 712.
+- The Architect's clarification of 12 December 2026, "Architectural
+  clarification — AI-assisted establishment, values and Creeds", for the
+  statements marked with it. Headed "From: Architect, with" the
+  Architect's delegate, addressed to the dispatching session and two
+  design strands, and given by the Architect directly in the conversation
+  of the session that prepared this page. Its own limit: it "establishes
+  the responsibility boundary and intended capabilities. It does not
+  prematurely ratify unexamined technical representations or calculation
+  policies." A source record has been requested, and this citation will
+  then point to it.
 - [The Architect's revised rulings of 12 December 2026 on the afternoon
   decision sheet and the journey analysis](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
   for the statements marked with them. They supersede the

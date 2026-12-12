@@ -539,6 +539,23 @@ where the two differ. In their words:
 - Governing purpose: "Independent utility and optional composition are
   success criteria."
 
+**Clarified the same day** (the Architect's clarification of 12 December
+2026 on AI-assisted establishment, values and Creeds, given directly to
+the session that prepared the proposed pages; a source record has been
+requested). It "establishes the responsibility boundary and intended
+capabilities. It does not prematurely ratify unexamined technical
+representations or calculation policies." Decided by it: "Charter itself
+does not require an LLM. Its consumers are not subject to that
+restriction"; the interview keeps its intelligent, adaptive character
+and is not reduced "to a fixed questionnaire"; an authored question bank
+is "a useful addition to the intellectual offering"; tenets do not
+replace value preferences; unknown, neutral, conflicting and
+deliberately unexpressed preferences are distinct; and recommendation,
+confirmation and establishment are kept apart, with attribution. Still
+to be brought together with representative interview scenarios, and so
+still open as representations: "the substantive V-A, I-A, C5, CR-6 and
+I8 design decisions".
+
 **Still substantive work, by the same account.** Normative character
 (D-C); values and creeds; the design of authority and of security; the
 integration contract and its compatibility commitment, when a consumer
