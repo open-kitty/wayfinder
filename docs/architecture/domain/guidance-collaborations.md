@@ -696,7 +696,7 @@ Recipes, with the force governance gave them.
 revision. It does not turn applicability into compliance. It does not ask
 that the answer be shaped around its own lifecycle, state names, storage
 or start-up. It does not treat "could not ask" as "nothing applies". It
-need not own or publish what it consumes (**Decided**).
+need not own or publish what it consumes. **Decided** ([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 3): "Do not assume that the tool consuming an intellectual artefact must own or publish that artefact."
 
 *What resolution does not do.* It does not know the coordinator's
 arrangement. It does not read the environment, judge suitability, progress
