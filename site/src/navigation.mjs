@@ -246,7 +246,6 @@ export const sidebar = [
       page('Assurance and human governance', 'architecture/assurance'),
       page('Arrangement statements', 'architecture/arrangement-statements'),
       page('Candidate realisation', 'architecture/candidate-realisations'),
-      page('Realisations of the Charter responsibilities', 'architecture/charter-realisations'),
     ]),
     group('Evidence', [
       page('Implementation evidence', 'architecture/observed-implementation'),

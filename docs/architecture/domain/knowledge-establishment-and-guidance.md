@@ -21,7 +21,7 @@ related:
   - architecture/domain/contextual-governance
   - architecture/domain/organisational-domain
   - architecture/domain/guidance-collaborations
-  - architecture/charter-realisations
+  - architecture/candidate-realisations
   - context/sense-making-meta-model
   - context/glossary
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
@@ -41,7 +41,7 @@ of working comes to bear on a piece of work. It starts from the problem
 and names no software. The collaborations that follow from it are on
 [collaborations around ways of working](./guidance-collaborations.md), and
 what exists today is on
-[realisations of the Charter responsibilities](../charter-realisations.md).
+[realisations of the Charter responsibilities](../candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities).
 
 Statements marked **Decided** are the Architect's direction, with the
 source. Everything else is **Candidate**: proposed, and waiting for the

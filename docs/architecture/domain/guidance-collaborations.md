@@ -23,7 +23,7 @@ related:
   - architecture/domain/contextual-governance
   - architecture/domain/information-ownership
   - architecture/domain/guarantees
-  - architecture/charter-realisations
+  - architecture/candidate-realisations
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
   - plans/open-decisions

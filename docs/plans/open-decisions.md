@@ -370,7 +370,7 @@ page, with the earlier wording kept beside it. Candidate contracts for
 and the problem they serve on
 [knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md).
 Existing realisations are read against them on
-[realisations of the Charter responsibilities](../architecture/charter-realisations.md).
+[realisations of the Charter responsibilities](../architecture/candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities).
 All are drafts.
 
 **Referred with the same decision support, and not addressed by the
@@ -452,7 +452,7 @@ candidates is not required while nothing depends on them. This bears on
 D-L above and on the "initial integration responsibility and transitional
 activation arrangement": it gives their direction and settles neither.
 It is reflected on
-[realisations of the Charter responsibilities](../architecture/charter-realisations.md#capability-before-integration).
+[realisations of the Charter responsibilities](../architecture/candidate-realisations.md#evolutionary-alternatives).
 
 **Architect-endorsed direction since, relayed** (the design transfer of
 12 December 2026 by the Architect's delegate,
@@ -528,7 +528,7 @@ where the two differ. In their words:
   established governance and preservation of historical evidence."
   Suitable realisations and retention are to be investigated.
 - Design direction for twelve consumer journeys, J1 to J12, set out on
-  [realisations of the Charter responsibilities](../architecture/charter-realisations.md#design-direction-for-twelve-consumer-journeys).
+  [realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md#design-direction-for-twelve-consumer-journeys).
   J2, "Prefer explicit adoption over implicit universal inclusion", bears
   on the policy point "what applies where nothing was selected" under
   [how expectations combine](#how-expectations-from-several-contexts-combine);

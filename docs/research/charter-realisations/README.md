@@ -1,22 +1,14 @@
 ---
+okf_version: "0.2"
 title: Realisations of the Charter responsibilities
-description: Existing and candidate realisations of the responsibilities around ways of working, mapped to responsibilities and guarantees. Evidence and candidates, not direction.
+description: Evidence and candidates at pinned revisions about existing realisations of the responsibilities around ways of working, kept as research. Not direction.
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
-type: Architecture
-kind: Explanation
-tags: [solution-space, charter, open-packs, realisation, evolutionary-assessment, intended-architecture]
-audience:
-  - profile: architect
-    guidance_text: A realisation view. Rows about existing software are evidence at pinned revisions, several of them relayed. The readings (retain, adapt and so on) are advice. Nothing here transfers operational authority.
-  - profile: kitty-maintainer
-    guidance_text: Find your component's row. It says which responsibility it is read as carrying and which guarantee that asks for, not what you must build. Say where the reading is wrong.
-  - profile: software-engineer
-    guidance_text: The system interaction diagram and the table of mechanisms that are a consumer's own are the useful parts.
-  - profile: innocent-bystander
-    guidance_text: This page is about existing software. Start with the problem-space pages instead.
+type: Context
+kind: Reference
+tags: [research, solution-space, charter, open-packs, realisation, evolutionary-assessment]
 related:
-  - architecture/logical-architecture
+  - research
   - architecture/candidate-realisations
   - architecture/observed-implementation
   - architecture/domain/knowledge-establishment-and-guidance
@@ -27,11 +19,12 @@ related:
   - adr/0006-component-contracts-and-semantic-authority
   - handbook/evolutionary-assessment
   - plans/open-decisions
-sidebar:
-  order: 9
 ---
 
 # Realisations of the Charter responsibilities
+
+> [!NOTE]
+> Moved from the architecture reference at landing, on the Architect's decision ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34)): evidence and candidates at pinned revisions, kept as research. The short reading of responsibilities against carriers, what is a consumer's own and the evolutionary alternatives are in [candidate realisations](../../architecture/candidate-realisations.md).
 
 *View: logical architecture, read against existing and candidate
 realisations.*
@@ -42,17 +35,19 @@ realisations.*
 > are observations at pinned revisions; many were relayed by other
 > sessions and not read at source by the writer. Existing mechanisms keep
 > their operational authority until an authorised transition
-> ([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+> ([ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)).
 > A component owns its technical contract and internal design. The
 > readings in the tables are advice on evidence.
 
 The problem is described on
-[knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
+[knowledge, establishment and guidance](../../architecture/domain/knowledge-establishment-and-guidance.md)
 and its collaborations on
-[collaborations around ways of working](./domain/guidance-collaborations.md).
-This page says what exists that could carry the responsibilities R1 to R8
-and the guarantees G-K1 to G-K15 named there, and which alternatives there
-are for their evolution. The responsibilities are logical. A responsibility
+[collaborations around ways of working](../../architecture/domain/guidance-collaborations.md).
+This page keeps the evidence on what exists that could carry the
+responsibilities R1 to R8 and the guarantees G-K1 to G-K15 named there. The
+reading of responsibilities against carriers and the alternatives for their
+evolution are in
+[candidate realisations](../../architecture/candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities). The responsibilities are logical. A responsibility
 is not a component, and one realisation may carry several.
 
 ## Capabilities, not implementations
@@ -68,7 +63,7 @@ nothing so marked is a ruling.
   evolutionary choices. It is not a retrospective justification of the
   repositories we happen to own." This page is part of the map. It
   justifies none of the things it lists.
-- **Who the ecosystem must serve** (**Decided**, [the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose),
+- **Who the ecosystem must serve** (**Decided**, [the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose),
   section 9). "The ecosystem must support organisations that establish
   their preferred ways of working using Charter, document them using Doc
   Kitty, and distribute the resulting material through their own
@@ -94,13 +89,13 @@ From the design transfer by the Architect's delegate (see
 [Sources](#sources)); the delegate's wording, "design investigation
 input", not a specification. A bullet marked *Architect-endorsed
 direction, relayed* is among what the transfer's
-[provenance section](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+[provenance section](../../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
 says the Architect endorsed: the distinction of philosophy, practice and
 procedure, the guidance on avoiding and adapting, the normative
 distinctions, open composition, Principle as a concept and the definition
 of Paradigm. A bullet marked *Direction, as relayed* is not among them.
 The distinctions themselves are on
-[knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
+[knowledge, establishment and guidance](../../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
 - **Recover before inventing** (*Direction, as relayed*, not among the distinctions §11 lists as endorsed; transfer §4). "Assess existing expressive capabilities
   and recover intent first." The existing kinds (directives, paradigms,
@@ -135,7 +130,7 @@ The distinctions themselves are on
 
 ## Posture and purpose
 
-**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), sections 1, 8 and 9; see
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), sections 1, 8 and 9; see
 [Sources](#sources)).
 
 - **Governing purpose.** "Enable purposeful collaborative work through
@@ -190,7 +185,7 @@ words, with where it meets this reference:
 | J6 | Diagnostics | "Preserve meaningful diagnosis of pack validity, composition, established governance and resolution failures; retire checks only where their underlying responsibilities genuinely disappear." | X-19 |
 | J7 | Distribution | "Preserve independent publication, registration and revision-selection capabilities." | R2; K-5 |
 | J8 | Synthesis | "Preserve intellectual authoring and the organisational learning loop, rather than the historical compilation machinery." | R1 |
-| J9 | Projection | "Consumer-specific delivery and installation remain consumer responsibilities." | Delivering guidance; what is a consumer's own |
+| J9 | Projection | "Consumer-specific delivery and installation remain consumer responsibilities." | Delivering guidance; [what is a consumer's own](../../architecture/candidate-realisations.md#what-is-a-consumers-own) |
 | J10 | Review | "Preserve reviewable governance without making Git topology a domain invariant." | G-K3 |
 | J11 | Offline | "Preserve local independent deployment and make service operation practicable." | Independent deployment |
 | J12 | Supporting operations | "Assess their underlying consumer needs rather than demand command-for-command equivalence." | — |
@@ -212,7 +207,7 @@ Packs (`spec-kitty/spec-kitty-open-packs`) at `f3349a7`; Core at
 `b7b31eceeb` for dated rows and `c38b45f` for relayed ones. Nothing was
 executed. The full findings, with paths, are in the research record linked
 under Sources. Readings use the vocabulary of the
-[evolutionary assessment](../handbook/evolutionary-assessment.md): retain,
+[evolutionary assessment](../../handbook/evolutionary-assessment.md): retain,
 adapt, compose, extract, replace, introduce, retire.
 
 ## The realisations at a glance
@@ -266,20 +261,6 @@ flowchart LR
 dotted line is a connection that does not exist today. Not a deployment
 diagram, and not the intended architecture.*
 
-## Responsibilities, and what carries them today
-
-| Responsibility | Carried today by | Evidence | Reading |
-|---|---|---|---|
-| **R1 Authoring and maintaining** | Pack authors in Open Packs, and any organisation for its own packs | 19 packs, all for software work; content readable as files (*read*). A practice's purpose, applicability and remedies sit partly in relationship reasons and in prose that nothing evaluates (*relayed*) | **Adapt**, in content: a practice should be understood from itself. Bounded improvement of this kind is authorised for Open Packs, without a new normative schema |
-| **R2 Representing and offering** | The pack form (schemas owned by Charter) and Open Packs as one publisher; registration in the Charter service | Schemas in Charter `contracts/packs/`; Open Packs validates against them and "aligns to the charter … not to spec-kitty core" (*read*). No released version of either pairing (*read*) | **Retain** the division. **Adapt**: a named, paired release |
-| **R3 Discovering and assessing** | Reading pack files and generated pack pages; the service's offering reads | (*read*) | **Retain**; see R1 for what limits it |
-| **R4 Selecting and composing** | Presets in packs; a consumer's interview; a dry run of a write in the service | Presets with must-have items; dry run decided in Charter ADR-0081 (*read*). No selection apart from its activation (*dated*, *relayed*) | **Compose**: a dry run with the tension read gives the consequences of a selection (X-75) |
-| **R5 Adopting** | Activation management in the Charter service, as intended authority; Core's activation ledger, as operational authority today | Charter ADR-0084, accepted 5 December 2026: the service's stored document is authoritative (*read*). Core's ledger is the only operational owner (*relayed*). No decider or basis on an activation; no history of one (*read*, *relayed*) | **Retain** as intended authority. **Introduce**: a stated decider and basis; the record's own history. No operational authority moves by this reading |
-| **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally | The resolving and merging code reads only its arguments; the register and the pack store enter through two ports; no entry point without the service (*relayed*, from the sources). The question is keyed by Mission Type and action (*read*) | **Retain** the mechanism: it is deterministic as directed. **Adapt** what the question may state and what the answer says of each item. **Introduce**: a way to resolve without the register |
-| **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack | (*read*). The fingerprint is not a content-addressed name of its inputs; a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?". No mechanism is chosen |
-| **R8 Using what applies** | Generated clients; Core; a person reading | A Java client generated from the published contract (*read*). Core does not consume the service (*relayed*) | See [consumers](#consumer-interfaces-and-generated-clients) |
-| *Delivering guidance to the performer* | Prompt rendering, profile selection and model recommendation in the Charter service | Separate reads from the neutral answer (*read*) | **Retain** the separation. A client that wants only the answer should be able to take only that |
-
 ## The realisations, one by one
 
 ### The Charter service
@@ -329,11 +310,11 @@ without Core (*read*; First Light, *dated*).
   every pack (reproduced, and referred to the Architect for the design of
   a fix).
 - **Deployment.** **Decided** (and recorded as the established direction
-  in the [release-runway rulings](../context/architect-rulings-2026-12-12-release-runway.md)):
+  in the [release-runway rulings](../../context/architect-rulings-2026-12-12-release-runway.md)):
   independent deployment is endorsed, the deployer determines the
   lifecycle, and Core-managed start-up is a
   supported arrangement and not a prerequisite
-  ([Charter domain](./domain/charter-domain.md#a-deterministic-service-judgement-with-actors)).
+  ([Charter domain](../../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors)).
   The service's recorded design of a daemon per worktree started by Core
   is therefore one arrangement among others.
 
@@ -350,7 +331,7 @@ A collection of packs and the tooling to check and publish them (*read*).
   coordinating tool's workflow definitions (recipes with steps, guards, a
   lifecycle, prompts, templates). Whether the second kind is part of an
   offering's form or is distributed through it is
-  [open](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+  [open](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
   **Decided:** the tool that consumes an artefact need not own or publish
   it.
 - **Allowances** (**Decided**, D10). An author's allowances have three
@@ -360,7 +341,7 @@ A collection of packs and the tooling to check and publish them (*read*).
   none" was not checked here. Either
   way that does not bar an authority from granting an exception.
 - **Identity and incompatibility are different** (**Decided**,
-  [the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#3-authority-and-security), section 3, B3 and B1). The Architect endorses "the distinction
+  [the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#3-authority-and-security), section 3, B3 and B1). The Architect endorses "the distinction
   between valid offering identity and composition incompatibility", and:
   "Do not globally reject legitimate intellectual offerings merely
   because they are incompatible with one established Charter." The
@@ -410,7 +391,7 @@ deactivations, stored by the service, with a revision (*read*).
   operational one until an authorised transition (**Decided**). The choice
   of the initial integration responsibility and of a transitional
   activation arrangement is
-  [open](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+  [open](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
 - **One activation serves changing actors, and not yet changing
   activities.** In the mixed-domain example the activities and the actors
   change and what is in force does not. A change of actor is served
@@ -449,7 +430,7 @@ profile selection and ranking (*read*; *relayed*, E2, from the sources at
   answered "not found". The walk already has two passes that start from
   no recipe step, one over what nothing scopes and one over what a
   Mission Type scopes (*relayed*, E2).
-- **What the [rulings of 12 December](../context/architect-rulings-2026-12-12-applicable-environment-semantics.md) ask of it.** An obligation that is
+- **What the [rulings of 12 December](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md) ask of it.** An obligation that is
   applicable, inapplicable or undetermined by its own conditions;
   uncertainty kept and not resolved by default; established and stated
   information combined. Today an item whose condition cannot be evaluated
@@ -479,7 +460,7 @@ profile selection and ranking (*read*; *relayed*, E2, from the sources at
   known limit where an overriding item does not pertain is accepted "as a
   bounded limitation, not ratified as the intended final semantics".
   An earlier ruling of the same day placed convergence in a second
-  increment. **Decided** since, superseding both ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
+  increment. **Decided** since, superseding both ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
   section 2, A1): "Converge language applicability with the general
   environmental facet mechanism within the current constructive
   undertaking, before qualifying the coherent resulting capability.
@@ -491,7 +472,7 @@ profile selection and ranking (*read*; *relayed*, E2, from the sources at
   Do not accept it indefinitely merely because it has been documented."
   Publication needs its own authorisation ("Publication remains separately
   authorised", in the Architect's
-  [authorisation of 12 December 2026, section 1](../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md)).
+  [authorisation of 12 December 2026, section 1](../../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md)).
 - **Facets and considerations** (**Decided**, D5 and D7). Conditions refer
   to facets that packs declare, under a grammar with nothing specific to
   a domain in it; considerations are optional and are served without
@@ -539,7 +520,7 @@ generated client (*read*).
 
 Core is read here as a prospective consumer. It is not the specification
 of what a consumer needs (**Decided**,
-[ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md);
+[ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md);
 the supplementary commission of 12 December 2026).
 
 | In Core today | In the intended collaboration it is | What must survive | Evidence |
@@ -554,7 +535,7 @@ the supplementary commission of 12 December 2026).
 
 ### Doc Kitty
 
-**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose), section 9): organisations
+**Decided** ([the Architect's revised rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#9-governing-purpose), section 9): organisations
 "document them using Doc Kitty". Documenting established ways of working
 is therefore one of the three things the ecosystem offers an organisation
 that uses no coordinating tool, beside establishing them and distributing
@@ -570,125 +551,22 @@ A general-purpose documentation toolkit. It bears here in three ways.
   yet states (*relayed*).
 - **A term.** Doc Kitty's own "documentation charter" file uses *charter*
   in a further sense beside the four on the
-  [Charter domain](./domain/charter-domain.md) page (*relayed*). Recorded
+  [Charter domain](../../architecture/domain/charter-domain.md) page (*relayed*). Recorded
   as terminology drift; not reconciled here.
 
-## What is a consumer's own
+## Responsibilities, what is a consumer's own and evolutionary alternatives
 
-Mechanisms that belong to a consumer, the legitimate need behind each,
-and how the intended design meets that need without placing the mechanism
-in the provider. **Candidate.**
-
-| A consumer's mechanism | The need behind it | Met by |
-|---|---|---|
-| A local file as the authority for what is in force | Offline work; recovery | A copy that names its revision (G-K11) |
-| A service lifecycle owned by the consumer's launcher | An answer where the work is | Any arrangement the deployer chooses (**Decided**) |
-| The consumer's state and step names as fixed vocabulary | A recipe the consumer can follow | The recipe states them, as content |
-| Fixed guard names | A recipe can require a check | The recipe names a check; whoever follows it binds it |
-| "Everything applies" where nothing was selected | A useful start with no decisions | A named, deliberately small starting selection; the default itself is an [open policy point](../plans/open-decisions.md#how-expectations-from-several-contexts-combine) |
-| The consumer's file layout | Interchange | Alignment of content, not of file shape |
-
-## Evolutionary alternatives
-
-### Capability before integration
-
-*Direction, as relayed.*
-
-```mermaid
-flowchart TD
-    LEG["An existing tool that is useful to its users now<br/>(the Legacy undertaking)"] --> I["A later integration undertaking"]
-    ARC["The intended architecture<br/>(this reference)"] --> C["Charter and Open Packs evolved<br/>and qualified on their own"]
-    C --> T["A stable integration contract<br/>and its guarantees"]
-    T --> I
-    I --> R["Responsibilities transferred;<br/>redundant governance removed"]
-```
-
-*After the diagram in the delegate's debrief, with its labels expanded.
-Two undertakings run in parallel and meet later. Not a schedule.*
-
-- **Two tracks that do not wait for each other.** One delivers "a sensible
-  working CLI to existing users". The other establishes the intended
-  architecture and evolves Charter and Open Packs towards it. "Neither
-  undertaking should wait unnecessarily for the other."
-- **Evolve before stabilising.** Charter "is currently unwired and
-  pre-stabilisation". "Backwards compatibility with earlier RCs is not a
-  present architectural requirement; keep actual cooperating components
-  coherent and preserve meaningful security, data integrity, intellectual
-  fidelity and verification. Avoid aliases, dual mechanisms and migration
-  infrastructure without an identifiable need." A stronger commitment to
-  compatibility is made "when preparing actual consumer integration".
-- **Integration is a transfer, not an addition.** "When Charter is
-  independently useful and qualified, establish the integration contract
-  and compatibility commitment." Then "a coherent integration undertaking
-  (which may be executed in increments): transfer governance
-  responsibilities out of Core, adapt the consumer, remove redundant
-  legacy mechanisms and preserve required guarantees. Do not permanently
-  run duplicate governance authorities."
-- **A working hypothesis, stated as one.** That the entanglement of
-  governance in the existing tool impedes its evolution is "a working
-  hypothesis, not established causation".
-
-**Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
-approach as the intended target architecture. This does not prohibit
-justified temporary transition mechanisms." The revised rulings also
-refine N1: "Preserve reviewable and attributable governance changes,
-including the Git-based PR-review journey. Distinguish proposals,
-established governance and historical evidence. A committed export is a
-promising realisation, not a universal domain requirement." They add:
-"Core integration remains a later coherent undertaking."
-
-**How the six alternatives below stand against this direction**
-(interpretation). A consumer that proxies or shadows the capability
-beside its own engine is AA-3 in standing form; as a target it is now
-retired by decision, and as a bounded transition it is not prohibited. AA-1 and AA-2 are what "independently useful and
-qualified" asks for first. AA-5, executed in increments, is the shape the
-direction gives to integration. AA-3 as a standing arrangement is what
-"do not permanently run duplicate governance authorities" excludes. AA-4
-and AA-6 are ways of cutting increments, to be judged when the integration
-undertaking is commissioned, and AA-6 needs two things that do not exist.
-None is ratified, and the choice of the initial integration
-responsibility is still open.
-
-**What success would look like**, in the debrief's words: an "independent
-Charter consumer can establish and consult useful governance without
-Core"; "real packs preserve intellectual reasoning and contextual
-variation"; "humans and agents receive relevant guidance and exercise
-legitimate discretion"; the "integration contract is sufficiently coherent
-to support a real compatibility commitment"; "later Core integration
-removes redundant responsibilities and improves extensibility rather than
-adding another layer"; and "capabilities remain useful if particular
-consumers or tools are replaced".
-
-### The alternatives
-
-How the intended collaborations could come into use. Six alternatives,
-none ratified. The first threshold, one consumer usefully asking what
-applies, needs no decision about meaning. A full transfer of operational
-responsibility needs most of the open decisions and the Architect's
-authorisation. The release planning assumption (a stabilised 4.0, a later
-5.0 with Charter) is unchanged and no change to it is proposed.
-
-| | Alternative | Gives | Costs |
-|---|---|---|---|
-| AA-1 | **Content first.** People and agents read the material and a rendered selection; nothing is asked | Use by anyone, with no service | No narrowing, no force, no change notice |
-| AA-2 | **New work first.** The capability is used by work that has no governance mechanism to displace | Real use with one authority per piece of work; evidence of generality | Says little about existing coordinated work |
-| AA-3 | **Read beside.** A consumer asks and records the reference while still following its own engine | The reference appears early | Two answers for one piece of work; invites fitting the provider to the consumer; no natural end |
-| AA-4 | **By kind of content.** Some kinds from the capability, others from the consumer's ledger | Early dependence at low stakes | The consumer assembles "what applies" from two sources |
-| AA-5 | **One transfer.** Authority moves once, at a release boundary | No coexistence; one moment to check guarantees | Late feedback; everything must be true at once |
-| AA-6 | **By responsibility.** Resolution first, against a document the consumer supplies; the record of what is in force later | One authority per fact throughout; uses the deterministic function directly | Two things that do not exist. On the consumer's side, a single place at which resolution is asked. On the provider's side, a read that resolves a supplied document and stores nothing: today a stored document becomes the record, by the service's own ADR-0084. Decider, basis and uptake stay with the consumer meanwhile |
-
-The six are set out with their trade-offs, thresholds and retirement in
-the research record. AA-6 was first proposed on a relayed reading of
-Core that has since been corrected (see
-[relevant Core capabilities](#relevant-core-capabilities)); it remains an
-alternative, and is dearer than it first appeared. The choice among them for existing work is the open
-"initial integration responsibility and transitional activation
-arrangement".
+These are in the architecture reference, so that each fact has one home: the
+[Charter realisations against the guidance responsibilities](../../architecture/candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities)
+(responsibilities R1 to R8 and what carries them today, what is a consumer's
+own, and the six evolutionary alternatives, AA-1 to AA-6, with the Architect's
+ruling on the proxy and shadow approach). This page keeps the evidence behind
+them.
 
 ## Open
 
 All on the
-[worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026):
+[worklist](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026):
 the semantic collaboration contracts and so the standing of the published
 contract; normative force; workflow artefacts; the initial integration
 responsibility; the first dedicated non-software consumer. In design
@@ -721,25 +599,25 @@ detail; generated-client integration; release readiness.
   `docs/plans/engineering-notes/core-client-integration-2026-12-12.md`,
   not read here.
 - [The Architect's authorisation of 12 December 2026 to construct the
-  first applicable-environment increment](../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md).
+  first applicable-environment increment](../../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md).
 - [The Architect's revised rulings of 12 December 2026 on the afternoon
-  decision sheet and the journey analysis](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
+  decision sheet and the journey analysis](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
   for the statements marked with them. They supersede the
-  [earlier afternoon decision sheet](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md)
+  [earlier afternoon decision sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md)
   where the two differ, "notably A1, N1–N3"; the earlier record is cited
   here only as history.
 - [The Architect's rulings of 12 December 2026 on the afternoon decision
-  sheet](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md), for the statements marked with them: section A
+  sheet](../../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md), for the statements marked with them: section A
   (A1, A2), section B (B1, B3), section C (V-B, V-D), section E (E-D4,
   N1, N2) and the general direction. Prepared by the Architect's delegate
   as proposed rulings and given by the Architect.
-- [The design transfer of 12 December 2026 by the Architect's delegate](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md),
+- [The design transfer of 12 December 2026 by the Architect's delegate](../../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md),
   "Charter: knowledge, composition and delegated judgement", for
   everything marked *Architect-endorsed direction, relayed* or
   *direction, as relayed*. Its own status: "Architect-endorsed conceptual
   direction and design investigation input. Not an implementation
   specification". Its
-  [provenance section](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+  [provenance section](../../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
   names what the Architect endorsed: the distinction of philosophy,
   practice and procedure, the guidance on avoiding and adapting, the
   normative distinctions, open composition, Principle as a concept and
@@ -748,11 +626,11 @@ detail; generated-client integration; release readiness.
 - Two debriefs of 12 December 2026 by the Architect's delegate, conveying
   the Architect's clarification of that day, for everything marked
   *direction, as relayed*:
-  ["Capability before integration"](../context/design-debrief-2026-12-12-capability-before-integration.md) and
-  ["Recover the purpose"](../context/operational-debrief-2026-12-12-recover-the-purpose.md). They are the delegate's
+  ["Capability before integration"](../../context/design-debrief-2026-12-12-capability-before-integration.md) and
+  ["Recover the purpose"](../../context/operational-debrief-2026-12-12-recover-the-purpose.md). They are the delegate's
   wording; the Architect's own words are not in them.
 - [The Architect's rulings of 12 December 2026 on intellectual
-  representation](../context/architect-rulings-2026-12-12-intellectual-representation.md), D5 to D10.
+  representation](../../context/architect-rulings-2026-12-12-intellectual-representation.md), D5 to D10.
 - E8's release-readiness assessment, for the classification of gaps and
   the guarantees served in part: `spec-kitty/spec-kitty-charter`, branch
   `claude/e8-release-readiness` at `b0a7e55`,
@@ -763,8 +641,8 @@ detail; generated-client integration; release readiness.
   and
   [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
   for the dated rows.
-- [Direction of 12 December 2026](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
+- [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   the Decided statements cited.
-- [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
+- [ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
   and
-  [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md).
+  [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md).

@@ -81,9 +81,11 @@ Problem before solution; what must hold before how it might be built.
 8. [Arrangement statements](./arrangement-statements.md). What an
    arrangement declares it provides, the faults in scope, and the existing
    Git arrangement as evidence.
-9. [Realisations of the Charter responsibilities](./charter-realisations.md).
-   The Charter service, Open Packs and their neighbours read against the
-   responsibilities around ways of working. Evidence and candidates.
+9. [Charter realisations against the guidance responsibilities](./candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities).
+   A section of the candidate realisations page: what carries the
+   responsibilities around ways of working today, what is a consumer's own and
+   the evolutionary alternatives. The evidence is kept as
+   [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
    With it, for the problem:
    [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
    and
