@@ -751,7 +751,7 @@ keeping.
 | R4 | Selecting and composing | Not among the ten. An actor's act of judgement; the proposal puts nothing in force |
 | R5 | Adopting (putting in force) | Not among the ten. An authorised decision by whoever may decide, located by *Establishing who may decide*; what is in force is then drawn on by *Establishing what applies* |
 | R6 | Resolving what pertains | *Establishing what applies* |
-| R7 | Keeping history intelligible | In part *Operational record* (the record of the work). The other keepers are on [information ownership](#information-ownership) |
+| R7 | Keeping history intelligible | In part *Operational record*; in part *Establishing what applies*, for its references. The other keepers are on [information ownership](#information-ownership) |
 | R8 | Using what applies during work | *Performing work*; *Coordinating work* where the asker is a coordinator |
 
 R5 is named *Adopting* so that it is not read as the logical architecture's
