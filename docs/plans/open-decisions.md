@@ -539,22 +539,29 @@ where the two differ. In their words:
 - Governing purpose: "Independent utility and optional composition are
   success criteria."
 
-**Clarified the same day** (the Architect's clarification of 12 December
-2026 on AI-assisted establishment, values and Creeds, given directly to
-the session that prepared the proposed pages; a source record has been
-requested). It "establishes the responsibility boundary and intended
+**Clarified the same day** ([the Architect's clarification of 12 December
+2026 on AI-assisted establishment, values and Creeds](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md), given directly to
+the session that prepared the proposed pages; the linked page is its
+source record). It "establishes the responsibility boundary and intended
 capabilities. It does not prematurely ratify unexamined technical
 representations or calculation policies." Decided by it: "Charter itself
 does not require an LLM. Its consumers are not subject to that
-restriction"; the interview keeps its intelligent, adaptive character
-and is not reduced "to a fixed questionnaire"; an authored question bank
-is "a useful addition to the intellectual offering"; tenets do not
-replace value preferences; unknown, neutral, conflicting and
-deliberately unexpressed preferences are distinct; and recommendation,
-confirmation and establishment are kept apart, with attribution. Still
+restriction" (section [1](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#1-immediate-correction-of-interpretation)); the interview is to keep "the intelligent, adaptive
+character of the original interview design" and is not reduced "to a fixed questionnaire"
+(section [2](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#2-intended-incremental-interview)); an authored question bank
+is "a useful addition to the intellectual offering" (section [3](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a)); tenets do not
+replace value preferences (section [4](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#4-values-and-tenets--v-a)); unknown, neutral, conflicting and
+deliberately unexpressed preferences are distinct (section [5](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence)); recommendation,
+confirmation and establishment are kept apart, with attribution (section [6](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#6-provenance-and-establishment--cr-6)); and,
+after establishment, the same boundary applies: an agent "may use
+Charter's deterministic responses alongside its own reasoning to assess
+suitability, select techniques, identify alternatives and act within
+delegated authority", Charter "should not attempt to replace" that
+judgement, and "Actor independence remains an architectural objective"
+(section [7](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#7-operational-guidance)). Still
 to be brought together with representative interview scenarios, and so
 still open as representations: "the substantive V-A, I-A, C5, CR-6 and
-I8 design decisions".
+I8 design decisions" (section [8](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#8-requested-reconciliation)).
 
 **Still substantive work, by the same account.** Normative character
 (D-C); values and creeds; the design of authority and of security; the
