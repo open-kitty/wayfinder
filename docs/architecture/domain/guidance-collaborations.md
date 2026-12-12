@@ -213,7 +213,7 @@ sequenceDiagram
     R-->>S: its consequences, or "cannot be composed" with the reason
     S->>A: command: request for a decision, with the proposal and its trade-offs
     alt the holder adopts it
-        A->>K: command X-30 with X-74: in force here, each item's force, my basis
+        A->>K: command X-30 with X-74 (and any X-80 held with the draft): in force here, each item's force, my basis
         K-->>A: recorded, with its reference
         K-)P: fact X-18 with X-77: what is now in force and what changed
     else the holder declines or asks for changes

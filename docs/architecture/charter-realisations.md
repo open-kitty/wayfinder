@@ -490,7 +490,8 @@ profile selection and ranking (*read*; *relayed*, E2, from the sources at
   intended distinction between replacement and conditional applicability.
   Do not accept it indefinitely merely because it has been documented."
   Publication needs its own authorisation ("Publication remains separately
-  authorised").
+  authorised", in the Architect's
+  [authorisation of 12 December 2026, section 1](../context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md)).
 - **Facets and considerations** (**Decided**, D5 and D7). Conditions refer
   to facets that packs declare, under a grammar with nothing specific to
   a domain in it; considerations are optional and are served without
