@@ -51,7 +51,7 @@ The problem is described on
 and its collaborations on
 [collaborations around ways of working](./domain/guidance-collaborations.md).
 This page says what exists that could carry the responsibilities R1 to R8
-and the guarantees G-K1 to G-K12 named there, and which alternatives there
+and the guarantees G-K1 to G-K15 named there, and which alternatives there
 are for their evolution. The responsibilities are logical. A responsibility
 is not a component, and one realisation may carry several.
 
@@ -105,7 +105,7 @@ themselves are on
   "Whether Principle warrants a distinct technical artefact type remains
   open. Do not silently replace existing paradigm semantics or require
   all artefacts to fit one uniform shape."
-- **Adopter-added relationships are a first-class use.** "The Architect
+- **Composer-added relationships are a first-class use.** "The Architect
   identifies the existing Charter add-relationship capability as intended
   support." Its "current endpoint behaviour, authority, scope, persistence
   and resolution effects have not been independently verified". The
@@ -268,7 +268,7 @@ diagram, and not the intended architecture.*
 | **R2 Representing and offering** | The pack form (schemas owned by Charter) and Open Packs as one publisher; registration in the Charter service | Schemas in Charter `contracts/packs/`; Open Packs validates against them and "aligns to the charter … not to spec-kitty core" (*read*). No released version of either pairing (*read*) | **Retain** the division. **Adapt**: a named, paired release |
 | **R3 Discovering and assessing** | Reading pack files and generated pack pages; the service's offering reads | (*read*) | **Retain**; see R1 for what limits it |
 | **R4 Selecting and composing** | Presets in packs; a consumer's interview; a dry run of a write in the service | Presets with must-have items; dry run decided in Charter ADR-0081 (*read*). No selection apart from its activation (*dated*, *relayed*) | **Compose**: a dry run with the tension read gives the consequences of a selection (X-75) |
-| **R5 Establishing** | Activation management in the Charter service, as intended authority; Core's activation ledger, as operational authority today | Charter ADR-0084, accepted 5 December 2026: the service's stored document is authoritative (*read*). Core's ledger is the only operational owner (*relayed*). No decider or basis on an activation; no history of one (*read*, *relayed*) | **Retain** as intended authority. **Introduce**: a stated decider and basis; the record's own history. No operational authority moves by this reading |
+| **R5 Adopting** | Activation management in the Charter service, as intended authority; Core's activation ledger, as operational authority today | Charter ADR-0084, accepted 5 December 2026: the service's stored document is authoritative (*read*). Core's ledger is the only operational owner (*relayed*). No decider or basis on an activation; no history of one (*read*, *relayed*) | **Retain** as intended authority. **Introduce**: a stated decider and basis; the record's own history. No operational authority moves by this reading |
 | **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally | The resolving and merging code reads only its arguments; the register and the pack store enter through two ports; no entry point without the service (*relayed*, from the sources). The question is keyed by Mission Type and action (*read*) | **Retain** the mechanism: it is deterministic as directed. **Adapt** what the question may state and what the answer says of each item. **Introduce**: a way to resolve without the register |
 | **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack | (*read*). The fingerprint is not a content-addressed name of its inputs; a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?". No mechanism is chosen |
 | **R8 Using what applies** | Generated clients; Core; a person reading | A Java client generated from the published contract (*read*). Core does not consume the service (*relayed*) | See [consumers](#consumer-interfaces-and-generated-clients) |

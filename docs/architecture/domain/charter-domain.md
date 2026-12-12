@@ -552,7 +552,7 @@ wording, kept so that the change is visible:
 A Charter that is proposed and not yet in force is still a thing: it is
 the selector's proposal (X-44 identifies it). What changed is who composes
 it. The collaborations these exchanges take part in, with sequence
-diagrams and seven further candidate exchanges (X-73 to X-79), are on
+diagrams and eight further candidate identifiers (X-73 to X-80, of which X-75 is withdrawn as the same exchange as X-37), are on
 [collaborations around ways of working](./guidance-collaborations.md); the
 problem they belong to is on
 [knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md).

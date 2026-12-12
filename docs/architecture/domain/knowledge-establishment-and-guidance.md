@@ -717,10 +717,11 @@ it is never a precondition of either.
 
 **Candidate.** Eight logical responsibilities. None is assumed to be a
 service, a repository or a component; one party may carry several, and
-each can be done with no software. They elaborate
-*establishing what applies* in the
-[logical architecture](../logical-architecture.md#the-responsibilities)
-and do not replace it.
+each can be done with no software. They do not replace the ten
+[responsibilities of the logical architecture](../logical-architecture.md#the-responsibilities),
+and they do not all elaborate *establishing what applies*: the
+[mapping below](#how-these-relate-to-the-logical-architecture) says which
+do, and which are acts of an actor that is not among the ten.
 
 | | Responsibility | Decides | Authority for | Does not own | With no software |
 |---|---|---|---|---|---|
@@ -728,7 +729,7 @@ and do not replace it.
 | R2 | **Representing and offering** | The form, and what a publisher states for material to be offered | That a given revision was offered, and by whom | The meaning of the kinds and relations, which is the Charter domain's. The material | A shelf of handbooks with a catalogue card each |
 | R3 | **Discovering and assessing** what is offered | Nothing; it is a reader's act of judgement | Nothing | Selection | Browsing the shelf |
 | R4 | **Selecting and composing** | Which ways of working to propose for an environment, and why; which relationships to add between material from different authors | The proposal, and the relationships the composer added | Putting anything in force. The relationships authors stated | A draft staff handbook, circulated, with cross-references between the manuals it draws on |
-| R5 | **Establishing** | That a selection is in force for an environment; the force of each item there; what may relax it; which revision is taken up and when | What is in force where, with the decision and its stated basis | Who holds the authority: the organisational domain locates that | The director signs the handbook into effect from Monday |
+| R5 | **Adopting** (putting in force) | That a selection is in force for an environment; the force of each item there; what may relax it; which revision is taken up and when | What is in force where, with the decision and its stated basis | Who holds the authority: the organisational domain locates that | The director signs the handbook into effect from Monday |
 | R6 | **Resolving** what pertains | Nothing about the work. How established items combine, by stated rules | The answer for the stated circumstances, and its reference | Content. Force. Suitability. Compliance. Enforcement | Someone who knows the handbook says which chapters concern you |
 | R7 | **Keeping history intelligible** | Nothing | Three things with three keepers: see [information ownership](#information-ownership) | Judging past work | Old editions in the archive; the minute book; the job file |
 | R8 | **Using** what applies during work | How to do the work; what suits; whether to report a deviation; when to ask again | Its own account of what it asked, was told and did | The answer. Any copy that competes with it | A worker who asks, weighs, acts and says honestly what they did |
@@ -736,6 +737,25 @@ and do not replace it.
 R3, R4 and R8 are judgement. R5 is authorised decision. R6 is the only one
 that is purely deterministic. R1 is knowledge work, and R2 and R7 are
 keeping.
+
+### How these relate to the logical architecture
+
+**Candidate.** Read against the ten responsibilities of the
+[logical architecture](../logical-architecture.md#the-responsibilities):
+
+| | Eight responsibilities here | The logical architecture's ten |
+|---|---|---|
+| R1 | Authoring and maintaining | Not among the ten. An author's work; what it produces is what *Establishing what applies* draws on |
+| R2 | Representing and offering | Not among the ten. A publisher's work, the offering that *Establishing what applies* draws on |
+| R3 | Discovering and assessing | Not among the ten. A reader's act of judgement |
+| R4 | Selecting and composing | Not among the ten. An actor's act of judgement; the proposal puts nothing in force |
+| R5 | Adopting (putting in force) | Not among the ten. An authorised decision by whoever may decide, located by *Establishing who may decide*; what is in force is then drawn on by *Establishing what applies* |
+| R6 | Resolving what pertains | *Establishing what applies* |
+| R7 | Keeping history intelligible | In part *Operational record* (the record of the work). The other keepers are on [information ownership](#information-ownership) |
+| R8 | Using what applies during work | *Performing work*; *Coordinating work* where the asker is a coordinator |
+
+R5 is named *Adopting* so that it is not read as the logical architecture's
+*Establishing what applies*, which is R6.
 
 **The tool that uses material need not own or publish it** (**Decided**,
 direction of 12 December, part 3). R1 and R2 are therefore not tied to R8:

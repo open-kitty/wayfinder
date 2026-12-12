@@ -177,7 +177,7 @@ Four pages cut across all of them:
 |---|---|
 | [Information ownership and worked collaborations](./information-ownership.md) | Who is the authority for each operational fact, and three collaborations walked step by step. |
 | [Capability view](./capabilities-and-realisations.md) | What the architecture must be able to do, whose concern each capability is, and how existing realisations stand. |
-| [Collaborations around ways of working](./guidance-collaborations.md) | Seven collaborations as semantic contracts with sequence diagrams, and six applicability and resolution scenarios. |
+| [Collaborations around ways of working](./guidance-collaborations.md) | Seven collaborations as semantic contracts with sequence diagrams, and seven applicability and resolution scenarios. |
 | [Collaboration view and catalogue](./collaboration-catalogue.md) | The exchanges between domains, grouped into principal interactions, each with its semantic contract. |
 | [Representative scenarios](./scenarios.md) | Ten scenarios, most of them outside software, and the index of journeys UJ-01 to UJ-17. |
 

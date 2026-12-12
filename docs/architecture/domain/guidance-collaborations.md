@@ -1,6 +1,6 @@
 ---
 title: Collaborations around ways of working
-description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and six applicability scenarios.
+description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
 type: Architecture
@@ -65,6 +65,24 @@ Three participants recur.
 | **Record of what is established** | The keeper of what is in force for an environment, with each item's force and the decision behind it (R5). |
 | **Resolution** | The deterministic part (R6): it evaluates and combines, and judges nothing. |
 
+The page's participants and the
+[collaboration catalogue's](./collaboration-catalogue.md) are the same
+things under different names. The exchange tables below use this page's
+names.
+
+| On this page | In the catalogue |
+|---|---|
+| Resolution | The Charter domain, in its deterministic part |
+| The record of what is established | The Charter domain, as keeper of what is in force |
+| The offering | The offering, with its authors (X-31, X-46) |
+| Whoever may establish; whoever made the uptake decision | Whoever holds authority over the governance in force |
+| The asker | Any participant (X-29) |
+| Whoever selects | Whoever selects |
+| Whoever composes | An actor: whoever selects, when composing a proposal |
+| Whoever holds the draft | An actor: the selector, or whoever the composer hands the draft to |
+| Whoever coordinates; the performer | Operational coordination; performers |
+| Those affected; anyone holding a reference | The same |
+
 **Decided:** resolution is deterministic, and actors interpret
 circumstances, assess suitability and decide
 ([Charter domain](./charter-domain.md#a-deterministic-service-judgement-with-actors)).
@@ -82,19 +100,30 @@ lives.
 
 ## Exchanges
 
-The collaborations use the catalogue's exchanges and seven further ones.
-The seven are Candidate and are numbered on from the catalogue.
+The collaborations use the catalogue's exchanges and eight further
+identifiers, X-73 to X-80, numbered on from the catalogue. One of them,
+X-75, is withdrawn as a separate exchange: it is the same exchange as X-37
+(restated), so seven are defined here. Its id stays so that references to
+it remain stable. All are Candidate.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-73 | Statement of circumstances | The asker → resolution | Part of the query X-29 | What the asker knows of the work and of the environmental forces that bear on it: the environment, the kind of activity, the performer's role, and a recipe and step *if one is being followed*. It is the asker's reading. What is unknown stays unknown. |
-| X-74 | Statement of force and basis | Whoever may establish → the record of what is established | Part of the command X-30 (authorised decision) | For an item or a set: whether it binds or advises here, what may relax it, and the basis on which the decider holds authority, as they state it. |
-| X-75 | Consequences of a selection | Resolution → whoever selects | Query: the answer (X-37, restated) | For a selection the asker proposes: what it would bring into force, what it requires, which stated tensions and exclusions it contains, and what would change against what is in force. Puts nothing in force. Where values are declared, it may add what can be [calculated within the boundary](./knowledge-establishment-and-guidance.md#values-creeds-and-what-may-be-calculated): per value, what the selection enables, deters, leaves neutral or leaves unknown. Unknowns are listed and never filled in. The answer is unordered: a ranking is given only when the actor asks for one with their own formula and weights, and is marked as theirs. It gives no verdict. |
-| X-76 | Reference resolution | Anyone holding a reference → the keepers of content and of what is established | Query | "What did this reference name?" The answer is the content, or *no longer retrievable*, with the reason and what is still known. |
-| X-77 | Change description | The record of what is established → whoever asks; those affected | Fact (X-18, with content) | Between two references: what entered, what left, what changed in force, and whose decision it was. |
-| X-78 | Uptake decision | Whoever may establish → the record of what is established | Command: authorised decision | For a published revision: taken up at once, at a stated boundary, or held. A held revision is held because someone decided. |
-| X-80 | Added relationship | Whoever composes → the record of what is established | Fact, stated by its author | A relationship between two pieces of material that their authors did not state, added by whoever composes, with a reason. It is kept apart from the relationships authors stated, and confers no force. (*Architect-endorsed direction, relayed*, as to the use; the exchange is a Candidate.) |
-| X-79 | Hold cannot be kept | The record of what is established → whoever made the uptake decision | Notification; a request for a decision | A held revision is no longer available. Nothing is taken up in its place until someone decides. |
+| X-73 | Statement of circumstances | The asker → Resolution | Part of the query X-29 | What the asker knows of the work and of the environmental forces that bear on it: the environment, the kind of activity, the performer's role, and a recipe and step *if one is being followed*. It is the asker's reading. What is unknown stays unknown. |
+| X-74 | Statement of force and basis | Whoever may establish → The record of what is established | Part of the command X-30 (authorised decision) | For an item or a set: whether it binds or advises here, what may relax it, and the basis on which the decider holds authority, as they state it. |
+| X-75 | Withdrawn | — | — | The same exchange as X-37 (restated), "Consequences of a selection", on the [Charter domain](./charter-domain.md#charter-composition-exchanges). Use X-37. |
+| X-76 | Reference resolution | Anyone holding a reference → The keepers of content and of what is established | Query | "What did this reference name?" The answer is the content, or *no longer retrievable*, with the reason and what is still known. |
+| X-77 | Change description | The record of what is established → Whoever asks; those affected | Fact (X-18, with content) | Between two references: what entered, what left, what changed in force, and whose decision it was. |
+| X-78 | Uptake decision | Whoever may establish → The record of what is established | Command: authorised decision | For a published revision: taken up at once, at a stated boundary, or held. A held revision is held because someone decided. |
+| X-79 | Hold cannot be kept | The record of what is established → Whoever made the uptake decision | Notification; a request for a decision | A held revision is no longer available. Nothing is taken up in its place until someone decides. |
+| X-80 | Added relationship | Whoever composes → Whoever holds the draft | Fact, stated by its author | A relationship between two pieces of material that their authors did not state, added by whoever composes, with a reason. It is held with the draft, kept apart from the relationships authors stated, and confers no force. It reaches the record of what is established only within X-30 with X-74, when the draft is adopted. (*Architect-endorsed direction, relayed*, as to the use; the exchange is a Candidate.) |
+
+*X-37 as used here* (**Candidate**). Where values are declared, the answer
+may add what can be
+[calculated within the boundary](./knowledge-establishment-and-guidance.md#values-creeds-and-what-may-be-calculated):
+per value, what the selection enables, deters, leaves neutral or leaves
+unknown. Unknowns are listed and never filled in. The answer is unordered:
+a ranking is given only when the actor asks for one with their own formula
+and weights, and is marked as theirs. It gives no verdict.
 
 Three composition exchanges are restated on the
 [Charter domain](./charter-domain.md#charter-composition-exchanges) page so
@@ -179,8 +208,8 @@ sequenceDiagram
 
     S->>O: query X-42: what is offered that pertains to these circumstances, and what do its authors say of it?
     O-->>S: the material, with stated relationships and authors' accounts
-    Note over S: The selector reads the environment, weighs forces, values and trade-offs, composes a proposal, and may connect material from different authors (X-80)
-    S->>R: query X-75: what would this selection bring into force?
+    Note over S: The selector reads the environment, weighs forces, values and trade-offs, composes a proposal, and may connect material from different authors (X-80, held with the draft)
+    S->>R: query X-37: what would this selection bring into force?
     R-->>S: its consequences, or "cannot be composed" with the reason
     S->>A: command: request for a decision, with the proposal and its trade-offs
     alt the holder adopts it
@@ -396,10 +425,13 @@ not change the activation." Scenario S-3 below and the
 [worked example](./knowledge-establishment-and-guidance.md#example) show
 it.
 
-The rulings settle meaning: "Do not interpret these rulings as approval of
-a particular schema, facet grammar, migration mechanism or API change." How the existing service's behaviour
-changes, where it admits without a mark an item whose condition it cannot
-evaluate, is a matter for the design of the capability.
+The rulings settle meaning. **Decided**
+([applicable-environment semantics](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md),
+closing instruction): "Do not interpret these rulings as approval of a
+particular schema, facet grammar, migration mechanism or API change." How
+the existing service's behaviour changes, where it admits without a mark an
+item whose condition it cannot evaluate, is a matter for the design of the
+capability.
 
 *Three answers and one failure.* *These apply*, *nothing applies* and
 *not established* are answers. *Could not answer* is a failure and is
@@ -511,7 +543,8 @@ sequenceDiagram
     actor P as Performer
 
     Au->>O: fact X-31: a new revision is offered, with what changed
-    O-)A: notification X-40: a revision exists of something you established
+    O->>K: fact X-31: the revision, with what changed
+    K-)A: notification X-40: a revision exists of something you established
     alt uptake was decided in advance as "at once" (the default)
         K-)C: fact X-18 with X-77: in force now, what changed, under whose standing decision
     else the holder decides for this revision
@@ -525,6 +558,10 @@ sequenceDiagram
     C->>P: what continues, what is reassessed
     Note over P: At the next attempt the performer asks again (K-3)
 ```
+
+*Order.* The record of what is established learns of a revision (X-31)
+before it says anything: it sends the notice X-40 and the fact X-18, and
+the offering sends neither.
 
 *Meaning.* **Decided:** governance is live, and neither universal pinning
 nor universal immediate adoption is assumed. Read here as: taking a
@@ -563,9 +600,9 @@ new reference, and a consumer that compares references notices. The change
 arrives mid-attempt: the attempt keeps the reference it started with.
 
 *Guarantee asked.* Nothing is silently switched and nothing is silently
-held. A hold that is reported and then not kept meets the first
-half of this and not the second: the holder was told, and something was
-still taken up without their decision.
+held. A hold that cannot be kept is reported to the holder (X-79). A
+broken hold leaves the environment on its prior revision, or with nothing
+in force, until X-78 is decided again.
 
 ## K-6. Reading an old decision
 
@@ -657,7 +694,7 @@ keeps, it can be told which representation is authoritative
 
 ## Guarantees, gathered
 
-**Candidate**, each from a collaboration above.
+**Candidate**, each from a collaboration above, G-K1 to G-K15. Ids are stable and not in sequence.
 
 | | Guarantee | From | Provided by |
 |---|---|---|---|
@@ -679,7 +716,7 @@ keeps, it can be told which representation is authoritative
 
 ## Applicability and resolution scenarios
 
-Six short cases. Each says what an actor states, what is evaluated
+Seven short cases. Each says what an actor states, what is evaluated
 deterministically, what an actor judges, and what binds. They are
 illustrations at the level of meaning; how an applicable environment is
 represented is being designed separately. None has been run.
@@ -726,7 +763,7 @@ It is walked through on
   ([how expectations combine](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine)).
 - Values and creeds in K-2. A declaration is the existing Candidate
   exchange X-45, by whoever holds the values, with its scope and
-  provenance; what may be calculated from declarations rides on X-75. The
+  provenance; what may be calculated from declarations rides on X-37. The
   semantics are on
   [knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md#values-creeds-and-what-may-be-calculated),
   as interim results of another strand.
@@ -745,7 +782,7 @@ It is walked through on
   [strand E5](../../context/architect-direction-2026-12-12-operation-enlightened-kitty.md#7-e5--wayfinder-architectural-evolution)
   for the artefacts, and
   [strand E1's](../../context/architect-direction-2026-12-12-operation-enlightened-kitty.md#3-e1--applicable-environments-and-intellectual-representation)
-  scenario list, from which S-1 to S-6 are taken.
+  scenario list, from which S-1 to S-6 are taken. S-7 comes from the design transfer.
 - The worked examples under K-1: `spec-kitty/spec-kitty-open-packs`,
   branch `claude/e3-intellectual-recovery` at `470b825`,
   `docs/research/e3/drafts/` (`avoid-gold-plating.md`,
@@ -808,4 +845,7 @@ It is walked through on
 - The design preparation these contracts come from, kept as research:
   [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   page 5 with the corrections of section F.2.4. That branch is not merged.
-  The earlier identifiers W-1 to W-7 there are X-73 to X-79 here.
+  The earlier identifiers W-1 to W-7 there are X-73 to X-79 here, except
+  that W-3, the candidate preview, is X-37 (X-75 is withdrawn in its
+  favour). X-80 has no earlier identifier: it comes from the design
+  transfer.

@@ -42,8 +42,11 @@ session through its dispatcher.
   information ownership; a mixed-domain example.
 - [Collaborations around ways of working](../architecture/domain/guidance-collaborations.md):
   seven collaborations as semantic contracts with sequence diagrams,
-  failure and interruption semantics and guarantees; seven candidate
-  exchanges, X-73 to X-79; six applicability and resolution scenarios.
+  failure and interruption semantics and guarantees; eight candidate
+  exchange identifiers, X-73 to X-80, of which X-75 is withdrawn as the same
+  exchange as X-37 (restated); fifteen guarantees, G-K1 to G-K15, whose ids
+  are stable and not in sequence; seven applicability and resolution
+  scenarios.
 - [Realisations of the Charter responsibilities](../architecture/charter-realisations.md):
   the Charter service, Open Packs, the relationship graph, activation
   management, deterministic resolution, consumer interfaces and generated
@@ -59,7 +62,7 @@ session through its dispatcher.
   deterministically, and the actor judges suitability. The earlier wording
   is kept in a table beside the restatement.
 - [Collaboration catalogue](../architecture/domain/collaboration-catalogue.md):
-  X-73 to X-79 added as Candidate rows under asking what applies and
+  X-73 to X-80 added as Candidate rows (X-75 as a withdrawn row) under asking what applies and
   changing what applies, with a pointer to the collaborations.
 - [Open decisions](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026):
   the entry on Charter matters gains the proposed pages and the eight
@@ -95,7 +98,7 @@ session through its dispatcher.
   procedure; Principle and Paradigm among the kinds of knowledge; five
   normative concerns, with outcome and procedural obligations told apart;
   four questions an actor asks; open composition with relationships added
-  by whoever adopts, as a candidate exchange X-80.
+  by whoever composes, as a candidate exchange X-80.
 - With the Architect's rulings on the afternoon decision sheet, stated as
   Decided in the rulings' words: five distinct things about a profile;
   what may refuse a composition; a narrow effective preference; synthesis

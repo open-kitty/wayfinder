@@ -238,7 +238,7 @@ and none implies a field or a kind of artefact. They are described on
 | **Permissibility** | Whether an action is allowed under established authority and constraints. |
 | **Competence** | Whether the actor can perform an approach effectively. |
 | **Composition** | Connecting pieces of knowledge, including those by different authors. Distinct from authorship, adoption and consultation during work. |
-| **Adopter-added relationship** | A relationship between two pieces of material that their authors did not state, added by whoever composes. It confers no authority. |
+| **Composer-added relationship** | A relationship between two pieces of material that their authors did not state, added by whoever composes. It confers no authority. The design transfer's earlier wording is "adopter-added"; whoever composes is not necessarily whoever adopts. |
 
 *Direction, as relayed.* The
 [design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
@@ -294,6 +294,8 @@ is made mandatory because of these terms.
 | **resisting forces** | Environmental forces that work against an approach: unfavourable circumstances. Unfavourable circumstances do not automatically imply prohibition. |
 | **applicability** | Whether guidance is relevant to an activity in its circumstances. Where it is stated as an explicit condition, it can be evaluated deterministically. Applicability is not suitability, and it is not normative force. |
 | **suitability** | How well an approach would serve under particular circumstances, weighing environmental forces, intended benefits, disadvantages, values and trade-offs. Judged by actors, human or agent, within their delegated authority. Suitability does not imply obligation. |
+| **pertains** | *Candidate*, as used on [collaborations around ways of working](../architecture/domain/guidance-collaborations.md). An item pertains to stated circumstances when its declared conditions are met by them, or when another item that pertains requires it or points to it. It says nothing of suitability. |
+| **uptake** | *Candidate*, as used on [collaborations around ways of working](../architecture/domain/guidance-collaborations.md). Taking a published revision of something already established into force for an environment: at once, at a stated boundary, or held. A decision by whoever may establish, not a consequence of publication. |
 | **values and preferences** | What an actor or organisation considers important, and the preferences it holds among approaches. They inform judgement; they do not by themselves bind or prohibit. See [values and creeds](#values-and-creeds). |
 | **normative force** | How strongly an expectation binds: whether it obliges or advises. Recommendations do not independently confer authority. Force is not conferred by recommendation; where it comes from is open (D-C) on the [worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026). |
 | **enforcement** | What acts on conduct: observation, referral, blocking and the mechanisms that carry them out. Distinct from normative force: the importance of an expectation is not the appropriate consequence of deviating from it ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)). See [enforcement and adherence](#enforcement-and-adherence). Covers mechanical enforcement and the enforcement response. |

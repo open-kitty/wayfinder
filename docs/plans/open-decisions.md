@@ -344,10 +344,12 @@ collaboration scenario." It is not yet described in the reference.
 **Affected by the deterministic boundary.** Five *Candidate* exchanges
 on the [Charter domain](../architecture/domain/charter-domain.md#collaboration)
 were written before the direction and give the Charter domain a share in
-judging suitability: X-37 (Candidate Charter), X-38 (Approach
-recommendation: "Which applicable approaches suit the situation, and
-why"), X-42 (Selection advice request: "Which ways of working suit
-this context?"), X-39 (Tension explanation: "what each choice would
+judging suitability: X-37 (earlier name "Candidate Charter"; restated: see
+Charter domain), X-38 (earlier name "Approach
+recommendation", asking "Which applicable approaches suit the situation,
+and why"; restated: see Charter domain), X-42 (earlier name "Selection
+advice request", asking "Which ways of working suit this context?";
+restated: see Charter domain), X-39 (Tension explanation: "what each choice would
 cost", a trade-off assessment) and X-40 (Reassessment notice: "may make a
 selection or activation unsuitable"). The "unsuitable" notification
 bullet in the Charter domain's list of notifications and the glossary row
@@ -463,7 +465,7 @@ not automatically an adopter prohibition", and relationships "do not
 themselves imply normative inheritance". Also endorsed: the distinction
 of philosophy, practice and procedure; Principle as a concept and
 Paradigm as a collection composed by relationship; open composition with
-relationships added by whoever adopts. Reflected on
+relationships added by whoever composes. Reflected on
 [knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
 **Opened by it.** Whether Principle is a distinct kind of artefact. Who
