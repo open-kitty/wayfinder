@@ -88,6 +88,10 @@ Problem before solution; what must hold before how it might be built.
     evidence about existing software. Evidence, not architecture.
 
 Terms are defined once, in the [glossary](../context/glossary.md).
+The Architect's [Sense-making meta model](../context/sense-making-meta-model.md)
+is a conceptual foundation for the whole reference: a way of thinking
+about circumstances, values, creeds, behaviours and effects, not a view of
+the architecture and not a component model.
 Decisions and their reasons are in the [decision records](../adr/README.md).
 
 ## Standing of statements

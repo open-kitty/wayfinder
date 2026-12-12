@@ -1,8 +1,8 @@
 ---
 title: Strategic direction
-description: The Architect's strategic direction of 2026-12-01 - Charter stability first, capability maturity before automated composition, integration as a near-term objective.
+description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -19,6 +19,8 @@ related:
     note: The direction on the reconciliation; it fixes the confirmed scope of ADR-0004.
   - ref: context/architect-interview-2026-12-01
     note: The Architect's seven answers of 2026-12-01, cited below as "interview, answer n".
+  - ref: context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+    note: The direction of 2026-12-12 on Charter's deterministic boundary, independent deployment and the bounded continuation, cited below as "direction of 12 December".
   - plans/roadmap
   - plans/charter-integration-dependencies
   - plans/composition-experiment
@@ -34,9 +36,10 @@ related:
 
 *Plan.*
 
-This page sets out what the Architect directed on 2026-12-01: what the
-ecosystem works on first, and how Wayfinder supports that work. It is
-direction, not a design decision.
+This page sets out what the Architect directed on 2026-12-01, and what
+the direction of 12 December 2026 adds to it: what the ecosystem works on
+first, and how Wayfinder supports that work. It is direction, not a design
+decision.
 
 Sources, all of 2026-12-01:
 ["From architectural preparation to ecosystem composition"](../context/architect-direction-2026-12-01-ecosystem-composition.md);
@@ -48,7 +51,8 @@ the direction on the
 [architectural reconciliation](../context/architect-direction-2026-12-01-reconciliation.md);
 and the Architect's
 [seven answers](../context/architect-interview-2026-12-01.md), cited below as
-"interview, answer *n*".
+"interview, answer *n*". Since 12 December 2026 also the
+[direction of 12 December](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), parts 2 and 3.
 
 Some names used on this page. **Charter** is the capability that determines
 which guidance and governance apply to a piece of work; see the
@@ -77,6 +81,54 @@ The direction has five priorities:
 In the Architect's words: "The objective is to move from architectural
 preparation towards useful, coherent system composition."
 
+### What the direction of 12 December adds
+
+The [direction of 12 December](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md) keeps the five priorities and adds:
+
+- **A deterministic Charter.** "Charter shall remain a purely deterministic
+  service. It shall not contain an AI or reasoning component responsible
+  for interpreting environmental forces, determining practical suitability
+  or exercising judgement." "Actors, whether human or agent, remain
+  responsible for interpreting the circumstances, assessing applicability
+  and suitability where judgement is required, and deciding which
+  approaches to use within their delegated authority." "Applicability and
+  suitability are distinct concepts. Suitability does not imply
+  obligation." See
+  [a deterministic service, judgement with actors](../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors).
+- **Independent deployment.** "Independent Charter deployment is endorsed.
+  The deployer should determine the service lifecycle. Core-managed startup
+  may remain a supported deployment arrangement, but must not be an
+  architectural prerequisite."
+- **Ownership of artefacts.** "Do not assume that the tool consuming an
+  intellectual artefact must own or publish that artefact."
+- **A representative scenario.** "The COBOL-to-Java migration book
+  discussed with [the Architect's delegate] will serve as a representative
+  mixed-domain collaboration scenario."
+- **A bounded continuation**, authorised in the components'
+  own repositories: Open-Packs content clarified for purpose, importance,
+  applicability and rationale (U-1), without a new normative schema and
+  without mechanically downgrading existing requirements; Charter #701
+  (build-tool integrity); Charter #127 (removing incidental Core-specific
+  request assumptions, subject to a compatibility assessment); reproducing
+  a suspected pack identifier collision; correcting demonstrably outdated
+  Charter documentation; and qualifying the 29 outstanding user-journey
+  scenarios, where "Changing documentation status alone does not constitute
+  qualification." Consequential interface, governance or architectural
+  changes remain subject to referral.
+- **Open for further design:** the semantic collaboration contracts
+  (D-A); normative force, contextual preferences and requester discretion
+  (D-C); ownership and portability of intellectual workflow artefacts
+  (D-M); the initial integration responsibility and transitional
+  activation arrangement; and the first dedicated non-software consumer.
+  They are one entry on the
+  [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026).
+- **Release planning unchanged.** "No change to the 4.0/5.0 release
+  planning is authorised." See [the Legacy release](#the-legacy-release).
+
+The Architect has also named the
+[Sense-making meta model](../context/sense-making-meta-model.md) as a
+conceptual foundation for Wayfinder, Charter and OCDD.
+
 ### The direction applies now
 
 The Architect's stated direction guides work from the moment it is given. An
@@ -102,16 +154,39 @@ Engineering progress approves nothing.
   authority", and the operator decides how to respond to a discrepancy, not
   which copy is authoritative
   ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
-  section 2). Charter's own accepted record, ADR-0033, calls the local file
-  "the source of truth" (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)); the Architect has asked the Charter team to examine
-  the difference and to propose explicit supersession where necessary. More
-  on the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
+  section 2). The Architect asked the Charter team to examine the
+  difference with Charter's ADR-0033, which called the local file "the
+  source of truth", and to propose explicit supersession where necessary.
+  Charter did so: its ADR-0084, accepted on 5 December 2026, says "The
+  service's stored activation document is the authoritative active
+  charter", and that a local copy is optional and never competes; it
+  supersedes ADR-0033 d1 to d3 (evidence: spec-kitty-charter `docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md` at `914d0e6`, Accepted,
+  5 December 2026; first reported in the
+  [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
+  section C). This is intended authority. Operationally, Core's own
+  activation ledger is still the only owner, because Core does not call
+  the service (same source, section D). Intended authority transfers
+  nothing until an authorised transition
+  ([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+  More on the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
 - **Governance is live.** When a pack is updated, the update takes effect for
   the projects that use it, and work in flight sees the change. This is the
-  intended design, not a limitation (interview, answer 5). Being able to
-  reconstruct what applied to earlier work is a complementary capability, not
-  an alternative; see the
+  intended design, not a limitation (interview, answer 5). Charter's
+  ADR-0085, of 5 December 2026, now agrees: governance is live unless the
+  active charter pins a version, as the operator's choice; it supersedes
+  ADR-0033 d7 (evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted). The service as
+  built does not yet honour a pin (evidence: the
+  [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
+  section D). Being able to reconstruct what applied to earlier work is a
+  complementary capability, not an alternative; see the
   [Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance).
+- **How Charter is deployed.** Independently, with the lifecycle chosen by
+  whoever deploys it; a start managed by Core is one supported arrangement,
+  not a prerequisite (direction of 12 December). Charter's ADR-0011 (one service per worktree, started by Core) appears
+  overtaken by the endorsement of independent deployment (*Candidate*
+  reading, not directed); it is already superseded in part by ADR-0034
+  (local and hosted deployment options); whether to amend it is Charter's
+  (evidence: spec-kitty-charter `docs/adr/0011-seam-runtime-fail-closed-daemon-and-freshness.md` and spec-kitty-charter `docs/adr/0034-local-and-hosted-deployment-options.md` at `914d0e6`).
 
 ## What changes
 
@@ -190,7 +265,8 @@ The direction sets five conditions on the shape of the first automated
 integration:
 
 - Charter keeps authority over its applicable guidance and over resolving
-  governance.
+  governance. The direction of 12 December confirms that this resolution remains
+  deterministic; judging suitability stays with the actors.
 - The capability that coordinates work uses Charter's capabilities "without
   unnecessarily reproducing them".
 - The integration leaves fewer competing semantic authorities, not more:
@@ -204,7 +280,12 @@ Which consumer integrates first is open: "Do not assume that the first
 integration must target Legacy Core. Assess the appropriate consumer against
 the emerging architecture, operational evidence and cost of responsibility
 transfer." It is listed as
-[D-14](./open-decisions.md#left-to-solution-design).
+[D-14](./open-decisions.md#left-to-solution-design). The direction of
+12 December keeps it open in two parts, the initial integration
+responsibility with its transitional activation arrangement, and the first
+dedicated non-software consumer; and it makes a Core-managed start no
+prerequisite for either
+([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)).
 
 What is known today about each condition is set out under
 [dependencies for Charter stability and initial integration](./charter-integration-dependencies.md).
@@ -251,6 +332,18 @@ stays separate, and release decisions remain the Architect's.
 
 ### The Legacy release
 
+The release planning assumption is a stabilised Core 4.0 after Legacy
+qualification, and a later 5.0 with Charter integration. The Architect
+asked that the separation be retained as the current assumption, while
+keeping release sequencing, architectural evolution, engineering
+dependencies, incremental adoption, transfer of operational responsibility
+and retirement of superseded mechanisms apart: "These need not share
+identical boundaries or occur simultaneously." (supplementary commission
+of 12 December 2026, section 3, kept as
+[historical research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/supplementary-commission.md)).
+"No change to the 4.0/5.0 release planning is authorised" (direction of
+12 December).
+
 Legacy gets no new service integration for the sake of the successor
 architecture. Charter and Open Packs (the repository of published packs) do
 not have to stay compatible with rc9. Core's current main branch may still be
@@ -272,11 +365,13 @@ accomplishing it."
 
 ## The evidence behind the direction
 
-Two investigations stand behind the direction.
+Two investigations stand behind the direction of 2026-12-01, and one
+assessment behind that of 12 December.
 
 | Evidence | What it shows | Limits |
 |---|---|---|
 | [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md), 2026-11-30: a reading of the Charter ecosystem's documents, contracts and source | What the Charter ecosystem can express, and how the existing consumer uses it | The Java Charter service was not run; live probes used Core's Python charter |
+| [Productivity stack assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md), 2026-12-12: Charter triage, Open-Packs content review and design preparation | Charter's release candidate rc.3 runs on its own; its resolution is already deterministic; Core does not use it; pins are dropped, force does not reach the answer and applicability is mostly prose; Charter delivery has stalled since 28 November | Sessions started by one dispatching session, not independent of one another; most Charter issues classified from their titles; the design session did not read Core |
 | Operation First Light, 2026-12-01: an assessment that ran the Charter service | The Charter service, built from its main branch and run without Core, registered packs, composed and changed an Active Charter (the governance in force for one project), resolved guidance for a task and traced its provenance | One assessment in one agent session; seven of eleven checks demonstrated, three with friction, one gap. Being recorded in the Charter repository, not here |
 
 Rosetta never ran the Charter service. First Light did, so that caveat no

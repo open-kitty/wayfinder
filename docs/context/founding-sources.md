@@ -37,6 +37,17 @@ related:
   - context/architect-answers-2026-12-11-clear-deck
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-answers-2026-12-12-first-assembly
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys
+  - context/architect-rulings-2026-12-12-afternoon-decision-sheet
+  - context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement
+  - context/operational-debrief-2026-12-12-recover-the-purpose
+  - context/design-debrief-2026-12-12-capability-before-integration
+  - context/architect-authorisation-2026-12-12-enlightened-kitty-i1
+  - context/architect-rulings-2026-12-12-intellectual-representation
+  - context/architect-rulings-2026-12-12-applicable-environment-semantics
+  - context/architect-direction-2026-12-12-operation-enlightened-kitty
+  - context/architect-rulings-2026-12-12-release-runway
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -157,6 +168,17 @@ Approving a page or a decision record remains the separate act of
 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given in answer to four questions the same session put, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 | [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given on the Architect's behalf to the agent session that ran the undertaking; text unchanged, title and section titles as headings, designations of agents and roles replaced by neutral phrases in square brackets |
 | [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md), 2026-12-12 | The Architect | Given in answer to three questions put by the agent session that ran the undertaking, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
+| [Sense-making foundation, Charter's deterministic boundary and research consolidation](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md), 2026-12-12 | The Architect, via an adviser | Three instructions given in one message to a dispatching agent session, with two images, and relayed to the curator session; texts unchanged, designations of agents, sessions and roles replaced by neutral phrases in square brackets; the original Sense-making meta model committed unchanged with its [explanation](./sense-making-meta-model.md); the second image, a screenshot, transcribed there and not committed |
+| [Authorisation of Enlightened Kitty I-1](./architect-authorisation-2026-12-12-enlightened-kitty-i1.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from its first line, the adviser's designation replaced by a neutral phrase in square brackets |
+| [Revised rulings on the afternoon decision sheet and the E7 journeys](./architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), 2026-12-12 | The Architect; the text prepared by an adviser as proposed rulings | As the record below, with the nine numbered section lines made headings; supersedes the record below where they differ |
+| [Rulings on the afternoon decision sheet](./architect-rulings-2026-12-12-afternoon-decision-sheet.md), 2026-12-12 | The Architect; the text prepared by an adviser as proposed rulings | Recorded verbatim by a dispatching agent session and copied by the curator session; the dispatching session's preface replaced by a note, the title and group lines made headings, the adviser's designation replaced by a neutral phrase |
+| [Charter: knowledge, composition and delegated judgement (design transfer)](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md), 2026-12-12 | An adviser, from a design conversation with the Architect; the Architect endorsed the distinctions named in its section 11 | Recorded verbatim by a dispatching agent session and copied by the curator session; designations replaced by neutral phrases, four links to a system outside this repository replaced by a neutral phrase |
+| [Capability before integration (architectural debrief)](./design-debrief-2026-12-12-capability-before-integration.md), 2026-12-12 | An adviser, relaying the Architect's clarification of 14:22 CET that day; the Architect's own words are not in it | Recorded verbatim by a dispatching agent session and copied by the curator session; designations replaced by neutral phrases, two diagram identifiers renamed so that it renders, one link to a system outside this repository replaced by a neutral phrase |
+| [Recover the purpose (operational debrief)](./operational-debrief-2026-12-12-recover-the-purpose.md), 2026-12-12 | An adviser, for relay by the Architect to the productivity stack; the Architect's own words are not in it | As the record above, with designations replaced by neutral phrases |
+| [Rulings on intellectual representation](./architect-rulings-2026-12-12-intellectual-representation.md), 2026-12-12 | The Architect, after decision support from an adviser | As the record below |
+| [Rulings on applicable-environment semantics](./architect-rulings-2026-12-12-applicable-environment-semantics.md), 2026-12-12 | The Architect, after decision support from an adviser | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from the rulings' first line, designations replaced by neutral phrases in square brackets with the authority line keeping its role |
+| [Operation Enlightened Kitty commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged, title a heading one level lower, designations of agents and advisers replaced by neutral phrases in square brackets; the commissioning authority line kept as given |
+| [Rulings on the release runway](./architect-rulings-2026-12-12-release-runway.md), 2026-12-12 | The Architect, after decision support from an adviser | As the rulings on applicable-environment semantics |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle
@@ -170,7 +192,7 @@ identifiable from the founding sources (C-05).
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md), 2026-11-29, "Draft — not ratified" | The Architect and an adviser | Supplied by the Architect with the assignment below, committed verbatim in pull request #3; the PDF is not committed; advisers' designations replaced by neutral phrases at the Architect's instruction ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
-| [Preference-driven Charter composition proposal](./charter-composition-proposal.md), 2026-12-03, "Direction endorsed; detailed semantics, schema and allocation remain candidates" | The Architect and an adviser (named in the document as "Captain and [the Navigator]") | Supplied by the Architect with the assignment below, committed verbatim with its three illustrations; the PDF is not committed; advisers' designations replaced by neutral phrases at the Architect's instruction ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
+| [Preference-driven Charter composition proposal](./charter-composition-proposal.md), 2026-12-03, "Direction endorsed; detailed semantics, schema and allocation remain candidates" | The Architect and an adviser (named in the document as "[the Architect] and [the Navigator]") | Supplied by the Architect with the assignment below, committed verbatim with its three illustrations; the PDF is not committed; advisers' designations replaced by neutral phrases at the Architect's instruction ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
 
 Kept with them, as records of the assignments and not proposals:
 

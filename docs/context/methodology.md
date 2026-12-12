@@ -2,7 +2,7 @@
 title: Objective & Collaboration-Driven Development (OCDD)
 description: OCDD, Wayfinder's approved principal methodology - definition, seven principles, relation to other approaches and the architecture, application to Wayfinder, limits.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Context
 kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, historical-calcification, candidate]
@@ -18,6 +18,7 @@ audience:
 related:
   - context/methodology-in-practice
   - context/vision
+  - context/sense-making-meta-model
   - context/principles
   - operations/ways-of-working
   - architecture/domain/undertakings-and-coordination
@@ -398,6 +399,19 @@ How the concepts are placed, and how their lifetimes differ, is on
 [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md).
 Differences from earlier Wayfinder pages are registered on the
 [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
+
+### Conceptual foundation
+
+The Architect has identified their
+[Sense-making meta model](./sense-making-meta-model.md) as "a guiding
+conceptual foundation for Wayfinder, Charter and the broader OCDD
+approach" ([direction of 12 December 2026](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+part 1). It shows how current context, values and fundamental laws drive
+creeds and behaviours, and how behaviours, context and laws bring about
+effects. It is a way of thinking about why actors act as they do, not a
+software component model. Its bearing on OCDD is that judgement in
+circumstances belongs to the actor, and that following a creed is not the
+same as achieving an effect.
 
 ## Wayfinder's dual purpose
 

@@ -2,7 +2,7 @@
 title: "Operation Rosetta: assignment and Amendment 1"
 description: Historical record - the Architect's assignment for Operation Rosetta and its first amendment, verbatim, as given on 2026-11-30.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, operation-rosetta, historical-evidence]
@@ -240,4 +240,4 @@ All original research constraints remain in force.
 
 ---
 
-note: kira is the external agentic assistant reviewing and scrutinozing your work
+note: [designation] is the external agentic assistant reviewing and scrutinozing your work

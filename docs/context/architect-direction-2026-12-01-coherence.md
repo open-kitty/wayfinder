@@ -25,8 +25,8 @@ related:
 > adjusted: numbered section titles and sub-titles are headings, the two
 > two-column lists are tables, and the two diagrams are fenced. Where the
 > original names the Architect's external advisers, the name is replaced by a
-> bracketed neutral phrase, at the Architect's earlier request; "the Captain"
-> is the Architect. This page is not edited to track later decisions. It is a
+> bracketed neutral phrase, at the Architect's earlier request; the Architect's informal designation is replaced by "[the Architect]",
+> at the Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page is not edited to track later decisions. It is a
 > later direction of the Architect, not a founding source
 > ([source records](./founding-sources.md)). It ratifies no design and changes
 > no accepted ADR.
@@ -166,9 +166,9 @@ First Light should continue investigating its outstanding product decisions and 
 
 ### Background
 
-The Captain[, and two advisers,] have independently discussed a recurring pattern in the development of Spec Kitty.
+[The Architect][, and two advisers,] have independently discussed a recurring pattern in the development of Spec Kitty.
 
-The Captain's original hypothesis is that agents achieve local objectives without sufficiently accounting for the architectural consequences of their decisions.
+[The Architect]'s original hypothesis is that agents achieve local objectives without sufficiently accounting for the architectural consequences of their decisions.
 
 Wayfinder's historical investigation, [an adviser]'s Legacy investigations, and recent runner behaviour provide reasons to investigate this hypothesis further.
 
@@ -327,7 +327,7 @@ Distinguish decisions requiring product or architectural authority from decision
 
 When escalating a product decision, explain the operational scenario, intended behaviour, relevant guarantees, competing responsibilities, and consequences of the available alternatives.
 
-Do not require the Captain to reconstruct incidental implementation machinery to exercise product judgement.
+Do not require [the Architect] to reconstruct incidental implementation machinery to exercise product judgement.
 
 Equally, do not force legitimate infrastructure decisions into artificial domain terminology.
 
@@ -370,7 +370,7 @@ Make the architectural coherence concern discoverable from the strategic directi
 
 Keep the following distinct:
 
-- The Captain's confirmed purpose and strategic direction for Wayfinder.
+- [The Architect]'s confirmed purpose and strategic direction for Wayfinder.
 - The behavioural observations and working hypothesis.
 - Candidate interventions.
 - Research findings.

@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of shared ways of working - offering, selection and activation, values, adherence and proportionate enforcement, authority, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, intended-architecture]
@@ -28,6 +28,8 @@ related:
   - context/glossary
   - context/architect-direction-2026-12-08-charter-cartography
   - context/architect-direction-2026-12-01-wayfinder-and-charter
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/sense-making-meta-model
 sidebar:
   order: 5
 ---
@@ -111,6 +113,58 @@ tiers of governance; it need not match the organisation's hierarchy
 (**Candidate**: reported as a clarification of 1 December 2026 only by the
 [founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
 no committed source record states it).
+
+## A deterministic service, judgement with actors
+
+In this section "Charter" is the logical responsibility and the service
+that realises it. The statements quoted are the Architect's
+([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+part 2, section 2, and part 3, section 2) and are **Decided**.
+
+"Charter shall remain a purely deterministic service. It shall not contain
+an AI or reasoning component responsible for interpreting environmental
+forces, determining practical suitability or exercising judgement."
+
+Charter may provide:
+
+- intellectual offerings and their relationships;
+- deterministic graph traversal and resolution;
+- explicit applicability conditions;
+- established selections and obligations;
+- structured information supporting assessment;
+- deterministic calculations and constraint evaluation.
+
+"Actors, whether human or agent, remain responsible for interpreting the
+circumstances, assessing applicability and suitability where judgement is
+required, and deciding which approaches to use within their delegated
+authority."
+
+Four distinctions follow (**Decided**):
+
+- applicability and suitability are distinct (part 2, section 2);
+- suitability does not imply obligation (part 1, and part 2, section 2);
+- unfavourable circumstances do not automatically imply prohibition (part 1);
+- recommendations do not independently confer authority (part 1).
+
+The terms are in the
+[glossary](../../context/glossary.md#environmental-forces-and-judgement).
+On resolution (**Decided**, part 1): "Environmental forces, values and
+artefact relationships may inform establishment and operational
+resolution." That the judgement they inform is the actor's is a reading
+(*Candidate*). The Architect's
+[Sense-making meta model](../../context/sense-making-meta-model.md) is the
+conceptual foundation for this reading, not a design of it.
+
+On deployment (**Decided**, part 3, section 2): "Independent Charter
+deployment is endorsed. The deployer should determine the service
+lifecycle. Core-managed startup may remain a supported deployment
+arrangement, but must not be an architectural prerequisite." And: "Do not
+assume that the tool consuming an intellectual artefact must own or publish
+that artefact."
+
+What this leaves open, including the semantic collaboration contracts and
+where normative force comes from, is on the
+[worklist](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
 
 ## Responsibilities
 
@@ -521,6 +575,9 @@ working held as a page, useful with no tooling at all.
   sections 3.2, 3.7 and 8: the domain's concerns and its boundary with the
   organisation.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
+  the deterministic boundary, the distinctions of judgement and independent
+  deployment; the [Sense-making meta model](../../context/sense-making-meta-model.md).
 - [Preference-driven Charter composition](../../plans/charter-composition/README.md):
   design material on interviews and candidate guarantees.
 - How this page was reconciled, the earlier Charter pages and the

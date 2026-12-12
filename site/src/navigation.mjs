@@ -102,6 +102,8 @@ export const sidebar = [
     // The principal methodology (the Architect's direction of 2026-12-11) and its worked examples.
     page('Methodology (OCDD)', 'context/methodology'),
     page('OCDD in practice', 'context/methodology-in-practice'),
+    // A conceptual foundation named by the Architect on 2026-12-12.
+    page('Sense-making meta model', 'context/sense-making-meta-model'),
     page('Glossary', 'context/glossary'),
     // Listed, not generated: the hub's reading order is not file-name order.
     group('Audiences', [
@@ -131,6 +133,17 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Revised rulings: afternoon sheet and E7 journeys', 'context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys'),
+        page('12 Dec · Rulings on the afternoon decision sheet', 'context/architect-rulings-2026-12-12-afternoon-decision-sheet'),
+        page('12 Dec · Knowledge, composition and judgement (transfer)', 'context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement'),
+        page('12 Dec · Recover the purpose (debrief)', 'context/operational-debrief-2026-12-12-recover-the-purpose'),
+        page('12 Dec · Capability before integration (debrief)', 'context/design-debrief-2026-12-12-capability-before-integration'),
+        page('12 Dec · Authorisation of Enlightened Kitty I-1', 'context/architect-authorisation-2026-12-12-enlightened-kitty-i1'),
+        page('12 Dec · Rulings on intellectual representation', 'context/architect-rulings-2026-12-12-intellectual-representation'),
+        page('12 Dec · Operation Enlightened Kitty commission', 'context/architect-direction-2026-12-12-operation-enlightened-kitty'),
+        page('12 Dec · Rulings on applicable-environment semantics', 'context/architect-rulings-2026-12-12-applicable-environment-semantics'),
+        page('12 Dec · Rulings on the release runway', 'context/architect-rulings-2026-12-12-release-runway'),
+        page('12 Dec · Sense-making and Charter boundary', 'context/architect-direction-2026-12-12-sense-making-and-charter-boundary'),
         page('12 Dec · Answers to the First Assembly referral', 'context/architect-answers-2026-12-12-first-assembly'),
         page('11 Dec · Clear Deck disposition', 'context/architect-disposition-2026-12-11-clear-deck'),
         page('11 Dec · Answers to the Clear Deck referral', 'context/architect-answers-2026-12-11-clear-deck'),
@@ -299,6 +312,9 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-12 Rulings on the afternoon decision sheet', 'changelog/2026-12-12-afternoon-decision-sheet'),
+    page('2026-12-12 Enlightened Kitty rulings and authorisation', 'changelog/2026-12-12-rulings-enlightened-kitty'),
+    page('2026-12-12 Sense-making and Charter boundary', 'changelog/2026-12-12-sense-making-and-charter-boundary'),
     page('2026-12-12 Operation First Assembly', 'changelog/2026-12-12-operation-first-assembly'),
     page('2026-12-11 Operation Clear Deck', 'changelog/2026-12-11-operation-clear-deck'),
     page('2026-12-11 Operation Hidden Treasure', 'changelog/2026-12-11-operation-hidden-treasure'),

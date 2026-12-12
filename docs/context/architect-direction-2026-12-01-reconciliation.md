@@ -25,7 +25,7 @@ related:
 > eight numbered section titles are headings. Editorial substitutions are
 > made, each in square brackets: a private reference store is named by a
 > neutral phrase, and the designation of one adviser is replaced by one. The designations
-> K1 and K6 are the original's; "the Captain" is the Architect. The collection itself is not committed: it is "a curated input to
+> K1 and K6 are the original's; the Architect's informal designation is replaced by "[the Architect]", at the Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). The collection itself is not committed: it is "a curated input to
 > Wayfinder, not a new normative authority", it carries private provenance,
 > and its content is integrated into the existing pages, each statement with
 > its standing. This page is not edited to track later decisions. It is a
@@ -86,7 +86,7 @@ Pay particular attention to:
 - Independent Charter utility, exploratory composition, and subsequent integration.
 - The separation between Legacy qualification and successor architecture.
 
-The Captain's confirmed direction is that Core adapts to the intended Charter and Events contracts.
+[The Architect]'s confirmed direction is that Core adapts to the intended Charter and Events contracts.
 
 [The adviser]'s proposed generalisation to other consumers and governed ecosystem contracts remains a recommendation pending explicit approval. Do not silently broaden the accepted scope.
 
@@ -168,7 +168,7 @@ Provide:
 - A reconciled Wayfinder documentation update in a draft PR.
 - Integrated and validated diagrams.
 - A concise account of material additions, corrections, and contradictions.
-- Any architectural decisions genuinely requiring the Captain's judgement.
+- Any architectural decisions genuinely requiring [the Architect]'s judgement.
 - A research synthesis correlating the behavioural hypothesis with existing evidence, including counterexamples and evidence limitations.
 
 Use proportionate independent review and existing documentation validation.

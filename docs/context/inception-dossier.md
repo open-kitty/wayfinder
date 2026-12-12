@@ -402,7 +402,7 @@ recovery; ledger and artefact storage; component allocation and verification
 bindings; packaging and deployment after logical design. These are review topics,
 not mandatory inception gates.
 
-**Source and scope.** Based on the Captain/[an adviser] architectural discussions,
+**Source and scope.** Based on [the Architect]/[an adviser] architectural discussions,
 founding README, inception hand-off, contribution addendum and reported closing
 debrief. The investigation source and twelve dialectic papers were reportedly
 pushed at 49664f99f8; consult the durable research records for evidence. This

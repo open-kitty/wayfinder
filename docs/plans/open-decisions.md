@@ -14,6 +14,7 @@ related:
   - context/architect-direction-2026-12-11-clear-deck
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-answers-2026-12-12-first-assembly
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
 sidebar:
   order: 2
 ---
@@ -303,6 +304,65 @@ Sources: UK-18, UK-38; D-04, D-05; Hidden Treasure evolutionary options,
 section 1.
 
 ## Can wait for solution design
+
+### Charter matters left open on 12 December 2026
+
+**Decided**
+([direction of 12 December 2026](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+parts 2 and 3): Charter remains a purely deterministic service, and "actors,
+whether human or agent, remain responsible for interpreting the
+circumstances, assessing applicability and suitability where judgement is
+required, and deciding which approaches to use within their delegated
+authority"; independent Charter deployment is endorsed, with the deployer
+determining the service lifecycle and Core-managed startup a supported
+arrangement but not a prerequisite; "Do not assume that the tool consuming
+an intellectual artefact must own or publish that artefact." See
+[a deterministic service, judgement with actors](../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors).
+No change to the 4.0/5.0 release planning is authorised.
+
+**Left open for further design**, in the direction's words:
+
+- "D-A: semantic collaboration contracts." It bears on
+  [the contracts Core adapts to](#the-contracts-core-adapts-to).
+- "D-C: normative force, contextual preferences and requester discretion."
+- "D-M: ownership and portability of intellectual workflow artefacts."
+- "Selection of the initial integration responsibility and transitional
+  activation arrangement."
+- "Selection of the first dedicated non-software consumer."
+
+The identifiers D-A, D-C and D-M are those of the decision support
+prepared for the supplementary commission of 12 December 2026, kept with
+its alternatives and recommendations in the
+[productivity stack record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md).
+They are not this page's earlier D-01 to D-16. The recommendations there
+are advice, not decisions.
+
+**Scenario.** "The COBOL-to-Java migration book discussed with [the
+Architect's delegate] will serve as a representative mixed-domain
+collaboration scenario." It is not yet described in the reference.
+
+**Affected by the deterministic boundary.** Five *Candidate* exchanges
+on the [Charter domain](../architecture/domain/charter-domain.md#collaboration)
+were written before the direction and give the Charter domain a share in
+judging suitability: X-37 (Candidate Charter), X-38 (Approach
+recommendation: "Which applicable approaches suit the situation, and
+why"), X-42 (Selection advice request: "Which ways of working suit
+this context?"), X-39 (Tension explanation: "what each choice would
+cost", a trade-off assessment) and X-40 (Reassessment notice: "may make a
+selection or activation unsuitable"). The "unsuitable" notification
+bullet in the Charter domain's list of notifications and the glossary row
+"Value-informed selection" ("identify suitable approaches") are affected
+in the same way. They are not rewritten here. A reading consistent with
+the direction, offered for the Architect to confirm: Charter returns
+structured information and deterministic consequences only, and the actor
+assesses suitability. Other pages that conflate applicability and
+suitability are read the same way until revised.
+
+**Depends on it.** The first integration of Charter with a consumer;
+carrying force in Charter's answers; the recalibration of Open-Packs
+content; separating one tool's workflow content from shared offerings.
+
+Sources: the direction of 12 December 2026, part 3, section 2.
 
 ### Recipes and binding governance in Charter
 
