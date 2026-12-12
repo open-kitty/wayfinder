@@ -133,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Clarification on AI-assisted establishment', 'context/architect-clarification-2026-12-12-ai-assisted-establishment'),
         page('12 Dec · Revised rulings: afternoon sheet and E7 journeys', 'context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys'),
         page('12 Dec · Rulings on the afternoon decision sheet', 'context/architect-rulings-2026-12-12-afternoon-decision-sheet'),
         page('12 Dec · Knowledge, composition and judgement (transfer)', 'context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement'),
@@ -314,6 +315,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-12 Clarification on AI-assisted establishment', 'changelog/2026-12-12-ai-assisted-establishment'),
     page('2026-12-12 Rulings on the afternoon decision sheet', 'changelog/2026-12-12-afternoon-decision-sheet'),
     page('2026-12-12 Enlightened Kitty rulings and authorisation', 'changelog/2026-12-12-rulings-enlightened-kitty'),
     page('2026-12-12 Sense-making and Charter boundary', 'changelog/2026-12-12-sense-making-and-charter-boundary'),
