@@ -315,6 +315,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-12 Dispatcher habits', 'changelog/2026-12-12-dispatcher-habits'),
     page('2026-12-12 Clarification on AI-assisted establishment', 'changelog/2026-12-12-ai-assisted-establishment'),
     page('2026-12-12 Rulings on the afternoon decision sheet', 'changelog/2026-12-12-afternoon-decision-sheet'),
     page('2026-12-12 Enlightened Kitty rulings and authorisation', 'changelog/2026-12-12-rulings-enlightened-kitty'),
