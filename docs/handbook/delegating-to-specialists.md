@@ -2,7 +2,7 @@
 title: Delegating to specialists
 description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, and three distinctions that keep it honest.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12
 type: Guide
 kind: Reference
 tags: [handbook, delegation, orchestration, coordination]
@@ -72,6 +72,23 @@ Three distinctions keep the arrangement honest:
   further Objectives (I-07). A dispatcher delegates within what was
   delegated to it
   ([decision authority](../architecture/domain/organisational-domain.md#decision-authority)).
+
+Four habits keep the arrangement productive rather than busy
+(Operation Less Bollocks, Architect, 12 December 2026):
+
+- **Try before estimating.** Where a bounded experiment or implementation is
+  safe and authorised, do it instead of forecasting its difficulty. An
+  agent-day is not an engineer-day, and extra effort alone is not a reason
+  to defer a coherent capability.
+- **Delegate outcomes, not sequences.** Hand over the purpose, the relevant
+  expectations and the authority; let the specialist settle ordinary
+  engineering questions.
+- **Value what is established, not what is written.** A short, evidenced
+  conclusion is a complete deliverable. Ask for analysis only when it
+  would change a decision.
+- **Report what exists.** Keep apart what is implemented and demonstrated,
+  what is merged but unshown, and what is only specified, prototyped or
+  unmerged.
 
 A dispatcher that hands the whole of an allocated Work Package to a
 specialist stays responsible for it; the specialist performs an attempt
