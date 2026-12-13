@@ -133,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('13 Dec · Confirmation of Option A', 'context/architect-confirmation-2026-12-13-option-a'),
         page('13 Dec · Proportionate review and corroboration', 'context/architect-definition-2026-12-13-proportionate-review-and-corroboration'),
         page('12 Dec · Rulings on B2 and B3', 'context/architect-rulings-2026-12-12-b2-b3'),
         page('12 Dec · Clarification on AI-assisted establishment', 'context/architect-clarification-2026-12-12-ai-assisted-establishment'),
@@ -317,6 +318,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-13 Confirmation of Option A', 'changelog/2026-12-13-option-a-confirmation'),
     page('2026-12-13 Reconciliation with the Evolutionary Bridge research', 'changelog/2026-12-13-clear-bearings-reconciliation'),
     page('2026-12-13 Proportionate review and corroboration', 'changelog/2026-12-13-proportionate-review-and-corroboration'),
     page('2026-12-13 Verified on active pages', 'changelog/2026-12-13-verified-on-active-pages'),

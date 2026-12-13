@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-13T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -755,12 +755,18 @@ Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 
 ### Who holds the legality of a change of standing
 
-**Candidate; nothing decided in Wayfinder.** From operator-supplied
-records of 13 December 2026, not held in this repository, the Architect
-is *relayed* as having ratified, on Core issue 8177, that ordinary review
-rejection is a legitimate unforced transition. If confirmed, that settles
-one rule. It names no holder, and it leaves a
-late rejection able to reopen finished work in one case.
+**Decided in part** ([the Architect's confirmation of 13 December
+2026](../context/architect-confirmation-2026-12-13-option-a.md)): "Option A remains the approved direction."
+"Ordinary, legitimate review rejection should not require exceptional
+force. Preserve applicable actor authorisation, reason and
+review-reference requirements, and assess compatibility across
+consumers." "Distinguish: Domain lifecycle legality. Actor
+authorisation. Event admissibility against the current authoritative
+state." Left open by it: "The exact rejection-edge semantics, including
+"for_review → planned", and exceptional continuity behaviour require
+explicit reconciliation." It does not name who holds the legality, and
+"does not change the current deferral of Events integration or authorise
+publication."
 
 **Decision required.** Which responsibility owns the rule for which
 changes of a Work Package's standing are allowed: the coordinating
@@ -776,7 +782,8 @@ departure", and a late exceptional change can reopen finished work.
 **Alternatives.**
 
 - *The Events contract conforms to the coordinating software's rule.*
-  Smallest change; relayed as chosen for this one rule. The holder stays
+  Smallest change; chosen for this one rule (Option A, confirmed
+  above). The holder stays
   unnamed.
 - *The coordinating software conforms to the Events contract.* One wire
   rule. Ordinary rejection stays marked as an exception.
