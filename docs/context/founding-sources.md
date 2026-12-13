@@ -38,6 +38,7 @@ related:
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-rulings-2026-12-12-b2-b3
   - context/architect-definition-2026-12-13-proportionate-review-and-corroboration
+  - context/architect-confirmation-2026-12-13-option-a
   - context/architect-clarification-2026-12-12-ai-assisted-establishment
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
@@ -175,6 +176,7 @@ Approving a page or a decision record remains the separate act of
 | [Authorisation of Enlightened Kitty I-1](./architect-authorisation-2026-12-12-enlightened-kitty-i1.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from its first line, the adviser's designation replaced by a neutral phrase in square brackets |
 | [Revised rulings on the afternoon decision sheet and the E7 journeys](./architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), 2026-12-12 | The Architect; the text prepared by an adviser as proposed rulings | As the record below, with the nine numbered section lines made headings; supersedes the record below where they differ |
 | [Clarification on AI-assisted establishment, values and Creeds](./architect-clarification-2026-12-12-ai-assisted-establishment.md), 2026-12-12 | The Architect, with an adviser | Typed by the Architect directly into an agent session's conversation, with one image; relayed to the curator session and checked against that session's transcript; text unchanged apart from headings, paragraph breaks and a neutral designation; the image committed unchanged with a transcription |
+| [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md), 2026-12-13 | The Architect | Typed directly into the conversation of the agent session landing Wayfinder pull requests; text unchanged |
 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md), 2026-12-13 | The Architect | Given in a dispatching agent session's conversation and relayed to the agent session that recorded it; checked against that session's transcript by the curator session, which supplied the full message; text unchanged, the title line and a section after the definition made headings |
 | [Rulings on B2 and B3: tokens, authority and composition](./architect-rulings-2026-12-12-b2-b3.md), 2026-12-12 | The Architect | Given in a dispatching agent session's conversation; relayed in part to the curator session, which copied the full message from that session's transcript; text unchanged |
 | [Rulings on the afternoon decision sheet](./architect-rulings-2026-12-12-afternoon-decision-sheet.md), 2026-12-12 | The Architect; the text prepared by an adviser as proposed rulings | Recorded verbatim by a dispatching agent session and copied by the curator session; the dispatching session's preface replaced by a note, the title and group lines made headings, the adviser's designation replaced by a neutral phrase |
