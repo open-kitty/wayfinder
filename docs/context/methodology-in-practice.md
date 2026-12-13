@@ -2,7 +2,7 @@
 title: OCDD in practice
 description: Six illustrative applications of OCDD from a typo correction to a regulated release, how Wayfinder's own undertakings were run, and a critical challenge of the methodology.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-13T00:00:00Z
 type: Context
 kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, scenarios, critical-review, candidate]
@@ -293,6 +293,11 @@ These are from the record. They are the more useful half of the case study.
   [reconciliation page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-and-wayfinders-own-practice)).
   The directive says: "Do not describe delegated review as independent
   without explaining its actual independence."
+  *Candidate* reading, since the Architect's
+  [definition of 13 December 2026](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md):
+  sharing a session, model or archive did not by itself make those reviews
+  less independent; what mattered was describing what each review
+  actually did ("Report meaningful limitations, not ritual disclaimers").
 - **Some things could not be checked.** A separate investigation's findings
   reached Independent Lives only as a paraphrase relayed by their writer,
   which "A reader cannot check". The directive's text "could not be compared

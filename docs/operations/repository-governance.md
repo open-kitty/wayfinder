@@ -138,9 +138,15 @@ existing guidance conflicts with the directive, the directive wins. The
 this change. No conflict with them was found. One passage is read in the
 directive's light: the reviewers of an "adversarial squad" under
 [Challenge and independent scrutiny](./ways-of-working.md#challenge-and-independent-scrutiny)
-are called independent only with a statement of how independent they
-actually are, for example whether they share a model, a brief or a
-commissioning session.
+are described by the review they actually performed, with its limitations
+where these materially affect confidence in the conclusions. *Candidate*
+reading: sharing a model, a brief or a commissioning session does not by
+itself make a review not independent, and differing in them does not by
+itself make it independent. The definition: "Independence is a characteristic of an assessment and its
+relationship to the work being assessed, not an intrinsic characteristic
+of the reviewer" (**Decided**, the Architect's definition of 13 December
+2026 of
+[proportionate review and corroboration](../context/architect-definition-2026-12-13-proportionate-review-and-corroboration.md)).
 
 **It adds no artefact.** No attestation, checklist, check or report is
 introduced to show adherence. The existing checks and the
