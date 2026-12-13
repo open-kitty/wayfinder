@@ -317,6 +317,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-13 Reconciliation with the Evolutionary Bridge research', 'changelog/2026-12-13-clear-bearings-reconciliation'),
     page('2026-12-13 Proportionate review and corroboration', 'changelog/2026-12-13-proportionate-review-and-corroboration'),
     page('2026-12-13 Verified on active pages', 'changelog/2026-12-13-verified-on-active-pages'),
     page('2026-12-13 Doc Kitty 0.8.0', 'changelog/2026-12-13-doc-kitty-0-8-0'),

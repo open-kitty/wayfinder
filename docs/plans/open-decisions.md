@@ -753,6 +753,49 @@ more than once.
 
 Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 
+### Who holds the legality of a change of standing
+
+**Candidate; nothing decided in Wayfinder.** From operator-supplied
+records of 13 December 2026, not held in this repository, the Architect
+is *relayed* as having ratified, on Core issue 8177, that ordinary review
+rejection is a legitimate unforced transition. If confirmed, that settles
+one rule. It names no holder, and it leaves a
+late rejection able to reopen finished work in one case.
+
+**Decision required.** Which responsibility owns the rule for which
+changes of a Work Package's standing are allowed: the coordinating
+software's own machine, the Events contract, or a domain responsibility
+that both express.
+
+**Why it matters.** Two components each hold the rule today, and each
+names the other as its source. For a move back to "planned" they differ:
+one treats it as ordinary on evidence, the other requires an exceptional
+flag. The exceptional flag then means both "a rejection" and "a
+departure", and a late exceptional change can reopen finished work.
+
+**Alternatives.**
+
+- *The Events contract conforms to the coordinating software's rule.*
+  Smallest change; relayed as chosen for this one rule. The holder stays
+  unnamed.
+- *The coordinating software conforms to the Events contract.* One wire
+  rule. Ordinary rejection stays marked as an exception.
+- *A domain responsibility owns the meaning and both express it*, as
+  [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)
+  asks. Nobody holds it yet.
+
+**Recommendation.** Name the holder before the two tables are unified.
+Keep legality, authorisation and admissibility against recorded state
+apart whatever is chosen
+([three concerns](../architecture/domain/work-packages-and-execution.md#endings-and-what-follows)).
+
+**Depends on it.** One source for the transition table; whether
+admissibility becomes a guarantee; the Events semantic contract.
+
+Sources: the
+[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md),
+sections A and F, with its limits; Core issue 8177.
+
 ### Approval in Wayfinder beyond ADR-0001
 
 **Decision required.** Four points

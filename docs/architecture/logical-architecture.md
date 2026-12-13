@@ -320,7 +320,13 @@ with ADR-0005):
   [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
   section 3).
 - **Events.** The intended Events contract is not yet described in
-  Wayfinder, and this page does not describe it. Core is not required to
+  Wayfinder, and this page does not describe it. What is missing is the
+  *semantic* contract: which domain responsibility owns each meaning the
+  events carry. A *technical* contract exists in the Events repository
+  and is reported as extensive and tested (envelope, conformance
+  fixtures, a bounded version pin); it is evidence, and it does not
+  supply the meanings
+  ([reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#f-across-domains)). Core is not required to
   conform to an intended Events contract that has not been sufficiently
   described
   ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
