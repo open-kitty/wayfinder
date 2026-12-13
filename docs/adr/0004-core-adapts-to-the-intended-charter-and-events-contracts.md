@@ -3,6 +3,9 @@ title: "ADR-0004: Core adapts to the intended Charter and Events contracts"
 description: "Accepted - Core adapts to the intended Charter and Events contracts; the wider principle behind it is adopted with a qualification and kept distinct."
 doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-01T00:00:00Z
 type: ADR
 kind: ADR
 tags: [contracts, responsibility, adaptation, core, charter, events, planning]
@@ -83,6 +86,7 @@ section 1, require. No decision text changed.
 | 2026-12-11 | The pointer note to ADR-0005 added to Status, on the Architect's instruction given in answer to Operation Clear Deck's referral. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-01), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
 
 ## Context
 

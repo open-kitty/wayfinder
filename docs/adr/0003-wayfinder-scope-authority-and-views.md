@@ -3,6 +3,9 @@ title: "ADR-0003: Wayfinder's scope, authority and architectural views"
 description: "Accepted: replaces the three perspectives of ADR-0001 §4 with a separate scope, authority and view; the rest of ADR-0001 stands as decided."
 doc_status: active
 updated: 2026-11-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-11-29T00:00:00Z
 type: ADR
 kind: ADR
 tags: [scope, authority, architectural-views, knowledge-lifecycle]
@@ -36,6 +39,7 @@ section 1, require. No decision text changed.
 | Date | Correction | Where |
 |---|---|---|
 | 2026-12-11 | The target of the D-03 link in References changed to `#settled-earlier`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
 
 ## Context
 

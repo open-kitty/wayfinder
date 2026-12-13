@@ -3,6 +3,9 @@ title: "ADR-0001: Architectural authority and the knowledge lifecycle"
 description: "Accepted: how Wayfinder knowledge moves from proposal to approval, the single act that confers authority, and what never does."
 doc_status: active
 updated: 2026-11-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-11-29T00:00:00Z
 type: ADR
 kind: ADR
 tags: [authority, approval, knowledge-lifecycle]
@@ -43,6 +46,15 @@ This record is now immutable: change it only by superseding it.
 > semantic meaning it expresses. This note is a pointer; the record's text
 > is unchanged.
 
+> Note, 13 December 2026: Consequences says that Doc Kitty does not check
+> that an `active` page carries a human `verified` entry. That check now
+> exists for presence: the docs charter
+> ([`docs/_meta/charter.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/charter.yaml))
+> requires `verified` on every `active` page, and the docs checks fail
+> without it. It does not check that the entry names the Architect; that
+> still relies on review. This note is a pointer; the record's text is
+> unchanged.
+
 The perspectives of §4 are superseded by
 [ADR-0003](./0003-wayfinder-scope-authority-and-views.md); the provisions are listed there.
 
@@ -61,6 +73,8 @@ correction changes how the record is maintained, never what was decided.
 | 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3) |
 | 2026-12-11 | Five link targets on the open-decisions page changed, because that page was reorganised into one worklist: the D-01 link (Context) now points to `#settled-earlier`; the four D-12 links (§2, §4, Risks, Alternatives) now point to `#approval-in-wayfinder-beyond-adr-0001`. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | A pointer note added to Status: §7 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks. No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
+| 2026-12-13 | The pointer note on the `verified` check added to Status. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
 
 ## Context
 

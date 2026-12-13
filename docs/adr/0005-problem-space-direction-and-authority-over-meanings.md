@@ -3,6 +3,9 @@ title: "ADR-0005: Problem-space direction and authority over meanings"
 description: "Accepted: the four decisions of 2026-12-11 on direction, authority over meanings, work semantics and placement roles; qualifies ADR-0004 Part A for Events."
 doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-11T00:00:00Z
 type: ADR
 kind: ADR
 tags: [direction, authority, contracts, work-semantics, placement]
@@ -54,6 +57,14 @@ the qualification of
 [ADR-0004](./0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
 is for "Events only". [ADR-0002](./0002-founding-logical-architecture.md)
 is withdrawn in favour of this record, as answer 1 states.
+
+**Editorial corrections.** Recorded as the Architect's
+[rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
+section 1, require. No decision text changed.
+
+| Date | Correction | Where |
+|---|---|---|
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
 
 ## Context
 

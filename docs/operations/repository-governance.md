@@ -160,6 +160,14 @@ workflow, and runs:
 | ADR index matches the ADR files | `dockitty-adr-index --check` |
 | ADR numbers are unique | `dockitty-adr-index --check-ids` |
 
+The frontmatter check also applies the docs charter,
+[`docs/_meta/charter.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/charter.yaml):
+a page whose `doc_status` is `active` must carry a `verified` entry, the
+approval stamp of
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2.
+The check is for presence only; that the entry names the Architect is still
+checked in review. The site build applies the same rule.
+
 It builds no site and publishes nothing. It installs the toolkit alone, into a
 temporary directory, without `site/package-lock.json`: the toolkit's version is
 pinned, but the versions of the toolkit's own dependencies are resolved at
