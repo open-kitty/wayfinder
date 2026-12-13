@@ -316,6 +316,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-13 Verified on active pages', 'changelog/2026-12-13-verified-on-active-pages'),
     page('2026-12-13 Doc Kitty 0.8.0', 'changelog/2026-12-13-doc-kitty-0-8-0'),
     page('2026-12-12 Rulings on B2 and B3', 'changelog/2026-12-12-rulings-b2-b3'),
     page('2026-12-12 Dispatcher habits', 'changelog/2026-12-12-dispatcher-habits'),

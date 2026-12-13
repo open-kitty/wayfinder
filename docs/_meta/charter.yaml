@@ -1,0 +1,8 @@
+# Documentation charter for this docs tree (doc-kitty ADR-0042, ADR-0088).
+# It carries one rule today: a page whose doc_status is `active` must carry a
+# `verified` entry, the approval stamp of ADR-0001 §2. The check is for
+# presence only; it does not check who the stamp names. Sections stay in
+# _meta/sections.yaml.
+required_fields:
+  when_status:
+    active: [verified]

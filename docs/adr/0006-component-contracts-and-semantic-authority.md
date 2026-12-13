@@ -3,6 +3,9 @@ title: "ADR-0006: Component contracts and semantic authority"
 description: "A component owns its technical contract, a domain responsibility owns the meaning it expresses; reconciles ADR-0001, ADR-0004 and ADR-0005."
 doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-11T00:00:00Z
 type: ADR
 kind: ADR
 tags: [authority, contracts, components, event-mediation, charter]
@@ -37,6 +40,14 @@ that instruction, which was given before the Architect had read the
 record's text. Confirmation in the pull request that introduces the marker,
 which [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
 §2 provides for, is given by the Architect's review of pull request 28.
+
+**Editorial corrections.** Recorded as the Architect's
+[rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
+section 1, require. No decision text changed.
+
+| Date | Correction | Where |
+|---|---|---|
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
 
 ## Context
 

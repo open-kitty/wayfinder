@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-13 — A verified stamp on every active page](./2026-12-13-verified-on-active-pages.md)
 - [2026-12-13 — Doc Kitty 0.8.0](./2026-12-13-doc-kitty-0-8-0.md)
 - [2026-12-12 — Rulings on B2 and B3](./2026-12-12-rulings-b2-b3.md)
 - [2026-12-12 — Dispatcher habits in the delegation handbook](./2026-12-12-dispatcher-habits.md)
