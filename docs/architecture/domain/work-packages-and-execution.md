@@ -369,12 +369,32 @@ What follows an ending is a decision, not a rule:
 - **After non-acceptance:** a further attempt at the same Work Package, a
   changed Work Package, or abandonment (**Candidate**). Rework is a further
   attempt, not a new piece of work, unless what is intended has changed.
+  **Candidate:** non-acceptance is an ordinary outcome of assessment, not
+  an exception. Recording it needs the judgement, its reason and the
+  authority of whoever judged; it does not need an override of the rules.
+  Where a record marks ordinary non-acceptance as an exceptional act, a
+  reader can no longer tell a rejection from a departure.
 - **After refusal:** the Work Package stands as it was, and may be offered
   or allocated again.
 - **After an Undertaking ends unfulfilled:** useful partial results may be
   kept, and outstanding obligations stay visible. **Candidate:** ending
   discharges nothing; the outcome names what is outstanding and who now
   holds it, last the accountable party.
+
+**Three concerns when a change of standing is recorded** (**Candidate**,
+from the
+[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#a-rejection-authority-and-stale-information)).
+Whether a change is one the domain allows, whether this actor may make
+it, and whether it fits what is recorded now are three questions with
+three answers. A change states what it changes from; if the record has
+moved on, the change is about an earlier state and is not applied.
+*Exceptional authority does not make stale information current:*
+authority answers the second question and may be allowed to override the
+first, and it cannot answer the third. These are concerns, not
+components, and one party may answer all three. Who holds the first is
+[open](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing);
+whether an exceptional override may continue from a state the record has
+left is not addressed.
 
 An actor's silence and a lapsed allocation fall under the
 [five rules](#silence-takeover-and-exclusivity), the first of which is

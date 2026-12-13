@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-13 — Reconciliation with the Evolutionary Bridge research](./2026-12-13-clear-bearings-reconciliation.md)
 - [2026-12-13 — Proportionate review and corroboration](./2026-12-13-proportionate-review-and-corroboration.md)
 - [2026-12-13 — A verified stamp on every active page](./2026-12-13-verified-on-active-pages.md)
 - [2026-12-13 — Doc Kitty 0.8.0](./2026-12-13-doc-kitty-0-8-0.md)

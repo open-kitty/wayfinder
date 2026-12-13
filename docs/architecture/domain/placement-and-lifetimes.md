@@ -134,7 +134,20 @@ is supported. What the user can then rely on:
 - a missing or inaccessible destination is reported distinctly from an
   empty one, in terms the user can act on;
 - a second set of records taken as authoritative is not silently started
-  somewhere else when the expected ones cannot be found.
+  somewhere else when the expected ones cannot be found;
+- **Candidate:** a destination that cannot be determined is refused, not
+  defaulted. Missing information about where something belongs never
+  selects a place by itself, and protection on a place is no substitute
+  for resolving the right one. (*Reported:* an operator ruling recorded
+  on Core issue 8176, "Missing Mission metadata must never silently
+  select a destination.")
+
+**Candidate.** That a named place exists, or no longer exists, establishes
+nothing about where work stands. Whether work has landed is read from a
+record of the landing, not from the presence of a branch or directory
+([things that end separately](#things-that-end-separately)). The
+evidence is in the
+[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#d-placement).
 
 For existing software products, supported upgrade, integrity and recovery
 guarantees stay binding through any change of placement
