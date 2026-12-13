@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-13T00:00:00Z
 kind: Hub
 agent:
   priority: 1
@@ -229,8 +229,8 @@ current.
   listed with the Architect's later directions and the design proposals in
   [source records](./context/founding-sources.md).
 - Convention: Doc Kitty
-  [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
-  at commit `1acc49f`.
+  [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md)
+  at commit `c43678e` (Doc Kitty v0.8.0).
 - Historical evidence: the architecture-recovery investigation in
   [`spec-kitty/spec-kitty`](https://github.com/spec-kitty/spec-kitty/tree/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28)
   at commit `b77416b`. It is evidence, not design, and it stays there.

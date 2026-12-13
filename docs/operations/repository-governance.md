@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-10T00:00:00Z
+updated: 2026-12-13T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -153,12 +153,12 @@ runs on every pull request and on pushes to `main`. It installs
 `@spec-kitty/doc-toolkit` from GitHub Packages, at the version pinned in the
 workflow, and runs:
 
-| Check | Script |
+| Check | Command |
 |---|---|
-| Frontmatter against the Doc Kitty convention | `validate-frontmatter.mjs docs` |
-| Internal links resolve | `check-links.mjs docs` |
-| ADR index matches the ADR files | `generate-adr-index.mjs --check` |
-| ADR numbers are unique | `generate-adr-index.mjs --check-ids` |
+| Frontmatter against the Doc Kitty convention | `dockitty-validate-frontmatter docs` |
+| Internal links resolve | `dockitty-check-links docs` |
+| ADR index matches the ADR files | `dockitty-adr-index --check` |
+| ADR numbers are unique | `dockitty-adr-index --check-ids` |
 
 It builds no site and publishes nothing. It installs the toolkit alone, into a
 temporary directory, without `site/package-lock.json`: the toolkit's version is
@@ -239,11 +239,11 @@ readable from outside and is as the operator stated: GitHub Actions).
   repository and opens a pull request from that branch.
 - Mermaid diagrams render in the reader's browser; the build needs no browser.
 
-After adding or changing an ADR, regenerate the index and commit it. The script
-ships in the toolkit package. After `npm ci` in `site/`, run from `site/`:
+After adding or changing an ADR, regenerate the index and commit it. The
+command ships in the toolkit package. After `npm ci` in `site/`, run from `site/`:
 
 ```sh
-node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md
+npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md
 ```
 
 ## Labels

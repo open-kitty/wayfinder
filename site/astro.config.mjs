@@ -31,6 +31,8 @@ export default defineConfig({
     starlight: { routeMiddleware: './src/navigation.mjs' },
     theme: { extends: specKittyTheme, customCss: ['./src/styles/canvas.css'] },
     markua: true,
+    // A printed page drops the screen chrome and prints on white, also from dark mode.
+    print: true,
     // The pages use GitHub alert syntax so they read the same on GitHub and on the site.
     githubAlerts: true,
     // Mermaid renders in the browser: the build has no Chromium, so the toolkit

@@ -50,7 +50,7 @@ architecture (a proposal here), or by accepting it explicitly.
 ## Proposing knowledge
 
 1. Branch from `main` and open a pull request.
-2. Follow the [Doc Kitty convention](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md):
+2. Follow the [Doc Kitty convention](https://github.com/spec-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md):
    the section tree, kebab-case file names, one concern per file, full
    frontmatter, relative links inside `docs/`, and links to other repositories
    pinned to a commit.
@@ -122,12 +122,9 @@ project (it is published to GitHub Packages; reading it needs a GitHub token in
 cd site
 npm ci
 npm run validate
-node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md --check
-node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md --check-ids
+npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --check
+npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --check-ids
 ```
-
-The ADR index has no `dockitty-*` command; the last two lines call the script
-the workflow calls.
 
 The knowledge base carries no build or package dependency: `docs/` is plain
 Markdown. The `site/` project only renders it for GitHub Pages

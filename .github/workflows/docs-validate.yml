@@ -23,7 +23,7 @@ env:
   # install), and with the doc-kitty commit cited in docs/README.md and CONTRIBUTING.md.
   # ADR-0001 cites the same commit in its References. It is an accepted record and
   # keeps the commit it was decided against: do not bump it there.
-  DOC_TOOLKIT_VERSION: 0.7.1
+  DOC_TOOLKIT_VERSION: 0.8.0
 
 jobs:
   validate:
@@ -53,16 +53,16 @@ jobs:
           printf '@spec-kitty:registry=https://npm.pkg.github.com\nregistry=https://registry.npmjs.org/\n' > .npmrc
           npm init -y > /dev/null
           npm install --ignore-scripts --no-audit --no-fund "@spec-kitty/doc-toolkit@${DOC_TOOLKIT_VERSION}"
-          echo "DK=$RUNNER_TEMP/doc-toolkit/node_modules/@spec-kitty/doc-toolkit" >> "$GITHUB_ENV"
+          echo "$RUNNER_TEMP/doc-toolkit/node_modules/.bin" >> "$GITHUB_PATH"
 
       - name: Validate frontmatter
         # The probe files of the research evidence are files, not pages.
-        run: node "$DK/scripts/validate-frontmatter.mjs" docs --exclude docs/research/operation-rosetta/probes
+        run: dockitty-validate-frontmatter docs --exclude docs/research/operation-rosetta/probes
 
       - name: Check internal links
-        run: node "$DK/scripts/check-links.mjs" docs --exclude docs/research/operation-rosetta/probes
+        run: dockitty-check-links docs --exclude docs/research/operation-rosetta/probes
 
       - name: Check the ADR index
         run: |
-          node "$DK/scripts/generate-adr-index.mjs" --dir docs/adr --readme docs/adr/README.md --check
-          node "$DK/scripts/generate-adr-index.mjs" --dir docs/adr --readme docs/adr/README.md --check-ids
+          dockitty-adr-index --dir docs/adr --readme docs/adr/README.md --check
+          dockitty-adr-index --dir docs/adr --readme docs/adr/README.md --check-ids
