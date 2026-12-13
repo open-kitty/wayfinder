@@ -290,11 +290,20 @@ established, and a different reviewer label does not establish independence.
   in general.
 - **by whom, in what capacity**, and whether that identity was established
   or only asserted.
-- **how the assessor stands to the producer.** Independence is a
-  relationship: other judgement, other information, no stake in the
-  outcome, as far as the context requires. Two labels on one actor do not
-  create it, and the same person may legitimately assess their own work
-  where the context asks for no more.
+- **how the assessment stands to the work.** **Decided** (the Architect's
+  definition of 13 December 2026 of
+  [proportionate review and corroboration](../../context/architect-definition-2026-12-13-proportionate-review-and-corroboration.md)):
+  "Independence is a characteristic of an assessment and its relationship
+  to the work being assessed, not an intrinsic characteristic of the
+  reviewer." "Separate actors, sessions, profiles, models, organisations
+  and evidence sources may contribute to reducing correlated errors,
+  anchoring and conflicts of interest. None establishes independence
+  merely by being different." *Candidate* reading: a claim says what the
+  assessment did, for instance whether it derived its conclusions from the
+  evidence, reproduced a result or challenged an interpretation, and what
+  limits materially affect confidence in it. Two labels on one actor do
+  not create independence, and the same person may legitimately assess
+  their own work where the context asks for no more.
 - **what it concluded**, and what it did not look at.
 
 This is what a reader needs in order to rely on a claim. It is not a form,
@@ -313,9 +322,12 @@ Conditions and limits:
 - **A recorded approval is not proof of informed judgement.** The practice
   of assurance, and the Airlock Problem, are on
   [assurance](../assurance.md).
-- **Assurance is proportionate to the context.** No universal requirement
-  of independent review is imposed, and no review stage is mandatory
-  everywhere. Governance in a context says what assurance its work needs;
+- **Assurance is proportionate to the context.** **Decided** (same
+  definition): "Select review arrangements proportionate to the
+  consequences, uncertainty and nature of the work", and "Do not treat
+  complete independence as a prerequisite for useful assurance." No
+  universal requirement of independent review is imposed, and no review
+  stage is mandatory everywhere. Governance in a context says what assurance its work needs;
   a two-person control is one deliberate answer among several.
 - **An unsupported claim is worded as what it is.** Where roles are recorded
   and compared and nothing verifies who acted, the honest claim is "recorded
