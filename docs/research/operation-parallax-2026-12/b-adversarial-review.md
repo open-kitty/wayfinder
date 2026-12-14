@@ -1259,3 +1259,95 @@ review agrees: finding 17 found that an offering read moves no decision.
   no adoption by cascade at a first establishment unless asked for; and
   a failure policy held by the consumer. The rest is incompleteness that
   can be labelled and left.
+
+## Addendum: after the source export
+
+*Added on 14 December 2026, after the review and the first addendum.
+Neither is changed by it.*
+
+**Read.** The Operation Parallax architectural source export of
+14 December 2026: working notes kept by [the Architect's delegate]
+outside this repository, received from a temporary branch at `bb7780f2`
+and not committed. Read: its README; in `wayfinder.md`, "Agreed design:
+recursive composition of intent" and everything from "12 December — D-C"
+to the end; in `terminology.md`, the entries of 12 to 14 December. The
+other two pages were searched, not read, and no diagram was opened. The
+notes summarise; they mark much of their own content as reported and not
+verified, and they are not rulings.
+
+**Challenged: the premise of section 9.** That section took offering
+reads as the first increment and the cleanest seam, on the direction
+check's reading of source. The export reports a run
+(`wayfinder.md`, "First Contact A–F"): the offering interface is "only
+three minor reads", "98 files import activation, direct pack scanning
+bypasses seam", and a fresh default activation "returned zero artefacts"
+against 38 directives in Core. Reported, not reproduced here; but a run
+outweighs a reading, and section 9's one item before the increment loses
+its place.
+
+**Challenged more deeply: that adoption is settled.** Section 8's
+"when it is needed" column, section 9 and the first addendum all speak
+of increments. The export records a later decision
+(`wayfinder.md`, "Decision B — single evolving product line"): "Release
+RC9 and progress to a sufficiently stable release first; then explicitly
+decide whether to incorporate Charter service", which "supersedes … any
+implication that commissioning preparation constitutes adoption". So
+every "before" in this review is at the earliest *an input to that
+decision*, and nothing here is urgent for engineering. Finding 5 becomes
+a question for it: can the service hold a Charter, as now defined, with
+its expectations? This reads as deliberate evolution, dated in sequence,
+and not as inconsistency. The inconsistency is of record: this
+repository's roadmap says the integration undertaking is commissioned,
+and holds nothing of Decision B.
+
+**Enriched.**
+
+- *Finding 4.* Adoption by default now has a number: 38 directives in
+  force in Core with nobody having chosen them. The notes set against it
+  preserving "intended intellectual investment, not absent-means-all or
+  exact 38-directive output" (same section; whose words is not clear
+  from the notes).
+- *Finding 10.* The definition this repository lacks exists
+  (`terminology.md`, "14 December — Pack and establishment
+  clarification"): "Establishment gives an arrangement operational
+  standing through authorised decision." Most of the proposed amendment
+  is transcription.
+- *Finding 16.* "Scope follows threatened guarantee, not enclosing
+  arrangement" is on record as "experiential evidence, not universal
+  ratified invariant" (`wayfinder.md`, "Release scope and independent
+  lifetimes"); the sentence proposed there should carry that standing.
+  Recursion was agreed on 29 November without "a fixed hierarchy" or "a
+  separate campaign engine".
+- *Finding 20.* The standard that finding applies was endorsed on
+  12 December (`wayfinder.md`, "E7 review and empirical construction
+  posture"): "Think until the problem becomes simpler. Not until the
+  documentation becomes longer." It is not in this repository.
+
+**Where the original reasoning deserves challenge.**
+
+- *Two records.* The export is the weightier form of finding 20. One of
+  its four pages is larger than this repository's roadmap, worklist and
+  glossary together, and it holds decisions the repository does not:
+  Decision B, the positioning the roadmap could not find, the maxim
+  above. They reach the reference as a delegate's compressed notes,
+  relayed, under at least seven verbs of standing (ratifies, endorses,
+  confirms, agrees, directs, approves, identifies). The ways of working
+  ask for one authoritative home. A decision is the Architect's when it
+  is here in the Architect's words; the notes are working memory.
+- *Self-description.* "Declared circumstances are not self-granted
+  authority" (`wayfinder.md`, "Intellectual relationships, contextual
+  governance and delegated decision authority"). The reasoning guards
+  authority. The mechanism lets a declaration shed an obligation, which
+  needs none. Its own distinction, between "genuinely outside the
+  established scope" and "merely unsuitable", presupposes that someone
+  other than the actor can tell which. Finding 12 stands as written.
+- *The organisational system.* The notes record "a strong case for a
+  separate system". They give its origin, an earlier undertaking's
+  intent, and not the case. Elsewhere they say a missing capability may
+  be "realised manually or externally". Finding 9 stands.
+- *The decision moment* rests on an Events capability the notes call
+  "reported … not independently inspected". Finding 14 stands.
+
+**For the synthesis.** A roadmap delta written to increments should say
+first that incorporation is undecided, and treat this review's eleven
+decisions as inputs to that decision, not as gates on work in hand.
