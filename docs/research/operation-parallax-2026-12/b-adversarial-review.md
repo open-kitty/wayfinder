@@ -1351,3 +1351,85 @@ and holds nothing of Decision B.
 **For the synthesis.** A roadmap delta written to increments should say
 first that incorporation is undecided, and treat this review's eleven
 decisions as inputs to that decision, not as gates on work in hand.
+
+## Note: after the First Contact evidence
+
+*Added on 14 December 2026, after the two addenda. Nothing above is
+changed by it.*
+
+**Read.** "Operation Parallax — First Contact evidence transfer", sent
+by the dispatching session at the Architect's request; received at
+`e485d5f`, held outside this repository and not committed. Read:
+sections 1 to 7 and appendix A. It marks each block ORIGINAL (the
+observer's words) or INTERPRETATION (the assembler's), and those marks
+are kept here. Nothing was run for this note.
+
+**It corrects the second addendum in two places.**
+
+- *"A run outweighs a reading."* The finding about the offering seam is
+  not a run. ORIGINAL (§2.1, §6.2): it is a trace of callers, by
+  sub-readers and re-checked, whose counts "are grep counts". The runs
+  concern establishment and consultation. The conclusion stands, on two
+  separate traces (§2.1, §2.2) and on the module's own statement that it
+  exists "not as a runtime door" (§6.3). The reason given for it was
+  wrong.
+- *"38 directives."* ORIGINAL (§3.1): the runner cites the figure from
+  an issue and did not measure it. INTERPRETATION (§3.3): it counts one
+  kind and is not like for like with the service's counts. What is
+  original, and stronger, is the rule: in Core an absent activation key
+  means "all of the kind" (§2.1). Finding 4 rests on the rule, not the
+  number.
+
+**It closes a gap in section 9.** What Core does with an unreadable pack
+was not examined there. ORIGINAL (§4.2): the service refuses the whole
+offering, and "Core skips the file and carries on"; of Core's leniency
+in general, "The transfer must improve this, not preserve it" (§2.1). So
+RS-3 is a real difference of behaviour, and a choice between refusing
+and isolating in which neither side's present behaviour is the standard.
+
+**It strengthens finding 4, and shows the first addendum asked too
+little.** ORIGINAL (§3.1 to §3.3): under the default preset, an action's
+context holds no artefacts; with the foundation pack alone and one
+mission type selected, none; under a labelled arrangement that selects
+that mission type "with a full cascade", 56 to 88. Between nothing and
+88 items stand one selection and a traversal. The first addendum asked
+for no adoption by cascade at a first establishment "unless asked for".
+Here it was asked for, openly, under a label saying it is no ratified
+default. Still nobody chose the items one by one, the service keeps no
+reason for any of them, and directives arrive carrying "their
+enforcement", which is their authors'. Consent to a cascade is not the
+missing thing. An establishment that states its expectations is
+(finding 5). The two sides fail in opposite directions: Core, all of a
+kind unless told otherwise; the service, nothing unless told. Neither is
+yet "an intended way of working".
+
+The 88 items render to "about 76 KB" against a budget of 40 (ORIGINAL,
+§3.3): finding 6's limitation, measured.
+
+**B1, and "only the foundational pack is registered by default".** This
+review did not challenge that sentence; the first addendum relied on it.
+ORIGINAL (§4.3, "verified live"): registering the foundation pack is
+refused, since "A built-in pack is read-only; only org and project packs
+are registered"; seven of nineteen packs are at that level, and the
+development packs depend on them. And "Foundation has no preset"
+(App. A.7). So the sentence agreed in the conceptual-centre dispatch
+describes what the service refuses by a decision of its own, and the
+separate act of establishing has, with that pack alone, nothing to start
+from. That strengthens "it raises the bar". It also adds a criticism of
+the direction's wording: it says "registered" for how material becomes
+available, while Charter's pack level joins two things, who may modify a
+pack and how it may enter. The runner's first option keeps the pack
+read-only and changes only the means of entry, which separates them; the
+choice is the Architect's. The first addendum's count, 29 of 35
+foundation directives `required`, bears only once something selects
+them.
+
+**It strengthens findings 10 and 15.** ORIGINAL (§3.1): a mission type
+not in force "answers 200 with no artifacts and says so only in
+`skipped`", and the consumer must read that as not established, "never
+as 'nothing applies'". The contract leaves the consumer to reconstruct
+the difference. The adapter built for the journey already holds the
+failure policy on the consumer's side: no answer is "never an empty
+answer" (App. A.8).
+
+**Unchanged:** findings 1 to 3, 7 to 9, 11 to 14 and 16 to 21.
