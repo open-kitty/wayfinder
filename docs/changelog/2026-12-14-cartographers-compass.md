@@ -98,3 +98,18 @@ related:
   and the
   [integration dependencies](../plans/charter-integration-dependencies.md#6-reconciled-with-the-roadmap-of-14-december)
   are brought to them.
+
+## Landing
+
+- Rebased on `main` after Operation Parallax (#52).
+- The Architect confirmed the commission with its supplements, and the
+  closeout decisions, in a
+  [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248).
+  Both source records cite it, so the passages marked Decided on them now
+  rest on the Architect's own confirmation, not only on a relayed approval.
+- The glossary entry *Adoption* had no source. It is now Candidate and
+  quotes the design transfer of 12 December for its middle clause.
+- Review at landing: quotes in Decided passages checked against
+  `docs/context`; designations, the positioning, session references,
+  stamps, pronouns and description lengths checked; frontmatter and link
+  checks pass on all of `docs/`.
