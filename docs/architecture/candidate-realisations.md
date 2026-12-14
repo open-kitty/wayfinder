@@ -290,9 +290,10 @@ vocabulary.
 
 ### The intended product composition
 
-*Agreed direction, relayed*
-([dispatch of 14 December 2026, "Charter's conceptual centre"](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
-section 3). "Equivalent offerings, not identical implementations.
+**Decided** ([closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),
+section 6, confirming the
+[dispatch of the same day](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+section 3, whose words are quoted). "Equivalent offerings, not identical implementations.
 Preserve valuable intellectual content, intended capabilities and
 deliberate user choices. Do not treat historical pack layouts,
 distribution arrangements, activation mechanisms, resolution algorithms
@@ -310,8 +311,9 @@ foundational pack and establishing an initial Charter are distinct
 acts. The aggregator does not acquire ownership of the constituent
 domains." This is a composition of products and not a domain map: the
 domains are on the [domain hub](./domain/README.md#seven-concerns-correlated).
-How it bears on the compatibility obligation of the rulings of
-14 December is for the roadmap, which this page does not change.
+The aggregator's first technical realisation is delegated to
+engineering: "Reuse existing machinery where useful. A new repository,
+package or distribution architecture is not inherently required."
 
 ### What carries the responsibilities today
 

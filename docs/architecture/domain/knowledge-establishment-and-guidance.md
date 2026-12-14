@@ -176,8 +176,8 @@ principles or supporting intellectual material where appropriate." The
 [Sense-making meta model](../../context/sense-making-meta-model.md#what-the-model-recognises-and-what-charter-represents)
 still recognises axioms and fundamental laws; what a way of thinking
 recognises and what Charter must represent are different lists.
-[What the simplification gives up](#what-is-lost-without-axiom) is set
-out below and not passed over.
+[What the simplification keeps](#foundational-assumptions-without-axiom)
+is set out below.
 
 The other kinds keep the working meanings of the design transfer, which
 are the delegate's words:
@@ -290,36 +290,17 @@ a principle is not. Neither is the conceptual direction. Whether the
 first remains acceptable as an interim representation is part of the
 referral.
 
-#### What is lost without Axiom
+#### Foundational assumptions, without Axiom
 
-The first supplement asks: "Highlight any meaningful semantic
-distinction that would be lost through removing Axiom, rather than
-silently discarding relevant intellectual content." This is this page's
-account (*Candidate*), for the Architect to weigh.
-
-The [Sense-making meta model](../../context/sense-making-meta-model.md)
-separates what is *held* from what *holds regardless*. Values and creeds
-are "mutable, learned, contextual". Axioms and fundamental laws are
-"immutable, discovered, universal": they constrain behaviour and
-determine effects whether or not anyone states them. A Principle, as now
-defined, is on the first side: it is chosen and adopted. With no Axiom
-concept, a proposition of the second kind that an author wants in the
-offering is written as a principle, in a Creed, or in prose. Three
-distinctions then rest on the wording alone.
-
-| Distinction | With a separate concept | Written as a principle or in a Creed |
-|---|---|---|
-| **Chosen or not** | A law applies to a group that never adopted it. | Adoption is how a principle comes to count. Not adopting one that states a law changes nothing in the world, and the representation cannot say so. |
-| **Weighable or not** | "Laws take no preference and are never weighed" ([below](#preferences-assessments-and-calculation)). | A principle may be weighed against another, and a holder may say what they will deprioritise. A law written as a principle can be traded off by mistake. |
-| **Revisable or not** | A law is corrected only when it turns out to have been wrong. | A principle is revised when the group changes its mind. A reader cannot tell which kind of change a revision was. |
-
-What is not lost: the content. The supplement gives it three places, a
-Creed's beliefs and tenets, a principle, and supporting intellectual
-material, and an author can say in words that a proposition is taken to
-hold regardless. What is lost is the ability to tell the two kinds apart
-without reading those words. Whether that matters enough to mark is
-[referred](../../plans/open-decisions.md#principle-identity-and-local-expression);
-nothing here proposes restoring the concept.
+**Decided** ([closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+"removal as a separate Charter concept does not remove the ability to
+express or distinguish foundational assumptions, adopted beliefs and
+propositions through intellectual material." An author who wants to say
+that a proposition is taken to hold whether or not anyone adopts it says
+so in the material: in a Creed's beliefs and tenets, in a principle, or
+in supporting prose. What Charter does not have is a separate kind for
+it. An earlier revision of this section described that as a loss; the
+decision is that the ability remains, and the section is corrected.
 
 - "A paradigm may be composed through relationships, not necessarily
   physical containment. Principles can be shared across paradigms;
@@ -1120,13 +1101,13 @@ remain open"
 ### Preferences, assessments and calculation
 
 What follows predates that direction and is read with it.
-*On this page's reading* (Candidate), "mandatory" in the first limit
-governs all three things it names: numbers, an allocation or a
-calculation remain something a holder may choose to use, and none is a
-required step of establishment or settles what suits. The stricter
-reading, that a fixed budget and automated judgement are excluded
-outright, is
-[referred](../../plans/open-decisions.md#value-impact-assessments-representation-and-attribution).
+The reach of the first limit is **Decided**
+([closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+"reject compulsory scoring or centralised judgement as prerequisites for
+governance selection. Optional consumer-side decision support remains
+legitimate." So numbers, an allocation or a calculation remain something
+a holder may choose to use, on the consumer's side; none is a required
+step of establishment, and none settles what suits.
 
 **Four things are kept apart**, as the direction of 8 December 2026 asks:
 a holder's *value preferences*; an artefact's *impact* on a value;

@@ -95,7 +95,7 @@ How to read it:
   of working apply. Neither coordinates work and neither contains the other.
 - **Coordination is two concerns.**
   [Strategic coordination](./strategic-coordination.md) decides what is
-  worth pursuing, for one Undertaking and across many. [Operational coordination](./operational-coordination.md)
+  worth pursuing. [Operational coordination](./operational-coordination.md)
   carries an Undertaking through.
 - **Three concerns serve the work itself.**
   [Collaborative execution](./collaborative-execution.md) performs it,
@@ -113,11 +113,11 @@ correlation (**Candidate**).
 
 | Concern | Principal question | In the structural view | Among the [logical responsibilities](../logical-architecture.md#the-responsibilities) | Kind of thing |
 |---|---|---|---|---|
-| Higher-level coordination | "What collective objectives are pursued, and how are related efforts organised?" | [Strategic coordination](./strategic-coordination.md#above-individual-undertakings), seen across many Undertakings | Answering for an Undertaking, in part; nothing yet for what stands above several | A concern of the problem space. Recognised, not commissioned |
+| Higher-level coordination | "What collective objectives are pursued, and how are related efforts organised?" | Not in it. [An additional concern](#higher-level-coordination-an-additional-concern) (**Decided**); how it relates to strategic coordination awaits further cartography | Nothing yet for what stands above several Undertakings | A concern of the problem space. Recognised, not commissioned |
 | Undertaking / Mission | "How is a particular objective pursued?" | [Operational coordination](./operational-coordination.md). The Undertaking is the pursuit; a Mission is one arrangement of it | Answering for an Undertaking; Coordinating work | A concern of the problem space |
 | Organisational authority | "Who is entrusted to decide, act or authorise exceptions?" | [Organisational domain](./organisational-domain.md) | Establishing who may decide | A concern of the problem space; a [prospective capability](./organisational-domain.md#a-prospective-capability), not commissioned |
 | Charter | "What intellectual material informs or binds the work?" | [Charter domain](./charter-domain.md) | Establishing what applies | A concern of the problem space, and an existing component |
-| Events | "What actually occurred?" | No domain of its own. [Operational history](./decisions-and-operational-history.md) is semantics that cross the domains; each domain is the authority for its own facts | Operational record | A responsibility, and an existing component that is one candidate for it |
+| Events | "What actually occurred?" | No domain of its own. [Operational history](./decisions-and-operational-history.md) is semantics that cross the domains; each domain is the authority for its own facts | Operational record | A responsibility: recording operational occurrences and evidence. **Decided:** it is distinguished "from the technical component realising it" |
 | Event bus | "How is relevant information exchanged?" | No domain. The [generic capability](#generic-capabilities) of carrying messages | None: no meaning lives there | A mechanism. "Not the owner of organisational objectives or domain semantics" |
 | Collaborating actors | "How are judgement and execution exercised?" | [Collaborative execution](./collaborative-execution.md), and the actors who take part in every other concern | Performing work | People and agents, not a component |
 
@@ -220,13 +220,15 @@ and the domain pages elsewhere.
 | Events, as [the record of what occurred](./decisions-and-operational-history.md#a-decision-moment-during-a-mission) | "Evidence of what occurred, including consequential decisions and their provenance." | Decision authority: "Do not allocate operational decision authority to Events merely because it records decisions." The meaning of each fact, which belongs to its domain. Transport. |
 | Event bus | Exchanging information. | Organisational objectives, domain semantics, or the record. |
 | [Undertaking / Mission](./operational-coordination.md) | The pursuit of one Objective: its work, allocation, dependencies and endings. | Establishing, prioritising or coordinating collective objectives. Who may decide. What ought to be done. |
-| [Higher-level coordination](./strategic-coordination.md#above-individual-undertakings) | Collective objectives; how initiatives and Undertakings relate, depend and compete; commissioning; collective oversight. | Carrying any one pursuit through. Holding up an independently progressing Undertaking. A portfolio-management service is not prescribed. |
+| [Higher-level coordination](#higher-level-coordination-an-additional-concern) | Collective objectives; how initiatives and Undertakings relate, depend and compete; commissioning; collective oversight. | Carrying any one pursuit through. Holding up an independently progressing Undertaking. A portfolio-management service is not prescribed. |
 | [Collaborating actors](./collaborative-execution.md) | Judgement and application: interpreting circumstances, assessing suitability, applying and enforcing what binds, deciding within what was delegated, and an honest account. | Authority they were not given: competence, capability and a declaration of circumstances confer none. |
 
-The table states intended responsibilities. Where existing software
-differs, notably a write service in the Events repository that holds the
-rule for which changes of standing are legal, the difference is evidence
-and is set out on the
+The table states intended responsibilities. The responsibility of
+recording is not the component that realises it, so a repository named
+Events may hold more than a record without the responsibility changing.
+Where existing software differs, notably a write service in the Events
+repository that holds the rule for which changes of standing are legal,
+the difference is evidence and is set out on the
 [worklist](../../plans/open-decisions.md#responsibility-leakage-into-charter-what-the-evidence-shows).
 
 Four rules of the supplement govern every row.
@@ -264,15 +266,43 @@ them and adds no definition.
 | "Governance prescription from operational enforcement." | [What Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not); [kinds of influence](./contextual-governance.md#kinds-of-influence) |
 | "Decision authority from decision recording." | [A decision moment during a Mission](./decisions-and-operational-history.md#a-decision-moment-during-a-mission) |
 | "Current governance from historical evidence." | [Live governance and historical provenance](./charter-domain.md#live-governance-and-historical-provenance); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
-| "Objective establishment from objective pursuit." | [Strategic coordination](./strategic-coordination.md#above-individual-undertakings); [Objective and Undertaking](./undertakings-and-coordination.md#objective-and-undertaking) |
+| "Objective establishment from objective pursuit." | [Higher-level coordination](#higher-level-coordination-an-additional-concern); [strategic coordination](./strategic-coordination.md); [Objective and Undertaking](./undertakings-and-coordination.md#objective-and-undertaking) |
 | "Logical responsibilities from technical realisations." | [Domains are not components](#domains-are-not-components); [candidate realisations](../candidate-realisations.md) |
 
-The correlation rests on two placements that are not decided: that
-higher-level coordination is strategic coordination seen across many
-Undertakings, and that "Events" in the direction's table names the
-record of what occurred and not the existing component as such. Both are
-on the
-[worklist](../../plans/open-decisions.md#conceptual-domains-and-their-possible-realisations).
+### Higher-level coordination, an additional concern
+
+**Decided** ([closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+"recognise it as an additional problem-space concern. Do not
+definitively subordinate it to strategic coordination before further
+cartography establishes that relationship." It is recognised and not
+commissioned, and it adds no box to the structural view until that
+cartography is done.
+
+The [direction of the same day](../../context/architect-direction-2026-12-14-cartographers-compass.md#12-higher-level-coordination)
+calls it, provisionally, initiative and portfolio coordination. It
+includes "establishing and organising shared goals", "relating
+programmes, initiatives and undertakings", "understanding dependencies
+and competing priorities", "commissioning undertakings", "allocating
+responsibilities and effort", "maintaining collective oversight" and
+"reconsidering direction as evidence emerges". Four things bound it.
+
+- **An Objective comes first.** "An Objective precedes a Mission. Not
+  every goal is already a commissioned undertaking."
+- **No fixed shape.** "Do not assume a fixed goal-to-Mission mapping or
+  mandatory hierarchical decomposition." Recursive composition and
+  independently progressing undertakings are preserved.
+- **Scale changes the need, not the concern.** A single operator across
+  several repositories benefits from an overview; a team of ten has "a
+  greater need for shared oversight, coordination, delegation and
+  alignment".
+- **No system is implied.** "Possible realisations include people,
+  working agreements, shared documentation, existing tools and future
+  specialised capabilities." No portfolio-management service is
+  prescribed.
+
+Its terminology, information ownership, commissioning semantics and
+oversight mechanisms are
+[open](../../plans/open-decisions.md#objective-ownership-and-the-commissioning-of-undertakings).
 
 ## The architecture in one screen
 
@@ -288,7 +318,7 @@ page that holds the full account.
 | Work | Three things are kept apart under every arrangement: the Work Package (intended work), the Execution attempt (an occurrence of performing it), and the Contribution with its disposition (what was produced and what is decided about it). There is no universal allocation cardinality, mandatory review stage or compulsory artefact. | [Three things kept apart](./work-packages-and-execution.md#three-things-kept-apart) |
 | Authority | Responsibility, accountability, allocation, participation, decision authority and technical permission are different things. A caller-supplied actor label does not establish decision authority. A different reviewer label does not establish independence. | [Who answers, who decides, who acts](./organisational-domain.md#who-answers-who-decides-who-acts); [assurance claims](./organisational-domain.md#assurance-claims) |
 | Knowledge | A Principle is a first-class intellectual concept, adoptable by itself. A Creed expresses intellectual orientation; a Charter establishes contextual operational governance. Conveyed with the same direction, under no mark of standing: "An intellectual relationship does not inherently establish normative force." | [Kinds of knowledge](./knowledge-establishment-and-guidance.md#kinds-of-knowledge); [Creed and Charter](./knowledge-establishment-and-guidance.md#creed-and-charter) |
-| Charter | *Agreed direction, relayed:* "A Charter is an established way of working pertaining to a particular organisational or operational context, made available as governance and guidance to actors undertaking work within that context." Packs offer intellectual material, Charters establish ways of working, and actors put them into practice. | [From intellectual material to practice](./charter-domain.md#from-intellectual-material-to-practice) |
+| Charter | "A Charter is an established way of working pertaining to a particular organisational or operational context, made available as governance and guidance to actors undertaking work within that context." Packs offer intellectual material, Charters establish ways of working, and actors put them into practice. | [From intellectual material to practice](./charter-domain.md#from-intellectual-material-to-practice) |
 | Governance | Expectations come from several contexts, and Charter is one source among them. What applies is established by selection, combination, precedence and conflict resolution. An unresolved conflict is surfaced for judgement. Charter is a means of representing, establishing, deterministically resolving and retrieving governance; applying, verifying and enforcing it are the consumer's, for now. | [Establishing what applies](./contextual-governance.md#establishing-what-applies); [Charter domain](./charter-domain.md); [what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) |
 | History | Traceability is proportionate to the work. A record that work was completed or accepted does not establish that its contribution is still present or applicable in the current result. | [Proportionate traceability](./decisions-and-operational-history.md#proportionate-traceability); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
 | Meanings | Authority over a meaning or a contract follows domain responsibility, not ownership of a repository, an envelope or an implementation. A semantic collaboration contract is not a technical interface contract. | [Authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts); [what a contract states](./collaboration-catalogue.md#what-a-contract-states) |
@@ -313,7 +343,7 @@ responsibilities, collaboration and an example. Terms are defined in the
 
 | Page | Its concern |
 |---|---|
-| [Strategic coordination](./strategic-coordination.md) | Goals and Objectives, which stand above individual Undertakings; choosing which Undertakings to establish; relating results to what was sought. Seen across many Undertakings: how initiatives relate, depend and compete, and collective oversight. |
+| [Strategic coordination](./strategic-coordination.md) | Goals and Objectives, which stand above individual Undertakings; choosing which Undertakings to establish; relating results to what was sought. |
 | [Operational coordination](./operational-coordination.md) | Carrying an Undertaking through under any arrangement: Work Packages, allocation, dependencies, what follows each ending, referral. |
 | [Organisational and accountability domain](./organisational-domain.md) | Who answers, who decides and who acts; delegation and referral; who may grant an exception; what an assurance claim means. |
 | [Charter domain](./charter-domain.md) | Established ways of working: the intellectual material on offer, the way of working established for a context, and what of it informs or binds a piece of work; the adherence expected, which Charter states and does not enforce. |
@@ -415,6 +445,9 @@ coordination, are Decided.
 
 ## Sources
 
+- [Closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md):
+  the definition of a Charter; higher-level coordination as an additional
+  concern; Events' recording responsibility apart from its component.
 - The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
   to the same direction and the diagram relayed with it: positive and
   negative responsibility boundaries, the ten distinctions, and the

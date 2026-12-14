@@ -157,7 +157,7 @@ an equivalence, a mapping of types or a design.
 | Values | Values and value preferences in the Charter domain ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model's facets (societal, organisational, personal) are, *on this page's reading*, levels at which values are held. |
 | Creeds | Creeds of an organisation, a project or a profile ([Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter)) | The model has creeds reflect values *and* fundamental laws. The direction of 14 December 2026 has a Creed express beliefs and tenets, values, and principles adhered to: "intellectual orientation", distinct from a Charter. |
 | Behaviours, with guidelines · practices · procedures | The ways of working a Charter offers and an actor adopts ([Charter domain](../architecture/domain/charter-domain.md)) | In the model these are what people do. Offered guidance is not yet behaviour. |
-| Axioms & Fundamental Laws, with principles · forces | No concept of the Charter domain model ([below](#what-the-model-recognises-and-what-charter-represents)). Forces that hold whatever is believed bear on work as part of its environment. | A law constrains whether or not anyone states it. The model's facet "principles" sits under what is "immutable, discovered, universal"; a Principle in the Charter domain is a different thing, held and adopted. |
+| Axioms & Fundamental Laws, with principles · forces | No separate concept of the Charter domain model ([below](#what-the-model-recognises-and-what-charter-represents)); foundational assumptions are expressed through intellectual material. Forces that hold whatever is believed bear on work as part of its environment. | A law constrains whether or not anyone states it. The model's facet "principles" is not Charter's Principle. |
 | Effects | Realised benefit, as against procedural compliance ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)) | Effects follow from behaviour, context and laws together. |
 
 The model also supports the methodology's insistence that actors use
@@ -197,18 +197,25 @@ Two words are shared and mean different things. The model's
 are discovered. Charter's **Principle** is "the foundational
 intellectual proposition guiding reasoning and behaviour, expressing the
 philosophy underpinning practices, techniques, paradigms and
-ideologies": it is authored, and a group adopts it or does not. *On this
-page's reading*, a Charter Principle is therefore something held, and
-sits with what the model calls Creeds and with the guidance that shapes
-Behaviours, not with its Axioms. The model is the Architect's and is not
-edited to say so.
+ideologies".
 
-The simplification has a cost, which the supplement asks to be made
-visible. The model's sharpest line is between what is "mutable, learned,
-contextual" and what is "immutable, discovered, universal". Charter now
-has no concept on the second side of it. What that leaves to wording is
-set out under
-[what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom).
+**Decided** ([closeout decisions of 14 December 2026](./architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+"distinguish the independently existing intellectual proposition from an
+actor's or organisation's adherence to it. Do not exclusively place
+Principle among what is held in the sense-making model." So two things
+are placed, not one. The proposition exists as intellectual material
+whether or not anyone holds it. Adherence to it is what a group holds,
+and sits with what the model calls Creeds. An earlier revision of this
+page placed a Charter Principle only with what is held; that is
+corrected.
+
+And on Axiom (same decisions): "removal as a separate Charter concept
+does not remove the ability to express or distinguish foundational
+assumptions, adopted beliefs and propositions through intellectual
+material." The model's line between what is "mutable, learned,
+contextual" and what is "immutable, discovered, universal" can still be
+drawn by an author in what they write
+([foundational assumptions, without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#foundational-assumptions-without-axiom)).
 
 ## Not a component model
 

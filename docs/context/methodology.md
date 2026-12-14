@@ -381,7 +381,7 @@ Read the diagram with these cautions:
   documentation, existing tools and future specialised capabilities."
   The concern it names in that place, coordination above individual
   Undertakings, is described under
-  [strategic coordination](../architecture/domain/strategic-coordination.md#above-individual-undertakings).
+  [the domain hub](../architecture/domain/README.md#higher-level-coordination-an-additional-concern).
 
 ### Where each concept is described
 

@@ -753,9 +753,9 @@ ways, and remediation and contract work can pull apart.
 - *Decide the standing of the Charter service outright*: target contract,
   recorded design knowledge, or parallel product.
 
-**Recommendation.** The second. The first consumer to integrate is no
-longer part of the choice: it is the Core command line (**Decided**,
-[rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3). The Events contract is described by the domain
+**Recommendation.** The second. The first increment is no longer part
+of the choice (**Decided**,
+[closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3)). The Events contract is described by the domain
 responsible for each meaning it carries, per
 [authority over meanings and contracts](../architecture/logical-architecture.md#authority-over-meanings-and-contracts).
 
@@ -770,12 +770,33 @@ Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 ([rulings on the roadmap and the Charter integration undertaking](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)):
 six recommendations are accepted, and the instruction of 12 December not
 to commission Core integration yet is superseded. The integration
-undertaking is commissioned under Charter epic 768, and the Core command
-line is the initial consumer, beginning with authoritative offering
-reads. "This does not waive the compatibility obligation." "The Legacy
+undertaking is commissioned under Charter epic 768. R-3, which made
+authoritative offering reads the first increment, is superseded at
+closeout (below). "This does not waive the compatibility obligation." "The Legacy
 release undertaking remains independent. Events integration remains
 deferred." "No publication authority is implied." The
 [roadmap](./roadmap.md#the-six-rulings) carries them.
+
+**Decided at closeout** ([closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md),
+approved by the Architect). The table gives each decision, what it
+supersedes or qualifies, and the undertakings it affects. The
+[roadmap](./roadmap.md) is reconciled separately.
+
+| | Decision | Supersedes or qualifies | Affects |
+|---|---|---|---|
+| Q1 | "Commissioning engineering preparation", "accepting independently useful contributions", "adopting Charter as an operational product dependency" and "publishing a qualified integrated product" are separate decisions. First Contact stays commissioned; adoption is "an explicit subsequent Architect decision". | Qualifies R-2: "commissioned" is preparation, not adoption | First Contact; Charter epic 768; the Legacy release undertaking, which stays independent |
+| Q2 | One product line. No long-lived successor integration branch; ordinary topic branches and draft pull requests. "Freeze obligations, not opportunities." | An earlier recommendation of a separate successor branch | First Contact; Legacy |
+| Q3 | The first increment is "establishing project governance in Charter, consulting it from Charter and delivering the resulting guidance to actual operational consumers". Offering registration, retrieval and client preparation support it. Replacing the backing of the offering interface "does not constitute meaningful responsibility transfer". | **Supersedes R-3**, the offering-read-first increment | First Contact; the roadmap's first stage |
+| Q4 | A temporary transition arrangement is legitimate; a fresh-project journey may come first; "each project must have an unambiguous authoritative governance provider"; no indefinite parallel implementations. Deliberate choices are preserved, accidental defaults need not be. | Any reading of the compatibility obligation as reproducing historical behaviour | First Contact; existing projects |
+| Q5 | "Registration, intellectual ownership, normative standing and mutability are distinct concerns." Authorised registration of immutable released offerings must be possible without reclassifying them as organisation-owned. No second provisioning path. | A restriction in the Charter service (its ADR-0065, decision 3), to be raised there | Charter; Open Packs |
+| Q6 | The product composition: Core CLI, Charter, Open Packs and an aggregator that "does not own the constituent domains". A new repository or package "is not inherently required". | Confirms the dispatch of the same day | The product; [realisations](../architecture/candidate-realisations.md#the-intended-product-composition) |
+| Q7 | Local, identified artefacts suffice for development; a published, reproducible offering baseline is needed for product qualification; publication stays under the Architect's release authority. | Narrows R-4's open baseline question | Open Packs; qualification |
+| Q8 | A first Charter is established by adopting "a coherent, prepared Charter arrangement". Registering the foundational pack establishes nothing. The experimental arrangement is "not the ratified product default". | Core's historical implicit adoption, which is not to be reproduced "merely for compatibility" | First Contact; [Charter domain](../architecture/domain/charter-domain.md#from-intellectual-material-to-practice) |
+
+Also decided there and stated on the architecture pages: the definition
+of a Charter and five conceptual distinctions (Q9); resolution is not
+verification of its inputs (section 12); progressive disclosure, never
+silent truncation (section 13).
 
 **Decision required.** Three things the rulings name as still to decide:
 
@@ -792,9 +813,9 @@ deferred." "No publication authority is implied." The
   Principle, Values, Creed or relationship-semantics proposals is
   implied." The
   [direction of the same day](../context/architect-direction-2026-12-14-cartographers-compass.md)
-  establishes named points of them, and leaves representation,
-  relationship vocabulary and schema open; what remains is under
-  [referred on 14 December 2026](#referred-on-14-december-2026).
+  and the closeout decisions establish named points of them, and leave
+  representation, relationship vocabulary and schema open; what remains
+  is under [referred on 14 December 2026](#referred-on-14-december-2026).
 
 **Why it matters.** The first affects when the compatibility commitment
 can be made; the commitment is not waived. The second is needed by the
@@ -897,28 +918,17 @@ gathered here. What that direction decided is on the architecture pages
 and is not repeated as a question. Every **Recommendation** is the
 preparing session's and nothing more.
 
-None of these holds up the Charter integration undertaking as it is
-scoped: an authoritative offering read does not depend on any of them.
-The dispatch of 14 December on
-[Charter's conceptual centre](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre)
-recommends, in its section 7, "a meaningful fresh-project
-establishment-and-consultation journey" as the initial increment in
-place of an offering read. That is a recommendation by the Architect's
-delegate and not a ruling; R-3 of the rulings of 14 December stands
-until it is changed, and the roadmap is not edited here. The export
-records the same recommendation as "pending explicit operator
-ratification", and records a later decision by the Architect for a
-single evolving product line: no long-lived successor branch, a stable
-release first, and then an explicit decision "whether to incorporate
-Charter service" (`wayfinder.md`, "Decision B — single evolving product
-line"). No record of that decision is in this repository. If it stands,
-it qualifies what "commissioned" means in R-2, and that is for the
-roadmap and its owners. If the
-increment does change, referrals 3, 4b and 7 come closer to it, and the
-dispatch itself keeps "the complete Principle and Creed implementation,
-comprehensive interview capability, organisational authority system,
-Events integration and higher-level coordination capability" outside
-the first increment.
+Several were settled the same day by the
+[closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md), approved by the Architect; each entry
+says so where it applies, and the integration decisions among them are
+gathered under
+[what the rulings of 14 December leave open](#what-the-rulings-of-14-december-leave-open).
+None of what remains holds up the first increment as it is now defined:
+establishing a project's governance in Charter, consulting it and
+delivering the guidance to operational consumers. The closeout keeps
+"composition, normative force, revision, reviewability and collaboration
+semantics" as matters refined concurrently. Referrals 1 to 3 and 7 are
+the ones that increment will meet first.
 In order of consequence:
 
 | | Referral | A decision is wanted |
@@ -928,14 +938,13 @@ In order of consequence:
 | 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
 | 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
 | 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Four allocations to confirm; one of them concerns Events and bears on 5 |
-| 4b | [Established, selected and in force](#established-selected-and-in-force) | A confirmation of reading, before the establishment-and-consultation increment is specified |
 | 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now |
 | 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
 | 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
 | 8 | [Creed composition and contextual inheritance](#creed-composition-and-contextual-inheritance) | Before a Creed is represented; not now |
 | 9 | [Value-impact assessments: representation and attribution](#value-impact-assessments-representation-and-attribution) | With 8 |
-| 10 | [Objective ownership and the commissioning of Undertakings](#objective-ownership-and-the-commissioning-of-undertakings), with cross-initiative coordination | A naming confirmation now; the rest can wait |
-| 11 | [Conceptual domains and their possible realisations](#conceptual-domains-and-their-possible-realisations), with information ownership and independent utility | Two confirmations of reading; the rest can wait |
+| 10 | [Objective ownership and the commissioning of Undertakings](#objective-ownership-and-the-commissioning-of-undertakings), with cross-initiative coordination | Placement decided at closeout; the rest can wait for a case |
+| 11 | [Conceptual domains and their possible realisations](#conceptual-domains-and-their-possible-realisations), with information ownership and independent utility | One reading decided at closeout; the rest can wait |
 
 Evidence from other repositories was read on 14 December 2026 by
 research agents of the preparing session and is evidence, not intended
@@ -1013,27 +1022,14 @@ representation the direction says not to retain.
 citation convention, and that the conceptual end state is the fourth
 alternative. Leave the trigger and the schema to Charter's design.
 
-**Also referred: what removing Axiom loses.** **Decided** by the first
-supplement: Axiom is not a concept of the Charter domain model. The
-supplement asks that any meaningful distinction lost be highlighted.
-One is: a proposition that holds regardless of adoption, takes no
-preference and is not revised by a change of mind can now be written
-only as a principle, in a Creed or in prose, where nothing but its
-wording tells it from a chosen position
-([what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom)).
-*Alternatives:* accept the loss, since an author can say it in words; or
-let a principle or a tenet say, optionally, that it is taken to hold
-regardless, which keeps the distinction without a concept.
-*Supplementary evidence:* the export records the clarification as
-retaining foundational assumptions and beliefs "without forcing semantic
-equivalence" (`wayfinder.md`, "14 December — Principle, Paradigm and
-Creed: conceptual agreement"), which reads as the loss having been seen
-and accepted. *Decision required now?* No. *Recommendation:* accept the loss until an offering
-shows a law being weighed as though it were a preference. One reading is
-also for confirmation: that a Charter Principle sits, in the Sense-making
-meta model, with what is held and not with that model's "principles"
-facet of Axioms and Fundamental Laws
-([reading](../context/sense-making-meta-model.md#what-the-model-recognises-and-what-charter-represents)).
+**Settled at closeout, on Axiom and on where a Principle sits.** An
+earlier revision referred what removing Axiom loses, and a reading that
+placed a Charter Principle only among what is held. Both are
+**Decided** ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+removing Axiom "does not remove the ability to express or distinguish
+foundational assumptions, adopted beliefs and propositions through
+intellectual material", and a Principle as an independently existing
+proposition is distinguished from adherence to it.
 
 ### The vocabulary of intellectual relationships
 
@@ -1224,8 +1220,8 @@ contract, Charter's `role_pins` and its built-in guard list).
 | Mission commissioning and objective ownership | Charter holds no objectives, Missions or commissioning. Its glossary's "Charter-Mediated Selection" calls the project or organisation charter "the sole authority that decides which charter artifacts apply to a given mission run"; the entry is imported from the Core glossary and describes resolving the activated set. | 1; 4 for the wording | Contextual resolution. "Sole authority... for a given mission run" can be read as authority at the level of a run. |
 | Events: decision points and approval semantics | The decision-point reducer treats only a human Mission owner as able to resolve, on fields the producer asserts, and drops other resolutions from the reduced state as anomalies. Separately, the Events repository's write-service contract says: "The service is authoritative: it owns the lane state machine, the guards and dependency gating"; its lane machine is "ported from core" and its refusals include `reviewer_approval_required`. It does not read Charter's declared lifecycle. | 2 and 4, of Events and not of Charter | The repository that keeps the record also holds the rule for which change of standing is legal, and a rule for who may decide. The same lane machine and review guard are declared in Charter and enforced in the Events repository with no stated link between them. |
 
-**What is unclear.** Four allocations, none of which the evidence
-settles.
+**What is unclear.** Three allocations that the evidence does not
+settle, and a fourth settled at closeout.
 
 - **Roles.** Whether saying that a role is filled by a human, or by a
   given profile, is governance (how this organisation works) or the
@@ -1238,13 +1234,12 @@ settles.
   matter already open as
   [who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing),
   seen from the other side.
-- **Events as more than a record.** The supplement says "Events
-  preserves evidence of what occurred" and "Do not allocate operational
-  decision authority to Events merely because it records decisions". The
-  repository named Events contains a service that refuses writes on
-  domain grounds. Whether that service is part of Events the concern, or
-  a coordination responsibility that happens to live in that repository,
-  is not stated anywhere read.
+- **The write service in the Events repository.** **Decided** at
+  closeout: the recording responsibility is distinguished "from the
+  technical component realising it". So a service in that repository
+  that refuses writes on domain grounds is not, for that reason, part of
+  the recording responsibility. Which responsibility it does realise is
+  the previous item.
 
 **Why it matters.** The first two are small and are about words. The
 last two decide where "what may happen next" is authoritative, which the
@@ -1275,76 +1270,6 @@ exists and does not choose. On the first two, ask Charter to say in its
 own contract that a pin constrains candidates and assigns nobody, and
 that a selection answer is a proposal; both follow from decisions it has
 already made.
-
-### Established, selected and in force
-
-**Agreed direction, relayed** (dispatch of 14 December 2026, section 1):
-"A Charter is an established way of working pertaining to a particular
-organisational or operational context". **Decided** on 8 December 2026:
-offering, selection and activation are three things, a Charter is "ways
-of working deliberately selected and identified from an offering", and
-activation is what is in force in a context
-([Charter domain](../architecture/domain/charter-domain.md#offering-selection-and-activation)).
-
-**What is unclear.** Where "established" falls among those three. The
-8 December wording lets a Charter be selected and not in force. The new
-definition makes a Charter something established and "made available as
-governance". Three further words are in use on the pages for nearby
-acts: adoption, activation and uptake.
-
-**Why it matters.** A fresh-project journey has to say at which moment
-there is a Charter: when material is chosen, when someone entitled
-decides, or when it takes effect for work. The dispatch is explicit
-about the other end: registering a pack is not establishing a Charter.
-
-**Evidence.** The dispatch's image puts "Authorised establishment
-(Selection · Composition · Expectations)" before "Established Charter",
-so selection is part of establishing and not a Charter by itself. A
-relayed direction of 12 December says: "Distinguish an established
-Charter from its operational activation/consultation; current
-activation records may combine responsibilities"
-([conditional obligations, and adoption](../architecture/domain/knowledge-establishment-and-guidance.md#conditional-obligations-and-adoption)).
-The Charter service records selection and activation in one document
-per project.
-
-*Supplementary evidence* (the export, `terminology.md`, "14 December —
-Pack and establishment clarification"): "Establishment gives an
-arrangement operational standing through authorised decision", and
-provision, registration, discovery, selection, establishment and
-contextual resolution are distinguished as "not a mandatory sequence".
-The first sentence supports the first alternative below as to the act,
-and its "operational standing" leans towards the second as to the
-effect. "Exact revision and activation mechanics remain open."
-
-**Alternatives and their consequences.**
-
-- *Established is the authorised decision.* A selection is a proposal;
-  it becomes a Charter when someone entitled establishes it; activation
-  is the arrangement through which it is consulted in a context. Three
-  moments, and the 8 December "selected Charter" is renamed a proposal.
-  This is the reading the pages now take, as a Candidate.
-- *Established is in force.* A Charter exists only where it is active.
-  Simple. A Charter could then not be inspected or discussed before it
-  takes effect, which the 8 December distinction exists to allow.
-- *Established is selected and identified.* The 8 December wording
-  unchanged. Then "made available as governance" describes something
-  that may not yet be in force.
-
-**Two standing statements it touches.** The 8 December definition of a
-Charter, **Decided**, which the new definition differs from; the pages
-keep both and say so. And the boundary ratified on 14 December, in
-which Charter is "an independently useful intellectual library": the
-dispatch's "Packs offer intellectual material" could be read as moving
-the library to packs. The pages do not read it so, because the same
-dispatch gives Charter "registration, intellectual provision" and calls
-itself "not a reversal"; and they keep reading the material with
-nothing established as a complete use. Whether either statement is
-amended is the Architect's to say.
-
-**Decision required now?** A confirmation of the first reading, before
-an establishment-and-consultation increment is specified.
-
-**Recommendation.** The first.
 
 ### Decision-point semantics and event admissibility
 
@@ -1587,11 +1512,11 @@ preference no longer states a numerical form as its definition.
 - *Numbers as the model, attribution added.* Least change. Keeps the
   budget as the centre of establishment.
 
-**A reading to confirm.** Whether "mandatory" in the sentence quoted
-above governs all three things, so that a budget or a calculation stays
-available as a holder's choice, or only the first, so that a fixed
-budget and automated judgement are excluded outright. The pages take
-the first reading and mark it Candidate.
+**Settled at closeout.** The reach of "mandatory": "reject compulsory
+scoring or centralised judgement as prerequisites for governance
+selection. Optional consumer-side decision support remains legitimate"
+([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)).
+A budget or a calculation is therefore a consumer's choice.
 
 **Decision required now?** No.
 
@@ -1599,73 +1524,46 @@ the first reading and mark it Candidate.
 
 ### Objective ownership and the commissioning of Undertakings
 
-**Decided:** strategic and operational coordination are distinct; an
-Objective stands above the Undertakings that pursue it. Recognised on
-14 December 2026: a perspective above individual Undertakings,
-"provisionally referred to as initiative and portfolio coordination"
-([above individual Undertakings](../architecture/domain/strategic-coordination.md#above-individual-undertakings)).
-"The exact terminology, information ownership, commissioning semantics
-and oversight mechanisms remain open."
+**Decided** ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+higher-level coordination is "an additional problem-space concern", not
+to be "definitively subordinate[d]" to strategic coordination "before
+further cartography establishes that relationship"
+([domain hub](../architecture/domain/README.md#higher-level-coordination-an-additional-concern)).
+An earlier revision placed it within strategic coordination as a
+Candidate and asked for confirmation; the placement is withdrawn.
+Strategic and operational coordination remain distinct, and an Objective
+stands above the Undertakings that pursue it.
 
-**What is unclear.** Whether that perspective is strategic coordination
-seen across many Undertakings, or a concern above it. Who holds an
-Objective that several Undertakings serve, and who may commission an
-Undertaking against it. Whether initiatives and programmes compose
-recursively, and how coordination works between initiatives that do not
-share an owner. And whether "commissioning" is the same act as
-"establishing" an Undertaking.
+**What is unclear.** How the additional concern relates to strategic
+coordination, which already holds "deciding what is worth pursuing": the
+cartography the decision defers. Who holds an Objective that several
+Undertakings serve, and who may commission an Undertaking against it.
+Whether initiatives and programmes compose recursively, and how
+coordination works between initiatives that do not share an owner.
+Whether "commissioning" is the same act as "establishing" an
+Undertaking. "The exact terminology, information ownership,
+commissioning semantics and oversight mechanisms remain open."
 
-**Why it matters.** The reference describes this perspective on the
-strategic coordination page as a Candidate placement. If the Architect
-means a further concern, the structural view gains a domain and the
-correlation changes.
+**Why it matters.** The structural view has no box for the concern yet.
+When the cartography is done it either gains one or redraws the line
+around strategic coordination.
 
-**Evidence.** The strategic coordination page already included goals,
-priorities and establishing Undertakings, and lacked relations between
+**Evidence.** The strategic coordination page holds goals, priorities
+and establishing Undertakings, and lacks relations between
 Undertakings, dependencies, effort and collective oversight. The
 [methodology](../context/methodology.md#collaboration-between-initiatives)
 describes collaboration between initiatives informally. "Objectives
 above Undertakings" and "nested Undertakings and delegated fulfilment"
 are listed [below](#what-the-design-does-not-yet-answer) as unexercised.
-The direction says not to assume "a fixed goal-to-Mission mapping or
-mandatory hierarchical decomposition".
 
-**An inconsistency with a supplementary source, not resolved here.** The
-export describes the perspective as "an additional problem-space
-concern, not a prescribed service or fixed hierarchy", to be correlated
-with "the existing five-domain map" as "a conceptual extension pending
-future cartography reconciliation", with the terminology "not ratified"
-(`wayfinder.md`, "Higher-level coordination — problem-space recognition,
-14 December"). This repository's structural view has seven concerns,
-not five, and one of them, strategic coordination, already holds
-"deciding what to pursue", which the export lists among what the new
-perspective covers. So the export leans towards the second alternative
-below, from a picture of the domain map that is not the repository's.
-The Candidate placement on the page is the first alternative. This is a
-genuine open inconsistency and is the reason a confirmation is asked.
+**Decision required now?** No. It waits for the cartography and for a
+case that exercises it.
 
-**Alternatives and their consequences.**
-
-- *One concern.* Strategic coordination covers one Undertaking and
-  many. No new domain; the Decided line stays the only line. The name
-  "strategic" must stretch to cover oversight and effort.
-- *A further concern above strategic coordination.* A portfolio level
-  that sets and organises goals, with strategic coordination choosing
-  Undertakings for each. Clear at scale. A hierarchy by construction,
-  which the direction warns against assuming.
-- *A renamed concern.* "Initiative and portfolio coordination" replaces
-  "strategic coordination". Matches the provisional name. Renames a
-  Decided distinction, and "portfolio" suggests the system these pages
-  say is not needed.
-
-**Decision required now?** A confirmation of the placement is useful
-now, since the correlation rests on it. Ownership, commissioning and
-recursion can wait for a case that exercises them.
-
-**Recommendation.** The first, keeping the provisional name as a
-description and not as a domain name. Treat "commissioning" as
-establishing an Undertaking together with entrusting it to someone,
-which are already two acts on that page.
+**Recommendation.** When it is taken up, start from what the strategic
+coordination page already holds, so that "deciding what to pursue" is
+not described twice. Treat "commissioning" as establishing an
+Undertaking together with entrusting it to someone, which are already
+two acts on that page.
 
 ### Conceptual domains and their possible realisations
 
@@ -1678,9 +1576,12 @@ establish deployment topology, mandatory services or a synchronous
 interaction chain"
 ([seven concerns, correlated](../architecture/domain/README.md#seven-concerns-correlated)).
 
-**What is unclear.** Two readings the correlation depends on, and one
-wider matter. Whether "Events" in the table names the record of what
-occurred or the existing component. Whether "Collaborating actors" is a
+**Decided at closeout:** the responsibility of recording operational
+occurrences and evidence is distinguished "from the technical component
+realising it". "Events" in the table is the responsibility.
+
+**What is unclear.** One reading the correlation depends on, and one
+wider matter. Whether "Collaborating actors" is a
 concern beside the domains or the participants in all of them. And, for
 each concern that has an independently useful capability in prospect,
 who owns its information and what it must be able to do alone: the
@@ -1712,8 +1613,8 @@ decisions left open.
   communicate. Contradicts the direction's own closing sentence on that
   section.
 
-**Decision required now?** Only confirmation of the two readings. The
-ownership questions wait for the designs they belong to.
+**Decision required now?** Only confirmation of the reading on actors.
+The ownership questions wait for the designs they belong to.
 
 **Recommendation.** Confirm the first. Take information ownership for
 the organisational capability and for higher-level coordination when
@@ -1757,10 +1658,9 @@ architectural decision first.
   architecture.
 - Which component or repository carries each responsibility and holds
   each contract, which copy is the record for a meaning held more than
-  once. This is the next design step. Which consumer of Charter
-  integrates first is no longer among them: the Core command line,
-  beginning with authoritative offering reads (**Decided**,
-  [rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3).
+  once. This is the next design step. The first increment is no longer
+  among them (**Decided**,
+  [closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3)).
 - Technical contracts: identifier formats, the form of an operation
   intent, the convention by which a contribution names its work and
   attempt, correlation, duplicate delivery, recovery. A component owns
