@@ -777,6 +777,40 @@ the assessment of section 7; and that the Legacy release, Events and
 the undertaking under Charter epic 768 proceed without waiting on any of
 this.
 
+### After the addenda
+
+Read after the text above was written, and compared with it.
+
+**Commission A's addendum** ([its section 10](a-direction-validation.md#10-after-the-14-dec-conceptual-centre-dispatch)).
+
+- *It reaches the first criticism above by itself:* a fresh-project
+  journey "leaves existing projects on Core's Python charter", and
+  whether that is a justified transition mechanism "and what ends it, is
+  not said in the dispatch". Two sessions with one dispatcher; not
+  corroboration, but neither had read the other.
+- *It adds a cost this section missed.* Establishment and consultation
+  need "activation writes, scoped tokens, applicable environments and
+  body reads through the client", all later than the last release
+  candidate, the last of them hours old. The baseline of R-4 has to
+  cover more of the unreleased contract for the journey than for
+  offering reads. This weighs against the second alternative, and under
+  the third it is a reason for the first commitment to stay on reads.
+- *It adds evidence for the journey.* It exists on Charter's side
+  today: the quickstart and the book-project demonstration are a fresh
+  establishment followed by consultation, and both ran in A's session.
+  "Nothing comparable exists on Core's side."
+- *It offers a way to begin without settling relations:* "a first
+  journey can avoid the question by adopting only what is explicitly
+  selected, and saying so." That would keep agenda row 6 where it was
+  even under the second alternative. It is A's suggestion and has not
+  been examined against the service's cascade defaults that B read.
+- *It differs from this section in one respect.* A puts the matter to
+  the Architect as a choice between two first increments. This section
+  adds a third reading, in which R-3's wording is kept and the journey
+  defines its scope. A did not consider it and has not been asked.
+
+**Commission B's addendum** had not been pushed when this was written.
+
 ### Limits of this reassessment
 
 - The dispatch was read from the dispatching session's verbatim record,
@@ -785,6 +819,6 @@ this.
 - The three alternatives are this session's framing. No cost of any of
   them was measured, and the Core and Charter sources behind them were
   read by A and B, not here.
-- Commissions A and B were asked for addenda of their own. Where they
-  are present in this folder they follow their reports; this section was
-  written before reading them.
+- Commissions A and B were asked for addenda of their own. Everything
+  in this section above "After the addenda" was written before reading
+  either.
