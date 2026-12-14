@@ -37,7 +37,8 @@ dispatching session.*
   own governance, editorial practice and tooling,** and none of them
   bears on the Charter integration or on any step of the roadmap.
 - **No issue needs a decision before the next increment.**
-- **Proposed:** two closures on the Architect's word (15 in part, 16),
+- **Proposed:** two closures on the Architect's word (15 in part, 16;
+  the first since [withdrawn](#adjusted-after-the-source-export)),
   one consolidation by link (11 under 12), labels for one (40), and
   nothing for the rest.
 - **No new issue is proposed.** The questions raised by commissions A
@@ -107,6 +108,31 @@ consultation is scoped" is the first increment and this confirmation
 comes forward with it
 ([synthesis, section 10](synthesis.md#10-reassessment-after-the-dispatch-charters-conceptual-centre)).
 No other disposition on this page is affected.
+
+## Adjusted after the source export
+
+Added on 14 December at about 16:30 UTC, after a source export from the
+side of the Architect's assistant was relayed
+([synthesis, section 11](synthesis.md#11-after-the-architectural-source-export)).
+The table above is kept as first written.
+
+- **Issue 15: the proposed closure is withdrawn.** The export records a
+  clarification of 14 December in which a Pack is any collection of
+  intellectual material made available for use, project-local ones
+  included, and establishment is what gives an arrangement standing. The
+  glossary's Pack and activation entries predate it, so the issue's
+  third criterion now asks for revised wording, not a confirmation.
+  *Proposed instead:* keep open; retitle to the remaining point, "Bring
+  the glossary's Pack, activation and establishment entries to the
+  wording of 14 December"; take it with the canonical revision in pull
+  request 53 or what follows it. Its first two criteria remain
+  apparently met.
+- **Issue 40: unchanged, with support.** The delegate's own order of
+  discussion places "collaboration contracts and mapping separately"
+  last of six, in a sequence it calls a discussion agenda and not a list
+  of prerequisites.
+- **The others are not touched by the export,** as far as it was read.
+  Nothing in the parts read mentions issues 10 to 14, 16 to 18 or 24.
 
 ## Questions that have no issue, and why none is proposed
 
