@@ -21,6 +21,8 @@ related:
     note: The Architect's seven answers of 2026-12-01, cited below as "interview, answer n".
   - ref: context/architect-direction-2026-12-12-sense-making-and-charter-boundary
     note: The direction of 2026-12-12 on Charter's deterministic boundary, independent deployment and the bounded continuation, cited below as "direction of 12 December".
+  - ref: context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
+    note: The closeout decisions of 2026-12-14 on the first increment and on adoption.
   - plans/roadmap
   - plans/charter-integration-dependencies
   - plans/composition-experiment
@@ -276,25 +278,29 @@ integration:
 - No integration infrastructure or compatibility machinery is built on
   speculation, without a demonstrated need.
 
-Which consumer integrates first is open: "Do not assume that the first
-integration must target Legacy Core. Assess the appropriate consumer against
-the emerging architecture, operational evidence and cost of responsibility
-transfer." It is listed as
-[D-14](./open-decisions.md#left-to-solution-design). The direction of
-12 December keeps it open in two parts, the initial integration
-responsibility with its transitional activation arrangement, and the first
-dedicated non-software consumer; and it makes a Core-managed start no
-prerequisite for either
-([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)).
+**Decided** ([closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md),
+sections 1 to 3). The first meaningful responsibility-transfer increment
+is "establishing project governance in Charter, consulting it from
+Charter and delivering the resulting guidance to actual operational
+consumers". Offering registration, retrieval and client preparation
+support it; replacing the backing of an offering interface "does not
+constitute meaningful responsibility transfer". This supersedes the
+offering-read-first increment of the
+[rulings of the same day](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)
+(R-3). The Core command line consumes governance; it is no longer where
+the first increment is defined.
 
-What is known today about each condition is set out under
-[dependencies for Charter stability and initial integration](./charter-integration-dependencies.md).
-**Accepted** on 14 December
-([rulings](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3):
-the Core command line is the initial consumer, beginning with
-authoritative offering reads. The first dedicated non-software consumer
-stays open. The progression is on the
-[roadmap](./roadmap.md#7-the-next-increment-and-the-progression-after-it).
+Commissioning preparation, accepting useful contributions, adopting
+Charter as an operational product dependency and publishing an
+integrated product are four separate decisions. Preparation is
+commissioned. Adoption "remains an explicit subsequent Architect
+decision", and there is one product line, with no long-lived successor
+branch. The first dedicated non-software consumer stays open
+([D-14](./open-decisions.md#left-to-solution-design)).
+
+What is known about each condition is set out under
+[dependencies for Charter stability and initial integration](./charter-integration-dependencies.md);
+the progression is on the [roadmap](./roadmap.md).
 
 ## Core adapts to the intended contracts
 

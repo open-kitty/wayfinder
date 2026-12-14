@@ -21,6 +21,7 @@ related:
   - ref: context/architect-direction-2026-12-12-sense-making-and-charter-boundary
     note: The direction of 2026-12-12 on Charter's deterministic boundary and independent deployment.
   - plans/open-decisions
+  - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
 ---
 
 # Dependencies for Charter stability and initial integration
@@ -41,10 +42,11 @@ service, its independent deployment is endorsed, and the deployer decides
 its lifecycle. Rows of 2026-12-01 keep their labels; what the assessment
 of 12 December adds is labelled as such.
 
-It was reconciled on 2026-12-14 with the [roadmap](./roadmap.md) of that
-day. Earlier rows are kept as written. What is new is in
-[section 6](#6-reconciled-with-the-roadmap-of-14-december), and three
-rows that it overtakes say so.
+It was reconciled on 2026-12-14 with the rulings and the
+[closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)
+of that day. Earlier rows are kept as written.
+[Section 6](#6-reconciled-with-the-roadmap-of-14-december) holds what
+the first increment now depends on.
 
 ## How to read the labels
 
@@ -282,7 +284,7 @@ These bear on the direction's conditions. None is a precondition.
 
 | Question | State | Where |
 |---|---|---|
-| Which consumer integrates first? | Open. The direction asks that it be assessed, not assumed. Since 12 December, two open parts: the initial integration responsibility with its transitional activation arrangement, and the first dedicated non-software consumer. Since 14 December, **Ruled** for the first part: "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability" ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). The second part stays open. | [D-14](./open-decisions.md#left-to-solution-design); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| What is the first increment? | **Decided** at closeout on 14 December: establishing project governance in Charter, consulting it and delivering the guidance to operational consumers ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). It supersedes the offering-read-first increment (R-3). The first dedicated non-software consumer stays open. | [Closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3); [D-14](./open-decisions.md#left-to-solution-design) |
 | What is the semantic collaboration contract with Charter, and where does force come from? | Open for further design (D-A, D-C). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Does the tool that consumes a workflow artefact own or publish it? | Not to be assumed (direction of 12 December). Ownership and portability are open (D-M). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
@@ -341,31 +343,33 @@ Each subject is listed once. None is a precondition for the work above.
 
 ## 6. Reconciled with the roadmap of 14 December
 
-The [roadmap](./roadmap.md) now names a first increment and a progression.
-This section says what each depends on, and keeps a prerequisite apart
-from an improvement. "Freeze obligations, not opportunities": an item is a
-prerequisite only for the step named, and only if that step's obligations
-cannot hold without it.
+**Decided** ([closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)).
+The first increment is "establishing project governance in Charter,
+consulting it from Charter and delivering the resulting guidance to
+actual operational consumers". This section says what it depends on, and
+keeps a prerequisite apart from an improvement. "Freeze obligations, not
+opportunities": an item is a prerequisite only for the step named, and
+only if that step's obligations cannot hold without it. The
+[roadmap](./roadmap.md) holds the progression.
 
-### What the first increments depend on
+### What the first increment depends on
 
-| Step of the roadmap | Depends on | Label |
+| Step | Depends on | Label |
 |---|---|---|
-| An integration undertaking | Commissioned under Charter epic 768, with operational realisation and qualification [the Architect's delegate]'s and architectural reconciliation the Architect's delegate's. The instruction of 12 December not to commission is superseded | Ruled (R-2) |
-| | The Charter tracker restructured to match: a milestone "Integration (responsibility transfer)"; the "4.x cutover" milestone closed. On 14 December the triage had found no integration epic and milestones describing the retired plan | Relayed with the rulings; Triage for the earlier state |
-| A named baseline | One Charter revision that can be qualified. No service release has followed rc.3, and the contract changed 22 times in three days, 11 of them breaking | Check |
-| | "Resolve consequential changes before making the relevant compatibility commitment." Which: the per-worktree headers and the pack-only fingerprint of Charter issue 127; the start interface and token naming; rulings on Charter issues 130, 133 and 724 | Ruled (R-4, in direction); Dispatch; Triage |
-| | Preparation, contract refinement, baseline selection and implementation planning "may proceed before the compatibility commitment"; the authoritative transfer "must rely on a suitable established contract and qualified baseline" | Ruled (R-2) |
-| | The compatibility commitment that Charter's ADR-0022 defers (Charter issue 128) | Triage |
-| Offering reads | Core's `charter.offering.api`, read-only behind one module; the charter package imports nothing above it | Check |
-| | A generated Python client, checked against the built service | Check |
-| | Nothing of project-specific material: a read-only increment does not need Charter issue 452 | Check; Triage |
-| Consultation | The force of an item reaching the answer. On 12 December it did not (section 2, Assessment). Since then enforcement is served on every effective read | Check |
-| | The complete context delivered, or marked incomplete (Core issue 7908) | Triage; Candidate guarantee |
-| | Where force comes from (D-C) | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| Establishment and activation authority | Who owns project-specific material and who provisions it: "Specific ownership decisions remain open for the domain-model discussion". Charter issue 452 is placed in this increment | Ruled (R-5, in principle); relayed with the rulings; Triage |
-| | Whose the order of asset selection is. Core's charter package now owns the tier order its runtime resolver uses (Core pull request 8190) | Check |
-| | Charter's ADR-0084, intended and not operational (section 2) | Assessment |
+| The undertaking | Preparation is commissioned under Charter epic 768. Adopting Charter as an operational product dependency is "an explicit subsequent Architect decision"; contributions that would add that dependency to Legacy respect it | Decided (closeout, Q1); Ruled (R-2) |
+| | One product line: ordinary topic branches and draft pull requests, no long-lived successor branch | Decided (Q2) |
+| A named baseline | Local, identified artefacts suffice for development. A published, reproducible offering baseline is needed for product qualification, under the Architect's release authority | Decided (Q7); Ruled (R-4, in direction) |
+| | "Resolve consequential changes before making the relevant compatibility commitment": Charter issues 127, 130, 133 and 724; the commitment that Charter's ADR-0022 defers (issue 128) | Ruled (R-4); Triage |
+| Making material available | Authorised registration of immutable released offerings, without reclassifying them as organisation-owned. To be raised against Charter's ADR-0065, decision 3. No second provisioning path | Decided (Q5) |
+| | Only the foundational pack is registered by default; registering it establishes nothing | Decided (Q8) |
+| Establishing a project's governance | A coherent, prepared arrangement that an authorised adopter deliberately adopts. What a starter arrangement contains is an open design question and does not hold up adapter, registration or consumer work | Decided (Q8) |
+| | Who owns project-specific material and who provisions it: "Specific ownership decisions remain open for the domain-model discussion" (Charter issue 452) | Ruled (R-5, in principle) |
+| Consulting it | The force of each item reaching the answer; enforcement is served on every effective read | Check |
+| | Declared circumstances are used as supplied: resolution does not verify its inputs | Decided (closeout, section 12) |
+| | Where force comes from (D-C) | [Worklist](./open-decisions.md#statement-level-normative-force) |
+| Delivering it to operational consumers | The complete context delivered or marked incomplete; progressive disclosure is legitimate, silent truncation is not (Core issue 7908) | Decided (section 13); Triage |
+| | The actual delivery paths. The offering interface "does not mediate the principal operational governance delivery paths", and no facade is added "solely to manufacture a nominal integration seam" | Decided (Q3) |
+| Existing projects, afterwards | A temporary transition is legitimate. Each project has one unambiguous authoritative governance provider; deliberate choices and project-local material are preserved, accidental defaults need not be | Decided (Q4) |
 
 ### Improvements, and not prerequisites
 
@@ -385,7 +389,7 @@ cannot hold without it.
   applicable environments (Check). The table is kept as written.
 - **"No speculative integration infrastructure: a manual experiment comes
   first"** (section 2). The experiment remains worthwhile and is not a
-  gate; the initial consumer and first capability are now ruled (R-3).
+  gate; the first increment is decided (above).
 - **"The force of an item does not reach the answer"** (section 2) was
   true at the pin of 12 December. Enforcement is now served on effective
   reads (Check). Where force *comes from* is still open.
@@ -393,7 +397,5 @@ cannot hold without it.
 ### What the evidence does not establish
 
 - No behaviour. The check read source and ran nothing.
-- That the first increment is the cheapest. The check calls
-  the offering "the cleanest place to cut" from two structural facts; the
-  cost of migrating its callers was not measured.
+- The cost of the first increment. Nothing here measures it.
 - The Core side of Charter's triage: those issues were not readable to it.

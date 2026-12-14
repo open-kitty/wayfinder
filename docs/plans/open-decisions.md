@@ -823,8 +823,8 @@ establishment and activation increment, where Charter issue 452 is
 placed. The third precedes an increment only for "decisions materially
 affecting the capability being integrated".
 
-**Recommendation.** None here. The evidence supports the first increment
-structurally and does not measure its cost
+**Recommendation.** None here. The cost of the first increment is not
+measured
 ([dependencies](./charter-integration-dependencies.md#what-the-evidence-does-not-establish)).
 
 **Depends on it.** The compatibility commitment; the establishment and

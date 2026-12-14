@@ -92,5 +92,9 @@ related:
   deferred.
 - The Architect's Sense-making meta model, the structural view of the
   domains and the ten logical responsibilities are as they were.
-- The roadmap and the integration dependencies are not touched here;
-  they are reconciled with the same decisions separately.
+- The roadmap is not touched here; it is reconciled with the same
+  decisions separately. The
+  [strategic direction](../plans/strategic-direction.md#conditions-for-the-first-automated-integration)
+  and the
+  [integration dependencies](../plans/charter-integration-dependencies.md#6-reconciled-with-the-roadmap-of-14-december)
+  are brought to them.
