@@ -53,6 +53,14 @@ commission C.*
 > says what changes: it refers the choice of first increment to the
 > Architect with alternatives, and moves four agenda rows earlier under
 > two of them.
+>
+> **And again, with the comparison that was missing.**
+> [Section 11](#11-after-the-architectural-source-export) was added when
+> a source export from the side of the Architect's assistant arrived. It
+> holds the operational findings that sections 1 and 7 say were not
+> received, and a decision recorded there that changes what "the next
+> increment" means. Section 11 withdraws one recommendation of section
+> 10 and puts one item at the head of the agenda.
 
 **Labels.** **[A]**, **[B]** a finding of that commission, with its
 number. **[53]** a referral of pull request 53, by its number there.
@@ -551,7 +559,8 @@ increment.
 | Events | `86df42496c945afbc9cf9c55063edcb431db72ed` | A, 53 | Source, narrowly. Not B |
 | Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
 | The dispatch "Charter's conceptual centre" | `42b557bdae4e1993a0ffabf9d5784ee6267f6f23`, `dispatch/2026-12-14-k4-charters-conceptual-centre.md` | C | In full, for section 10 only |
-| The laboratory's findings | Not received | None | |
+| The laboratory's findings | Not received as such. Those recorded in the source export are compared in section 11 | C | As relayed |
+| "Operation Parallax architectural source export, 14 Dec 2026" | Temporary branch `transfer/parallax-source-export` at `bb7780f20d0516e50a55fea94dedb2a7856ed7bc`; not in this repository | C | The sections named in section 11; the rest not read |
 
 ## 9. Limits
 
@@ -866,3 +875,202 @@ where nothing is unsettled.
 - Commissions A and B were asked for addenda of their own. Everything
   in this section above "After the addenda" was written before reading
   either.
+
+## 11. After the architectural source export
+
+Added on 14 December 2026 at about 16:30 UTC. Sections 1 to 10 are
+unchanged.
+
+### What arrived, and its standing
+
+The "Operation Parallax architectural source export, 14 Dec 2026": four
+page exports and their diagrams, prepared on the side of the Architect's
+assistant and relayed by the dispatching session on a temporary branch
+(`bb7780f20d05`). It is not in this repository and is not committed
+here. It is cited below as **[X: file, section]**. Read for this
+section: in `wayfinder.md`, the sections from "Drawbridge — integration
+sequencing" to "Decision B — single evolving product line"; in
+`common-ground.md`, the sections of 14 December; in
+`actual-projects-engineering.md`, from 13 December evening to the end;
+in `terminology.md`, "14 December — Pack and establishment
+clarification". The rest, about 480 kilobytes, was not read.
+
+The export keeps its own marks of standing, and they are kept here.
+Where it records a ruling of the Architect that has no counterpart in a
+repository record, it is cited **as recorded in the export, not
+verified**. Where it reports operational findings, they are the
+operational owner's as the delegate recorded them, "not independently
+reproduced" there and not reproduced here. Designations in quoted text
+are replaced by role phrases in square brackets, as elsewhere in this
+repository.
+
+### The comparison that was missing
+
+The export holds the operational findings that
+[section 1](#the-laboratorys-findings) says were not received. [X:
+`wayfinder.md`, "First Contact A–F"; `common-ground.md`, "First Contact
+evidence and candidate insights"]
+
+| The operational record, as recorded in the export | Parallax | Reading |
+|---|---|---|
+| A runner traced an actual consumer at Core `b0b36ff5` and built Charter `b038655`: the "offering API" is "only three minor reads"; "98 files import activation, direct pack scanning bypasses seam" | A-1, by reading source at Core `55a30704`: twelve names, no command-line importer; 349 import lines from activation | **The same finding, reached first on the operational side and by running something.** The counts differ in unit and revision and are not reconciled. Direct pack scanning is new to Parallax |
+| "Fresh default activation returned zero artefacts/empty skipped report vs Core 38 directives" | A-6 left unverified whether an adopter who decides nothing is bound by the default preset. B's addendum expects a first Charter "established from" the foundation pack to serve 29 `required` directives | The operational record answers A's question by a run: in the service, nothing selected is nothing in force, and "absent means all" is Core's behaviour. B's point is about what happens once something *is* established from that pack, and stands |
+| "pack revisions mutually incompatible" | Not found by A or B | New. It bears on R-4's "matching contract, client, service and intellectual material" |
+| Charter pull request 772, a draft: "Ambiguous write outcome neither success nor failure, no transport write retry, establish outcome before repeat"; a probe reported at 26 of 26 against 22 of 26 | A-2 (the client's body reads are hours old); B-15 (the failure policy is the consumer's) | Operational evidence for both, from a probe |
+| A candidate insight: "an implementation interface is not necessarily a boundary of responsibility; smallest meaningful increment follows responsibility transferred, not smallest replaceable interface" | [Section 10](#the-referral-which-increment-is-first) recommended its third alternative so that "the first compatibility commitment stays on reads" | **Against this session's recommendation.** See below |
+| Core issue 7908 came from the operational handover as a P0, with "bounded fix now and integration acceptance guarantee" | The roadmap's candidate guarantee; A's reading of the test | The guarantee and its fix both originate on the operational side |
+
+**Disagreement that remains.** None of substance between the
+operational record and A or B. The one disagreement is with this
+session's own section 10.
+
+### A decision that changes what "next" means
+
+As recorded in the export, not verified. [X: `wayfinder.md`, "Decision
+B — single evolving product line"]
+
+> "[The Architect]'s explicit decision B (14 December): reject separate
+> long-lived successor integration branch. Release RC9 and progress to a
+> sufficiently stable release first; then explicitly decide whether to
+> incorporate Charter service. If adopted, commit to the direction
+> rather than maintain parallel long-lived branches. This supersedes
+> [the operational owner]'s earlier branch recommendation and any
+> implication that commissioning preparation constitutes adoption."
+
+With it the export records the operational owner's recommendation to
+continue "independently useful Charter/Open Packs improvements and
+bounded consumer experiments, not accumulating a parallel Core
+implementation". And of the first increment: the fresh-project journey
+is that owner's recommendation, "pending explicit operator
+ratification"; the export's narrative says the "earlier
+offering-read-first assumption" is "superseded as proposed increment".
+[X: `wayfinder.md`, "First Contact A–F" and the section after it]
+
+**Is this a contradiction with the rulings on `main`, or evolution?**
+[C] Evolution, if it is the Architect's, and the two can be read
+together: R-2 commissions the undertaking and lets preparation proceed;
+decision B says that preparation is not adoption, and that adoption is a
+separate, explicit decision after a sufficiently stable release. Nothing
+in it makes the Legacy release wait on Charter, and it is not the
+instruction of 12 December returning: the undertaking stays
+commissioned. But a reader of `main` cannot know any of it. The roadmap
+there says that step 3 "is the first increment that moves a
+responsibility" and that step 2 "may proceed now", with no decision
+between them. On `main` there is today no record of decision B, of
+"equivalent offerings", of the product composition, or of the
+positioning the rulings call "Drawbridge", which pull request 51 removes
+because it has no record here. The export holds all four.
+
+### What changes in this page
+
+| Earlier | In | After the export |
+|---|---|---|
+| "What needs a decision before the next increment: one" | Debrief | The next increment in Core follows an adoption decision that has not been taken. What is near is the semantic discussion and bounded experiments, not an increment |
+| The referral's three alternatives, with the third recommended | Section 10 | **The recommendation of the third is withdrawn.** Its merit was a first commitment on reads. The operational trace says the reads are three minor ones and that agents get their governance through activation and direct scans, so a commitment there commits to little. The first alternative fails for the same reason. The alternatives are kept as written; the choice is still the Architect's, and the evidence now favours the journey |
+| The first criticism: a fresh-project increment leaves two mechanisms in Core, and nothing says what ends that | Section 10 | Answered in two parts, as recorded in the export. What ends it: "existing project transition completes transfer". What prevents it from becoming a second implementation: decision B. The criticism stands as the reason both are needed |
+| The second criticism: the definition is ahead of what the service records at establishment | Section 10 | Stands. The export lists the same open matters: composition "not historical field merging", with RS-1 to RS-4 "still open"; revision adoption policy open; "template first journey [the delegate's] recommendation, not ratified default" |
+| Agenda rows 1 and 2 "before the first increment" | Section 4 | Before the adoption decision and the commitment that follows it. Not near |
+| Agenda rows 3 to 6 | Sections 4 and 10 | Their content is what the journey will meet. The export's own order of discussion puts composition next ("F1 next"), which is row 6 |
+| "The laboratory's findings were not compared" | Sections 1, 7 and 9 | Compared above, from the export, as relayed |
+
+### Additions to the delta and the agenda
+
+**Agenda, a row before row 1.** *That the Architect's decisions of the
+afternoon of 14 December be put on `main` as a source record in the
+Architect's words:* decision B; "equivalent offerings, not identical
+implementations" with the product composition; the definition of a
+Charter; and the standing of the fresh-project journey against R-3. [C]
+This is not a new gate. It is the one item that reduces work everywhere
+else: the roadmap, three commissions and a canonical revision were all
+written to the rulings of the morning. R-2's supersession was recorded
+in the Architect's words within hours; this needs the same, and until
+then this page can only cite an export.
+
+**Δ8, conditional on that record.** In the roadmap's opening note and
+section 7: say that commissioning the undertaking is not adopting the
+service; that adoption in Core is an explicit decision after a
+sufficiently stable Legacy release; that there is one product line and
+no long-lived parallel implementation; and that until then the work is
+improvements useful in their own right and bounded consumer
+experiments. In "Roles in the whole": that the aggregating product
+bundles and starts the Charter service and initiates registration, that
+Core does not ship or resolve packs, and that only the foundational
+pack is registered by default. In section 6, as obsolete: Core's
+present output as the measure of an increment ("absent means all", the
+exact thirty-eight directives), and historical pack layouts and
+activation mechanisms as requirements.
+
+- *Evidence:* the export, as recorded; the dispatch of
+  [section 10](#what-arrived-and-its-standing), parts 1 to 3.
+- *Alternatives:* leave the roadmap until a record exists (necessary);
+  then make the edit, or let the roadmap keep describing a sequence the
+  Architect has since qualified.
+- *Authority:* the Architect's, wholly. Nothing here is proposed on the
+  strength of the export alone.
+- *Decision before the next increment:* it *is* the decision about when
+  there is one.
+
+**Δ1 to Δ7.** Δ1 becomes a correction of fact whichever increment is
+first: the seam statement is now contradicted by a source reading and by
+an operational trace. Δ2, Δ6 and Δ7 stand. Δ3 stands as a question of
+the intended guarantee. Δ4 and Δ5 stand as notes, and are what the
+bounded experiments can inform.
+
+### On the issues
+
+Two dispositions on the [issues page](issue-dispositions.md) are
+adjusted there:
+
+- **Issue 15.** The export's terminology gives a new sense of Pack ("a
+  collection of intellectual material made available for use, including
+  public, private, organisational, project-local or personal material")
+  and says "Establishment gives an arrangement operational standing
+  through authorised decision. Registration makes material available,
+  not automatically binding." [X: `terminology.md`, "14 December — Pack
+  and establishment clarification"] The glossary's Pack and activation
+  entries predate it. The issue's third criterion is therefore no longer
+  a confirmation of existing wording, and the closure proposed earlier
+  is withdrawn.
+- **Issue 40.** The delegate's own order of discussion has it last of
+  six: "D-A/W40 collaboration contracts and mapping separately", in a
+  sequence that is a "discussion agenda, not all integration
+  prerequisites". [X: `wayfinder.md`, "Next discussion — Charter domain
+  and responsibilities"] That agrees with keeping it open and later.
+
+### The contribution, answered again
+
+[Section 7](#7-what-the-architectural-stack-contributed) could not be
+complete without the operational findings. With them, as recorded: [C]
+
+- **On the question that mattered most today, which increment is first
+  and why, the architectural stack contributed little.** The operational
+  side found the seam inadequate by tracing a consumer and probing a
+  service, found that an empty activation and thirty-eight directives are
+  different products, and found the packs incompatible. The Architect's
+  correction followed from that evidence. A's source reading arrived at
+  the first of those separately and later. This session then recommended
+  an alternative that the operational evidence, had it been to hand,
+  would have argued against.
+- **What the stack added that the operational record, as far as the
+  export shows, does not have:** B's reading of where force comes from
+  and what a first establishment would serve; the two-sense use of
+  "establish", which matters more now that the word carries the
+  definition; the observation that the definition is ahead of what the
+  service records; the list of things not to build; and the allocation
+  of the semantic points to the consultation and establishment that the
+  journey combines. These are advice on semantics, which is the side of
+  the line R-2 gives to architecture.
+- **And one thing only this commission could see,** because it read the
+  repository and the export side by side: the direction of record on
+  `main` and the direction as the Architect's side records it had
+  diverged by mid-afternoon. That is the agenda row above.
+
+### Limits of this section
+
+- The export is relayed, comes from one side, and was read in part.
+  Statements cited [X] are as recorded there. The operational findings
+  in it were not reproduced by the delegate, by A, by B or here.
+- Whether decision B and the other afternoon rulings are worded there
+  as the Architect gave them cannot be checked from this repository.
+- Commissions A and B were asked for addenda on the export. They are
+  compared below if present when this page was last changed.
