@@ -140,9 +140,12 @@ are [S].
 ### Limits
 
 - **Charter's tracker was not readable.** `gh api` answered 403 for
-  spec-kitty/spec-kitty-charter. Epic 768 was not read; nothing here
-  rests on its text. The state of Charter issues 127 and 452 is as
-  Charter's documents describe it, not as the tracker shows it.
+  spec-kitty/spec-kitty-charter. Epic 768 is known here only as the
+  dispatching session relayed it after these findings were formed,
+  "near verbatim", fetched by it at 12:15 UTC on 14 December [T]: open,
+  with sub-issues 13, 73, 76, 127, 128, 130, 133, 452 and 724. The
+  state of Charter issues 127 and 452 is otherwise as Charter's
+  documents describe it.
 - **Core's pull request metadata was not readable** by its sub-reader.
   Pull request numbers come from commit messages; #8190 and #8213 are
   matched by content.
@@ -154,7 +157,8 @@ are [S].
   not in a repository, and is marked [M].
 - **The Custodian's laboratory findings were not consulted.** They were
   requested from the dispatching session after these findings were
-  formed and had not arrived when this page was committed.
+  formed and had not arrived when this page was committed. The
+  comparison is left to the synthesis.
 - **No effort was measured.** The cost of migrating callers is not
   estimated anywhere on this page.
 - A sub-reader's probe left an ignored `.venv` in a scratch clone. No
@@ -253,6 +257,14 @@ with an accurate one before completion conditions are written against
 it. The direction check's measure, "modules and import lines retired",
 still serves.
 
+**The epic, as relayed, is closer to the code than the roadmap is.**
+[T] Epic 768 names its first increment without the module: Charter
+issue 13, "Core vendors the released contract, generates its client,
+and answers CLI offering reads from the service", and issue 76, "remove
+the Python charter read paths from core". [I] That wording fits A-1.
+What A-1 adds is the size and shape of "the Python charter read paths":
+the facade surface, held by object identity, not twelve names.
+
 ### Where governance is applied, and what sits in the wrong package
 
 [S] The line between retrieval and application is clean for review
@@ -309,9 +321,12 @@ governance comes from.
   be tested against: nothing in Core says how the command line reaches
   a Charter service, when it is absent, or what a prompt build costs.
   Charter's ADR-0086 leaves the arrangement to the deployer; the first
-  increment will need one arrangement chosen for its own use. That
-  choice is the undertaking's, and it is named here only because the
-  evidence shows it is unmade.
+  increment will need one arrangement chosen for its own use. [T] The
+  epic already holds this: issue 73, "stale, slow and unavailable
+  service: the seam fails closed, and freshness is fingerprinted", and
+  issue 127's move from worktree identity to instance identity. So the
+  choice is the undertaking's and is in its plan; the evidence here
+  says only that nothing in Core's code anticipates it yet.
 
 ## 3. Charter
 
@@ -689,8 +704,8 @@ step is described.
 ### For the roadmap synthesis
 
 1. **Restate step 3.** [R] Describe the first increment by the reads
-   and callers it moves, not by the module name. The accurate account
-   is in section 2.
+   and callers it moves, not by the module name, as epic 768 is relayed
+   to do. The accurate account of the callers is in section 2.
 2. **Keep the #7908 test as the model** for "guarantees preserved" in
    each increment's record. [R]
 3. **Carry A-5 and A-10 as notes on the consultation increment**, and
