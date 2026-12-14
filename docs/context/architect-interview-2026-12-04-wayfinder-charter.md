@@ -245,9 +245,9 @@ Given after the interview synthesis was presented.
 >
 > Do not adopt DIRECTIVE_029 or change the repository ruleset.
 
-## Clarification on [the Custodian], 2026-12-05
+## Clarification on [the Architect's delegate], 2026-12-05
 
-> Clarification concerning [the Custodian]
+> Clarification concerning [the Architect's delegate]
 >
 > This is the designation of an advisory agent instance assisting the Architect with assessment and evolution of the existing Spec Kitty ecosystem.
 >
@@ -323,7 +323,7 @@ designations are replaced by neutral phrases in square brackets.
 |---|---|---|
 | Direct exercise of authority | The authority holder makes and communicates the decision personally. | You explicitly ratify an ADR. |
 | Assisted exercise of authority | An agent assists with reasoning, formulation and communication under direct human oversight. The human retains the decision. | Our Wayfinder architectural discussions. |
-| Delegated preparation | A participant independently prepares recommendations or deliverables for the authority holder's subsequent judgement. | [The Custodian]'s independent ecosystem assessment. |
+| Delegated preparation | A participant independently prepares recommendations or deliverables for the authority holder's subsequent judgement. | [The Architect's delegate]'s independent ecosystem assessment. |
 | Delegated decision-making | A participant exercises explicitly entrusted decision rights within defined boundaries, without requiring approval for every individual decision. | A commissioned agent choosing suitable research methods. |
 
 ![Two independent dimensions](./assets/participation/two-independent-dimensions.jpg)

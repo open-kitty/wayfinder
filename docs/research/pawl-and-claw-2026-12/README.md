@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Pawl and Claw, December 2026
-description: "Historical research: Custodian lab assessment of whether architectural ratchets caused significant friction in maintaining the Core CLI repository, 13 December 2026."
+description: "Historical research: delegate lab assessment of whether architectural ratchets caused significant friction in maintaining the Core CLI repository, 13 December 2026."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Context
@@ -16,7 +16,7 @@ related:
 
 # Operation Pawl and Claw, December 2026
 
-Evidence from a Custodian lab assessment commissioned on 13 December 2026.
+Evidence from an assessment by the lab of [the Architect's delegate] commissioned on 13 December 2026.
 Evidence, not architecture or decision.
 
 - [Findings](findings.md): the verdict, the evidence for and against, the

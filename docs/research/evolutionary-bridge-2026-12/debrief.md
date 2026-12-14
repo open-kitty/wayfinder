@@ -1,6 +1,6 @@
 ---
 title: "WTF is up with the Evolutionary Bridge"
-description: "Consolidated executive debrief of the Custodian lab's research streams A–E, the triage notes and the independent review, 13 December 2026. Evidence and recommendations only."
+description: "Consolidated executive debrief of the delegate lab's research streams A–E, the triage notes and the independent review, 13 December 2026. Evidence and recommendations only."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Context
@@ -558,11 +558,11 @@ Smallest steps first. None is needed before rc9.
 |---|---|---|
 | 1 | Assign the #8149 fix; the first regression test is the `--keep-branch` flow, which fails today | [The Architect] assigns; none today |
 | 2 | Run what the review could not: the four floor behaviours and F1 on a project built from real 3.2.7; #8149 with target `main` and on an older landed Mission | A reviewer able to install 3.2.7 |
-| 3 | Assign release preparation; fold #8149, #8098 and #8051 into #8128 | Custodian release runner (to be named) |
+| 3 | Assign release preparation; fold #8149, #8098 and #8051 into #8128 | release runner for the Architect's delegate (to be named) |
 | 4 | Correct the `accept.py` remedy text; check whether `actor_identities_independent` reads `role` (#8099) | Core maintainer, with rc9 |
 | 5 | Landing pass on #8156, #8155 and #8150; workflow approval for #8115 and #7975 | Core lander; [the Architect] merges |
 | 6 | Stand up a Charter lander for the pull requests with no landing pass (stream E counts 20 unassigned; 3 more stack on #741) | [The Architect] assigns |
-| 7 | Milestone #8056, #8096 and the eligibility cluster | Custodian triage |
+| 7 | Milestone #8056, #8096 and the eligibility cluster | triage by the Architect's delegate |
 | 8 | Wayfinder corrections and the open allocation | Curator proposes; the Architect decides |
 | 9 | Relay B5 to Charter and Open Packs | [The Architect], to [a designation] |
 

@@ -32,7 +32,10 @@ related:
 > messages are set under headings that are not the Architect's, with the
 > first message's own headings one level lower. The recommendations are
 > labelled R-1 to R-6 as the Architect labels them; the dispatch numbered
-> them D1 to D6. This page ratifies nothing beyond what it says, changes
+> them D1 to D6. On the Architect's instruction of 14 December 2026, one
+> sentence of the disposition, on a product positioning, is left out,
+> and the designations of advisers are given as "[the Architect's
+> delegate]". This page ratifies nothing beyond what it says, changes
 > no status and is not edited to track later decisions.
 >
 > **What it holds.** The revised roadmap is accepted in direction. All
@@ -45,11 +48,6 @@ related:
 > remains independent, Events integration remains deferred, and no
 > publication authority is implied. Specific ownership decisions and the
 > outstanding domain proposals are not ratified.
->
-> **A reference it makes that this repository cannot follow.** It asks
-> that "the already ratified Drawbridge product positioning" be treated
-> as established direction. No record of that positioning was in this
-> repository when this page was written.
 
 ## The disposition
 
@@ -73,7 +71,7 @@ Preparation, contract refinement, baseline selection and implementation planning
 
 This does not waive the compatibility obligation. The authoritative responsibility transfer must rely on a suitable established contract and qualified baseline.
 
-[The Custodian] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement.
+[The Architect's delegate] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement.
 
 #### R-3 — Accepted
 
@@ -107,8 +105,6 @@ Only decisions materially affecting the capability being integrated need precede
 
 Reflect the creation of #768 and the completed tracker restructuring.
 
-Treat the already ratified Drawbridge product positioning as established direction.
-
 Preserve the investigation and previous rulings as historical evidence.
 
 Land Wayfinder #49 before or together with #50, following ordinary qualification and landing authority.
@@ -123,7 +119,7 @@ R-2 is accepted.
 
 The 12 December ruling "Do not commission Core integration yet" is superseded.
 
-Commission the integration undertaking under Charter epic #768. [The Custodian] owns operational realisation and qualification; [the Architect's delegate] owns architectural direction, domain refinement and collaboration semantics.
+Commission the integration undertaking under Charter epic #768. [The Architect's delegate] owns operational realisation and qualification; [the Architect's delegate] owns architectural direction, domain refinement and collaboration semantics.
 
 Preparatory work may proceed before the compatibility commitment. Authoritative responsibility transfer must rely upon a suitable established contract and qualified baseline.
 

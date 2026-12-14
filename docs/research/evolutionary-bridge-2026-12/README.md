@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Evolutionary Bridge, December 2026
-description: "Historical research: Custodian lab investigation of Core modularisation, domain correspondence, upgrade closure and counterflow, 13 December 2026."
+description: "Historical research: investigation by the lab of the Architect's delegate of Core modularisation, domain correspondence, upgrade closure and counterflow, 13 December 2026."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Context
@@ -18,7 +18,7 @@ related:
 
 # Operation Evolutionary Bridge, December 2026
 
-Evidence from the Custodian lab's research commission (Dispatch 02, 13 December
+Evidence from the research commission of the lab of the Architect's delegate (Dispatch 02, 13 December
 2026). Evidence, not architecture or decision.
 
 - [Synthesis](synthesis.md): the dispatcher's synthesis of streams A–E.

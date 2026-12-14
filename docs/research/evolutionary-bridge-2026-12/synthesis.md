@@ -1,6 +1,6 @@
 ---
 title: "Evolutionary Bridge: research synthesis"
-description: "Custodian lab synthesis of streams A–E: Core modularisation, domain correspondence, upgrade floor, counterflow since 2026-12-09 and Legacy ownership. Evidence and advice only."
+description: "Delegate lab synthesis of streams A–E: Core modularisation, domain correspondence, upgrade floor, counterflow since 2026-12-09 and Legacy ownership. Evidence and advice only."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Context
@@ -238,7 +238,7 @@ actual extractability holds for kernel and charter only.
 ## 7. Decisions for the Architect
 
 1. Ownership of the #8149 fix and of release preparation (#8128) under the
-   Custodian successor.
+   successor to the Architect's delegate.
 2. Charter lander scheduled tasks: disable (recommended) or keep.
 3. Upgrade floor: whether "3.7x" was a slip for 3.2.7; whether the floor should
    also gate `migrate` subcommands (F3); whether an ADR should record it.
