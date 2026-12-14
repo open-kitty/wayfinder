@@ -2,7 +2,7 @@
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]
@@ -29,6 +29,7 @@ related:
     note: The established direction on governance and authority.
   - ref: context/architect-disposition-2026-12-11-clear-deck
     note: Section 2.5, combining contextual expectations.
+  - context/architect-direction-2026-12-14-cartographers-compass
 ---
 
 # Contextual governance
@@ -388,6 +389,19 @@ deviation and a failure.
   not surfaced.** A recorded exception is not a failure. Silence is neither
   approval nor breach.
 
+**Decided** (direction of 14 December 2026,
+[sections 8](../../context/architect-direction-2026-12-14-cartographers-compass.md#8-prescription-discretion-and-trust)
+and [11](../../context/architect-direction-2026-12-14-cartographers-compass.md#11-decision-moments-and-events-collaboration)).
+"A binding obligation requires an appropriately authorised exception."
+And two findings are not to be confused: "genuinely inapplicable
+guidance" and "guidance that is applicable under an established rule but
+judged unsuitable by an actor". The first needs no exception, because
+nothing bound. The second does, however sound the actor's judgement: "An
+actor may correctly identify that a prescribed practice is unsuitable
+without having the authority to disregard it." The actor's part is then
+to say so and refer
+([a decision moment](./decisions-and-operational-history.md#a-decision-moment-during-a-mission)).
+
 Mechanisms and obligations fail separately. A bypassed or missing mechanism
 leaves the obligation standing, and a mechanism that blocks does not show
 that anyone decided it should. Work carried out under an arrangement that
@@ -404,6 +418,10 @@ answered, or when a delegation is exceeded is open:
 [refusal, lapse and concurrent attempts](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
 
 ## Sources
+
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  sections 8 and 11: authorised exceptions; inapplicable against
+  unsuitable.
 
 - [Direction of 11 December 2026 on the reconciliation](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
   section 2: the contexts, the six kinds, the collaboration of the

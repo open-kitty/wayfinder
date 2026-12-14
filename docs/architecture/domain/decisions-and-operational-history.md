@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -26,6 +26,7 @@ related:
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
   - context/untangled-kitty-acceptance-material-2026-12-11
+  - context/architect-direction-2026-12-14-cartographers-compass
 ---
 
 # Operational history, evidence and decisions
@@ -176,6 +177,112 @@ piece of work this may be one sentence in the report.
 The journeys that probe this section are UJ-05, UJ-06, UJ-10 and UJ-11
 ([index](./scenarios.md#the-journeys-uj-01-to-uj-17)); scenario 5 on the
 scenario page walks through a referral.
+
+### A decision moment during a Mission
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#11-decision-moments-and-events-collaboration)
+gives an "illustrative collaboration scenario" that puts the section
+above into the course of a Mission, with governance consulted and the
+decision kept. It is illustrative and a **Candidate** collaboration; it
+is not implemented end to end, and "Events integration remains a
+separate evolutionary undertaking". A *decision moment* is the point at
+which an actor recognises "a consequential tension, ambiguity, possible
+deviation or beneficial alternative" and says so before acting on it.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor A as Actor
+    participant C as Charter
+    participant O as Organisational authority
+    actor H as Authority holder
+    participant R as Operational record
+
+    A-)R: the Mission commenced
+    A->>C: what applies to this work, in these circumstances?
+    C-->>A: what binds and what informs
+    Note over A: The actor recognises a consequential tension, ambiguity, possible deviation or better alternative
+    A-)R: a decision moment is raised, with rationale and context
+    A->>O: does my delegated authority cover this decision?
+    O-->>A: a holder, no one, or not established
+    alt within the actor's delegated authority
+        Note over A: The actor decides, within scope
+        A-)R: the decision, who made it and on what basis
+    else not within it, or not established
+        A->>H: referral: the question, the rationale, the alternatives and their trade-offs
+        Note over A: Pending is not approval. The affected action waits. Work it does not touch may continue
+        H-->>A: the decision
+        A-)R: the decision, who made it, and that it was relayed
+    end
+    Note over A: The actor applies the decision and continues within its scope
+```
+
+*The scenario of the direction of 14 December 2026, section 11. Open
+arrowheads are things recorded; they are accounts of what happened and
+confer nothing. Authority comes from the delegation, which the record
+does not create, and from the holder's decision, which the record only
+keeps. "Organisational authority" and "Operational record" are
+responsibilities: the first may be a person asked or a written
+delegation, and the second is the Events capability only as one
+candidate. No arrow is a call, and the order of steps 4 and 5 is not
+fixed.*
+
+The distinctions the direction asks to be preserved, with where each is
+already held:
+
+| "Preserve the following distinctions" | Held under |
+|---|---|
+| "Recording a decision is not granting authority." | [Nothing but authority confers authority](./organisational-domain.md#decision-authority) |
+| "Recording a rationale is not approval." | The table above: a referral, and a finding, authorise nothing |
+| "Accountability and decision authority may be related without being identical." | [Accountability for an Undertaking](./organisational-domain.md#accountability-for-an-undertaking): four things that may rest with different actors |
+| "A binding obligation requires an appropriately authorised exception." | [Exceptions](./contextual-governance.md#exceptions-and-failure); the five states of an obligation |
+| "Ordinary delegated execution need not produce a formal decision moment for every tactical choice." | [Proportionate traceability](#proportionate-traceability) |
+
+**Beside the Chain of Accountability.** That model asks, of each step
+from a goal to a lasting effect, who is accountable for it, who
+influences it and who is impacted by it. A decision moment is where
+those three become practical for one decision: the actor that raises it
+*influences*; the holder that decides is *accountable for* the decision,
+which is not always whoever is accountable for the Undertaking; and
+those the record must stay intelligible to include whoever is
+*impacted*. The model stays a conceptual reference and is not adopted
+vocabulary ([organisational domain](./organisational-domain.md#who-answers-who-decides-who-acts)).
+
+**Beside the Airlock Problem.** Step 8 is where it bites. A referral
+that reaches the holder without an intelligible choice produces a
+recorded decision that proves no informed judgement
+([assurance](../assurance.md#the-airlock-problem)). So what the actor
+raises at step 4 is what makes the holder's answer worth having: the
+rationale, the alternatives and what each would cost. And the last
+distinction in the table guards the other side: a decision moment for
+every tactical choice trains the holder to assent without reading.
+
+**Beside the existing decision-point contract.** *Evidence, not intended
+architecture:* `spec-kitty/spec-kitty-events` at
+`86df42496c945afbc9cf9c55063edcb431db72ed` (package version 11.5.1),
+`src/spec_kitty_events/decisionpoint.py`, `decision_moment.py` and
+`docs/events/review-audit-decisions.md`, read by a research agent of
+the session that prepared this section.
+
+| The scenario needs | What the contract has | What it does not have |
+|---|---|---|
+| A decision raised with rationale and context | `DecisionPointOpened`. In its ADR form it requires `rationale`, at least one of `alternatives_considered` and of `evidence_refs`, an actor and the Mission's identifiers. | In its planning-interview form, which is the only one with producer rows in the registry, it carries a question and options and no rationale. |
+| Whether the actor may decide | `authority_role` (`mission_owner`, `advisory`, `informed`), `mission_owner_authority_flag` and `mission_owner_authority_path`, all asserted by the producer. | Any check against a source of authority. The path is a free string that nothing reads. No field for a delegation or its scope. |
+| Deciding, or referring and waiting | States `open`, `widened`, `discussing`, `resolved`, `overridden`. "Widened" invites participants to a discussion. | A referral to a named authority holder, a pending-on-authority state, or an escalation. A denied-authority event exists as a schema only. |
+| The decision kept with its provenance | `DecisionPointResolved`, then `DecisionPointOverridden`; replay fixtures and a reducer. | Who relayed as distinct from who decided. |
+| Its relation to governance | Nothing. | Any reference to a directive, an obligation, an allowance or an authorised exception. |
+| Its relation to the Mission's commencement | `MissionStarted` exists as a separate event; a decision point carries Mission identifiers as plain strings. | Any check that the Mission exists or has started. |
+
+One thing the contract does beyond shape: its reducer reports, as an
+anomaly and without rejecting the event, an ADR-form resolution whose
+asserted fields are not a human `mission_owner` with the authority flag
+set, and an `llm` actor that claims that role. That is a check of the
+record's consistency with itself. It establishes no authority, and so it
+agrees with the first distinction in the table above. It also fixes one
+role, the Mission owner, as the only holder, where the scenario has
+authority delegated within limits and located by the organisation. How
+the two meet is
+[referred](../../plans/open-decisions.md#decision-point-semantics-and-event-admissibility).
 
 ## Five things about history
 
@@ -340,6 +447,10 @@ For exchanges between domains, the same distinctions are applied on the
 [collaboration view](./collaboration-catalogue.md#what-a-contract-states).
 
 ## Sources
+
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  section 11 and diagram G of section 14: the decision-moment scenario
+  and the distinctions to preserve.
 
 - [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
   11 December 2026: Decision 2 and section 3.4, recorded in

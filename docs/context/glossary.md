@@ -2,7 +2,7 @@
 title: Glossary
 description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -26,6 +26,7 @@ related:
   - plans/open-decisions
   - plans/research-programme
   - adr/0001-architectural-authority-and-knowledge-lifecycle
+  - context/architect-direction-2026-12-14-cartographers-compass
 ---
 
 # Glossary
@@ -149,6 +150,7 @@ The distinctions are **Decided**; the wording of each line is this page's.
 | **decision authority** | The standing to make a particular decision. Asked of any decision, the answer is a holder, no one, or not established. A caller-supplied actor label does not establish it. See [decision authority](../architecture/domain/organisational-domain.md#decision-authority). |
 | **delegation** | Passing decision authority, or the performance of work, to another within stated limits. *Candidate:* the one who delegates stays accountable; who answers is [open](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result). |
 | **referral** | Taking a decision to whoever may make it. A pending referral is not an approval. See [decisions and referrals](../architecture/domain/decisions-and-operational-history.md#decisions-and-referrals). |
+| **decision moment** | A point in work at which an actor recognises a consequential tension, ambiguity, possible deviation or beneficial alternative, and says so with its rationale before acting on it. The actor decides if the matter is within its delegated authority and refers it otherwise. Recording it grants no authority and approves nothing, and ordinary tactical choices need none. *Candidate* term, from the illustrative scenario of the direction of 14 December 2026, section 11. "Decision point" is the name of the existing Events contract and is used only of it. See [a decision moment during a Mission](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission). |
 | **technical permission** | What a mechanism lets an actor do. Being able to do a thing does not establish authority to do it. |
 | **assurance claim** | A statement that something was checked: what, by whom, what review was actually performed and with what limits. A different reviewer label does not establish independence. See [assurance claims](../architecture/domain/organisational-domain.md#assurance-claims); what a claim establishes is [open](../plans/open-decisions.md#what-an-assurance-claim-establishes). |
 | **proportionate review and corroboration** | **Decided** (the Architect's [definition of 13 December 2026](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md)). "The purpose of review is to improve confidence in the correctness, suitability and consequences of a contribution." "Independence is a characteristic of an assessment and its relationship to the work being assessed, not an intrinsic characteristic of the reviewer." "Separate actors, sessions, profiles, models, organisations and evidence sources may contribute to reducing correlated errors, anchoring and conflicts of interest. None establishes independence merely by being different." "Select review arrangements proportionate to the consequences, uncertainty and nature of the work." "Describe the review actually performed and disclose limitations where they materially affect confidence in its conclusions." "Do not treat complete independence as a prerequisite for useful assurance." "The objective is meaningful scrutiny and corroboration, not ceremonial separation." See [assurance claims](../architecture/domain/organisational-domain.md#assurance-claims). |
@@ -187,13 +189,13 @@ matters. Described on the
 
 | Term | Meaning |
 |---|---|
-| **Charter** (the responsibility) | The logical responsibility that resolves which guidance and governance apply to a piece of work. See [logical architecture](../architecture/logical-architecture.md). |
+| **Charter** (the responsibility) | The logical responsibility that resolves which guidance and governance apply to a piece of work. **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#9-charters-responsibility-boundary)): Charter is "an independently useful intellectual library and a means of representing, establishing, deterministically resolving and retrieving governance", and it "does not enforce how consuming actors use that governance". See [what Charter answers for](../architecture/domain/charter-domain.md#what-charter-answers-for-and-what-it-does-not) and the [logical architecture](../architecture/logical-architecture.md). |
 | **Charter** (a selected set) | Deliberately selected and identified ways of working from an offering. Countable: an organisation or project establishes a Charter. *Candidate.* Also written "selected Charter". |
 | **Charter service** | The existing service and repository (`spec-kitty-charter`) that implement the responsibility today. Whether it is the contract Core adapts to is on the [worklist](../plans/open-decisions.md#the-contracts-core-adapts-to). |
 | **Offering** | The available collection of ways of working, before contextual selection. In the service it is made of packs. |
 | **Pack** | Charter's term for a distributable bundle of charter components with optional activation presets. Defined in [Charter's glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md), not here. **Open Packs** is the repository of published pack sources. |
 | **selection** | Choosing ways of working. Establishment-time selection draws from the offering to establish a Charter, for example through an interview. Operational selection chooses applicable material during work, within what is active. Selecting puts nothing in force. See [offering, selection and activation](../architecture/domain/charter-domain.md#offering-selection-and-activation). |
-| **activation** | Putting ways of working in force in a context, with the expected adherence and enforcement. The service records selection and activation in one document at project scope. |
+| **activation** | Putting ways of working in force in a context, with the adherence expected and the enforcement each calls for. Charter states that expectation; applying it is the consumer's. The service records selection and activation in one document at project scope. |
 | **Active Charter** | The governance in force in a context. The service records one per project; that is its record, not a settled cardinality. Governance is live by default; which revision applies to work in flight is a governance decision. See [evolution and applicability](../architecture/domain/charter-domain.md#evolution-and-applicability). |
 | **asset** | A Charter-defined executable definition: a prompt, a command or another supported form. |
 | **Doctrine** | Earlier name for what Charter distributes. Use "charter". |
@@ -206,15 +208,15 @@ Values inform judgement. They do not by themselves prohibit a technique.
 
 | Term | Meaning |
 |---|---|
-| **Value** | Something an organisation or repository wants its work to serve, such as maintainability. |
-| **Creed** | An expression of values and beliefs held at a level: organisation, project or profile. The service has a project creed and a per-profile "ethos"; whether those two are one concept is not settled. |
-| **Value preference** | How much a value is wanted in a context: a signed number from -1 to 1. Distinct from an artefact's impact on the value. |
-| **Artefact impact assessment** | How far an offering element deters or enables a value. |
+| **Value** | "Something considered important or desirable" (direction of 14 December 2026, section 3), such as maintainability. A value may inform a principle; it is not one. |
+| **Creed** | **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#4-creeds-values-and-intellectual-orientation)): "A formal expression of beliefs, values and tenets, including principles adhered to." It expresses intellectual orientation and may carry AMMERSE-based contextual preferences. It is not a Charter: "A Charter establishes contextual operational governance", and one Creed may stand behind different operational expectations for different repositories, products, environments or undertakings. Its composition, inheritance, revision, scope and representation are [open](../plans/open-decisions.md#creed-composition-and-contextual-inheritance). The service has a project creed and a per-profile "ethos"; whether those two are one concept is not settled. See [Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter). |
+| **Value preference** | How much a value is wanted in a context. Distinct from an artefact's impact on the value. The earlier design material writes it as a signed number from -1 to 1; no representation is decided, and the direction of 14 December 2026 rules out "a mandatory value-scoring system, a fixed numerical allocation budget or an automated judgement mechanism". |
+| **Artefact impact assessment**, **value-impact assessment** | How far an offering element deters or enables a value, as someone assessed it. "Attributed value-impact assessments may inform situated decision-making. They do not replace it" (direction of 14 December 2026, section 4). How an assessment is represented and attributed is [open](../plans/open-decisions.md#value-impact-assessments-representation-and-attribution). |
 | **Relationship between offering elements** | Support, tension or exclusivity between two elements. A soft tension leaves them combinable with judgement; a hard incompatibility rules out having both. |
 | **Neutral**, **unknown** | Neutral: assessed as having no effect. Unknown: not assessed. |
 | **AMMERSE** | An external value framework (Agile, Minimal, Maintainable, Environmental, Reachable, Solvable, Extensible): the preferred starting vocabulary, not a fixed taxonomy. See [AMMERSE](https://www.ammerse.org/). |
 | **Value-informed selection** | Decision support that uses contextual values, creeds, impact assessments and relationships to identify suitable approaches. Neither a score nor an interview answer is activation authority. |
-| **Interview-assisted establishment** | Establishing a Charter and its first activation through an interview that elicits values, intended benefits, constraints and acceptable enforcement cost. |
+| **Interview-assisted establishment**, **establishment interview** | Establishing a Charter and its first activation with an interview that helps an operator say what the organisation is for, what it values and believes, how it operates, what restricts it, and which practices it requires with how much discretion. It is not principally a wizard for picking directives from a catalogue: an interview assistant may propose material, the authorised adopter establishes, and Charter records and resolves (direction of 14 December 2026, section 5). The mechanism is undecided. See [establishing through an interview](../architecture/domain/knowledge-establishment-and-guidance.md#establishing-through-an-interview). |
 
 ## Kinds of knowledge, and normative character
 
@@ -233,25 +235,32 @@ artefact. They are described on
 
 | Term | Meaning |
 |---|---|
-| **Principle** | "Foundational proposition guiding reasoning and behaviour, expressing the philosophy behind a technique, practice or ideology." Whether it is a distinct kind of artefact is open. |
-| **Paradigm** | "Collection of principles, directives and supporting intellectual material." It may be composed through relationships, without containing its members. |
-| **Axiom** | "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle." See the [Sense-making meta model](./sense-making-meta-model.md). |
+| **Principle** | **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#3-principle-as-a-first-class-intellectual-entity)): "A Principle is a foundational proposition guiding reasoning and behaviour, expressing the philosophy underlying practices, techniques or ideologies." A first-class intellectual concept: it can be authored, identified and referenced on its own, composed with other material, and adopted into governance directly, without adopting a directive, procedure, tactic or paradigm with it. A principle stated inside another artefact stays legitimate. Not an axiom, a directive or a glossary definition. Its technical representation, and the vocabulary of its relationships, are [open](../plans/open-decisions.md#principle-identity-and-local-expression). See [kinds of knowledge](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge). |
+| **Paradigm** | "A coherent collection of intellectual material expressing a way of thinking or working" (direction of 14 December 2026, section 3). It "may compose principles, directives and other related intellectual material", through relationships and without containing its members. Earlier wording, of 12 December: "Collection of principles, directives and supporting intellectual material." |
+| **Axiom** | "A foundational assumption or proposition upon which reasoning rests" (direction of 14 December 2026, section 3). Not a principle: a principle is held and chosen. Earlier wording, of 12 December and the delegate's: "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle." The two wordings differ on whether an axiom is assumed or holds regardless; see the [Sense-making meta model](./sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd). |
 | **Philosophy, practice, procedure** | The reasoning behind a way of working, what is done to realise it, and a prescribed manner of doing it. A philosophy may be kept without its procedures. |
 | **Authorial recommendation** | What the author of a piece of knowledge advises. It establishes no authority over those who read it. |
 | **Outcome obligation** | An obligation that governs a result, such as showing that behaviour is correct. |
 | **Procedural obligation** | An obligation that governs a manner, such as writing a failing test first. It can bind as strongly as an outcome obligation. |
 | **Contraindication** | An author's reason to avoid a practice in particular circumstances. It "is not automatically an adopter prohibition". |
+| **Discoverability** | That a piece of intellectual material can be found, for example through its relationship to a principle already held. "Discovering intellectual material does not automatically adopt it or make it binding" (direction of 14 December 2026, section 6). First of six things kept apart: discoverability, applicability, suitability, permissibility, adoption and binding obligation. See [from finding to being bound](../architecture/domain/knowledge-establishment-and-guidance.md#from-finding-to-being-bound). |
+| **Adoption** | The authorised act that makes ways of working part of what a group has established. Adopting a principle adopts none of the practices that support it, and material adopted need not pertain to every activity. |
 | **Permissibility** | Whether an action is allowed under established authority and constraints. |
-| **Competence** | Whether the actor can perform an approach effectively. |
+| **Competence** | Whether the actor can perform an approach effectively. "Competence does not imply authority. Authority does not establish competence" (direction of 14 December 2026, section 8). No competence classification or trust score is introduced. |
 | **Composition** | Connecting pieces of knowledge, including those by different authors. Distinct from authorship, adoption and consultation during work. |
 | **Composer-added relationship** | A relationship between two pieces of material that their authors did not state, added by whoever composes. It confers no authority. The design transfer's earlier wording is "adopter-added"; whoever composes is not necessarily whoever adopts. |
 
-*Direction, as relayed.* The
+The entries for Principle, Paradigm and Axiom above, and for Creed and
+Value under [values and creeds](#values-and-creeds), carry the meanings
+of the [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions),
+which keeps the five concepts apart. Permissibility and Competence remain
+the delegate's terms; the same direction uses both without defining
+them. The
 [design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
-gives Creed the working meaning "Formal statement of beliefs or tenets,
-distinct from a numerical preference vector". Whether this changes the Candidate entry
-under [values and creeds](#values-and-creeds) is
-[open](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+gave Creed the working meaning "Formal statement of beliefs or tenets,
+distinct from a numerical preference vector"; the later wording adds
+values and adopted principles and does not make a Creed a set of
+numbers.
 
 ## Enforcement and adherence
 
@@ -359,9 +368,10 @@ Each is a concern, not a component.
 | Term | Meaning |
 |---|---|
 | **Strategic coordination** | Deciding what is worth pursuing: Goals and Objectives, which Undertakings to establish, and whether outcomes and effects followed. See [strategic coordination](../architecture/domain/strategic-coordination.md). |
+| **initiative and portfolio coordination** | A provisional name (direction of 14 December 2026, section 12) for the perspective above individual Undertakings: shared goals, how programmes, initiatives and Undertakings relate, dependencies and competing priorities, commissioning, collective oversight. A recognised problem space, not a system. *Candidate:* these pages describe it within [strategic coordination](../architecture/domain/strategic-coordination.md#above-individual-undertakings); whether it is that concern or a further one is [open](../plans/open-decisions.md#objective-ownership-and-the-commissioning-of-undertakings). |
 | **Operational coordination** | Carrying an Undertaking through under any arrangement: stating Work Packages, allocating or offering them, keeping dependencies, deciding what follows each ending. See [operational coordination](../architecture/domain/operational-coordination.md). |
 | **Organisational and accountability domain** | Who answers, who decides and who acts; delegation, referral and assurance claims. See [the domain](../architecture/domain/organisational-domain.md). |
-| **Charter domain** | Applicable ways of working: offering, selection, activation and proportionate enforcement. See [the domain](../architecture/domain/charter-domain.md). |
+| **Charter domain** | Applicable ways of working: offering, selection and activation, with the adherence each expects and the response a deviation calls for. It states these; it does not enforce them. See [the domain](../architecture/domain/charter-domain.md). |
 | **Collaborative execution** | Performing work: what the performer of an attempt owes. See [collaborative execution](../architecture/domain/collaborative-execution.md). |
 | **Work context** | What work needs and what it produces: findability, custody and whether a needed thing is still available. See [work context](../architecture/domain/work-context.md). |
 | **Operational awareness** | Making what happens intelligible: current state and what needs attention. See [operational awareness](../architecture/domain/operational-awareness.md). |
@@ -590,6 +600,11 @@ A page says which sense it means when that matters.
   [direction of 12 December 2026](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   environmental forces and the distinctions of judgement, and the
   [Sense-making meta model](./sense-making-meta-model.md).
+- The [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md):
+  Principle, Paradigm, Axiom, Value and Creed; the six things from
+  discoverability to binding obligation; Charter's responsibility
+  boundary; decision moments; the perspective above individual
+  Undertakings.
 - The Architect's
   [response of 29 November 2026](./architect-response-2026-11-29-strategic-design.md)
   and the [founding sources](./founding-sources.md): strategic design terms

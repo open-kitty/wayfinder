@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-14 — Operation Cartographer's Compass](./2026-12-14-cartographers-compass.md)
 - [2026-12-13 — Confirmation of Option A](./2026-12-13-option-a-confirmation.md)
 - [2026-12-14 — Adviser designations replaced; a positioning reference removed](./2026-12-14-designations-and-drawbridge.md)
 - [2026-12-14 — Roadmap reconciled: from reconnaissance to realisation](./2026-12-14-roadmap-reconciled.md)

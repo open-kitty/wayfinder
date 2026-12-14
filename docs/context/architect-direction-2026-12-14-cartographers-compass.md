@@ -1,0 +1,632 @@
+---
+title: "Operation Cartographer's Compass: conceptual agreements of 14 December 2026"
+description: "The commission of 2026-12-14: Principle as first-class, Creed and Charter, Charter's boundary, organisational authority, decision moments, higher-level coordination."
+doc_status: draft
+updated: 2026-12-14T00:00:00Z
+type: Context
+kind: Reference
+tags: [direction, source-record, commission, principle, creed, charter, authority, coordination]
+authors:
+  - The Architect
+related:
+  - context/founding-sources
+  - context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/architect-clarification-2026-12-12-ai-assisted-establishment
+  - context/architect-direction-2026-12-09-organisational-domain
+  - context/glossary
+  - plans/open-decisions
+---
+
+# Operation Cartographer's Compass: conceptual agreements of 14 December 2026
+
+> [!NOTE]
+> **Source record.** A commission dated 14 December 2026, headed
+> "Commissioned by: The Architect", naming [the Architect's delegate] as
+> architectural liaison and signed by that delegate. [The dispatching
+> session] relayed it, on the Architect's instruction as that session
+> stated, in the message that commissioned the agent session which
+> prepared this page. That session copied it here and did not read the
+> conversation between the Architect and the delegate that it formalises.
+> The text is unchanged apart from three things: the designation of the
+> delegate is replaced by a neutral phrase in square brackets, as for
+> earlier records; the commission's title line is this page's title, and
+> its numbered section titles and sub-titles are headings; and the
+> section [as relayed](#the-architects-steer-and-process-diagram-as-relayed)
+> is the dispatching session's, not the commission's. This page ratifies
+> nothing beyond what it says, changes no status and is not edited to
+> track later decisions.
+>
+> **What it holds.** Its own section 2 asks that eight standings be told
+> apart, and its sections label themselves. *Established direction*:
+> Principle as a first-class intellectual concept (section 3); Creed as
+> intellectual orientation, distinct from a Charter (section 4); the
+> complementarity of principle-oriented and prescriptive governance
+> (section 8). *Ratified*: Charter's responsibility boundary (section 9).
+> *Prospective problem domain*: organisational authority and delegation
+> (section 10). *Problem-space recognition*: higher-level coordination
+> (section 12). Sections 5 to 7 and 13 carry no such label; this
+> repository reads them as conceptual direction conveyed with the
+> commission. The scenarios of sections 6, 8, 11 and 12 are called
+> illustrative by the commission itself. Each section says what stays
+> undecided, and section 18 says what the commission does not do: it
+> commissions no service, adds no mandatory integration stage and
+> ratifies no outstanding architectural question.
+>
+> **How it stands beside the rulings of the same day.** The Architect's
+> rulings of 14 December 2026 on the roadmap say, under R-6: "No blanket
+> ratification of the outstanding Principle, Values, Creed or
+> relationship-semantics proposals is implied." Those rulings are
+> recorded by Wayfinder pull request 50, which had not landed when this
+> page was written. This commission establishes named points of
+> conceptual direction and leaves representation, relationship vocabulary
+> and schema undecided in its own words. The order in which the two were
+> given was not stated to the session that prepared this page.
+
+**Commissioned by:** The Architect
+**Architectural liaison:** [the Architect's delegate]
+**Date:** 14 December 2026
+**Target repository:** `spec-kitty/wayfinder`
+**Nature:** Architectural formalisation, grounding, documentation reconciliation and visualisation
+
+## 1. Commission
+
+Start a new Wayfinder session dedicated to formalising the architectural discussions between the Architect and [the Architect's delegate] on 14 December 2026.
+
+Dispatch a research, grounding and writing squad to:
+
+- Incorporate the agreed conceptual direction into the appropriate existing documentation.
+- Reconcile terminology, domain descriptions, conceptual models, collaboration contracts and architectural views.
+- Ground the material against existing decisions, source material and relevant implementation evidence.
+- Identify inconsistencies, ambiguities, missing concepts and unresolved architectural questions.
+- Raise substantive suggestions for the Architect and [the Architect's delegate] to consider.
+- Produce maintainable diagrams illustrating the concepts and relationships described below.
+
+This undertaking is intended to improve Wayfinder as an architectural reference. It is not an instruction to implement the architecture or extend the mandatory integration scope.
+
+## 2. Source material and authority
+
+Use the current Wayfinder repository as the primary architectural reference.
+
+Consult relevant material from:
+
+- The Sense-making meta model.
+- The Chain of Accountability.
+- Objective & Collaboration-Driven Development (OCDD).
+- Existing problem-domain descriptions and correlation maps.
+- Charter's domain model and conceptual documentation.
+- Charter PR #762 and its design discussion package.
+- The applicable architectural decisions from 12–14 December.
+- Wayfinder's direction check and reconciled roadmap, PRs #49 and #50.
+- The existing Events decision-point capability.
+- Relevant historical material concerning Spaghetti SaaS, if available.
+- Existing AMMERSE references.
+
+The following sections convey the Architect's latest conceptual agreements and exploratory direction.
+
+Distinguish:
+
+- Established architectural decisions.
+- Previously established definitions and principles.
+- Newly ratified conceptual decisions.
+- Illustrative examples.
+- Candidate collaboration semantics.
+- Open architectural questions.
+- Observed implementation behaviour.
+- Recommendations introduced by the squad.
+
+Do not silently promote interpretations or recommendations into decisions.
+
+## 3. Principle as a first-class intellectual entity
+
+### Established direction
+
+A Principle is a foundational proposition guiding reasoning and behaviour, expressing the philosophy underlying practices, techniques or ideologies.
+
+Principle shall be recognised as a first-class intellectual concept that can be:
+
+- Independently authored.
+- Independently identified and referenced.
+- Composed with other intellectual material.
+- Directly adopted into established governance without requiring the adoption of an associated directive, procedure, tactic or paradigm.
+
+Locally expressed principles within other artefacts remain legitimate. Do not require compulsory extraction of every principle into a standalone artefact.
+
+A Paradigm may compose principles, directives and other related intellectual material.
+
+Directives, tactics, patterns, procedures and other intellectual artefacts may express meaningful relationships to principles.
+
+For example, a directive may support a principle, be informed by it or express a particular realisation of it.
+
+The exact relationship vocabulary, technical representation and schema remain undecided.
+
+### Preserve conceptual distinctions
+
+| Concept | Meaning |
+|---|---|
+| Axiom | A foundational assumption or proposition upon which reasoning rests. |
+| Value | Something considered important or desirable. |
+| Principle | A foundational proposition guiding reasoning and behaviour. |
+| Creed | A formal expression of beliefs, values and tenets, including principles adhered to. |
+| Paradigm | A coherent collection of intellectual material expressing a way of thinking or working. |
+
+Principles must not be conflated with axioms, directives or glossary definitions.
+
+Adherence to a principle does not automatically adopt every practice that supports it.
+
+Reconcile this direction with D.1/P-1 and the alternatives in Charter #762. Do not retain an embedded-reference-only representation as though it were the ratified conceptual direction.
+
+## 4. Creeds, values and intellectual orientation
+
+### Established direction
+
+A Creed may express:
+
+- Beliefs and tenets.
+- Values, including AMMERSE-based contextual preferences.
+- Principles to which an organisation, project or other relevant constituency adheres.
+
+A Creed expresses intellectual orientation. A Charter establishes contextual operational governance.
+
+These are closely related concepts, not synonyms.
+
+An organisation may retain a consistent Creed whilst establishing different operational expectations for different repositories, products, environments or undertakings.
+
+The exact composition, inheritance, revision, scope and representation mechanisms remain open.
+
+Do not introduce a mandatory value-scoring system, a fixed numerical allocation budget or an automated judgement mechanism.
+
+Attributed value-impact assessments may inform situated decision-making. They do not replace it.
+
+## 5. Establishment through an intelligent interview
+
+An establishment interview should help an operator articulate:
+
+- Organisational context and intended objectives.
+- Values and principles.
+- Beliefs and relevant assumptions.
+- Operational framework.
+- Existing responsibilities and expectations.
+- Environmental restrictions.
+- Required practices and desired degrees of discretion.
+
+The interview should not principally be a wizard asking the operator to select individual directives from an extensive catalogue.
+
+Instead, an intelligent interview assistant may use the expressed intellectual orientation to discover and propose relevant principles, paradigms, directives, patterns and practices.
+
+The authorised adopter establishes governance.
+
+Charter represents, records and deterministically resolves the established governance.
+
+The interview assistant may employ intelligent reasoning. Charter itself does not require an LLM.
+
+The precise interview mechanism, question representation and establishment workflow remain undecided.
+
+## 6. Emergent intellectual discovery and situated judgement
+
+Established principles may provide starting points for discovering relevant intellectual material.
+
+New tactics, patterns or practices can become discoverable through their relationships to existing principles without requiring an organisation to re-establish its entire Creed.
+
+Distinguish:
+
+- Discoverability.
+- Applicability.
+- Suitability.
+- Permissibility.
+- Adoption.
+- Binding obligation.
+
+Discovering intellectual material does not automatically adopt it or make it binding.
+
+### Worked scenario: flexibility and modularity
+
+An organisation expresses values of flexibility and modularity.
+
+An execution actor receives an instruction to implement a tactical bug fix.
+
+Through established principles and related intellectual material, the actor identifies a potentially more appropriate approach:
+
+> The requested local correction is feasible. However, the failure may occur elsewhere, and a shared correction might better serve our established preferences for flexibility and modularity. Would a bounded examination of similar occurrences be worthwhile before implementing the change?
+
+The actor considers:
+
+- The objective and scope of its undertaking.
+- Environmental circumstances and forces.
+- Expected benefits and disadvantages.
+- Existing architectural commitments.
+- Delegated authority.
+- Whether broader investigation is warranted.
+
+Do not assume generalisation inherently serves flexibility. A local correction may be more suitable than introducing speculative abstraction or unnecessary coupling.
+
+The objective is to support informed judgement, not to impose a preferred outcome.
+
+## 7. Intellectual relationships versus operational governance
+
+Preserve a fundamental separation between:
+
+1. Relationships among intellectual artefacts.
+2. Establishment of governance for a particular operational context.
+3. Deterministic resolution of applicable governance.
+4. Delegation of authority and discretion to actors.
+5. Application, verification and enforcement during execution.
+
+An intellectual relationship does not inherently establish normative force.
+
+For example:
+
+- TDD supports empirical feedback.
+- TDD may be applicable to a particular class of development work.
+- An adopting authority may establish TDD as recommended, expected by default or mandatory.
+- An actor may have discretion to deviate, or require an authorised exception.
+
+These statements describe different relationships and must not collapse into one graph-edge semantic.
+
+An actor may supply operational context or environmental properties to Charter to obtain relevant governance.
+
+Preserve applicable, inapplicable and undetermined distinctions where relevant.
+
+An actor's declaration of its operational circumstances must not grant it additional authority.
+
+## 8. Prescription, discretion and trust
+
+### Established direction
+
+Principle-oriented governance and prescriptive governance are complementary.
+
+Appropriate prescription is desirable in many circumstances, including:
+
+- Mandatory security checks.
+- Application security guidelines.
+- Required publication stylesheets.
+- Explicit verification requirements.
+- Prescribed operational procedures.
+
+The ecosystem must support both judgement-oriented and prescription-oriented ways of working.
+
+Distinguish:
+
+- Intended outcome.
+- Applicability.
+- Normative force.
+- Required or permitted means.
+- Delegated discretion.
+- Verification.
+- Enforcement.
+
+### Worked counterexample: TDD
+
+The same intellectual material describing TDD may be established differently for different actors or environments.
+
+A capable actor with delegated discretion may autonomously omit TDD when its application would introduce unnecessary cruft without serving the objective.
+
+Another authority holder may deliberately prescribe TDD for every code change within an established scope, because reliable autonomous actor judgement cannot be assumed.
+
+An actor may correctly identify that a prescribed practice is unsuitable without having the authority to disregard it.
+
+Competence does not imply authority. Authority does not establish competence.
+
+Trust may inform delegation but is not its sole determinant.
+
+Prescriptive requirements may also serve regulatory, integrity, coordination or accountability purposes.
+
+Do not confuse genuinely inapplicable guidance with guidance that is applicable under an established rule but judged unsuitable by an actor.
+
+Do not introduce a mandatory trust-scoring or competence-classification system.
+
+## 9. Charter's responsibility boundary
+
+### Ratified
+
+Charter is an independently useful intellectual library and a means of representing, establishing, deterministically resolving and retrieving governance.
+
+Charter does not enforce how consuming actors use that governance.
+
+Operational adherence, application, verification and enforcement remain client-side responsibilities for now.
+
+This distinction does not remove Charter's own responsibilities concerning:
+
+- Access control.
+- Authority to establish or modify its records.
+- Information integrity.
+- Deterministic resolution.
+- Intelligibility of returned governance.
+
+Serving an enforcement expectation is not the same responsibility as executing enforcement.
+
+Charter must not become a universal organisational authority service, an intelligent governance decision engine or a mandatory execution coordinator.
+
+Reconcile this boundary with existing Charter references to enforcement, lifecycle declarations, authority and consumer responsibilities.
+
+Highlight any existing semantics that conflict with it.
+
+## 10. Organisational authority and delegation
+
+### Prospective problem domain
+
+There is a strong case for an independently useful organisational capability concerned with:
+
+- Accountabilities.
+- Responsibilities.
+- Decision-making authority.
+- Delegation.
+- Operational frames.
+- Authority to grant exceptions.
+- Identification of relevant authority holders.
+
+This recovers part of the original intent of the failed Spaghetti SaaS undertaking: a decision-making and delegation framework for organisations and teams.
+
+The original intent is relevant intellectual capital.
+
+The historical implementation is not thereby adopted or resurrected.
+
+Distinguish the organisational problem domain from Charter's governance responsibilities.
+
+Charter may consume authoritative contextual information without owning the source of organisational authority.
+
+Execution actors may also consult organisational information directly.
+
+Exact domain boundaries, collaboration contracts, representation and technical realisation remain open.
+
+This section recognises a prospective capability. It does not commission a new service.
+
+## 11. Decision moments and Events collaboration
+
+The existing Events decision-point implementation provides a promising tie-in.
+
+Inspect the actual implementation and documented contract before making claims about its current capabilities.
+
+### Illustrative collaboration scenario
+
+1. An actor commences a Mission and records its commencement.
+2. The actor obtains relevant established governance from Charter.
+3. The actor identifies a consequential tension, ambiguity, possible deviation or beneficial alternative.
+4. The actor raises a decision moment with its rationale and relevant contextual information.
+5. The actor establishes whether the decision falls within its delegated authority.
+6. If authorised, it decides, records the decision and proceeds within scope.
+7. Otherwise, it refers the decision to the relevant authority holder and obtains the necessary resolution before performing the affected action.
+8. Events preserves the decision and relevant provenance.
+9. The actor applies the decision and continues the undertaking.
+
+Preserve the following distinctions:
+
+- Recording a decision is not granting authority.
+- Recording a rationale is not approval.
+- Accountability and decision authority may be related without being identical.
+- A binding obligation requires an appropriately authorised exception.
+- Ordinary delegated execution need not produce a formal decision moment for every tactical choice.
+
+Relate the scenario to the Chain of Accountability, Airlock Problem and existing decision-point semantics.
+
+Do not imply that this scenario is currently implemented end to end.
+
+Events integration remains a separate evolutionary undertaking.
+
+## 12. Higher-level coordination
+
+### Problem-space recognition
+
+Recognise the missing perspective above individual undertakings.
+
+Provisionally referred to as initiative and portfolio coordination, this concern includes:
+
+- Establishing and organising shared goals.
+- Relating programmes, initiatives and undertakings.
+- Understanding dependencies and competing priorities.
+- Commissioning undertakings.
+- Allocating responsibilities and effort.
+- Maintaining collective oversight.
+- Reconsidering direction as evidence emerges.
+
+An Objective precedes a Mission. Not every goal is already a commissioned undertaking.
+
+Do not assume a fixed goal-to-Mission mapping or mandatory hierarchical decomposition.
+
+### Illustrative scaling scenario
+
+A single operator pursuing related objectives across several repositories benefits from an intelligible overview of initiatives, dependencies and undertakings.
+
+A ten-person team collaborating across a larger collection of concurrent efforts has a greater need for shared oversight, coordination, delegation and alignment.
+
+The concern exists independently of its technical realisation.
+
+### Relationship to OCDD
+
+OCDD is an organising approach to purposeful development through shared objectives, contextual governance, explicit collaboration contracts and delegated decision authority.
+
+Not every problem domain or coordination capability described by OCDD needs a dedicated software component within the Spec Kitty ecosystem.
+
+Possible realisations include people, working agreements, shared documentation, existing tools and future specialised capabilities.
+
+Recognise the problem space without committing to a particular system, organisational methodology or technical implementation.
+
+The exact terminology, information ownership, commissioning semantics and oversight mechanisms remain open.
+
+## 13. Reconcile the domain correlation
+
+Extend the existing domain correlation to recognise the following complementary concerns.
+
+| Concern | Principal question |
+|---|---|
+| Higher-level coordination | What collective objectives are pursued, and how are related efforts organised? |
+| Undertaking / Mission | How is a particular objective pursued? |
+| Organisational authority | Who is entrusted to decide, act or authorise exceptions? |
+| Charter | What intellectual material informs or binds the work? |
+| Events | What actually occurred? |
+| Event bus | How is relevant information exchanged? |
+| Collaborating actors | How are judgement and execution exercised? |
+
+Correlate these with the existing Wayfinder domain map rather than replacing established domains with this illustrative table.
+
+Retain workspace, execution environment, harness and other previously recognised responsibilities where relevant.
+
+The event bus is an information exchange mechanism, not the owner of organisational objectives or domain semantics.
+
+These distinctions concern problem spaces and responsibilities. They do not establish deployment topology, mandatory services or a synchronous interaction chain.
+
+## 14. Architectural diagram commission
+
+Produce maintainable source diagrams, preferably Mermaid where compatible with the documentation toolchain.
+
+Use the repository's existing diagram conventions.
+
+Redraw and reconcile the following illustrations.
+
+### A. Intellectual concept relationships
+
+Show: values and axioms informing principles; principles independently identifiable and adoptable; directives, patterns, tactics and procedures relating to principles; paradigms composing intellectual material. Avoid implying mandatory derivation or normative inheritance.
+
+### B. Creed and contextual Charter
+
+Show: beliefs, values and adopted principles within intellectual orientation; establishment of contextual governance; alternative operational expectations for different environments; discoverable supporting intellectual material. Avoid prescribing a storage hierarchy.
+
+### C. Principle-oriented establishment interview
+
+Show collaboration among: Operator; Intelligent interview assistant; Intellectual knowledge provider; Authorised adopter; Charter; Consuming actors. Distinguish proposing governance from establishing it.
+
+### D. Emergent discovery and value-informed judgement
+
+Illustrate the flexibility/modularity bug-fixing scenario. Show discovery of related practices, contextual assessment, alternatives and consequential trade-offs. Do not imply automated selection or numerical scoring.
+
+### E. Competence versus delegated discretion
+
+Reconstruct the illustrative two-dimensional model:
+
+| | Limited competence | High competence |
+|---|---|---|
+| Extensive delegated discretion | Potentially misplaced autonomy | Trusted autonomy |
+| Restricted delegated discretion | Controlled execution | Restricted expertise |
+
+Present it as an explanatory model, not an actor classification scheme.
+
+### F. Contextual governance resolution
+
+Show: operational circumstances supplied by an actor; established governance; relevant authoritative delegation information where needed; deterministic Charter resolution; binding and informing material available to the actor; client-side application and enforcement. Distinguish declared context from authoritative information.
+
+### G. Decision moment during a Mission
+
+Illustrate: Mission commencement; Charter consultation; recognition of consequential decision; delegated decision authority assessment; autonomous decision or escalation; decision recording; continuation of authorised execution. Do not conflate the decision record with the grant of authority.
+
+### H. Extended domain correlation
+
+Show: higher-level objectives and coordination; Undertaking / Mission; organisational accountabilities and authority; Charter; Events; Event bus; collaborating actors. Include feedback from undertaken work into higher-level coordination. Reconcile this illustration with the broader existing architectural landscape.
+
+### Diagram quality
+
+Diagrams should: be readable and rendered correctly; have meaningful titles and explanatory captions; distinguish conceptual relationships from runtime interactions; avoid introducing unsupported mandatory dependencies; remain editable; appear beside the architectural descriptions they clarify.
+
+Consolidate diagrams where doing so improves intelligibility. Do not produce eight separate diagrams merely to satisfy a numerical requirement.
+
+## 15. Squad organisation
+
+Use complementary research, grounding and writing responsibilities.
+
+### Research
+
+Investigate relevant source material, established concepts and existing documentation. Find supporting evidence, counterexamples and conceptual overlaps. Use relevant AMMERSE and Chain of Accountability material. Consult additional sources only where they materially improve the architectural account.
+
+### Grounding
+
+Compare proposed documentation against: ratified decisions; current terminology; existing domain boundaries; semantic collaboration contracts; relevant implementation evidence; the current integration roadmap. Identify contradictions and unsupported assumptions. Distinguish actual source inspection from relayed information.
+
+### Writing and visualisation
+
+Integrate grounded material into appropriate existing pages. Preserve useful historical records. Reconcile cross-references, glossary definitions, diagrams and descriptions. Prefer coherent revisions over append-only accumulation or the creation of competing documentation structures.
+
+### Review
+
+Arrange substantive review separate from initial authorship where proportionate. Review for semantic consistency, fidelity to decisions, intelligibility, missing distinctions and diagram accuracy. Do not introduce mandatory review diversity, numerical coverage targets or speculative assurance machinery.
+
+The session remains responsible for synthesising the results and resolving ordinary editorial inconsistencies.
+
+## 16. Required architectural referrals
+
+Explicitly highlight unresolved issues concerning:
+
+- Principle identity and local expression.
+- Exact intellectual relationship vocabulary.
+- Intellectual composition versus operational adoption.
+- Statement-level normative force.
+- Creed composition and contextual inheritance.
+- Value-impact assessment representation and attribution.
+- Authority sources and delegation scope.
+- Applicability, suitability and authorised exceptions.
+- Accountability versus decision authority.
+- Decision-point semantics and event admissibility.
+- Objective ownership and undertaking commissioning.
+- Recursive composition and cross-initiative coordination.
+- Information ownership and independent utility.
+- The relationship between conceptual domains and possible technical realisations.
+
+For each consequential referral, explain:
+
+1. What is unclear.
+2. Why it matters.
+3. What evidence exists.
+4. Plausible alternatives.
+5. The consequences of those alternatives.
+6. Whether a decision is required now.
+
+Do not manufacture ambiguity where the Architect has already provided a sufficient answer.
+
+Do not make every unresolved question a blocker.
+
+## 17. Deliverables
+
+Produce:
+
+1. A coherent documentation contribution to Wayfinder.
+2. Updated conceptual descriptions and terminology in their appropriate canonical locations.
+3. Reconciled, editable diagram sources.
+4. A concise account of the architectural decisions incorporated.
+5. A grounding and consistency review identifying the sources inspected and limitations.
+6. A prioritised list of consequential gaps, ambiguities and recommendations.
+7. A reviewable draft PR for the local Lander and Architect.
+
+Provide a readable debrief for the Architect and [the Architect's delegate], with links to the relevant changed sections.
+
+Follow existing documentation validation and landing conventions. Check actual diagram rendering, not only successful source validation.
+
+## 18. Scope and stopping conditions
+
+This is a documentation formalisation and architectural grounding undertaking.
+
+Do not:
+
+- Implement new product capabilities.
+- Commission a new organisational service.
+- Commission a portfolio-management service.
+- Introduce additional mandatory integration stages.
+- Reopen Legacy remediation.
+- Expand the current Charter integration scope.
+- Ratify outstanding architectural questions.
+- Introduce a new governance ontology without justification.
+- Perform an unrestricted rewrite of Wayfinder.
+- Start another general architectural archaeology programme.
+
+The undertaking is complete when the newly agreed material is coherently represented, consequential inconsistencies and open questions are intelligible, the diagrams are usable, and the contribution is ready for architectural review.
+
+Preserve existing independently progressing undertakings.
+
+**Be deliberate about intent. Be explicit about expectations. Be flexible about execution.**
+
+— [the Architect's delegate]
+
+## The Architect's steer and process diagram, as relayed
+
+These two items are not part of the commission. [The dispatching
+session] gave them in the same message, as the Architect's.
+
+The steer, quoted by the dispatching session as the Architect's words:
+
+> I particularly want the squad to reconcile our new conceptual direction with the material already present in Wayfinder, rather than merely publish a transcript of the material provided to you.
+
+The process diagram. The dispatching session described an image
+attached by the Architect and gave this transcription of it; the image
+itself was not passed on and is not committed. Three inputs,
+"Architectural decisions", "Existing Wayfinder" and "Supporting
+evidence", feed "Research · Grounding · Writing: Reconcile, challenge
+and formalise", which produces two outputs: "Coherent reference:
+Documentation and diagrams" and "Architectural referrals: Questions and
+suggestions".

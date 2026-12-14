@@ -2,7 +2,7 @@
 title: Objective & Collaboration-Driven Development (OCDD)
 description: OCDD, Wayfinder's approved principal methodology - definition, seven principles, relation to other approaches and the architecture, application to Wayfinder, limits.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, historical-calcification, candidate]
@@ -33,6 +33,7 @@ related:
     note: The supplementary commission that approves the name and principal methodological direction and gives the current working definition.
   - ref: context/design-debrief-2026-12-11-ocdd
     note: The methodology debrief, written by an adviser, that the commission names as its primary source.
+  - context/architect-direction-2026-12-14-cartographers-compass
 ---
 
 # Objective & Collaboration-Driven Development (OCDD)
@@ -369,6 +370,18 @@ Read the diagram with these cautions:
   "The introduction of a concept does not automatically require the
   introduction of a corresponding software component or persistent entity."
   ([section 4](./architect-direction-2026-12-11-untangled-kitty.md#4-principal-conceptual-abstraction)).
+- The same holds for the methodology as a whole. The
+  [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#relationship-to-ocdd)
+  restates OCDD as "an organising approach to purposeful development
+  through shared objectives, contextual governance, explicit
+  collaboration contracts and delegated decision authority", and adds:
+  "Not every problem domain or coordination capability described by OCDD
+  needs a dedicated software component within the Spec Kitty ecosystem.
+  Possible realisations include people, working agreements, shared
+  documentation, existing tools and future specialised capabilities."
+  The concern it names in that place, coordination above individual
+  Undertakings, is described under
+  [strategic coordination](../architecture/domain/strategic-coordination.md#above-individual-undertakings).
 
 ### Where each concept is described
 

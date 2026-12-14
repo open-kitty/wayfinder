@@ -2,7 +2,7 @@
 title: Organisational and accountability domain
 description: The supporting domain that makes it intelligible who answers, who decides and who acts, what a delegation covers and what an assurance claim establishes.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, assurance, intended-architecture]
@@ -29,6 +29,7 @@ related:
     note: Section 2.2, accountability and acceptance.
   - ref: context/architect-answers-2026-12-12-first-assembly
     note: Answer 2, who may end another's attempt.
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 4
 ---
@@ -48,7 +49,10 @@ responsibilities and realisation of this domain
 and the distinctions and the statements on labels and assurance
 ([disposition of 11 December 2026, section 3.3](../../context/architect-disposition-2026-12-11-hidden-treasure.md#33-decision-authority-and-assurance)).
 Two later decisions are marked where they are stated: the accountable party,
-and who may end another's attempt. A statement marked **Candidate** is
+and who may end another's attempt. The
+[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#10-organisational-authority-and-delegation)
+recognises a prospective capability for this domain and is stated under
+[a prospective capability](#a-prospective-capability). A statement marked **Candidate** is
 proposed and not decided. Open matters link to the
 [worklist](../../plans/open-decisions.md).
 
@@ -124,6 +128,12 @@ The same care applies to four neighbouring pairs:
   decision right.
 - **Competency and assignment.** Being suited to do work confers no
   authority to decide about it, and neither does being assigned it.
+  **Decided** (direction of 14 December 2026, section 8): "Competence
+  does not imply authority. Authority does not establish competence."
+  "Trust may inform delegation but is not its sole determinant", and no
+  trust score or competence classification is introduced. The two
+  dimensions are drawn under
+  [prescription and discretion](./knowledge-establishment-and-guidance.md#prescription-and-discretion).
 - **Delegation and assistance.** Assistance is not a transfer of authority.
   An agent may relay a human's decision; the decision stays the human's.
 - **Operational autonomy and authority.** Working unsupervised and being
@@ -192,6 +202,18 @@ were understood. Related points:
   ([retirement and deletion](./placement-and-lifetimes.md#retirement-and-deletion)),
   and who may waive a binding expectation is a further question again
   ([exceptions](./contextual-governance.md#exceptions-and-failure)).
+  "A binding obligation requires an appropriately authorised exception"
+  (direction of 14 December 2026, section 11).
+- **Saying where one stands confers nothing.** "An actor's declaration of
+  its operational circumstances must not grant it additional authority"
+  (same direction, section 7). A statement of circumstances is the same
+  kind of thing as a caller-supplied label: information from the actor,
+  to be used as such.
+- **A record is not a grant.** "Recording a decision is not granting
+  authority. Recording a rationale is not approval." "Accountability and
+  decision authority may be related without being identical"
+  (same direction, section 11;
+  [a decision moment during a Mission](./decisions-and-operational-history.md#a-decision-moment-during-a-mission)).
 
 ### Accountability for an Undertaking
 
@@ -400,6 +422,58 @@ account holding both the technical means and the decision, and reviewer
 independence established by comparing caller-supplied names. It is evidence,
 not intended architecture, and is linked under Sources.
 
+### A prospective capability
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#10-organisational-authority-and-delegation)
+recognises, under the heading "Prospective problem domain", that "there
+is a strong case for an independently useful organisational capability
+concerned with":
+
+- "Accountabilities."
+- "Responsibilities."
+- "Decision-making authority."
+- "Delegation."
+- "Operational frames."
+- "Authority to grant exceptions."
+- "Identification of relevant authority holders."
+
+"This section recognises a prospective capability. It does not
+commission a new service." The realisation statement above therefore
+stands: the domain still requires no dedicated service, and people,
+policies and existing systems still realise it legitimately. What
+changes is the standing of the "future organisational intelligence
+capability" named under [purpose and scope](#purpose-and-scope): it was
+a possibility the domain left room for, and it is now a recognised
+prospect with a case for being useful by itself, to an organisation
+that uses nothing else from this ecosystem.
+
+**Where the idea comes from.** "This recovers part of the original
+intent of the failed Spaghetti SaaS undertaking: a decision-making and
+delegation framework for organisations and teams. The original intent is
+relevant intellectual capital. The historical implementation is not
+thereby adopted or resurrected." This repository holds no material from
+that undertaking, and none was found in the Charter repository; the
+sentence above is all that is recorded of it here.
+
+**How it stands beside Charter.** "Distinguish the organisational
+problem domain from Charter's governance responsibilities. Charter may
+consume authoritative contextual information without owning the source
+of organisational authority. Execution actors may also consult
+organisational information directly." So there are two routes by which
+an answer about authority reaches work, and neither passes ownership to
+Charter: Charter may use such information in resolving what applies,
+and an actor may ask the organisation itself
+([what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not)).
+Charter is not to become "a universal organisational authority service".
+
+Six of the seven concerns are this page's
+[responsibilities](#responsibilities) under other words. *Operational
+frames* is new and the direction does not define it; a reading is
+offered on the worklist and not here. "Exact domain boundaries,
+collaboration contracts, representation and technical realisation
+remain open"
+([referred](../../plans/open-decisions.md#authority-sources-and-delegation-scope)).
+
 ## Example
 
 A packing plant. The plant manager is accountable for the injury rate. The
@@ -418,6 +492,10 @@ clearance theirs to give.
 
 ## Sources
 
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  section 10 (the prospective capability, its origin and its relation to
+  Charter) and sections 7, 8 and 11 (declared circumstances; competence
+  and authority; records and grants).
 - [Direction of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md):
   purpose, classification, responsibilities, boundaries, what participants
   can establish, realisation.

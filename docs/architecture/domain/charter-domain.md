@@ -1,11 +1,11 @@
 ---
 title: Charter domain
-description: The domain of shared ways of working - offering, selection and activation, values, adherence and proportionate enforcement, authority, evolution and collaboration.
+description: The domain of shared ways of working - offering, selection and activation, values, expected adherence, what Charter answers for, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
-tags: [domain-architecture, charter, governance, values, enforcement, intended-architecture]
+tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
 audience:
   - profile: architect
     guidance_text: Statements marked Candidate are proposed readings, not decisions. Open matters are linked to the worklist and not argued here.
@@ -32,6 +32,7 @@ related:
   - context/architect-direction-2026-12-01-wayfinder-and-charter
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/sense-making-meta-model
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 5
 ---
@@ -71,6 +72,11 @@ approaches that suit their context. It is not primarily a compliance engine:
 governance constrains legitimate discretion and does not replace contextual
 judgement (**Candidate**, after the
 [direction of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md)).
+It is "an independently useful intellectual library and a means of
+representing, establishing, deterministically resolving and retrieving
+governance" (**Decided**,
+[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#9-charters-responsibility-boundary);
+see [what Charter answers for](#what-charter-answers-for-and-what-it-does-not)).
 In practice, different levels of an organisation set guidelines, mandatory
 practices and the freedom of choice that remains.
 
@@ -107,8 +113,8 @@ execution apply them (**Candidate**).
 
 | | |
 |---|---|
-| **Included** | What could be selected (the offering), what has been selected (a Charter) and what is in force where (activation). Composing, selecting, activating and resolving guidance for a context. Support for choosing among ways of working. Values, creeds and the assessed effect of a way of working on them. The adherence expected and the kind of enforcement a way of working calls for. Reusable recipes, the roles a recipe asks for, and vocabulary. |
-| **Excluded** | Who holds a role or an authority: the [organisational domain](./organisational-domain.md#decision-authority). A rule may say that a restart "needs supervisor approval"; it does not say who tonight's supervisor is. What to pursue: [strategic coordination](./strategic-coordination.md). Coordinating or performing work, including following a recipe for work in progress: [operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). Finding that work complied, and observing or enforcing conduct: applicability is not compliance. |
+| **Included** | What could be selected (the offering), what has been selected (a Charter) and what is in force where (activation). Composing, selecting, activating and resolving guidance for a context. Support for choosing among ways of working. Principles, values and creeds as intellectual material, and the assessed effect of a way of working on a value. The adherence expected and the kind of enforcement a way of working calls for, as statements. Reusable recipes, the roles a recipe asks for, and vocabulary. |
+| **Excluded** | Who holds a role or an authority, and what has been delegated to whom: the [organisational domain](./organisational-domain.md#decision-authority). A rule may say that a restart "needs supervisor approval"; it does not say who tonight's supervisor is. What to pursue: [strategic coordination](./strategic-coordination.md). Coordinating or performing work, including following a recipe for work in progress: [operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). Finding that work complied, and observing or enforcing conduct: applicability is not compliance. Applying, verifying and enforcing what applies: the consumer's. |
 
 Charter does not model the organisation. A hierarchy of packs expresses
 tiers of governance; it need not match the organisation's hierarchy
@@ -168,13 +174,106 @@ What this leaves open, including the semantic collaboration contracts and
 where normative force comes from, is on the
 [worklist](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
 
+## What Charter answers for, and what it does not
+
+In this section "Charter" is again the logical responsibility and the
+service that realises it. **Decided**: the Architect's direction of
+14 December 2026 gives this boundary under the heading "Ratified"
+([section 9](../../context/architect-direction-2026-12-14-cartographers-compass.md#9-charters-responsibility-boundary)).
+The quoted words are the direction's.
+
+"Charter is an independently useful intellectual library and a means of
+representing, establishing, deterministically resolving and retrieving
+governance. Charter does not enforce how consuming actors use that
+governance. Operational adherence, application, verification and
+enforcement remain client-side responsibilities for now."
+
+| Charter's own responsibility | With the consumer, "for now" | What Charter "must not become" |
+|---|---|---|
+| "Access control." | Adhering to what applies | "a universal organisational authority service" |
+| "Authority to establish or modify its records." | Applying it to the work | "an intelligent governance decision engine" |
+| "Information integrity." | Verifying that it was applied | "a mandatory execution coordinator" |
+| "Deterministic resolution." | Enforcing it | |
+| "Intelligibility of returned governance." | | |
+
+The first column is not enforcement of conduct. It is Charter keeping
+its own house: who may read and write, who may establish, that what is
+returned is what was established, that the same question gets the same
+answer, and that the answer can be understood by whoever must act on it.
+
+**"Serving an enforcement expectation is not the same responsibility as
+executing enforcement."** An answer to "what applies" carries each
+item's force and the kind of response a deviation calls for
+([proportionate enforcement](#proportionate-enforcement)). Stating that
+is Charter's. Acting on it is the consumer's, or an
+[external control's](#external-controls).
+
+```mermaid
+flowchart LR
+    subgraph ACT["A consuming actor"]
+        DC["Declared circumstances<br/>the actor's own reading<br/>of its work and environment"]
+        USE["Applies what binds,<br/>weighs what informs,<br/>verifies, enforces, reports"]
+    end
+    subgraph CH["Charter: deterministic"]
+        EG["Established governance<br/>what was adopted here,<br/>with each item's force"]
+        RES["Resolution"]
+    end
+    ORG["Authoritative delegation<br/>information, where needed<br/>held outside Charter"]
+    ANS["The answer<br/>binding material · informing material<br/>inapplicable · undetermined<br/>each with its source"]
+
+    DC -->|"stated, not verified"| RES
+    EG --> RES
+    ORG -.->|"consumed, not owned"| RES
+    ORG -.->|"consulted directly"| USE
+    RES --> ANS
+    ANS --> USE
+```
+
+*Contextual governance resolution. The actor's declaration narrows or
+widens what pertains; it is the actor's statement, and it grants the
+actor nothing. Established governance and delegation information are
+authoritative because of who established them, not because they were
+supplied. Dashed lines are optional: resolution needs delegation
+information only where an item's applicability or an allowance turns on
+it. No box is a service and no line is a call; the sequence with its
+exchanges is [K-3](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work).*
+
+Two statements of the same direction
+([section 7](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance))
+bear on the left of the diagram. "An actor may supply operational
+context or environmental properties to Charter to obtain relevant
+governance", with the applicable, inapplicable and undetermined answers
+kept distinct. And "An actor's declaration of its operational
+circumstances must not grant it additional authority." The second
+completes rulings already made: a statement of circumstances may
+legitimately narrow or widen what pertains
+([K-3](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work),
+ruling D2), and it never changes what the actor may decide.
+
+**What this settles on these pages.** Two statements marked Candidate
+on this page said the same and are now Decided: that Charter "does not
+find that work complied, and it does not apply the response"
+([below](#proportionate-enforcement)); and the exclusion of "observing
+or enforcing conduct" from the domain ([above](#boundaries)). The
+[logical architecture](../logical-architecture.md#authority-over-meanings-and-contracts)
+already placed what is enforced on work with "the consumer that
+enforces", as a Candidate.
+
+**What it leaves.** "For now" is the direction's phrase: the allocation
+of enforcement to consumers is the present boundary, not a statement
+that it can never move. And the existing service's own vocabulary uses
+"enforce" for several things that are not all the same; they are set
+against this boundary on the
+[worklist](../../plans/open-decisions.md#charters-existing-enforcement-vocabulary-against-the-boundary).
+
 ## Responsibilities
 
 What the domain must accomplish. No service, store or file layout is
 implied.
 
 - Say what applies to a piece of work in its context, with the adherence
-  expected and the kind of enforcement it calls for.
+  expected and the kind of enforcement it calls for. Saying is the whole
+  of it: Charter serves the expectation and does not execute it.
 - Say why each item applies: where it came from.
 - Hold reusable recipes for kinds of work, so that a new kind of work needs
   a new recipe and not new machinery.
@@ -210,7 +309,9 @@ Two kinds of selection are distinguished (**Decided**):
 
 - **Establishment-time selection.** Choosing the ways of working that make
   up a Charter for an organisation or project, with an interview where that
-  helps.
+  helps. The interview starts from what the group is for and how it means
+  to work, not from a catalogue of directives
+  ([establishing through an interview](./knowledge-establishment-and-guidance.md#establishing-through-an-interview)).
 - **Operational selection.** Choosing, during work, which applicable
   material suits the situation at hand.
 
@@ -301,6 +402,15 @@ standing of the existing service as that contract is an
 
 ## Values and creeds
 
+A Creed is not a Charter. "A Creed expresses intellectual orientation. A
+Charter establishes contextual operational governance. These are closely
+related concepts, not synonyms" (**Decided**,
+[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#4-creeds-values-and-intellectual-orientation);
+described under
+[Creed and Charter](./knowledge-establishment-and-guidance.md#creed-and-charter)).
+Both are the Charter domain's concern: it holds the one as intellectual
+material and the other as what is established.
+
 Charter supports selection with values (**Decided** as direction for the
 domain's elaboration, commission of 8 December 2026):
 creeds for an organisation, a project and a profile; value preferences;
@@ -310,7 +420,8 @@ exclusivity. "Values inform contextual judgement. They do not automatically
 prohibit techniques." Binding governance is a different thing, and a value
 preference does not displace an obligation (**Candidate**). Numbers are
 inputs to advice, not decisions: neither a score nor an interview answer
-activates anything. How values are scaled, annotated and combined is
+activates anything, and no value-scoring system, numerical allocation
+budget or automated judgement is mandatory (**Decided**, same direction). How values are scaled, annotated and combined is
 Charter product design, held in
 [preference-driven Charter composition](../../plans/charter-composition/README.md).
 
@@ -340,7 +451,8 @@ Charter *expresses* the adherence expected and the kind of response a
 deviation calls for. Others observe conduct and respond: participants,
 whoever coordinates, reviewers, and guards realised in tools or
 infrastructure. Charter does not find that work complied, and it does not
-apply the response (**Candidate**). The force of an expectation is therefore
+apply the response (**Decided**, 14 December 2026:
+[what Charter answers for](#what-charter-answers-for-and-what-it-does-not)). The force of an expectation is therefore
 part of the answer to "what applies": the answer says what binds and what
 advises. The kinds of influence, from guidance to mechanical enforcement,
 are on
@@ -360,7 +472,9 @@ weighs scope, timing, authority, exceptions and the cost of remediation.
   it to mean, what mechanisms enforce and what was actually done can each
   differ from the others.
 - **Strictness has its place.** The aim is contextual expressiveness, not a
-  preference for weak governance. Scenario 7 of the
+  preference for weak governance. Prescription and judgement are
+  complementary (**Decided**, 14 December 2026:
+  [prescription and discretion](./knowledge-establishment-and-guidance.md#prescription-and-discretion)). Scenario 7 of the
   [representative scenarios](./scenarios.md) shows both sides.
 
 Who chooses the response to a given deviation, and who may waive an
@@ -484,7 +598,7 @@ work is under way.
 
 | Neighbour | Contributes to Charter | May rely on Charter for |
 |---|---|---|
-| [Organisational domain](./organisational-domain.md) | Who may select, activate, declare values, grant exceptions and decide referrals. | Naming the *kind* of authority a rule requires, never the holder. |
+| [Organisational domain](./organisational-domain.md) | Who may select, activate, declare values, grant exceptions and decide referrals. Charter "may consume authoritative contextual information without owning the source of organisational authority" (14 December 2026). | Naming the *kind* of authority a rule requires, never the holder. |
 | [Strategic coordination](./strategic-coordination.md) | Direction; the authority to establish an Undertaking when a rule requires an investigation. | Guidance on how to plan and choose; reusable recipes. |
 | [Operational coordination](./operational-coordination.md) | What a change means for work in flight. | Recipes, applicable guidance with its force, and notice of changes. |
 | [Collaborative execution](./collaborative-execution.md) | Questions about what applies; requests for advice; preference answers; honest accounts of deviations. | Applicable guidance, recommendations and explanations, with the discretion each leaves. |
@@ -606,6 +720,10 @@ working held as a page, useful with no tooling at all.
   sections 3.2, 3.7 and 8: the domain's concerns and its boundary with the
   organisation.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  sections 4, 7, 9 and 10: Creed and Charter; declared circumstances and
+  authority; the responsibility boundary; consuming organisational
+  information without owning it.
 - [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   the deterministic boundary, the distinctions of judgement and independent
   deployment; the [Sense-making meta model](../../context/sense-making-meta-model.md).
