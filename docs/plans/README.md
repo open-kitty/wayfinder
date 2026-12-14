@@ -26,9 +26,10 @@ the sidebar once.
 - [Strategic direction](./strategic-direction.md): the Architect's direction
   of 2026-12-01. Charter stability first, capability maturity before automated
   composition, integration as a near-term objective.
-- [Roadmap](./roadmap.md): the order of work that follows. Charter usable on
-  its own, a manual composition experiment, a first automated integration,
-  with elaboration continuing throughout.
+- [Roadmap](./roadmap.md): the order of work, reconciled on 2026-12-14.
+  What is established, where things stand, what an integration must do,
+  what is undecided or obsolete, and the first increment of the Charter
+  integration undertaking commissioned that day.
 - [Dependencies for Charter stability and initial integration](./charter-integration-dependencies.md):
   what is known that bears on those objectives, what obstructs them, what is
   deferred, and where the Architect's involvement is needed.

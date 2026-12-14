@@ -2,7 +2,7 @@
 title: Dependencies for Charter stability and initial integration
 description: A concise account of what bears on a stable, independently usable Charter and on a first integration, by kind of evidence, with what obstructs and what is deferred.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, integration, dependencies, strategic-direction]
@@ -41,6 +41,11 @@ service, its independent deployment is endorsed, and the deployer decides
 its lifecycle. Rows of 2026-12-01 keep their labels; what the assessment
 of 12 December adds is labelled as such.
 
+It was reconciled on 2026-12-14 with the [roadmap](./roadmap.md) of that
+day. Earlier rows are kept as written. What is new is in
+[section 6](#6-reconciled-with-the-roadmap-of-14-december), and three
+rows that it overtakes say so.
+
 ## How to read the labels
 
 | Label | Means |
@@ -50,6 +55,10 @@ of 12 December adds is labelled as such.
 | **Research** | Read by [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md) in documents, contracts or source, or observed in Core's own Python charter. That research did not run the Charter service. |
 | **Decision** | An accepted decision record of the named repository. A dagger (†) means "accepted, superseded in part". |
 | **Assessment** | Reported by the productivity stack's Charter triage and design preparation of 2026-12-12, at Charter `914d0e6` and its release candidate `v0.1.0-rc.3`, and kept in the [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md). Not re-verified here; its sessions were not independent of one another. |
+| **Check** | Read by the [direction check of 14 December 2026](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md) at Core `4b9b2852379b` and Charter `b03865580a35`. It read source, mostly through two sub-readers, and ran nothing. |
+| **Triage** | From two triage debriefs of 14 December 2026, relayed and not held in this repository. Core issues were not readable by the Charter triager, long issue bodies were skimmed, and most verdicts came from sub-readers. |
+| **Ruled** | The Architect's [rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md) on six recommendations, R-1 to R-6, with the qualifier used there. |
+| **Dispatch** | Detail from the dispatch of 14 December 2026 by the Architect's delegate that the rulings accept but do not restate, as summarised to this session. |
 | **Direction** | The Architect's direction of 2026-12-01, including the [interview](../context/architect-interview-2026-12-01.md) answers, and the [direction of 12 December 2026](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md). |
 
 Some terms. **Core** is the existing spec-kitty implementation, which today
@@ -273,7 +282,7 @@ These bear on the direction's conditions. None is a precondition.
 
 | Question | State | Where |
 |---|---|---|
-| Which consumer integrates first? | Open. The direction asks that it be assessed, not assumed. Since 12 December, two open parts: the initial integration responsibility with its transitional activation arrangement, and the first dedicated non-software consumer. | [D-14](./open-decisions.md#left-to-solution-design); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| Which consumer integrates first? | Open. The direction asks that it be assessed, not assumed. Since 12 December, two open parts: the initial integration responsibility with its transitional activation arrangement, and the first dedicated non-software consumer. Since 14 December, **Ruled** for the first part: "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability" ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). The second part stays open. | [D-14](./open-decisions.md#left-to-solution-design); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | What is the semantic collaboration contract with Charter, and where does force come from? | Open for further design (D-A, D-C). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Does the tool that consumes a workflow artefact own or publish it? | Not to be assumed (direction of 12 December). Ownership and portability are open (D-M). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
@@ -322,9 +331,69 @@ Each subject is listed once. None is a precondition for the work above.
 | The undertaking for the manual experiment | [Composition experiment](./composition-experiment.md) | Commissioned by the Architect on 2026-12-01: an article, "When Local Success Produces Systemic Failure" |
 | The four First Light decisions in section 3 | Charter | First Light proposes deciding after use; per-person operation appears overtaken by the endorsement of independent deployment (Candidate reading, not directed), and update semantics decided in Charter's ADR-0085 |
 | Charter issue 685 (stricter reference checks) | Charter | The dispatcher lists it as awaiting the Architect; First Light lists it as safe to defer ("let usage decide") |
-| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#left-to-solution-design)); since 12 December split into the initial integration responsibility and the first non-software consumer ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)) |
+| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#left-to-solution-design)); since 12 December split into the initial integration responsibility and the first non-software consumer ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)); since 14 December ruled for the initial integration: the Core command line ([roadmap](./roadmap.md#the-six-rulings)) |
+| What the rulings of 14 December leave open | The Architect | Exact baseline selection and publication; the specific ownership decisions of R-5; the outstanding domain proposals ([roadmap](./roadmap.md#5-undecided)) |
 | D-A, D-C and D-M, left open on 12 December | Wayfinder | Open for further design ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)) |
-| Charter's delivery gates O1, O2 and O4 | Charter | Unruled; the O2 fallback date has passed (Assessment) |
+| Charter's delivery gates O1, O2 and O4 | Charter | Unruled; the O2 fallback date has passed (Assessment). Overtaken in part: "No particular release number is inherently required" (Ruled, R-4) |
 | Authority over the Active Charter | Wayfinder for the direction; the Charter and Core records for their own wording | Direction given (answer 4); two points open ([D-13](./open-decisions.md#settled-earlier)); the component records differ in wording and are not reconciled here |
 | Reproducing past work under live governance | Wayfinder | Open ([D-07](./open-decisions.md#recipes-and-binding-governance-in-charter)) |
 | ADR-0004 | Wayfinder | Accepted by the Architect on 2026-12-01 |
+
+## 6. Reconciled with the roadmap of 14 December
+
+The [roadmap](./roadmap.md) now names a first increment and a progression.
+This section says what each depends on, and keeps a prerequisite apart
+from an improvement. "Freeze obligations, not opportunities": an item is a
+prerequisite only for the step named, and only if that step's obligations
+cannot hold without it.
+
+### What the first increments depend on
+
+| Step of the roadmap | Depends on | Label |
+|---|---|---|
+| An integration undertaking | Commissioned under Charter epic 768, with operational realisation and qualification [the Custodian]'s and architectural reconciliation the Architect's delegate's. The instruction of 12 December not to commission is superseded | Ruled (R-2) |
+| | The Charter tracker restructured to match: a milestone "Integration (responsibility transfer)"; the "4.x cutover" milestone closed. On 14 December the triage had found no integration epic and milestones describing the retired plan | Relayed with the rulings; Triage for the earlier state |
+| A named baseline | One Charter revision that can be qualified. No service release has followed rc.3, and the contract changed 22 times in three days, 11 of them breaking | Check |
+| | "Resolve consequential changes before making the relevant compatibility commitment." Which: the per-worktree headers and the pack-only fingerprint of Charter issue 127; the start interface and token naming; rulings on Charter issues 130, 133 and 724 | Ruled (R-4, in direction); Dispatch; Triage |
+| | Preparation, contract refinement, baseline selection and implementation planning "may proceed before the compatibility commitment"; the authoritative transfer "must rely on a suitable established contract and qualified baseline" | Ruled (R-2) |
+| | The compatibility commitment that Charter's ADR-0022 defers (Charter issue 128) | Triage |
+| Offering reads | Core's `charter.offering.api`, read-only behind one module; the charter package imports nothing above it | Check |
+| | A generated Python client, checked against the built service | Check |
+| | Nothing of project-specific material: a read-only increment does not need Charter issue 452 | Check; Triage |
+| Consultation | The force of an item reaching the answer. On 12 December it did not (section 2, Assessment). Since then enforcement is served on every effective read | Check |
+| | The complete context delivered, or marked incomplete (Core issue 7908) | Triage; Candidate guarantee |
+| | Where force comes from (D-C) | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| Establishment and activation authority | Who owns project-specific material and who provisions it: "Specific ownership decisions remain open for the domain-model discussion". Charter issue 452 is placed in this increment | Ruled (R-5, in principle); relayed with the rulings; Triage |
+| | Whose the order of asset selection is. Core's charter package now owns the tier order its runtime resolver uses (Core pull request 8190) | Check |
+| | Charter's ADR-0084, intended and not operational (section 2) | Assessment |
+
+### Improvements, and not prerequisites
+
+| Item | Why it is not a prerequisite | Label |
+|---|---|---|
+| The loopback guard and the per-activation "not found" of Charter issue 127 | Neither changes what a consumer's contract guarantees | Triage |
+| A next release candidate | Needed for the commitment, not to begin | Triage; Ruled (R-4) |
+| Tag protection (Charter issue 196); the schema canon (issues 178, 761, 763, 417, 433) | Quality of the service, independent of a consumer | Triage |
+| Values, creeds, principles and paradigms (Charter issues 16 and 725, and the Open Book package) | "Continue domain refinement alongside integration. Only decisions materially affecting the capability being integrated need precede that increment." V-A, V-C and I-A are separate decisions | Ruled (R-6, in direction); Dispatch |
+| Fixing Core issue 7908 now | A defect in the mechanism an integration replaces; fixed for today's users on its merits | Triage |
+| Core's release line | "Legacy release qualification and successor integration remain distinct undertakings" | Ruled (R-1); Check |
+
+### What this overtakes on this page
+
+- **Section 1's table of five parts** is a state of 1 December. Charter
+  has since gained a quickstart, a generated client, scoped tokens and
+  applicable environments (Check). The table is kept as written.
+- **"No speculative integration infrastructure: a manual experiment comes
+  first"** (section 2). The experiment remains worthwhile and is not a
+  gate; the initial consumer and first capability are now ruled (R-3).
+- **"The force of an item does not reach the answer"** (section 2) was
+  true at the pin of 12 December. Enforcement is now served on effective
+  reads (Check). Where force *comes from* is still open.
+
+### What the evidence does not establish
+
+- No behaviour. The check read source and ran nothing.
+- That the first increment is the cheapest. The check calls
+  the offering "the cleanest place to cut" from two structural facts; the
+  cost of migrating its callers was not measured.
+- The Core side of Charter's triage: those issues were not readable to it.

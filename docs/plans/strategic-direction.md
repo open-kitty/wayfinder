@@ -289,6 +289,12 @@ prerequisite for either
 
 What is known today about each condition is set out under
 [dependencies for Charter stability and initial integration](./charter-integration-dependencies.md).
+**Accepted** on 14 December
+([rulings](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3):
+the Core command line is the initial consumer, beginning with
+authoritative offering reads. The first dedicated non-software consumer
+stays open. The progression is on the
+[roadmap](./roadmap.md#7-the-next-increment-and-the-progression-after-it).
 
 ## Core adapts to the intended contracts
 

@@ -753,6 +753,51 @@ more than once.
 
 Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 
+### What the rulings of 14 December leave open
+
+**Decided** on 14 December 2026
+([rulings on the roadmap and the Charter integration undertaking](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)):
+six recommendations are accepted, and the instruction of 12 December not
+to commission Core integration yet is superseded. The integration
+undertaking is commissioned under Charter epic 768, and the Core command
+line is the initial consumer, beginning with authoritative offering
+reads. "This does not waive the compatibility obligation." "The Legacy
+release undertaking remains independent. Events integration remains
+deferred." "No publication authority is implied." The
+[roadmap](./roadmap.md#the-six-rulings) carries them.
+
+**Decision required.** Three things the rulings name as still to decide:
+
+- **The baseline.** "Exact baseline selection and publication remain
+  separately decidable." Accepted in direction only: "an identifiable,
+  reproducible baseline and matching contract, client, service and
+  intellectual material".
+- **Ownership on the line between Core and Charter.** Accepted in
+  principle only: "Distinguish intellectual ownership, provisioning,
+  registration, consumer selection and authoritative governance
+  resolution. Specific ownership decisions remain open for the
+  domain-model discussion."
+- **The domain proposals.** "No blanket ratification of the outstanding
+  Principle, Values, Creed or relationship-semantics proposals is
+  implied."
+
+**Why it matters.** The first affects when the compatibility commitment
+can be made; the commitment is not waived. The second is needed by the
+establishment and activation increment, where Charter issue 452 is
+placed. The third precedes an increment only for "decisions materially
+affecting the capability being integrated".
+
+**Recommendation.** None here. The evidence supports the first increment
+structurally and does not measure its cost
+([dependencies](./charter-integration-dependencies.md#what-the-evidence-does-not-establish)).
+
+**Depends on it.** The compatibility commitment; the establishment and
+activation increment; the first dedicated non-software consumer, which
+[D-14](#left-to-solution-design) still leaves open.
+
+Sources: the [roadmap](./roadmap.md); the
+[direction check of 14 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md).
+
 ### Who holds the legality of a change of standing
 
 **Decided in part** ([the Architect's confirmation of 13 December
