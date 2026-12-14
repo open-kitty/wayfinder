@@ -40,7 +40,13 @@ related:
 >
 > **Confirmed by the Architect** on 14 December 2026, in a
 > [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248): the commission and its three
-> supplements are the Architect's decisions.
+> supplements are the Architect's decisions. "Passages these records
+> support may be marked Decided." The paragraphs below describe the
+> record as it was received, before that confirmation. On its strength
+> the pages of this repository mark **Decided** what the commission and
+> its supplements state as direction, including the sections that carry
+> no label of their own. What the record itself calls illustrative, a
+> candidate, a recommendation or open keeps that standing.
 >
 > **What it holds.** Its own section 2 asks that eight standings be told
 > apart, and its sections label themselves. *Established direction*:
@@ -835,10 +841,10 @@ Architect has clarified the central concept of Charter" (section 1);
 "The following direction is agreed" (section 2); "The Architect has
 additionally clarified" (section 3). Section 4 is a proposal: "a
 candidate for further architectural discussion", not ratified. Section
-7 gives a recommendation about the first increment. The pages of this
-repository mark what they take from sections 1 to 3 as *agreed
-direction, relayed*, and not as Decided: the Architect's own words are
-not in it.
+7 gives a recommendation about the first increment. When this supplement was added, the pages of
+this repository marked what they took from sections 1 to 3 as *agreed
+direction, relayed*. Since the Architect's confirmation recorded at the
+head of this page, they mark it Decided.
 
 **The image given with it, as transcribed by the dispatching session**
 and not seen by the preparing session: "a vertical flow from

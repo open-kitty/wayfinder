@@ -107,6 +107,10 @@ related:
   [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248).
   Both source records cite it, so the passages marked Decided on them now
   rest on the Architect's own confirmation, not only on a relayed approval.
+- After landing: statements that the pages still hedged as relayed or
+  as carrying no mark of standing are marked Decided, as the
+  confirmation allows. Scenarios stay illustrative and candidates stay
+  candidates.
 - The glossary entry *Adoption* had no source. It is now Candidate and
   quotes the design transfer of 12 December for its middle clause.
 - Review at landing: quotes in Decided passages checked against

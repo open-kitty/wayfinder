@@ -1470,16 +1470,16 @@ the direction of 12 December 2026. It has not been carried out.
 ## Sources
 
 - [Dispatch of 14 December 2026, "Charter's conceptual centre"](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre):
-  the four concerns (section 2, *agreed direction, relayed*) and the four
+  the four concerns (section 2) and the four
   acts on material (section 4, a candidate).
 - [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
   sections 3 to 8: Principle as a first-class concept and the five
   concepts kept apart; Creed and Charter; the establishment interview;
   discovery and the six things from discoverability to binding
   obligation; relationships apart from governance; prescription and
-  discretion. Sections 5 to 7, and the worked scenario and
-  counterexample of sections 6 and 8, carry no label of standing in that
-  record and are quoted here without a mark.
+  discretion. All are **Decided** on the Architect's confirmation of the record;
+  the worked scenario of section 6 and the counterexample of section 8
+  are illustrations of it.
 - Evidence on the representation of principles: `spec-kitty/spec-kitty-charter`
   at `0d08a187a71093e9760aeee81e12eaf6552f7d51`, read by a research
   agent of the session that prepared this revision. Pull request 762 was

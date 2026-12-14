@@ -1035,8 +1035,7 @@ proposition is distinguished from adherence to it.
 
 **Direction:** adhering to a principle adopts no practice that supports
 it (**Decided**), and "An intellectual relationship does not inherently
-establish normative force" (conveyed in section 7, under no mark of
-standing)
+establish normative force" (**Decided**, section 7)
 ([relationships are not governance](../architecture/domain/knowledge-establishment-and-guidance.md#relationships-are-not-governance)).
 "The exact relationship vocabulary, technical representation and schema
 remain undecided."
@@ -1273,7 +1272,7 @@ already made.
 
 ### Decision-point semantics and event admissibility
 
-**Direction conveyed, under no mark of standing** (section 11):
+**Decided** (direction of 14 December 2026, section 11):
 recording a decision is not granting authority, and recording a
 rationale is not approval. Events integration "remains a
 separate evolutionary undertaking". The scenario is illustrative
@@ -1393,7 +1392,7 @@ frames" means before it is used as a term.
 ### Applicability, suitability and authorised exceptions
 
 **Decided:** the five states of an obligation (12 December 2026, D1).
-Conveyed on 14 December 2026, under no mark of standing: that
+Also **Decided**, on 14 December 2026: that
 inapplicable guidance and applicable guidance judged unsuitable are
 different; and that "a binding obligation requires an appropriately
 authorised exception"
@@ -1568,7 +1567,7 @@ two acts on that page.
 ### Conceptual domains and their possible realisations
 
 **Decided:** domains are not components, and a capability need not mean
-new software. Conveyed on 14 December 2026, under no mark of standing:
+new software. Also **Decided**, on 14 December 2026:
 "not every problem domain or
 coordination capability described by OCDD needs a dedicated software
 component". The seven concerns of the direction's table "do not
