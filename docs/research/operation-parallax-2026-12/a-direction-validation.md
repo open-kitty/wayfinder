@@ -827,3 +827,93 @@ not as a call to restate step 3. Put the reconciliation of the
 dispatch's section 7 with R-3 to the Architect as a single question,
 with A-10, A-2 and A-6 as what each answer costs. Nothing here asks
 for new work or a further investigation.
+
+## 11. After the source export
+
+*Addendum of 14 December 2026, about 16:30 UTC. Sections 1 to 10 are
+kept as written at `7eb8b029`.* The dispatching session supplied the
+"Operation Parallax architectural source export, 14 Dec 2026" (below,
+"the export"): four page exports and diagrams prepared outside this
+repository, received at commit `bb7780f2` of a temporary branch and
+not committed here. It is cited by file and section. Its own README
+says its statements keep their original status and that it "carries no
+authority for ratification".
+
+**What was read.** The README; in `wayfinder.md`, the sections from
+"Drawbridge — integration sequencing, 13 December 2026" to the end
+("Decision B — single evolving product line"); in `terminology.md`,
+the sections from "Environmental forces and suitability — 12 December"
+to the end; and searches of all four pages for the terms behind
+findings A-1 to A-10. The earlier chronology, `common-ground.md` and
+`actual-projects-engineering.md` beyond those searches, and the
+diagrams were not read. Everything quoted from the export is relayed
+[T]: its repository observations are another party's and were not
+re-checked.
+
+### Findings it corroborates or enriches
+
+| Finding | What the export adds | Effect |
+|---|---|---|
+| A-1 | `wayfinder.md`, "First Contact A–F — Captain's successor direction, 14 December": a runner that traced Core `b0b36ff5` reports "Existing offering API only three minor reads; 98 files import activation, direct pack scanning bypasses seam", and concludes the offering API is "not meaningful consumer seam" | **Corroborated by a separate reading at an earlier Core revision.** The measures differ: this report counts 12 exports and no command-line importer; the runner counts three reads. They agree on the conclusion. It also settles what section 10 left open about the phrase "operationally insignificant offering interface": it means that module |
+| A-6 | Same section: "Fresh default activation returned zero artefacts/empty skipped report vs Core 38 directives". The Architect's direction there: preserve intended intellectual investment, "not absent-means-all or exact 38-directive output" | **Answers what section 4 left unverified**, as reported: in the service an adopter who selects nothing has nothing in force; in Core the same default yields 38 directives. The two consumers do disagree, as section 4 supposed. The glossary's "activating the source pulls the target in" and the preset's "Every built-in artifact is effective" describe the historical consumer |
+| A-2 | Same section: "pack revisions mutually incompatible" between the Core, Charter and Open-Packs revisions the runner used; a draft Charter change (#772) repairs retry, write replay and "actual body decoding" | **Enriched.** The baseline of R-4 has to name one Open-Packs revision that all three agree on, and the client's body reads are still being repaired |
+| A-10 | `wayfinder.md`, "Release scope and independent lifetimes — 14 December 2026": "Mission record domain semantics do not belong in kernel; generic access/decoding may be reusable there." "Drawbridge": "#8190 shared mechanics not semantic ownership" | **Consistent with section 2, and more precise.** The Mission type key is Mission semantics, and its home is not the kernel either. The tier order reading matches |
+| A-8 | `wayfinder.md`, "Concrete collaboration scenario — decision moment during a Mission": the Events decision point is a "reported existing capability, not independently inspected in this discussion" | **Section 5 supplies that inspection.** Its result should reach the reference before the scenario is drawn: the existing decision point checks asserted fields and verifies no authority |
+| Limits | `wayfinder.md`, "Drawbridge — integration sequencing, 13 December 2026" holds the Drawbridge disposition, ratified "13 December 20:34 CET" | The roadmap and this report's sources could not follow that reference. It is now readable, outside the repository, and agrees with the roadmap's sections 1 and 7 as written |
+
+### Findings it qualifies
+
+- **Section 5, "a point for the direction itself".** `terminology.md`,
+  "Evolutionary Bridge distinctions — 13 December", defines domain
+  legality, actor authorisation and event admissibility as "distinct
+  semantic responsibilities … not a prescribed service topology". [I]
+  That removes most of the caution: the direction did not ask for
+  separate boxes. What remains of it is narrower. In the code, the
+  write gate decides legality and admissibility in one step and the
+  fold arbitrates admissibility again on reading, so a reference
+  should not suggest they have separate owners today.
+- **A-4.** `terminology.md`, "Environmental forces and suitability —
+  12 December": "Charter is purely deterministic, with no AI/reasoning
+  component; it resolves explicit rules and relationships". [I] Both
+  selections are deterministic and satisfy that sentence. The searches
+  found profile selection named twice as a research priority and found
+  nothing ruling on it or on the model recommendation. A-4 stands as
+  an unresolved allocation, not a breach.
+- **Section 10, the tension with R-3.** `wayfinder.md`, "Decision B —
+  single evolving product line": "reject separate long-lived successor
+  integration branch. Release RC9 and progress to a sufficiently stable
+  release first; then explicitly decide whether to incorporate Charter
+  service. If adopted, commit to the direction rather than maintain
+  parallel long-lived branches." [I] Section 10 asked whether a
+  fresh-project journey beside existing projects is a temporary
+  transition and what ends it. Decision B answers the part about
+  branches: there is no parallel Core line. It does not answer the part
+  about projects: the same section records "fresh journey first,
+  existing project transition completes transfer" as a recommendation
+  "pending explicit operator ratification".
+
+### Contradictions, classed
+
+| Between | And | Class |
+|---|---|---|
+| Offering reads first (R-3; roadmap step 3) | Establishment and consultation first (`wayfinder.md`, "First Contact: equivalent offerings…": "Earlier offering-read-first assumption superseded as proposed increment") | **Deliberate evolution**, dated and reasoned from the runner's evidence, which A-1 independently supports. In this repository R-3 is still the ruling of record, so the roadmap and the export disagree until one is reconciled |
+| Core's default of 38 directives; "pulls the target in" | "Registration makes material available, not automatically binding" (`terminology.md`, "14 December — Pack and establishment clarification") | **Deliberate evolution.** The historical default is named an accidental default, not a successor requirement. What stays inconsistent is only the Open-Packs glossary text, which still states the old meaning as current |
+| "Commission the integration undertaking now … Proceed towards meaningful responsibility transfer" (R-2, in this repository) | "then explicitly decide whether to incorporate Charter service", superseding "any implication that commissioning preparation constitutes adoption" (Decision B) | **Not settled by what was read.** They can be read together: preparation is commissioned, adoption is a later explicit decision. But the roadmap's sections 1 and 7 present the transfer as under way, and its step order has no decision point of that kind. Which reading holds is the Architect's to say |
+| Axiom in the Sense-making meta model | Axiom dropped from Charter | **Deliberate evolution**, stated as such; section 4 found it costs nothing in either repository |
+
+### What does not change
+
+A-3, A-5, A-7 and A-9 are untouched by what was read. Nothing in the
+export contradicts an observation made at source in sections 2 to 5.
+
+### For the synthesis
+
+[R] Two items, neither new work. First, section 9's first question to
+the Architect and section 10's single question are both overtaken:
+the first increment's shape is already redirected in the export, and
+the remaining question is the third row above, whether the roadmap
+should show adoption of the service as a decision still to be taken
+after a stable Legacy release. Second, the comparison this report
+could not make with the Custodian's laboratory findings (section 1)
+is partly made by the first table here: where the two overlap, on the
+seam and on default activation, they agree.
