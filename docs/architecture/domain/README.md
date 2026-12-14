@@ -146,29 +146,35 @@ Three readings follow from the correlation.
   in performing work. Collaborative execution is the domain of
   performing; it is not where all judgement lives.
 
+### Complementary knowledge, distinct authority
+
+The Architect's picture of how the concerns meet has the actor at the
+centre: Charter says what ought to be done, the organisation says who
+may decide, and the actor, informed by both, judges and applies, in
+pursuit of a Mission and leaving a record in Events
+([the diagram as relayed](../../context/architect-direction-2026-12-14-cartographers-compass.md#the-diagram-given-with-the-supplements-as-relayed)).
+The diagram below is that picture, with higher-level coordination and
+the event bus added from the direction's table.
+
 ```mermaid
 flowchart TD
-    HL["<b>Higher-level coordination</b><br/>Collective objectives<br/>How related efforts are organised"]
-    UM["<b>Undertaking / Mission</b><br/>How one objective is pursued"]
-    ACT["<b>Collaborating actors</b><br/>Judgement and execution"]
-    ORG["<b>Organisational authority</b><br/>Who is entrusted to decide,<br/>act or authorise exceptions"]
-    CH["<b>Charter</b><br/>What informs or binds the work"]
-    EV["<b>Events</b><br/>What actually occurred"]
-    BUS(["<b>Event bus</b>: how relevant information is exchanged. A mechanism; it owns no meaning"])
+    CH["<b>Charter</b><br/>What ought to be done?"]
+    ORG["<b>Organisational authority</b><br/>Who may decide?"]
+    ACT["<b>Actor / consumer</b><br/>Judgement and application"]
+    UM["<b>Undertaking / Mission</b><br/>What are we pursuing?"]
+    EV["<b>Events</b><br/>What actually happened?"]
+    HL["<b>Higher-level coordination</b><br/>Which collective objectives,<br/>and how related efforts are organised"]
+    BUS(["<b>Event bus</b><br/>How information is exchanged.<br/>A mechanism: it owns no meaning"])
 
-    ORG -.->|"Authority"| HL
+    CH -->|"Applicable governance:<br/>what binds, what informs"| ACT
+    ORG -->|"Authority, delegation,<br/>authorised exceptions"| ACT
+    ACT -->|"Work, decisions within discretion,<br/>referrals"| UM
+    ACT -->|"An account of what<br/>was decided and done"| EV
     HL -->|"Commissions"| UM
     UM -->|"Outcomes and evidence"| HL
-    ORG -.->|"Authority and delegation"| UM
-    CH -.->|"Applicable governance"| UM
-    ORG -.->|"Authoritative context"| CH
-    UM -->|"Work"| ACT
-    ACT -->|"Results, and an account"| UM
-    ORG -.->|"Delegated discretion"| ACT
-    CH -.->|"What binds, what informs"| ACT
-    UM -.->|"What was decided and done"| EV
-    ACT -.->|"What was decided and done"| EV
-    EV --- BUS
+    ORG -.->|"Who may set objectives<br/>and commission"| HL
+    EV -.->|"Evidence of what occurred"| HL
+    EV -.-|"One of the things exchanged"| BUS
 
     classDef organisational fill:#7953b0,color:#fff,stroke:#9971d0
     classDef charter fill:#c18a32,color:#fff,stroke:#986c26
@@ -180,16 +186,86 @@ flowchart TD
     class UM operational
 ```
 
-*The seven concerns of the direction of 14 December 2026, in the colours
-of the structural view. Solid lines are the course of work, with the
-return from undertaken work into higher-level coordination. Dashed lines
-are information that work relies on or leaves behind; what Events keeps
-is available to every concern, higher-level coordination included, and
-those lines are not drawn. A line shows conceptual collaboration. In the direction's words, these distinctions
-"do not establish deployment topology, mandatory services or a
-synchronous interaction chain". Work context, operational awareness,
-places to work and the harness are left out for legibility and are in
-the structural view and the logical architecture.*
+*The seven concerns of the direction of 14 December 2026, arranged as
+the Architect's "Complementary knowledge, distinct authority" and in the
+colours of the structural view. Charter and the organisation each inform
+the actor directly, and neither passes through the other: there is no
+line between them, because an actor "may independently consult multiple
+capabilities". Solid lines are what the actor draws on and does, and the
+course of work with its return into higher-level coordination. Dashed
+lines are information that coordination relies on. The event bus is
+drawn below Events only because records of what happened are among the
+things it carries; it is not Events' transport, and any concern may
+exchange information through it. A line shows semantic
+collaboration. In the direction's words, these distinctions "do not
+establish deployment topology, mandatory services or a synchronous
+interaction chain", and nothing here is a central coordinator. Work
+context, operational awareness, places to work and the harness are left
+out for legibility and are in the structural view and the logical
+architecture.*
+
+### What each concern answers for, and what it does not
+
+The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+asks that the domain descriptions identify "both positive
+responsibilities and negative responsibility boundaries". The table
+gathers them; each cell links the page that holds the account. The
+wording of the right-hand column follows the supplement where it speaks
+and the domain pages elsewhere.
+
+| Concern | Answers for | Does not thereby answer for |
+|---|---|---|
+| [Charter](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) | "The representation, establishment and deterministic contextual resolution of intellectual governance". Its own access controls, integrity, establishment authority, revision history and resolution guarantees. | Accountabilities and assignments; delegation of decision authority; trust or competence assessment; decision routing or approval workflows; executing, verifying or enforcing practices; Mission progression; the historical record. Not "a universal governance and organisational context aggregator". |
+| [Organisational authority](./organisational-domain.md#a-prospective-capability) | Accountabilities, responsibilities, operational frames, delegated decision authority, authorised exceptions, and who the relevant holders are. | Ways of working; what is pursued; allocating pieces of work; technical permissions. It makes no decision: people who hold authority do. No trust scoring, competence classification or hierarchy model is implied. |
+| Events, as [the record of what occurred](./decisions-and-operational-history.md#a-decision-moment-during-a-mission) | "Evidence of what occurred, including consequential decisions and their provenance." | Decision authority: "Do not allocate operational decision authority to Events merely because it records decisions." The meaning of each fact, which belongs to its domain. Transport. |
+| Event bus | Exchanging information. | Organisational objectives, domain semantics, or the record. |
+| [Undertaking / Mission](./operational-coordination.md) | The pursuit of one Objective: its work, allocation, dependencies and endings. | Establishing, prioritising or coordinating collective objectives. Who may decide. What ought to be done. |
+| [Higher-level coordination](./strategic-coordination.md#above-individual-undertakings) | Collective objectives; how initiatives and Undertakings relate, depend and compete; commissioning; collective oversight. | Carrying any one pursuit through. Holding up an independently progressing Undertaking. A portfolio-management service is not prescribed. |
+| [Collaborating actors](./collaborative-execution.md) | Judgement and application: interpreting circumstances, assessing suitability, applying and enforcing what binds, deciding within what was delegated, and an honest account. | Authority they were not given: competence, capability and a declaration of circumstances confer none. |
+
+The table states intended responsibilities. Where existing software
+differs, notably a write service in the Events repository that holds the
+rule for which changes of standing are legal, the difference is evidence
+and is set out on the
+[worklist](../../plans/open-decisions.md#responsibility-leakage-into-charter-what-the-evidence-shows).
+
+Four rules of the supplement govern every row.
+
+- **Exchange is not transfer.** "Information may be exchanged or
+  referenced across boundaries without transferring ownership." A
+  concern that uses another's information consumes it; the
+  [authority for each fact](./information-ownership.md#who-is-the-authority-for-what)
+  stays where it was.
+- **No aggregator.** "Consumers may independently consult multiple
+  capabilities. Charter must not become a universal governance and
+  organisational context aggregator."
+- **A concern is not a component.** "A recognised problem domain does not
+  automatically warrant a dedicated technical component. Where a
+  specialised capability is absent, its responsibilities may be fulfilled
+  through people, working agreements, documentation, existing tools or
+  external systems."
+- **Absence is not an invitation.** "Do not allocate an unrelated
+  responsibility to an existing service merely because the intended
+  independent capability is not yet implemented."
+
+### Ten distinctions across the domains
+
+The supplement lists ten pairs to be told apart explicitly. All ten were
+already drawn somewhere in the reference; this table is the index to
+them and adds no definition.
+
+| "Explicitly distinguish" | Where it is drawn |
+|---|---|
+| "Information ownership from information consumption." | [Information ownership](./information-ownership.md#who-is-the-authority-for-what); [authority and local copies](./charter-domain.md#authority-and-local-copies) |
+| "Intellectual relationships from normative establishment." | [Relationships are not governance](./knowledge-establishment-and-guidance.md#relationships-are-not-governance) |
+| "Contextual applicability from actor-assessed suitability." | [Seven things kept apart](./knowledge-establishment-and-guidance.md#seven-things-kept-apart); [from finding to being bound](./knowledge-establishment-and-guidance.md#from-finding-to-being-bound) |
+| "Responsibility from decision authority." | [Who answers, who decides, who acts](./organisational-domain.md#who-answers-who-decides-who-acts) |
+| "Competence from delegated discretion." | [Prescription and discretion](./knowledge-establishment-and-guidance.md#prescription-and-discretion) |
+| "Governance prescription from operational enforcement." | [What Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not); [kinds of influence](./contextual-governance.md#kinds-of-influence) |
+| "Decision authority from decision recording." | [A decision moment during a Mission](./decisions-and-operational-history.md#a-decision-moment-during-a-mission) |
+| "Current governance from historical evidence." | [Live governance and historical provenance](./charter-domain.md#live-governance-and-historical-provenance); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
+| "Objective establishment from objective pursuit." | [Strategic coordination](./strategic-coordination.md#above-individual-undertakings); [Objective and Undertaking](./undertakings-and-coordination.md#objective-and-undertaking) |
+| "Logical responsibilities from technical realisations." | [Domains are not components](#domains-are-not-components); [candidate realisations](../candidate-realisations.md) |
 
 The correlation rests on two placements that are not decided: that
 higher-level coordination is strategic coordination seen across many
@@ -211,8 +287,8 @@ page that holds the full account.
 | Recipes | A Mission Type is a reusable coordination recipe. It is never a prerequisite for doing work. | [Mission Types](./undertakings-and-coordination.md#mission-types) |
 | Work | Three things are kept apart under every arrangement: the Work Package (intended work), the Execution attempt (an occurrence of performing it), and the Contribution with its disposition (what was produced and what is decided about it). There is no universal allocation cardinality, mandatory review stage or compulsory artefact. | [Three things kept apart](./work-packages-and-execution.md#three-things-kept-apart) |
 | Authority | Responsibility, accountability, allocation, participation, decision authority and technical permission are different things. A caller-supplied actor label does not establish decision authority. A different reviewer label does not establish independence. | [Who answers, who decides, who acts](./organisational-domain.md#who-answers-who-decides-who-acts); [assurance claims](./organisational-domain.md#assurance-claims) |
-| Knowledge | A Principle is a first-class intellectual concept, adoptable by itself. A Creed expresses intellectual orientation; a Charter establishes contextual operational governance. A relationship between pieces of knowledge carries no normative force. | [Kinds of knowledge](./knowledge-establishment-and-guidance.md#kinds-of-knowledge); [Creed and Charter](./knowledge-establishment-and-guidance.md#creed-and-charter) |
-| Governance | Expectations come from several contexts, and Charter is one source among them. What applies is established by selection, combination, precedence and conflict resolution. An unresolved conflict is surfaced for judgement. Charter represents, establishes, resolves and retrieves governance; applying, verifying and enforcing it are the consumer's. | [Establishing what applies](./contextual-governance.md#establishing-what-applies); [Charter domain](./charter-domain.md); [what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) |
+| Knowledge | A Principle is a first-class intellectual concept, adoptable by itself. A Creed expresses intellectual orientation; a Charter establishes contextual operational governance. Conveyed with the same direction, under no mark of standing: "An intellectual relationship does not inherently establish normative force." | [Kinds of knowledge](./knowledge-establishment-and-guidance.md#kinds-of-knowledge); [Creed and Charter](./knowledge-establishment-and-guidance.md#creed-and-charter) |
+| Governance | Expectations come from several contexts, and Charter is one source among them. What applies is established by selection, combination, precedence and conflict resolution. An unresolved conflict is surfaced for judgement. Charter is a means of representing, establishing, deterministically resolving and retrieving governance; applying, verifying and enforcing it are the consumer's, for now. | [Establishing what applies](./contextual-governance.md#establishing-what-applies); [Charter domain](./charter-domain.md); [what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) |
 | History | Traceability is proportionate to the work. A record that work was completed or accepted does not establish that its contribution is still present or applicable in the current result. | [Proportionate traceability](./decisions-and-operational-history.md#proportionate-traceability); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
 | Meanings | Authority over a meaning or a contract follows domain responsibility, not ownership of a repository, an envelope or an implementation. A semantic collaboration contract is not a technical interface contract. | [Authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts); [what a contract states](./collaboration-catalogue.md#what-a-contract-states) |
 | Placement | Target, Contribution and Coordination destinations are logical roles, independent of physical placement, topology and storage. Co-located and separated arrangements are both supported, and neither gives universal atomicity. Partial success is intelligible and recoverable within the supported operational context, with no silent duplicate, overwrite or reversal of independent work during recovery. | [Placement roles](./placement-and-lifetimes.md#placement-roles); [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery) |
@@ -338,6 +414,10 @@ coordination, are Decided.
 
 ## Sources
 
+- The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+  to the same direction and the diagram relayed with it: positive and
+  negative responsibility boundaries, the ten distinctions, and the
+  arrangement of the correlation diagram.
 - [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md):
   the seven concerns correlated (section 13); Principle, Creed and
   Charter, and Charter's responsibility boundary (sections 3, 4 and 9),

@@ -193,13 +193,51 @@ enforcement remain client-side responsibilities for now."
 | "Access control." | Adhering to what applies | "a universal organisational authority service" |
 | "Authority to establish or modify its records." | Applying it to the work | "an intelligent governance decision engine" |
 | "Information integrity." | Verifying that it was applied | "a mandatory execution coordinator" |
-| "Deterministic resolution." | Enforcing it | |
+| "Deterministic resolution." | Enforcing it | "a universal governance and organisational context aggregator" (second supplement) |
 | "Intelligibility of returned governance." | | |
 
 The first column is not enforcement of conduct. It is Charter keeping
 its own house: who may read and write, who may establish, that what is
 returned is what was established, that the same question gets the same
 answer, and that the answer can be understood by whoever must act on it.
+The second supplement names the same duties as Charter's "own access
+controls, information integrity, governance establishment authority,
+revision history and deterministic resolution guarantees", which adds
+revision history to the list.
+
+**What Charter owns, what it may say, and what it does not thereby own.**
+The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+states the boundary from both sides, because "the Architect particularly
+wishes to prevent organisational authority, operational coordination and
+Events responsibilities from leaking into Charter". It is the delegate's
+steer, given as strengthening the commission; the ratified sentences
+above are the Architect's, and this list elaborates them.
+
+"Charter owns the representation, establishment and deterministic
+contextual resolution of intellectual governance. It may express
+expected behaviours, restrictions, required practices, verification
+expectations and intellectual guidance concerning operational
+lifecycles. It does not thereby own":
+
+| "It does not thereby own" | Whose it is, on these pages |
+|---|---|
+| "Organisational accountabilities and responsibility assignments." | The [organisational domain](./organisational-domain.md) |
+| "Delegation of operational decision authority." | The organisational domain; exercised by whoever holds the authority |
+| "Trust assessment or actor competence assessment." | Nobody's as a system. Whoever delegates judges it; no scoring is introduced |
+| "Operational decision routing or approval workflows." | [Operational coordination](./operational-coordination.md), for referral within work; the organisational domain, for who is asked |
+| "Execution of prescribed practices." | [Collaborative execution](./collaborative-execution.md) |
+| "Operational adherence verification or enforcement." | The consumer and [external controls](#external-controls) |
+| "Mission progression." | Operational coordination |
+| "The historical record of operational occurrences." | The operational record ([operational history](./decisions-and-operational-history.md)) |
+
+The word that carries the boundary is *thereby*. Charter may hold a
+recipe that describes a lifecycle, a rule that names the kind of
+approval a step needs, and a statement of what verification a practice
+expects. Saying those things is representation. It makes Charter neither
+the place where the lifecycle advances, nor the router of the approval,
+nor the verifier. Where the existing service's declarations come close
+to that line is examined on the
+[worklist](../../plans/open-decisions.md#responsibility-leakage-into-charter-what-the-evidence-shows).
 
 **"Serving an enforcement expectation is not the same responsibility as
 executing enforcement."** An answer to "what applies" carries each
@@ -223,7 +261,7 @@ flowchart LR
 
     DC -->|"stated, not verified"| RES
     EG --> RES
-    ORG -.->|"consumed, not owned"| RES
+    ORG -.->|"may be consumed, never owned"| RES
     ORG -.->|"consulted directly"| USE
     RES --> ANS
     ANS --> USE
@@ -235,7 +273,8 @@ actor nothing. Established governance and delegation information are
 authoritative because of who established them, not because they were
 supplied. Dashed lines are optional: resolution needs delegation
 information only where an item's applicability or an allowance turns on
-it. No box is a service and no line is a call; the sequence with its
+it, and the actor's own route to it does not pass through Charter ("Do
+not assume Charter must mediate access to this information"). No box is a service and no line is a call; the sequence with its
 exchanges is [K-3](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work).*
 
 Two statements of the same direction
@@ -253,8 +292,9 @@ ruling D2), and it never changes what the actor may decide.
 **What this settles on these pages.** Two statements marked Candidate
 on this page said the same and are now Decided: that Charter "does not
 find that work complied, and it does not apply the response"
-([below](#proportionate-enforcement)); and the exclusion of "observing
-or enforcing conduct" from the domain ([above](#boundaries)). The
+([below](#proportionate-enforcement)); and, within the Candidate
+[boundaries table](#boundaries), the exclusion of "observing or
+enforcing conduct" from the domain. The
 [logical architecture](../logical-architecture.md#authority-over-meanings-and-contracts)
 already placed what is enforced on work with "the consumer that
 enforces", as a Candidate.
@@ -420,8 +460,9 @@ exclusivity. "Values inform contextual judgement. They do not automatically
 prohibit techniques." Binding governance is a different thing, and a value
 preference does not displace an obligation (**Candidate**). Numbers are
 inputs to advice, not decisions: neither a score nor an interview answer
-activates anything, and no value-scoring system, numerical allocation
-budget or automated judgement is mandatory (**Decided**, same direction). How values are scaled, annotated and combined is
+activates anything. "Do not introduce a mandatory value-scoring system, a
+fixed numerical allocation budget or an automated judgement mechanism"
+(**Decided**, direction of 14 December 2026, section 4). How values are scaled, annotated and combined is
 Charter product design, held in
 [preference-driven Charter composition](../../plans/charter-composition/README.md).
 
@@ -720,6 +761,9 @@ working held as a page, useful with no tooling at all.
   sections 3.2, 3.7 and 8: the domain's concerns and its boundary with the
   organisation.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+  to the same direction: what Charter owns, may express and does not
+  thereby own.
 - [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
   sections 4, 7, 9 and 10: Creed and Charter; declared circumstances and
   authority; the responsibility boundary; consuming organisational

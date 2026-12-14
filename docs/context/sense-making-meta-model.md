@@ -157,7 +157,7 @@ an equivalence, a mapping of types or a design.
 | Values | Values and value preferences in the Charter domain ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model's facets (societal, organisational, personal) are, *on this page's reading*, levels at which values are held. |
 | Creeds | Creeds of an organisation, a project or a profile ([Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter)) | The model has creeds reflect values *and* fundamental laws. The direction of 14 December 2026 has a Creed express beliefs and tenets, values, and principles adhered to: "intellectual orientation", distinct from a Charter. |
 | Behaviours, with guidelines · practices · procedures | The ways of working a Charter offers and an actor adopts ([Charter domain](../architecture/domain/charter-domain.md)) | In the model these are what people do. Offered guidance is not yet behaviour. |
-| Axioms & Fundamental Laws, with principles · forces | Axioms, and forces that hold whatever is believed | A law constrains whether or not anyone states it. The model's facet "principles" sits under what is "immutable, discovered, universal". The [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions) uses the word differently: a Principle is "a foundational proposition guiding reasoning and behaviour", it is adopted, and it "must not be conflated with axioms". *On this page's reading*, a Principle in that sense is held, as a creed is, and belongs with what the model calls Creeds; the model's "principles" facet names first principles of the kind a law is. The model is unchanged, and the reading is for the Architect to confirm. |
+| Axioms & Fundamental Laws, with principles · forces | No concept of the Charter domain model ([below](#what-the-model-recognises-and-what-charter-represents)). Forces that hold whatever is believed bear on work as part of its environment. | A law constrains whether or not anyone states it. The model's facet "principles" sits under what is "immutable, discovered, universal"; a Principle in the Charter domain is a different thing, held and adopted. |
 | Effects | Realised benefit, as against procedural compliance ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)) | Effects follow from behaviour, context and laws together. |
 
 The model also supports the methodology's insistence that actors use
@@ -166,6 +166,49 @@ judgement in their circumstances
 Architect's direction of the same day, judging suitability belongs to the
 actor, and Charter stays a purely deterministic service
 ([Charter domain](../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors)).
+
+## What the model recognises, and what Charter represents
+
+**Decided**
+([first supplement to the direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#supplement-1-principles-and-axioms)):
+"Do not retain Axiom as a separate first-class concept in the Charter
+domain model." And: "Reconcile this simplification with the Sense-making
+meta model. Distinguish the philosophical concepts recognised by that
+model from the concepts requiring explicit representation within
+Charter."
+
+The model is a way of thinking about how people come to act. Charter
+represents what a group writes down, offers and establishes. The two
+lists differ, and neither is wrong for it. The first two columns are the
+Architect's model and decision; the third is this page's reading
+(*Candidate*) except where marked.
+
+| Recognised by the model | Represented in Charter? | How it bears on work |
+|---|---|---|
+| Current Context | No. It is the case, and nobody authors it. | An actor states the part that matters when it asks what applies. |
+| Values | As intellectual material and as what a holder declares. | They inform judgement. |
+| Axioms & Fundamental Laws | **No** (**Decided**). | "Foundational beliefs and assumptions may be expressed through Creeds, principles or supporting intellectual material where appropriate." A law holds whether or not it is written anywhere. |
+| Creeds | Yes: a Creed, expressing intellectual orientation. | It informs establishment and judgement. |
+| Behaviours, with guidelines · practices · procedures | The written forms are represented: principles, directives, tactics, procedures. Behaviour itself is not; it is what people do. | Offered and established guidance is not yet behaviour. |
+| Effects | No. | Observed, and related to what was sought. |
+
+Two words are shared and mean different things. The model's
+"principles" is a facet of Axioms & Fundamental Laws: core truths that
+are discovered. Charter's **Principle** is "the foundational
+intellectual proposition guiding reasoning and behaviour, expressing the
+philosophy underpinning practices, techniques, paradigms and
+ideologies": it is authored, and a group adopts it or does not. *On this
+page's reading*, a Charter Principle is therefore something held, and
+sits with what the model calls Creeds and with the guidance that shapes
+Behaviours, not with its Axioms. The model is the Architect's and is not
+edited to say so.
+
+The simplification has a cost, which the supplement asks to be made
+visible. The model's sharpest line is between what is "mutable, learned,
+contextual" and what is "immutable, discovered, universal". Charter now
+has no concept on the second side of it. What that leaves to wording is
+set out under
+[what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom).
 
 ## Not a component model
 

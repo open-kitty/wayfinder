@@ -128,10 +128,11 @@ The same care applies to four neighbouring pairs:
   decision right.
 - **Competency and assignment.** Being suited to do work confers no
   authority to decide about it, and neither does being assigned it.
-  **Decided** (direction of 14 December 2026, section 8): "Competence
-  does not imply authority. Authority does not establish competence."
-  "Trust may inform delegation but is not its sole determinant", and no
-  trust score or competence classification is introduced. The two
+  The direction of 14 December 2026 says the same in its worked
+  counterexample (section 8): "Competence does not imply authority.
+  Authority does not establish competence." "Trust may inform delegation
+  but is not its sole determinant." "Do not introduce a mandatory
+  trust-scoring or competence-classification system." The two
   dimensions are drawn under
   [prescription and discretion](./knowledge-establishment-and-guidance.md#prescription-and-discretion).
 - **Delegation and assistance.** Assistance is not a transfer of authority.
@@ -440,12 +441,15 @@ concerned with":
 "This section recognises a prospective capability. It does not
 commission a new service." The realisation statement above therefore
 stands: the domain still requires no dedicated service, and people,
-policies and existing systems still realise it legitimately. What
-changes is the standing of the "future organisational intelligence
-capability" named under [purpose and scope](#purpose-and-scope): it was
-a possibility the domain left room for, and it is now a recognised
-prospect with a case for being useful by itself, to an organisation
-that uses nothing else from this ecosystem.
+policies and existing systems still realise it legitimately. What is
+new is that a capability for these concerns is a recognised prospect
+with a case for being useful by itself, to an organisation that uses
+nothing else from this ecosystem. *Candidate reading:* this is narrower
+than the "future organisational intelligence capability" that
+[purpose and scope](#purpose-and-scope) says the domain is not. The
+direction does not use that phrase, and the direction of 9 December
+keeps broader organisational intelligence out of scope. Whether the two
+are related is not stated.
 
 **Where the idea comes from.** "This recovers part of the original
 intent of the failed Spaghetti SaaS undertaking: a decision-making and
@@ -465,6 +469,18 @@ Charter: Charter may use such information in resolving what applies,
 and an actor may ask the organisation itself
 ([what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not)).
 Charter is not to become "a universal organisational authority service".
+
+The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+states the limits from this side. The capability "is distinct from
+Charter's intellectual and contextual governance responsibilities". "Do
+not assume Charter must mediate access to this information." And "Do not
+introduce a mandatory trust-scoring, competence-classification or
+organisational hierarchy model": the domain says who may decide, and
+does not require an organisation to be drawn as a tree in order to say
+it. Until such a capability exists, its absence is not a reason to put
+its work elsewhere: "Do not allocate an unrelated responsibility to an
+existing service merely because the intended independent capability is
+not yet implemented."
 
 Six of the seven concerns are this page's
 [responsibilities](#responsibilities) under other words. *Operational

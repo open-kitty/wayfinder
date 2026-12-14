@@ -154,17 +154,30 @@ Fidelity to a philosophy may mean declining its usual technique.
 "Do not invent a replacement taxonomy merely because current
 formalisation has lost nuance" (*Architect-endorsed direction, relayed*,
 the design transfer of 12 December 2026). The existing vocabulary is
-kept. Five of its concepts now have the Architect's wording and are kept
-apart (**Decided**,
-[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions)):
+kept. Four of its concepts now have the direction's wording and are kept
+apart (
+[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions),
+as amended by its [first supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-1-principles-and-axioms)):
 
 | Concept | Meaning, in the direction's words |
 |---|---|
-| Axiom | "A foundational assumption or proposition upon which reasoning rests." |
 | Value | "Something considered important or desirable." |
 | Principle | "A foundational proposition guiding reasoning and behaviour." |
 | Creed | "A formal expression of beliefs, values and tenets, including principles adhered to." |
 | Paradigm | "A coherent collection of intellectual material expressing a way of thinking or working." |
+
+**Axiom is not a concept of the Charter domain model** (**Decided**,
+first supplement). The commission's table had a fifth row, Axiom, "a
+foundational assumption or proposition upon which reasoning rests". The
+Architect's clarification of the same day withdraws it: "Do not retain
+Axiom as a separate first-class concept in the Charter domain model.
+Foundational beliefs and assumptions may be expressed through Creeds,
+principles or supporting intellectual material where appropriate." The
+[Sense-making meta model](../../context/sense-making-meta-model.md#what-the-model-recognises-and-what-charter-represents)
+still recognises axioms and fundamental laws; what a way of thinking
+recognises and what Charter must represent are different lists.
+[What the simplification gives up](#what-is-lost-without-axiom) is set
+out below and not passed over.
 
 The other kinds keep the working meanings of the design transfer, which
 are the delegate's words:
@@ -186,7 +199,9 @@ material that relates to principles, without defining them.
 [same direction, section 3](../../context/architect-direction-2026-12-14-cartographers-compass.md#3-principle-as-a-first-class-intellectual-entity)).
 "A Principle is a foundational proposition guiding reasoning and
 behaviour, expressing the philosophy underlying practices, techniques or
-ideologies." It can be:
+ideologies." The first supplement adds paradigms to that list:
+"expressing the philosophy underpinning practices, techniques, paradigms
+and ideologies". It can be:
 
 - "Independently authored."
 - "Independently identified and referenced."
@@ -207,12 +222,15 @@ Four things follow, in the direction's words or close to them.
   principles, directives and other related intellectual material."
 - **Holding a principle adopts nothing else.** "Adherence to a principle
   does not automatically adopt every practice that supports it."
-- **A principle is not three other things.** "Principles must not be
-  conflated with axioms, directives or glossary definitions."
+- **A principle is not a directive or a glossary definition.** The
+  commission's sentence reads "Principles must not be conflated with
+  axioms, directives or glossary definitions"; with Axiom no longer a
+  Charter concept, the two that remain are the ones that matter for
+  representation.
 
 ```mermaid
 flowchart LR
-    AX["Axioms<br/>what reasoning rests on"]
+    FB["Foundational beliefs<br/>and assumptions<br/>stated in a Creed, a principle<br/>or supporting material"]
     VA["Values<br/>what is considered<br/>important or desirable"]
     PR["<b>Principles</b><br/>each identifiable and<br/>adoptable on its own"]
     subgraph PM["Practice material"]
@@ -222,7 +240,7 @@ flowchart LR
     end
     PA["Paradigm<br/>a coherent collection"]
 
-    AX -.->|"may inform"| PR
+    FB -.->|"may inform"| PR
     VA -.->|"may inform"| PR
     DI -.->|"supports, is informed by,<br/>or realises"| PR
     TA -.->|"may relate to"| PR
@@ -234,12 +252,16 @@ flowchart LR
     class PR principle
 ```
 
-*How the intellectual concepts relate. Every line is a relationship
-someone stated between pieces of knowledge. None is a derivation that
-must exist, and none carries force: adopting what is at one end adopts
-nothing at the other. A paradigm composes by relationship and need not
-contain its members. The labels are examples from the direction, not a
-vocabulary; the vocabulary is open.*
+*How the intellectual concepts relate. Dashed lines are relationships
+someone stated between pieces of knowledge: none is a derivation that
+must exist, and none carries force, so holding a principle adopts
+nothing at the other end of a dashed line. Solid lines are composition:
+a paradigm gathers its members by relationship and need not contain
+them. What adopting a paradigm brings with it is a matter of
+establishment and is not drawn. The labels are examples from the direction, not a
+vocabulary; the vocabulary is open. There is no Axiom box: foundational
+beliefs and assumptions are not a kind of artefact, and the box at the
+top left says where they may be written.*
 
 **What stays open** (same direction): "The exact relationship
 vocabulary, technical representation and schema remain undecided." So
@@ -268,11 +290,37 @@ a principle is not. Neither is the conceptual direction. Whether the
 first remains acceptable as an interim representation is part of the
 referral.
 
-- A principle is held and chosen; an axiom is what reasoning rests on.
-  The [Sense-making meta model](../../context/sense-making-meta-model.md)
-  draws its own line between what is held and what holds regardless, and
-  that model is unchanged
-  ([how the two wordings meet](../../context/sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd)).
+#### What is lost without Axiom
+
+The first supplement asks: "Highlight any meaningful semantic
+distinction that would be lost through removing Axiom, rather than
+silently discarding relevant intellectual content." This is this page's
+account (*Candidate*), for the Architect to weigh.
+
+The [Sense-making meta model](../../context/sense-making-meta-model.md)
+separates what is *held* from what *holds regardless*. Values and creeds
+are "mutable, learned, contextual". Axioms and fundamental laws are
+"immutable, discovered, universal": they constrain behaviour and
+determine effects whether or not anyone states them. A Principle, as now
+defined, is on the first side: it is chosen and adopted. With no Axiom
+concept, a proposition of the second kind that an author wants in the
+offering is written as a principle, in a Creed, or in prose. Three
+distinctions then rest on the wording alone.
+
+| Distinction | With a separate concept | Written as a principle or in a Creed |
+|---|---|---|
+| **Chosen or not** | A law applies to a group that never adopted it. | Adoption is how a principle comes to count. Not adopting one that states a law changes nothing in the world, and the representation cannot say so. |
+| **Weighable or not** | "Laws take no preference and are never weighed" ([below](#preferences-assessments-and-calculation)). | A principle may be weighed against another, and a holder may say what they will deprioritise. A law written as a principle can be traded off by mistake. |
+| **Revisable or not** | A law is corrected only when it turns out to have been wrong. | A principle is revised when the group changes its mind. A reader cannot tell which kind of change a revision was. |
+
+What is not lost: the content. The supplement gives it three places, a
+Creed's beliefs and tenets, a principle, and supporting intellectual
+material, and an author can say in words that a proposition is taken to
+hold regardless. What is lost is the ability to tell the two kinds apart
+without reading those words. Whether that matters enough to mark is
+[referred](../../plans/open-decisions.md#principle-identity-and-local-expression);
+nothing here proposes restoring the concept.
+
 - "A paradigm may be composed through relationships, not necessarily
   physical containment. Principles can be shared across paradigms;
   competing paradigms may coexist in the offering" (*Architect-endorsed
@@ -542,6 +590,7 @@ flowchart TD
         C3["Benefits and disadvantages<br/>of each course"]
         C4["Existing architectural<br/>commitments"]
         C5["Delegated authority"]
+        C6["Whether broader investigation<br/>is warranted"]
     end
     A1["<b>Make the local correction</b><br/>Small and certain. The same failure may remain elsewhere"]
     A2["<b>Examine similar occurrences first, within a bound</b><br/>Costs time. May show a shared correction, or none"]
@@ -587,7 +636,9 @@ including" mandatory security checks, application security guidelines,
 required publication stylesheets, explicit verification requirements and
 prescribed operational procedures. It "may also serve regulatory,
 integrity, coordination or accountability purposes", which have nothing
-to do with how far an actor is trusted.
+to do with how far an actor is trusted. The quotations in the rest of
+this subsection are from the direction's "Worked counterexample: TDD",
+which illustrates the direction and is not itself marked.
 
 Seven things are distinguished: "Intended outcome. Applicability.
 Normative force. Required or permitted means. Delegated discretion.
@@ -643,10 +694,10 @@ competence-classification system."*
 "Restricted expertise" is the publishing house's copy editor, well
 placed to see a libel risk that is not theirs to clear
 ([organisational domain](./organisational-domain.md#example)).
-"Potentially misplaced autonomy" is the case the
-[Airlock Problem](../assurance.md#the-airlock-problem) meets from the
-other side: discretion or consent given without the means to exercise
-it.
+*A reading, not the direction's:* "potentially misplaced autonomy" has
+a relative in the
+[Airlock Problem](../assurance.md#the-airlock-problem), where it is the
+person in charge who is given a decision without the means to make it.
 
 ## Deterministic mechanism or judgement
 
@@ -997,7 +1048,7 @@ flowchart TD
 
     CR -.->|"informs"| EST
     PR -.->|"makes discoverable"| OF
-    OF -.->|"proposed from"| EST
+    OF -.->|"material proposed"| EST
     EST -->|"establishes"| C1
     EST -->|"establishes"| C2
 ```
@@ -1020,10 +1071,13 @@ remain open"
 ### Preferences, assessments and calculation
 
 What follows predates that direction and is read with it.
-Where it describes numbers, an allocation or a calculation, it describes
-something a holder may choose to use and Charter may compute on request.
-Nothing in it is a required step of establishment, and no calculation
-settles what suits.
+*On this page's reading* (Candidate), "mandatory" in the first limit
+governs all three things it names: numbers, an allocation or a
+calculation remain something a holder may choose to use, and none is a
+required step of establishment or settles what suits. The stricter
+reading, that a fixed budget and automated judgement are excluded
+outright, is
+[referred](../../plans/open-decisions.md#value-impact-assessments-representation-and-attribution).
 
 **Four things are kept apart**, as the direction of 8 December 2026 asks:
 a holder's *value preferences*; an artefact's *impact* on a value;
@@ -1390,8 +1444,9 @@ the direction of 12 December 2026. It has not been carried out.
   concepts kept apart; Creed and Charter; the establishment interview;
   discovery and the six things from discoverability to binding
   obligation; relationships apart from governance; prescription and
-  discretion. Sections 5 to 7 carry no label of standing in that record
-  and are quoted here without a mark.
+  discretion. Sections 5 to 7, and the worked scenario and
+  counterexample of sections 6 and 8, carry no label of standing in that
+  record and are quoted here without a mark.
 - Evidence on the representation of principles: `spec-kitty/spec-kitty-charter`
   at `0d08a187a71093e9760aeee81e12eaf6552f7d51`, read by a research
   agent of the session that prepared this revision. Pull request 762 was

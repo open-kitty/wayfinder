@@ -46,9 +46,11 @@ related:
 > (section 8). *Ratified*: Charter's responsibility boundary (section 9).
 > *Prospective problem domain*: organisational authority and delegation
 > (section 10). *Problem-space recognition*: higher-level coordination
-> (section 12). Sections 5 to 7 and 13 carry no such label; this
+> (section 12). Sections 5 to 7, 11 and 13 carry no such label; this
 > repository reads them as conceptual direction conveyed with the
-> commission. The scenarios of sections 6, 8, 11 and 12 are called
+> commission, and its pages quote them without marking them Decided.
+> Within the labelled sections, a sub-section headed as a worked
+> scenario or counterexample is read as illustration. The scenarios of sections 6, 8, 11 and 12 are called
 > illustrative by the commission itself. Each section says what stays
 > undecided, and section 18 says what the commission does not do: it
 > commissions no service, adds no mandatory integration stage and

@@ -753,14 +753,14 @@ ways, and remediation and contract work can pull apart.
 - *Decide the standing of the Charter service outright*: target contract,
   recorded design knowledge, or parallel product.
 
-**Recommendation.** The second, taken with the choice of the first
-consumer to integrate. The Events contract is described by the domain
+**Recommendation.** The second. The first consumer to integrate is no
+longer part of the choice: it is the Core command line (**Decided**,
+[rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3). The Events contract is described by the domain
 responsible for each meaning it carries, per
 [authority over meanings and contracts](../architecture/logical-architecture.md#authority-over-meanings-and-contracts).
 
 **Depends on it.** The semantic contracts with Charter and Events; which
-consumer integrates first; which copy is the record for each meaning held
-more than once.
+copy is the record for each meaning held more than once.
 
 Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 
@@ -790,7 +790,11 @@ deferred." "No publication authority is implied." The
   domain-model discussion."
 - **The domain proposals.** "No blanket ratification of the outstanding
   Principle, Values, Creed or relationship-semantics proposals is
-  implied."
+  implied." The
+  [direction of the same day](../context/architect-direction-2026-12-14-cartographers-compass.md)
+  establishes named points of them, and leaves representation,
+  relationship vocabulary and schema open; what remains is under
+  [referred on 14 December 2026](#referred-on-14-december-2026).
 
 **Why it matters.** The first affects when the compatibility commitment
 can be made; the commitment is not waived. The second is needed by the
@@ -903,6 +907,7 @@ In order of consequence:
 | 2 | [The vocabulary of intellectual relationships](#the-vocabulary-of-intellectual-relationships), with composition against adoption | With 1 |
 | 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
 | 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
+| 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Four allocations to confirm; one of them concerns Events and bears on 5 |
 | 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now |
 | 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
 | 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
@@ -918,7 +923,9 @@ architecture: `spec-kitty/spec-kitty-charter` at
 from git only (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged as
 `ac031396d8b187ff80794914e1bbf4aee7ddf17f`); and
 `spec-kitty/spec-kitty-events` at
-`86df42496c945afbc9cf9c55063edcb431db72ed`.
+`86df42496c945afbc9cf9c55063edcb431db72ed`. The Core command line was
+not read: what a client actually does with Charter's answers is not
+established here.
 
 ### Principle identity and local expression
 
@@ -975,23 +982,30 @@ representation the direction says not to retain.
 citation convention, and that the conceptual end state is the fourth
 alternative. Leave the trigger and the schema to Charter's design.
 
-**Also for confirmation.** Two wordings of Axiom are on record: "a
-foundational assumption or proposition upon which reasoning rests"
-(14 December) and the delegate's "fundamental truth or constraint in the
-sense-making model" (12 December). The first reads as something assumed,
-the second as something that holds regardless. And the Architect's
-Sense-making meta model lists "principles" as a facet of Axioms and
-Fundamental Laws, while the direction says principles "must not be
-conflated with axioms". The
-[reading offered](../context/sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd)
-is that the two uses of the word differ. The model is the Architect's
-and is not edited.
+**Also referred: what removing Axiom loses.** **Decided** by the first
+supplement: Axiom is not a concept of the Charter domain model. The
+supplement asks that any meaningful distinction lost be highlighted.
+One is: a proposition that holds regardless of adoption, takes no
+preference and is not revised by a change of mind can now be written
+only as a principle, in a Creed or in prose, where nothing but its
+wording tells it from a chosen position
+([what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom)).
+*Alternatives:* accept the loss, since an author can say it in words; or
+let a principle or a tenet say, optionally, that it is taken to hold
+regardless, which keeps the distinction without a concept. *Decision
+required now?* No. *Recommendation:* accept the loss until an offering
+shows a law being weighed as though it were a preference. One reading is
+also for confirmation: that a Charter Principle sits, in the Sense-making
+meta model, with what is held and not with that model's "principles"
+facet of Axioms and Fundamental Laws
+([reading](../context/sense-making-meta-model.md#what-the-model-recognises-and-what-charter-represents)).
 
 ### The vocabulary of intellectual relationships
 
-**Decided:** a relationship between pieces of knowledge establishes no
-normative force, and adhering to a principle adopts no practice that
-supports it
+**Direction:** adhering to a principle adopts no practice that supports
+it (**Decided**), and "An intellectual relationship does not inherently
+establish normative force" (conveyed in section 7, under no mark of
+standing)
 ([relationships are not governance](../architecture/domain/knowledge-establishment-and-guidance.md#relationships-are-not-governance)).
 "The exact relationship vocabulary, technical representation and schema
 remain undecided."
@@ -1040,8 +1054,8 @@ what binds.
 
 ### Statement-level normative force
 
-**Decided:** force is established by whoever adopts, and an author's
-conviction is not force
+**Architect-endorsed direction, relayed:** force is established by
+whoever adopts, and an author's conviction is not force
 ([five normative concerns](../architecture/domain/knowledge-establishment-and-guidance.md#five-normative-concerns)).
 The direction of 14 December adds that an adopting authority "may
 establish TDD as recommended, expected by default or mandatory".
@@ -1125,16 +1139,108 @@ governance.
 **Recommendation.** Confirm the reading, and pass the fourth row to
 Charter as an observation.
 
+### Responsibility leakage into Charter: what the evidence shows
+
+**Decided:** what Charter owns, may express and does not thereby own
+([what Charter answers for](../architecture/domain/charter-domain.md#what-charter-answers-for-and-what-it-does-not)).
+The
+[second supplement](../context/architect-direction-2026-12-14-cartographers-compass.md#grounding-assignment)
+asks for a review of "actual or potential responsibility leakage" in
+eight areas, each concern classified as: 1, legitimate representation or
+consultation; 2, actual ownership of a responsibility; 3, incidental
+implementation coupling; 4, unresolved semantic allocation; 5, a
+genuinely useful shared capability. It adds: "Do not recommend
+relocation or extraction merely because a concept appears in more than
+one domain." None is recommended here.
+
+**What was found, in one sentence.** In the Charter repository as read,
+nothing was found that executes, tracks, verifies or records operational
+work: the leakage the steer guards against is not present there as
+ownership. What was found is vocabulary and a few couplings that invite
+it, and, in the Events repository, one responsibility that is owned
+where the steer says it should not be allocated.
+
+The classifications are the preparing session's reading of evidence
+gathered by its research agent; three of the quoted statements were
+re-read at source by the session itself (the Events write-service
+contract, Charter's `role_pins` and its built-in guard list).
+
+| Area | What exists (evidence, not intended architecture) | Class | Why |
+|---|---|---|---|
+| Lifecycle declarations, guards and emits | Charter "owns the model of a state machine (states, transitions, guards, events)" and "does not run a machine and does not check that a client follows it" (ADR-0050). "An action only emits... The client sends the events" (ADR-0050, decision 16); "The charter service sends no events" (ADR-0051). At load it checks a guard's schema; "the client enforces" (ADR-0054). Emits and the event registry are decided and not built. | 1 | Declaration and well-formedness only: "intellectual guidance concerning operational lifecycles". |
+| The built-in guard list | A closed enumeration in Charter's code of one client's lane predicates, such as `REVIEW_APPROVED`, "the checks a client's own code implements". | 3 | Charter's kernel knows one consumer's checks by name. It evaluates none of them. |
+| Workflow artefacts: mission types, steps, routing catalogue, procedures | Read-only surfaces. No parameter or schema carries a mission, run or work-package identifier; the service is "a pure, rebuildable read model of files on disk". A request may say what the client is doing; nothing of it is stored. | 1 | No Mission progression is held. |
+| Statement-level normative authority | Force is a token on a directive, "as its author states it"; integrity rules and validation criteria are plain lists with no force of their own. Separately, an adopter may make adoption mandatory (`mustHave`) and a pack may lock an artefact. Charter refuses its own writes that break these. | 1 and 4 | Representation; and an unallocated question, already [referred](#statement-level-normative-force): force is authored, per artefact, and for directives only. |
+| Organisational roles and authority | "Steps name roles, never profiles." Profiles carry a role and a `performer` ("an agent or a human"). An organisation's `role_pins` bind a role to a profile, tighten-only. No owner, approver or holder appears in any schema, and there is no identity model beyond configured bearer tokens. Charter's four authorities (publication, composition and establishment, modification, consultation) are over its own operations. | 1 and 4 | Kinds of role and Charter's own establishment authority are within the boundary. A role pin, and human-or-agent on a profile, say which kind of performer fills a role: governance of how work is done, or an assignment of responsibility expressed as governance. |
+| Activation versus operational execution | The activation document is "packs, selected, deactivated and environment". No operation records that a practice was performed, a guard's verdict or compliance. "Charter emits no permission." | 1 | Adoption only. |
+| Asset provisioning and selection; profile and model selection | Charter serves asset bytes and "does not render"; "command projection is core-side". For a role it returns candidates: "several are a tie the service does not break", "the client picks"; model routing is "advisory only". The answer speaks of "the established allocation" under a pin. A skill's target pattern names one client's command line. | 1 and 5; 4 for the word "allocation"; 3 for the client's name in the contract | Deterministic ranking and candidate lists are a useful shared capability and decide nothing. "Allocation" is coordination's word on these pages, and a consumer could take the answer for the assignment. |
+| Mission commissioning and objective ownership | Charter holds no objectives, Missions or commissioning. Its glossary's "Charter-Mediated Selection" calls the project or organisation charter "the sole authority that decides which charter artifacts apply to a given mission run"; the entry is imported from the Core glossary and describes resolving the activated set. | 1; 4 for the wording | Contextual resolution. "Sole authority... for a given mission run" can be read as authority at the level of a run. |
+| Events: decision points and approval semantics | The decision-point reducer treats only a human Mission owner as able to resolve, on fields the producer asserts, and drops other resolutions from the reduced state as anomalies. Separately, the Events repository's write-service contract says: "The service is authoritative: it owns the lane state machine, the guards and dependency gating"; its lane machine is "ported from core" and its refusals include `reviewer_approval_required`. It does not read Charter's declared lifecycle. | 2 and 4, of Events and not of Charter | The repository that keeps the record also holds the rule for which change of standing is legal, and a rule for who may decide. The same lane machine and review guard are declared in Charter and enforced in the Events repository with no stated link between them. |
+
+**What is unclear.** Four allocations, none of which the evidence
+settles.
+
+- **Roles.** Whether saying that a role is filled by a human, or by a
+  given profile, is governance (how this organisation works) or the
+  assignment of a responsibility (who does it).
+- **"Allocation" in a selection answer.** Whether Charter's answer for a
+  role is a candidate list, as its decisions say, or the allocation, as
+  the word suggests.
+- **The lane machine, held twice.** Charter declares it; the Events
+  repository's write service enforces a hardcoded copy. This is the
+  matter already open as
+  [who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing),
+  seen from the other side.
+- **Events as more than a record.** The supplement says "Events
+  preserves evidence of what occurred" and "Do not allocate operational
+  decision authority to Events merely because it records decisions". The
+  repository named Events contains a service that refuses writes on
+  domain grounds. Whether that service is part of Events the concern, or
+  a coordination responsibility that happens to live in that repository,
+  is not stated anywhere read.
+
+**Why it matters.** The first two are small and are about words. The
+last two decide where "what may happen next" is authoritative, which the
+integration under way will meet as soon as it goes beyond reads.
+
+**Alternatives and their consequences**, for the last two together.
+
+- *Record and legality are one responsibility.* The keeper of the record
+  refuses illegal entries, so the record never holds one. This is what
+  exists. It gives the record's keeper a say over progression, which the
+  supplement's sentence on Events reads against, and it loses the entry
+  that shows an illegal thing was attempted.
+- *Legality belongs to coordination; the record admits on its own
+  terms.* The four questions (admissibility, legality, authorisation,
+  evidence) have four owners. Matches the supplement. Needs coordination
+  to hold the rule that the write service holds today, and says nothing
+  yet about how.
+- *Legality is declared once, in Charter, and enforced by whoever
+  consumes it.* One source for the lane machine. Consistent with
+  Charter's boundary only while Charter declares and others enforce;
+  the enforcing party is then the second alternative's question again.
+
+**Decision required now?** Not for authoritative offering reads. Before
+any increment in which a consumer writes changes of standing.
+
+**Recommendation.** None on the last two: the evidence describes what
+exists and does not choose. On the first two, ask Charter to say in its
+own contract that a pin constrains candidates and assigns nobody, and
+that a selection answer is a proposal; both follow from decisions it has
+already made.
+
 ### Decision-point semantics and event admissibility
 
-**Decided:** recording a decision is not granting authority, and
-recording a rationale is not approval. Events integration "remains a
+**Direction conveyed, under no mark of standing** (section 11):
+recording a decision is not granting authority, and recording a
+rationale is not approval. Events integration "remains a
 separate evolutionary undertaking". The scenario is illustrative
 ([a decision moment during a Mission](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission)).
 
 **What is unclear.** Four things. Whether a decision moment as the
 direction describes it is the existing decision point, a use of it, or
-something beside it. What an authority field in a recorded event means
+something beside it; the existing contract already calls its own
+version "Decision Moment V1", so the name is taken. What an authority field in a recorded event means
 when nothing verifies it. Whether a recorded decision by an actor
 without the authority is admissible as an event. And how a referral to
 an authority holder, and an authorised exception to a binding
@@ -1244,8 +1350,9 @@ frames" means before it is used as a term.
 
 ### Applicability, suitability and authorised exceptions
 
-**Decided:** the five states of an obligation (12 December 2026, D1);
-that inapplicable guidance and applicable guidance judged unsuitable are
+**Decided:** the five states of an obligation (12 December 2026, D1).
+Conveyed on 14 December 2026, under no mark of standing: that
+inapplicable guidance and applicable guidance judged unsuitable are
 different; and that "a binding obligation requires an appropriately
 authorised exception"
 ([exceptions](../architecture/domain/contextual-governance.md#exceptions-and-failure)).
@@ -1333,9 +1440,9 @@ direction treats a Principle.
 ### Value-impact assessments: representation and attribution
 
 **Decided:** "Attributed value-impact assessments may inform situated
-decision-making. They do not replace it." No mandatory value-scoring
-system, fixed numerical allocation budget or automated judgement
-mechanism.
+decision-making. They do not replace it." "Do not introduce a mandatory
+value-scoring system, a fixed numerical allocation budget or an
+automated judgement mechanism."
 
 **What is unclear.** Whose statement an assessment is and how that is
 shown. Whether an assessment is a number, a direction, or prose with a
@@ -1361,8 +1468,13 @@ preference no longer states a numerical form as its definition.
   request and are marked as the asker's.
 - *Prose only.* Nothing to mistake for a score. Nothing to compare.
 - *Numbers as the model, attribution added.* Least change. Keeps the
-  budget as the centre of establishment, which the direction rules out
-  as mandatory.
+  budget as the centre of establishment.
+
+**A reading to confirm.** Whether "mandatory" in the sentence quoted
+above governs all three things, so that a budget or a calculation stays
+available as a holder's choice, or only the first, so that a fixed
+budget and automated judgement are excluded outright. The pages take
+the first reading and mark it Candidate.
 
 **Decision required now?** No.
 
@@ -1426,8 +1538,9 @@ which are already two acts on that page.
 
 ### Conceptual domains and their possible realisations
 
-**Decided:** domains are not components; a capability need not mean new
-software; and, on 14 December 2026, "not every problem domain or
+**Decided:** domains are not components, and a capability need not mean
+new software. Conveyed on 14 December 2026, under no mark of standing:
+"not every problem domain or
 coordination capability described by OCDD needs a dedicated software
 component". The seven concerns of the direction's table "do not
 establish deployment topology, mandatory services or a synchronous
@@ -1513,8 +1626,10 @@ architectural decision first.
   architecture.
 - Which component or repository carries each responsibility and holds
   each contract, which copy is the record for a meaning held more than
-  once, and which consumer of Charter integrates first. This is the next
-  design step; the order of adoption belongs to the next undertaking.
+  once. This is the next design step. Which consumer of Charter
+  integrates first is no longer among them: the Core command line,
+  beginning with authoritative offering reads (**Decided**,
+  [rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-3).
 - Technical contracts: identifier formats, the form of an operation
   intent, the convention by which a contribution names its work and
   attempt, correlation, duplicate delivery, recovery. A component owns
