@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -39,6 +39,7 @@ related:
   - context/architect-rulings-2026-12-12-b2-b3
   - context/architect-definition-2026-12-13-proportionate-review-and-corroboration
   - context/architect-confirmation-2026-12-13-option-a
+  - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-rulings-2026-12-14-roadmap-and-integration
   - context/architect-clarification-2026-12-12-ai-assisted-establishment
   - context/architect-answers-2026-12-12-first-assembly
@@ -177,6 +178,7 @@ Approving a page or a decision record remains the separate act of
 | [Authorisation of Enlightened Kitty I-1](./architect-authorisation-2026-12-12-enlightened-kitty-i1.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from its first line, the adviser's designation replaced by a neutral phrase in square brackets |
 | [Revised rulings on the afternoon decision sheet and the E7 journeys](./architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), 2026-12-12 | The Architect; the text prepared by an adviser as proposed rulings | As the record below, with the nine numbered section lines made headings; supersedes the record below where they differ |
 | [Clarification on AI-assisted establishment, values and Creeds](./architect-clarification-2026-12-12-ai-assisted-establishment.md), 2026-12-12 | The Architect, with an adviser | Typed by the Architect directly into an agent session's conversation, with one image; relayed to the curator session and checked against that session's transcript; text unchanged apart from headings, paragraph breaks and a neutral designation; the image committed unchanged with a transcription |
+| [Operation Cartographer's Compass: conceptual agreements](./architect-direction-2026-12-14-cartographers-compass.md), 2026-12-14 | The Architect, as commissioner; the text signed by an adviser as architectural liaison | Relayed by a dispatching agent session in the message commissioning the agent session that recorded it; the conversation it formalises was not read; text unchanged, the adviser's designation replaced by a neutral phrase, the title line and section titles made headings; the Architect's steer and a transcription of an image, both as relayed, set apart at the end; the image not committed |
 | [Rulings on the roadmap and the Charter integration undertaking](./architect-rulings-2026-12-14-roadmap-and-integration.md), 2026-12-14 | The Architect | Two messages given in a dispatching agent session's conversation and relayed by it, as checked against its transcript, to the agent session that recorded them; that session did not read the conversation; text unchanged, designations replaced by neutral phrases, two headings added and the first message's headings lowered |
 | [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md), 2026-12-13 | The Architect | Typed directly into the conversation of the agent session landing Wayfinder pull requests; text unchanged |
 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md), 2026-12-13 | The Architect | Given in a dispatching agent session's conversation and relayed to the agent session that recorded it; checked against that session's transcript by the curator session, which supplied the full message; text unchanged, the title line and a section after the definition made headings |

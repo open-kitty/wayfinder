@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -30,6 +30,7 @@ related:
     note: The four approved decisions and the supplementary direction stated on these pages.
   - ref: adr/0005-problem-space-direction-and-authority-over-meanings
     note: The decision record of those four decisions.
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 3
 ---
@@ -94,12 +95,108 @@ How to read it:
   of working apply. Neither coordinates work and neither contains the other.
 - **Coordination is two concerns.**
   [Strategic coordination](./strategic-coordination.md) decides what is
-  worth pursuing. [Operational coordination](./operational-coordination.md)
+  worth pursuing, for one Undertaking and across many. [Operational coordination](./operational-coordination.md)
   carries an Undertaking through.
 - **Three concerns serve the work itself.**
   [Collaborative execution](./collaborative-execution.md) performs it,
   [work context](./work-context.md) holds what it needs and produces, and
   [operational awareness](./operational-awareness.md) makes it intelligible.
+
+## Seven concerns, correlated
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#13-reconcile-the-domain-correlation)
+asks that the domain correlation recognise seven complementary concerns,
+each with a principal question, and that they be correlated with the
+structural view above "rather than replacing established domains". The
+first two columns are the direction's. The others are this page's
+correlation (**Candidate**).
+
+| Concern | Principal question | In the structural view | Among the [logical responsibilities](../logical-architecture.md#the-responsibilities) | Kind of thing |
+|---|---|---|---|---|
+| Higher-level coordination | "What collective objectives are pursued, and how are related efforts organised?" | [Strategic coordination](./strategic-coordination.md#above-individual-undertakings), seen across many Undertakings | Answering for an Undertaking, in part; nothing yet for what stands above several | A concern of the problem space. Recognised, not commissioned |
+| Undertaking / Mission | "How is a particular objective pursued?" | [Operational coordination](./operational-coordination.md). The Undertaking is the pursuit; a Mission is one arrangement of it | Answering for an Undertaking; Coordinating work | A concern of the problem space |
+| Organisational authority | "Who is entrusted to decide, act or authorise exceptions?" | [Organisational domain](./organisational-domain.md) | Establishing who may decide | A concern of the problem space; a [prospective capability](./organisational-domain.md#a-prospective-capability), not commissioned |
+| Charter | "What intellectual material informs or binds the work?" | [Charter domain](./charter-domain.md) | Establishing what applies | A concern of the problem space, and an existing component |
+| Events | "What actually occurred?" | No domain of its own. [Operational history](./decisions-and-operational-history.md) is semantics that cross the domains; each domain is the authority for its own facts | Operational record | A responsibility, and an existing component that is one candidate for it |
+| Event bus | "How is relevant information exchanged?" | No domain. The [generic capability](#generic-capabilities) of carrying messages | None: no meaning lives there | A mechanism. "Not the owner of organisational objectives or domain semantics" |
+| Collaborating actors | "How are judgement and execution exercised?" | [Collaborative execution](./collaborative-execution.md), and the actors who take part in every other concern | Performing work | People and agents, not a component |
+
+Four things from the structural view and the logical architecture are
+not among the seven and are retained, as the direction asks: work
+context and the custody of contributions and results; operational
+awareness and presentation; providing places to work, which is the
+workspace and the execution environment; and delivering guidance to the
+performer, which is the harness.
+
+Three readings follow from the correlation.
+
+- **The seven are of different kinds.** Four are concerns of the problem
+  space, one is a record, one is a mechanism and one is the people and
+  agents themselves. Setting them in one table does not make them seven
+  components or seven domains.
+- **Events and the event bus are kept apart from each other and from
+  meaning.** What occurred is a matter of record, and each fact has its
+  authority in the domain it belongs to
+  ([information ownership](./information-ownership.md#who-is-the-authority-for-what)).
+  How information travels is a mechanism. Authority over a meaning
+  follows domain responsibility, not ownership of an envelope
+  ([authority over meanings](../logical-architecture.md#authority-over-meanings-and-contracts)).
+- **Actors are in every row.** Judgement is exercised in coordinating,
+  in establishing governance and in deciding who may decide, as well as
+  in performing work. Collaborative execution is the domain of
+  performing; it is not where all judgement lives.
+
+```mermaid
+flowchart TD
+    HL["<b>Higher-level coordination</b><br/>Collective objectives<br/>How related efforts are organised"]
+    UM["<b>Undertaking / Mission</b><br/>How one objective is pursued"]
+    ACT["<b>Collaborating actors</b><br/>Judgement and execution"]
+    ORG["<b>Organisational authority</b><br/>Who is entrusted to decide,<br/>act or authorise exceptions"]
+    CH["<b>Charter</b><br/>What informs or binds the work"]
+    EV["<b>Events</b><br/>What actually occurred"]
+    BUS(["<b>Event bus</b>: how relevant information is exchanged. A mechanism; it owns no meaning"])
+
+    ORG -.->|"Authority"| HL
+    HL -->|"Commissions"| UM
+    UM -->|"Outcomes and evidence"| HL
+    ORG -.->|"Authority and delegation"| UM
+    CH -.->|"Applicable governance"| UM
+    ORG -.->|"Authoritative context"| CH
+    UM -->|"Work"| ACT
+    ACT -->|"Results, and an account"| UM
+    ORG -.->|"Delegated discretion"| ACT
+    CH -.->|"What binds, what informs"| ACT
+    UM -.->|"What was decided and done"| EV
+    ACT -.->|"What was decided and done"| EV
+    EV --- BUS
+
+    classDef organisational fill:#7953b0,color:#fff,stroke:#9971d0
+    classDef charter fill:#c18a32,color:#fff,stroke:#986c26
+    classDef strategic fill:#2f6fb5,color:#fff,stroke:#24588f
+    classDef operational fill:#16877d,color:#fff,stroke:#12665f
+    class ORG organisational
+    class CH charter
+    class HL strategic
+    class UM operational
+```
+
+*The seven concerns of the direction of 14 December 2026, in the colours
+of the structural view. Solid lines are the course of work, with the
+return from undertaken work into higher-level coordination. Dashed lines
+are information that work relies on or leaves behind; what Events keeps
+is available to every concern, higher-level coordination included, and
+those lines are not drawn. A line shows conceptual collaboration. In the direction's words, these distinctions
+"do not establish deployment topology, mandatory services or a
+synchronous interaction chain". Work context, operational awareness,
+places to work and the harness are left out for legibility and are in
+the structural view and the logical architecture.*
+
+The correlation rests on two placements that are not decided: that
+higher-level coordination is strategic coordination seen across many
+Undertakings, and that "Events" in the direction's table names the
+record of what occurred and not the existing component as such. Both are
+on the
+[worklist](../../plans/open-decisions.md#conceptual-domains-and-their-possible-realisations).
 
 ## The architecture in one screen
 
@@ -114,7 +211,8 @@ page that holds the full account.
 | Recipes | A Mission Type is a reusable coordination recipe. It is never a prerequisite for doing work. | [Mission Types](./undertakings-and-coordination.md#mission-types) |
 | Work | Three things are kept apart under every arrangement: the Work Package (intended work), the Execution attempt (an occurrence of performing it), and the Contribution with its disposition (what was produced and what is decided about it). There is no universal allocation cardinality, mandatory review stage or compulsory artefact. | [Three things kept apart](./work-packages-and-execution.md#three-things-kept-apart) |
 | Authority | Responsibility, accountability, allocation, participation, decision authority and technical permission are different things. A caller-supplied actor label does not establish decision authority. A different reviewer label does not establish independence. | [Who answers, who decides, who acts](./organisational-domain.md#who-answers-who-decides-who-acts); [assurance claims](./organisational-domain.md#assurance-claims) |
-| Governance | Expectations come from several contexts, and Charter is one source among them. What applies is established by selection, combination, precedence and conflict resolution. An unresolved conflict is surfaced for judgement. | [Establishing what applies](./contextual-governance.md#establishing-what-applies); [Charter domain](./charter-domain.md) |
+| Knowledge | A Principle is a first-class intellectual concept, adoptable by itself. A Creed expresses intellectual orientation; a Charter establishes contextual operational governance. A relationship between pieces of knowledge carries no normative force. | [Kinds of knowledge](./knowledge-establishment-and-guidance.md#kinds-of-knowledge); [Creed and Charter](./knowledge-establishment-and-guidance.md#creed-and-charter) |
+| Governance | Expectations come from several contexts, and Charter is one source among them. What applies is established by selection, combination, precedence and conflict resolution. An unresolved conflict is surfaced for judgement. Charter represents, establishes, resolves and retrieves governance; applying, verifying and enforcing it are the consumer's. | [Establishing what applies](./contextual-governance.md#establishing-what-applies); [Charter domain](./charter-domain.md); [what Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) |
 | History | Traceability is proportionate to the work. A record that work was completed or accepted does not establish that its contribution is still present or applicable in the current result. | [Proportionate traceability](./decisions-and-operational-history.md#proportionate-traceability); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
 | Meanings | Authority over a meaning or a contract follows domain responsibility, not ownership of a repository, an envelope or an implementation. A semantic collaboration contract is not a technical interface contract. | [Authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts); [what a contract states](./collaboration-catalogue.md#what-a-contract-states) |
 | Placement | Target, Contribution and Coordination destinations are logical roles, independent of physical placement, topology and storage. Co-located and separated arrangements are both supported, and neither gives universal atomicity. Partial success is intelligible and recoverable within the supported operational context, with no silent duplicate, overwrite or reversal of independent work during recovery. | [Placement roles](./placement-and-lifetimes.md#placement-roles); [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery) |
@@ -138,10 +236,10 @@ responsibilities, collaboration and an example. Terms are defined in the
 
 | Page | Its concern |
 |---|---|
-| [Strategic coordination](./strategic-coordination.md) | Goals and Objectives, which stand above individual Undertakings; choosing which Undertakings to establish; relating results to what was sought. |
+| [Strategic coordination](./strategic-coordination.md) | Goals and Objectives, which stand above individual Undertakings; choosing which Undertakings to establish; relating results to what was sought. Seen across many Undertakings: how initiatives relate, depend and compete, and collective oversight. |
 | [Operational coordination](./operational-coordination.md) | Carrying an Undertaking through under any arrangement: Work Packages, allocation, dependencies, what follows each ending, referral. |
-| [Organisational and accountability domain](./organisational-domain.md) | Who answers, who decides and who acts; delegation and referral; what an assurance claim means. |
-| [Charter domain](./charter-domain.md) | Ways of working: what is offered, selected and in force; values; proportionate enforcement. |
+| [Organisational and accountability domain](./organisational-domain.md) | Who answers, who decides and who acts; delegation and referral; who may grant an exception; what an assurance claim means. |
+| [Charter domain](./charter-domain.md) | Ways of working: what is offered, selected and in force; principles, values and creeds; the adherence expected, which Charter states and does not enforce. |
 | [Knowledge, establishment and guidance](./knowledge-establishment-and-guidance.md) | The problem around ways of working, more closely: six concerns, what is deterministic and what is judgement, eight responsibilities, a capability map and information ownership. Elaborates the Charter domain with its neighbours; it is not a further domain. |
 | [Collaborative execution](./collaborative-execution.md) | Performing work: what the performer of an Execution attempt owes. |
 | [Work context](./work-context.md) | What work needs and what it produces; custody of contributions and results. |
@@ -240,6 +338,10 @@ coordination, are Decided.
 
 ## Sources
 
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md):
+  the seven concerns correlated (section 13); Principle, Creed and
+  Charter, and Charter's responsibility boundary (sections 3, 4 and 9),
+  in the one-screen statement.
 - [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
   11 December 2026: Decisions 1 to 4 and sections 3.1 to 3.4. Recorded in
   [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md).

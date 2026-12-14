@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -15,6 +15,7 @@ related:
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 2
 ---
@@ -469,7 +470,15 @@ Paradigm as a collection composed by relationship; open composition with
 relationships added by whoever composes. Reflected on
 [knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
-**Opened by it.** Whether Principle is a distinct kind of artefact. Who
+**Decided since** ([direction of 14 December 2026](../context/architect-direction-2026-12-14-cartographers-compass.md)):
+Principle is a first-class intellectual concept; a Creed is not a
+Charter; prescription and judgement are complementary; and Charter's
+responsibility boundary is ratified. What that direction leaves open is
+under [referred on 14 December 2026](#referred-on-14-december-2026).
+
+**Opened by it.** Whether Principle is a distinct kind of artefact
+(since narrowed: its conceptual identity is decided, its representation
+is [referred](#principle-identity-and-local-expression)). Who
 may add relationships between independently authored material, with what
 scope and persistence, and what they do to resolution. How the five
 concerns, and outcome against procedural obligations, are represented.
@@ -632,7 +641,9 @@ binding governance is adopted by an authority.
 - *Everything live.* Simplest. Steps can change under running work.
 
 **Recommendation.** One responsibility with a rule per kind. Physical
-separation is left to the design.
+separation is left to the design. Whichever is taken, enforcing either kind is
+the consumer's and not Charter's (**Decided**, 14 December 2026:
+[what Charter answers for](../architecture/domain/charter-domain.md#what-charter-answers-for-and-what-it-does-not)).
 
 **Depends on it.** Charter's collaboration contracts; reconstructing the
 governance that applied to earlier work; the wording of INV-02.
@@ -871,6 +882,599 @@ approved at once.
 practice.
 
 Sources: D-12, D-04.
+
+## Referred on 14 December 2026
+
+The [direction of 14 December 2026](../context/architect-direction-2026-12-14-cartographers-compass.md#16-required-architectural-referrals)
+asks that the unresolved issues it lists be made explicit, each with
+what is unclear, why it matters, the evidence, the alternatives with
+their consequences, and whether a decision is required now. They are
+gathered here. What that direction decided is on the architecture pages
+and is not repeated as a question. Every **Recommendation** is the
+preparing session's and nothing more.
+
+None of these holds up the Charter integration undertaking as it is
+scoped: an authoritative offering read does not depend on any of them.
+In order of consequence:
+
+| | Referral | A decision is wanted |
+|---|---|---|
+| 1 | [Principle identity and local expression](#principle-identity-and-local-expression) | Before Charter chooses a representation for principles (its item D.1) |
+| 2 | [The vocabulary of intellectual relationships](#the-vocabulary-of-intellectual-relationships), with composition against adoption | With 1 |
+| 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
+| 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
+| 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now |
+| 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
+| 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
+| 8 | [Creed composition and contextual inheritance](#creed-composition-and-contextual-inheritance) | Before a Creed is represented; not now |
+| 9 | [Value-impact assessments: representation and attribution](#value-impact-assessments-representation-and-attribution) | With 8 |
+| 10 | [Objective ownership and the commissioning of Undertakings](#objective-ownership-and-the-commissioning-of-undertakings), with cross-initiative coordination | A naming confirmation now; the rest can wait |
+| 11 | [Conceptual domains and their possible realisations](#conceptual-domains-and-their-possible-realisations), with information ownership and independent utility | Two confirmations of reading; the rest can wait |
+
+Evidence from other repositories was read on 14 December 2026 by
+research agents of the preparing session and is evidence, not intended
+architecture: `spec-kitty/spec-kitty-charter` at
+`0d08a187a71093e9760aeee81e12eaf6552f7d51`, with pull request 762 read
+from git only (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged as
+`ac031396d8b187ff80794914e1bbf4aee7ddf17f`); and
+`spec-kitty/spec-kitty-events` at
+`86df42496c945afbc9cf9c55063edcb431db72ed`.
+
+### Principle identity and local expression
+
+**Decided:** see
+[kinds of knowledge](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge).
+A Principle is a first-class intellectual concept, and a principle
+stated inside another artefact stays legitimate.
+
+**What is unclear.** Three things. What identifies a principle, so that
+it can be authored, referenced and adopted by itself. How a principle
+stated in place inside a paradigm or a styleguide relates to an
+independent one that says the same: the same principle, a citation of
+it, or a separate statement. And whether a representation that gives a
+principle a citable name only inside its host is acceptable in the
+meantime.
+
+**Why it matters.** Direct adoption needs something to adopt. If the
+only handle on a principle is its host, adopting the principle means
+naming the host, and a reader may take the host as adopted with it.
+
+**Evidence.** In the Charter service a principle is `{name, description}`
+on a paradigm or styleguide and is not a kind (ADR-0067). The discussion
+package of pull request 762, item D.1, counts "400 principles: 71 on
+paradigms, 329 on styleguides" in the published packs and finds the same
+idea written separately in different packs. It offers three options and
+recommends, as a proposal, "Option 1 now", with a dedicated kind
+revisited "when two independently published packs need to share one
+principle by identity".
+
+**Alternatives and their consequences.**
+
+- *Citation of a field* (`kind:artifact-id#name`; D.1 option 1). No
+  change to the contract. A principle cannot be authored without a host,
+  two packs cannot share one, and what "adopt this principle" records is
+  a reference into something else.
+- *A principle kind* (option 2). Meets all four properties of the
+  direction. Adds a kind to the contract, the pack schema and the graph
+  rules, and needs a rule for the 400 in-place statements, which stay
+  legitimate.
+- *A glossary term per shared principle* (option 3). Light. The
+  direction says a principle is not a glossary definition, and a term
+  "carries no obligation and relates to no practice".
+- *Both forms, with a stated relation between them.* An independent
+  principle where one is shared or adopted directly, in-place statements
+  elsewhere, and a way to say that an in-place statement expresses an
+  independent one. Needs that relation to be defined (next entry).
+
+**Decision required now?** Not for the integration under way. Before
+Charter settles D.1, yes: its recommended option predates the direction
+and, taken as the end state, would be the embedded-reference-only
+representation the direction says not to retain.
+
+**Recommendation.** Confirm that option 1 may stand only as an interim
+citation convention, and that the conceptual end state is the fourth
+alternative. Leave the trigger and the schema to Charter's design.
+
+**Also for confirmation.** Two wordings of Axiom are on record: "a
+foundational assumption or proposition upon which reasoning rests"
+(14 December) and the delegate's "fundamental truth or constraint in the
+sense-making model" (12 December). The first reads as something assumed,
+the second as something that holds regardless. And the Architect's
+Sense-making meta model lists "principles" as a facet of Axioms and
+Fundamental Laws, while the direction says principles "must not be
+conflated with axioms". The
+[reading offered](../context/sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd)
+is that the two uses of the word differ. The model is the Architect's
+and is not edited.
+
+### The vocabulary of intellectual relationships
+
+**Decided:** a relationship between pieces of knowledge establishes no
+normative force, and adhering to a principle adopts no practice that
+supports it
+([relationships are not governance](../architecture/domain/knowledge-establishment-and-guidance.md#relationships-are-not-governance)).
+"The exact relationship vocabulary, technical representation and schema
+remain undecided."
+
+**What is unclear.** Which relationships to principles exist and what
+each means. The direction gives three as examples: a directive may
+"support a principle, be informed by it or express a particular
+realisation of it". And, with it, how composing intellectual material is
+kept apart from adopting it when both are expressed as relationships.
+
+**Why it matters.** The direction's warning is that different statements
+"must not collapse into one graph-edge semantic". The risk is concrete:
+if a principle is related to practices by a relation that already
+carries adoption consequences, adopting the principle adopts the
+practices, which the direction rules out.
+
+**Evidence.** The Charter service has thirteen authored relations
+(`requires`, `suggests`, `applies`, `scope`, `vocabulary`,
+`instantiates`, `refines`, `specializes_from`, `enhances`, `overrides`,
+`reconciles_tension`, `rejects`, `tension`). Its glossary says of a
+paradigm that "Adopting it brings in the directives, tactics,
+styleguides and procedures it points at". Its glossary and conceptual
+model describe a `supports` relation that is not in the service's
+relation enumeration. D.1 option 2 would relate a principle "by an
+existing relation". On these pages, a composer's added relationship
+"confers no force" (X-80).
+
+**Alternatives and their consequences.**
+
+- *Reuse existing relations for principles.* No new vocabulary. Those
+  with adoption consequences must then be barred for principles, or the
+  ruled-out inheritance appears by construction.
+- *A small set of purely intellectual relations* (supports, informed by,
+  realises), defined as carrying no consequence for adoption or
+  resolution. Keeps the two apart by kind. Adds vocabulary, and needs a
+  statement of what discovery may traverse.
+- *Leave relations to prose* inside each artefact. Nothing to build.
+  Discovery through principles, which the direction wants, has nothing
+  to follow.
+
+**Decision required now?** No. With the previous entry.
+
+**Recommendation.** The second, with one rule stated for all of them:
+an intellectual relation is never traversed to decide what is adopted or
+what binds.
+
+### Statement-level normative force
+
+**Decided:** force is established by whoever adopts, and an author's
+conviction is not force
+([five normative concerns](../architecture/domain/knowledge-establishment-and-guidance.md#five-normative-concerns)).
+The direction of 14 December adds that an adopting authority "may
+establish TDD as recommended, expected by default or mandatory".
+
+**What is unclear.** What force attaches to: a whole artefact, or a
+statement within it. And whether "recommended, expected by default or
+mandatory" is a vocabulary or an illustration.
+
+**Why it matters.** A directive often holds an outcome that must be met
+and a manner that is advised. One force per artefact makes the adopter
+choose between over-binding the manner and under-binding the outcome.
+It is also what separates the direction's seven items "intended outcome"
+and "required or permitted means".
+
+**Evidence.** In the Charter service, force is a token on the directive,
+stated by its author: `required`, `lenient-adherence` or `advisory`. The
+contract says Charter "does not tell an outcome obligation from a
+procedural one". A separate lever, a governing preset's required items,
+lets an adopter make an artefact's adoption mandatory. So today an
+author states force per artefact and an adopter can require adoption,
+which is neither adopter-established force nor statement-level. This is
+the matter the Architect left open on 12 December as D-C
+([above](#charter-matters-left-open-on-12-december-2026)).
+
+**Alternatives and their consequences.**
+
+- *Force per artefact, set at adoption.* Simple, and moves force to
+  where the direction puts it. Authors split artefacts to separate
+  outcome from manner.
+- *Force per statement, set at adoption.* Expresses the distinction
+  directly. Needs statements to be identifiable, which meets the same
+  question as principle identity.
+- *Author's token as a default, adopter's decision overrides.* Closest
+  to what exists. The answer must then say whose statement each force
+  is, or an author's default reads as the adopter's decision.
+
+**Decision required now?** No. Before force is represented beyond
+today's tokens.
+
+**Recommendation.** None between the first two. Whichever is taken, the
+third's rule holds: an answer says whose statement a force is.
+
+### Charter's existing enforcement vocabulary against the boundary
+
+**Decided:** Charter "does not enforce how consuming actors use that
+governance", and keeps its own responsibilities for access control,
+authority over its records, integrity, deterministic resolution and
+intelligibility
+([what Charter answers for](../architecture/domain/charter-domain.md#what-charter-answers-for-and-what-it-does-not)).
+The direction asks that existing semantics that conflict be highlighted.
+
+**What was found.** No statement in the Charter repository, as read,
+says that Charter verifies or enforces a consumer's conduct. Several of
+its decisions say the opposite in terms: "The charter service does not
+run a machine and does not check that a client follows it" (ADR-0050),
+and of a directive's force, "Charter passes the token through as
+authored and judges no outcome". The word "enforce" is nevertheless used
+there for four different things.
+
+| Use in the Charter repository | What it is | Against the boundary |
+|---|---|---|
+| Activation writes "enforce the required set"; deactivating a required artefact is refused; integrity levels on derived packs; scoped tokens | Charter guarding its own records | Within it: "Authority to establish or modify its records", "Access control", "Information integrity" |
+| The `enforcement` field of a directive, `required` meaning "The directive must be followed" | A statement of force | Within it, as "serving an enforcement expectation". The field's name invites the other reading |
+| A guard as "an enforced check", with "the charter declares it and the client runs it" | A declaration the client executes | Within it. The glossary line and the ADR title ("guards are enforced checks") read alone say more than the decision does |
+| "the primary way a rule is enforced"; "how you adopt and enforce governance across projects"; the guide "Enforce presets on an organization's projects"; "the governance authority of the Brain Kitty product line"; "the sole authority that decides which charter artifacts apply to a given mission run" | Descriptions of the product | The first three describe required adoption, which is Charter's own record. The last two read as the "universal organisational authority service" and "decision engine" the direction rules out, though what they describe is resolution |
+
+**Why it matters.** The boundary is ratified, and a consumer reading
+"enforced" in Charter's contract may reasonably expect Charter to have
+done the enforcing.
+
+**Alternatives.** Leave the vocabulary and rely on the decisions that
+qualify it. Or ask Charter to distinguish, in its own words, guarding
+its records, stating force, and declaring checks a client runs. Renaming
+fields is neither proposed nor needed: the direction of 12 December
+keeps an implementation's historical terms.
+
+**Decision required now?** A confirmation of the reading in the table is
+enough. Any change of wording is Charter's to make under its own
+governance.
+
+**Recommendation.** Confirm the reading, and pass the fourth row to
+Charter as an observation.
+
+### Decision-point semantics and event admissibility
+
+**Decided:** recording a decision is not granting authority, and
+recording a rationale is not approval. Events integration "remains a
+separate evolutionary undertaking". The scenario is illustrative
+([a decision moment during a Mission](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission)).
+
+**What is unclear.** Four things. Whether a decision moment as the
+direction describes it is the existing decision point, a use of it, or
+something beside it. What an authority field in a recorded event means
+when nothing verifies it. Whether a recorded decision by an actor
+without the authority is admissible as an event. And how a referral to
+an authority holder, and an authorised exception to a binding
+obligation, are recorded.
+
+**Why it matters.** The existing contract fixes "human mission owner" as
+the only holder of final authority and reports anything else as an
+anomaly. The direction has authority delegated within limits and located
+by the organisation, and has an authorised actor decide alone. Read
+strictly, the existing rule would flag as anomalous exactly the
+autonomous decision the scenario allows.
+
+**Evidence.** The
+[table on the decisions page](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission).
+In short: five event types and five states; an ADR form with required
+rationale, alternatives and evidence references and three asserted
+authority fields; a planning-interview form with none of those, which is
+the only form with producer rows; a reducer that checks the asserted
+fields against each other and reports anomalies without rejecting; no
+referral, delegation, exception or governance reference; a
+denied-authority event that exists as a schema only. The contract's
+changelog calls it "frozen for Decision Moment V1". One discrepancy
+inside that repository: its documentation's state diagram allows an
+override from open, widened or discussing, and its code allows it only
+from resolved. Earlier research here found 983 resolved decision points
+in a ledger, all of the planning-interview form
+([Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)).
+The Architect's
+[confirmation of 13 December 2026](../context/architect-confirmation-2026-12-13-option-a.md)
+already keeps lifecycle legality, actor authorisation and event
+admissibility apart.
+
+**Alternatives and their consequences.**
+
+- *Asserted authority, recorded as an assertion.* The record says what
+  the producer claimed and is read as a claim. Fits what exists and the
+  distinctions above. The reducer's owner-only rule would need to become
+  a report and not a judgement of validity.
+- *Authority referenced, not asserted.* The event carries a reference to
+  where the delegation is established. Verifiable by a reader. Needs an
+  organisational source to refer to, which is only prospective.
+- *Authority verified at admission.* An event from an unauthorised actor
+  is refused. Makes the record of what occurred depend on a judgement of
+  who may decide, and loses the record of an unauthorised decision,
+  which is itself something that occurred.
+
+**Decision required now?** No. Before the Events integration is taken
+up.
+
+**Recommendation.** The first now and the second when there is something
+to reference. Against the third: what occurred is recorded whether or
+not it was authorised.
+
+### Authority sources and delegation scope
+
+**Decided:** the organisational domain's purpose, boundaries and
+realisation (9 December 2026), and that a prospective organisational
+capability is recognised and not commissioned (14 December 2026;
+[a prospective capability](../architecture/domain/organisational-domain.md#a-prospective-capability)).
+
+**What is unclear.** Where authoritative information about delegation
+comes from when Charter resolution needs it, and how it is told from
+what an actor declares. What a delegation's scope is expressed in:
+decisions, kinds of work, environments, amounts of risk. What an
+"operational frame" is. And how accountability and decision authority
+are related where they are not the same party.
+
+**Why it matters.** "An actor's declaration of its operational
+circumstances must not grant it additional authority." That holds only
+if what an actor declares and what an authority established can be told
+apart when both arrive in one request.
+
+**Evidence.** These pages already say that who may decide has three
+answers, and that a caller-supplied label establishes nothing. The
+Charter service has four authorities over its own operations and five
+token scopes (ADR-0087), which govern Charter's records and not who may
+decide about work. The Events contract carries an asserted authority
+role and a path that nothing reads. No material from the Spaghetti SaaS
+undertaking is in this repository or in Charter's. "Operational frames"
+appears in the direction's list without a definition. *A reading, not a
+finding:* the bounds within which a delegate may act without referring,
+which is this domain's "scope and limits of delegated authority".
+
+**Alternatives and their consequences.**
+
+- *Established with governance.* Whoever establishes a Charter also
+  states the delegation information resolution may use. One place.
+  Moves towards Charter owning organisational authority, which the
+  direction rules out.
+- *Supplied with each request, attributed.* The asker passes delegation
+  information with its source, and the answer says which inputs were
+  declared and which were authoritative. Charter owns nothing. Depends
+  on the source being checkable.
+- *Not an input at all.* Charter resolves governance only, and the actor
+  asks the organisation separately. The cleanest boundary. Any allowance
+  that depends on who is asking stays undetermined in Charter's answer.
+
+**Decision required now?** No. Accountability against decision
+authority is already
+[on the worklist](#who-answers-for-an-undertaking-and-who-accepts-a-result),
+and the direction's statement that the two "may be related without
+being identical" agrees with what is decided there.
+
+**Recommendation.** The third as the default and the second where an
+allowance turns on delegation. Ask the Architect what "operational
+frames" means before it is used as a term.
+
+### Applicability, suitability and authorised exceptions
+
+**Decided:** the five states of an obligation (12 December 2026, D1);
+that inapplicable guidance and applicable guidance judged unsuitable are
+different; and that "a binding obligation requires an appropriately
+authorised exception"
+([exceptions](../architecture/domain/contextual-governance.md#exceptions-and-failure)).
+
+**What is unclear.** Who may authorise an exception to an obligation
+that came from a particular context, and how that is known at the moment
+of work. What an actor does between finding a binding practice
+unsuitable and receiving an answer. And whether an author-declared
+allowance and an authority's exception are one thing or two.
+
+**Why it matters.** This is the path every actor with sound judgement
+and limited discretion will take. If it is slow or unintelligible, the
+practical outcomes are silent deviation or compliance against the
+objective.
+
+**Evidence.** The Charter contract has three states of author-declared
+allowances (unspecified, none declared, specified; ruling D10) and no
+separate exception. Ruling D10 says the absence of declared allowances
+does not establish that no authority can authorise an exception. The
+Events contract has no exception or waiver record. Who may waive what
+was made binding is rule 6 of the candidate
+[rules of combination](../architecture/domain/contextual-governance.md#rules-of-combination),
+claimed for one scenario.
+
+**Alternatives and their consequences.**
+
+- *Allowance and exception are two things.* An allowance is written into
+  the material by its author; an exception is a decision by an authority
+  for a case. Matches D10. Two things to represent.
+- *One thing with two sources.* Simpler to consume. Blurs who decided.
+
+**Decision required now?** No.
+
+**Recommendation.** The first. What the actor does while waiting is
+already an open matter under
+[refusal, lapse and concurrent attempts](#refusal-lapse-and-concurrent-attempts)
+and is not reopened here.
+
+### Creed composition and contextual inheritance
+
+**Decided:** a Creed expresses intellectual orientation and is not a
+Charter; one Creed may stand behind different operational expectations
+([Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter)).
+"The exact composition, inheritance, revision, scope and representation
+mechanisms remain open."
+
+**What is unclear.** Whether a project's Creed inherits, refines or
+merely cites an organisation's. Whether a Creed is established by the
+same act and authority as a Charter. Whether a Charter records which
+Creed informed it. And what happens to established Charters when a
+Creed is revised.
+
+**Why it matters.** "An organisation may retain a consistent Creed
+whilst establishing different operational expectations" is only useful
+if a reader of one Charter can find the Creed behind it and tell which
+differences were deliberate.
+
+**Evidence.** The Charter glossary describes a project creed as "prose
+telling agents the intent, plus value weights with rationales"; its
+notes record the carrier as not built. The shape of a creed is open as
+V-A ([above](#charter-matters-left-open-on-12-december-2026)). The
+Architect's clarification of 12 December keeps tenets and value
+preferences complementary and says a sparse creed may be more
+informative than a full one.
+
+**Alternatives and their consequences.**
+
+- *A Creed is intellectual material, cited by Charters.* It is authored
+  and offered like other material, and establishment refers to it. No
+  inheritance mechanism. A revision changes nothing in force until
+  someone re-establishes.
+- *A Creed is established per context, layered.* Organisation, then
+  project. Familiar. This is the storage hierarchy the direction's
+  diagram brief says to avoid prescribing, and it invites reading a
+  Creed as governance.
+- *Both: authored once, adopted per context.* A Creed is material, and
+  adhering to it is an authorised act like any adoption. Consistent
+  with how principles are now treated. More to represent.
+
+**Decision required now?** No.
+
+**Recommendation.** The third, as the one that treats a Creed as the
+direction treats a Principle.
+
+### Value-impact assessments: representation and attribution
+
+**Decided:** "Attributed value-impact assessments may inform situated
+decision-making. They do not replace it." No mandatory value-scoring
+system, fixed numerical allocation budget or automated judgement
+mechanism.
+
+**What is unclear.** Whose statement an assessment is and how that is
+shown. Whether an assessment is a number, a direction, or prose with a
+rationale. And what becomes of the earlier design material that is
+numerical: a signed preference from -1 to 1, a 100-point budget and
+calculated effects.
+
+**Why it matters.** An unattributed number next to a practice reads as a
+property of the practice. The direction's word is "attributed".
+
+**Evidence.** Charter ADR-0028 has impacts as `{value, strength,
+rationale}` per artefact; its ADR-0014 has "100 points to distribute".
+The discussion package of pull request 762 proposes that impacts become
+attributed statements that "Charter never derives". This is V-C
+([above](#charter-matters-left-open-on-12-december-2026)). The
+[glossary](../context/glossary.md#values-and-creeds) entry for value
+preference no longer states a numerical form as its definition.
+
+**Alternatives and their consequences.**
+
+- *Attributed statements, numbers optional.* An assessment names its
+  assessor and may carry a strength. Calculations stay possible on
+  request and are marked as the asker's.
+- *Prose only.* Nothing to mistake for a score. Nothing to compare.
+- *Numbers as the model, attribution added.* Least change. Keeps the
+  budget as the centre of establishment, which the direction rules out
+  as mandatory.
+
+**Decision required now?** No.
+
+**Recommendation.** The first.
+
+### Objective ownership and the commissioning of Undertakings
+
+**Decided:** strategic and operational coordination are distinct; an
+Objective stands above the Undertakings that pursue it. Recognised on
+14 December 2026: a perspective above individual Undertakings,
+"provisionally referred to as initiative and portfolio coordination"
+([above individual Undertakings](../architecture/domain/strategic-coordination.md#above-individual-undertakings)).
+"The exact terminology, information ownership, commissioning semantics
+and oversight mechanisms remain open."
+
+**What is unclear.** Whether that perspective is strategic coordination
+seen across many Undertakings, or a concern above it. Who holds an
+Objective that several Undertakings serve, and who may commission an
+Undertaking against it. Whether initiatives and programmes compose
+recursively, and how coordination works between initiatives that do not
+share an owner. And whether "commissioning" is the same act as
+"establishing" an Undertaking.
+
+**Why it matters.** The reference describes this perspective on the
+strategic coordination page as a Candidate placement. If the Architect
+means a further concern, the structural view gains a domain and the
+correlation changes.
+
+**Evidence.** The strategic coordination page already included goals,
+priorities and establishing Undertakings, and lacked relations between
+Undertakings, dependencies, effort and collective oversight. The
+[methodology](../context/methodology.md#collaboration-between-initiatives)
+describes collaboration between initiatives informally. "Objectives
+above Undertakings" and "nested Undertakings and delegated fulfilment"
+are listed [below](#what-the-design-does-not-yet-answer) as unexercised.
+The direction says not to assume "a fixed goal-to-Mission mapping or
+mandatory hierarchical decomposition".
+
+**Alternatives and their consequences.**
+
+- *One concern.* Strategic coordination covers one Undertaking and
+  many. No new domain; the Decided line stays the only line. The name
+  "strategic" must stretch to cover oversight and effort.
+- *A further concern above strategic coordination.* A portfolio level
+  that sets and organises goals, with strategic coordination choosing
+  Undertakings for each. Clear at scale. A hierarchy by construction,
+  which the direction warns against assuming.
+- *A renamed concern.* "Initiative and portfolio coordination" replaces
+  "strategic coordination". Matches the provisional name. Renames a
+  Decided distinction, and "portfolio" suggests the system these pages
+  say is not needed.
+
+**Decision required now?** A confirmation of the placement is useful
+now, since the correlation rests on it. Ownership, commissioning and
+recursion can wait for a case that exercises them.
+
+**Recommendation.** The first, keeping the provisional name as a
+description and not as a domain name. Treat "commissioning" as
+establishing an Undertaking together with entrusting it to someone,
+which are already two acts on that page.
+
+### Conceptual domains and their possible realisations
+
+**Decided:** domains are not components; a capability need not mean new
+software; and, on 14 December 2026, "not every problem domain or
+coordination capability described by OCDD needs a dedicated software
+component". The seven concerns of the direction's table "do not
+establish deployment topology, mandatory services or a synchronous
+interaction chain"
+([seven concerns, correlated](../architecture/domain/README.md#seven-concerns-correlated)).
+
+**What is unclear.** Two readings the correlation depends on, and one
+wider matter. Whether "Events" in the table names the record of what
+occurred or the existing component. Whether "Collaborating actors" is a
+concern beside the domains or the participants in all of them. And, for
+each concern that has an independently useful capability in prospect,
+who owns its information and what it must be able to do alone: the
+organisational capability, anything for higher-level coordination, and
+Charter's own independent utility now that it is "an independently
+useful intellectual library".
+
+**Why it matters.** The table places a component name (Events), a
+mechanism (the event bus) and people (actors) in one list with four
+concerns of the problem space. Read as a list of parts, it would become
+the component model these pages say a domain map is not.
+
+**Evidence.** The logical architecture has an *Operational record*
+responsibility and says the intended Events contract "is not yet
+described". The domain hub puts carrying messages among the generic
+capabilities, where "no meaning lives". The
+[information ownership](../architecture/domain/information-ownership.md#who-is-the-authority-for-what)
+page gives each operational fact one authority and is Candidate. The
+rulings of 14 December on the roadmap accept, under R-5, distinguishing
+"intellectual ownership, provisioning, registration, consumer selection
+and authoritative governance resolution", with specific ownership
+decisions left open.
+
+**Alternatives and their consequences.**
+
+- *Read the table as concerns, of different kinds.* As the hub now does.
+  Nothing is added to the structural view.
+- *Read it as the intended set of collaborating parts.* Simple to
+  communicate. Contradicts the direction's own closing sentence on that
+  section.
+
+**Decision required now?** Only confirmation of the two readings. The
+ownership questions wait for the designs they belong to.
+
+**Recommendation.** Confirm the first. Take information ownership for
+the organisational capability and for higher-level coordination when
+either is taken up, starting from the test already used for Charter:
+can it be used alone to achieve a goal.
 
 ## What the design does not yet answer
 

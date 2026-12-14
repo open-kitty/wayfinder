@@ -2,7 +2,7 @@
 title: Sense-making meta model
 description: The Architect's Sense-making meta model, kept unchanged as a conceptual foundation, with a reading of its elements and relationships and an editable reconstruction.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Explanation
 tags: [sense-making, conceptual-foundation, environmental-forces, values, creeds, methodology, charter]
@@ -21,6 +21,7 @@ related:
   - ref: context/architect-direction-2026-12-12-sense-making-and-charter-boundary
     note: The Architect's instruction that identifies the model as a conceptual foundation and asks for this page.
   - context/architect-direction-2026-12-08-purpose-before-proxy
+  - context/architect-direction-2026-12-14-cartographers-compass
 ---
 
 # Sense-making meta model
@@ -154,9 +155,9 @@ an equivalence, a mapping of types or a design.
 |---|---|---|
 | Current Context | **Environment** and **environmental forces**, the preferred terms for emerging designs ([glossary](./glossary.md#environmental-forces-and-judgement)) | The model's own label stays "Current Context". The direction prefers "environmental forces" to the overloaded, unqualified "context" in emerging domain designs; it does not rename the model. Not the "forces" facet of Axioms & Fundamental Laws, which are laws that hold regardless of circumstances. |
 | Values | Values and value preferences in the Charter domain ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model's facets (societal, organisational, personal) are, *on this page's reading*, levels at which values are held. |
-| Creeds | Creeds of an organisation, a project or a profile ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model has creeds reflect values *and* fundamental laws. |
+| Creeds | Creeds of an organisation, a project or a profile ([Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter)) | The model has creeds reflect values *and* fundamental laws. The direction of 14 December 2026 has a Creed express beliefs and tenets, values, and principles adhered to: "intellectual orientation", distinct from a Charter. |
 | Behaviours, with guidelines · practices · procedures | The ways of working a Charter offers and an actor adopts ([Charter domain](../architecture/domain/charter-domain.md)) | In the model these are what people do. Offered guidance is not yet behaviour. |
-| Axioms & Fundamental Laws, with principles · forces | Principles, and forces that hold whatever is believed ([principles](./principles.md)) | A law constrains whether or not anyone states it. |
+| Axioms & Fundamental Laws, with principles · forces | Axioms, and forces that hold whatever is believed | A law constrains whether or not anyone states it. The model's facet "principles" sits under what is "immutable, discovered, universal". The [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions) uses the word differently: a Principle is "a foundational proposition guiding reasoning and behaviour", it is adopted, and it "must not be conflated with axioms". *On this page's reading*, a Principle in that sense is held, as a creed is, and belongs with what the model calls Creeds; the model's "principles" facet names first principles of the kind a law is. The model is unchanged, and the reading is for the Architect to confirm. |
 | Effects | Realised benefit, as against procedural compliance ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)) | Effects follow from behaviour, context and laws together. |
 
 The model also supports the methodology's insistence that actors use

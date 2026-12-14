@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-14 | [Operation Cartographer's Compass: conceptual agreements](./architect-direction-2026-12-14-cartographers-compass.md) | A commission conveying the Architect's conceptual agreements with their delegate: Principle as a first-class intellectual concept; Creed as intellectual orientation, distinct from a Charter; prescription and judgement complementary; Charter's responsibility boundary ratified ("does not enforce how consuming actors use that governance"); a prospective organisational authority capability and a perspective above individual Undertakings recognised, neither commissioned; an illustrative decision-moment scenario; fourteen matters to be referred |
 | 2026-12-14 | [Rulings on the roadmap and the Charter integration undertaking](./architect-rulings-2026-12-14-roadmap-and-integration.md) | Six recommendations accepted, three "in direction" or "in principle": Core's re-scoped release gate ratified; the instruction of 12 December not to commission Core integration yet superseded, and the undertaking commissioned under Charter epic 768; the Core command line as initial consumer, beginning with authoritative offering reads; an identifiable, reproducible baseline, with no release number inherently required; ownership decisions and the outstanding domain proposals left open; the compatibility obligation not waived; the Legacy release independent, Events integration deferred, no publication authority implied |
 | 2026-12-13 | [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md) | Option A on Core issue 8177 confirmed: ordinary review rejection needs no exceptional force; lifecycle legality, actor authorisation and event admissibility distinguished; rejection-edge semantics, including `for_review → planned`, and exceptional continuity left to reconciliation; Events integration still deferred, nothing authorised for publication |
 | 2026-12-13 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md) | A definition: independence is a characteristic of an assessment and its relationship to the work, not of the reviewer; different models, profiles or sessions do not establish it and are not to be required merely to satisfy a nominal independence criterion; review is chosen in proportion to consequences, uncertainty and the nature of the work; the review actually performed is described, with material limitations; no taxonomy, score or added review ceremony; existing review guidance, including DIRECTIVE_046, is reconciled by correcting its wording, without restarting existing reviews |

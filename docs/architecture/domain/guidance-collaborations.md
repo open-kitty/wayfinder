@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -27,6 +27,7 @@ related:
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
   - plans/open-decisions
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 16
 ---
@@ -275,6 +276,74 @@ dedicated interview subsystem."
 
 **Candidate**, a reading of the above and not part of it: X-36 offers
 material to draw on; it does not fix what is asked.
+
+### With an interview
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#5-establishment-through-an-intelligent-interview)
+describes establishment that starts from an operator's intellectual
+orientation and not from a catalogue
+([establishing through an interview](./knowledge-establishment-and-guidance.md#establishing-through-an-interview)).
+The diagram is the collaboration above with the interview drawn in. Its
+participants are the direction's; the table gives each one's name on
+this page.
+
+| In the direction | On this page |
+|---|---|
+| Operator | The person whose answers they are (X-43) |
+| Intelligent interview assistant | Whoever selects (R4), as a facilitator: a consumer of Charter, human or agent |
+| Intellectual knowledge provider | The offering (R1, R2) |
+| Authorised adopter | Whoever may establish (R5) |
+| Charter | Resolution and the record of what is established (R6, R5's record) |
+| Consuming actors | The asker (R8) |
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor OP as Operator
+    actor IA as Interview assistant
+    participant KP as Intellectual knowledge provider
+    actor AD as Authorised adopter
+    participant CH as Charter
+    actor CA as Consuming actors
+
+    rect rgba(47, 111, 181, 0.12)
+    Note over OP,KP: Proposing. Nothing here is in force.
+    IA->>OP: asks about context, objectives, values, beliefs, restrictions and discretion
+    OP-->>IA: answers, in the operator's own words
+    Note over IA: The assistant interprets, and keeps apart what was said and what it inferred
+    IA->>KP: what relates to these principles and values?
+    KP-->>IA: principles, paradigms, directives and practices, as related
+    IA->>CH: what would this selection bring into force?
+    CH-->>IA: its consequences, deterministically
+    IA->>OP: a proposal, with inferences, alternatives and trade-offs
+    OP-->>IA: confirms, corrects or declines each part
+    end
+    rect rgba(193, 138, 50, 0.14)
+    Note over AD,CH: Establishing. An authorised decision.
+    IA->>AD: request for a decision, with the proposal
+    AD->>CH: establishes: in force here, with each item's force
+    CH-->>AD: recorded
+    end
+    CA->>CH: what applies to this work, in these circumstances?
+    CH-->>CA: what binds and what informs, each with its source
+    Note over CA: Applying, verifying and enforcing are the consuming actor's
+```
+
+*Proposing and establishing are different acts by different standing,
+even when one person does both. The assistant may reason with a model;
+Charter records and resolves and needs none. The operator and the
+authorised adopter may be the same person, and the knowledge provider
+may be Charter's own offering or another source. A conceptual
+collaboration: no line is a call, and the interview mechanism is
+undecided.*
+
+The earlier design material for an interview, the Charter service's
+"plain budget form" of 100 points over values among it (Charter
+ADR-0014, as read on `spec-kitty/spec-kitty-charter` at `0d08a18`;
+evidence, not intended architecture), is one elicitation technique among
+several and is not the shape of the interview: the direction of
+14 December rules out "a fixed numerical allocation budget" as
+something mandatory.
 
 *Ways of eliciting.* **Decided**, section [5](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence): "Forced-choice exercises,
 constant-sum allocation, comparative scenarios and explicit
@@ -835,6 +904,9 @@ It is walked through on
 
 ## Sources
 
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  section 5 and diagram C of section 14: the establishment interview and
+  its participants.
 - [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   the deterministic boundary and the distinctions each contract keeps.
 - [Collaboration catalogue](./collaboration-catalogue.md),

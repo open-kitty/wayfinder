@@ -2,7 +2,7 @@
 title: Knowledge, establishment and guidance
 description: "The problem around ways of working - knowledge and offerings, establishment, applicability, authority and judgement, with responsibilities, capabilities and ownership."
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, knowledge, establishment, applicability, suitability, environmental-forces, intended-architecture]
@@ -27,6 +27,7 @@ related:
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
   - plans/open-decisions
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 6
 ---
@@ -150,40 +151,137 @@ Fidelity to a philosophy may mean declining its usual technique.
 
 ### Kinds of knowledge
 
-*Architect-endorsed direction, relayed.* "Do not invent a replacement taxonomy merely
-because current formalisation has lost nuance." The existing vocabulary
-is kept, and two things are added by the Architect's approval:
-**Principle** as a concept of the domain, and a definition of
-**Paradigm**.
+"Do not invent a replacement taxonomy merely because current
+formalisation has lost nuance" (*Architect-endorsed direction, relayed*,
+the design transfer of 12 December 2026). The existing vocabulary is
+kept. Five of its concepts now have the Architect's wording and are kept
+apart (**Decided**,
+[direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions)):
+
+| Concept | Meaning, in the direction's words |
+|---|---|
+| Axiom | "A foundational assumption or proposition upon which reasoning rests." |
+| Value | "Something considered important or desirable." |
+| Principle | "A foundational proposition guiding reasoning and behaviour." |
+| Creed | "A formal expression of beliefs, values and tenets, including principles adhered to." |
+| Paradigm | "A coherent collection of intellectual material expressing a way of thinking or working." |
+
+The other kinds keep the working meanings of the design transfer, which
+are the delegate's words:
 
 | Concept | Working meaning, in the transfer's words |
 |---|---|
-| Value | "What is considered important" |
-| Principle | "Foundational proposition guiding reasoning and behaviour, expressing the philosophy behind a technique, practice or ideology" |
-| Paradigm | "Collection of principles, directives and supporting intellectual material" |
 | Directive | "Guidance or prescription concerning behaviour" |
 | Procedure | "Described or prescribed manner of performing an activity" |
 | Example | "Concrete illustration" |
 | Anti-pattern | "Recognisable detrimental approach or recurring misapplication" |
 | Template | "Reusable form supporting production of an artefact" |
 | Profile | "Reusable description of actor competencies, behaviour and ways of working" |
-| Creed | "Formal statement of beliefs or tenets, distinct from a numerical preference vector" |
-| Axiom | "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle" |
 
+These are "conceptual descriptions, not an exhaustive type hierarchy".
+The direction of 14 December also names tactics and patterns among the
+material that relates to principles, without defining them.
+
+**Principle is a first-class intellectual concept** (**Decided**,
+[same direction, section 3](../../context/architect-direction-2026-12-14-cartographers-compass.md#3-principle-as-a-first-class-intellectual-entity)).
+"A Principle is a foundational proposition guiding reasoning and
+behaviour, expressing the philosophy underlying practices, techniques or
+ideologies." It can be:
+
+- "Independently authored."
+- "Independently identified and referenced."
+- "Composed with other intellectual material."
+- "Directly adopted into established governance without requiring the
+  adoption of an associated directive, procedure, tactic or paradigm."
+
+Four things follow, in the direction's words or close to them.
+
+- **Stating a principle in place stays legitimate.** "Locally expressed
+  principles within other artefacts remain legitimate. Do not require
+  compulsory extraction of every principle into a standalone artefact."
+- **Other material relates to principles; it is not derived from them.**
+  "Directives, tactics, patterns, procedures and other intellectual
+  artefacts may express meaningful relationships to principles", for
+  example "a directive may support a principle, be informed by it or
+  express a particular realisation of it". "A Paradigm may compose
+  principles, directives and other related intellectual material."
+- **Holding a principle adopts nothing else.** "Adherence to a principle
+  does not automatically adopt every practice that supports it."
+- **A principle is not three other things.** "Principles must not be
+  conflated with axioms, directives or glossary definitions."
+
+```mermaid
+flowchart LR
+    AX["Axioms<br/>what reasoning rests on"]
+    VA["Values<br/>what is considered<br/>important or desirable"]
+    PR["<b>Principles</b><br/>each identifiable and<br/>adoptable on its own"]
+    subgraph PM["Practice material"]
+        DI["Directives"]
+        TA["Tactics and patterns"]
+        PC["Procedures"]
+    end
+    PA["Paradigm<br/>a coherent collection"]
+
+    AX -.->|"may inform"| PR
+    VA -.->|"may inform"| PR
+    DI -.->|"supports, is informed by,<br/>or realises"| PR
+    TA -.->|"may relate to"| PR
+    PC -.->|"may relate to"| PR
+    PA -->|"composes"| PR
+    PA -->|"composes"| PM
+
+    classDef principle fill:#2f6fb5,color:#fff,stroke:#24588f
+    class PR principle
+```
+
+*How the intellectual concepts relate. Every line is a relationship
+someone stated between pieces of knowledge. None is a derivation that
+must exist, and none carries force: adopting what is at one end adopts
+nothing at the other. A paradigm composes by relationship and need not
+contain its members. The labels are examples from the direction, not a
+vocabulary; the vocabulary is open.*
+
+**What stays open** (same direction): "The exact relationship
+vocabulary, technical representation and schema remain undecided." So
+the conceptual identity of a principle is decided and its carrier is
+not. Two matters are referred on the worklist:
+[principle identity and local expression](../../plans/open-decisions.md#principle-identity-and-local-expression)
+and the
+[relationship vocabulary](../../plans/open-decisions.md#the-vocabulary-of-intellectual-relationships).
+
+**Evidence, not intended architecture.** In the existing Charter service
+a principle is a `{name, description}` entry inside a paradigm or a
+styleguide and is not a kind of artefact
+(`spec-kitty/spec-kitty-charter` at `0d08a18`,
+`docs/adr/0067-paradigms-and-styleguides-state-named-principles.md`). The
+discussion package merged by Charter pull request 762
+(`docs/plans/engineering-notes/open-book-d-discussion-package-2026-12-13.md`,
+item D.1, to which its P-1 points) sets out three representations:
+principles stay fields and are cited by `kind:artifact-id#name`; a
+dedicated `principle` kind; or a glossary term per shared principle. It
+recommends the first "now", as a proposal, and says of the concept that
+its "representation is open". Read against the direction above: the
+first option gives a principle a citable name inside its host, and
+leaves it unable to be authored, shared between packs or adopted without
+that host; the third makes it a glossary term, which the direction says
+a principle is not. Neither is the conceptual direction. Whether the
+first remains acceptable as an interim representation is part of the
+referral.
+
+- A principle is held and chosen; an axiom is what reasoning rests on.
+  The [Sense-making meta model](../../context/sense-making-meta-model.md)
+  draws its own line between what is held and what holds regardless, and
+  that model is unchanged
+  ([how the two wordings meet](../../context/sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd)).
 - "A paradigm may be composed through relationships, not necessarily
   physical containment. Principles can be shared across paradigms;
-  competing paradigms may coexist in the offering."
-- These are "conceptual descriptions, not an exhaustive type hierarchy".
-  "Whether Principle warrants a distinct technical artefact type remains
-  open."
-- A principle is chosen; an axiom is not. That is the distinction the
-  [Sense-making meta model](../../context/sense-making-meta-model.md)
-  draws between what is held and what holds regardless, and that model is
-  unchanged.
+  competing paradigms may coexist in the offering" (*Architect-endorsed
+  direction, relayed*).
 - What material may express, none of it mandatory: "intent, rationale,
   benefits, enabling and resisting forces, contraindications, adaptations,
   alternatives, misapplications and evidence". "Preserve rich prose where
-  it communicates distinctions better than machine-evaluable structure."
+  it communicates distinctions better than machine-evaluable structure"
+  (*Architect-endorsed direction, relayed*).
 
 ## Composing knowledge, adopting it, applying it
 
@@ -215,6 +313,37 @@ activation and operational consultation".
 Open, by the transfer's own account: the layering and persistence of an
 adopter's relationships, who may add them and with what scope, and what
 they do to resolution.
+
+### Relationships are not governance
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance)
+asks that five things be kept fundamentally separate. The table sets
+each beside where these pages already describe it.
+
+| | Kept separate | Whose act | Described under |
+|---|---|---|---|
+| 1 | "Relationships among intellectual artefacts" | Authors and composers (R1, R4) | [Kinds of knowledge](#kinds-of-knowledge); composition, above |
+| 2 | "Establishment of governance for a particular operational context" | Whoever may establish (R5) | [Conditional obligations, and adoption](#conditional-obligations-and-adoption) |
+| 3 | "Deterministic resolution of applicable governance" | Resolution (R6) | [Deterministic mechanism or judgement](#deterministic-mechanism-or-judgement) |
+| 4 | "Delegation of authority and discretion to actors" | Whoever holds the authority; not Charter | [Organisational domain](./organisational-domain.md#decision-authority) |
+| 5 | "Application, verification and enforcement during execution" | The actors and their controls (R8) | [What Charter answers for](./charter-domain.md#what-charter-answers-for-and-what-it-does-not) |
+
+"An intellectual relationship does not inherently establish normative
+force." The direction's example says four different things about one
+practice:
+
+| Statement | Which of the five it belongs to |
+|---|---|
+| "TDD supports empirical feedback." | 1: a relationship between pieces of knowledge |
+| "TDD may be applicable to a particular class of development work." | 1 as an author's condition; 3 when it is evaluated for a piece of work |
+| "An adopting authority may establish TDD as recommended, expected by default or mandatory." | 2: establishment, which is where force comes from |
+| "An actor may have discretion to deviate, or require an authorised exception." | 4: delegation |
+
+"These statements describe different relationships and must not collapse
+into one graph-edge semantic." The column on the right is this page's
+placement (*Candidate*). Whether force attaches to a whole artefact or
+to a statement within it is
+[open](../../plans/open-decisions.md#statement-level-normative-force).
 
 ## Who this is for
 
@@ -365,6 +494,160 @@ by evaluating explicit conditions. The third is read from what was
 established. The second and fourth are the actor's. Charter "does not
 infer a licence to act from the presence of a technique".
 
+### From finding to being bound
+
+The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#6-emergent-intellectual-discovery-and-situated-judgement)
+asks that six things be distinguished: "Discoverability. Applicability.
+Suitability. Permissibility. Adoption. Binding obligation." It does not
+define them; the questions below are this page's (*Candidate*), and
+three of the six are already defined above.
+
+| | The question | Settled by |
+|---|---|---|
+| **Discoverability** | Can this material be found from here? | What is offered and how it is related. A fact about the offering |
+| **Applicability** | Does it pertain to these circumstances? | Evaluating explicit conditions, where there are any; else undetermined |
+| **Suitability** | Would it serve the purpose here? | The actor's judgement |
+| **Permissibility** | May this actor do it? | What was established and what was delegated |
+| **Adoption** | Has this group made it part of what it works by? | An authorised decision |
+| **Binding obligation** | Must it be done here? | The force given at adoption, where the item is applicable and no authorised exception stands |
+
+None implies the next, and they are not steps in an order: an adopted
+item may be inapplicable today, and an item an actor finds suitable may
+never be adopted. "Discovering intellectual material does not
+automatically adopt it or make it binding."
+
+**Principles are a way in.** "Established principles may provide
+starting points for discovering relevant intellectual material. New
+tactics, patterns or practices can become discoverable through their
+relationships to existing principles without requiring an organisation
+to re-establish its entire Creed." A newly published tactic that states
+its relation to a principle a group already holds can be found by that
+group the next day. It is found, and nothing more.
+
+**The direction's worked scenario.** An organisation has expressed
+values of flexibility and modularity. An actor is told to make a
+tactical bug fix. Through the established principles and what relates to
+them, it comes to a question it puts to whoever asked:
+
+> The requested local correction is feasible. However, the failure may occur elsewhere, and a shared correction might better serve our established preferences for flexibility and modularity. Would a bounded examination of similar occurrences be worthwhile before implementing the change?
+
+```mermaid
+flowchart TD
+    IN["Instruction:<br/>a tactical bug fix"]
+    HELD["<b>Held by the organisation</b><br/>Values of flexibility and modularity, and principles adopted with them"]
+    DISC["<b>Discovered through relationships</b><br/>Practices that relate to those principles. Found. Not adopted, not binding"]
+    subgraph J["The actor's assessment: judgement"]
+        C1["Objective and scope<br/>of the undertaking"]
+        C2["Circumstances and forces"]
+        C3["Benefits and disadvantages<br/>of each course"]
+        C4["Existing architectural<br/>commitments"]
+        C5["Delegated authority"]
+    end
+    A1["<b>Make the local correction</b><br/>Small and certain. The same failure may remain elsewhere"]
+    A2["<b>Examine similar occurrences first, within a bound</b><br/>Costs time. May show a shared correction, or none"]
+    A3["<b>Make a shared correction now</b><br/>May serve modularity. May add speculative abstraction or coupling"]
+    Q{"Within the actor's<br/>delegated authority?"}
+    ACT["The actor chooses<br/>and says why"]
+    ASK["The actor puts the question<br/>to whoever may decide"]
+
+    IN --> J
+    HELD -.->|"starting points"| DISC
+    DISC -.->|"informs"| J
+    J --> A1
+    J --> A2
+    J --> A3
+    A1 --> Q
+    A2 --> Q
+    A3 --> Q
+    Q -- "yes" --> ACT
+    Q -- "no, or not established" --> ASK
+```
+
+*The scenario of the direction of 14 December 2026, section 6. Dashed
+lines are discovery and information; nothing on them selects. The three
+courses are alternatives the actor weighs, each with a cost: no course
+is preferred by the diagram, nothing is scored, and the local correction
+may be the right answer. Which course needs a decision by someone else
+depends on what the actor was entrusted with.*
+
+"Do not assume generalisation inherently serves flexibility. A local
+correction may be more suitable than introducing speculative abstraction
+or unnecessary coupling." "The objective is to support informed
+judgement, not to impose a preferred outcome."
+
+### Prescription and discretion
+
+**Decided**
+([direction of 14 December 2026, section 8](../../context/architect-direction-2026-12-14-cartographers-compass.md#8-prescription-discretion-and-trust)).
+"Principle-oriented governance and prescriptive governance are
+complementary." "The ecosystem must support both judgement-oriented and
+prescription-oriented ways of working." Prescription is not a lesser
+form to be grown out of: it is "desirable in many circumstances,
+including" mandatory security checks, application security guidelines,
+required publication stylesheets, explicit verification requirements and
+prescribed operational procedures. It "may also serve regulatory,
+integrity, coordination or accountability purposes", which have nothing
+to do with how far an actor is trusted.
+
+Seven things are distinguished: "Intended outcome. Applicability.
+Normative force. Required or permitted means. Delegated discretion.
+Verification. Enforcement." They extend the
+[seven things kept apart](#seven-things-kept-apart) and the
+[five normative concerns](#five-normative-concerns) above; the first and
+fourth are the outcome and the manner that an obligation may govern.
+
+**The same material, established differently.** The direction's
+counterexample, again on test-driven development: "A capable actor with
+delegated discretion may autonomously omit TDD when its application
+would introduce unnecessary cruft without serving the objective. Another
+authority holder may deliberately prescribe TDD for every code change
+within an established scope, because reliable autonomous actor judgement
+cannot be assumed." Both are legitimate establishments of one piece of
+knowledge. What differs is what was adopted and what was delegated, not
+the knowledge.
+
+- **Seeing that a rule does not suit is not being free of it.** "An
+  actor may correctly identify that a prescribed practice is unsuitable
+  without having the authority to disregard it." What the actor does
+  then is report and refer
+  ([exceptions](./contextual-governance.md#exceptions-and-failure)).
+- **Inapplicable and unsuitable are different findings.** "Do not
+  confuse genuinely inapplicable guidance with guidance that is
+  applicable under an established rule but judged unsuitable by an
+  actor." The first is a result of resolution and needs no one's leave.
+  The second is the actor's judgement, and where the rule binds it needs
+  an authorised exception.
+- **Competence and authority are independent.** "Competence does not
+  imply authority. Authority does not establish competence." "Trust may
+  inform delegation but is not its sole determinant."
+
+```mermaid
+quadrantChart
+    title Competence and delegated discretion
+    x-axis "Limited competence" --> "High competence"
+    y-axis "Restricted discretion" --> "Extensive discretion"
+    quadrant-1 "Trusted autonomy"
+    quadrant-2 "Potentially misplaced autonomy"
+    quadrant-3 "Controlled execution"
+    quadrant-4 "Restricted expertise"
+```
+
+*An explanatory model, reconstructed from the direction's table. The
+two dimensions vary independently, and each quarter names a situation
+that an arrangement of work can be in for some matter at some time. It
+is not a scheme for classifying actors: nothing places an actor on
+either axis, and the same actor may sit in different quarters for
+different decisions. "Do not introduce a mandatory trust-scoring or
+competence-classification system."*
+
+"Restricted expertise" is the publishing house's copy editor, well
+placed to see a libel risk that is not theirs to clear
+([organisational domain](./organisational-domain.md#example)).
+"Potentially misplaced autonomy" is the case the
+[Airlock Problem](../assurance.md#the-airlock-problem) meets from the
+other side: discretion or consent given without the means to exercise
+it.
+
 ## Deterministic mechanism or judgement
 
 **Decided** (same direction, part 2): Charter remains a purely
@@ -466,6 +749,38 @@ applicable obligations when information is insufficient. Equally, do not
 automatically treat undetermined applicability as established
 applicability. Provide sufficient information for actors to resolve
 uncertainty or refer decisions where necessary."
+
+### Establishing through an interview
+
+The [direction of 14 December 2026, section 5](../../context/architect-direction-2026-12-14-cartographers-compass.md#5-establishment-through-an-intelligent-interview),
+says what an establishment interview is for. It "should help an operator
+articulate":
+
+- "Organisational context and intended objectives."
+- "Values and principles."
+- "Beliefs and relevant assumptions."
+- "Operational framework."
+- "Existing responsibilities and expectations."
+- "Environmental restrictions."
+- "Required practices and desired degrees of discretion."
+
+"The interview should not principally be a wizard asking the operator to
+select individual directives from an extensive catalogue. Instead, an
+intelligent interview assistant may use the expressed intellectual
+orientation to discover and propose relevant principles, paradigms,
+directives, patterns and practices."
+
+Three roles are kept apart, as the clarification of 12 December already
+kept them: "The authorised adopter establishes governance. Charter
+represents, records and deterministically resolves the established
+governance. The interview assistant may employ intelligent reasoning.
+Charter itself does not require an LLM." The orientation comes first and
+the catalogue second: the operator says what the group is for and how it
+means to work, and material is proposed from that, where the earlier
+design material started from a form over the catalogue. "The precise
+interview mechanism, question representation and establishment workflow
+remain undecided." The collaboration is drawn under
+[K-2](./guidance-collaborations.md#with-an-interview).
 
 ## Conditional obligations, and adoption
 
@@ -648,6 +963,67 @@ not automatically prohibit techniques"
 **Candidate**, from the interim results of the strand recovering the
 earlier design work on values and creeds. Several points in it are being
 referred for a ruling and are marked.
+
+### Creed and Charter
+
+**Decided**
+([direction of 14 December 2026, section 4](../../context/architect-direction-2026-12-14-cartographers-compass.md#4-creeds-values-and-intellectual-orientation)).
+"A Creed expresses intellectual orientation. A Charter establishes
+contextual operational governance. These are closely related concepts,
+not synonyms." A Creed may express:
+
+- "Beliefs and tenets."
+- "Values, including AMMERSE-based contextual preferences."
+- "Principles to which an organisation, project or other relevant
+  constituency adheres."
+
+"An organisation may retain a consistent Creed whilst establishing
+different operational expectations for different repositories, products,
+environments or undertakings."
+
+```mermaid
+flowchart TD
+    subgraph CR["Creed: intellectual orientation"]
+        BE["Beliefs and tenets"]
+        VA["Values, with<br/>contextual preferences"]
+        PR["Principles adhered to"]
+    end
+    OF["<b>Intellectual material on offer</b><br/>Paradigms, directives, tactics, patterns, procedures"]
+    EST{{"Establishment<br/>by whoever may establish,<br/>once for each context"}}
+    subgraph GOV["Charters: contextual operational governance"]
+        C1["<b>A product under regulation</b><br/>More prescribed, less left to discretion"]
+        C2["<b>An internal prototype</b><br/>Few obligations, wide discretion"]
+    end
+
+    CR -.->|"informs"| EST
+    PR -.->|"makes discoverable"| OF
+    OF -.->|"proposed from"| EST
+    EST -->|"establishes"| C1
+    EST -->|"establishes"| C2
+```
+
+*One Creed, two Charters. The Creed informs each establishment and
+decides none of them: what is in force in a context is what was
+established there. The two contexts are invented examples. The diagram
+shows concepts and says nothing about where a Creed or a Charter is
+kept, whether one is derived from or layered on another, or how many
+levels there are; those are open.*
+
+Three limits come with the direction. "Do not introduce a mandatory
+value-scoring system, a fixed numerical allocation budget or an
+automated judgement mechanism." "Attributed value-impact assessments may
+inform situated decision-making. They do not replace it." And "the exact
+composition, inheritance, revision, scope and representation mechanisms
+remain open"
+([referred](../../plans/open-decisions.md#creed-composition-and-contextual-inheritance)).
+
+### Preferences, assessments and calculation
+
+What follows predates that direction and is read with it.
+Where it describes numbers, an allocation or a calculation, it describes
+something a holder may choose to use and Charter may compute on request.
+Nothing in it is a required step of establishment, and no calculation
+settles what suits.
 
 **Four things are kept apart**, as the direction of 8 December 2026 asks:
 a holder's *value preferences*; an artefact's *impact* on a value;
@@ -979,8 +1355,14 @@ the direction of 12 December 2026. It has not been carried out.
   force established by whoever adopts. How each is represented, outcome
   against procedural obligations included, and what a requester may say
   about strictness: open.
-- **Principle as a kind of artefact**, and how an adopter's relationships
-  are layered, authorised and persisted: open.
+- **Principle.** That it is a first-class intellectual concept is
+  decided (14 December 2026). Its technical representation, how a
+  locally stated principle and an independent one are identified as the
+  same, and the relationship vocabulary: open. How an adopter's
+  relationships are layered, authorised and persisted: open.
+- **Creed and Charter.** That they are distinct is decided. How a Creed
+  is composed, inherited, revised and scoped, and how value-impact
+  assessments are represented and attributed: open.
 - **Workflow artefacts**: who authors and publishes a tool's recipes and
   their configuration, and whether they carry over between tools: open.
 - **How an applicable environment is represented**, and how established
@@ -1003,6 +1385,19 @@ the direction of 12 December 2026. It has not been carried out.
 
 ## Sources
 
+- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
+  sections 3 to 8: Principle as a first-class concept and the five
+  concepts kept apart; Creed and Charter; the establishment interview;
+  discovery and the six things from discoverability to binding
+  obligation; relationships apart from governance; prescription and
+  discretion. Sections 5 to 7 carry no label of standing in that record
+  and are quoted here without a mark.
+- Evidence on the representation of principles: `spec-kitty/spec-kitty-charter`
+  at `0d08a187a71093e9760aeee81e12eaf6552f7d51`, read by a research
+  agent of the session that prepared this revision. Pull request 762 was
+  read from git (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged
+  as `ac031396d8b187ff80794914e1bbf4aee7ddf17f`); its title, description
+  and comments on GitHub were not readable from that session.
 - [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   the deterministic boundary, the seven distinctions, environmental forces
   as the term, independent deployment, and that a consuming tool need not
