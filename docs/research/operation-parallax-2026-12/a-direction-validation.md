@@ -854,7 +854,7 @@ re-checked.
 
 | Finding | What the export adds | Effect |
 |---|---|---|
-| A-1 | `wayfinder.md`, "First Contact A–F — Captain's successor direction, 14 December": a runner that traced Core `b0b36ff5` reports "Existing offering API only three minor reads; 98 files import activation, direct pack scanning bypasses seam", and concludes the offering API is "not meaningful consumer seam" | **Corroborated by a separate reading at an earlier Core revision.** The measures differ: this report counts 12 exports and no command-line importer; the runner counts three reads. They agree on the conclusion. It also settles what section 10 left open about the phrase "operationally insignificant offering interface": it means that module |
+| A-1 | `wayfinder.md`, "First Contact A–F — [the Architect]'s successor direction, 14 December": a runner that traced Core `b0b36ff5` reports "Existing offering API only three minor reads; 98 files import activation, direct pack scanning bypasses seam", and concludes the offering API is "not meaningful consumer seam" | **Corroborated by a separate reading at an earlier Core revision.** The measures differ: this report counts 12 exports and no command-line importer; the runner counts three reads. They agree on the conclusion. It also settles what section 10 left open about the phrase "operationally insignificant offering interface": it means that module |
 | A-6 | Same section: "Fresh default activation returned zero artefacts/empty skipped report vs Core 38 directives". The Architect's direction there: preserve intended intellectual investment, "not absent-means-all or exact 38-directive output" | **Answers what section 4 left unverified**, as reported: in the service an adopter who selects nothing has nothing in force; in Core the same default yields 38 directives. The two consumers do disagree, as section 4 supposed. The glossary's "activating the source pulls the target in" and the preset's "Every built-in artifact is effective" describe the historical consumer |
 | A-2 | Same section: "pack revisions mutually incompatible" between the Core, Charter and Open-Packs revisions the runner used; a draft Charter change (#772) repairs retry, write replay and "actual body decoding" | **Enriched.** The baseline of R-4 has to name one Open-Packs revision that all three agree on, and the client's body reads are still being repaired |
 | A-10 | `wayfinder.md`, "Release scope and independent lifetimes — 14 December 2026": "Mission record domain semantics do not belong in kernel; generic access/decoding may be reusable there." "Drawbridge": "#8190 shared mechanics not semantic ownership" | **Consistent with section 2, and more precise.** The Mission type key is Mission semantics, and its home is not the kernel either. The tier order reading matches |
@@ -914,6 +914,6 @@ the first increment's shape is already redirected in the export, and
 the remaining question is the third row above, whether the roadmap
 should show adoption of the service as a decision still to be taken
 after a stable Legacy release. Second, the comparison this report
-could not make with the Custodian's laboratory findings (section 1)
+could not make with the laboratory findings of the Architect's delegate (section 1)
 is partly made by the first table here: where the two overlap, on the
 seam and on default activation, they agree.
