@@ -1,6 +1,6 @@
 ---
 title: Roadmap
-description: "The order of work towards integrating Charter, reconciled on 14 December 2026: direction, current reality, obligations, improvements, open decisions and the next increment."
+description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
 updated: 2026-12-14T00:00:00Z
 type: Plan
@@ -53,6 +53,27 @@ doing anyway, what is undecided, what is obsolete, and what comes next.
 > release undertaking remains independent. Events integration remains
 > deferred." "No publication authority is implied."
 
+> [!IMPORTANT]
+> **Reconciled again the same evening.** A [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md)
+> from [the Architect's delegate], which says it relays direction the
+> Architect approved, settles four things this page had wrong or open.
+> They are marked *Closeout* below.
+>
+> - **Preparing is not adopting.** Commissioning preparation, accepting
+>   useful contributions, adopting Charter as an operational dependency
+>   of the product, and publishing a qualified integrated product "are
+>   separate decisions". The undertaking stays commissioned. Adoption
+>   "remains an explicit subsequent Architect decision".
+> - **One product line.** No long-lived successor integration branch;
+>   work is offered through ordinary topic branches and draft pull
+>   requests.
+> - **The first increment is not offering reads.** That part of R-3 is
+>   superseded. The first increment establishes a project's governance
+>   in Charter, consults it there and delivers the guidance to the
+>   consumers that use it.
+> - **A fresh project may go first.** A temporary transition is
+>   legitimate, and it has an end.
+
 ## How to read the standing of a statement
 
 | Mark | Means |
@@ -62,6 +83,8 @@ doing anyway, what is undecided, what is obsolete, and what comes next.
 | *Dispatch* | Detail from the delegate's dispatch of 14 December, "From reconnaissance to realisation", that the rulings accept but do not restate. As summarised to the session that prepared this page; the dispatch is not in this repository |
 | *Observed* | From the [direction check of 14 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md) at Core `4b9b2852379b` and Charter `b03865580a35`. It read source and ran nothing; most of its reading was by two sub-readers |
 | *Triage* | From two triage debriefs of 14 December (49 Core issues, 116 Charter issues), relayed to this session and not held in this repository. Their stated limits: Core issues were not readable by the Charter triager; long issue bodies were skimmed; most per-issue verdicts came from sub-readers |
+| *Closeout* | From the [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md) of 14 December, by its section number. It is the delegate's record of direction it says the Architect approved, kept verbatim by the dispatching session on a branch. It is not yet a source record in this repository, and where it supersedes a ruling it is cited beside that ruling, not in place of it |
+| *Parallax* | Evidence from [Operation Parallax](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md) of 14 December, at its pins and with its limits |
 | **Candidate** | A reading by the session that prepared this page |
 
 ## 1. Established direction
@@ -107,11 +130,19 @@ Each is **Decided**, by the record named.
   undertakings.** Core's re-scoped release gate is ratified; "Qualified
   discretionary contributions may continue without becoming mandatory
   release prerequisites" (same rulings, R-1).
-- **The initial consumer is the Core command line**, "beginning with a
-  coherent authoritative offering-read capability" (same rulings, R-3).
-  This answers [D-14](./open-decisions.md#left-to-solution-design) for
-  the initial integration; the first dedicated non-software consumer
-  stays open.
+- **The initial consumer is the Core command line** (same rulings,
+  R-3). This answers [D-14](./open-decisions.md#left-to-solution-design)
+  for the initial integration; the first dedicated non-software consumer
+  stays open. R-3 went on, "beginning with a coherent authoritative
+  offering-read capability"; that beginning is superseded (*Closeout*,
+  §3; [section 7](#7-the-next-increment-and-the-progression-after-it)).
+- **Adoption is its own decision** (*Closeout*, §1). "First Contact
+  remains commissioned. Preparation and contribution do not constitute
+  product adoption." The Legacy release's progress towards a
+  sufficiently stable release stays independent of it.
+- **One product line** (*Closeout*, §2). "Distinguish making
+  contributions available for review from accepting, merging, adopting
+  or releasing them."
 
 ## 2. Where things stand
 
@@ -121,7 +152,7 @@ Each is **Decided**, by the record named.
 |---|---|---|
 | Calls to the Charter service | None | — |
 | Governance resolution | Its own Python charter, 77,521 lines; 574 import lines from it in 132 files | The service, with a contract that changed 22 times in the window, 11 of them breaking |
-| The cleanest seam | The offering is read-only behind one module, `charter.offering.api`, and the charter package imports nothing above it | A generated Python client, checked against the built service |
+| Where governance reaches a consumer | Not through the module once named as the seam. `charter.offering.api` has no importer in the command line; agents get their governance through the activation package and direct scans of the pack tree (*Parallax*; *Closeout*, §3 and §14). The charter package still imports nothing above it | A generated Python client, checked against the built service |
 | Release | A re-scoped gate (Core pull request 8039): nothing that needs Charter or Events integration gates 4.0.0. Ratified on 14 December | No service release since rc.3 |
 | Rule on staging | "No new compatibility shims; callers migrate in one change" (Core pull request 8086) | No compatibility between candidates while unwired |
 
@@ -138,9 +169,10 @@ The second is now answered by the rulings, and the Charter tracker has
 been restructured to match (section 6). The baseline is still to be
 selected.
 
-**One defect that bears on what is delivered today** (*Triage*, with the
-location *Observed*): Core's `charter context` keeps the first eight
-policy bullets and silently drops the rest (Core issue 7908, now P0).
+**The defect this page reported is fixed.** Core's `charter context`
+kept the first eight policy bullets and silently dropped the rest (Core
+issue 7908). It was fixed on 14 December, with a test that states the
+guarantee at the command surface (*Parallax*).
 
 ## 3. Obligations of an integration
 
@@ -162,9 +194,18 @@ competing authority or speculative integration framework." *Dispatch:* "A succes
 call alone doesn't count", and no permanent fallback in Python or routing
 proxy. This agrees with the retired proxy and shadow target and with
 Core's own rule against new shims (*Observed*).
-*Candidate:* whether any "justified temporary transition mechanism", which
-the ruling permits, is wanted for an increment is said per increment and
-not assumed.
+**One transition is wanted and has an end** (*Closeout*, §4). A fresh
+project may be served by Charter before existing projects are carried
+over. "During transition, each project must have an unambiguous
+authoritative governance provider." It ends "when supported existing
+projects can migrate to Charter and the superseded Python governance
+machinery can be retired from the successor product". No indefinite
+parallel implementation, and no second authority for one project.
+
+**What is preserved is intent, not behaviour** (*Closeout*, §4 and §8).
+"Preserve deliberate governance choices and valuable project-local
+intellectual material. Historical accidental defaults and incidental
+implementation behaviours need not be reproduced."
 
 **The baseline** (**accepted in direction**, R-4): "Select an
 identifiable, reproducible baseline and matching contract, client,
@@ -182,11 +223,19 @@ deployment assumptions of Charter issue 127 (the
 per-worktree headers and the pack-only fingerprint, *Triage*), the start
 interface and token naming, and rulings on Charter issues 130, 133 and
 724. The commitment covers "the intended guarantees of the consumed
-contract, not incidental behaviour".
+contract, not incidental behaviour". Two more, from the day's evidence:
+that released, immutable offerings can be registered without being
+re-classed as an organisation's own (*Closeout*, §5; the service refuses
+it today), and what a read says when part of the offering cannot be read
+(*Parallax*: the service refuses the whole answer, Core skips the file;
+neither is the standard). The operational runner reports that issues
+130, 133 and 724 do not hold Core up (*Parallax*, relayed).
 
-**A guarantee to preserve** (**Candidate**, from Core issue 7908): the
-consumer delivers the complete context, or marks it explicitly incomplete.
-It becomes an acceptance check of the consultation increment.
+**A guarantee to preserve** (*Closeout*, §13; from Core issue 7908):
+the consumer delivers the complete context, or marks it explicitly
+incomplete. "Never silently truncate governance or misrepresent
+incomplete information as complete." How much is shown first is the
+consumer's choice; an acceptance check of the first increment.
 
 **Freeze obligations, not opportunities** (*Dispatch*; **accepted** with
 R-1). Qualification attaches to the selected baseline. Being eligible to
@@ -200,7 +249,6 @@ None of these is a condition of integration. Each stands on its merits.
 
 | Improvement | Where | Standing |
 |---|---|---|
-| Fix the truncated context (Core issue 7908) for today's users | Core | *Triage:* P0 |
 | The loopback guard and the per-activation "not found" of Charter issue 127 | Charter | *Triage:* improvement |
 | A next release candidate of the service | Charter | *Triage:* an improvement to start; needed for the commitment |
 | Tag protection (Charter issue 196) and the schema canon (issues 178, 761, 763, 417, 433) | Charter | *Triage:* improvement |
@@ -210,15 +258,17 @@ None of these is a condition of integration. Each stands on its merits.
 
 ## 5. Undecided
 
-Semantic questions that an integration will meet. None blocks the first
-increment; two are needed by a later one.
+Semantic questions that an integration will meet. None stops the first
+journey from being built and walked.
 
 | Question | Needed by | Where it is held |
 |---|---|---|
 | **Who owns project-specific intellectual material, and who provisions it?** **Accepted in principle** (R-5): "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open for the domain-model discussion." *Dispatch:* Core may scaffold project assets without owning their meaning or adoption; Charter must be able to consume properly authored project material; do not assume Charter owns project-pack generation because of Charter issue 452 | The establishment and activation increment, where Charter issue 452 is now placed | The domain-model discussion |
 | **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification | The activation increment | [Evolutionary Bridge reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
-| Principle and Paradigm; relationship semantics; normative force; Values; Creeds; establishment and collaboration contracts. **Accepted in direction** (R-6): "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." *Dispatch:* do not ratify D.1 option 1; principles and axioms are distinct; V-A, V-C and I-A are separate decisions; guidance about a lifecycle is distinct from owning its execution | None, unless a decision is one "materially affecting the capability being integrated" | The Open Book package (Charter pull request 762); Charter issue 16, re-scoped to the Values and Creeds undertaking with issue 725 as its umbrella and its decisions taken separately; [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| The semantic collaboration contracts (D-A), where force comes from (D-C), who owns workflow artefacts (D-M) | Consultation, for D-C | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| Principle and Paradigm; relationship semantics; normative force; Values; Creeds; establishment and collaboration contracts. **Accepted in direction** (R-6): "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." *Dispatch:* do not ratify D.1 option 1; V-A, V-C and I-A are separate decisions; guidance about a lifecycle is distinct from owning its execution. Axiom is no longer a separate Charter concept (the direction of 14 December, as relayed) | None. No representation of Principle, Creed or values now proposed is needed by any step below (*Parallax*) | The Open Book package (Charter pull request 762); Charter issue 16, re-scoped to the Values and Creeds undertaking with issue 725 as its umbrella and its decisions taken separately; [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
+| The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | The domain-model discussion |
+| The semantic collaboration contracts (D-A), who owns workflow artefacts (D-M) | None named | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Who holds the legality of a change of standing | None here; it is Events' and Core's | [Worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
 | Who owns the root checkout (*Triage:* Core issues 7909, 7919, 7974) | None here | Core |
 
@@ -237,6 +287,10 @@ They are kept where they are as history; they should not be worked to.
 | A release number as the condition for integrating | "No particular release number is inherently required" | **Accepted in direction** (R-4) |
 | The instruction of 12 December not to commission Core integration yet | Superseded on 14 December | **Decided** (R-2). Kept in its record as history |
 | This roadmap's earlier sentence that the first integration is "chosen from what the experiment shows" | The initial consumer and first capability are now ruled (R-3); the experiment stays worthwhile and is not a gate | **Accepted** for the consumer; **Candidate** for the reading of the experiment |
+| Offering reads as the first increment, and replacing the backing of `charter.offering.api` as a transfer of responsibility | "Explicitly supersede the earlier offering-read-first increment." The interface "does not mediate the principal operational governance delivery paths" | *Closeout*, §3, beside R-3; *Parallax* |
+| A long-lived successor integration branch | One product line | *Closeout*, §2 |
+| Commissioning read as adoption | Four separate decisions | *Closeout*, §1 |
+| Core's implicit adoption where nothing was selected, as something to reproduce | "Do not reproduce Core's historical implicit adoption behaviour merely for compatibility" | *Closeout*, §8 |
 | The First Light table of 1 December on this page | Overtaken: its five parts were a state on that day | Kept in the [dependencies](./charter-integration-dependencies.md#1-a-stable-independently-usable-charter) page |
 
 *Dispatch*, and *Triage* agrees: do not let the structure of a tracker
@@ -244,49 +298,48 @@ decide what the architecture means.
 
 ## 7. The next increment, and the progression after it
 
-Steps 1 to 3 are **accepted** (R-2, R-3, and R-4 in direction). Steps 4
-to 7 are the *Dispatch*'s intended progression; the rulings do not
-restate them. The sequence "expresses intended progression, not
-compulsory stages". A later step builds on an earlier one and does not
-wait for a sign-off.
+Steps 1 and 2 are **accepted** (R-2, and R-4 in direction). Step 3 is
+*Closeout*, §3, in place of the offering reads R-3 began with. Steps 4
+to 6 are the intended progression. The sequence "expresses intended
+progression, not compulsory stages".
 
 ```mermaid
 flowchart TD
     S1["1. An undertaking, with ownership<br/>and completion conditions"]
     S2["2. Consequential contract changes,<br/>then a named baseline"]
-    S3["3. Authoritative offering reads"]
-    S4["4. Effective governance consultation"]
-    S5["5. Establishment and activation authority,<br/>including project material"]
-    S6["6. A usable integrated baseline<br/>for our own use"]
-    S7["7. Direct consumption and<br/>alternative coordination"]
-    S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
-    S4 -. "combined into one increment where<br/>consultation depends on establishment" .- S5
+    S3["3. First increment: a project's governance<br/>established in Charter, consulted there,<br/>delivered to its consumers"]
+    S4["4. Existing projects carried over;<br/>the Python governance machinery retired"]
+    S5["5. A usable integrated baseline<br/>for our own use"]
+    S6["6. Direct consumption and<br/>alternative coordination"]
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6
+    AD["Adopting Charter as an operational<br/>dependency of the product:<br/>the Architect's decision, not yet taken"]
+    AD -. "before the product depends on it" .-> S3
     DR["Domain refinement, alongside"]
+    DR -.-> S3
     DR -.-> S4
-    DR -.-> S5
 ```
 
-*Step 1 is commissioned. Step 2 may proceed now. Step 3 is the first
-increment that moves a responsibility.*
+*Step 1 is commissioned. Step 2 and the building of step 3 may proceed
+now. Nothing here adopts Charter into the product.*
 
 | Step | What it is | Notes |
 |---|---|---|
-| 1 | **The Charter integration undertaking**, commissioned under Charter epic 768 (**Decided**, R-2). "[The Architect's delegate] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement." *Dispatch:* ratification, consequential allocation and publication are the Architect's | The debrief of 12 December gave the order as commitment first, "Then commission". The ruling commissions first and keeps the obligation: the transfer "must rely on a suitable established contract and qualified baseline" |
-| 2 | Settle the contract changes of section 3, then select the baseline (**accepted in direction**, R-4) | Cheap while unwired. "Exact baseline selection and publication remain separately decidable" |
-| 3 | **The first increment: offering reads** (**Accepted**, R-3). "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." *Dispatch:* through `charter.offering.api` and the generated client | *Observed* as the cleanest place to cut; the cost of migrating its callers was not measured |
-| 4 | Consultation: what applies, preserving applicability, enforcement, considerations, selection and provenance | The check from Core issue 7908 applies |
-| 5 | Establishment and activation authority as Charter's ADR-0084 intends, including project material | Needs the ownership questions of section 5. Charter issue 452 is placed here |
-| 6 | An integrated baseline usable for our own work | |
-| 7 | Consumers that use Charter directly, and coordination by other means | Independent utility, exercised |
+| 1 | **The Charter integration undertaking**, commissioned under Charter epic 768 (**Decided**, R-2). "[The Architect's delegate] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement." *Dispatch:* ratification, consequential allocation and publication are the Architect's | "Preparation and contribution do not constitute product adoption" (*Closeout*, §1) |
+| 2 | Settle the contract changes of section 3, then select the baseline (**accepted in direction**, R-4) | Cheap while unwired. Local, identified builds are enough to develop against; a published offering baseline is needed for qualification and is the Architect's to release (*Closeout*, §7) |
+| 3 | **The first increment** (*Closeout*, §3): "Establishing project governance in Charter, consulting it from Charter and delivering the resulting guidance to actual operational consumers." Registration, retrieval and client preparation are supporting activities inside it; their order is the undertaking's | A fresh project may go first (*Closeout*, §4). "Do not introduce another facade solely to manufacture a nominal integration seam." The guarantee from Core issue 7908 applies |
+| 4 | Existing projects are carried over, and the superseded Python governance machinery is retired | This ends the transition of section 3. Needs the ownership questions of section 5 for project material |
+| 5 | An integrated baseline usable for our own work | |
+| 6 | Consumers that use Charter directly, and coordination by other means | Independent utility, exercised |
 
-"Where consultation depends on establishment, combine the two into one
-increment rather than allow a competing interpretation."
-
-**Roles in the whole** (*Dispatch*): Spec Kitty stays the product
-that aggregates and distributes. Core provides coordination and tooling.
-Charter provides establishment and consultation that are useful on their
-own. An integrated distribution does not mean that every interaction is
-mediated through Core. Events stays separate.
+**Roles in the whole** (*Closeout*, §6). The aggregating product
+"provides convenient product composition and provisioning. It does not
+own the constituent domains." The Core command line coordinates,
+executes and consumes governance. Charter provides intellectual
+provision, the establishment of governance and contextual resolution.
+Open Packs publishes and distributes intellectual offerings
+independently. The aggregating product acquires the components,
+provisions the service and initiates the registration of offerings.
+Events stays separate.
 
 **What each increment records** (*Dispatch*): the responsibilities
 transferred, the mechanisms retired, the guarantees preserved, the
@@ -302,7 +355,7 @@ Ruled on 14 December 2026
 |---|---|---|---|
 | R-1 | **Accepted** | "Ratify Core #8039's re-scoped release gate. Legacy release qualification and successor integration remain distinct undertakings." | Sections 1 to 3 |
 | R-2 | **Accepted; earlier restriction superseded** | "Commission the integration undertaking now under Charter epic #768." "This does not waive the compatibility obligation." "The Legacy release undertaking remains independent. Events integration remains deferred." "No publication authority is implied." | Sections 1 and 7 |
-| R-3 | **Accepted** | "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." | Sections 1, 3 and 7 |
+| R-3 | **Accepted**; its "beginning with" since superseded (*Closeout*, §3) | "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." | Sections 1, 3, 6 and 7 |
 | R-4 | **Accepted in direction** | "Select an identifiable, reproducible baseline and matching contract, client, service and intellectual material." "Exact baseline selection and publication remain separately decidable." | Section 3 |
 | R-5 | **Accepted in principle** | "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open" | Section 5 |
 | R-6 | **Accepted in direction** | "Continue domain refinement alongside integration." "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." | Sections 4 and 5 |
@@ -317,6 +370,8 @@ here and in the source record, because D1 to D10 already name rulings of
   reconciled with this page.
 - For each increment, a description of the responsibility that moved and
   the guarantees relied on. An increment does not wait for it.
+  **Candidate:** it is written for what that increment moves, when it
+  is scoped, and not ahead of a consumer.
 - The domain refinement of section 5, in
   [design sessions](../handbook/design-sessions.md), with what the
   increments teach brought in as evidence.
@@ -337,8 +392,9 @@ changes with the rulings of 14 December:
 - The manual experiment remains an investigative technique, "not a
   mandatory waiting period", as the direction always said. It no longer
   sits between Charter and the first integration.
-- The initial consumer and the first capability are ruled, not left to
-  the experiment.
+- The initial consumer is ruled, not left to the experiment. The first
+  capability was ruled as offering reads and, the same day, redirected
+  to establishment and consultation (section 7).
 
 The [inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks)
 of 29 November holds a still earlier provisional sequence, kept as a
@@ -367,6 +423,12 @@ Left out on purpose; leaving them out decides nothing about them.
   tracker restructuring." The detail of that restructuring given in
   section 6 is the dispatching session's account; the tracker was not
   read.
+- The reconciliation of the evening was made by the session that wrote
+  the Parallax synthesis, from the closeout dispatch as the dispatching
+  session recorded it. That dispatch is the delegate's account of what
+  the Architect approved; this page has no record of it in the
+  Architect's words. Statements marked *Parallax* are that research's,
+  much of it relayed.
 - Nothing was run. Statements about Core and Charter are the check's, at
   its pins, and carry its limits: counts from git, not the tracker; two
   sub-readers; nothing built.

@@ -46,6 +46,9 @@ decision, and nothing is approved.
   of first increment to the Architect. Its section 11 compares the
   operational findings recorded in a source export relayed later still,
   and asks first that the afternoon's decisions be recorded on `main`.
+  Sections 12 and 13 note the operational runner's own record and the
+  closeout dispatch of the evening, after which the roadmap page was
+  corrected in the same pull request.
 - [Proposed dispositions of the open issues](issue-dispositions.md): one
   row for each of the eleven issues, with evidence. Nothing in the
   tracker was changed.
@@ -53,8 +56,8 @@ decision, and nothing is approved.
   the tracker held at `c390458`, before A and B reported. No dispositions.
 - [Commission B: a high-scrutiny review of the intended architecture](b-adversarial-review.md):
   written by the session given commission B and brought here unchanged
-  from its branch `research/parallax-b` at `bc04b3c`, with its two addenda
-  of the afternoon. Twenty-one
+  from its branch `research/parallax-b` at `b2410fd`, with its two addenda
+  and a closing note. Twenty-one
   findings, with alternatives, the decisions it puts to the Architect and
   the roadmap consequences it draws. It had not read commission A's
   report, Core or Events.
