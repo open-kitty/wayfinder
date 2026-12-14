@@ -968,9 +968,8 @@ commissioned. But a reader of `main` cannot know any of it. The roadmap
 there says that step 3 "is the first increment that moves a
 responsibility" and that step 2 "may proceed now", with no decision
 between them. On `main` there is today no record of decision B, of
-"equivalent offerings", of the product composition, or of the
-positioning the rulings call "Drawbridge", which pull request 51 removes
-because it has no record here. The export holds all four.
+"equivalent offerings", or of the product composition. The export holds
+all three.
 
 ### What changes in this page
 

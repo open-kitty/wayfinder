@@ -38,7 +38,8 @@ decision, and nothing is approved.
 
 - [Synthesis, roadmap delta and decision agenda](synthesis.md): the
   executive debrief; A and B compared, with their disagreements
-  explained; seven proposed changes to the roadmap, none applied; what
+  explained; seven proposed changes to the roadmap, none applied by the synthesis
+  itself (section 13 records the later correction of the roadmap); what
   can stay open and what prevents a transfer; a decision agenda; what to
   remove or leave alone; what the architectural stack contributed; and
   the manifest of sources and revisions. Its section 10 reassesses all
