@@ -351,7 +351,7 @@ cannot hold without it.
 
 | Step of the roadmap | Depends on | Label |
 |---|---|---|
-| An integration undertaking | Commissioned under Charter epic 768, with operational realisation and qualification [the Custodian]'s and architectural reconciliation the Architect's delegate's. The instruction of 12 December not to commission is superseded | Ruled (R-2) |
+| An integration undertaking | Commissioned under Charter epic 768, with operational realisation and qualification [the Architect's delegate]'s and architectural reconciliation the Architect's delegate's. The instruction of 12 December not to commission is superseded | Ruled (R-2) |
 | | The Charter tracker restructured to match: a milestone "Integration (responsibility transfer)"; the "4.x cutover" milestone closed. On 14 December the triage had found no integration epic and milestones describing the retired plan | Relayed with the rulings; Triage for the earlier state |
 | A named baseline | One Charter revision that can be qualified. No service release has followed rc.3, and the contract changed 22 times in three days, 11 of them breaking | Check |
 | | "Resolve consequential changes before making the relevant compatibility commitment." Which: the per-worktree headers and the pack-only fingerprint of Charter issue 127; the start interface and token naming; rulings on Charter issues 130, 133 and 724 | Ruled (R-4, in direction); Dispatch; Triage |

@@ -1,6 +1,6 @@
 ---
 title: Reconciliation with the Evolutionary Bridge research
-description: "The reference reconciled with the Custodian lab's findings: rejection and stale transitions, placement, the Events contract, prompt rendering, one open allocation."
+description: "The reference reconciled with the findings of the lab of the Architect's delegate: rejection and stale transitions, placement, the Events contract, prompt rendering."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Changelog
@@ -24,11 +24,11 @@ related:
 ## What was added
 
 - **A reconciliation record** in the research section, beside the
-  Custodian lab's synthesis and debrief:
+  synthesis and debrief of the lab of the Architect's delegate:
   [reconciliation with the reference](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md).
   It holds what was observed, reported and relayed, five traces for
   rejection and stale transitions, the lab's corrected hypotheses, a
-  referral to the Architect and a handover note for the Custodian.
+  referral to the Architect and a handover note for the Architect's delegate.
 - **This change also carries the lab's research itself** (the synthesis
   and the debrief), which had not landed. They are another session's
   records and are unchanged, apart from one line added to their index.
@@ -68,7 +68,7 @@ related:
 ## Limits
 
 Written by one agent session from source read at pinned revisions and
-from research. Nothing was executed. The Custodian's handover was
+from research. Nothing was executed. The handover by the Architect's delegate was
 supplied by the operator to another session and not read by this one:
 the ratification on Core issue 8177, the direction on asset precedence
 and the lab's list of disproved hypotheses are cited from it as quoted

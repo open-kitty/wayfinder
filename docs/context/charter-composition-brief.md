@@ -31,7 +31,7 @@ related:
 
 ## Preference-driven Charter composition — design exploration
 
-The attached design proposal was developed jointly by the Architect and [an adviser] ([the Navigator]), following the Wayfinder Charter proposal trial.
+The attached design proposal was developed jointly by the Architect and [an adviser] ([the Architect's delegate]), following the Wayfinder Charter proposal trial.
 
 The Architect endorses the design direction. The detailed semantic model, metadata schema, interaction design and responsibility allocation remain subject to design and review.
 

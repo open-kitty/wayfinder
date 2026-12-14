@@ -20,7 +20,7 @@ decision; decisions belong to the Architect.
 **Pins.** Core `230580366` (`origin/main`, 13 December 2026); Wayfinder
 `c915394`. Pack content as fetched into Core at its pins; the Open Packs
 repository itself was not read.
-**Method.** One Custodian lab runner, no delegate, no independent review. It
+**Method.** One runner from the lab of [the Architect's delegate], no delegate; its own checks were the only review. It
 read Core's gates, CI configuration, guidance and commit record, and the
 Crime Scene and Evolutionary Bridge records here. No new experiment was run;
 one observation was made in the course of other work (Core PR #8189).

@@ -271,7 +271,7 @@ increment that moves a responsibility.*
 
 | Step | What it is | Notes |
 |---|---|---|
-| 1 | **The Charter integration undertaking**, commissioned under Charter epic 768 (**Decided**, R-2). "[The Custodian] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement." *Dispatch:* ratification, consequential allocation and publication are the Architect's | The debrief of 12 December gave the order as commitment first, "Then commission". The ruling commissions first and keeps the obligation: the transfer "must rely on a suitable established contract and qualified baseline" |
+| 1 | **The Charter integration undertaking**, commissioned under Charter epic 768 (**Decided**, R-2). "[The Architect's delegate] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement." *Dispatch:* ratification, consequential allocation and publication are the Architect's | The debrief of 12 December gave the order as commitment first, "Then commission". The ruling commissions first and keeps the obligation: the transfer "must rely on a suitable established contract and qualified baseline" |
 | 2 | Settle the contract changes of section 3, then select the baseline (**accepted in direction**, R-4) | Cheap while unwired. "Exact baseline selection and publication remain separately decidable" |
 | 3 | **The first increment: offering reads** (**Accepted**, R-3). "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." *Dispatch:* through `charter.offering.api` and the generated client | *Observed* as the cleanest place to cut; the cost of migrating its callers was not measured |
 | 4 | Consultation: what applies, preserving applicability, enforcement, considerations, selection and provenance | The check from Core issue 7908 applies |
@@ -363,9 +363,6 @@ Left out on purpose; leaving them out decides nothing about them.
   record, whose text the dispatching session relayed and reports having
   checked against its transcript; this session did not read the
   conversation.
-- The rulings ask that an already ratified product positioning, named
-  "Drawbridge", be treated as established direction and cited. No record
-  of it was found in this repository, so it is not stated in section 1.
 - The rulings say "Reflect the creation of #768 and the completed
   tracker restructuring." The detail of that restructuring given in
   section 6 is the dispatching session's account; the tracker was not

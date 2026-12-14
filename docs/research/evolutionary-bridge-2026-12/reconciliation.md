@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Evolutionary Bridge: reconciliation with the reference"
-description: "What the Custodian lab's findings change in Wayfinder's reference, what they leave alone, traces for rejection and stale transitions, a referral and a handover note."
+description: "What the delegate lab's findings change in Wayfinder's reference, what they leave alone, traces for rejection and stale transitions, a referral and a handover note."
 doc_status: draft
 updated: 2026-12-13T00:00:00Z
 type: Context
@@ -22,8 +22,8 @@ related:
 
 > [!NOTE]
 > **Research record.** Prepared on 13 December 2026 for Operation Clear
-> Bearings. It reconciles Wayfinder's reference with the Custodian lab's
-> research in this folder and with what the commission relayed of the
+> Bearings. It reconciles Wayfinder's reference with the
+> research of the lab of the Architect's delegate in this folder and with what the commission relayed of the
 > lab's later work. It is evidence and proposal. Nothing here is decided
 > by it, every refinement it proposes is **Candidate**, and nothing was
 > executed.
@@ -39,7 +39,7 @@ related:
 | Fifteen Core issues and pull requests (#8177, #8178, #8176, #8162, #8169, #8149, #8171, #8172, #8152, #8180, #8096, #8167, #5411, #8179, #5630) | *Reported.* Read by a helper session from the public pages on 13 December; quotations from them are short and were not re-read by this session | As the pages stood that day |
 | The commission, a condensation by the dispatching session of a message from the Architect's delegate | *Relayed.* Where a statement below has no other source it is marked **relayed** | Not a document in any repository |
 | The lab's working records in the Core repository: `custodian-lab/unfinished-business/`, chiefly `phase-2/stream-B.md` | *Reported.* Read by this session for section A | `spec-kitty` branch `claude/jolly-noether-nsp4d6` at `0ae19544` |
-| The Custodian's handover to the Architect's delegate, and supporting records, supplied by the operator on 13 December 2026 | *Relayed.* Supplied to the dispatching session as reference, not to be copied here; this session received a condensation and did not read them. The handover says of itself: "I have not independently reproduced the latest runtime findings or inspected live PR heads." | Not in any repository |
+| A handover between the Architect's delegates, and supporting records, supplied by the operator on 13 December 2026 | *Relayed.* Supplied to the dispatching session as reference, not to be copied here; this session received a condensation and did not read them. The handover says of itself: "I have not independently reproduced the latest runtime findings or inspected live PR heads." | Not in any repository |
 
 **What rests on the operator-supplied records.** This session did not
 read them; the passages below are as the dispatching session quoted them.
@@ -403,7 +403,7 @@ Not referred: the four implementation questions under section C, the
 ownership of #8176 and the remaining relayed items. None needs
 architectural authority.
 
-## Handover note for the Custodian
+## Handover note for the Architect's delegate
 
 For [the Architect] to relay.
 

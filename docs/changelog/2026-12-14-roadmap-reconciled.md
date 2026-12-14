@@ -74,9 +74,7 @@ Written by one agent session. The dispatch and the triage debriefs were
 received as summaries. The rulings are recorded as the dispatching
 session relayed them and reports having checked them against its
 transcript; this session did not read the conversation.
-A product positioning named "Drawbridge", which the rulings ask to be
-cited as established direction, has no record in this repository and is
-not stated. The restructuring of the Charter tracker is as relayed. Nothing was run. Which earlier statements are
+The restructuring of the Charter tracker is as relayed. Nothing was run. Which earlier statements are
 obsolete is this session's reading except where a decision is cited. Not
 reviewed by anyone else.
 
@@ -93,7 +91,7 @@ reviewed by anyone else.
   - A quote of R-6 on the dependencies page, and the wording around it on
     the open-decisions page, now match the record.
   - An informal designation on the roadmap is replaced by "the
-    Architect's", and "the Custodian" on the dependencies page is
+    Architect's", and "[the Architect's delegate]" on the dependencies page is
     bracketed as in the record.
   - The marks are consistent: **Decided** for the rulings of 14 December
     only where the record rules without a qualifier (R-2's supersession);

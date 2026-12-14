@@ -346,7 +346,7 @@ window.
 
 The steer relayed with this commission asks that integration prerequisites
 be kept apart from improvements worth doing for their own sake. It gave an
-example from the Custodian undertaking, recorded here as experiential
+example from the undertaking of the Architect's delegate, recorded here as experiential
 evidence [T]: the bounded completion criteria for rc9 were read as barring
 ordinary contributions from integrating, and that reading was corrected.
 Mandatory release work defines when the release is complete. Qualified
