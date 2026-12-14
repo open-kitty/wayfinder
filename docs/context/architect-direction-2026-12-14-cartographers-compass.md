@@ -5,11 +5,12 @@ doc_status: draft
 updated: 2026-12-14T00:00:00Z
 type: Context
 kind: Reference
-tags: [direction, source-record, commission, principle, creed, charter, authority, coordination]
+tags: [direction, source-record, commission, principle, creed, charter, authority, coordination, responsibility-boundaries]
 authors:
   - The Architect
 related:
   - context/founding-sources
+  - context/architect-rulings-2026-12-14-roadmap-and-integration
   - context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-clarification-2026-12-12-ai-assisted-establishment
@@ -53,12 +54,20 @@ related:
 > commissions no service, adds no mandatory integration stage and
 > ratifies no outstanding architectural question.
 >
+> **Two supplements follow the commission** on this page, relayed by the
+> same session later the same day while the work was in progress: a
+> [clarification by the Architect on Principles and Axioms](#supplement-1-principles-and-axioms),
+> which "supersedes references to Axiom as a distinct Charter concept in
+> sections 3 and 14 of the commission", and a
+> [steer by the delegate on responsibility boundaries](#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage).
+> The commission's text above them is left as given: read its Axiom row
+> and its diagram brief A with the first supplement.
+>
 > **How it stands beside the rulings of the same day.** The Architect's
-> rulings of 14 December 2026 on the roadmap say, under R-6: "No blanket
+> [rulings of 14 December 2026 on the roadmap](./architect-rulings-2026-12-14-roadmap-and-integration.md)
+> say, under R-6: "No blanket
 > ratification of the outstanding Principle, Values, Creed or
-> relationship-semantics proposals is implied." Those rulings are
-> recorded by Wayfinder pull request 50, which had not landed when this
-> page was written. This commission establishes named points of
+> relationship-semantics proposals is implied." This commission establishes named points of
 > conceptual direction and leaves representation, relationship vocabulary
 > and schema undecided in its own words. The order in which the two were
 > given was not stated to the session that prepared this page.
@@ -630,3 +639,170 @@ evidence", feed "Research · Grounding · Writing: Reconcile, challenge
 and formalise", which produces two outputs: "Coherent reference:
 Documentation and diagrams" and "Architectural referrals: Questions and
 suggestions".
+
+## Supplement 1: Principles and Axioms
+
+Relayed by [the dispatching session] as "STEER 1 (Architect)", one of
+"two supplementary steers from the Architect and [the Architect's
+delegate], verbatim", in a message queued at 11:58 UTC on 14 December
+2026 and read by the preparing session at 12:16 UTC, after its first
+draft was pushed. The text below is unchanged; its title line is made a
+heading.
+
+### Supplementary conceptual clarification — Principles and Axioms
+
+Recognise Principle as the foundational intellectual proposition guiding reasoning and behaviour, expressing the philosophy underpinning practices, techniques, paradigms and ideologies.
+
+Do not retain Axiom as a separate first-class concept in the Charter domain model.
+
+Foundational beliefs and assumptions may be expressed through Creeds, principles or supporting intellectual material where appropriate.
+
+Reconcile this simplification with the Sense-making meta model. Distinguish the philosophical concepts recognised by that model from the concepts requiring explicit representation within Charter.
+
+Amend the intellectual relationship diagrams and conceptual definitions accordingly.
+
+Highlight any meaningful semantic distinction that would be lost through removing Axiom, rather than silently discarding relevant intellectual content.
+
+This clarification supersedes references to Axiom as a distinct Charter concept in sections 3 and 14 of the commission.
+
+## Supplement 2: Responsibility boundaries and prevention of domain leakage
+
+Relayed in the same message as "STEER 2", signed by [the Architect's
+delegate]. The text is unchanged apart from the neutral designation; its
+two title lines and its section titles are made headings, and its
+bulleted lists are set as lists.
+
+### Operation Cartographer's Compass — Supplementary architectural steer
+
+Responsibility boundaries and prevention of domain leakage
+
+Strengthen the domain descriptions and correlation views by explicitly identifying both positive responsibilities and negative responsibility boundaries.
+
+The Architect particularly wishes to prevent organisational authority, operational coordination and Events responsibilities from leaking into Charter.
+
+#### Charter
+
+Charter owns the representation, establishment and deterministic contextual resolution of intellectual governance.
+
+It may express expected behaviours, restrictions, required practices, verification expectations and intellectual guidance concerning operational lifecycles.
+
+It does not thereby own:
+
+- Organisational accountabilities and responsibility assignments.
+- Delegation of operational decision authority.
+- Trust assessment or actor competence assessment.
+- Operational decision routing or approval workflows.
+- Execution of prescribed practices.
+- Operational adherence verification or enforcement.
+- Mission progression.
+- The historical record of operational occurrences.
+
+Application and enforcement remain consumer-side responsibilities for now.
+
+Charter retains responsibility for its own access controls, information integrity, governance establishment authority, revision history and deterministic resolution guarantees.
+
+#### Organisational problem domain
+
+Recognise the prospective organisational capability concerned with accountabilities, responsibilities, operational frames, delegated decision authority and authorised exceptions.
+
+It is distinct from Charter's intellectual and contextual governance responsibilities.
+
+Do not assume Charter must mediate access to this information.
+
+Do not introduce a mandatory trust-scoring, competence-classification or organisational hierarchy model.
+
+#### Events problem domain
+
+Events preserves evidence of what occurred, including consequential decisions and their provenance.
+
+Recording an assertion, decision or authorisation is distinct from possessing the authority to establish it.
+
+Do not allocate operational decision authority to Events merely because it records decisions.
+
+Distinguish event admissibility, domain legality, actor authorisation and historical evidence.
+
+Distinguish Events from the event bus or transport mechanisms through which information is exchanged.
+
+#### Undertaking and higher-level coordination
+
+Distinguish the pursuit of an objective from the establishment, prioritisation and coordination of collective objectives.
+
+A goal is not automatically a commissioned Mission.
+
+Recognise initiative relationships, cross-undertaking dependencies, commissioning and collective oversight without prescribing a portfolio-management service.
+
+Preserve recursive composition and independently progressing undertakings.
+
+#### Other recognised domains
+
+Retain and reconcile existing workspace, execution environment, harness and other domain responsibilities.
+
+Do not replace the existing architectural landscape with only the domains emphasised in the latest discussion.
+
+#### Cross-domain collaboration
+
+Explicitly distinguish:
+
+- Information ownership from information consumption.
+- Intellectual relationships from normative establishment.
+- Contextual applicability from actor-assessed suitability.
+- Responsibility from decision authority.
+- Competence from delegated discretion.
+- Governance prescription from operational enforcement.
+- Decision authority from decision recording.
+- Current governance from historical evidence.
+- Objective establishment from objective pursuit.
+- Logical responsibilities from technical realisations.
+
+Information may be exchanged or referenced across boundaries without transferring ownership.
+
+Consumers may independently consult multiple capabilities. Charter must not become a universal governance and organisational context aggregator.
+
+#### Independent utility and optional composition
+
+A recognised problem domain does not automatically warrant a dedicated technical component.
+
+Where a specialised capability is absent, its responsibilities may be fulfilled through people, working agreements, documentation, existing tools or external systems.
+
+Do not allocate an unrelated responsibility to an existing service merely because the intended independent capability is not yet implemented.
+
+#### Grounding assignment
+
+Review existing documentation and relevant implementation evidence for actual or potential responsibility leakage, especially:
+
+- Charter lifecycle declarations, guards and emits.
+- Workflow-related intellectual artefacts.
+- Statement-level normative authority.
+- Organisational role and authority references.
+- Activation versus operational execution.
+- Events decision points and approval semantics.
+- Mission commissioning and objective ownership.
+- Asset provisioning and selection.
+
+For each material concern, distinguish:
+
+1. Legitimate representation or consultation.
+2. Actual ownership of a responsibility.
+3. Incidental implementation coupling.
+4. Unresolved semantic allocation.
+5. A genuinely useful shared capability.
+
+Do not recommend relocation or extraction merely because a concept appears in more than one domain.
+
+Raise consequential conflicts, ambiguities and alternative allocations for architectural review. Do not silently resolve them.
+
+Update the domain correlation diagrams accordingly, showing semantic collaboration without introducing unsupported runtime dependencies or mandatory central coordination.
+
+This clarification strengthens the existing commission. It does not authorise implementation, new services or additional integration prerequisites.
+
+— [the Architect's delegate]
+
+### The diagram given with the supplements, as relayed
+
+[The dispatching session] described an image as the Architect's and
+gave this transcription; the image was not passed on and is not
+committed. Title: "Complementary knowledge, distinct authority". At the
+top are two boxes: Charter ("What ought to be done?") and Organisational
+("Who may decide?"). Both feed into the centre box, Actor / Consumer
+("Judgement and application"). The centre box connects down to Mission
+("What are we pursuing?") and Events ("What actually happened?").
