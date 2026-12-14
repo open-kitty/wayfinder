@@ -917,3 +917,94 @@ after a stable Legacy release. Second, the comparison this report
 could not make with the Custodian's laboratory findings (section 1)
 is partly made by the first table here: where the two overlap, on the
 seam and on default activation, they agree.
+
+## 12. After the First Contact evidence file
+
+*Note of 14 December 2026, about 17:00 UTC. Sections 1 to 11 are kept
+as written at `df125feb`.* The dispatching session supplied a relayed
+evidence file, "Operation Parallax — First Contact evidence transfer"
+(below, "the evidence file"), assembled read-only outside this
+repository and not committed here. It holds the First Contact runner's
+messages, passages of an earlier integration note ("E7") and of the
+Custodian's laboratory records, and its own interpretation, which it
+marks apart from the originals. Read here: its sections 2 to 4, 6 and
+7. Its section 5 and appendices were not read. All of it is relayed
+[T].
+
+### Corrections to section 11
+
+Section 11 summarised the runner's result from a secondhand line. The
+originals say less, and the summary overstated twice.
+
+| Section 11 said | The evidence file records (sections 3.1 and 4.1) | Corrected reading |
+|---|---|---|
+| A fresh default activation "returned zero artefacts"; "an adopter who selects nothing has nothing in force" | After the `default` preset on a fresh activation, 6 artefacts were in force. The action contexts for specify, implement and review each returned no artefacts and an empty skipped report | Not nothing in force: six. What was empty is the context an actor would be given for an action |
+| "in Core the same default yields 38 directives" | The 38 is cited from the run in Core issue 8018, not measured by the runner; it counts directives only, against "artefacts" on the service side | Not like for like, and not measured in the same run. The direction of the difference stands; the figures do not compare |
+| The runner "found" the pack revisions mutually incompatible | Core's inability to load current Open-Packs is from the earlier note and a repository instruction file, "not re-run"; no command is recorded for Charter refusing the tree Core pins | Reported, partly from reading. The A-2 enrichment in section 11 is weaker than written |
+
+One conclusion of section 11 holds with the corrected facts and can be
+put more exactly. Section 4 left open whether the built-in `default`
+preset, described in Open-Packs as "Every built-in artifact is
+effective", binds an adopter to everything. On one local run it did
+not: six artefacts were in force. The preset's description is
+therefore not what the service did.
+
+### A-1: the counts, defined
+
+The evidence file's section 6.1 notes that this report's definitions
+were not available to it. They are:
+
+- **"No consumer in the command line"** counts modules that import
+  `charter.offering.api` directly, at Core `55a30704`: five, all inside
+  `src/charter` [O]. The earlier note records the same five. The
+  runner's "three" counts something else: command-line journeys whose
+  content is served by those symbols through the facades. Both are
+  right under their own definition.
+- **349** counts import lines from `charter.activation` in
+  `src/specify_cli` [O]. The runner's 98 counts files, at an earlier
+  revision. Neither confirms the other.
+- **"About 160 names"** is the 12 names the top-level facades take
+  through `offering.api` plus 149 they take from offering internals
+  [S]. It is not the 80 re-exports of `charter/activation/api.py` that
+  the earlier note counts.
+
+No figure here contradicts one there once the units are kept apart.
+
+### A-1: two qualifications
+
+- **The gates see imports, not paths.** Section 2 said the offering
+  internals "are sealed from consumers" and cited the boundary gates
+  as support. The runner records direct filesystem scans of the pack
+  tree and of `src/charter/offering` from several places in Core that
+  "no architectural gate sees". Sealed against imports, then, and not
+  against reading the files. This was not re-checked here.
+- **The module never claimed to be a runtime boundary.** The evidence
+  file's section 6.3 makes the point section 2 quoted without drawing:
+  the docstring says "not as a runtime door". What overstated the seam
+  was the plans that named it, in Core and then in the direction check
+  and roadmap. A-1 is a finding about those descriptions, not a defect
+  of the module.
+
+### What it adds to other findings
+
+- **A-10.** The runner's prepared journey rendered an implement
+  context of 88 items at about 76 KB, against a context budget of
+  40 KB in Core today. [I] Rendering and budget stay with the
+  consumer, as section 2 said, and the #7908 guarantee, complete or
+  marked incomplete, is tested by the first real consultation.
+- **A-5, the same kind of obligation.** A Mission type not in force
+  answers successfully with no artefacts. The runner's adapter refuses
+  that as not established. [I] Like a self-declared inapplicable mark,
+  an empty answer is something the consumer must not read as "nothing
+  applies".
+- **Section 10.** The dispatch's "only the foundational pack is
+  registered by default" cannot be done through registration today:
+  the service refuses to register a built-in-level pack, which
+  agrees with section 3 ("built-in packs do not" register), and the
+  runner placed the files instead. That is a contract matter already
+  with the undertaking.
+
+### What does not change
+
+The findings of sections 2 to 5 made at source, the table of findings,
+and the classification of contradictions in section 11.
