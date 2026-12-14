@@ -10,6 +10,7 @@ tags: [research, roadmap, decisions, issues, parallax]
 related:
   - research
   - research/operation-parallax-2026-12/inventory
+  - research/operation-parallax-2026-12/b-adversarial-review
   - plans/roadmap
   - plans/open-decisions
   - context/architect-rulings-2026-12-14-roadmap-and-integration
@@ -25,11 +26,17 @@ open issues (C). Evidence and advice. Nothing here is architecture or a
 decision, and nothing is approved.
 
 > [!NOTE]
-> **In progress.** Only the inventory is written. The pages for A and B
-> are added when those commissions report, with their authorship stated;
-> the synthesis, the roadmap delta, the issue dispositions and the
+> **In progress.** The inventory and commission B's review are here. The
+> page for A is added when that commission reports, with its authorship
+> stated; the synthesis, the roadmap delta, the issue dispositions and the
 > debrief follow them. The three sessions were started by one dispatching
 > session and are not independent corroboration of one another.
 
 - [Inventory](inventory.md): what the roadmap, the decision register and
   the tracker held at `c390458`, before A and B reported. No dispositions.
+- [Commission B: a high-scrutiny review of the intended architecture](b-adversarial-review.md):
+  written by the session given commission B and brought here unchanged
+  from its branch `research/parallax-b` at `d1e0477`. Twenty-one
+  findings, with alternatives, the decisions it puts to the Architect and
+  the roadmap consequences it draws. It had not read commission A's
+  report, Core or Events.
