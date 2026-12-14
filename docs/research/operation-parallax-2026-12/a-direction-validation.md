@@ -740,3 +740,90 @@ description.
 5. **No decision is asked** on Axiom, on lane legality, on the
    lifecycle schema's owner, or on Events. The evidence supports the
    direction or the existing open question as it stands.
+
+## 10. After the 14 Dec conceptual-centre dispatch
+
+*Addendum of 14 December 2026, about 15:40 UTC. Sections 1 to 9 are
+kept as written at `33b81c18`.* After this report was pushed, the
+dispatching session relayed a dispatch from the Architect's delegate,
+"Charter's conceptual centre", recorded verbatim at Wayfinder commit
+`42b557bd`, file `dispatch/2026-12-14-k4-charters-conceptual-centre.md`
+[O]. It defines a Charter as "an established way of working pertaining
+to a particular organisational or operational context, made available
+as governance and guidance to actors", asks for "equivalent offerings,
+not identical implementations", and recommends "a meaningful
+fresh-project establishment-and-consultation journey" as the initial
+responsibility-transfer increment "rather than replacement of an
+operationally insignificant offering interface". The dispatching
+session states that R-3 remains the ruling of record [T]. No new
+reading of the repositories was done for this addendum; it re-reads the
+evidence above.
+
+### Where an assessment changes
+
+| Finding | Earlier assumption | Consequence of the dispatch | Finding and recommendation now |
+|---|---|---|---|
+| A-1 | The first increment is offering reads (R-3) | If the recommended journey is adopted, the offering seam is no longer the first cut | **Finding stands**, and is evidence for the dispatch's phrase: the named module carries twelve names and has no command-line consumer. It is evidence against the phrase if "offering interface" means the facades, which carry 203 import lines and are not insignificant. **Recommendation changed:** "restate step 3" (section 9) applies only if R-3's offering reads stay first. Architect question 1 becomes: which of the two is the first increment |
+| A-10 | Core's activation package is a note for later increments | It becomes the centre of the first one. Establishment and consultation in Core are the interview, compiler and synthesiser, the context rendering and 349 import lines, with 227 internal reaches frozen as a baseline | **Finding stands; its timing moves to the first increment.** The split in section 2's table (what is Charter's, what stays Core's own application) is what such a journey has to draw first |
+| A-2 | Offering reads need little of what is unreleased | Establishment and consultation need activation writes, scoped tokens, applicable environments and body reads through the client. All are later than rc.3, and the last is hours old | **Finding stands and weighs more.** The baseline of R-4 has to cover more of the unreleased contract for this journey than for offering reads |
+| A-5 | A matter for a later consultation increment | Consultation is in the first increment | **Timing moves earlier.** A fresh project whose composer establishes its facts narrows the gap; the consumer's rule for a self-declared mark still has to be stated |
+| A-6 | To be settled before establishment is integrated, later | Establishment is first. The dispatch agrees that "registration and availability … do not automatically establish normative standing" and that registering the foundational pack and establishing a Charter "are distinct acts" | **Finding stands and is sharpened.** Two observed things now contradict agreed direction, not only candidate direction: the glossary's "activating the source pulls the target in", and the built-in `default` preset, "Every built-in artifact is effective". The dispatch also says not to settle the relationship vocabulary on this basis; a first journey can avoid the question by adopting only what is explicitly selected, and saying so |
+| A-4 | Needed before consultation consumes selection | Unchanged in substance. The conceptual centre gives no answer: who performs a step can be read as part of a way of working, and computing the choice is still a selection | **Stands.** A first journey need not consume either selection |
+
+A-3, A-7, A-8 and A-9 are unchanged. The dispatch restates the boundary
+A-3 found to hold.
+
+### Does the conceptual centre help
+
+**It improves coherence, on this evidence.** [I]
+
+- It explains what Charter already built. Adoption, force and
+  applicability as three facts (A-5) are the dispatch's intellectual
+  and normative concerns kept apart; Open-Packs' own ruling that force
+  is "a property of the adopting project's charter" says the same.
+- It names historical constraints the evidence had found one by one:
+  the asset tier order over local paths, the layout of the project pack
+  Core synthesises (Charter issue 452), the default preset, and the
+  `applies_to_languages` filter already removed. "Equivalent offerings"
+  releases a fresh-project journey from reproducing them.
+- "Project-local intellectual collections use the same Pack concept"
+  matches Charter, where organisation and project packs register [S],
+  and does not match Core's synthesiser output, which Charter's
+  documents say cannot register [S].
+- [P] The journey exists on Charter's side today: the quickstart and
+  the book-project demonstration are a fresh establishment followed by
+  consultation, and both ran here. Nothing comparable exists on Core's
+  side.
+
+**What it does not resolve, and one tension it creates.** [I]
+
+- **A fresh-project journey leaves existing projects on Core's Python
+  charter.** For a time there are then two sources of governance, by
+  kind of project. R-3 says "Transfer the responsibility and its
+  callers. Retire superseded mechanisms" and "Do not introduce a
+  permanent shadow, competing authority". The rulings also allow
+  "justified temporary transition mechanisms". Whether the recommended
+  journey is such a mechanism, and what ends it, is not said in the
+  dispatch. This is the one point where the recommendation and the
+  ruling of record need reconciling by the Architect, and it is a
+  better-posed question than A-1's was.
+- **"Normative qualification"** (an adopter qualifying an expectation
+  without copying the directive) is offered as a candidate. In the
+  evidence read here, applicability conditions and allowances are
+  authored in the pack, and Charter's conditional overrides replace
+  material [S]. Whether an adopter can today qualify a directive's
+  force without replacing it was not determined.
+- The arrangement by which the command line reaches a service
+  (section 2) is as unmade for this journey as for offering reads.
+- The lifecycle and guard kinds stay in Charter's pack contract. The
+  dispatch's "not an execution governance engine" is consistent with
+  how they are built (representation only), and leaves their owner as
+  open as before.
+
+### For the synthesis
+
+[R] Carry A-1 as evidence relevant to both candidate first increments,
+not as a call to restate step 3. Put the reconciliation of the
+dispatch's section 7 with R-3 to the Architect as a single question,
+with A-10, A-2 and A-6 as what each answer costs. Nothing here asks
+for new work or a further investigation.
