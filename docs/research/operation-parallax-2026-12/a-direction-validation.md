@@ -1,6 +1,6 @@
 ---
 title: "Operation Parallax A: is the ecosystem converging on the intended architecture"
-description: "Evidence report of 14 December 2026 on Core, Charter, Open-Packs and Events at pinned revisions, read against the conceptual direction of that day. Evidence and referrals only; nothing here is decided."
+description: "Evidence report of 14 December 2026 on Core, Charter, Open-Packs and Events at pinned revisions, read against the direction of that day. Evidence and referrals only."
 doc_status: draft
 updated: 2026-12-14T00:00:00Z
 type: Context
@@ -96,10 +96,10 @@ correct statement of its scope.** Several things can be left alone
 | spec-kitty/wayfinder | `c390458e21f4` | 14 Dec 2026, 12:03 UTC | — |
 
 **Landing status checked** [O]. Wayfinder pull request 49 (the
-[direction check](./direction-check-2026-12-14.md)) merged at 07:59 UTC
-as `0f5bf19c`; pull request 50 (the [roadmap](../plans/roadmap.md))
+[direction check](../direction-check-2026-12-14.md)) merged at 07:59 UTC
+as `0f5bf19c`; pull request 50 (the [roadmap](../../plans/roadmap.md))
 merged at 12:03 UTC as `c390458e`. The
-[rulings R-1 to R-6](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)
+[rulings R-1 to R-6](../../context/architect-rulings-2026-12-14-roadmap-and-integration.md)
 are on `main`.
 
 **The conceptual direction of 14 December** was read from the commission
@@ -155,7 +155,7 @@ are [S].
   Statements about those are from source.
 - **Fidelity to external sources is from memory** wherever a work is
   not in a repository, and is marked [M].
-- **The Custodian's laboratory findings were not consulted.** They were
+- **The laboratory findings of the Architect's delegate were not consulted.** They were
   requested from the dispatching session after these findings were
   formed and had not arrived when this page was committed. The
   comparison is left to the synthesis.
