@@ -44,9 +44,9 @@ sidebar:
 "A Charter is an established way of working pertaining to a particular
 organisational or operational context, made available as governance and
 guidance to actors undertaking work within that context." That sentence
-is the conceptual centre of this domain (*agreed direction, relayed*:
-[dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
-section 1). The Charter domain is the concern of knowing how work ought
+is the conceptual centre of this domain (**Decided**,
+[closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#9-q9--established-selected-and-in-force);
+it supersedes the definition of 8 December). The Charter domain is the concern of knowing how work ought
 to be done: what intellectual material is on offer, what way of working
 has been established for a context, and what of it informs or binds a
 piece of work there.
@@ -118,8 +118,9 @@ is an
 
 ## From intellectual material to practice
 
-*Agreed direction, relayed* ([dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
-sections 1, 2 and 5). "Charter is not primarily an artefact-selection
+From the [dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+sections 1, 2 and 5, whose definition and product composition the
+[closeout decisions](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md) confirm. "Charter is not primarily an artefact-selection
 system, pack-management system or execution governance engine. Those
 descriptions either concern supporting capabilities or extend beyond its
 intended responsibilities." Selecting, registering and composing packs
@@ -189,23 +190,20 @@ Two consequences for the rest of this page.
   [offering, selection and activation](#offering-selection-and-activation)
   and on [composition exchanges](#charter-composition-exchanges) describe
   how a Charter is arrived at and kept; they are supporting capabilities.
-- **Reading the material is a complete use.** Putting establishment at
-  the centre does not make it a precondition. The boundary ratified the
-  same day has Charter as "an independently useful intellectual
-  library" as well as a means of establishing governance, and someone
-  who reads what is on offer and establishes nothing has used Charter
-  fully ([K-1](./guidance-collaborations.md#k-1-reading-what-is-on-offer-with-nothing-but-the-material)).
-  The dispatch's "Packs offer intellectual material" says where the
-  material comes from; it lists "intellectual provision" among Charter's
-  parts in the product, so the library is not moved out of Charter by
-  it. How the two sentences sit together is noted on the
-  [worklist](../../plans/open-decisions.md#established-selected-and-in-force).
-- **Provision is not establishment.** "Project-local intellectual
-  collections use the same Pack concept as other intellectual
-  offerings." "Only the foundational pack is registered by default.
-  Registering the foundational pack and establishing an initial Charter
-  are distinct acts" (section 3). A fresh project with one registered
-  pack has material available and no Charter.
+- **Reading the material is a complete use.** Someone who reads what is
+  on offer and establishes nothing has used Charter fully
+  ([K-1](./guidance-collaborations.md#k-1-reading-what-is-on-offer-with-nothing-but-the-material)).
+- **Provision is not establishment** (**Decided**, closeout decisions,
+  sections [5](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#5-q5--foundational-offering-registration)
+  and [8](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#8-q8--initial-charter-establishment)).
+  "Registration, intellectual ownership, normative standing and
+  mutability are distinct concerns." "Registration of the foundational
+  pack does not automatically establish all its material as applicable
+  or binding governance." A first Charter is established by adopting "a
+  coherent, prepared Charter arrangement that an authorised adopter can
+  deliberately adopt", which a pack may offer as intellectual material;
+  what a starter arrangement contains is an open design question. A
+  project's own collection is a pack like any other.
 
 ## Boundaries
 
@@ -385,7 +383,29 @@ it, and the actor's own route to it does not pass through Charter ("Do
 not assume Charter must mediate access to this information"). No box is a service and no line is a call; the sequence with its
 exchanges is [K-3](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work).*
 
-Two statements of the same direction
+**Resolution is not verification** (**Decided**,
+[closeout decisions](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#12-contextual-information-and-consultation),
+section 12). Four kinds of contextual information are told apart:
+"actor-declared circumstances, authoritative contextual information,
+information derived from operational observations and undetermined
+circumstances". "Charter resolves governance from supplied information.
+It is not responsible for investigating whether the actor's declarations
+are true." "An actor must not circumvent established obligations merely
+through an inaccurate declaration of its circumstances", and where
+trustworthy context matters, "the appropriate consumer or organisational
+capability bears responsibility for establishing" it. No centralised
+verification system follows from this.
+
+**Presentation is the consumer's** (**Decided**, same decisions,
+[section 13](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#13-progressive-disclosure-and-governance-volume)).
+"Progressive disclosure is legitimate, provided the actor can identify
+and retrieve additional relevant material. Never silently truncate
+governance or misrepresent incomplete information as complete." A
+separate question is whether the volume established as governance is
+proportionate to the undertaking: "Do not mistake presentation
+optimisation for a remedy to excessive governance adoption."
+
+Two statements of the direction of 14 December
 ([section 7](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance))
 bear on the left of the diagram. "An actor may supply operational
 context or environmental properties to Charter to obtain relevant
@@ -441,22 +461,30 @@ these responsibilities are in the
 
 ## Offering, selection and activation
 
-Three things are kept apart (**Decided**, 8 December 2026):
+Five things are kept apart (**Decided**,
+[closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#9-q9--established-selected-and-in-force)):
 
-| | What it is |
+| Concept | Meaning, in the decision's words |
 |---|---|
-| **Charter Offering** | The available ways of working, before any selection for a context. |
-| **Charter** | Ways of working deliberately selected and identified from an offering. **This Decided wording and the definition at the head of the page differ.** The later one is agreed direction as relayed, not a ruling, so this row is not struck; the pages read the two together as: a selection becomes a Charter when someone entitled establishes it, and until then it is a proposal ([below](#charter-composition-exchanges)). Whether the later definition amends this one is [referred](../../plans/open-decisions.md#established-selected-and-in-force). |
-| **Activation** | What is in force in a context: the ways of working, the adherence expected and the enforcement. The governance in force is the Active Charter. |
+| **Available** | "Intellectual material can be discovered and retrieved." |
+| **Selected** | "Material has been chosen for an arrangement." |
+| **Established** | "An authorised decision has given a way of working standing within a specified context." |
+| **In force** | "The established arrangement presently governs that context." |
+| **Applicable** | "Particular guidance pertains to the circumstances of the work." |
 
-The three rows are of 8 December and say how a Charter is arrived at.
-What a Charter *is* is stated at the head of this page. Where exactly
-"established" falls between "selected" and "in force" is
-[referred](../../plans/open-decisions.md#established-selected-and-in-force).
+"These distinctions do not prescribe five lifecycle states or a
+particular storage model." A Charter is the third: what has been
+established. The same decision says "the current Charter definition
+supersedes the narrower 8 December definition", which had a Charter as
+"ways of working deliberately selected and identified from an offering"
+and kept three things apart: the offering, the selected Charter and its
+activation. Those three are now *available*, *selected* and *in force*,
+with *established* between the last two. A selection that nobody
+entitled has established is a proposal, not a Charter.
 
-Selecting puts nothing in force. That is why the distinction matters: a
-selected Charter can be inspected and discussed before anyone with authority
-activates it, and a different party may have to act.
+Selecting puts nothing in force. That is why the distinctions matter: a
+selection can be inspected and discussed before anyone with authority
+establishes it, and a different party may have to act.
 
 Two kinds of selection are distinguished (**Decided**):
 
@@ -479,16 +507,16 @@ flowchart LR
         AN["Annotations<br/>impact on values,<br/>relationships"]
     end
     VC["Values and creeds"]
-    CH["Charter<br/>selected and identified"]
-    AC["Activation<br/>in force in a context"]
+    CH["Charter<br/>established for a context"]
+    AC["In force<br/>presently governs the context"]
     CX["Context of the work"]
     AG["Applicable guidance<br/>with expected adherence"]
 
     EL --- AN
     AN -.->|"assessed against"| VC
-    EL -->|"establishment-time selection"| CH
+    EL -->|"selection, then establishment<br/>by an authority"| CH
     VC -.->|"inform"| CH
-    CH -->|"activation, by an authority"| AC
+    CH -->|"takes effect"| AC
     AC -->|"resolution"| AG
     CX --> AG
     VC -.->|"inform operational selection"| AG
@@ -498,7 +526,7 @@ flowchart LR
 sequence. Dashed lines are optional: no annotation is mandatory.*
 
 Whether a context narrower than a project has an activation of its own, and
-whether a selected Charter is kept as a thing apart from its activation, are
+whether an established Charter is kept as a thing apart from its being in force, are
 [left to solution design](../../plans/open-decisions.md#left-to-solution-design).
 
 ## Authority and local copies
@@ -524,6 +552,12 @@ remains in effect until an authorised transition establishes its successor
 and preserves the applicable guarantees. Architectural reconciliation is
 not authorisation to perform that transition
 ([ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)).
+
+**Decided** ([closeout decisions](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#4-q4--existing-project-transition),
+section 4). A temporary transition arrangement is legitimate, and
+"during transition, each project must have an unambiguous authoritative
+governance provider": no indefinite parallel implementations and no
+competing authorities for the same project.
 
 Four things are kept apart:
 
@@ -575,7 +609,10 @@ preference does not displace an obligation (**Candidate**). Numbers are
 inputs to advice, not decisions: neither a score nor an interview answer
 activates anything. "Do not introduce a mandatory value-scoring system, a
 fixed numerical allocation budget or an automated judgement mechanism"
-(**Decided**, direction of 14 December 2026, section 4). How values are scaled, annotated and combined is
+(**Decided**, direction of 14 December 2026, section 4). The closeout
+decisions settle its reach: compulsory scoring and centralised
+judgement are rejected "as prerequisites for governance selection", and
+"optional consumer-side decision support remains legitimate". How values are scaled, annotated and combined is
 Charter product design, held in
 [preference-driven Charter composition](../../plans/charter-composition/README.md).
 
@@ -874,6 +911,11 @@ working held as a page, useful with no tooling at all.
   sections 3.2, 3.7 and 8: the domain's concerns and its boundary with the
   organisation.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- [Closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md),
+  sections 4, 5, 8, 9, 12 and 13: the definition of a Charter and the
+  five distinctions; provision apart from establishment; one
+  authoritative provider during transition; resolution is not
+  verification; presentation and volume.
 - [Dispatch of 14 December 2026, "Charter's conceptual centre"](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
   sections 1 to 3: the definition of a Charter; the six things told
   apart; the four concerns; provision apart from establishment. It is the

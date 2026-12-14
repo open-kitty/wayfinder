@@ -36,11 +36,7 @@ Strategic coordination is the concern of deciding what is worth pursuing,
 and of asking afterwards whether pursuing it changed anything.
 
 Standing: that this concern is distinct from operational coordination, and
-what an Objective and an Undertaking are, is **Decided**. That there is a
-perspective above individual Undertakings which the reference had not
-described is recognised by the Architect
-([direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#12-higher-level-coordination));
-that it is described on this page is this page's placement. The rest of the
+what an Objective and an Undertaking are, is **Decided**. The rest of the
 page is **Candidate**. The marks are explained on the
 [hub](./README.md#standing-of-statements).
 
@@ -67,7 +63,7 @@ established by someone simply deciding to do it.
 
 | | |
 |---|---|
-| **Included** | Goals and Objectives; alternatives; priorities; how Undertakings, initiatives and programmes relate to each other, with their dependencies; choosing which to establish; oversight across them; assessing achievement and effects; reconsidering direction. |
+| **Included** | Goals and Objectives; alternatives; priorities; how Undertakings relate to each other; choosing which to establish; assessing achievement and effects. |
 | **Excluded** | Carrying an Undertaking through ([operational coordination](./operational-coordination.md)). Who is entitled to set an Objective or to establish an Undertaking ([organisational domain](./organisational-domain.md)). How work is to be conducted ([Charter domain](./charter-domain.md)). |
 | **Neighbours** | Operational coordination, the organisational domain, the Charter domain and operational awareness. |
 
@@ -87,102 +83,22 @@ choice and may or may not be where it is made. Who answers for an
 Undertaking once it exists is
 [open](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
-## Above individual Undertakings
+## Beside higher-level coordination
 
-The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#12-higher-level-coordination)
-asks the reference to "recognise the missing perspective above
-individual undertakings", under the heading "Problem-space recognition".
-"Provisionally referred to as initiative and portfolio coordination,
-this concern includes":
+**Decided** ([closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#10-q10--cartographers-interpretations)):
+higher-level coordination is "an additional problem-space concern", and
+it is not to be "definitively subordinate[d]" to strategic coordination
+"before further cartography establishes that relationship". It is
+described on the
+[domain hub](./README.md#higher-level-coordination-an-additional-concern)
+and not here. An earlier revision of this page placed it within this
+concern as a Candidate; that placement is withdrawn.
 
-- "Establishing and organising shared goals."
-- "Relating programmes, initiatives and undertakings."
-- "Understanding dependencies and competing priorities."
-- "Commissioning undertakings."
-- "Allocating responsibilities and effort."
-- "Maintaining collective oversight."
-- "Reconsidering direction as evidence emerges."
-
-**What this page already held, and what it lacked.** Read against the
-page as it stood, two of the seven were here: goals (the first) and
-establishing Undertakings (the fourth, as "commissioning"). One was here
-in part: priorities, without dependencies (the third). Four were thin or
-absent. The page related each Undertaking to its Objective, and said
-little about relating Undertakings, initiatives and programmes *to each
-other* (the second). It did not speak of effort, only of which
-Undertakings to establish (the fifth). It had nothing on oversight of
-the whole (the sixth). And it treated a returning outcome as information
-for one Objective, not as a reason to reconsider direction across many
-(the seventh). Its examples were all of one group choosing among a few
-Undertakings. That is the missing perspective: several pursuits going on
-at once, held by different people, competing for the same attention.
-
-**Candidate placement.** These pages describe the perspective here, as
-strategic coordination seen across many Undertakings, and add no domain.
-The reason is that the Decided line between strategic and operational
-coordination already separates deciding what to pursue from carrying a
-pursuit through, and the seven concerns fall on the first side of it,
-with two exceptions noted below. The direction neither says that the
-concern is strategic coordination nor that it is a further one; the
-choice is
-[referred](../../plans/open-decisions.md#objective-ownership-and-the-commissioning-of-undertakings).
-"Initiative" and "programme" are used in their plain sense and are not
-defined terms.
-
-Two of the seven reach into neighbours. *Allocating responsibilities*
-across pursuits rests on the
-[organisational domain](./organisational-domain.md) for who may be
-entrusted, and is not the allocation of Work Packages, which stays with
-operational coordination. *Collective oversight* needs what
-[operational awareness](./operational-awareness.md) shows, gathered
-across Undertakings.
-
-Three statements of the direction bound the concern.
-
-- **An Objective comes first.** "An Objective precedes a Mission. Not
-  every goal is already a commissioned undertaking." On these pages an
-  Objective precedes the Undertaking that pursues it, and a Mission is
-  one arrangement of an Undertaking; [considered is not
-  established](#boundaries) says the second half.
-- **No fixed shape.** "Do not assume a fixed goal-to-Mission mapping or
-  mandatory hierarchical decomposition." One Objective may have several
-  Undertakings or none yet, an Undertaking may serve more than one
-  initiative, and nothing requires a tree.
-- **Scale changes the need, not the concern.** "A single operator
-  pursuing related objectives across several repositories benefits from
-  an intelligible overview of initiatives, dependencies and
-  undertakings. A ten-person team collaborating across a larger
-  collection of concurrent efforts has a greater need for shared
-  oversight, coordination, delegation and alignment." "The concern
-  exists independently of its technical realisation."
-
-The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
-adds three lines to the same effect. "Distinguish the pursuit of an
-objective from the establishment, prioritisation and coordination of
-collective objectives", which is the Decided line between operational
-and strategic coordination, drawn across many Undertakings. "A goal is
-not automatically a commissioned Mission." And "Preserve recursive
-composition and independently progressing undertakings": an initiative
-may contain initiatives, an Undertaking may delegate part of its
-fulfilment to a further pursuit
-([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)),
-and oversight of the whole gives no one the standing to hold up a
-pursuit that depends on nothing else.
-
-**Realisation.** "Not every problem domain or coordination capability
-described by OCDD needs a dedicated software component within the Spec
-Kitty ecosystem. Possible realisations include people, working
-agreements, shared documentation, existing tools and future specialised
-capabilities." The direction recognises a problem space "without
-committing to a particular system, organisational methodology or
-technical implementation", and no portfolio system is commissioned. This
-repository is itself a small realisation: its
-[roadmap](../../plans/roadmap.md) and
-[worklist](../../plans/open-decisions.md) relate several undertakings
-and their dependencies in shared documents, kept by hand.
-
-"The exact terminology, information ownership, commissioning semantics
-and oversight mechanisms remain open."
+What the two share is on this page already: Goals and Objectives stand
+above individual Undertakings, and "considered is not established".
+What the page does not hold, and does not now claim, is how initiatives
+and programmes relate to each other, dependencies between Undertakings,
+effort, and oversight of the whole.
 
 ## Responsibilities
 
@@ -199,16 +115,10 @@ and oversight mechanisms remain open."
   actors; there is no rule.
 - **Relate outcomes to the Objective and effects to the Goal.** A returning
   outcome is information. It establishes no further Undertaking by itself.
-- **Reconsider direction as evidence emerges** (direction of 14 December
-  2026). What several Undertakings return, taken together, may change
-  which Objectives are worth pursuing and in what order. Reconsidering is
-  a decision by whoever holds authority over the Objectives; the evidence
-  prompts it and does not make it.
-- **Keep the whole intelligible** (same direction; **Candidate** wording).
-  Which initiatives and Undertakings exist, how they depend on each
-  other and where they compete, in a form that whoever must choose can
-  read. How much of it is written down is proportionate to how many
-  people must share it.
+- **Reconsider direction as evidence emerges.** What an Undertaking
+  returns may change which Objectives are worth pursuing. Reconsidering
+  is a decision by whoever holds authority over the Objectives; the
+  evidence prompts it and does not make it.
 
 Four concerns are kept apart when results are assessed: **completing work,
 delivering results, realising value and sustaining value**. "Every session
@@ -272,9 +182,8 @@ semantics.
 
 ## Sources
 
-- [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
-  section 12: the perspective above individual Undertakings, the scaling
-  scenario and the relationship to OCDD.
+- [Closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md),
+  section 10: higher-level coordination is an additional concern.
 - [Design handover](../../context/architect-direction-2026-12-07-operation-cartography.md)
   of 7 December 2026, sections 3.1 to 3.4 and 4: the concern, its
   distinction from operational coordination, and the four value concerns.
