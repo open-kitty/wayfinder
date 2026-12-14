@@ -809,7 +809,51 @@ Read after the text above was written, and compared with it.
   adds a third reading, in which R-3's wording is kept and the journey
   defines its scope. A did not consider it and has not been asked.
 
-**Commission B's addendum** had not been pushed when this was written.
+**Commission B's addendum** ([its last section](b-adversarial-review.md#addendum-after-the-conceptual-centre-dispatch-of-14-december-2026)).
+
+- *It agrees with the dispatch on the merits,* which this section does
+  not go as far as: "finding 17 found that an offering read moves no
+  decision." And it states the standing more firmly: R-2's supersession
+  "was recorded in the Architect's words; this needs the same, and until
+  then R-3 stands."
+- *It agrees with the second criticism above,* in its own words: the
+  definition "does not yet simplify the realisation; it raises the
+  bar". The dispatch's diagram puts "Selection · Composition ·
+  Expectations" at establishment, and the service's activation holds
+  the first two.
+- *It makes the cost of the journey concrete.* In the pack named
+  `foundation`, 29 of 35 directives carry `required` as their author's
+  default, "and a first Charter established from it would serve those
+  as the project's expectations with nobody having decided them". It
+  names three things that "impede an honest journey": where an
+  adopter's expectations are stated and whose statement a served force
+  is; no adoption by cascade at a first establishment unless asked for;
+  and a failure policy held by the consumer. These are agenda rows 3, 6
+  and 5. "The rest is incompleteness that can be labelled and left."
+- *It differs from this section on the damaged-pack comparison.* B
+  withdraws it: "Equivalent offerings" leaves the unreadable pack "as a
+  question of the intended guarantee alone". This section keeps the
+  comparison as information. The difference is small and is left: both
+  agree that Core's present behaviour is no longer the measure.
+- *It adds two things this section did not see.* The definition amends
+  a Decided statement of 8 December, in which a Charter is ways of
+  working "deliberately selected and identified from an offering": under
+  the new centre that is a proposal, and the amendment should be
+  recorded as one. And normative qualification "is not a fourth
+  relationship": it is a statement in a Charter about an item, and
+  placed in the relationship vocabulary "it would put force back on a
+  graph edge". Both are for the session revising the canonical pages.
+
+**Read together.** A, B and this session each found, before reading the
+others, that the recommended journey meets the questions of force and
+of what a first establishment adopts, and that it needs the Architect's
+word to stand beside R-3. They differ on how to put the choice: A as two
+alternatives, B as agreement on the merits pending that word, this
+section as three alternatives with the third recommended. B's three
+impediments are the sharpest statement of what the second alternative
+costs, and they are why this section still prefers the third: it lets
+the journey be built and learned from while the first commitment stays
+where nothing is unsettled.
 
 ### Limits of this reassessment
 
