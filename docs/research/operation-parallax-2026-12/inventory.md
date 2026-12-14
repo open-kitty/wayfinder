@@ -64,7 +64,7 @@ this is a list of what it holds, not a copy. [O]
 | 7. The next increment | Seven steps, 1 to 3 accepted, 4 to 7 the dispatch's intended progression | "intended progression, not compulsory stages" |
 | The six rulings | R-1 to R-6 in the Architect's words | Source record |
 | Not on this roadmap | A contract 1.0 and a hosted Charter; Events integration; creeds and values as data; any organisational intelligence capability | Left out on purpose |
-| Limits | Six, among them that no record of "Drawbridge" was found in this repository | The page's own |
+| Limits | Six | The page's own |
 
 The Architect's rulings R-1 to R-6 are in their
 [source record](../../context/architect-rulings-2026-12-14-roadmap-and-integration.md),
@@ -166,11 +166,9 @@ was read. [O]
   API, so Charter epic 768, its milestone "Integration (responsibility
   transfer)" and Core issue 7908 were not read. What the roadmap says of
   them is as it was relayed to the session that prepared it.
-- **"Drawbridge".** Its record is not in this repository, and the
-  commission asks that it not be pursued. [R]
 - **The dispatch "From reconnaissance to realisation" and the two triage
   debriefs** are not in this repository.
-- **The Custodian lab's findings** are requested from the dispatching
-  session at synthesis.
+- **The findings of the operational lab** of the Architect's delegate
+  are requested from the dispatching session at synthesis.
 - **Core and Charter sources.** Not read for this inventory; commissions
   A and B read them.
