@@ -332,6 +332,12 @@ lifecycles. It does not thereby own":
 | "Mission progression." | Operational coordination |
 | "The historical record of operational occurrences." | The operational record ([operational history](./decisions-and-operational-history.md)) |
 
+The delegate's own record of the discussion puts the same point in one
+line: a domain may express a requirement without owning its fulfilment
+(Operation Parallax architectural source export, 14 Dec 2026, `wayfinder.md`, "14 December — Intellectual relationships,
+contextual governance and delegated decision authority"; a paraphrase of
+a supplementary source that is not held in this repository).
+
 The word that carries the boundary is *thereby*. Charter may hold a
 recipe that describes a lifecycle, a rule that names the kind of
 approval a step needs, and a statement of what verification a practice
