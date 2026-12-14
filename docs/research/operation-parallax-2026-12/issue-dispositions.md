@@ -100,6 +100,14 @@ when consultation is scoped". The original text and the
 [discussion input](../operation-open-book/wayfinder-issue-40-input.md)
 keep the rest.
 
+**Reassessed on 14 December at about 15:45 UTC.** A later dispatch
+recommends an establishment-and-consultation journey as the first
+increment. If the Architect takes it in place of offering reads, "when
+consultation is scoped" is the first increment and this confirmation
+comes forward with it
+([synthesis, section 10](synthesis.md#10-reassessment-after-the-dispatch-charters-conceptual-centre)).
+No other disposition on this page is affected.
+
 ## Questions that have no issue, and why none is proposed
 
 | Question | Where it belongs |

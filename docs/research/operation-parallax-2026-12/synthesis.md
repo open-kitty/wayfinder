@@ -44,6 +44,16 @@ commission C.*
 > the Architect's delegate. They were requested and had not arrived when
 > this was written ([section 1](#the-laboratorys-findings)).
 
+> [!IMPORTANT]
+> **Reassessed the same day.** After sections 1 to 9 were written, a
+> dispatch from the Architect's delegate, "Charter's conceptual centre",
+> recommended a different first increment from the one those sections
+> assume. They are kept as written.
+> [Section 10](#10-reassessment-after-the-dispatch-charters-conceptual-centre)
+> says what changes: it refers the choice of first increment to the
+> Architect with alternatives, and moves four agenda rows earlier under
+> two of them.
+
 **Labels.** **[A]**, **[B]** a finding of that commission, with its
 number. **[53]** a referral of pull request 53, by its number there.
 **[O]** read by this session at the revision in the
@@ -540,6 +550,7 @@ increment.
 | Open-Packs | `fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee` | A, B | Source |
 | Events | `86df42496c945afbc9cf9c55063edcb431db72ed` | A, 53 | Source, narrowly. Not B |
 | Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
+| The dispatch "Charter's conceptual centre" | `42b557bdae4e1993a0ffabf9d5784ee6267f6f23`, `dispatch/2026-12-14-k4-charters-conceptual-centre.md` | C | In full, for section 10 only |
 | The laboratory's findings | Not received | None | |
 
 ## 9. Limits
@@ -561,3 +572,219 @@ increment.
   mean a few lines of text or one comparison, not a measured cost.
 - **The assessment in section 7 is one session's judgement** of a body
   of work it is part of.
+
+## 10. Reassessment after the dispatch "Charter's conceptual centre"
+
+Added on 14 December 2026 at about 15:45 UTC. Sections 1 to 9 are
+unchanged; where this section alters a recommendation it names the
+section and keeps the finding.
+
+### What arrived, and its standing
+
+A dispatch from the Architect's delegate to the dispatching session, for
+the session behind pull request 53 and for the three Parallax
+commissions. It is recorded verbatim by the dispatching session at
+Wayfinder commit `42b557bdae4e`, file
+`dispatch/2026-12-14-k4-charters-conceptual-centre.md`, on a branch that
+is not `main`, and was read here in full. [O]
+
+Its parts do not have one standing, and it says so.
+
+| Part | What it says | Standing |
+|---|---|---|
+| 1 to 3 | A definition: "A Charter is an established way of working pertaining to a particular organisational or operational context, made available as governance and guidance to actors undertaking work within that context." Ten consequences. "Equivalent offerings, not identical implementations." A product composition, in which "Only the foundational pack is registered by default" and registering and establishing "are distinct acts" | Described as agreed with the Architect. Relayed: a delegate's account of that agreement, not a source record of the Architect's on `main` |
+| 4 | Composition, specialisation, replacement and normative qualification | "a candidate for further architectural discussion". "Do not prematurely settle RS1–RS4, P2–P3 or statement-level force on this basis" |
+| 7 | "A meaningful fresh-project establishment-and-consultation journey is now the recommended initial responsibility-transfer increment, rather than replacement of an operationally insignificant offering interface" | **A recommendation of the delegate.** The ruling of record is R-3: "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." The dispatching session has raised the difference with the Architect [T] |
+
+So nothing in this section treats the first increment as changed. It is
+referred.
+
+### What the dispatch confirms
+
+- Dropping Axiom, and Principle as first-class with no implementation
+  owed now: Δ6 and [section 6](#6-work-to-remove-or-leave-alone) stand,
+  and the dispatch itself keeps "the complete Principle and Creed
+  implementation" outside the first increment.
+- Charter's boundary: adherence, verification and enforcement stay with
+  the consumer, and organisational authority, coordination and Events
+  stay outside. The strongest agreement of
+  [section 1](#where-they-agree) is now also the direction.
+- "No session restart, new investigation programme, implementation
+  commission or additional release prerequisite is authorised" agrees
+  with section 6.
+
+### What it changes
+
+| Earlier assumption | In | What the dispatch does to it | The finding | The recommendation now |
+|---|---|---|---|---|
+| The first increment is offering reads, and the open matter is only how to describe it | Debrief, row 1; Δ1; agenda, row 1 | Recommends a different first increment. The assumption was R-3's and remains the ruling | A-1 stands, and is the best evidence for the dispatch's phrase "operationally insignificant" as far as the named module goes. It does not support it for offering reads as a whole: those are about 160 facade names in use | Agenda row 1 becomes a choice between three alternatives, [below](#the-referral-which-increment-is-first) |
+| Three semantic points precede consultation and one precedes establishment, so none is near | Debrief, row 4; Δ4; Δ5; section 3; agenda, rows 3 to 6 | If the first increment is establishment and consultation, these are no longer later. They precede the first compatibility commitment | The points stand, each convergent between A, B and pull request 53 | Unchanged in content. Their timing depends on the referral |
+| Core's present behaviour is the measure of "guarantees preserved" | Δ3; section 5, item 2 | "Equivalent offerings, not identical implementations": historical layouts, "activation mechanisms, resolution algorithms or accidental defaults" are not successor requirements | The comparison on a damaged pack is still worth making | A difference found is information, not by itself a regression. What is owed is the intended failure behaviour and "deliberate user choices" |
+| Whether an adopter who decides nothing is bound by fifty `required` directives is unverified | A-6; [where they agree](#where-they-agree) | Answered in direction: "Registration and availability of intellectual material do not automatically establish normative standing", and only the foundational pack is registered by default | A's and B's observations of the default preset and of the whole-catalogue default stand as evidence of what exists | These are the "accidental defaults" the dispatch releases. One fewer thing to preserve |
+| How Core reaches the service is the undertaking's to choose | Section 2, considered and not proposed | The product composition gives "service provisioning and initiation of offering registration" to the aggregating product, not to Core | A's observation that nothing in Core anticipates an arrangement stands | Still not a roadmap step. It is now clearer whose it is |
+| Who provisions project material is wholly open under R-5 | Δ5; agenda, row 6 | "Project-local intellectual collections use the same Pack concept as other intellectual offerings" | — | One part of R-5 is answered in direction: a project's material is a Pack. Who authors or synthesises it is still open |
+| RS-3 is settled with the contract changes before the commitment | Δ3; agenda, row 2 | The caution against settling "RS1–RS4 … on this basis" names it | B's finding stands | Keep row 2, with the caution observed: decide it as failure behaviour on its own evidence, not from the distinctions of part 4 |
+
+### The referral: which increment is first
+
+**What is unclear.** Whether the first responsibility-transfer increment
+is authoritative offering reads (R-3) or a fresh-project journey of
+establishment and consultation (the dispatch, part 7).
+
+**Why it matters.** It decides which semantic questions come before the
+first compatibility commitment, and which of Core's packages the first
+increment touches.
+
+**Evidence.** Core's command line imports nothing from the named
+offering module, about 160 names from the offering facades, and 349
+lines from the activation package, 291 of them from its internals [A-1].
+Core's own roadmap places the activation package "post-GA" [A]. The
+Charter service's activation holds packs, selections, deactivations and
+environment, no force set by the adopter and no decider [B-5]. The
+roadmap already says: "Where consultation depends on establishment,
+combine the two into one increment rather than allow a competing
+interpretation." Nobody has measured the cost of either increment.
+
+**Alternatives and their consequences.**
+
+1. **Offering reads first, as ruled.** Restated by reads and callers
+   (Δ1). Nothing about the domain needs settling. It teaches the client,
+   the baseline and the failure arrangement on the least contested
+   ground. Against it: it moves little that a user would notice, and it
+   is less small than the direction check believed.
+2. **The fresh-project journey first, in place of offering reads.** It
+   moves the responsibility the definition puts at the centre, on a
+   project with nothing to migrate, and it avoids a period in which
+   consultation and establishment are answered by different parties.
+   Against it: agenda rows 3 to 6 come forward (below); it enters the
+   package Core is most coupled to; and see the first criticism below.
+3. **The journey as the definition of "coherent".** R-3 says "beginning
+   with a coherent authoritative offering-read capability" and leaves
+   "coherent" unsaid, which is agenda row 1. The reads that a fresh
+   project needs in order to see what is offered, establish and consult
+   are one answer to it. The first increment is then the offering reads
+   of that journey, and establishment and consultation for it follow as
+   the roadmap's combined step, without a migration of the existing
+   facade consumers in between. R-3 is kept as worded and the dispatch's
+   concern is met.
+
+**Decision required now?** Yes, before the first increment's completion
+conditions are fixed. It replaces agenda row 1.
+
+**Recommendation.** The third. [C] It needs no ruling to be superseded,
+it gives the undertaking a concrete account of "coherent", and it keeps
+the first compatibility commitment on reads, where nothing semantic is
+unsettled, while the journey shows what consultation and establishment
+need before theirs. It is this session's reading and rests on no
+measurement.
+
+### Two criticisms of the recommended journey
+
+The dispatch asks that criticism not be suppressed. Both of these apply
+to the second and third alternatives.
+
+**1. A fresh-project increment cannot meet the roadmap's own definition
+of done.** An increment is done when "its callers have migrated" and
+"the mechanisms it supersedes are retired", and Core's rule is "no new
+compatibility shims; callers migrate in one change". A journey for
+fresh projects leaves existing projects on Core's Python charter, so
+both mechanisms stay in Core until those projects are carried over. That
+is not a permanent shadow, because each project has one authority. It is
+a transition arrangement, which the rulings permit "justified" and which
+the roadmap says is "said per increment and not assumed". If the journey
+is chosen, the increment's record should say that this is one, what ends
+it, and what an existing project is told meanwhile. Otherwise the first
+increment redefines done by being unable to meet it.
+
+**2. The definition widens the distance between the concept and the
+service at the place recommended first.** "An established Charter
+expresses an intended way of working, not merely a selection of
+artefacts." At Charter `0d08a187` what is recorded on establishment is a
+selection: packs, selected and deactivated items and an environment,
+with force as each author stated it [B-5] [53: 3]. A contextual
+qualification by the adopter, the dispatch's own example, has no place
+in it today. So the journey either transfers establishment as the
+service now has it, and says that the definition is ahead of it, or
+waits on the semantics of force and qualification, which the dispatch
+rules out as a new prerequisite. The honest form is the first, with one
+consequence under R-4: the *compatibility commitment* for consultation
+cannot be made on a contract in which the served force is the author's,
+because that is one of the "consequential changes" R-4 puts before a
+commitment. The journey can be built before that; it cannot be committed
+to before it.
+
+### Does the definition help?
+
+The dispatch asks whether the conceptual centre improves coherence,
+simplifies the realisation and exposes unnecessary historical
+constraints. This session's reading, from the findings already here. [C]
+
+- **Coherence: yes.** Provision, establishment and consultation are the
+  first of the six ideas B found to carry the weight ("offering,
+  selection and what is in force are three things"). The definition puts
+  the one that was least prominent, what is established, at the centre.
+  It also supplies the test B's finding 20 asks for: a concept earns its
+  place by where it sits between material and consultation.
+- **Simplification: yes, by release.** "Equivalent offerings" and
+  "registration does not establish standing" remove the whole-catalogue
+  default, adoption by default and the preservation of historical
+  resolution algorithms as obligations. A-6 and B-4 are the evidence that
+  those defaults existed.
+- **Three costs.**
+  - *It leans on the least stable word in the reference.* B's finding 10
+    counts about 650 uses of "establish" in two senses. The definition
+    makes that verb carry the central act. B's one-verb proposal was a
+    convenience this morning; with this definition it is close to
+    necessary, and cheap.
+  - *"Charter" now names three things:* the domain, the service, and the
+    thing established ("an established Charter"). The product
+    composition gives the service registration and provision as well,
+    which the definition calls supporting capabilities. A reader will
+    need to be told which is meant.
+  - *It is a fourth restatement in one day* of an area that the
+    reference already divides five ways (B, finding 11). Its value
+    depends on replacing some of those, not joining them. That is for
+    the session revising the canonical pages, and is said here only
+    because it is the same finding as
+    [section 7](#7-what-the-architectural-stack-contributed).
+- **On part 4.** Normative qualification is a third way between force
+  for a whole artefact and force for each statement: the adopter
+  qualifies an expectation without copying or splitting the directive.
+  It bears on agenda row 3 and on B's table of who may depart. In
+  Open-Packs today the same effect is reached by a condition the author
+  writes on the directive [A-7]; a qualification would let the adopter
+  write it. It is a candidate and is not relied on here.
+
+### The delta and the agenda, re-read
+
+| Item | Under alternative 1 | Under alternatives 2 and 3 |
+|---|---|---|
+| Δ1 | As written | Step 3 is described by the journey's reads. Under 2, steps 3 to 5 change order, which is a change to the roadmap's sequence and needs the Architect's word |
+| Δ2, Δ6, Δ7 | As written | As written |
+| Δ3 | As written, with the caution on RS-3 | The same |
+| Δ4, Δ5 | Notes on later steps | Under 2, conditions of the first commitment. Under 3, notes on the step after the first, as written, with the journey as the place they are learned |
+| Agenda row 1 | What the first increment comprises | Replaced by the referral above |
+| Agenda row 2 | As written | As written |
+| Agenda rows 3 to 5 | Before consultation | Under 2, before the first compatibility commitment. Under 3, unchanged |
+| Agenda row 6 | Before establishment | The same movement as rows 3 to 5; its ownership part is narrowed by "the same Pack concept" |
+| Agenda rows 7 and 8 | As written | As written |
+| Section 5, items 1 to 6 | As written | Item 1 is addressed to whichever increment is chosen; items 2 to 6 stand |
+| [Issue 40](issue-dispositions.md#issue-40-in-more-detail) | Confirm the exchanges when consultation is scoped | That moment is the first increment under 2 |
+
+**What does not change under any alternative:** the list of work to
+remove or leave alone; the matters that may stay open throughout;
+the assessment of section 7; and that the Legacy release, Events and
+the undertaking under Charter epic 768 proceed without waiting on any of
+this.
+
+### Limits of this reassessment
+
+- The dispatch was read from the dispatching session's verbatim record,
+  not from the delegate. Its account of what the Architect agreed is
+  relayed.
+- The three alternatives are this session's framing. No cost of any of
+  them was measured, and the Core and Charter sources behind them were
+  read by A and B, not here.
+- Commissions A and B were asked for addenda of their own. Where they
+  are present in this folder they follow their reports; this section was
+  written before reading them.
