@@ -1176,3 +1176,86 @@ needs them.
   and `056-purpose-before-proxy.directive.yaml`;
   `docs/architecture/adr/2026-11-18-1-directive-enforcement-is-a-pack-supplied-default.md`;
   `docs/guides/author-a-charter-pack.md`.
+
+## Addendum: after the conceptual-centre dispatch of 14 December 2026
+
+*Added on 14 December 2026, some three hours after the review above was
+pushed. Nothing above is changed by it.*
+
+**Read.** A dispatch by [the Architect's delegate], "Charter's conceptual
+centre", as the dispatching session recorded it verbatim (Wayfinder
+branch `claude/confident-sagan-5q30br` at `42b557bd`,
+`dispatch/2026-12-14-k4-charters-conceptual-centre.md`). It gives its
+sections 1 to 3 as agreed with the Architect, section 4 as a candidate
+and section 7 as a recommendation. One further count was made in Open
+Packs at the pin of section 2.
+
+**The centre improves coherence, and it amends two statements.** "A
+Charter is an established way of working pertaining to a particular
+organisational or operational context, made available as governance and
+guidance to actors". This is the sense of "establish" that finding 10
+asks to be reserved.
+
+- The direction of 8 December, marked Decided, has a Charter as ways of
+  working "deliberately selected and identified from an offering". Under
+  the centre that thing is a proposal, and only what is established is a
+  Charter. Better; and an amendment to record, not a second definition
+  to keep.
+- The boundary ratified that morning opens "Charter is an independently
+  useful intellectual library". The dispatch gives the library to packs:
+  "Packs offer intellectual material." Compatible, but the reference
+  needs one headline, and reading the material with nothing established
+  must stay a complete use.
+
+One wording: "Charters establish ways of working" makes the Charter the
+actor. The authorised adopter establishes; a Charter is what results.
+
+**It exposes historical constraints.** The whole catalogue applying
+where nothing was selected (finding 4): "Only the foundational pack is
+registered by default", and registering is not establishing. And parity
+with Core's present behaviour: "Equivalent offerings, not identical
+implementations" withdraws the comparison proposed in section 9 and
+leaves RS-3 as a question of the intended guarantee alone.
+
+**It does not yet simplify the realisation; it raises the bar.** An
+established Charter "expresses an intended way of working, not merely a
+selection of artefacts", and the dispatch's diagram puts "Selection ·
+Composition · Expectations" at establishment. The service's activation
+holds the first two. The third is what finding 5 found to have no place.
+
+**Normative qualification names that missing place** (section 4;
+finding 5 stands and is sharpened). It is the adopter's statement of
+where and how strongly an item is expected. Two cautions.
+
+- *It is not a fourth relationship.* Composition, specialisation and
+  replacement relate material to material. A qualification is a statement
+  in a Charter about an item; placed in the relationship vocabulary it
+  would put force back on a graph edge. In finding 4's terms it is
+  establishment itself.
+- *The example is the author's, not the adopter's.* "Documentation-only
+  changes do not require a test-first approach" is today the
+  applicability condition its author wrote on `DIRECTIVE_034`. The pair
+  to keep apart is where an author says material pertains, and what an
+  adopter expects here. Whether a qualification may reach beyond the
+  author's conditions is open; one scenario would settle it.
+
+A qualification is standing; an exception is for a case (finding 7).
+Statement-level force stays unsettled, as the dispatch asks.
+
+**Section 7 meets a ruling.** Section 9 assumed the first increment is
+offering reads, as R-3 rules. The dispatch recommends a fresh-project
+journey of establishment and consultation instead. On the merits this
+review agrees: finding 17 found that an offering read moves no decision.
+
+- A delegate's recommendation does not supersede the Architect's ruling
+  of the same day. R-2's supersession was recorded in the Architect's
+  words; this needs the same, and until then R-3 stands.
+- The first increment would then meet decisions 2 to 7 of section 8, not
+  decision 1. Three impede an honest journey: where an adopter's
+  expectations are stated and whose statement a served force is (in the
+  pack named `foundation`, 29 of 35 directives carry `required` as their
+  author's default, and a first Charter established from it would serve
+  those as the project's expectations with nobody having decided them);
+  no adoption by cascade at a first establishment unless asked for; and
+  a failure policy held by the consumer. The rest is incompleteness that
+  can be labelled and left.
