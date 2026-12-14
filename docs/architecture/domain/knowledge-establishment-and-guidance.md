@@ -387,8 +387,15 @@ require a test-first approach) coexisting in one established Charter,
 and "the contextual qualification need not create a specialised version
 of the original TDD directive".
 
-The first three act on intellectual material and the fourth on its
-standing in a context, which is the line drawn in the next subsection.
+*A reading, for the discussion the dispatch asks for.* The first three
+act on intellectual material. The fourth does not: saying when material
+informs or binds an actor is establishment, the second of the five
+things kept separate in the next subsection. Listed as a fourth kind of
+relationship between artefacts, it would put normative force back on a
+graph edge, which the direction of the same day rules out. One of the
+review sessions adds that the example's qualification exists today as
+an author's applicability condition on a published directive, not as an
+adopter's qualification; that was not checked here.
 Nothing is settled on this basis: "Do not prematurely settle RS1–RS4,
 P2–P3 or statement-level force". It is recorded with the referrals on
 [relationship vocabulary](../../plans/open-decisions.md#the-vocabulary-of-intellectual-relationships)
