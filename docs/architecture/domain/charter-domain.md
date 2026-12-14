@@ -52,7 +52,10 @@ has been established for a context, and what of it informs or binds a
 piece of work there.
 
 "Packs offer intellectual material. Charters establish ways of working.
-Actors put them into practice." (same dispatch).
+Actors put them into practice." (same dispatch). In the second sentence
+the Charter is what is established and not who establishes: "The
+authorised adopter establishes governance"
+([glossary](../../context/glossary.md#words-with-more-than-one-sense)).
 
 "Charter" is used in four senses, and a page says which it means when that
 matters: this domain; the Charter responsibility of the
@@ -186,6 +189,17 @@ Two consequences for the rest of this page.
   [offering, selection and activation](#offering-selection-and-activation)
   and on [composition exchanges](#charter-composition-exchanges) describe
   how a Charter is arrived at and kept; they are supporting capabilities.
+- **Reading the material is a complete use.** Putting establishment at
+  the centre does not make it a precondition. The boundary ratified the
+  same day has Charter as "an independently useful intellectual
+  library" as well as a means of establishing governance, and someone
+  who reads what is on offer and establishes nothing has used Charter
+  fully ([K-1](./guidance-collaborations.md#k-1-reading-what-is-on-offer-with-nothing-but-the-material)).
+  The dispatch's "Packs offer intellectual material" says where the
+  material comes from; it lists "intellectual provision" among Charter's
+  parts in the product, so the library is not moved out of Charter by
+  it. How the two sentences sit together is noted on the
+  [worklist](../../plans/open-decisions.md#established-selected-and-in-force).
 - **Provision is not establishment.** "Project-local intellectual
   collections use the same Pack concept as other intellectual
   offerings." "Only the foundational pack is registered by default.
@@ -426,7 +440,7 @@ Three things are kept apart (**Decided**, 8 December 2026):
 | | What it is |
 |---|---|
 | **Charter Offering** | The available ways of working, before any selection for a context. |
-| **Charter** | Ways of working deliberately selected and identified from an offering. Read with the dispatch of 14 December: a selection becomes a Charter when someone entitled establishes it; until then it is a proposal ([below](#charter-composition-exchanges)). |
+| **Charter** | Ways of working deliberately selected and identified from an offering. **This Decided wording and the definition at the head of the page differ.** The later one is agreed direction as relayed, not a ruling, so this row is not struck; the pages read the two together as: a selection becomes a Charter when someone entitled establishes it, and until then it is a proposal ([below](#charter-composition-exchanges)). Whether the later definition amends this one is [referred](../../plans/open-decisions.md#established-selected-and-in-force). |
 | **Activation** | What is in force in a context: the ways of working, the adherence expected and the enforcement. The governance in force is the Active Charter. |
 
 The three rows are of 8 December and say how a Charter is arrived at.

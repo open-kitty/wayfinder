@@ -1041,7 +1041,11 @@ specialisation, replacement and normative qualification
 ([four acts on material](../architecture/domain/knowledge-establishment-and-guidance.md#four-acts-on-material-as-a-candidate)).
 It is "a candidate for further architectural discussion" and says: "Do
 not prematurely settle RS1–RS4, P2–P3 or statement-level force on this
-basis." Those identifiers are not defined in this repository.
+basis." Those identifiers are not defined in this repository. *A
+reading:* normative qualification is not a relationship between
+artefacts but establishment, and belongs with
+[statement-level force](#statement-level-normative-force) and not in
+this vocabulary.
 
 **Evidence.** The Charter service has thirteen authored relations
 (`requires`, `suggests`, `applies`, `scope`, `vocabulary`,
@@ -1294,6 +1298,17 @@ per project.
 - *Established is selected and identified.* The 8 December wording
   unchanged. Then "made available as governance" describes something
   that may not yet be in force.
+
+**Two standing statements it touches.** The 8 December definition of a
+Charter, **Decided**, which the new definition differs from; the pages
+keep both and say so. And the boundary ratified on 14 December, in
+which Charter is "an independently useful intellectual library": the
+dispatch's "Packs offer intellectual material" could be read as moving
+the library to packs. The pages do not read it so, because the same
+dispatch gives Charter "registration, intellectual provision" and calls
+itself "not a reversal"; and they keep reading the material with
+nothing established as a complete use. Whether either statement is
+amended is the Architect's to say.
 
 **Decision required now?** A confirmation of the first reading, before
 an establishment-and-consultation increment is specified.
