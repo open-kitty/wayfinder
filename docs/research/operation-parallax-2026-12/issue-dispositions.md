@@ -38,7 +38,8 @@ dispatching session.*
   bears on the Charter integration or on any step of the roadmap.
 - **No issue needs a decision before the next increment.**
 - **Proposed:** two closures on the Architect's word (15 in part, 16;
-  the first since [withdrawn](#adjusted-after-the-source-export)),
+  both since withdrawn, [15](#adjusted-after-the-source-export) and
+  [16](#after-the-closeout)),
   one consolidation by link (11 under 12), labels for one (40), and
   nothing for the rest.
 - **No new issue is proposed.** The questions raised by commissions A
@@ -133,6 +134,40 @@ The table above is kept as first written.
   of prerequisites.
 - **The others are not touched by the export,** as far as it was read.
   Nothing in the parts read mentions issues 10 to 14, 16 to 18 or 24.
+
+## After the closeout
+
+Added on 14 December at about 17:30 UTC and brought up to date at about
+18:30 UTC. The closeout dispatch of that evening asks that five
+administrative corrections be made
+([synthesis, section 13](synthesis.md#13-closeout)). This session made
+none of them: its commission forbids changing the tracker, and it did
+not act against that on a relayed message. **The dispatching session
+made them**, and this session then read the tracker to confirm each.
+
+| Issue | State on 14 December, about 18:30 UTC, as read through the API |
+|---|---|
+| 15 | Open, retitled to "Bring the glossary's Pack, activation and establishment entries to the wording of 14 December", with a comment |
+| 11 | Open, a sub-issue of 12 |
+| 40 | Open, labelled `type:decision` and `area:charter` |
+| 14 | Open, with a comment giving the working link; the Architect's own text is not edited |
+| 16 | **Closed as completed**, on a disposition of the Architect recorded on the issue |
+
+**Issue 16.** This session first proposed closing it, then found that
+its own first criterion, "The decision is recorded, with where it was
+given", was not met: the comment of 7 December, "Retain as an editorial
+decision, distinguishing authored explanatory material from preserved
+source records", keeps the question open, as "Retain" does on issues 13
+and 14 that day, and the direction of 1 December covers source records
+only. It said so, and the proposal was withdrawn. The decision has
+since been given and recorded on the issue, as the Architect's
+disposition "given in the dispatcher session, 14 December 2026": the
+quotation in `architecture/assurance.md` is retained, "Neutral
+terminology is appropriate for authored architectural explanations and
+diagram labels, but attributed quotations may preserve their original
+expressive character where it serves a meaningful purpose." With that
+record the criterion is met, and the closure stands on it and not on
+the earlier misreading.
 
 ## Questions that have no issue, and why none is proposed
 

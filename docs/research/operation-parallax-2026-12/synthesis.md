@@ -66,6 +66,11 @@ commission C.*
 > the operational runner's own record, which arrived last. It corrects
 > two statements of section 11 and discharges one recommendation.
 
+>
+> **Closed out.** [Section 13](#13-closeout) records the closeout
+> dispatch of the evening, which answers the referral and the head of
+> the agenda, and says what was then changed on the roadmap page.
+
 **Labels.** **[A]**, **[B]** a finding of that commission, with its
 number. **[53]** a referral of pull request 53, by its number there.
 **[O]** read by this session at the revision in the
@@ -564,6 +569,7 @@ increment.
 | Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
 | The dispatch "Charter's conceptual centre" | `42b557bdae4e1993a0ffabf9d5784ee6267f6f23`, `dispatch/2026-12-14-k4-charters-conceptual-centre.md` | C | In full, for section 10 only |
 | The laboratory's findings | Not received as such. Those recorded in the source export are compared in section 11 | C | As relayed |
+| The closeout dispatch | `82e796a8b97c6379ec61fdd9583b743d57642611`, `dispatch/2026-12-14-k4-first-contact-parallax-closeout.md` | C | In full, for section 13 and the roadmap page |
 | "Operation Parallax — First Contact evidence transfer", 14 Dec 2026 | Relayed by the dispatching session in two messages at about 16:40Z; not in this repository | C | In full, for section 12 |
 | "Operation Parallax architectural source export, 14 Dec 2026" | Temporary branch `transfer/parallax-source-export` at `bb7780f20d0516e50a55fea94dedb2a7856ed7bc`; not in this repository | C | The sections named in section 11; the rest not read |
 
@@ -1192,6 +1198,16 @@ facades from offering internals. It accepts two qualifications of A-1:
 the gates see imports and not filesystem scans, and the module never
 claimed to be a runtime door.
 
+**Commission B's note** ([its last section](b-adversarial-review.md#note-after-the-first-contact-evidence)),
+also read afterwards, withdraws two statements of its second addendum:
+that "a run outweighs a reading" for the seam, which is a caller trace
+with search counts and not a run; and its use of the thirty-eight. Its
+sharpest addition: the cascade in the second run was asked for openly,
+and still "nobody chose the items one by one, the service keeps no
+reason for any of them", and directives arrive with their authors'
+enforcement. "Consent to a cascade is not the missing thing. An
+establishment that states its expectations is".
+
 **Where it changes a recommendation.**
 
 - *[Section 5](#5-for-the-integration-undertaking-and-later), item 2,
@@ -1256,3 +1272,97 @@ Section 11's answer stands, and is if anything generous.
 aggregating product lives and who ships the service, and the approval
 of a first Open-Packs release. They are the Architect's and the
 operator's.
+
+## 13. Closeout
+
+Added on 14 December 2026 at about 17:30 UTC. Sections 1 to 12 are
+unchanged.
+
+**What arrived.** A [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md)
+from the Architect's delegate, which says it relays direction the
+Architect approved. It is recorded verbatim by the dispatching session
+on a branch and was read here in full. It names itself "the portable
+decision source for the present reconciliation". It is still the
+delegate's record and not the Architect's words; a source record on
+`main` is for the session that owns the canonical pages.
+
+**What it settles of this page.**
+
+| On this page | The dispatch |
+|---|---|
+| Head of the agenda (section 11): put the afternoon's decisions where the repository can cite them | Accepted in substance, its section 15: "Wayfinder must contain the actionable architectural direction used by engineering" |
+| Is commissioning adoption? (section 11) | No. Four separate decisions; adoption "remains an explicit subsequent Architect decision" |
+| The referral: which increment is first (section 10) | Answered. "Explicitly supersede the earlier offering-read-first increment." The first increment is establishing a project's governance in Charter, consulting it and delivering it to its consumers |
+| The first criticism: what ends a fresh-project transition (section 10) | Answered: a temporary transition is legitimate; one authoritative provider for each project; it ends when supported projects can migrate and the Python machinery can be retired |
+| The second criticism: the definition is ahead of the service (section 10) | Not answered, and not asked to be. "The exact contents of a starter Charter remain an intellectual design and establishment question"; force, composition and revision "continue to be refined concurrently" |
+| Registration of the foundation pack is refused today (section 12) | To be made possible "without requiring their reclassification", with pack levels open to reconsideration, and no second provisioning path |
+| A performer's declaration can shed an obligation (A-5, B-12) | Allocated, not solved: Charter resolves from what it is given; trustworthy circumstances are the consumer's or the organisation's to establish. "Deterministic resolution is not verification of the truth of its inputs" |
+| The cost of the reference (B-20; section 7) | "The criticism concerning the growing architectural reference is accepted" |
+
+**Comparative note, as the dispatch allows.** One table, with the units
+kept apart. Nothing in it was re-run, and no row is shown to agree with
+another. Why the interface was left thin is not known and is not
+guessed at.
+
+| Unit | Figure | Who, and where |
+|---|---|---|
+| Exports of the offering module | 12 | The runner at Core `b0b36ff5`; A at `55a30704`; the note of 12 December |
+| Direct importers of that module | 5, all inside the charter package; none in the command line | A; the note of 12 December |
+| Command-line journeys whose content its symbols serve (indirect consumers) | 3 | The runner |
+| Files importing the activation package, outside the charter package | 98 | The runner |
+| Import lines from the activation package | 349 (A); about 310 past its own interface and 60 through it (the note of 12 December, another revision) | A; the note |
+| Imported names reaching activation internals / the offering tree | 539 / 38 | The laboratory, 13 December, Core `80cb46df` |
+| Rows frozen in the activation boundary baseline | 227, earlier 231 | A; the note; the laboratory |
+| Names the top-level facades re-export | about 160: 12 through the offering module, 149 from its internals | A |
+
+The dispatch's own conclusion from the package is that the interface
+"is not an operationally realised governance responsibility-transfer
+boundary", and that some "architectural claims … exceed the observed
+implementation guarantees". Two readings of the same module are both
+on record and are kept apart: an interface prepared for a later step,
+which its own text says ("not as a runtime door"), and an interface
+described elsewhere as a separation already made.
+
+**What was changed on the roadmap page**, in this pull request, and
+nothing else canonical. The seven corrections of
+[section 2](#2-roadmap-delta), as the dispatch asks, and the
+supersession:
+
+- the two decisions of the evening stated at the top, and a mark,
+  *Closeout*, that says what kind of record it is;
+- Δ1: where governance reaches a consumer, in place of "the cleanest
+  seam";
+- Δ2: Core issue 7908 recorded as fixed, and its guarantee restated
+  with the dispatch's "never silently truncate";
+- Δ3: the unreadable pack and the registration of released offerings
+  added to the contract matters before the commitment;
+- Δ4 and Δ5: one row for the four semantic points, needed by what a
+  project establishes by default and by the commitment, not by walking
+  the journey;
+- Δ6: "principles and axioms are distinct" removed, and "None" made
+  firm;
+- Δ7: one Candidate sentence on what Wayfinder writes for an increment;
+- the conditional Δ8, no longer conditional: adoption as its own
+  decision, one product line, the roles of the four parts;
+- section 7 and its diagram redrawn to six steps, with the adoption
+  decision shown beside them. The rendered diagram was inspected in a
+  browser: eight nodes, eight edges, no error.
+
+R-3 is cited beside the supersession and not removed. Other pages that
+mention the old step numbers, the dependencies page among them, were
+not touched; they are the canonical owner's.
+
+**The tracker.** The dispatch asks for five administrative corrections.
+This session made none: its commission says not to close, edit, relabel
+or create issues, and a relayed message is not enough for it to act
+against that. The dispatching session made them. One, the closure of
+issue 16, needed a decision that was not on record; the Architect has
+since given it on the issue
+([issues page](issue-dispositions.md#after-the-closeout)).
+
+**What stays open, and is meant to.** Whether Charter's computed
+selections need a ruling (A and B differ). What a starter Charter
+contains. Force, composition, revision and reviewability. Who holds the
+legality of a change of standing, with Events deferred. None of them is
+a gate: "The architecture is intended to enable engineering, not become
+another obstacle to it."
