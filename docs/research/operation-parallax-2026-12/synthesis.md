@@ -62,6 +62,10 @@ commission C.*
 > increment" means. Section 11 withdraws one recommendation of section
 > 10 and puts one item at the head of the agenda.
 
+> [Section 12](#12-after-the-first-contact-evidence) is a short note on
+> the operational runner's own record, which arrived last. It corrects
+> two statements of section 11 and discharges one recommendation.
+
 **Labels.** **[A]**, **[B]** a finding of that commission, with its
 number. **[53]** a referral of pull request 53, by its number there.
 **[O]** read by this session at the revision in the
@@ -560,6 +564,7 @@ increment.
 | Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
 | The dispatch "Charter's conceptual centre" | `42b557bdae4e1993a0ffabf9d5784ee6267f6f23`, `dispatch/2026-12-14-k4-charters-conceptual-centre.md` | C | In full, for section 10 only |
 | The laboratory's findings | Not received as such. Those recorded in the source export are compared in section 11 | C | As relayed |
+| "Operation Parallax — First Contact evidence transfer", 14 Dec 2026 | Relayed by the dispatching session in two messages at about 16:40Z; not in this repository | C | In full, for section 12 |
 | "Operation Parallax architectural source export, 14 Dec 2026" | Temporary branch `transfer/parallax-source-export` at `bb7780f20d0516e50a55fea94dedb2a7856ed7bc`; not in this repository | C | The sections named in section 11; the rest not read |
 
 ## 9. Limits
@@ -1138,3 +1143,108 @@ breach."
   carry that standing if the reference takes it (B).
 - B's findings 9, 12 and 14 stand against the reasoning in the export,
   each with its reason.
+
+## 12. After the First Contact evidence
+
+Added on 14 December 2026 at about 17:00 UTC. Sections 1 to 11 are
+unchanged.
+
+**What arrived.** An evidence package, "Operation Parallax — First
+Contact evidence transfer", assembled read-only on the operator's side
+and relayed in two messages. It holds the operational runner's messages
+of the day verbatim, passages of an engineering note of 12 December on a
+Charter branch, and passages of the operational laboratory's records of
+13 December, with the package's own interpretation marked apart. It is
+not in this repository, is not committed here and is quoted only in
+short phrases. Cited as **[F]**; "original" means the runner's own
+words, at Core `b0b36ff5`, Charter `b038655` and Open-Packs `fbc03a4`
+unless said. None of it was reproduced here, and the runner's Core work
+is local and unpushed.
+
+**Corrections to section 11.**
+
+- *"Thirty-eight directives" is not a measurement of the runner's.* The
+  runner cites it from a Core issue's run, and it counts one kind. Its
+  own first run, original: after the `default` preset on a fresh
+  activation, six artefacts were in force and three action contexts
+  returned none. Section 11's "nothing selected is nothing in force" was
+  too strong.
+- *The second run is not like-for-like with either.* With a prepared
+  arrangement, labelled "not a ratified default", that selects one
+  mission type "with a full cascade", the four action contexts held 56,
+  58, 88 and 82 artefacts. With the foundation pack alone and the same
+  mission type selected without it, none. The difference is selection,
+  not the service. [F, original and the package's reading]
+- *The counts in the comparison table can now be given their units.* A's
+  "no command-line importer" counts direct importers of the module, by
+  search, at Core `55a30704`; its 349 are import lines from the
+  activation package, and its "about 160" are names the facades
+  re-export. The runner's three are command-line journeys whose content
+  those symbols serve; its 98 are files. Kept apart, nothing recorded
+  contradicts anything else, and nothing is shown to agree. [F, the
+  package's reading; A-1]
+
+**Where it changes a recommendation.**
+
+- *[Section 5](#5-for-the-integration-undertaking-and-later), item 2,
+  is discharged.* The comparison on an unreadable pack is on record,
+  original: the service refuses the whole offering, and Core "skips the
+  file and carries on". The runner's judgement of Core's failure
+  behaviour generally is that the transfer "must improve this, not
+  preserve it". Δ3 is therefore only a question of the intended
+  guarantee, as B said.
+- *The roadmap's list of contract matters before the commitment can be
+  shorter.* Original: Charter issues 130 and 133 "do not block Core",
+  and 724 touches reads "Core does not need". A candidate removal from
+  section 3 of the roadmap, on the runner's word.
+- *Agenda rows 3 to 6 are not conditions of walking the journey.* The
+  runner says its increment does not need the open semantic questions:
+  "The arrangement makes all of them explicit choices instead of
+  resolving them." That is a better statement of their timing than
+  sections 10 and 11 gave. They are inputs to what a fresh project
+  establishes *by default* and to the commitment, which is the runner's
+  own open decision on establishment with only the foundation pack. A's
+  suggestion in section 10, to adopt only what is explicitly selected,
+  is what the runner did; the cascade was among the things explicitly
+  chosen, and without it the context is empty. So row 6 is a choice the
+  journey has already had to make once, by hand.
+- *The conditional Δ8 must describe an intention, not a fact.* The
+  service refuses to register a pack of built-in level, and the
+  foundation pack is one of seven such; the runner placed files, which
+  it calls a second provisioning path that the direction excludes. [F,
+  original, "verified live"] "Only the foundational pack is registered
+  by default" is not possible at the revisions read. How that offering
+  enters the service is the runner's first open decision, and it has a
+  semantic side for the agenda: a level that makes one pack
+  unregistrable sits beside the direction that Packs share one concept
+  whatever their ownership or location.
+
+**Where it does not.** The head of the agenda in section 11; the
+withdrawal of section 10's third alternative, which the runner's record
+supports (reads that need no activation are "plumbing", not an
+increment); the second criticism of section 10; and the issue
+dispositions.
+
+**Two guarantees neither commission listed.** [F, original] What is in
+force today is a tracked file, "reviewable in a PR, and per branch"; and
+Core works offline with no service. Both are for whoever scopes the
+establishment step, and the first belongs with agenda row 6.
+
+**One presentation fact.** The fullest context rendered whole is about
+76 kilobytes against a budget of 40 today. The runner treats how much an
+agent sees up front as Core's decision and requires that it be an
+explicit disclosure, "never a silent cut". That is A-10 and the
+guarantee of Core issue 7908, met in practice.
+
+**On the contribution, once more.** The note of 12 December had already
+judged that the offering seam, as named, would intercept "almost
+nothing", and that the dated claims in Core's own guidance "are not
+borne out by the code". [F, the note's interpretation] The
+architectural stack's direction check restated the opposite two days
+later, from a reading of the same guidance, and the roadmap carried it.
+Section 11's answer stands, and is if anything generous.
+
+**Not ours to weigh.** The runner's other open decisions: where the
+aggregating product lives and who ships the service, and the approval
+of a first Open-Packs release. They are the Architect's and the
+operator's.
