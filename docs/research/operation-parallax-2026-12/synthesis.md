@@ -1,0 +1,563 @@
+---
+okf_version: "0.2"
+title: "Operation Parallax: synthesis, roadmap delta and decision agenda"
+description: "Commission C of 14 December 2026: what commissions A and B found, compared; a proposed delta to the roadmap; a short decision agenda; and what can be removed. Advice only."
+doc_status: draft
+updated: 2026-12-14T00:00:00Z
+type: Context
+kind: Reference
+tags: [research, roadmap, decisions, synthesis, integration, charter, parallax]
+audience:
+  - profile: architect
+    guidance_text: Read the debrief, the roadmap delta and the decision agenda. Nothing here is decided, and no canonical page is changed.
+  - profile: kitty-maintainer
+    guidance_text: Section 5 holds what bears on the integration undertaking now, as recommendations and not assignments.
+related:
+  - research/operation-parallax-2026-12
+  - research/operation-parallax-2026-12/inventory
+  - research/operation-parallax-2026-12/a-direction-validation
+  - research/operation-parallax-2026-12/b-adversarial-review
+  - research/operation-parallax-2026-12/issue-dispositions
+  - research/direction-check-2026-12-14
+  - plans/roadmap
+  - plans/open-decisions
+  - context/architect-rulings-2026-12-14-roadmap-and-integration
+---
+
+# Operation Parallax: synthesis, roadmap delta and decision agenda
+
+*Research evidence and advice. A synthesis by the session given
+commission C.*
+
+> [!NOTE]
+> **What this page is.** It compares the reports of
+> [commission A](a-direction-validation.md) and
+> [commission B](b-adversarial-review.md) with the
+> [direction check](../direction-check-2026-12-14.md), the
+> [roadmap](../../plans/roadmap.md) and the referrals of the session
+> that formalised the conceptual direction of 14 December (Wayfinder pull
+> request 53), and proposes a delta to the roadmap and a decision agenda.
+> It changes no canonical page, decides nothing and approves nothing. The
+> issue dispositions are on [their own page](issue-dispositions.md).
+>
+> **Not yet compared:** the findings of the operational laboratory of
+> the Architect's delegate. They were requested and had not arrived when
+> this was written ([section 1](#the-laboratorys-findings)).
+
+**Labels.** **[A]**, **[B]** a finding of that commission, with its
+number. **[53]** a referral of pull request 53, by its number there.
+**[O]** read by this session at the revision in the
+[manifest](#8-sources-and-revisions). **[T]** relayed by the dispatching
+session from a tracker this session could not read. **[C]** this
+session's reading or recommendation.
+
+## Executive debrief
+
+**The direction stands, the order of the roadmap stands, and no new
+stage is warranted.** Two readings made with different briefs, one for
+the direction and one against it, reached that separately, and neither
+found a contradiction in direction that the rulings of 14 December do
+not already resolve. [A] [B]
+
+| | What was found | What follows |
+|---|---|---|
+| 1 | The first increment is described by a module that Core's command line does not use. `charter.offering.api` has no importer in `src/specify_cli`, and its own text forbids one. What Core consumes is a facade layer of about 160 names held by object identity. [A-1] | Restate step 3 of the roadmap by the reads and callers that move. The integration epic, as relayed, already words it that way. [T] |
+| 2 | One contract matter bears on that increment: Charter refuses the whole offering answer when one pack file cannot be read. [B, section 9] | Settle it with the other contract changes before the compatibility commitment. One damaged pack put to Core and to the service says whether it is a regression. |
+| 3 | Core issue 7908 was fixed at 10:43 UTC on 14 December, with a test that states the guarantee at the command surface. [A] [T] | The roadmap's sections 2 and 4 are out of date; its candidate guarantee in section 3 now has a stated form. |
+| 4 | Three semantic matters are built one way and directed another: where force comes from, what a self-declared circumstance may do, and a relationship that carries adoption. [A-5, A-6] [B-4, B-5, B-12] [53: 2, 3] | None bears on offering reads. Two belong before consultation and one before establishment. They are already places on the roadmap; the delta attaches them there. |
+| 5 | Principle, Axiom, Creed and value representation are needed by no increment. [A, section 8] [B, section 9] [53] | The roadmap's "None, unless" can be made firmer. |
+
+**What can be removed or left alone.** The longer list is in
+[section 6](#6-work-to-remove-or-leave-alone). The largest items:
+
+- **No further semantic contracts or exchange identifiers ahead of the
+  increment that needs them.** Wayfinder writes the contract for exactly
+  what an increment moves, when it is scoped. [B-18]
+- **No work for Principle, Creed or values before their semantics are
+  agreed, and none at all for dropping Axiom.** [A] [B-1, B-2]
+- **Nothing for Events.** Four sessions now describe the same open
+  question about who holds the legality of a change of standing. It is
+  one question, already on the worklist, and it waits. [A-9] [B-8] [53: 4a, 5]
+- **No further general investigation.** The rulings ask for none, and
+  neither commission found a reason for one.
+- **Ten of the eleven open Wayfinder issues** concern this repository's
+  own mechanics. None bears on the integration
+  ([dispositions](issue-dispositions.md)).
+
+**What needs a decision before the next increment:** one, and it may be
+left to the undertaking: what the first increment comprises. The baseline
+is already a separate decision under R-4. Everything else on the
+[agenda](#4-decision-agenda) can follow.
+
+## 1. The findings compared
+
+Commissions A and B, the session behind pull request 53 and this one
+were started by one dispatching session on one day. Agreement among
+them is not independent corroboration. Where two of them read the same
+source at the same revision and one re-read the other's point at
+source, that is said.
+
+### Where they agree
+
+| Matter | A | B | Pull request 53 | Standing of the agreement |
+|---|---|---|---|---|
+| The order of increments needs no change | "Nothing found asks for new work before the first increment except a correct statement of its scope" | "The order of increments stands" | "None of these holds up the Charter integration undertaking as it is scoped" | Three readings, same day. A ran tests; B and 53 read source |
+| Charter's ratified boundary is already the service's own position | A-3: no execution, events, approval or enforcement | Finding 7: owns none of the eight | 4, 4a: "nothing was found that executes, tracks, verifies or records operational work" | All three read Charter at `0d08a187`. The strongest agreement here |
+| `requires` carries adoption, against "an intellectual relationship does not inherently establish normative force" | A-6, from the Open-Packs glossary | Finding 4, from the service's cascade rules and from content | 2 | A left open whether the service treats the edge as adoption. B read that it does when a cascade is asked for. B completes A |
+| A performer's own statement can mark a required directive inapplicable | A-5, from the contract's scenario | Finding 12, as a counterexample | 6, in part | Same fact, two framings. A asks what a consumer does with the mark; B proposes that circumstances stated with the work are established for its performer |
+| The force served is the author's default, not the adopter's decision | A-6, related: 50 of 63 directives `required` | Finding 5 | 3 | Three sources disagree, as B sets out; the open matter D-C is this |
+| Principle is worth keeping first-class; a bulk extraction would mis-type most entries; dropping Axiom costs nothing | Section 4 | Findings 1 and 2 | 1 | A counts 393 embedded entries and B 400, from the discussion package; the difference was not reconciled and changes nothing |
+| Lane legality is held more than once | A-9: three hand-kept copies, Core's the working authority | Finding 8, from the reference only | 4a: the Events write service claims it | Core issue 8177 is the same question [T]. A fourth statement is Charter's `lifecycle` schema |
+
+### Where they differ, and why
+
+**1. The seam of the first increment.** The direction check and the
+roadmap name `charter.offering.api` as "the cleanest place to cut". A
+finds that the module has no consumer in the command line. *Why they
+differ:* the direction check observed the module and the import boundary
+through a sub-reader at Core `4b9b2852` and did not report who imports
+it; A re-read the module's own text and its importers at `55a30704`.
+A's evidence is the stronger, and the direction check's supporting
+facts still hold: the package is sealed and layered. *This session's
+reading:* A is right about the description and the direction check is
+right that offering reads are the place to begin. The disagreement is
+about the size and shape of the callers, not about the order. B did not
+read Core and has no view. [C]
+
+**2. Whether Charter's computed selections need a ruling.** A-4 treats
+the model recommendation (a weighted sum) and agent profile selection
+as an unresolved allocation that needs a ruling "before the
+consultation increment consumes profile selection". B's finding 7 calls
+profile selection one of "two representations to watch, not to move",
+and its list of things never to build allows "ordering by a formula the
+asker states". Pull request 53 classes it as a useful shared capability
+and asks only that the word "allocation" be qualified. *Why they
+differ:* A read the model recommendation and Charter's ADR-0014 on
+arithmetic over a creed; B read profile selection only. They are not
+weighing the same evidence. *Unresolved.* It does not need resolving
+unless the consultation increment is scoped to consume a selection, so
+the agenda holds it as conditional. [C]
+
+**3. How far the four concerns around a record can be separated.** The
+second supplement to the direction asks to "distinguish event
+admissibility, domain legality, actor authorisation and historical
+evidence", and pull request 53 offers "four owners" as one alternative.
+A answers from the Events source that the first two "are partly
+inherent in recording" and that "a reference that drew four equal boxes
+would overstate the separation the design can bear". B, without reading
+Events, proposes that an entry which *is* the change is checked against
+what is recorded, and a report of something that happened elsewhere is
+never refused. *This session's reading:* B's distinction and A's
+caution are compatible, and together they are narrower than "four
+owners". The disagreement with that alternative is real and stays open.
+Nothing depends on it while Events integration is deferred. [C]
+
+**4. The weight of the reference.** B's finding 20 measures about
+103,000 words of canonical pages in sixteen days and recommends that "a
+page earns a distinction by a scenario in which an actor does something
+different because of it". On the same day pull request 53 adds 3,034
+lines to eighteen files [O], as it was commissioned to. Both follow
+their commissions. The tension is between the commissions, and it is
+the Architect's to weigh. [C]
+
+### Corrections to earlier assessments
+
+| Earlier statement | Where | Now |
+|---|---|---|
+| The offering is "read-only behind one module", and step 3 goes "through `charter.offering.api`" | Direction check, note 5; roadmap, sections 2 and 7 | Not the consumed surface [A-1] |
+| Core issue 7908 is open, P0, and an improvement to make | Roadmap, sections 2 and 4 | Closed; fixed by Core pull request 8240, merged 2026-12-14T10:43:08Z [T]; its test read at Core `55a30704` [A] |
+| Core "imports six value types" from the Events package | Direction check, cluster E | The fold, evidence types and the transition validator, in 27 files [A] |
+| "principles and axioms are distinct" | Roadmap, section 5 | Contradicts the first supplement to the direction of 14 December, which drops Axiom as a Charter concept [B-2] [53] |
+| "which consumer of Charter integrates first" is left to solution design | Open decisions | Ruled for the initial integration by R-3. Pull request 53 corrects the page [T] |
+
+None changes a ruling.
+
+### The laboratory's findings
+
+Not compared. They were requested from the dispatching session, which
+asked the Architect for them, and had not arrived when this page was
+written. Commissions A and B had not read them either. What can be said
+without them: the integration epic as relayed [T] already names its
+first increment without the module name, holds the unavailable-service
+behaviour (Charter issue 73) and the move to instance identity (issue
+127), and lists three rulings it waits on (issues 130, 133, 724) whose
+content this session has not seen. Where the operational plan and these
+findings overlap is therefore unknown in detail, and
+[section 7](#7-what-the-architectural-stack-contributed) says what that
+does to the assessment.
+
+## 2. Roadmap delta
+
+A delta against the [roadmap](../../plans/roadmap.md) at `c390458`, not
+a replacement. **It is proposed and not applied.** Pull request 51, on
+the Architect's instruction, is rewriting the same page; an edit here
+would collide with it. Each item can be made in a few lines once that
+has landed, by whoever the Architect asks.
+
+**No change is warranted to:** section 1 (established direction); the
+five completion conditions; the order of steps 1 to 7; the six rulings;
+"freeze obligations, not opportunities"; the composition experiment's
+standing; and what is left off the roadmap.
+
+### Δ1. Restate the first increment by what moves
+
+- **Where:** section 2, the row "The cleanest seam"; section 7, step 3.
+- **Objective and guarantee:** R-3's "coherent authoritative
+  offering-read capability", with "the responsibility and its callers"
+  transferred. Completion conditions can only be written against an
+  accurate account of the callers.
+- **Evidence:** A-1, read at source at Core `55a30704`. The epic's first
+  increment is worded by reads, not by module [T].
+- **Alternatives:** leave the wording, and let the undertaking discover
+  it; or restate. Leaving it costs a misread completion condition.
+- **Authority:** the description is Wayfinder's page. Which reads make
+  the capability "coherent" is the undertaking's to propose under R-2,
+  unless the Architect wishes to say.
+- **Delay or action:** cheap now, before conditions are fixed.
+- **Decision before the next increment:** yes, a small one, and it may
+  be delegated ([agenda](#4-decision-agenda), 1).
+
+### Δ2. Record that Core issue 7908 is fixed
+
+- **Where:** section 2 (the "one defect" paragraph); section 4 (first
+  row); section 3 (the candidate guarantee).
+- **Objective and guarantee:** the consumer delivers the complete
+  context or marks it explicitly incomplete. It is now stated by a test
+  "at the public command surface so it survives a reimplementation".
+- **Evidence:** [A], [T].
+- **Alternatives:** none worth stating; it is a fact.
+- **Authority:** editorial. The guarantee stays a candidate acceptance
+  check of the consultation increment.
+- **Delay or action:** a reader of the roadmap is told a P0 is open that
+  is not.
+- **Decision before the next increment:** no.
+
+### Δ3. Add one contract matter to those settled before the commitment
+
+- **Where:** section 3, the list after "Before the compatibility
+  commitment".
+- **Objective and guarantee:** R-3's "intelligible failure behaviour"
+  for a listing of what is offered.
+- **Evidence:** [B, section 9], from Charter's contract at `0d08a187`:
+  an unreadable pack file refuses the whole answer, "never partial".
+  What Core's own offering does with a damaged pack was not examined by
+  anyone.
+- **Alternatives:** keep the refusal (simple, and one damaged file
+  empties a listing); isolate the unreadable pack in the offering while
+  still refusing a composed read that needs it (the discussion
+  package's RS-3); decide after the comparison below.
+- **Authority:** the contract is Charter's. Whether the consumer's
+  present guarantee is preserved is a matter for R-3, so the choice is
+  put to the Architect.
+- **Delay or action:** cheap while unwired, which is the roadmap's own
+  argument for step 2. After the commitment it is a breaking change.
+- **Decision before the next increment:** before the compatibility
+  commitment, not before preparation
+  ([agenda](#4-decision-agenda), 2).
+
+### Δ4. Attach three semantic points to the consultation step
+
+- **Where:** section 7, step 4, notes; section 5, the row on D-A, D-C
+  and D-M.
+- **Objective and guarantee:** consultation is where a consumer first
+  relies on applicability and force. What it relies on should be said
+  before the commitment for that increment.
+- **The three:**
+  1. *Whose statement a served force is*, and who may depart from it
+     [B-5, B-13] [53: 3, 7]. This is D-C, with evidence that it is a
+     disagreement between three sources.
+  2. *What a consumer does with an inapplicable mark that rests on the
+     performer's own declaration* [A-5] [B-12].
+  3. *Where the policy for unreadable governance is held* [B-15]. It
+     cannot live only in the governance that cannot be read.
+- **Also a note, not a decision:** the rendering, the token budget and
+  the local state in Core's `charter.activation` are Core's own
+  application of governance and do not move with consultation [A-10].
+  "Retire superseded mechanisms" does not mean retiring those.
+- **Alternatives:** settle them now (not needed, and the first increment
+  will teach something); settle them when consultation is scoped
+  (recommended); leave them to the implementation (each then gets
+  decided by the first consumer, which is a competing interpretation by
+  default).
+- **Authority:** the Architect, on domain semantics (R-6: "Only
+  decisions materially affecting the capability being integrated need
+  precede that increment").
+- **Decision before the next increment:** no. Before consultation.
+
+### Δ5. Attach one semantic point to the establishment step
+
+- **Where:** section 7, step 5, notes; section 5, the first two rows.
+- **Objective and guarantee:** "what did this adopter adopt" becomes
+  Charter's authoritative answer at this step.
+- **The point:** what a relation may do: bring an item into force,
+  change which item answers, or only inform [A-6] [B-4] [53: 2]. With
+  it, two observations for the scoping: an activation records no decider
+  and no path by which an item came into force [B]; and the asset tier
+  order walks the consumer's own filesystem, which is evidence for the
+  reading that it is consumer selection [A].
+- **Alternatives:** as for Δ4.
+- **Authority:** the Architect, with the ownership questions R-5 leaves
+  open.
+- **Decision before the next increment:** no. Before establishment.
+
+### Δ6. Make "None, unless" firm, and drop one sentence
+
+- **Where:** section 5, the row on Principle, Paradigm, relationship
+  semantics, normative force, Values and Creeds.
+- **Change:** say that no form of Principle, Creed or value
+  *representation* now proposed is needed by steps 3 to 6, and that the
+  three parts that are needed are placed by Δ3, Δ4 and Δ5. Remove
+  "principles and axioms are distinct", which the first supplement
+  supersedes for Charter's concepts. The session behind pull request 53
+  left that sentence for after pull request 51 lands [T].
+- **Evidence:** [A, section 8] [B, section 9] [53].
+- **Authority:** editorial for the sentence. The firmer wording restates
+  R-6 and adds nothing to it.
+- **Decision before the next increment:** no.
+
+### Δ7. Narrow what Wayfinder contributes
+
+- **Where:** "What Wayfinder contributes".
+- **Change:** to the second bullet add that the semantic contract is
+  written for what an increment moves, when it is scoped, and that
+  exchange identifiers are not added ahead of a consumer.
+- **Objective:** reduce an ongoing production of obligations. The
+  catalogue holds 80 exchange labels, almost all Candidate, and says
+  least about the exchange now moving [B-18].
+- **Alternatives:** continue the general catalogue (the pattern of the
+  fortnight); stop it (recommended).
+- **Authority:** the Architect, on Wayfinder's own practice.
+- **Delay or action:** each further page is one more thing to keep
+  true.
+- **Decision before the next increment:** no, though it costs nothing
+  to say now.
+
+### Considered and not proposed
+
+- **Adding the Events findings.** They are evidence for a question
+  already held open [A, section 9].
+- **A step for choosing how Core reaches the service.** It is in the
+  epic (Charter issues 73 and 127) [T], and Charter's ADR-0086 leaves
+  the arrangement to the deployer. The undertaking chooses one for its
+  own use.
+- **Naming organisational authority and higher-level coordination under
+  "Not on this roadmap".** The direction recognises both as prospective
+  problem spaces and commissions neither. The roadmap already leaves
+  out "any organisational intelligence capability". One more line would
+  be harmless and is not needed.
+- **Moving or removing the composition experiment.** No evidence either
+  way.
+
+## 3. What can stay open, and what prevents a transfer
+
+A question prevents a coherent transfer of authority only where two
+parties would otherwise each answer it. By increment:
+
+| Increment | Prevents a coherent transfer if left unsaid | Can stay open through it |
+|---|---|---|
+| Offering reads | Which reads and callers make up the capability. What a listing says when part of the offering cannot be read. The baseline | Everything semantic about the domain |
+| Consultation | Whose statement a served force is. What a request-origin inapplicable mark allows. Where the policy for unreadable governance is held. Whether a computed selection is consumed, if it is | Principle identity; relationship vocabulary; Creed and values; statement-level force as a mechanism |
+| Establishment and activation | What a relation may bring into force. Who owns and provisions project material (R-5). Whose the asset tier order is | Creed composition; value-impact representation; the question bank |
+| Any increment in which a consumer writes changes of standing | Who holds the legality of a change of standing | Not on the roadmap's present steps; Events integration is deferred |
+
+**May stay unresolved throughout**, at no cost to any step: Axiom; the
+decision-moment scenario; authority sources and delegation scope;
+objective ownership and commissioning; the naming of the perspective
+above Undertakings; what the methodology excludes; and the six
+Candidate answers and two residues on the worklist, none of which an
+increment relies on.
+
+## 4. Decision agenda
+
+In order of what each unblocks. Rows 1 and 2 are the only ones before
+the first increment. The referrals of pull request 53 are on the
+worklist of that branch under
+["Referred on 14 December 2026"](https://github.com/spec-kitty/wayfinder/blob/437bcf8f29fcb4df8b1e57cbcf69439f54e45991/docs/plans/open-decisions.md#referred-on-14-december-2026)
+and are cited, not restated.
+
+| | Decision | Needed | Drawn from | Note |
+|---|---|---|---|---|
+| 1 | **What the first increment comprises**, or that the undertaking says | Before its completion conditions are fixed | A, question 1; Δ1 | May be delegated under R-2 |
+| 2 | **What an offering read says when a pack cannot be read** | Before the compatibility commitment | B, decision 1; Δ3 | Preceded by one comparison on a damaged pack |
+| 3 | **Force: whose statement is served, the level "expected by default", and who may depart** | Before consultation | B, decisions 3 and 4; 53: 3 and 7; D-C | One conversation, not three |
+| 4 | **Circumstances stated with the work, and a performer's own declaration** | Before consultation | A, question 4; B, decision 2; 53: 6 in part | Extends ruling D2 |
+| 5 | **The policy for unreadable governance is the consumer's** | Before consultation | B, decision 5 | A failure guarantee |
+| 6 | **What a relation may do; `requires`**, with the ownership questions of R-5 | Before establishment and activation | A, question 3; B, decision 6; 53: 2 | Changes activation results |
+| 7 | **A case exception is kept with the work, a standing change with what is established** | Before any design of exceptions | B, decision 8; 53: 7 | An allocation between domains |
+| 8 | **Who holds the legality of a change of standing; what a record may refuse** | When Events integration is taken up, or an increment writes changes of standing | Worklist; Core issue 8177 [T]; A-8, A-9; B-8; 53: 4a and 5 | One question, seen from four sides. Not now |
+
+**Conditional.** Whether deterministic retrieval includes deterministic
+selection [A, question 2]: only if consultation is scoped to consume
+profile selection or model recommendation.
+
+**Confirmations that remove obligations, at the Architect's
+convenience.** Each is a sentence, and none is a gate.
+
+- The readings pull request 53 asks to have confirmed: Charter's uses of
+  "enforce" (4), the placement of the perspective above Undertakings
+  (10), and the two readings of the correlation table (11).
+- One verb per act and "undetermined" as the one third answer [B,
+  decision 7]. It closes the open naming of the fifth knowledge
+  responsibility, and is cheaper sooner because it touches wording in
+  Decided statements.
+- The endorsed distinctions of 12 December marked Decided, which removes
+  two marks of standing [B, decision 10].
+- The accountable party's defaults, now Candidate, which keep sparse
+  settings workable [B, decision 9].
+- Drop the mapping of the eight knowledge responsibilities onto the ten
+  logical ones [B-11]. This is half of Wayfinder issue 40
+  ([dispositions](issue-dispositions.md)).
+
+**Not asked.** Principle identity and representation, Creed composition,
+value-impact representation, authority sources, and objective ownership
+[53: 1, 8, 9, 6, 10]: each waits for a consumer or a case.
+
+## 5. For the integration undertaking, and later
+
+**Bearing on the undertaking under Charter epic 768 now.**
+Recommendations to its operational owner, who decides what to do with
+them. None is an assignment, and none makes the undertaking wait on
+Parallax.
+
+1. Scope the first increment by reads and callers. The facade layer and
+   its identity guarantee are the callers; section 2 of
+   [A's report](a-direction-validation.md) has the counts and paths.
+2. Put one damaged pack to Core's present offering and to the service
+   before the contract's failure behaviour is committed to.
+3. Use the test for Core issue 7908 as the model for "guarantees
+   preserved": state the guarantee where the user meets it, so that it
+   survives the replacement of what is behind it.
+4. For baseline selection, two details: the generated Python client
+   could not read an artefact body until Charter pull request 770
+   landed on 14 December, and has been exercised only on Charter's own
+   example packs; and a recorded fingerprint cannot yet be resolved back
+   to the governance it named. [A-2]
+5. Core's and Charter's own plan pages still describe retired plans and
+   neither mentions the epic [A, section 6]. The roadmap already lists
+   them as obsolete; marking them historical is theirs to do.
+6. One fidelity error in Open-Packs content, a secure-design tactic
+   that attributes nine principles to a paper that gives eight [A,
+   section 4, from memory of the paper]. For Open-Packs' maintainers to
+   check.
+
+**Later architectural opportunities, none of them a prerequisite.**
+
+- The vocabulary the implementations already have and the reference
+  could take: adoption, force and applicability as three facts;
+  established against request facts, with attribution [A, section 7].
+- A table of who may depart from what, which would replace a good deal
+  of prose [B-13].
+- Paradigms that compose and presets that adopt, as a content change in
+  Open-Packs [B-4].
+- References between pursuits, not a hierarchy, for anything above an
+  Undertaking [B-16].
+
+## 6. Work to remove or leave alone
+
+| Leave alone or remove | Why | From |
+|---|---|---|
+| Further exchange identifiers and semantic contracts ahead of a consumer | They say least where the next increment needs most | B-18 |
+| Any schema or extraction work for Principle, Creed or Values | Semantics first; a bulk conversion would mis-type most of the 400 or so entries | A; B-1 |
+| Any change for dropping Axiom | It exists only in draft notes | A; B-2 |
+| Statement-level force as a mechanism | The unit of force can be the unit of adoption | B-5 |
+| Draining Core's activation package before offering reads move | Both roadmaps place it later | A |
+| Unifying the lane machine now | Events integration is deferred | A; B-8 |
+| A compatibility layer or dormant seam in Core | Core has just removed one it kept "for later" | A |
+| A trust or competence classification; an authority lookup as a prerequisite; a portfolio system | Each is excluded by direction | B-21 |
+| A further general investigation | "No additional general investigation is requested" | The rulings |
+| The six Candidate answers on the worklist as things to ratify before integrating | No increment relies on them | Section 3 |
+| Triage of the design-session, agenda and composition question lists | The worklist is the list of record; nothing found asks for them | Inventory |
+| Ten Wayfinder issues as integration concerns | They are this repository's mechanics | [Dispositions](issue-dispositions.md) |
+
+## 7. What the architectural stack contributed
+
+The commission asks for an honest answer, "even if the answer is
+'little'". This is this session's own assessment. [C]
+
+**It cannot be complete,** because the laboratory's findings were not
+available to compare. What follows is measured against the direction
+check, the rulings and the epic as relayed.
+
+**What was added that the operational record, as far as it is known
+here, did not have.**
+
+- *An allocation of semantic questions to increments.* Before today the
+  roadmap said "None, unless". It can now say which three points
+  precede consultation and which one precedes establishment, and that
+  nothing else does. This is the main contribution, and it is a
+  reduction: it turns an open-ended list into four placed items.
+- *One contract item for the first increment* (the unreadable pack), and
+  the cheap test for it.
+- *A list of work not to do,* with reasons.
+- *A negative result worth having:* an adversarial reading did not move
+  the order of the roadmap.
+
+**What was a correction of the stack's own output.** The seam of the
+first increment was misdescribed by the stack's direction check and
+carried into its roadmap. A found it. The epic, written on the
+operational side, was already "closer to the code than the roadmap is".
+On the one point that changes the next increment, the architectural
+stack caught up with the operational plan; it did not lead it.
+
+**What it did not contribute.** No estimate of the cost of moving the
+callers, which the roadmap already says is unmeasured. No reading of
+Core by the adversarial review. Nothing exercised beyond the tests A
+ran. And no independent corroboration: every session here was started
+by one dispatcher.
+
+**What it cost.** On 14 December the stack added to Wayfinder a
+direction check, a reconciled roadmap, about 3,000 lines of canonical
+revision in pull request 53 and about 2,800 lines of research in this
+one [O], in a reference that B measures as already growing faster than
+what it describes. In the same window the fix that mattered to a user
+today, Core issue 7908, was made on the operational side.
+
+**The answer.** Modest, and mostly confirmation and pruning. The stack
+earned its place today where it removed or placed obligations and where
+it checked its own earlier claim against source. It did not earn it by
+volume. If one thing is taken from the day, it is B's test applied to
+the stack itself: a page, a commission or a finding earns its place when
+someone does something different because of it. By that test the delta
+above is seven small edits and one of them matters before the next
+increment.
+
+## 8. Sources and revisions
+
+| Source | Revision or time | Read by | How |
+|---|---|---|---|
+| Wayfinder `main` | `c390458e21f4fbd7ceb98a85ef6d2712629c257d` | A, B, C | Source |
+| Wayfinder pull request 49 (direction check) | Merged 2026-12-14T07:59:43Z as `0f5bf19` | C | API |
+| Wayfinder pull request 50 (roadmap) | Merged 2026-12-14T12:03:33Z as `c390458` | C | API |
+| The rulings R-1 to R-6 | Source record on `main` at `c390458` | A, B, C | Source, in full |
+| Wayfinder pull request 51 (designations) | Open, head `c01f27b6` | C | Description and part of the diff |
+| Wayfinder pull request 53 (the direction of 14 December, formalised) | Open draft, head `437bcf8f29fcb4df8b1e57cbcf69439f54e45991` | C | Its referrals in full; its other pages not read |
+| The commission of that session, with two supplements | `b3f7b1591741a14d2116d5a20cfb99a9aecbf4af`, `dispatch/2026-12-14-operation-cartographers-compass.md` | A, B, C | In full |
+| Commission A's report | Branch `research/parallax-a` at `33b81c18bd437cf34b252c4f33c1a1863d44d898` | C | In full |
+| Commission B's report | Branch `research/parallax-b` at `9df89cc8d400014a872bcc8e2328c84548828fb7` | C | In full |
+| Wayfinder tracker: eleven open issues, comments, cross-references, labels, the ruleset for `main` | 2026-12-14, about 12:30Z | C | API |
+| Core (spec-kitty/spec-kitty) | `55a30704515e71ce613df58826d13754aef7ccee` | A | Source and tests run. C recorded the head only |
+| Charter (spec-kitty/spec-kitty-charter) | `0d08a187a71093e9760aeee81e12eaf6552f7d51`; pull request 762 at `c97ad35ccbba2a45756a6fd6902d5a18f0871798` | A, B, 53 | Source by git; A ran tests. C recorded the head only |
+| Open-Packs | `fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee` | A, B | Source |
+| Events | `86df42496c945afbc9cf9c55063edcb431db72ed` | A, 53 | Source, narrowly. Not B |
+| Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
+| The laboratory's findings | Not received | None | |
+
+## 9. Limits
+
+- **One dispatcher.** Every session cited was started by the same
+  dispatching session on the same day. Agreement is not corroboration.
+- **This session read no Core, Charter, Open-Packs or Events source.**
+  Every statement about them is A's, B's or pull request 53's, at their
+  pins and with their limits, which their pages state. This session
+  re-read none of their evidence at source.
+- **Trackers other than Wayfinder's were not readable here.** Their
+  state is relayed.
+- **The laboratory's findings were not compared.**
+- **Pull request 53 was read for its referrals only,** and was a draft.
+  Pull request 51 had not landed. Both change pages the delta refers
+  to; section numbers are those of the roadmap at `c390458`.
+- **Nothing was run by this session** except the documentation checks.
+- **No effort is estimated anywhere.** "Cheap" and "small" on this page
+  mean a few lines of text or one comparison, not a measured cost.
+- **The assessment in section 7 is one session's judgement** of a body
+  of work it is part of.
