@@ -204,7 +204,7 @@ sequenceDiagram
     Note over A: The actor recognises a consequential tension, ambiguity, possible deviation or better alternative
     A-)R: a decision moment is raised, with rationale and context
     A->>O: does my delegated authority cover this decision?
-    O-->>A: a holder, no one, or not established
+    O-->>A: covered, not covered, or not established
     alt within the actor's delegated authority
         Note over A: The actor decides, within scope
         A-)R: the decision, who made it and on what basis
@@ -238,6 +238,33 @@ already held:
 | "A binding obligation requires an appropriately authorised exception." | [Exceptions](./contextual-governance.md#exceptions-and-failure); the five states of an obligation |
 | "Ordinary delegated execution need not produce a formal decision moment for every tactical choice." | [Proportionate traceability](#proportionate-traceability) |
 
+**What keeping a record makes Events, and what it does not.** The
+[second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+puts the boundary in four sentences. "Events preserves evidence of what
+occurred, including consequential decisions and their provenance."
+"Recording an assertion, decision or authorisation is distinct from
+possessing the authority to establish it." "Do not allocate operational
+decision authority to Events merely because it records decisions." And
+Events is distinct "from the event bus or transport mechanisms through
+which information is exchanged".
+
+Four questions about one recorded decision are kept apart, as the
+supplement asks; the first three were already distinguished by the
+Architect's
+[confirmation of 13 December 2026](../../context/architect-confirmation-2026-12-13-option-a.md),
+which speaks of lifecycle legality where the supplement says domain
+legality.
+
+| | The question | Whose answer |
+|---|---|---|
+| **Event admissibility** | May this entry be accepted into the record? | The record's keeper, on what the record requires of an entry |
+| **Domain legality** | Is the change it reports one the domain's rules allow? | The domain the fact belongs to |
+| **Actor authorisation** | Was the actor entitled to do or decide it? | Whoever holds, and whoever locates, the authority |
+| **Historical evidence** | What does the entry show happened? | Any reader; it is evidence, whatever the other three answers are |
+
+An entry can be admissible and report something illegal or
+unauthorised, and it is still evidence that it occurred.
+
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who
 influences it and who is impacted by it. A decision moment is where
@@ -248,11 +275,12 @@ those the record must stay intelligible to include whoever is
 *impacted*. The model stays a conceptual reference and is not adopted
 vocabulary ([organisational domain](./organisational-domain.md#who-answers-who-decides-who-acts)).
 
-**Beside the Airlock Problem.** Step 8 is where it bites. A referral
+**Beside the Airlock Problem.** Step 8 of the diagram, the referral, is
+where it bites. A referral
 that reaches the holder without an intelligible choice produces a
 recorded decision that proves no informed judgement
 ([assurance](../assurance.md#the-airlock-problem)). So what the actor
-raises at step 4 is what makes the holder's answer worth having: the
+raises at step 4 of the diagram is what makes the holder's answer worth having: the
 rationale, the alternatives and what each would cost. And the last
 distinction in the table guards the other side: a decision moment for
 every tactical choice trains the holder to assent without reading.

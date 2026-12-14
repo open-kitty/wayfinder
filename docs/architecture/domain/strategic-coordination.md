@@ -104,15 +104,16 @@ this concern includes":
 - "Reconsidering direction as evidence emerges."
 
 **What this page already held, and what it lacked.** Read against the
-page as it stood, three of the seven were here: goals (the first),
-priorities (part of the third) and establishing Undertakings (the
-fourth, as "commissioning"). Four were thin or absent. The page related
-each Undertaking to its Objective, and said little about relating
-Undertakings, initiatives and programmes *to each other*. It had no
-dependencies between Undertakings. It did not speak of effort, only of
-which Undertakings to establish. And it treated a returning outcome as
-information for one Objective, not as a reason to reconsider direction
-across many. Its examples were all of one group choosing among a few
+page as it stood, two of the seven were here: goals (the first) and
+establishing Undertakings (the fourth, as "commissioning"). One was here
+in part: priorities, without dependencies (the third). Four were thin or
+absent. The page related each Undertaking to its Objective, and said
+little about relating Undertakings, initiatives and programmes *to each
+other* (the second). It did not speak of effort, only of which
+Undertakings to establish (the fifth). It had nothing on oversight of
+the whole (the sixth). And it treated a returning outcome as information
+for one Objective, not as a reason to reconsider direction across many
+(the seventh). Its examples were all of one group choosing among a few
 Undertakings. That is the missing perspective: several pursuits going on
 at once, held by different people, competing for the same attention.
 
@@ -154,6 +155,19 @@ Three statements of the direction bound the concern.
   collection of concurrent efforts has a greater need for shared
   oversight, coordination, delegation and alignment." "The concern
   exists independently of its technical realisation."
+
+The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
+adds three lines to the same effect. "Distinguish the pursuit of an
+objective from the establishment, prioritisation and coordination of
+collective objectives", which is the Decided line between operational
+and strategic coordination, drawn across many Undertakings. "A goal is
+not automatically a commissioned Mission." And "Preserve recursive
+composition and independently progressing undertakings": an initiative
+may contain initiatives, an Undertaking may delegate part of its
+fulfilment to a further pursuit
+([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)),
+and oversight of the whole gives no one the standing to hold up a
+pursuit that depends on nothing else.
 
 **Realisation.** "Not every problem domain or coordination capability
 described by OCDD needs a dedicated software component within the Spec

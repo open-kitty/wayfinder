@@ -150,7 +150,7 @@ The distinctions are **Decided**; the wording of each line is this page's.
 | **decision authority** | The standing to make a particular decision. Asked of any decision, the answer is a holder, no one, or not established. A caller-supplied actor label does not establish it. See [decision authority](../architecture/domain/organisational-domain.md#decision-authority). |
 | **delegation** | Passing decision authority, or the performance of work, to another within stated limits. *Candidate:* the one who delegates stays accountable; who answers is [open](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result). |
 | **referral** | Taking a decision to whoever may make it. A pending referral is not an approval. See [decisions and referrals](../architecture/domain/decisions-and-operational-history.md#decisions-and-referrals). |
-| **decision moment** | A point in work at which an actor recognises a consequential tension, ambiguity, possible deviation or beneficial alternative, and says so with its rationale before acting on it. The actor decides if the matter is within its delegated authority and refers it otherwise. Recording it grants no authority and approves nothing, and ordinary tactical choices need none. *Candidate* term, from the illustrative scenario of the direction of 14 December 2026, section 11. "Decision point" is the name of the existing Events contract and is used only of it. See [a decision moment during a Mission](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission). |
+| **decision moment** | A point in work at which an actor recognises a consequential tension, ambiguity, possible deviation or beneficial alternative, and says so with its rationale before acting on it. The actor decides if the matter is within its delegated authority and refers it otherwise. Recording it grants no authority and approves nothing, and ordinary tactical choices need none. *Candidate* term, from the illustrative scenario of the direction of 14 December 2026, section 11. The existing Events contract uses both "decision point" and "Decision Moment" for its own events; whether the scenario's decision moment is that contract's is [open](../plans/open-decisions.md#decision-point-semantics-and-event-admissibility), and these pages say "the decision-point contract" when they mean the existing one. See [a decision moment during a Mission](../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission). |
 | **technical permission** | What a mechanism lets an actor do. Being able to do a thing does not establish authority to do it. |
 | **assurance claim** | A statement that something was checked: what, by whom, what review was actually performed and with what limits. A different reviewer label does not establish independence. See [assurance claims](../architecture/domain/organisational-domain.md#assurance-claims); what a claim establishes is [open](../plans/open-decisions.md#what-an-assurance-claim-establishes). |
 | **proportionate review and corroboration** | **Decided** (the Architect's [definition of 13 December 2026](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md)). "The purpose of review is to improve confidence in the correctness, suitability and consequences of a contribution." "Independence is a characteristic of an assessment and its relationship to the work being assessed, not an intrinsic characteristic of the reviewer." "Separate actors, sessions, profiles, models, organisations and evidence sources may contribute to reducing correlated errors, anchoring and conflicts of interest. None establishes independence merely by being different." "Select review arrangements proportionate to the consequences, uncertainty and nature of the work." "Describe the review actually performed and disclose limitations where they materially affect confidence in its conclusions." "Do not treat complete independence as a prerequisite for useful assurance." "The objective is meaningful scrutiny and corroboration, not ceremonial separation." See [assurance claims](../architecture/domain/organisational-domain.md#assurance-claims). |
@@ -202,15 +202,16 @@ matters. Described on the
 
 ## Values and creeds
 
-*Candidate* concepts of the Charter domain, described under
+Concepts of the Charter domain, described under
 [values and creeds](../architecture/domain/charter-domain.md#values-and-creeds).
+They are *Candidate* except where an entry says **Decided**.
 Values inform judgement. They do not by themselves prohibit a technique.
 
 | Term | Meaning |
 |---|---|
 | **Value** | "Something considered important or desirable" (direction of 14 December 2026, section 3), such as maintainability. A value may inform a principle; it is not one. |
 | **Creed** | **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#4-creeds-values-and-intellectual-orientation)): "A formal expression of beliefs, values and tenets, including principles adhered to." It expresses intellectual orientation and may carry AMMERSE-based contextual preferences. It is not a Charter: "A Charter establishes contextual operational governance", and one Creed may stand behind different operational expectations for different repositories, products, environments or undertakings. Its composition, inheritance, revision, scope and representation are [open](../plans/open-decisions.md#creed-composition-and-contextual-inheritance). The service has a project creed and a per-profile "ethos"; whether those two are one concept is not settled. See [Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter). |
-| **Value preference** | How much a value is wanted in a context. Distinct from an artefact's impact on the value. The earlier design material writes it as a signed number from -1 to 1; no representation is decided, and the direction of 14 December 2026 rules out "a mandatory value-scoring system, a fixed numerical allocation budget or an automated judgement mechanism". |
+| **Value preference** | How much a value is wanted in a context. Distinct from an artefact's impact on the value. The earlier design material writes it as a signed number from -1 to 1; no representation is decided, and the direction of 14 December 2026 says: "Do not introduce a mandatory value-scoring system, a fixed numerical allocation budget or an automated judgement mechanism." |
 | **Artefact impact assessment**, **value-impact assessment** | How far an offering element deters or enables a value, as someone assessed it. "Attributed value-impact assessments may inform situated decision-making. They do not replace it" (direction of 14 December 2026, section 4). How an assessment is represented and attributed is [open](../plans/open-decisions.md#value-impact-assessments-representation-and-attribution). |
 | **Relationship between offering elements** | Support, tension or exclusivity between two elements. A soft tension leaves them combinable with judgement; a hard incompatibility rules out having both. |
 | **Neutral**, **unknown** | Neutral: assessed as having no effect. Unknown: not assessed. |
@@ -220,24 +221,27 @@ Values inform judgement. They do not by themselves prohibit a technique.
 
 ## Kinds of knowledge, and normative character
 
-*Direction, as relayed.* These terms come from the
+Principle and Paradigm carry the wording of the direction of
+14 December 2026, as their entries say. *Direction, as relayed*, for the
+other terms: they come from the
 [design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
 by the Architect's delegate. Its
 [provenance section](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
 lists what the Architect endorsed: the distinction of philosophy,
 practice and procedure, the guidance on avoiding and adapting, the
 normative distinctions, open composition, Principle as a concept and the
-definition of Paradigm. Permissibility, Competence and Axiom are the
-delegate's terms and are not among them. The quoted meanings are the
-delegate's wording, not rulings, and none implies a field or a kind of
+definition of Paradigm. Permissibility and Competence are the
+delegate's terms and are not among them. Except in the entries for
+Principle, Paradigm and Axiom, the quoted meanings are the delegate's
+wording, not rulings, and none implies a field or a kind of
 artefact. They are described on
 [knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
 
 | Term | Meaning |
 |---|---|
-| **Principle** | **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#3-principle-as-a-first-class-intellectual-entity)): "A Principle is a foundational proposition guiding reasoning and behaviour, expressing the philosophy underlying practices, techniques or ideologies." A first-class intellectual concept: it can be authored, identified and referenced on its own, composed with other material, and adopted into governance directly, without adopting a directive, procedure, tactic or paradigm with it. A principle stated inside another artefact stays legitimate. Not an axiom, a directive or a glossary definition. Its technical representation, and the vocabulary of its relationships, are [open](../plans/open-decisions.md#principle-identity-and-local-expression). See [kinds of knowledge](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge). |
+| **Principle** | **Decided** ([direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#3-principle-as-a-first-class-intellectual-entity)): "A Principle is a foundational proposition guiding reasoning and behaviour, expressing the philosophy underlying practices, techniques or ideologies." The first supplement adds paradigms to the list of what a principle underpins. A first-class intellectual concept: it can be authored, identified and referenced on its own, composed with other material, and adopted into governance directly, without adopting a directive, procedure, tactic or paradigm with it. A principle stated inside another artefact stays legitimate. Not a directive or a glossary definition. Its technical representation, and the vocabulary of its relationships, are [open](../plans/open-decisions.md#principle-identity-and-local-expression). See [kinds of knowledge](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge). |
 | **Paradigm** | "A coherent collection of intellectual material expressing a way of thinking or working" (direction of 14 December 2026, section 3). It "may compose principles, directives and other related intellectual material", through relationships and without containing its members. Earlier wording, of 12 December: "Collection of principles, directives and supporting intellectual material." |
-| **Axiom** | "A foundational assumption or proposition upon which reasoning rests" (direction of 14 December 2026, section 3). Not a principle: a principle is held and chosen. Earlier wording, of 12 December and the delegate's: "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle." The two wordings differ on whether an axiom is assumed or holds regardless; see the [Sense-making meta model](./sense-making-meta-model.md#how-it-relates-to-wayfinder-charter-and-ocdd). |
+| **Axiom** | A term of the [Sense-making meta model](./sense-making-meta-model.md), where axioms and fundamental laws are "immutable, discovered, universal". **Decided** ([first supplement of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#supplement-1-principles-and-axioms)): it is not "a separate first-class concept in the Charter domain model"; "Foundational beliefs and assumptions may be expressed through Creeds, principles or supporting intellectual material where appropriate." Earlier wordings, both superseded as Charter concepts: "A foundational assumption or proposition upon which reasoning rests" (the commission of 14 December, section 3) and "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle" (12 December, the delegate's). See [what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom). |
 | **Philosophy, practice, procedure** | The reasoning behind a way of working, what is done to realise it, and a prescribed manner of doing it. A philosophy may be kept without its procedures. |
 | **Authorial recommendation** | What the author of a piece of knowledge advises. It establishes no authority over those who read it. |
 | **Outcome obligation** | An obligation that governs a result, such as showing that behaviour is correct. |
@@ -246,14 +250,15 @@ artefact. They are described on
 | **Discoverability** | That a piece of intellectual material can be found, for example through its relationship to a principle already held. "Discovering intellectual material does not automatically adopt it or make it binding" (direction of 14 December 2026, section 6). First of six things kept apart: discoverability, applicability, suitability, permissibility, adoption and binding obligation. See [from finding to being bound](../architecture/domain/knowledge-establishment-and-guidance.md#from-finding-to-being-bound). |
 | **Adoption** | The authorised act that makes ways of working part of what a group has established. Adopting a principle adopts none of the practices that support it, and material adopted need not pertain to every activity. |
 | **Permissibility** | Whether an action is allowed under established authority and constraints. |
-| **Competence** | Whether the actor can perform an approach effectively. "Competence does not imply authority. Authority does not establish competence" (direction of 14 December 2026, section 8). No competence classification or trust score is introduced. |
+| **Competence** | Whether the actor can perform an approach effectively. "Competence does not imply authority. Authority does not establish competence" (direction of 14 December 2026, section 8). "Do not introduce a mandatory trust-scoring or competence-classification system." |
 | **Composition** | Connecting pieces of knowledge, including those by different authors. Distinct from authorship, adoption and consultation during work. |
 | **Composer-added relationship** | A relationship between two pieces of material that their authors did not state, added by whoever composes. It confers no authority. The design transfer's earlier wording is "adopter-added"; whoever composes is not necessarily whoever adopts. |
 
-The entries for Principle, Paradigm and Axiom above, and for Creed and
+The entries for Principle and Paradigm above, and for Creed and
 Value under [values and creeds](#values-and-creeds), carry the meanings
 of the [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md#preserve-conceptual-distinctions),
-which keeps the five concepts apart. Permissibility and Competence remain
+which keeps the concepts apart. Its first supplement withdraws Axiom
+from the Charter domain model. Permissibility and Competence remain
 the delegate's terms; the same direction uses both without defining
 them. The
 [design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
@@ -601,7 +606,8 @@ A page says which sense it means when that matters.
   environmental forces and the distinctions of judgement, and the
   [Sense-making meta model](./sense-making-meta-model.md).
 - The [direction of 14 December 2026](./architect-direction-2026-12-14-cartographers-compass.md):
-  Principle, Paradigm, Axiom, Value and Creed; the six things from
+  Principle, Paradigm, Value and Creed, and Axiom withdrawn as a
+  Charter concept by the first supplement; the six things from
   discoverability to binding obligation; Charter's responsibility
   boundary; decision moments; the perspective above individual
   Undertakings.

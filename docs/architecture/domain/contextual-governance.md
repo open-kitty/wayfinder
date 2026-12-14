@@ -389,7 +389,9 @@ deviation and a failure.
   not surfaced.** A recorded exception is not a failure. Silence is neither
   approval nor breach.
 
-**Decided** (direction of 14 December 2026,
+Conveyed with the direction of 14 December 2026, in a worked
+counterexample and an illustrative scenario and so under no mark of
+standing (
 [sections 8](../../context/architect-direction-2026-12-14-cartographers-compass.md#8-prescription-discretion-and-trust)
 and [11](../../context/architect-direction-2026-12-14-cartographers-compass.md#11-decision-moments-and-events-collaboration)).
 "A binding obligation requires an appropriately authorised exception."

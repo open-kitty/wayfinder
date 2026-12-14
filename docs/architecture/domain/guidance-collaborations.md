@@ -329,8 +329,8 @@ sequenceDiagram
     Note over CA: Applying, verifying and enforcing are the consuming actor's
 ```
 
-*Proposing and establishing are different acts by different standing,
-even when one person does both. The assistant may reason with a model;
+*Proposing and establishing are different acts. Anyone may propose;
+only someone entitled may establish, even when one person does both. The assistant may reason with a model;
 Charter records and resolves and needs none. The operator and the
 authorised adopter may be the same person, and the knowledge provider
 may be Charter's own offering or another source. A conceptual
@@ -341,9 +341,9 @@ The earlier design material for an interview, the Charter service's
 "plain budget form" of 100 points over values among it (Charter
 ADR-0014, as read on `spec-kitty/spec-kitty-charter` at `0d08a18`;
 evidence, not intended architecture), is one elicitation technique among
-several and is not the shape of the interview: the direction of
-14 December rules out "a fixed numerical allocation budget" as
-something mandatory.
+several and is not the shape of the interview. The direction of
+14 December says: "Do not introduce a mandatory value-scoring system, a
+fixed numerical allocation budget or an automated judgement mechanism."
 
 *Ways of eliciting.* **Decided**, section [5](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence): "Forced-choice exercises,
 constant-sum allocation, comparative scenarios and explicit

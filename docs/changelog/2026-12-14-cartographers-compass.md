@@ -24,11 +24,15 @@ related:
 
 - [The commission of 14 December 2026](../context/architect-direction-2026-12-14-cartographers-compass.md),
   as a source record: the Architect's conceptual agreements with their
-  delegate, as relayed.
-- Eleven referrals on the
+  delegate, as relayed, with two supplements of the same day: the
+  Architect's clarification on Principles and Axioms, and the delegate's
+  steer on responsibility boundaries.
+- Twelve referrals on the
   [worklist](../plans/open-decisions.md#referred-on-14-december-2026),
   in order of consequence, each with the evidence read and whether a
-  decision is wanted now.
+  decision is wanted now. One is the review of responsibility leakage
+  into Charter, with each concern classified as the second supplement
+  asks.
 - Eight diagrams, beside the text they illustrate:
   [intellectual concept relationships](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge);
   [Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter);
@@ -43,8 +47,11 @@ related:
 
 - **Principle.** No longer "whether it is a distinct kind of artefact is
   open": a first-class intellectual concept, **Decided**, with its
-  representation and relationship vocabulary referred. Axiom, Value,
-  Creed and Paradigm carry the direction's wording
+  representation and relationship vocabulary referred. Value, Creed and
+  Paradigm carry the direction's wording. Axiom is withdrawn as a
+  concept of the Charter domain model, by the first supplement; what
+  that gives up is stated, and the Sense-making page says what the model
+  recognises against what Charter represents
   ([kinds of knowledge](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge);
   [glossary](../context/glossary.md#kinds-of-knowledge-and-normative-character)).
 - **Creed and Charter** are told apart as intellectual orientation and
@@ -54,7 +61,14 @@ related:
   [what Charter answers for, and what it does not](../architecture/domain/charter-domain.md#what-charter-answers-for-and-what-it-does-not),
   states it; two Candidate statements that said the same are re-marked;
   the Charter domain is no longer summarised as "proportionate
-  enforcement" in the hub and the glossary.
+  enforcement" in the hub and the glossary. The same section lists what
+  Charter does not thereby own.
+- **The domain hub** states, for each of the seven concerns, what it
+  answers for and what it does not, and indexes ten distinctions across
+  the domains. Its correlation diagram follows the Architect's
+  "Complementary knowledge, distinct authority".
+- **The worklist** no longer lists the first consumer to integrate as
+  open: the rulings of 14 December decide it (R-3).
 - **Organisational domain.** A
   [prospective capability](../architecture/domain/organisational-domain.md#a-prospective-capability)
   is recognised, with its origin in the Spaghetti SaaS undertaking's
