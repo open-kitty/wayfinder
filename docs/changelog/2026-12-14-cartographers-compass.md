@@ -26,14 +26,17 @@ related:
   as a source record: the Architect's conceptual agreements with their
   delegate, as relayed, with two supplements of the same day: the
   Architect's clarification on Principles and Axioms, and the delegate's
-  steer on responsibility boundaries.
-- Twelve referrals on the
+  steer on responsibility boundaries. A third supplement, the
+  delegate's dispatch on Charter's conceptual centre, was added after
+  the contribution was first marked ready.
+- Thirteen referrals on the
   [worklist](../plans/open-decisions.md#referred-on-14-december-2026),
   in order of consequence, each with the evidence read and whether a
   decision is wanted now. One is the review of responsibility leakage
   into Charter, with each concern classified as the second supplement
   asks.
-- Eight diagrams, beside the text they illustrate:
+- Nine diagrams, beside the text they illustrate:
+  [from intellectual material to practice](../architecture/domain/charter-domain.md#from-intellectual-material-to-practice);
   [intellectual concept relationships](../architecture/domain/knowledge-establishment-and-guidance.md#kinds-of-knowledge);
   [Creed and Charter](../architecture/domain/knowledge-establishment-and-guidance.md#creed-and-charter);
   [the establishment interview](../architecture/domain/guidance-collaborations.md#with-an-interview);
@@ -44,6 +47,19 @@ related:
   and [seven concerns, correlated](../architecture/domain/README.md#seven-concerns-correlated).
 
 ## Changed
+
+- **What a Charter is.** The Charter domain page now opens with "A
+  Charter is an established way of working pertaining to a particular
+  organisational or operational context, made available as governance
+  and guidance to actors undertaking work within that context", and a
+  new section tells apart intellectual material, provision,
+  establishment, consultation, operational application and historical
+  evidence. The glossary's "Charter (a selected set)" becomes "Charter
+  (an established way of working)". Selection, registration and
+  activation are described as supporting capabilities. The
+  [intended product composition](../architecture/candidate-realisations.md#the-intended-product-composition)
+  is recorded with the realisations. All of this is marked *agreed
+  direction, relayed*; the four acts on material are a candidate.
 
 - **Principle.** No longer "whether it is a distinct kind of artefact is
   open": a first-class intellectual concept, **Decided**, with its
@@ -94,5 +110,6 @@ related:
   deferred.
 - The Architect's Sense-making meta model, the structural view of the
   domains and the ten logical responsibilities are as they were.
-- The roadmap and the integration dependencies, which pull request 50
-  revises, are not touched here.
+- The roadmap and the integration dependencies are not touched here. The
+  dispatch's recommendation of a different first increment is noted on
+  the worklist as a recommendation; R-3 stands.

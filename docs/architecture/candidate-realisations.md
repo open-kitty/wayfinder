@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-14T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -14,6 +14,7 @@ related:
   - architecture/domain/knowledge-establishment-and-guidance
   - architecture/domain/guidance-collaborations
   - context/architect-disposition-2026-12-11-hidden-treasure
+  - context/architect-direction-2026-12-14-cartographers-compass
 sidebar:
   order: 8
 ---
@@ -287,6 +288,31 @@ not re-checked. The readings (retain, adapt, compose, introduce) are advice on
 the [evolutionary assessment](../handbook/evolutionary-assessment.md)
 vocabulary.
 
+### The intended product composition
+
+*Agreed direction, relayed*
+([dispatch of 14 December 2026, "Charter's conceptual centre"](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+section 3). "Equivalent offerings, not identical implementations.
+Preserve valuable intellectual content, intended capabilities and
+deliberate user choices. Do not treat historical pack layouts,
+distribution arrangements, activation mechanisms, resolution algorithms
+or accidental defaults as successor requirements."
+
+| Part | In the dispatch's words |
+|---|---|
+| Core CLI | "operational coordination and execution, consuming governance" |
+| Charter | "registration, intellectual provision, governance establishment and contextual resolution" |
+| Open Packs | "independently published and distributed intellectual offerings" |
+| Spec Kitty aggregator | "product composition, service provisioning and initiation of offering registration" |
+
+"Only the foundational pack is registered by default. Registering the
+foundational pack and establishing an initial Charter are distinct
+acts. The aggregator does not acquire ownership of the constituent
+domains." This is a composition of products and not a domain map: the
+domains are on the [domain hub](./domain/README.md#seven-concerns-correlated).
+How it bears on the compatibility obligation of the rulings of
+14 December is for the roadmap, which this page does not change.
+
 ### What carries the responsibilities today
 
 | Responsibility | Carried today by | Reading |
@@ -388,6 +414,9 @@ and are not on the
 
 ## Sources
 
+- [Dispatch of 14 December 2026, "Charter's conceptual centre"](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+  section 3: the intended product composition and "equivalent offerings,
+  not identical implementations".
 - [Disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md),
   Decision 1, and
   [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):

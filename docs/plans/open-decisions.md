@@ -899,6 +899,18 @@ preparing session's and nothing more.
 
 None of these holds up the Charter integration undertaking as it is
 scoped: an authoritative offering read does not depend on any of them.
+The dispatch of 14 December on
+[Charter's conceptual centre](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre)
+recommends, in its section 7, "a meaningful fresh-project
+establishment-and-consultation journey" as the initial increment in
+place of an offering read. That is a recommendation by the Architect's
+delegate and not a ruling; R-3 of the rulings of 14 December stands
+until it is changed, and the roadmap is not edited here. If the
+increment does change, referrals 3, 4b and 7 come closer to it, and the
+dispatch itself keeps "the complete Principle and Creed implementation,
+comprehensive interview capability, organisational authority system,
+Events integration and higher-level coordination capability" outside
+the first increment.
 In order of consequence:
 
 | | Referral | A decision is wanted |
@@ -908,6 +920,7 @@ In order of consequence:
 | 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
 | 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
 | 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Four allocations to confirm; one of them concerns Events and bears on 5 |
+| 4b | [Established, selected and in force](#established-selected-and-in-force) | A confirmation of reading, before the establishment-and-consultation increment is specified |
 | 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now |
 | 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
 | 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
@@ -1021,6 +1034,14 @@ kept apart from adopting it when both are expressed as relationships.
 if a principle is related to practices by a relation that already
 carries adoption consequences, adopting the principle adopts the
 practices, which the direction rules out.
+
+**A candidate on record.** The dispatch of 14 December on Charter's
+conceptual centre proposes, in its section 4, four acts: composition,
+specialisation, replacement and normative qualification
+([four acts on material](../architecture/domain/knowledge-establishment-and-guidance.md#four-acts-on-material-as-a-candidate)).
+It is "a candidate for further architectural discussion" and says: "Do
+not prematurely settle RS1–RS4, P2–P3 or statement-level force on this
+basis." Those identifiers are not defined in this repository.
 
 **Evidence.** The Charter service has thirteen authored relations
 (`requires`, `suggests`, `applies`, `scope`, `vocabulary`,
@@ -1228,6 +1249,56 @@ exists and does not choose. On the first two, ask Charter to say in its
 own contract that a pin constrains candidates and assigns nobody, and
 that a selection answer is a proposal; both follow from decisions it has
 already made.
+
+### Established, selected and in force
+
+**Agreed direction, relayed** (dispatch of 14 December 2026, section 1):
+"A Charter is an established way of working pertaining to a particular
+organisational or operational context". **Decided** on 8 December 2026:
+offering, selection and activation are three things, a Charter is "ways
+of working deliberately selected and identified from an offering", and
+activation is what is in force in a context
+([Charter domain](../architecture/domain/charter-domain.md#offering-selection-and-activation)).
+
+**What is unclear.** Where "established" falls among those three. The
+8 December wording lets a Charter be selected and not in force. The new
+definition makes a Charter something established and "made available as
+governance". Three further words are in use on the pages for nearby
+acts: adoption, activation and uptake.
+
+**Why it matters.** A fresh-project journey has to say at which moment
+there is a Charter: when material is chosen, when someone entitled
+decides, or when it takes effect for work. The dispatch is explicit
+about the other end: registering a pack is not establishing a Charter.
+
+**Evidence.** The dispatch's image puts "Authorised establishment
+(Selection · Composition · Expectations)" before "Established Charter",
+so selection is part of establishing and not a Charter by itself. A
+relayed direction of 12 December says: "Distinguish an established
+Charter from its operational activation/consultation; current
+activation records may combine responsibilities"
+([conditional obligations, and adoption](../architecture/domain/knowledge-establishment-and-guidance.md#conditional-obligations-and-adoption)).
+The Charter service records selection and activation in one document
+per project.
+
+**Alternatives and their consequences.**
+
+- *Established is the authorised decision.* A selection is a proposal;
+  it becomes a Charter when someone entitled establishes it; activation
+  is the arrangement through which it is consulted in a context. Three
+  moments, and the 8 December "selected Charter" is renamed a proposal.
+  This is the reading the pages now take, as a Candidate.
+- *Established is in force.* A Charter exists only where it is active.
+  Simple. A Charter could then not be inspected or discussed before it
+  takes effect, which the 8 December distinction exists to allow.
+- *Established is selected and identified.* The 8 December wording
+  unchanged. Then "made available as governance" describes something
+  that may not yet be in force.
+
+**Decision required now?** A confirmation of the first reading, before
+an establishment-and-consultation increment is specified.
+
+**Recommendation.** The first.
 
 ### Decision-point semantics and event admissibility
 
