@@ -1146,7 +1146,13 @@ needs them.
 - The commission of Operation Cartographer's Compass with its two
   supplements: Wayfinder branch `claude/cartographers-compass` at
   `e698d2a`, `docs/context/architect-direction-2026-12-14-cartographers-compass.md`.
-  A branch may not persist; the hash is the reference.
+  The dispatching session's own verbatim record of the same commission
+  and supplements is on its record branch `claude/confident-sagan-5q30br`
+  at `b3f7b159`, `dispatch/2026-12-14-operation-cartographers-compass.md`.
+  It was compared with the first after this page was written: the
+  commission and both supplements agree word for word apart from the
+  designations and the descriptions of two images. A branch may not
+  persist; the hash is the reference.
 - Evidence, not intended architecture. `spec-kitty/spec-kitty-charter`
   at `0d08a187a71093e9760aeee81e12eaf6552f7d51`:
   `contracts/charter/paths/offering.yaml`,
