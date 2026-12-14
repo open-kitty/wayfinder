@@ -257,13 +257,20 @@ legality.
 
 | | The question | Whose answer |
 |---|---|---|
-| **Event admissibility** | May this entry be accepted into the record? | The record's keeper, on what the record requires of an entry |
+| **Event admissibility** | Does this event legitimately apply to the state the record now holds? | The record's keeper, against the current authoritative state |
 | **Domain legality** | Is the change it reports one the domain's rules allow? | The domain the fact belongs to |
 | **Actor authorisation** | Was the actor entitled to do or decide it? | Whoever holds, and whoever locates, the authority |
 | **Historical evidence** | What does the entry show happened? | Any reader; it is evidence, whatever the other three answers are |
 
-An entry can be admissible and report something illegal or
-unauthorised, and it is still evidence that it occurred.
+The first three questions are worded after the confirmation of
+13 December ("Event admissibility against the current authoritative
+state") and the working definitions kept by the Architect's delegate
+(Operation Parallax architectural source export, 14 Dec 2026, `terminology.md`, "Evolutionary Bridge distinctions —
+13 December"; supplementary, and not held in this repository). An event
+may be refused as inadmissible, illegal or unauthorised; that something
+was attempted is still a thing that occurred, and whether the record
+keeps it is part of the
+[referral](../../plans/open-decisions.md#decision-point-semantics-and-event-admissibility).
 
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who

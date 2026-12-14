@@ -905,7 +905,15 @@ recommends, in its section 7, "a meaningful fresh-project
 establishment-and-consultation journey" as the initial increment in
 place of an offering read. That is a recommendation by the Architect's
 delegate and not a ruling; R-3 of the rulings of 14 December stands
-until it is changed, and the roadmap is not edited here. If the
+until it is changed, and the roadmap is not edited here. The export
+records the same recommendation as "pending explicit operator
+ratification", and records a later decision by the Architect for a
+single evolving product line: no long-lived successor branch, a stable
+release first, and then an explicit decision "whether to incorporate
+Charter service" (`wayfinder.md`, "Decision B — single evolving product
+line"). No record of that decision is in this repository. If it stands,
+it qualifies what "commissioned" means in R-2, and that is for the
+roadmap and its owners. If the
 increment does change, referrals 3, 4b and 7 come closer to it, and the
 dispatch itself keeps "the complete Principle and Creed implementation,
 comprehensive interview capability, organisational authority system,
@@ -939,6 +947,16 @@ from git only (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged as
 `86df42496c945afbc9cf9c55063edcb431db72ed`. The Core command line was
 not read: what a client actually does with Charter's answers is not
 established here.
+
+A further source was supplied late on 14 December and is cited below by
+name: the "Operation Parallax architectural source export, 14 Dec 2026", an export of working pages kept by the
+Architect's delegate, received from a temporary branch (`bb7780f2`) and
+read outside this repository. It is not committed here and cannot be
+followed from these pages. By its own account it "carries no authority
+for ratification"; its statements keep the standing they had where they
+were written, and several are reports by others that it did not verify.
+It is used as supplementary grounding, and where it differs from a
+record in this repository the difference is stated and not resolved.
 
 ### Principle identity and local expression
 
@@ -1005,8 +1023,12 @@ wording tells it from a chosen position
 ([what is lost without Axiom](../architecture/domain/knowledge-establishment-and-guidance.md#what-is-lost-without-axiom)).
 *Alternatives:* accept the loss, since an author can say it in words; or
 let a principle or a tenet say, optionally, that it is taken to hold
-regardless, which keeps the distinction without a concept. *Decision
-required now?* No. *Recommendation:* accept the loss until an offering
+regardless, which keeps the distinction without a concept.
+*Supplementary evidence:* the export records the clarification as
+retaining foundational assumptions and beliefs "without forcing semantic
+equivalence" (`wayfinder.md`, "14 December — Principle, Paradigm and
+Creed: conceptual agreement"), which reads as the loss having been seen
+and accepted. *Decision required now?* No. *Recommendation:* accept the loss until an offering
 shows a law being weighed as though it were a preference. One reading is
 also for confirmation: that a Charter Principle sits, in the Sense-making
 meta model, with what is held and not with that model's "principles"
@@ -1284,6 +1306,15 @@ activation records may combine responsibilities"
 ([conditional obligations, and adoption](../architecture/domain/knowledge-establishment-and-guidance.md#conditional-obligations-and-adoption)).
 The Charter service records selection and activation in one document
 per project.
+
+*Supplementary evidence* (the export, `terminology.md`, "14 December —
+Pack and establishment clarification"): "Establishment gives an
+arrangement operational standing through authorised decision", and
+provision, registration, discovery, selection, establishment and
+contextual resolution are distinguished as "not a mandatory sequence".
+The first sentence supports the first alternative below as to the act,
+and its "operational standing" leans towards the second as to the
+effect. "Exact revision and activation mechanics remain open."
 
 **Alternatives and their consequences.**
 
@@ -1598,6 +1629,20 @@ above Undertakings" and "nested Undertakings and delegated fulfilment"
 are listed [below](#what-the-design-does-not-yet-answer) as unexercised.
 The direction says not to assume "a fixed goal-to-Mission mapping or
 mandatory hierarchical decomposition".
+
+**An inconsistency with a supplementary source, not resolved here.** The
+export describes the perspective as "an additional problem-space
+concern, not a prescribed service or fixed hierarchy", to be correlated
+with "the existing five-domain map" as "a conceptual extension pending
+future cartography reconciliation", with the terminology "not ratified"
+(`wayfinder.md`, "Higher-level coordination — problem-space recognition,
+14 December"). This repository's structural view has seven concerns,
+not five, and one of them, strategic coordination, already holds
+"deciding what to pursue", which the export lists among what the new
+perspective covers. So the export leans towards the second alternative
+below, from a picture of the domain map that is not the repository's.
+The Candidate placement on the page is the first alternative. This is a
+genuine open inconsistency and is the reason a confirmation is asked.
 
 **Alternatives and their consequences.**
 
