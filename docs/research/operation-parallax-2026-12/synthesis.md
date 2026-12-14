@@ -1072,5 +1072,69 @@ complete without the operational findings. With them, as recorded: [C]
   in it were not reproduced by the delegate, by A, by B or here.
 - Whether decision B and the other afternoon rulings are worded there
   as the Architect gave them cannot be checked from this repository.
-- Commissions A and B were asked for addenda on the export. They are
-  compared below if present when this page was last changed.
+- Commissions A and B were asked for addenda on the export. Everything
+  in this section above "After the addenda on the export" was written
+  before reading either.
+
+### After the addenda on the export
+
+Read after the text above was written.
+([A, section 11](a-direction-validation.md#11-after-the-source-export);
+[B, its second addendum](b-adversarial-review.md#addendum-after-the-source-export).)
+
+**All three sessions reach the same item, by themselves.** A: "whether
+the roadmap should show adoption of the service as a decision still to
+be taken after a stable Legacy release" is the remaining question, and
+which reading of R-2 beside decision B holds "is the Architect's to
+say". B: "The inconsistency is of record: this repository's roadmap says
+the integration undertaking is commissioned, and holds nothing of
+Decision B." This section: the agenda row above. One dispatcher, so not
+corroboration; but it is the one point on which nothing in the three
+readings differs.
+
+**B states the consequence for the agenda more plainly than this page
+does,** and it is adopted here: "every 'before' in this review is at the
+earliest *an input to that decision*, and nothing here is urgent for
+engineering." Rows 1 to 8 of
+[section 4](#4-decision-agenda) are to be read that way: inputs to the
+adoption decision and to the commitment after it, not gates on work in
+hand.
+
+**B makes the criticism behind the agenda row sharper.** "A decision is
+the Architect's when it is here in the Architect's words; the notes are
+working memory." It counts the export as "the weightier form" of its
+finding on the cost of the reference: one of its pages is larger than
+the roadmap, worklist and glossary together, and it holds decisions
+this repository does not, under "at least seven verbs of standing".
+That is a criticism of how direction reaches the reference, addressed
+to the Architect and the delegate, and this session agrees with it.
+
+**A narrows one disagreement of
+[section 1](#where-they-differ-and-why).** The export's terminology
+defines legality, authorisation and admissibility as "distinct semantic
+responsibilities … not a prescribed service topology". A withdraws most
+of its caution about "four equal boxes": the direction did not ask for
+separate owners. What remains is that in the code one gate decides two
+of them today. The third disagreement listed there is therefore
+smaller than stated; the "four owners" alternative of pull request 53
+is still not supported by A's reading.
+
+**The second disagreement stands as it was.** A finds nothing in the
+export ruling on computed selection: "an unresolved allocation, not a
+breach."
+
+**Things only A or B add, for whoever takes them up.**
+
+- The baseline of R-4 "has to name one Open-Packs revision that all
+  three agree on" (A).
+- The Events decision point "checks asserted fields and verifies no
+  authority", and that inspection "should reach the reference before
+  the scenario is drawn" (A). For the session revising the canonical
+  pages.
+- A definition of establishment exists in the export's terminology, so
+  most of B's one-verb amendment "is transcription" (B).
+- "Scope follows threatened guarantee" is on record there as
+  "experiential evidence, not universal ratified invariant", and should
+  carry that standing if the reference takes it (B).
+- B's findings 9, 12 and 14 stand against the reasoning in the export,
+  each with its reason.
