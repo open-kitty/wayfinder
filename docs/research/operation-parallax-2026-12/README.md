@@ -10,6 +10,7 @@ tags: [research, roadmap, decisions, issues, parallax]
 related:
   - research
   - research/operation-parallax-2026-12/inventory
+  - research/operation-parallax-2026-12/a-direction-validation
   - research/operation-parallax-2026-12/b-adversarial-review
   - plans/roadmap
   - plans/open-decisions
@@ -26,10 +27,9 @@ open issues (C). Evidence and advice. Nothing here is architecture or a
 decision, and nothing is approved.
 
 > [!NOTE]
-> **In progress.** The inventory and commission B's review are here. The
-> page for A is added when that commission reports, with its authorship
-> stated; the synthesis, the roadmap delta, the issue dispositions and the
-> debrief follow them. The three sessions were started by one dispatching
+> **In progress.** The inventory and the reports of commissions A and B
+> are here. The synthesis, the roadmap delta, the issue dispositions and
+> the debrief follow. The three sessions were started by one dispatching
 > session and are not independent corroboration of one another.
 
 - [Inventory](inventory.md): what the roadmap, the decision register and
@@ -40,3 +40,12 @@ decision, and nothing is approved.
   findings, with alternatives, the decisions it puts to the Architect and
   the roadmap consequences it draws. It had not read commission A's
   report, Core or Events.
+- [Commission A: is the ecosystem converging on the intended architecture](a-direction-validation.md):
+  written by the session given commission A, from its branch
+  `research/parallax-a` at `33b81c1`. Ten findings on Core, Charter,
+  Open-Packs and Events at pinned revisions, with what it ran. Four
+  things were changed in bringing it here and nothing else: the file was
+  moved into this folder from `docs/research/`; its three relative links
+  were repointed for the move; its description was shortened to the
+  180-character limit; and one adviser designation was replaced by the
+  role phrase, as the Architect instructed for every page.
