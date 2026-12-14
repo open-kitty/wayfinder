@@ -60,10 +60,10 @@ decision, and nothing is approved.
   report, Core or Events.
 - [Commission A: is the ecosystem converging on the intended architecture](a-direction-validation.md):
   written by the session given commission A, from its branch
-  `research/parallax-a` at `df125fe`, with its two addenda of the afternoon. Ten findings on Core, Charter,
+  `research/parallax-a` at `290db4b`, with its three addenda of the afternoon. Ten findings on Core, Charter,
   Open-Packs and Events at pinned revisions, with what it ran. Four
   things were changed in bringing it here and nothing else: the file was
   moved into this folder from `docs/research/`; its three relative links
   were repointed for the move; its description was shortened to the
-  180-character limit; and three designations were replaced by
+  180-character limit; and four designations were replaced by
   role phrases, as the Architect instructed for every page.

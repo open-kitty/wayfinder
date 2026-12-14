@@ -926,7 +926,7 @@ evidence file, "Operation Parallax — First Contact evidence transfer"
 (below, "the evidence file"), assembled read-only outside this
 repository and not committed here. It holds the First Contact runner's
 messages, passages of an earlier integration note ("E7") and of the
-Custodian's laboratory records, and its own interpretation, which it
+laboratory records of the Architect's delegate, and its own interpretation, which it
 marks apart from the originals. Read here: its sections 2 to 4, 6 and
 7. Its section 5 and appendices were not read. All of it is relayed
 [T].

@@ -1184,6 +1184,14 @@ is local and unpushed.
   contradicts anything else, and nothing is shown to agree. [F, the
   package's reading; A-1]
 
+**Commission A's third addendum** ([its section 12](a-direction-validation.md#12-after-the-first-contact-evidence-file)),
+read after this section was written, corrects its own section 11 in the
+same two respects, and gives the precise make-up of its "about 160":
+twelve names through the offering module and 149 taken by the top-level
+facades from offering internals. It accepts two qualifications of A-1:
+the gates see imports and not filesystem scans, and the module never
+claimed to be a runtime door.
+
 **Where it changes a recommendation.**
 
 - *[Section 5](#5-for-the-integration-undertaking-and-later), item 2,
