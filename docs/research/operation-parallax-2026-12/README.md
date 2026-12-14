@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Parallax, December 2026
-description: "Research in progress: a direction validation, an adversarial review and a synthesis with a roadmap delta and issue dispositions, 14 December 2026."
+description: "A direction validation, an adversarial review and a synthesis with a roadmap delta and issue dispositions, 14 December 2026. Evidence and advice."
 doc_status: draft
 updated: 2026-12-14T00:00:00Z
 type: Context
@@ -9,6 +9,8 @@ kind: Hub
 tags: [research, roadmap, decisions, issues, parallax]
 related:
   - research
+  - research/operation-parallax-2026-12/synthesis
+  - research/operation-parallax-2026-12/issue-dispositions
   - research/operation-parallax-2026-12/inventory
   - research/operation-parallax-2026-12/a-direction-validation
   - research/operation-parallax-2026-12/b-adversarial-review
@@ -27,11 +29,21 @@ open issues (C). Evidence and advice. Nothing here is architecture or a
 decision, and nothing is approved.
 
 > [!NOTE]
-> **In progress.** The inventory and the reports of commissions A and B
-> are here. The synthesis, the roadmap delta, the issue dispositions and
-> the debrief follow. The three sessions were started by one dispatching
-> session and are not independent corroboration of one another.
+> **Reading order.** Start with the synthesis. The three sessions, and
+> the session whose referrals the synthesis cites, were started by one
+> dispatching session and are not independent corroboration of one
+> another. The findings of the operational laboratory of the Architect's
+> delegate had not been received and are not compared.
 
+- [Synthesis, roadmap delta and decision agenda](synthesis.md): the
+  executive debrief; A and B compared, with their disagreements
+  explained; seven proposed changes to the roadmap, none applied; what
+  can stay open and what prevents a transfer; a decision agenda; what to
+  remove or leave alone; what the architectural stack contributed; and
+  the manifest of sources and revisions.
+- [Proposed dispositions of the open issues](issue-dispositions.md): one
+  row for each of the eleven issues, with evidence. Nothing in the
+  tracker was changed.
 - [Inventory](inventory.md): what the roadmap, the decision register and
   the tracker held at `c390458`, before A and B reported. No dispositions.
 - [Commission B: a high-scrutiny review of the intended architecture](b-adversarial-review.md):
