@@ -38,6 +38,10 @@ related:
 > nothing beyond what it says, changes no status and is not edited to
 > track later decisions.
 >
+> **Confirmed by the Architect** on 14 December 2026, in a
+> [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248): the commission and its three
+> supplements are the Architect's decisions.
+>
 > **What it holds.** Its own section 2 asks that eight standings be told
 > apart, and its sections label themselves. *Established direction*:
 > Principle as a first-class intellectual concept (section 3); Creed as
