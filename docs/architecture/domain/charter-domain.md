@@ -309,9 +309,7 @@ revision history to the list.
 The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
 states the boundary from both sides, because "the Architect particularly
 wishes to prevent organisational authority, operational coordination and
-Events responsibilities from leaking into Charter". It is the delegate's
-steer, given as strengthening the commission; the ratified sentences
-above are the Architect's, and this list elaborates them.
+Events responsibilities from leaking into Charter". It is **Decided**: the Architect confirmed the supplement as recorded.
 
 "Charter owns the representation, establishment and deterministic
 contextual resolution of intellectual governance. It may express
@@ -918,8 +916,7 @@ working held as a page, useful with no tooling at all.
   verification; presentation and volume.
 - [Dispatch of 14 December 2026, "Charter's conceptual centre"](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
   sections 1 to 3: the definition of a Charter; the six things told
-  apart; the four concerns; provision apart from establishment. It is the
-  delegate's text reporting agreement with the Architect.
+  apart; the four concerns; provision apart from establishment.
 - The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
   to the same direction: what Charter owns, may express and does not
   thereby own.

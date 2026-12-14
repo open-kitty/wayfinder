@@ -37,13 +37,14 @@ related:
 > **Its standing, in its own words.** "The Architect has agreed with [the
 > Architect's delegate]'s dispositions". Section 15: "This dispatch is
 > the portable decision source for the present reconciliation." The
-> Architect's own words are not in it; the pages of this repository mark
-> what they take from it **Decided** on that statement of approval, and
-> cite this record.
+> pages of this repository mark what they take from it **Decided**, on
+> that statement of approval and on the confirmation above, and cite
+> this record.
 >
 > **Confirmed by the Architect** on 14 December 2026, in a
 > [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248): the closeout decisions are the
-> Architect's own.
+> Architect's own. "Passages these records support may be marked
+> Decided."
 >
 > **What it supersedes.** R-3 of the
 > [rulings of 14 December 2026](./architect-rulings-2026-12-14-roadmap-and-integration.md),
