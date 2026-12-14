@@ -1,0 +1,13 @@
+flowchart TD
+ O[Operator intent and judgment] <--> K[Kira personalized interface]
+ O <--> D[Operations Deck]
+ K <--> D
+ K <--> S[Spec Kitty governance and execution]
+ S --> E[Events and read models]
+ E --> D
+ E --> K
+ D --> H[L-ADA awareness and operations]
+ K --> R[Optional embodiment engine]
+ R --> H
+ H --> O
+ W[Physical office and workshop] --- H

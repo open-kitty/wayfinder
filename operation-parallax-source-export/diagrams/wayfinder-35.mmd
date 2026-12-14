@@ -1,0 +1,29 @@
+flowchart TD
+ subgraph C[Operational context: organisation, project, repository, undertaking]
+ G[Applicable Charter: general and contextual governance]
+ O[Objective]
+ T[Mission Type: reusable recipe]
+ M[Mission: purposeful coordination]
+ D[Governed Operation: direct invocation]
+ W[Work Package: coherent valuable increment]
+ A[Actor: role, profile, responsibility]
+ X[Execution attempt]
+ R[Result]
+ O --> M
+ O --> D
+ T -->|Informs approach| M
+ M -->|Allocates| W
+ D -->|Invokes| W
+ W --> A
+ W --> X
+ A --> X
+ X --> R
+ G -.-> O
+ G -.-> T
+ G -.-> M
+ G -.-> D
+ G -.-> W
+ G -.-> A
+ G -.-> X
+ G -.-> R
+ end

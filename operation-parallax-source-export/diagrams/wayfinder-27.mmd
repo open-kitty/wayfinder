@@ -1,0 +1,8 @@
+flowchart LR
+ subgraph S[Sequenced]
+ SA[WP A] -->|Verified available result| SB[WP B]
+ end
+ subgraph P[Parallel]
+ PA[WP A] --> PR[Reconcile and incorporate]
+ PB[WP B] --> PR
+ end

@@ -1,0 +1,8 @@
+flowchart TD
+ H[Human operator] -->|Direct invocation| W[Work package]
+ H --> M[Mission coordination]
+ M -->|Allocate| W
+ W --> A[Actor with profile and applicable Charter]
+ A --> R[Result and outcome record]
+ R --> M
+ R --> H

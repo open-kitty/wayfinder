@@ -1,0 +1,13 @@
+flowchart TD
+ O[Organizational model - conceptual] --> D[Doc Kitty - knowledge]
+ O --> P[Open Packs - methods and profiles]
+ D --> C[Charter and activation]
+ P --> C
+ C --> M[Core missions and CI/CD]
+ M --> E[Events - canonical vocabulary]
+ E --> R[Reducers and status diary]
+ E --> Q[Orthogonal consumers]
+ R --> F[Read models and organizational insight]
+ Q --> F
+ F -. proposed curated feedback .-> D
+ F -. proposed reviewed evolution .-> P

@@ -1,0 +1,11 @@
+flowchart TD
+ I[Idea and intent] --> R1[Researcher A]
+ I --> R2[Researcher B]
+ R1 --> S[Synthesise and draft]
+ R2 --> S
+ I --> S
+ S --> E[Editorial pass]
+ E --> F[Layout and formatting]
+ F --> V[Researcher or architect consistency review]
+ V -.->|Feedback if needed| S
+ V --> O[Result]

@@ -1,0 +1,15 @@
+flowchart TD
+ subgraph P[Primary drivers]
+ C[Current context]
+ V[Values]
+ A[Axioms and fundamental laws]
+ end
+ V -->|reflected in| K[Creeds]
+ A -->|reflected in| K
+ K -->|drives| B[Behaviours]
+ C -->|influences| B
+ V -->|drives| B
+ A -->|constrains| B
+ B -->|influences| E[Effects]
+ C -->|drives| E
+ A -->|determines| E

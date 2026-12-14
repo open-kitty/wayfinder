@@ -1,0 +1,5 @@
+flowchart TD
+ C[Consumers] --> A[Charter API]
+ A --> S[Service / aggregator: fetch, suggest, resolve, enforce]
+ S --> V[Generic graph walker / visitor]
+ V --> G[Artefacts and relationships]

@@ -1,0 +1,25 @@
+flowchart TD
+ subgraph C[Operational context]
+ P[Project] --> O[Objective]
+ O --> U[Undertaking]
+ U --> K[Operational coordination]
+ K --> D[Direct invocation / Governed Operation]
+ K --> M[Mission coordination]
+ T[Mission Type: reusable recipe] -.-> M
+ D --> W[Work Package]
+ M --> W
+ W --> A[Allocated actor]
+ W --> X[Execution attempt]
+ A --> X
+ X --> R[Result]
+ G[Applicable Charter] -.-> O
+ G -.-> U
+ G -.-> K
+ G -.-> T
+ G -.-> D
+ G -.-> M
+ G -.-> W
+ G -.-> A
+ G -.-> X
+ G -.-> R
+ end

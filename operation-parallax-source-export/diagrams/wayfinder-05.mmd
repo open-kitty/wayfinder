@@ -1,0 +1,8 @@
+flowchart TD
+ W["spec-kitty/wayfinder<br/>Approved and intended architecture<br/>Quality attributes, decisions, invariants<br/>Acceptance criteria and responsibility allocation"]
+ W --> C[Charter: Governance]
+ W --> M[Core: Coordination]
+ W --> E[Events: Event authority]
+ C -.-> A["Component-local assurance<br/>Contracts, acceptance scenarios, verification evidence"]
+ M -.-> A
+ E -.-> A

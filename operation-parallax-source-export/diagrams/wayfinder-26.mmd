@@ -1,0 +1,14 @@
+flowchart LR
+ subgraph A[Lane A]
+ A1[WP1] --> A2[WP2] --> A3[WP3]
+ end
+ subgraph B[Lane B]
+ B1[WP4] --> B2[WP5]
+ end
+ subgraph C[Lane C]
+ C1[WP6] --> C2[WP7] --> C3[WP8]
+ end
+ A3 --> F[Finalisation lane]
+ B2 --> F
+ C3 --> F
+ F --> R[Incorporation / verification / finalisation]

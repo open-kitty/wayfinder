@@ -1,0 +1,8 @@
+flowchart TD
+ U[Undertaking] -->|pursues| O[Objective]
+ U -->|decomposes| A[Allocated work]
+ U -->|depends on| B[Other undertaking]
+ A -->|uses| E[Execution context]
+ A -->|produces| C[Contribution]
+ B -->|requires| C
+ V[Assurance evidence] -->|supports claims about| C

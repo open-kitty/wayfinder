@@ -1,0 +1,11 @@
+flowchart TD
+ DOM[Domain decomposition] --> DEF[Mission definition]
+ DOM --> CTX[Context boundaries]
+ DEF --> SEM[Coordination semantics]
+ SEM --> EXE[Execution and outcomes]
+ SEM --> CTX
+ EXE --> CTX
+ CTX --> LOG[Responsibility allocation]
+ LOG --> ASS[Architectural assurance]
+ ASS -. Refine .-> DOM
+ ASS -. Refine .-> SEM

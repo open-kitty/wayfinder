@@ -1,0 +1,9 @@
+flowchart TD
+ M[Mission] --> W[Work package]
+ W --> A[Allocated participant]
+ A --> G1[Dependency inspection]
+ A --> G2[Specialist assessment]
+ A --> T[Implementation]
+ G1 --> R[Work package result]
+ G2 --> R
+ T --> R

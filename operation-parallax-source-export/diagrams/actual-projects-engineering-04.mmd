@@ -1,0 +1,19 @@
+flowchart TD
+ H[Human authority] <--> C[T3, Kira, Team Kitty collaboration]
+ C <--> B[Build Kitty: governed mission lifecycle]
+ P[Pack Composer] --> O[Charter Packs: built-in, org, project]
+ O --> G[Brain Kitty: offering, activation, applicable guidance]
+ G --> B
+ K[DocKitty: Common Docs, human site, agent API, change feeds] --> B
+ K --> C
+ B <--> D[Orchestrator: dispatch and coordination]
+ D <--> A[Human or AI implementers, reviewers, analysts]
+ A --> B
+ B --> E[Canonical event journal and contracts]
+ E --> R[Deterministic reducers and read models]
+ R --> T[Team Kitty dossier and visibility]
+ R --> N[Analyzer: evidence and diagnostics]
+ T --> C
+ N --> H
+ N -. reviewed learning .-> P
+ N -. reviewed learning .-> K

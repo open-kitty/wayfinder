@@ -1,0 +1,7 @@
+flowchart TD
+ C["Charter — How shit ought to be done"] --> F["Generic FSM interpreter — Doing shit effectively"]
+ F -->|"Execution requested"| E["Events — What shit actually happened"]
+ E -->|"Correlated result"| F
+ E <--> X["Command executor"]
+ E <--> A["Agent harness"]
+ E <--> H["Human participant"]

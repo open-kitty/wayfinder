@@ -1,0 +1,515 @@
+export_date: '2026-12-14'
+sources:
+- file: wayfinder.md
+  title: Wayfinder — Architectural assurance and remediation
+  source_url: https://chatgpt.com/space/page_86b6f858f7d88191b414ffe85368e468
+  page_id: page_86b6f858f7d88191b414ffe85368e468
+  observed_sequence: 103
+  projection_sequence: 103
+  updated_utc: '2026-12-14T15:37:40.314765Z'
+  through_sequence: null
+  coverage: Full returned Page Markdown, unchanged
+  sha256: 64c88fa2b5508322236d6daf25cbab2977ea85d1d3915f9d8c57be97c21f5525
+- file: terminology.md
+  title: Terminology
+  source_url: https://chatgpt.com/space/page_2919e2dd1e488191b2fc655ec68f2cc6
+  page_id: page_2919e2dd1e488191b2fc655ec68f2cc6
+  observed_sequence: 12
+  projection_sequence: 12
+  updated_utc: '2026-12-14T15:07:45.507561Z'
+  through_sequence: null
+  coverage: Full returned Page Markdown, unchanged
+  sha256: 94f0a1c93226ab8a26bd49320ade74e9a78683a1a3cbc76bc6cbd87d3be3e9ef
+- file: common-ground.md
+  title: Emerging Patterns & Experiments
+  source_url: https://chatgpt.com/space/page_e631151f6224819183d5059258b3b83a
+  page_id: page_e631151f6224819183d5059258b3b83a
+  observed_sequence: 40
+  projection_sequence: 40
+  updated_utc: '2026-12-14T15:07:02.503875Z'
+  through_sequence: null
+  coverage: Full returned Page Markdown, unchanged
+  sha256: 11cb232f4729604d5def5c7fcd95f0898750afb910cbea00f184da0d16df0189
+- file: actual-projects-engineering.md
+  title: 05 — Actual Projects
+  source_url: https://chatgpt.com/space/page_b9c8b5a265308191a80a2d31c9d8d4ca
+  page_id: page_b9c8b5a265308191a80a2d31c9d8d4ca
+  observed_sequence: 116
+  projection_sequence: 116
+  updated_utc: '2026-12-14T15:37:49.707354Z'
+  through_sequence: null
+  coverage: Verbatim engineering extracts in original order. Excludes unrelated workshop,
+    HUD, productivity interview and writing-project material.
+  sha256: 239129a99d9010984b52ef9d7162ed9c20b1d0972f10dba0082216db67c3812a
+  original_inclusive_line_ranges:
+  - - 5
+    - 126
+  - - 138
+    - 431
+  - - 668
+    - 884
+diagrams:
+- file: diagrams/wayfinder-01.mmd
+  source: wayfinder.md
+  exported_line: 47
+  heading: The emerging architecture — Captain-approved diagram wording
+  status: Original Mermaid fence contents
+  sha256: f7e25a6b7eb70bd36d352c084ab9320688e2e48d101de836e52b328a65f87219
+- file: diagrams/wayfinder-02.mmd
+  source: wayfinder.md
+  exported_line: 74
+  heading: 'Agreed design: configurable FSMs and event-mediated execution'
+  status: Original Mermaid fence contents
+  sha256: 7f7b5ee9bc44203bcb4c40771b4df8107435d9cb27d8c4e79a9f2eb99a56cc38
+- file: diagrams/wayfinder-03.mmd
+  source: wayfinder.md
+  exported_line: 94
+  heading: 'Agreed design: recursive composition of intent'
+  status: Original Mermaid fence contents
+  sha256: 1be8f0f498b4adb96822719b3ec32825112cd7d75fed538eedd430a883c69477
+- file: diagrams/wayfinder-04.mmd
+  source: wayfinder.md
+  exported_line: 187
+  heading: Proposed transition sequence (updated after Captain's steer)
+  status: Original Mermaid fence contents
+  sha256: c3fba1e9ebae33ef2bf989ed6f9eabf75040f98b1b4aa937fca42c6892135cce
+- file: diagrams/wayfinder-05.mmd
+  source: wayfinder.md
+  exported_line: 214
+  heading: Ecosystem architectural authority — candidate view
+  status: Original Mermaid fence contents
+  sha256: 037bbf9eb71c0d5f840627cad341d3b06366406d4dcb72e0431966f2197b1728
+- file: diagrams/wayfinder-06.mmd
+  source: wayfinder.md
+  exported_line: 249
+  heading: Strategic design — 29 November 2026
+  status: Original Mermaid fence contents
+  sha256: bc4853a912fe6e87dce52e6ce3b93eb4c52665f9bae67dcd37b23f53828651d5
+- file: diagrams/wayfinder-07.mmd
+  source: wayfinder.md
+  exported_line: 293
+  heading: Candidate conceptual relationship — retained from K4 design conversation
+  status: Original Mermaid fence contents
+  sha256: 7c77410d7da007ea27d4720b9c3c1e73d800863060dd4fb738a76cb61dec3c8b
+- file: diagrams/wayfinder-08.mmd
+  source: wayfinder.md
+  exported_line: 317
+  heading: Compass and map — Captain-confirmed responsibility boundary
+  status: Original Mermaid fence contents
+  sha256: 698cc3227de1d75879e66d9d08ee4d305b3f45f76cf192083dc0b2f195d060d3
+- file: diagrams/wayfinder-09.mmd
+  source: wayfinder.md
+  exported_line: 325
+  heading: Compass and map — Captain-confirmed responsibility boundary
+  status: Original Mermaid fence contents
+  sha256: 8d2e2869ea7f1e8d370b94d2b3ca98d5202b723b098a12ff26c6b2b4eef323e6
+- file: diagrams/wayfinder-10.mmd
+  source: wayfinder.md
+  exported_line: 366
+  heading: Preference-driven Charter composition — 3 December 2026
+  status: Original Mermaid fence contents
+  sha256: 08f5a92197a9a94c2dff27fdc6397d119239e2725d763a0292601de8d905b3d2
+- file: diagrams/wayfinder-11.mmd
+  source: wayfinder.md
+  exported_line: 416
+  heading: First Light — architectural scope clarification (6 December 2026)
+  status: Original Mermaid fence contents
+  sha256: 21553d7e492ce13d265369618ab2b043a1d0dcec15df97694da6cd28e7e3c27d
+- file: diagrams/wayfinder-12.mmd
+  source: wayfinder.md
+  exported_line: 460
+  heading: 'First conversation: intent, undertaking and fulfilment'
+  status: Original Mermaid fence contents
+  sha256: edacd8c207e42f3c90d0e768108f1d84a6c1a87b81e5830f22445af86e28fd5e
+- file: diagrams/wayfinder-13.mmd
+  source: wayfinder.md
+  exported_line: 480
+  heading: Intent, commitment and organisational boundaries — 7 December 2026
+  status: Original Mermaid fence contents
+  sha256: 69c5a364e6316c1e4e1aa9535a50e25f5ce03a6543cde99b5d153159e7f736b9
+- file: diagrams/wayfinder-14.mmd
+  source: wayfinder.md
+  exported_line: 505
+  heading: Strategic versus operational coordination — Architect confirmation, 7 December
+    2026
+  status: Original Mermaid fence contents
+  sha256: af83b521a73793f097b5bbeffe455ad226e114ba8a4345b68e81b985f84468a9
+- file: diagrams/wayfinder-15.mmd
+  source: wayfinder.md
+  exported_line: 521
+  heading: Chain of Accountability correlation — editable design overlay
+  status: Original Mermaid fence contents
+  sha256: ea6aa02f20bdb2fb170a398012ee4840208d079a7d148099abe8afe965a9769b
+- file: diagrams/wayfinder-16.mmd
+  source: wayfinder.md
+  exported_line: 560
+  heading: Complementary architectural perspectives
+  status: Original Mermaid fence contents
+  sha256: 0f9337bb06cc560903771611541ed510c09a039f94ca20525d8f821441b2a4f5
+- file: diagrams/wayfinder-17.mmd
+  source: wayfinder.md
+  exported_line: 582
+  heading: Guides, signposts, signals and guards
+  status: Original Mermaid fence contents
+  sha256: 24ad3ac66d71d85a0a69878c6ad11096523318e3bc16b550374f53cb590924e4
+- file: diagrams/wayfinder-18.mmd
+  source: wayfinder.md
+  exported_line: 595
+  heading: Guides, signposts, signals and guards
+  status: Original Mermaid fence contents
+  sha256: 7b447abbe6659f8efdb7a5ca4aec2a10efb0f49355085bb958f70a1f20819440
+- file: diagrams/wayfinder-19.mmd
+  source: wayfinder.md
+  exported_line: 610
+  heading: Capability and interface design
+  status: Original Mermaid fence contents
+  sha256: 8a74a35df6af88420e8612cb82648ea0741025bd8d881d8a2fba8166fe8450c4
+- file: diagrams/wayfinder-20.mmd
+  source: wayfinder.md
+  exported_line: 772
+  heading: 2. Establish the responsibilities before the boundaries
+  status: Original Mermaid fence contents
+  sha256: 805161a3a3848ccf8ce795c99fa858ba75129da5a183c7491592b3a5ac3f05bb
+- file: diagrams/wayfinder-21.mmd
+  source: wayfinder.md
+  exported_line: 817
+  heading: 4. Independent lifetimes and relationships
+  status: Original Mermaid fence contents
+  sha256: 75b989e83755ccac67ea1c22097c46b53617f12e8638b0071990510fb5ce2fd5
+- file: diagrams/wayfinder-22.mmd
+  source: wayfinder.md
+  exported_line: 893
+  heading: UJ-02 — Parallel independent contributions
+  status: Original Mermaid fence contents
+  sha256: 16266ee53fd1b1ab03565136676c658232fb6b4cf48b3d7decd301ccfce4cdd7
+- file: diagrams/wayfinder-23.mmd
+  source: wayfinder.md
+  exported_line: 941
+  heading: UJ-04 — Incorporating concurrent contributions
+  status: Original Mermaid fence contents
+  sha256: 29928b9dbdaca596fc5fb1624cbf823da5cfcbc6fc9fbe3a2347e073e7adb993
+- file: diagrams/wayfinder-24.mmd
+  source: wayfinder.md
+  exported_line: 1012
+  heading: UJ-07 — Continued work after resource retirement
+  status: Original Mermaid fence contents
+  sha256: bf93ba077a0be4e3112408004e71016c27bcb8313632071cc84e692dc3773eb8
+- file: diagrams/wayfinder-25.mmd
+  source: wayfinder.md
+  exported_line: 1471
+  heading: Candidate semantics
+  status: Original Mermaid fence contents
+  sha256: 7d1c833ba0bdc41f5134bb1e0ee4ca329a6d90e1a541b778b2aa24a8d2f9abeb
+- file: diagrams/wayfinder-26.mmd
+  source: wayfinder.md
+  exported_line: 1487
+  heading: Coordination relationships and lanes
+  status: Original Mermaid fence contents
+  sha256: 99b164f8d8e3bc9cfe90041713881822c191c81577a2e3d22d37c284ccfdd174
+- file: diagrams/wayfinder-27.mmd
+  source: wayfinder.md
+  exported_line: 1506
+  heading: Coordination relationships and lanes
+  status: Original Mermaid fence contents
+  sha256: 288956737b7cb9f7a53159b079bf1cd8017a7dce3f3668c4f239436b9eb03eaa
+- file: diagrams/wayfinder-28.mmd
+  source: wayfinder.md
+  exported_line: 1525
+  heading: 'Governed Operations: current practice versus candidate successor'
+  status: Original Mermaid fence contents
+  sha256: 5a70cc376fd2c93889e271cfc79ed5e046d47c3fe178f8d3793142b846ec7c51
+- file: diagrams/wayfinder-29.mmd
+  source: wayfinder.md
+  exported_line: 1539
+  heading: 'Governed Operations: current practice versus candidate successor'
+  status: Original Mermaid fence contents
+  sha256: 0524343a9fdb1d35922d2a4364531a758f3141ec038e1d56e565b077e70a5b2d
+- file: diagrams/wayfinder-30.mmd
+  source: wayfinder.md
+  exported_line: 1567
+  heading: Progressive formalisation — K4 candidate extension
+  status: Original Mermaid fence contents
+  sha256: fffbbdd5182591f66ba0f5b379759c8259fe38618272050fe46c86c3621f2295
+- file: diagrams/wayfinder-31.mmd
+  source: wayfinder.md
+  exported_line: 1587
+  heading: Reconciliation of preceding design discussion
+  status: Original Mermaid fence contents
+  sha256: dcbf35c237f4844202e4b658d041761cd912baf0cfa949bab05e8a2e00d9493f
+- file: diagrams/wayfinder-32.mmd
+  source: wayfinder.md
+  exported_line: 1598
+  heading: Reconciliation of preceding design discussion
+  status: Original Mermaid fence contents
+  sha256: 8abf4d74c84e6a627cdddd4a1275afbf8e7364eb9faa8e958f478b4a3613be99
+- file: diagrams/wayfinder-33.mmd
+  source: wayfinder.md
+  exported_line: 1615
+  heading: 'Captain''s new hypothesis: Work Package and Governed Operation share work
+    semantics'
+  status: Original Mermaid fence contents
+  sha256: 24f488f111898e1f195a2b6e8b4d00252ada6576d660ced86c82bc898b0d820b
+- file: diagrams/wayfinder-34.mmd
+  source: wayfinder.md
+  exported_line: 1630
+  heading: Structured writing example
+  status: Original Mermaid fence contents
+  sha256: ceb008ca8ec5a757055ef58c11894ed67c7a100aa0af76d0a8973aad69415ab2
+- file: diagrams/wayfinder-35.mmd
+  source: wayfinder.md
+  exported_line: 1654
+  heading: Revised shared work semantics — supersedes earlier diagram's actor-only
+    governance depiction
+  status: Original Mermaid fence contents
+  sha256: bd0b64b5693132bd2e0e551592f7d14748160c43548be5aa163bf742a3a4ad10
+- file: diagrams/wayfinder-36.mmd
+  source: wayfinder.md
+  exported_line: 1688
+  heading: Revised shared work semantics — supersedes earlier diagram's actor-only
+    governance depiction
+  status: Original Mermaid fence contents
+  sha256: f27b3cb462c7b03385794ec9274344a72fbd9e62f4a0763cd6ce0c97220ed7ff
+- file: diagrams/wayfinder-37.mmd
+  source: wayfinder.md
+  exported_line: 1696
+  heading: Revised shared work semantics — supersedes earlier diagram's actor-only
+    governance depiction
+  status: Original Mermaid fence contents
+  sha256: edb936393cfebab192ea51a1a3f4dcd1e7277a06ce6e7ca02e7685839dcca922
+- file: diagrams/wayfinder-38.mmd
+  source: wayfinder.md
+  exported_line: 1714
+  heading: Decision accountability and existing Events capability
+  status: Original Mermaid fence contents
+  sha256: 71606631802d227c69aa7d445a12e81b704534bef5b0fbb6aa1a9a0b855003a4
+- file: diagrams/wayfinder-39.mmd
+  source: wayfinder.md
+  exported_line: 1731
+  heading: Untangled Kitty — Undertaking and operational coordination abstraction
+    (11 December)
+  status: Original Mermaid fence contents
+  sha256: 6ec4ef660f2772d70f2e9e5420f821fb7776cb6bc162ab6aabd24c2c38f6e23b
+- file: diagrams/wayfinder-40.mmd
+  source: wayfinder.md
+  exported_line: 1761
+  heading: Untangled Kitty — Undertaking and operational coordination abstraction
+    (11 December)
+  status: Original Mermaid fence contents
+  sha256: b779e97f07146850228e703fd2d4900c46fc0be152ea3d9a2ac1615001f5715f
+- file: diagrams/wayfinder-41.mmd
+  source: wayfinder.md
+  exported_line: 1813
+  heading: Wayfinder as application
+  status: Original Mermaid fence contents
+  sha256: 6f80e0c5c7e413228e90b91c4ecb335eca217e2710552b3a1be31db79eeacee1
+- file: diagrams/wayfinder-42.mmd
+  source: wayfinder.md
+  exported_line: 1830
+  heading: Wayfinder as application
+  status: Original Mermaid fence contents
+  sha256: f93a53e19deabef92aaef7548c8e37004291f7b6b31cb753f0f9bfd08504cf5e
+- file: diagrams/wayfinder-43.mmd
+  source: wayfinder.md
+  exported_line: 1856
+  heading: Historical Calcification — approved failure pattern and reconciliation
+    direction
+  status: Original Mermaid fence contents
+  sha256: 39bb0a76f99061dd5706c7d38a3ee1001fb05ae8c1173908d869c60aa9969388
+- file: diagrams/wayfinder-44.mmd
+  source: wayfinder.md
+  exported_line: 1871
+  heading: 11 December — pragmatic modelling and baseline landing decision
+  status: Original Mermaid fence contents
+  sha256: 8ea14421f9030f083baa46e33b7a037ec9626ea2c920d9fc9a4177b8231bbbb0
+- file: diagrams/common-ground-01.mmd
+  source: common-ground.md
+  exported_line: 5
+  heading: Research relationships
+  status: Original Mermaid fence contents
+  sha256: 6f66b8612de54041514db9c2d85e1d13b7fd7eb5ff30487c609000ef7e754145
+- file: diagrams/common-ground-02.mmd
+  source: common-ground.md
+  exported_line: 157
+  heading: Operation Excavation and Crime Scene — working hypotheses (8 December 2026)
+  status: Original Mermaid fence contents
+  sha256: bb4c88e887baea36806726024fba51c3db1abb5cdc273f3077cc5f571555b4de
+- file: diagrams/common-ground-03.mmd
+  source: common-ground.md
+  exported_line: 179
+  heading: Candidate anti-pattern — Rewrite Death Spiral (8 December 2026)
+  status: Original Mermaid fence contents
+  sha256: 40e0c86f5b97affca0d58deefa07cbf9bfe89815ed735a14e7f0e0863e02985d
+- file: diagrams/common-ground-04.mmd
+  source: common-ground.md
+  exported_line: 199
+  heading: Crime Scene — independent witness evidence (8 December)
+  status: Original Mermaid fence contents
+  sha256: 8fad0c2cecbce06c2748fa3c95039d406b60f4fd0e7ac24f8c5286b4aada827f
+- file: diagrams/actual-projects-engineering-01.mmd
+  source: actual-projects-engineering.md
+  exported_line: 15
+  heading: How these all might fit together
+  status: Original Mermaid fence contents
+  sha256: ca76878fbf48f0aa235297a0efd7d44449f4819d2aa7153618f170ed2e03448d
+- file: diagrams/actual-projects-engineering-02.mmd
+  source: actual-projects-engineering.md
+  exported_line: 43
+  heading: C — Generic component model
+  status: Original Mermaid fence contents
+  sha256: 4bc038ba27ff4523c93386b19f931fe3d4fc17e8675d6f48ace315ec060438df
+- file: diagrams/actual-projects-engineering-03.mmd
+  source: actual-projects-engineering.md
+  exported_line: 74
+  heading: A — Paperclip realization
+  status: Original Mermaid fence contents
+  sha256: 7691ef99b389c897f8914759e627f63073764883a4878efc10af67d54ae6e6bd
+- file: diagrams/actual-projects-engineering-04.mmd
+  source: actual-projects-engineering.md
+  exported_line: 96
+  heading: B — Kitty ecosystem realization
+  status: Original Mermaid fence contents
+  sha256: 4610d52f38b459f76df81e62f2ef33cf03c5f556ed37092f1c8567fd5e580deb
+- file: diagrams/actual-projects-engineering-05.mmd
+  source: actual-projects-engineering.md
+  exported_line: 272
+  heading: Event contracts, operational history and organizational coordination
+  status: Original Mermaid fence contents
+  sha256: ca3c15c31030ba8555fcc7e53046c25dec464bd38c67d8bfc3cde9eb3664ca2d
+- file: diagrams/actual-projects-engineering-06.mmd
+  source: actual-projects-engineering.md
+  exported_line: 320
+  heading: Project versus product — organizational dynamics
+  status: Original Mermaid fence contents
+  sha256: 1dbe9c13793e9a0f25526d3cfe8757c676cb37d5fd5e8f4f02be0408eb782088
+- file: diagrams/actual-projects-engineering-07.mmd
+  source: actual-projects-engineering.md
+  exported_line: 341
+  heading: Sense-making — foundations of Charter
+  status: Original Mermaid fence contents
+  sha256: 537f4756d86ddd6b64d9c7491ec2a8161499494d4a0d05d0634b0f5ee0afafc6
+- file: diagrams/actual-projects-engineering-08.mmd
+  source: actual-projects-engineering.md
+  exported_line: 374
+  heading: Convergence through steering
+  status: Original Mermaid fence contents
+  sha256: 1043d95f83edc26a9682386bb5d133eec766018fc503b4ef2524a0253741fe29
+- file: diagrams/actual-projects-engineering-09.mmd
+  source: actual-projects-engineering.md
+  exported_line: 486
+  heading: '11 December — Meta-project checkpoint: potential convergence'
+  status: Original Mermaid fence contents
+  sha256: bdf9606aa36ae30c2981ecf5eb707562fc3ac4db9a0bb8f99baafcfdb8c4c2ef
+visuals:
+- file: diagrams/original/actual-projects-visual-1.html
+  source: actual-projects-engineering.md
+  reference: visualize:fde1_bGliZmlsZV96TmhYWEpaMDNZX09CX3RKc0JJbGhn_FileDrive_7f01fa66917c8191bfdc31492a972cd5
+  status: Original rendered-widget HTML source
+  sha256: 9c070f1b142b1782c161b74bbe4ef254525b7578decab7692be1b84de2b4d75e
+- file: diagrams/original/actual-projects-visual-2.html
+  source: actual-projects-engineering.md
+  reference: visualize:fde1_bGliZmlsZV9wbjhraDlzOW82VlB5X2hWOUFqVmFn_FileDrive_7f01fa66917c8191bfdc31492a972cd5
+  status: Original rendered-widget HTML source
+  sha256: ef18842b5f8fea34193fbe9b749412b32dde60521a58db36c458f20425cf1d47
+- file: diagrams/original/actual-projects-visual-3.html
+  source: actual-projects-engineering.md
+  reference: visualize:fde1_bGliZmlsZV9wejZBdmZoWDFxRWJraFlmcnhhYXZR_FileDrive_7f01fa66917c8191bfdc31492a972cd5
+  status: Original rendered-widget HTML source
+  sha256: 4d89ce5922047470ad8753071ee9b173940de2e7b75371a104b3753e17da3ea4
+- file: diagrams/original/50573.webp
+  source: wayfinder.md
+  reference: libfile_3e6cd0aec2e88191b06a2a8bce8a9511
+  observed_library_version: 0
+  status: Original supplied sense-making diagram. Historical conceptual model.
+  sha256: c4d429117662ac5fd2d5c495a96ebd8eb950eae082ca39f29f66ace17a345a7d
+dependencies:
+- source_url: https://chatgpt.com/space/page_1bbcec8494b48191865ab0f4f1e2ebf3
+  referenced_by:
+  - actual-projects-engineering.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_1da8593580e08191b32689ab67100e48
+  referenced_by:
+  - actual-projects-engineering.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_2919e2dd1e488191b2fc655ec68f2cc6
+  referenced_by:
+  - actual-projects-engineering.md
+  - common-ground.md
+  - wayfinder.md
+  local_file: terminology.md
+  status: Included snapshot
+- source_url: https://chatgpt.com/space/page_30ad6eae696c8191b05b71d351ce762c
+  referenced_by:
+  - common-ground.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_47b0790950688191b105c10786c6cd88
+  referenced_by:
+  - actual-projects-engineering.md
+  - common-ground.md
+  - terminology.md
+  - wayfinder.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_4866dfe906bc8191be75ef84fd54eeb6
+  referenced_by:
+  - actual-projects-engineering.md
+  - common-ground.md
+  - wayfinder.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_65b051c90a548191b2ff25ef1358650d
+  referenced_by:
+  - actual-projects-engineering.md
+  - wayfinder.md
+  local_file: null
+  status: External Space dependency outside the four-page export. Recipient cannot
+    assume access.
+- source_url: https://chatgpt.com/space/page_86b6f858f7d88191b414ffe85368e468
+  referenced_by:
+  - actual-projects-engineering.md
+  - common-ground.md
+  - terminology.md
+  local_file: wayfinder.md
+  status: Included snapshot
+- source_url: https://chatgpt.com/space/page_b9c8b5a265308191a80a2d31c9d8d4ca
+  referenced_by:
+  - common-ground.md
+  - wayfinder.md
+  local_file: actual-projects-engineering.md
+  status: Included snapshot
+- source_url: https://chatgpt.com/space/page_e631151f6224819183d5059258b3b83a
+  referenced_by:
+  - actual-projects-engineering.md
+  - wayfinder.md
+  local_file: common-ground.md
+  status: Included snapshot
+- title: first-contact-open-decisions-2026-12-14.md
+  library_id: libfile_40e47fec0e708191a4ffbbb5198777fb
+  status: Separate handoff artefact. Contents outside this Space snapshot.
+- title: 01-parallax-direction-validation.md
+  library_id: libfile_873ab85fbe188191a88dece4f9f7c981
+  status: Separate handoff artefact. Contents outside this Space snapshot.
+- title: 02-parallax-adversarial-architecture-review.md
+  library_id: libfile_b250b26de6848191a4f20f0e4dbe0c92
+  status: Separate handoff artefact. Contents outside this Space snapshot.
+- title: 03-parallax-roadmap-and-issue-reconciliation.md
+  library_id: libfile_5a9d8592fa90819188cf12d1c5662dce
+  status: Separate handoff artefact. Contents outside this Space snapshot.
+- title: 04-parallax-dispatcher-prompt.md
+  library_id: libfile_bae53a3d355c8191ad50e77c42a28354
+  status: Separate handoff artefact. Contents outside this Space snapshot.
+coverage_limitations:
+- The export is limited to the four commissioned Pages and their selected visuals.
+  Repository ADRs, live issue state and underlying reports were not independently
+  verified.
+- Cartographer’s Compass includes proposed illustrations as descriptions. This export
+  contains only existing diagram source and visuals.
+- Historical terminology and later decisions coexist in the source text. No reconstruction
+  or substantive reconciliation performed.

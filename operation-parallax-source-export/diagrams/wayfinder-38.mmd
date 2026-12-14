@@ -1,0 +1,8 @@
+flowchart TD
+ R[Research finding] --> Q{Within delegated decision authority?}
+ Q -->|Yes| A[Actor decides]
+ Q -->|No| H[Refer to authorised decision maker]
+ H --> D[Authorised decision]
+ A --> E[Record decision and provenance]
+ D --> E
+ E --> C[Adapt work or objective within authorised scope]

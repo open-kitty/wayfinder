@@ -1,0 +1,9 @@
+flowchart TD
+ M[Mission allocation] --> W[Shared Work Package progression]
+ D[Direct invocation] --> W
+ W --> T[To do]
+ T --> P[Doing]
+ P --> F[Done]
+ T -.-> E[Operational events]
+ P -.-> E
+ F -.-> E

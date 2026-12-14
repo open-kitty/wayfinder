@@ -1,0 +1,15 @@
+flowchart TD
+ H[Human authority] <--> C[T3 or Kira: collaborative interface]
+ C <--> P[Paperclip organizational control plane]
+ subgraph PC[Paperclip responsibilities]
+ P --- G[Goals, projects, issues]
+ P --- R[Roles, hierarchy, agents]
+ P --- S[Skills, prompts, instructions]
+ P --- B[Budgets, approvals, permissions]
+ P --- D[Heartbeats, routines, delegation]
+ P --- V[Activity, costs, evaluations]
+ end
+ P <--> A[Agent adapters and execution]
+ A <--> W[External repositories, documentation, services, deliverables]
+ A --> V
+ V --> H

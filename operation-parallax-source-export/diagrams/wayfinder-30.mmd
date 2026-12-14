@@ -1,0 +1,9 @@
+flowchart TD
+ I[Operator intent] --> Q[Initial investigation]
+ Q --> C{Coordination needed?}
+ C -->|Minimal| D[Perform directly]
+ C -->|More| P[Elaborate coordination]
+ P --> A[Allocate or delegate]
+ A -.-> C
+ A --> R[Assess and report outcome]
+ D --> R

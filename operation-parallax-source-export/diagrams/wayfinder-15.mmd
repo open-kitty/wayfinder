@@ -1,0 +1,22 @@
+flowchart TD
+ subgraph S[Strategic concerns]
+ G[Goal] --> ST[Strategy]
+ end
+ subgraph O[Operational concerns]
+ T[Tactics] --> E[Execution] --> R[Result]
+ end
+ subgraph V[Value realisation]
+ RO[Rollout] --> F[Follow-up]
+ end
+ ST --> T
+ R --> RO
+ F --> EF[Effect]
+ EF -. informs assessment .-> G
+ C[Organisational capabilities: accountable for / influences / impacted by]
+ C -.- G
+ C -.- ST
+ C -.- T
+ C -.- E
+ C -.- R
+ C -.- RO
+ C -.- F

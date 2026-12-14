@@ -1,0 +1,6 @@
+flowchart TD
+ W[Implementation activity] --> M[Measure churn, complexity, cycle time]
+ M --> S[Degradation signal]
+ S --> G[Guard requires investigation]
+ G --> R[Authorised research Mission]
+ R -. findings inform adaptation .-> W
