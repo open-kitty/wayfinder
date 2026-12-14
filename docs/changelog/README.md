@@ -14,6 +14,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
 - [2026-12-13 — Confirmation of Option A](./2026-12-13-option-a-confirmation.md)
+- [2026-12-14 — Roadmap reconciled: from reconnaissance to realisation](./2026-12-14-roadmap-reconciled.md)
 - [2026-12-13 — Reconciliation with the Evolutionary Bridge research](./2026-12-13-clear-bearings-reconciliation.md)
 - [2026-12-13 — Proportionate review and corroboration](./2026-12-13-proportionate-review-and-corroboration.md)
 - [2026-12-13 — A verified stamp on every active page](./2026-12-13-verified-on-active-pages.md)
