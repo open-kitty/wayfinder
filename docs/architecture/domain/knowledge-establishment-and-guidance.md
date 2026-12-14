@@ -362,6 +362,39 @@ Open, by the transfer's own account: the layering and persistence of an
 adopter's relationships, who may add them and with what scope, and what
 they do to resolution.
 
+### Four acts on material, as a candidate
+
+**Candidate**, and the delegate's proposal
+([dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+section 4): "This distinction is a candidate for further architectural
+discussion. Its exact relationship vocabulary, normative consequences
+and representation have not yet been ratified."
+
+| | In the dispatch's words |
+|---|---|
+| **Composition** | "bringing independently identifiable intellectual material together" |
+| **Specialisation** | "expressing a more specific interpretation of intellectual material" |
+| **Replacement** | "deliberately substituting intellectual material or an established expectation" |
+| **Normative qualification** | "establishing the circumstances and expectations under which particular material informs or binds an actor" |
+
+The point of the fourth: "an adopter may wish to qualify the operational
+expectation concerning a directive without modifying, copying or
+replacing the directive itself". Its example has a principle (obtain
+empirical feedback early), a directive (prefer test-driven development),
+a supporting directive (property-based testing for complex invariants)
+and a contextual qualification (documentation-only changes do not
+require a test-first approach) coexisting in one established Charter,
+and "the contextual qualification need not create a specialised version
+of the original TDD directive".
+
+The first three act on intellectual material and the fourth on its
+standing in a context, which is the line drawn in the next subsection.
+Nothing is settled on this basis: "Do not prematurely settle RS1–RS4,
+P2–P3 or statement-level force". It is recorded with the referrals on
+[relationship vocabulary](../../plans/open-decisions.md#the-vocabulary-of-intellectual-relationships)
+and
+[statement-level force](../../plans/open-decisions.md#statement-level-normative-force).
+
 ### Relationships are not governance
 
 The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance)
@@ -386,6 +419,15 @@ practice:
 | "TDD may be applicable to a particular class of development work." | 1 as an author's condition; 3 when it is evaluated for a piece of work |
 | "An adopting authority may establish TDD as recommended, expected by default or mandatory." | 2: establishment, which is where force comes from |
 | "An actor may have discretion to deviate, or require an authorised exception." | 4: delegation |
+
+The dispatch of 14 December on
+[Charter's conceptual centre](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre)
+cuts the same practice a third way, into four concerns: intellectual
+("TDD provides early empirical feedback"), normative ("An established
+Charter requires TDD for specified changes"), operational ("An actor
+applies TDD while performing a change") and historical ("Evidence
+establishes whether TDD was applied"). The first two are Charter's
+([from intellectual material to practice](./charter-domain.md#from-intellectual-material-to-practice)).
 
 "These statements describe different relationships and must not collapse
 into one graph-edge semantic." The column on the right is this page's
@@ -1439,6 +1481,9 @@ the direction of 12 December 2026. It has not been carried out.
 
 ## Sources
 
+- [Dispatch of 14 December 2026, "Charter's conceptual centre"](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre):
+  the four concerns (section 2, *agreed direction, relayed*) and the four
+  acts on material (section 4, a candidate).
 - [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
   sections 3 to 8: Principle as a first-class concept and the five
   concepts kept apart; Creed and Charter; the establishment interview;

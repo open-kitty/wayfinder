@@ -1,6 +1,6 @@
 ---
 title: Charter domain
-description: The domain of shared ways of working - offering, selection and activation, values, expected adherence, what Charter answers for, evolution and collaboration.
+description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: draft
 updated: 2026-12-14T00:00:00Z
 type: Architecture
@@ -41,16 +41,24 @@ sidebar:
 
 *View: domain decomposition.*
 
-The Charter domain is the concern of knowing how work ought to be done: which
-ways of working are available, which have been selected, which are in force
-in a context, and which reusable recipes say how a kind of work may be
-conducted.
+"A Charter is an established way of working pertaining to a particular
+organisational or operational context, made available as governance and
+guidance to actors undertaking work within that context." That sentence
+is the conceptual centre of this domain (*agreed direction, relayed*:
+[dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+section 1). The Charter domain is the concern of knowing how work ought
+to be done: what intellectual material is on offer, what way of working
+has been established for a context, and what of it informs or binds a
+piece of work there.
+
+"Packs offer intellectual material. Charters establish ways of working.
+Actors put them into practice." (same dispatch).
 
 "Charter" is used in four senses, and a page says which it means when that
 matters: this domain; the Charter responsibility of the
 [logical architecture](../logical-architecture.md); the existing repository
-and service of that name; and *a* Charter, a set of ways of working selected
-from an offering. This page is about the first and says "a Charter" for the
+and service of that name; and *a* Charter, an established way of working
+for a context. This page is about the first and says "a Charter" for the
 last. Terms are defined in the [glossary](../../context/glossary.md).
 
 Statements marked **Decided** are the Architect's direction; **Candidate**
@@ -104,6 +112,86 @@ advisory unless governance requires it.
 Whether recipes and binding governance should be told apart inside Charter
 is an
 [open decision](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
+
+## From intellectual material to practice
+
+*Agreed direction, relayed* ([dispatch of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+sections 1, 2 and 5). "Charter is not primarily an artefact-selection
+system, pack-management system or execution governance engine. Those
+descriptions either concern supporting capabilities or extend beyond its
+intended responsibilities." Selecting, registering and composing packs
+are how a way of working comes to be established. They are not what the
+domain is for.
+
+Six things are told apart, as the dispatch asks. The first four are the
+Charter domain's; the last two are not.
+
+| | What it is | Whose |
+|---|---|---|
+| **Intellectual material** | Principles, values, creeds, paradigms, directives, patterns and the rest: what is known and written about ways of working. | Its authors |
+| **Intellectual provision** | Making material available: publishing it in packs, registering a pack where it can be drawn on, and being able to find it. "Registration and availability of intellectual material do not automatically establish normative standing." | Publishers, and whoever registers. Charter holds what is registered |
+| **Governance establishment** | An authorised act: someone entitled establishes a way of working for a context, by selecting and composing material and stating the expectations attached to it. | Whoever may establish. Charter represents and records it |
+| **Contextual consultation** | Asking what the established Charter says for this work in these circumstances. The answer is "informing and binding guidance to consuming actors". | The actor asks; Charter resolves, deterministically |
+| **Operational application** | Doing the work by it: applying, adapting within discretion, verifying, enforcing. | The actor and its controls. Not Charter |
+| **Historical evidence** | What shows afterwards that it was or was not applied. | The record of what occurred. Not Charter |
+
+```mermaid
+flowchart TD
+    IM["<b>Intellectual material</b><br/>Principles · Values · Creeds<br/>Paradigms · Directives · Patterns"]
+    OP["<b>Available offerings and packs</b><br/>Provision · Registration · Discovery"]
+    AE{{"<b>Authorised establishment</b><br/>Selection · Composition · Expectations"}}
+    EC["<b>Established Charter</b><br/>An intended way of working<br/>for a context"]
+    CC["<b>Contextual consultation</b><br/>Informing and binding guidance<br/>for actors"]
+    OA["<b>Operational application</b><br/>Actors put it into practice"]
+    HE["<b>Historical evidence</b><br/>What shows it was applied"]
+
+    IM -->|"offered in"| OP
+    OP -->|"drawn on by"| AE
+    AE -->|"establishes"| EC
+    EC -->|"consulted through"| CC
+    CC -.->|"informs and binds"| OA
+    OA -.->|"leaves"| HE
+
+    classDef charter fill:#c18a32,color:#fff,stroke:#986c26
+    classDef outside fill:none,stroke-dasharray: 4 3
+    class EC charter
+    class OA,HE outside
+```
+
+*Redrawn from the image given with the dispatch, as transcribed, with
+the last two boxes added from its list of six. Solid lines are within
+the Charter domain; the dashed boxes and lines are outside it and are
+drawn to show where Charter's part ends. Being available is not being
+established: nothing above the hexagon has normative standing. The
+diagram shows what gives rise to what. It is not a pipeline that every
+Charter passes through in order, and no box is a component.*
+
+The same practice appears under four concerns, in the dispatch's
+example:
+
+| Concern | Example | Whose |
+|---|---|---|
+| Intellectual | "TDD provides early empirical feedback." | Charter |
+| Normative | "An established Charter requires TDD for specified changes." | Charter |
+| Operational | "An actor applies TDD while performing a change." | The actor |
+| Historical | "Evidence establishes whether TDD was applied." | The record |
+
+"Charter principally addresses the intellectual and normative concerns."
+
+Two consequences for the rest of this page.
+
+- **A Charter is more than its selection.** "An established Charter
+  expresses an intended way of working, not merely a selection of
+  artefacts." The sections below on
+  [offering, selection and activation](#offering-selection-and-activation)
+  and on [composition exchanges](#charter-composition-exchanges) describe
+  how a Charter is arrived at and kept; they are supporting capabilities.
+- **Provision is not establishment.** "Project-local intellectual
+  collections use the same Pack concept as other intellectual
+  offerings." "Only the foundational pack is registered by default.
+  Registering the foundational pack and establishing an initial Charter
+  are distinct acts" (section 3). A fresh project with one registered
+  pack has material available and no Charter.
 
 ## Boundaries
 
@@ -338,8 +426,13 @@ Three things are kept apart (**Decided**, 8 December 2026):
 | | What it is |
 |---|---|
 | **Charter Offering** | The available ways of working, before any selection for a context. |
-| **Charter** | Ways of working deliberately selected and identified from an offering. |
+| **Charter** | Ways of working deliberately selected and identified from an offering. Read with the dispatch of 14 December: a selection becomes a Charter when someone entitled establishes it; until then it is a proposal ([below](#charter-composition-exchanges)). |
 | **Activation** | What is in force in a context: the ways of working, the adherence expected and the enforcement. The governance in force is the Active Charter. |
+
+The three rows are of 8 December and say how a Charter is arrived at.
+What a Charter *is* is stated at the head of this page. Where exactly
+"established" falls between "selected" and "in force" is
+[referred](../../plans/open-decisions.md#established-selected-and-in-force).
 
 Selecting puts nothing in force. That is why the distinction matters: a
 selected Charter can be inspected and discussed before anyone with authority
@@ -761,6 +854,10 @@ working held as a page, useful with no tooling at all.
   sections 3.2, 3.7 and 8: the domain's concerns and its boundary with the
   organisation.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- [Dispatch of 14 December 2026, "Charter's conceptual centre"](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
+  sections 1 to 3: the definition of a Charter; the six things told
+  apart; the four concerns; provision apart from establishment. It is the
+  delegate's text reporting agreement with the Architect.
 - The [second supplement](../../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-2-responsibility-boundaries-and-prevention-of-domain-leakage)
   to the same direction: what Charter owns, may express and does not
   thereby own.
