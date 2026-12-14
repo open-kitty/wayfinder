@@ -36,7 +36,7 @@ decision, and nothing is approved.
   the tracker held at `c390458`, before A and B reported. No dispositions.
 - [Commission B: a high-scrutiny review of the intended architecture](b-adversarial-review.md):
   written by the session given commission B and brought here unchanged
-  from its branch `research/parallax-b` at `d1e0477`. Twenty-one
+  from its branch `research/parallax-b` at `9df89cc`. Twenty-one
   findings, with alternatives, the decisions it puts to the Architect and
   the roadmap consequences it draws. It had not read commission A's
   report, Core or Events.
