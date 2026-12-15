@@ -13,8 +13,8 @@ related:
 
 # Operation Unencumbered Kitty: the commission as given
 
-Given on 15 December 2026 by the dispatching session of the Custodian Lab
-(`session_01JuXv6eDSzeQRZrSUUsSdWi`), which relayed it as the Architect's
+Given on 15 December 2026 by the dispatching session of the lab of [the Architect's
+delegate], which relayed it as the Architect's
 commission. The squad did not receive it from the Architect directly; the
 attribution to the Architect is the dispatcher's. The text below is verbatim.
 
