@@ -18,7 +18,7 @@ related:
 # Operation Unencumbered Kitty, December 2026
 
 A research commission given on 15 December 2026 by the dispatching session
-of the Custodian Lab, relayed as the Architect's: can the historical doctrine
+of the lab of [the Architect's delegate], relayed as the Architect's: can the historical doctrine
 and Charter implementation be removed from Core wholesale, with its necessary
 capabilities taken from the Charter service instead? Evidence and advice.
 Nothing here is architecture or a decision, and nothing is approved.
