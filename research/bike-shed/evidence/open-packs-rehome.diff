@@ -1,0 +1,1629 @@
+diff --git a/.github/ISSUE_TEMPLATE/bug_report.md b/.github/ISSUE_TEMPLATE/bug_report.md
+index 5dd3907..55d51b4 100644
+--- a/.github/ISSUE_TEMPLATE/bug_report.md
++++ b/.github/ISSUE_TEMPLATE/bug_report.md
+@@ -8,7 +8,7 @@ assignees: []
+ 
+ <!--
+ If the problem is in charter resolution, pack validation, or the pack schemas,
+-file it in spec-kitty/spec-kitty-charter instead — that is where charter logic lives.
++file it in open-kitty/spec-kitty-charter instead — that is where charter logic lives.
+ -->
+ 
+ ## What's wrong
+diff --git a/.github/ISSUE_TEMPLATE/config.yml b/.github/ISSUE_TEMPLATE/config.yml
+index 71639d6..dc3eab5 100644
+--- a/.github/ISSUE_TEMPLATE/config.yml
++++ b/.github/ISSUE_TEMPLATE/config.yml
+@@ -1,8 +1,8 @@
+ blank_issues_enabled: true
+ contact_links:
+   - name: 📖 Contributing guide
+-    url: https://github.com/spec-kitty/spec-kitty-open-packs/blob/main/docs/guides/contributing.md
++    url: https://github.com/open-kitty/open-packs/blob/main/docs/guides/contributing.md
+     about: How to propose, author, and submit Charter Packs and docs.
+   - name: 🧠 Charter logic & pack mechanics (spec-kitty-charter)
+-    url: https://github.com/spec-kitty/spec-kitty-charter/issues
++    url: https://github.com/open-kitty/spec-kitty-charter/issues
+     about: Changes to resolution, pack validation, or the pack schemas belong in the charter repository.
+diff --git a/.github/ISSUE_TEMPLATE/enhancement_request.md b/.github/ISSUE_TEMPLATE/enhancement_request.md
+index 892528c..31fbbbf 100644
+--- a/.github/ISSUE_TEMPLATE/enhancement_request.md
++++ b/.github/ISSUE_TEMPLATE/enhancement_request.md
+@@ -8,7 +8,7 @@ assignees: []
+ 
+ <!--
+ Proposing a whole new pack? Use the "Pack proposal" template instead.
+-Changing charter mechanics? File in spec-kitty/spec-kitty-charter.
++Changing charter mechanics? File in open-kitty/spec-kitty-charter.
+ -->
+ 
+ ## What & why
+diff --git a/.github/ISSUE_TEMPLATE/pack_proposal.md b/.github/ISSUE_TEMPLATE/pack_proposal.md
+index 522eb67..6ca870b 100644
+--- a/.github/ISSUE_TEMPLATE/pack_proposal.md
++++ b/.github/ISSUE_TEMPLATE/pack_proposal.md
+@@ -40,7 +40,7 @@ Reference existing built-in artifacts by ID where possible; note anything net-ne
+ 
+ ## Cross-references
+ 
+-- **Core epic / issue:** e.g. spec-kitty/spec-kitty#2466
++- **Core epic / issue:** e.g. open-kitty/spec-kitty#2466
+ - **Related open-packs issues:**
+ 
+ ## Notes
+diff --git a/.github/PULL_REQUEST_TEMPLATE.md b/.github/PULL_REQUEST_TEMPLATE.md
+index 5daf043..2dcabc2 100644
+--- a/.github/PULL_REQUEST_TEMPLATE.md
++++ b/.github/PULL_REQUEST_TEMPLATE.md
+@@ -2,7 +2,7 @@
+ Use this template for pull requests to spec-kitty-open-packs.
+ 
+ This repository distributes charter *content* (packs) and docs. Charter *logic*
+-is owned by spec-kitty/spec-kitty-charter — if your change is about resolution,
++is owned by open-kitty/spec-kitty-charter — if your change is about resolution,
+ validation, or the pack schemas, it probably belongs there instead.
+ -->
+ 
+diff --git a/.github/workflows/charter-track.yml b/.github/workflows/charter-track.yml
+index 2ff0ff5..dbd4aa2 100644
+--- a/.github/workflows/charter-track.yml
++++ b/.github/workflows/charter-track.yml
+@@ -253,7 +253,7 @@ jobs:
+           COMMIT: ${{ needs.resolve.outputs.commit }}
+           RELEASE_TAG: ${{ needs.resolve.outputs.release_tag }}
+           RESULT: ${{ needs.checks.result }}
+-          ON_MAIN: ${{ github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main' }}
++          ON_MAIN: ${{ github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main' }}
+         run: |
+           set -euo pipefail
+           {
+@@ -288,7 +288,7 @@ jobs:
+     needs: resolve
+     if: >-
+       ${{ needs.resolve.outputs.track == 'release' && needs.resolve.outputs.act == 'true'
+-      && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main' }}
++      && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main' }}
+     runs-on: ubuntu-latest
+     timeout-minutes: 10
+     permissions:
+@@ -303,7 +303,7 @@ jobs:
+         id: verify
+         env:
+           GH_TOKEN: ${{ github.token }}
+-          CHARTER: spec-kitty/spec-kitty-charter
++          CHARTER: open-kitty/spec-kitty-charter
+           RELEASE_TAG: ${{ needs.resolve.outputs.release_tag }}
+           JAR_SHA256: ${{ needs.resolve.outputs.jar_sha256 }}
+           PACK_DOCTOR_SHA256: ${{ needs.resolve.outputs.pack_doctor_sha256 }}
+@@ -345,7 +345,7 @@ jobs:
+     if: >-
+       ${{ needs.resolve.outputs.track == 'release' && needs.resolve.outputs.act == 'true'
+       && needs.checks.result == 'success'
+-      && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main' }}
++      && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main' }}
+     runs-on: ubuntu-latest
+     timeout-minutes: 15
+     permissions:
+@@ -400,7 +400,7 @@ jobs:
+     if: >-
+       ${{ needs.resolve.outputs.track == 'release' && needs.resolve.outputs.act == 'true'
+       && needs.checks.result == 'success'
+-      && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main' }}
++      && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main' }}
+     runs-on: ubuntu-latest
+     timeout-minutes: 15
+     permissions:
+@@ -563,7 +563,7 @@ jobs:
+           # What stands behind each digest (#310): the provenance job's states. A mismatch never gets here.
+           attested() {  # <what> <state>
+             case "$2" in
+-              verified) echo "- $1: verified against \`spec-kitty/spec-kitty-charter\`'s release workflow (\`gh attestation verify\`)" ;;
++              verified) echo "- $1: verified against \`open-kitty/spec-kitty-charter\`'s release workflow (\`gh attestation verify\`)" ;;
+               unverified) echo "- $1: **not verified**: the jar could not be downloaded again, or no build attestation was found, or it did not verify" ;;
+               *) echo "- $1: **not verified**" ;;  # unreachable: the states were checked above
+             esac
+@@ -657,7 +657,7 @@ jobs:
+     name: Open the red-release issue
+     needs: [resolve, checks]
+     if: >-
+-      ${{ always() && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main'
++      ${{ always() && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main'
+       && (needs.resolve.outputs.track == 'release' && needs.resolve.outputs.act == 'true'
+       && needs.checks.result == 'failure'
+       || needs.resolve.result == 'failure' && github.event_name == 'schedule' && github.event.schedule != '23 2 * * *') }}
+@@ -735,7 +735,7 @@ jobs:
+     needs: resolve
+     if: >-
+       ${{ needs.resolve.outputs.track == 'release'
+-      && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main' }}
++      && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main' }}
+     runs-on: ubuntu-latest
+     timeout-minutes: 5
+     permissions:
+@@ -778,7 +778,7 @@ jobs:
+     name: Keep the charter:main-red issue
+     needs: [resolve, checks]
+     if: >-
+-      ${{ always() && github.repository == 'spec-kitty/spec-kitty-open-packs' && github.ref == 'refs/heads/main'
++      ${{ always() && github.repository == 'open-kitty/open-packs' && github.ref == 'refs/heads/main'
+       && (needs.resolve.outputs.track == 'main' && (needs.checks.result == 'failure' || needs.checks.result == 'success')
+       || needs.resolve.result == 'failure'
+       && (github.event_name == 'schedule' && github.event.schedule == '23 2 * * *'
+diff --git a/.github/workflows/validate-packs.yml b/.github/workflows/validate-packs.yml
+index 83622f4..0856d97 100644
+--- a/.github/workflows/validate-packs.yml
++++ b/.github/workflows/validate-packs.yml
+@@ -123,7 +123,7 @@ jobs:
+         if: ${{ !cancelled() && steps.move.outcome != 'failure' }}
+         # Retired doctrine ids, the renamed `merge` command and the retired governing
+         # glossary surface stay out of every pack. Core runs the same rules after a
+-        # pin bump (spec-kitty/spec-kitty#6553); this catches them first.
++        # pin bump (open-kitty/spec-kitty#6553); this catches them first.
+         run: python3 scripts/ci/check_vocabulary.py
+       - name: Generated pack pages are up to date
+         if: ${{ !cancelled() && steps.move.outcome != 'failure' }}
+diff --git a/README.md b/README.md
+index a7a3cfd..9393827 100644
+--- a/README.md
++++ b/README.md
+@@ -6,7 +6,7 @@
+ 
+ [![License: MIT](https://img.shields.io/badge/license-MIT-yellow?style=flat-square)](LICENSE)
+ [![Status: WIP](https://img.shields.io/badge/status-work_in_progress-orange?style=flat-square)](#status)
+-[![Docs](https://img.shields.io/badge/docs-spec--kitty.github.io-6B7A1F?style=flat-square)](https://spec-kitty.github.io/spec-kitty-open-packs/)
++[![Docs](https://img.shields.io/badge/docs-open--kitty.github.io-6B7A1F?style=flat-square)](https://open-kitty.github.io/open-packs/)
+ 
+ > [!WARNING]
+ > **Work in progress.** Pack boundaries, the manifest schema and the composition mechanics are
+@@ -16,7 +16,7 @@
+ 
+ A **Charter Pack** is a distributable bundle of charter artefacts — directives, tactics,
+ styleguides, toolguides, paradigms, procedures, agent profiles, skills, glossaries and
+-presets — that shapes how AI agents work on a governed [Spec Kitty](https://github.com/spec-kitty/spec-kitty)
++presets — that shapes how AI agents work on a governed [Spec Kitty](https://github.com/open-kitty/spec-kitty)
+ project. This repository is where those packs are **authored, validated and published**.
+ 
+ Spec Kitty has three product lines:
+@@ -24,7 +24,7 @@ Spec Kitty has three product lines:
+ | Line | What it is |
+ | --- | --- |
+ | **Build Kitty** | The free CLI that runs Missions, and its Mission Status Read API. |
+-| **Brain Kitty** | Governance: the charter ([`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter)) and the Charter Packs it serves — **this repository**. |
++| **Brain Kitty** | Governance: the charter ([`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter)) and the Charter Packs it serves — **this repository**. |
+ | **Team Kitty** | "Multiplayer Mode": UI and multiplayer surfaces that consume the open-core APIs. |
+ 
+ ## How packs reach the CLI
+@@ -51,7 +51,7 @@ flowchart LR
+ 
+ The **logic** — the pack schemas and structure, validation, resolution, the Doctrine
+ Relationship Graph (DRG) and activation — is owned by the charter repository,
+-[`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter). Core is the deployable
++[`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter). Core is the deployable
+ surface that assembles the charter and the packs into the CLI. This repository holds **content
+ and packaging**, pinned to a charter release (`service-v*`) by default.
+ 
+@@ -75,7 +75,7 @@ and packaging**, pinned to a charter release (`service-v*`) by default.
+ | [`cave-kitty`](packs/cave-kitty/) | org (opt-in) | A terse, outcome-first communication voice. |
+ | [`internal`](packs/internal/) | org (maintainers) | Spec Kitty's own maintainer pack; never shipped in the CLI. |
+ 
+-Generated per-pack reference: [Packs](https://spec-kitty.github.io/spec-kitty-open-packs/packs/).
++Generated per-pack reference: [Packs](https://open-kitty.github.io/open-packs/packs/).
+ 
+ ## Quick start
+ 
+@@ -87,7 +87,7 @@ charter_packs:
+       - name: qa
+         local_path: "${SPEC_KITTY_PACK_HOME}/qa"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<commit SHA or tag>"   # never a branch
+         subdir: packs/qa
+ ```
+@@ -98,35 +98,35 @@ spec-kitty charter pack list
+ spec-kitty charter activate directive QA_001
+ ```
+ 
+-Full walkthrough: [Getting started](https://spec-kitty.github.io/spec-kitty-open-packs/guides/getting-started/).
++Full walkthrough: [Getting started](https://open-kitty.github.io/open-packs/guides/getting-started/).
+ 
+ ## For organisations
+ 
+ Packs are layered **built-in → org → project**. An org pack can make artefacts mandatory for
+ every project whose closure holds it with a governing preset (preset items marked `must_have: true`)
+-and lock them with `policy.yaml` ([Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md)); the built-in pack ships `default` and `minimal` presets as standard
+-provisionings. See [Organisations](https://spec-kitty.github.io/spec-kitty-open-packs/organisations/).
++and lock them with `policy.yaml` ([Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md)); the built-in pack ships `default` and `minimal` presets as standard
++provisionings. See [Organisations](https://open-kitty.github.io/open-packs/organisations/).
+ 
+ ## Documentation
+ 
+ The docsite is built with [doc-kitty](https://github.com/spec-kitty/doc-kitty) from [`docs/`](docs/):
+ 
+-- [Overview](https://spec-kitty.github.io/spec-kitty-open-packs/) and [architecture](https://spec-kitty.github.io/spec-kitty-open-packs/architecture/overview/)
+-- [Charter artefacts](https://spec-kitty.github.io/spec-kitty-open-packs/artefacts/) — the structure of each kind
+-- [Contracts](https://spec-kitty.github.io/spec-kitty-open-packs/contracts/) — pack files, registration, commands, charter seams
+-- [Guides](https://spec-kitty.github.io/spec-kitty-open-packs/guides/) — use, compose, author, validate, publish
+-- [Glossary](https://spec-kitty.github.io/spec-kitty-open-packs/glossary/)
++- [Overview](https://open-kitty.github.io/open-packs/) and [architecture](https://open-kitty.github.io/open-packs/architecture/overview/)
++- [Charter artefacts](https://open-kitty.github.io/open-packs/artefacts/) — the structure of each kind
++- [Contracts](https://open-kitty.github.io/open-packs/contracts/) — pack files, registration, commands, charter seams
++- [Guides](https://open-kitty.github.io/open-packs/guides/) — use, compose, author, validate, publish
++- [Glossary](https://open-kitty.github.io/open-packs/glossary/)
+ 
+ ## Status
+ 
+ | Aspect | State |
+ | --- | --- |
+ | Packs | `built-in` (distribution of `foundation`, `writing` and the `testing`, `refactoring`, `architecture` and `planning-analysis` core bundles), five opt-in bundles (`pack-authoring`, `python`, `javascript`, `drupal`, `java`) carved from it (#73), the `rust` and `go` stack packs, and `qa`, `event-driven`, `cave-kitty`, `spdd`, `internal` exist; the wider [catalog](docs/packs/catalog-proposal.md) is proposed. |
+-| Validation | CI validates every pack against the [spec-kitty-charter pack schemas](https://github.com/spec-kitty/spec-kitty-charter/tree/main/contracts/packs), not against the core CLI. |
+-| Compound packs (`depends_on`) | Planned ([spec-kitty#2467](https://github.com/spec-kitty/spec-kitty/issues/2467)). |
+-| Trust / verified distribution | Planned ([spec-kitty#2539](https://github.com/spec-kitty/spec-kitty/issues/2539)). |
++| Validation | CI validates every pack against the [spec-kitty-charter pack schemas](https://github.com/open-kitty/spec-kitty-charter/tree/main/contracts/packs), not against the core CLI. |
++| Compound packs (`depends_on`) | Planned ([spec-kitty#2467](https://github.com/open-kitty/spec-kitty/issues/2467)). |
++| Trust / verified distribution | Planned ([spec-kitty#2539](https://github.com/open-kitty/spec-kitty/issues/2539)). |
+ 
+-Issues here track **pack content**; issues in [core](https://github.com/spec-kitty/spec-kitty/issues)
++Issues here track **pack content**; issues in [core](https://github.com/open-kitty/spec-kitty/issues)
+ track **charter behaviour**.
+ 
+ ## Contributing
+diff --git a/SECURITY.md b/SECURITY.md
+index 00a1fe4..592feff 100644
+--- a/SECURITY.md
++++ b/SECURITY.md
+@@ -16,8 +16,8 @@ Most charter artefacts are inert data. Two categories carry a real trust surface
+ treated with care here:
+ 
+ 1. **Executable gate assets.** As the charter-controlled transition-gate work matures
+-   (see [`spec-kitty/spec-kitty#2535`](https://github.com/spec-kitty/spec-kitty/issues/2535)
+-   and the trust epic [`#2539`](https://github.com/spec-kitty/spec-kitty/issues/2539)),
++   (see [`open-kitty/spec-kitty#2535`](https://github.com/open-kitty/spec-kitty/issues/2535)
++   and the trust epic [`#2539`](https://github.com/open-kitty/spec-kitty/issues/2539)),
+    packs may ship code that runs behind a trust envelope. Any such asset in this repository
+    must declare its executable paths and requirements, and consumers are warned at
+    activation time.
+@@ -30,7 +30,7 @@ treated with care here:
+ 
+ Report suspected security issues (a malicious pack, an integrity concern, or an
+ unconfined executable asset) privately to the maintainers rather than opening a public
+-issue. See the upstream [Spec Kitty security position](https://github.com/spec-kitty/spec-kitty/blob/main/SECURITY-POSITION.md)
++issue. See the upstream [Spec Kitty security position](https://github.com/open-kitty/spec-kitty/blob/main/SECURITY-POSITION.md)
+ for the broader core stance.
+ 
+ ## Operator guidance
+diff --git a/docs/architecture/adr/index.md b/docs/architecture/adr/index.md
+index 4a33632..8a65244 100644
+--- a/docs/architecture/adr/index.md
++++ b/docs/architecture/adr/index.md
+@@ -52,5 +52,5 @@ Superseded** by [ADR 2026-10-17-1](2026-10-17-1-doc-kitty-astro-as-docsite-gener
+ adopts doc-kitty (Astro) as the shared product-line docs toolchain.
+ 
+ The 2026-11-19 ADRs record decisions taken earlier (2026-11-12 to 2026-11-18) that had lived only
+-in pull requests, issues and the changelog ([#295](https://github.com/spec-kitty/spec-kitty-open-packs/issues/295)).
++in pull requests, issues and the changelog ([#295](https://github.com/open-kitty/open-packs/issues/295)).
+ Each gives its decision date in its **Date** field.
+diff --git a/docs/architecture/index.md b/docs/architecture/index.md
+index 6d7c473..015f56d 100644
+--- a/docs/architecture/index.md
++++ b/docs/architecture/index.md
+@@ -16,7 +16,7 @@ related:
+ The design and decision surface for `spec-kitty-open-packs`. This repository holds Charter Pack
+ **content and packaging**; charter **logic** (the pack schemas and structure, validation,
+ resolution, the DRG, activation) is owned by the charter repository,
+-[`spec-kitty/spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter). Core is the
++[`open-kitty/spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter). Core is the
+ deployable surface that assembles both into the CLI. The architecture here is therefore mostly about **how content is organized, published, and
+ trusted** — not about charter mechanics.
+ 
+diff --git a/docs/architecture/overview.md b/docs/architecture/overview.md
+index 1effdae..216fd8c 100644
+--- a/docs/architecture/overview.md
++++ b/docs/architecture/overview.md
+@@ -16,7 +16,7 @@ This page follows a charter artefact from the file it is authored in to the guid
+ receives during a Mission.
+ 
+ Ownership (operator ruling, 2026-11-16): the charter repository
+-([`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter)) owns the pack schemas,
++([`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter)) owns the pack schemas,
+ structure and validation; core is the deployable surface that assembles the charter and the packs
+ into the CLI; content is owned here. See the [vision](vision.md#division-of-responsibility).
+ 
+@@ -87,19 +87,19 @@ The CLI does not reach into charter internals. It calls two seams:
+ - `charter.activation.api` — read and change what is active.
+ 
+ Today these are Python packages inside the core CLI. The charter is being extracted into
+-[`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter): first as an external
++[`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter): first as an external
+ contract package, then as a service built against an OpenAPI 3.1 contract, with reads moving
+ behind the same seam before writes. Pack content and formats do not change with that move.
+ The charter service is not an event producer: Mission events come from the CLI and follow the
+-[`spec-kitty-events`](https://github.com/spec-kitty/spec-kitty-events) contracts.
++[`spec-kitty-events`](https://github.com/open-kitty/spec-kitty-events) contracts.
+ 
+ ## Where built-in content comes from
+ 
+ `packs/built-in/` and its members `packs/foundation/`, `packs/writing/`, `packs/testing/`, `packs/refactoring/`, `packs/architecture/` and `packs/planning-analysis/` are authored here. Core
+-keeps no copy (spec-kitty/spec-kitty#6451): it pins a commit and tree digest of this repository and
++keeps no copy (open-kitty/spec-kitty#6451): it pins a commit and tree digest of this repository and
+ fetches the pack from it for tests and wheel builds. Since #73 `packs/built-in/` holds no doctrine
+ of its own, so core must fetch the members at the same pin before it moves its pin.
+ Content changes land here first; a core pin bump then picks them up (see
+-[`packs/built-in.source.yaml`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/main/packs/built-in.source.yaml)).
++[`packs/built-in.source.yaml`](https://github.com/open-kitty/open-packs/blob/main/packs/built-in.source.yaml)).
+ The maintainer-only `internal` pack is also authored here, but it is an org pack and never
+ ships in the CLI wheel.
+diff --git a/docs/architecture/vision.md b/docs/architecture/vision.md
+index 3db5698..db32094 100644
+--- a/docs/architecture/vision.md
++++ b/docs/architecture/vision.md
+@@ -23,7 +23,7 @@ session's context** with charter artefacts it does not need.
+ and purpose slices a team adopts deliberately, composed both **vertically** (built-in → org →
+ project) and **horizontally** (independent packs, plus compound stacks shipped as curated **presets
+ on `built-in`**, not as separate packs that `depends_on` a stack; see epic
+-[#17](https://github.com/spec-kitty/spec-kitty-open-packs/issues/17)).
++[#17](https://github.com/open-kitty/open-packs/issues/17)).
+ 
+ ## The vision statement
+ 
+@@ -67,11 +67,11 @@ the logic is the charter repository; content ownership is in the packs repositor
+ | --- | --- |
+ | Charter artefacts, packs, presets (including the compound stacks), **the docsite** | **this repo** (`spec-kitty-open-packs`) |
+ | Pack authoring & usage guides | **this repo** (`docs/guides/`) |
+-| Pack schemas and structure, validation, resolution, DRG, activation | the charter ([`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter)) |
+-| Assembling and shipping the CLI that consumes the packs | core (`spec-kitty/spec-kitty`) |
++| Pack schemas and structure, validation, resolution, DRG, activation | the charter ([`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter)) |
++| Assembling and shipping the CLI that consumes the packs | core (`open-kitty/spec-kitty`) |
+ 
+ Packs follow the charter through one pin: this repository pins a charter commit in
+-[`charter.lock.yaml`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/main/charter.lock.yaml),
++[`charter.lock.yaml`](https://github.com/open-kitty/open-packs/blob/main/charter.lock.yaml),
+ validates every pack against the schemas at that pin, and moves the pin forward as the charter
+ publishes releases. The pin names a charter release or pre-release tag (`service-v*`) by default,
+ and the charter's `main` HEAD only on demand (operator ruling, 2026-11-18;
+diff --git a/docs/artefacts/index.md b/docs/artefacts/index.md
+index c2b079b..adad6cb 100644
+--- a/docs/artefacts/index.md
++++ b/docs/artefacts/index.md
+@@ -113,7 +113,7 @@ profile may have several parents. Set `performer: human` on a profile a person c
+ ## Asset
+ 
+ Key fields: `id`, `mime`, `path`, `title`. Assets that carry executable code are part of the
+-pack's trust surface — read the [security position](https://github.com/spec-kitty/spec-kitty-open-packs/blob/main/SECURITY.md).
++pack's trust surface — read the [security position](https://github.com/open-kitty/open-packs/blob/main/SECURITY.md).
+ 
+ ## Glossary
+ 
+diff --git a/docs/changelog/CHANGELOG.md b/docs/changelog/CHANGELOG.md
+index b996058..7ef3812 100644
+--- a/docs/changelog/CHANGELOG.md
++++ b/docs/changelog/CHANGELOG.md
+@@ -1155,6 +1155,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ### 🔄 Changed
+ 
++- **The repository addresses its new home, `open-kitty/open-packs`.** The Open Kitty repositories moved from the
++  `spec-kitty` GitHub organisation to `open-kitty`, and this repository was renamed from `spec-kitty-open-packs`.
++  - **CI.** The `Charter track` jobs that act only on this repository's `main` compared `github.repository` with the
++    old name, so none of them would have run in the new home. They now name `open-kitty/open-packs`. The charter
++    scripts (`charter_pin.py`, `validate_pack_schemas.py`, `charter_service_jar.sh`, `charter_pack_doctor_jar.sh`)
++    and the provenance check read `open-kitty/spec-kitty-charter`. A charter release attested before the move was
++    signed under the old workflow identity, so its provenance may read "not verified"; that is a warning only (#310).
++  - **Docsite.** The site's default address is `https://open-kitty.github.io/open-packs/` (base `/open-packs`).
++  - **Links.** Current docs, the README, the issue and pull request templates and the pack READMEs link
++    `open-kitty/open-packs`, `open-kitty/spec-kitty-charter`, `open-kitty/spec-kitty` and
++    `open-kitty/spec-kitty-events`. **What to do:** a project that registers a pack from this repository by git URL
++    moves its `url` to `https://github.com/open-kitty/open-packs.git`.
++  - **Versions** (DIRECTIVE_018), patch, because only a pack's `README.md` changed: `go` 2.0.0 → 2.0.1, `rust`
++    2.0.0 → 2.0.1, `qa` 5.3.1 → 5.3.2 and `event-driven` 4.1.0 → 4.1.1.
++  - **Not changed.** Decision records, research, earlier changelog entries, `kitty-specs/` and `kitty-ops/` keep the
++    addresses they were written with. So do the lockstep packs and `internal`, whose artifacts still cite
++    `spec-kitty/spec-kitty`: changing them needs a lockstep bump or a `pack-doctor remediate` restamp. The
++    `@spec-kitty/doc-toolkit` package scope and the repositories whose new names are not known here (`doc-kitty`,
++    `charter-cobol-migrations`, `spec-kitty-qa-pack` and others) are also left as they were.
++
+ - **The `frozen-baseline-shrink-only-ratchet` tactic is retitled "Frozen-Baseline Growth Cap" and no longer sets a shrinkage quota.** The identifier is unchanged, so existing references keep resolving. **Before:** every debt category "MUST shrink" by a minimum per major release, with an exit date verified at each release cut. **After:** the tactic separates an adjustable budget (raised with a reason when a list legitimately grows) from a deliberate monotonic restriction, and asks a debt list for an owner and an ending condition; no quota, no release-time check. The internal `spec-kitty-ratchet-cost` tactic is aligned.
+ - **`DIRECTIVE_043`, `defect-class-construction-gate`, `architectural-gate-non-vacuity` and the `implementer-ivan` profile no longer call every allowlist "shrink-only".** Identifiers are unchanged. **Before:** one phrase, "shrink-only allowlist", covered a list that the same sentence allowed to grow with a justification and a tracker ticket, and the directive checked that "allowlists only shrink or stay across releases". **After:** two lists are named apart. A gate's grandfathered list of existing violations is closed when the gate lands and only loses entries, because that is what keeps the gate non-vacuous; a new violation is fixed, not listed. A list of sanctioned sites, or a count budget, changes by a reviewed edit with a reason, and that is ordinary. The tracker-ticket requirement on growth goes with the growth it governed. **Stricter for one list:** a grandfathered list could grow with a justification comment and a tracker ticket; adding a new violation to it is now non-compliant with `DIRECTIVE_043` (`required`), so a consumer whose grandfathered list grew that way fixes each new violation instead of listing it. No quota, no deadline, no new check. The internal `spec-kitty-gate-non-vacuity-exemplar` tactic follows the renamed third element.
+ - **The remaining "shrink-only" wording in `packs/testing` and `packs/internal` uses the same distinction.** In testing: the `testing-principles` styleguide's principle and pattern "Shrink-only count ratchets are sanctioned" is renamed "Count ratchets are sanctioned when growth is deliberate" (it always allowed an approved new entry), and `test-desiderata-and-boundaries` and `development-assist-test-cleanup` call a frozen list of legacy hits a closed baseline or census that only loses entries. In internal: `test-suite-quality-assessment` is retitled "(static triage, domain squads, closed-baseline follow-through)", and `semi-auto-delivery` and the README follow. Identifiers are unchanged.
+diff --git a/docs/changelog/index.md b/docs/changelog/index.md
+index dae20e0..98d7069 100644
+--- a/docs/changelog/index.md
++++ b/docs/changelog/index.md
+@@ -18,4 +18,4 @@ canonical.
+ 
+ For where this repository is going next, see the
+ [pack catalog proposal](../packs/catalog-proposal.md) and the
+-[open-packs issue tracker](https://github.com/spec-kitty/spec-kitty-open-packs/issues).
++[open-packs issue tracker](https://github.com/open-kitty/open-packs/issues).
+diff --git a/docs/contracts/index.md b/docs/contracts/index.md
+index 18119b5..fe2d351 100644
+--- a/docs/contracts/index.md
++++ b/docs/contracts/index.md
+@@ -13,9 +13,9 @@ related:
+ # Contracts
+ 
+ The files and interfaces a pack is held to. The **schemas are owned by the charter**
+-([`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter), `contracts/packs/`), and CI validates against them; this page describes them as consumed here. Generated, schema-derived
++([`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter), `contracts/packs/`), and CI validates against them; this page describes them as consumed here. Generated, schema-derived
+ reference pages are tracked in
+-[#24](https://github.com/spec-kitty/spec-kitty-open-packs/issues/24).
++[#24](https://github.com/open-kitty/open-packs/issues/24).
+ 
+ ## Pack layout
+ 
+@@ -101,7 +101,7 @@ interchangeable with a core pin's digests. CI fails on a stale, missing or orpha
+ 
+ The retired file's `skill_namespace`, `org_name`, `interview_defaults` and advisory
+ `governance_policies` have no charter equivalent. See the charter's
+-[Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) and [Organisations](../organisations/index.md).
++[Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) and [Organisations](../organisations/index.md).
+ 
+ ## `presets/<id>.yaml` — activation presets
+ 
+@@ -146,7 +146,7 @@ producer's output is `blocking`.
+ 
+ This covers org Charter Pack fragments; the built-in-level packs' `<kind>.graph.yaml` shards are a
+ separate, generated format. The authoritative schema is spec-kitty-charter's pack schema
+-([charter#114](https://github.com/spec-kitty/spec-kitty-charter/issues/114), charter ADR-0017);
++([charter#114](https://github.com/open-kitty/spec-kitty-charter/issues/114), charter ADR-0017);
+ this table summarises it.
+ 
+ | Field | Meaning |
+@@ -175,7 +175,7 @@ charter_packs:
+       - name: qa
+         local_path: "${SPEC_KITTY_PACK_HOME}/qa"
+         source_type: git            # git | https | artifactory | api
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<commit SHA or tag>"  # never a branch
+         subdir: packs/qa
+ ```
+@@ -209,6 +209,6 @@ charter_packs:
+ | `charter.activation.api` | Reads and changes the Active Charter. |
+ 
+ Both are Python packages in the core CLI today. The
+-[`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) repository will hold
++[`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) repository will hold
+ the OpenAPI 3.1 contract (`contracts/charter/`, planned) that a charter service and the CLI both
+ generate their data types from. Pack files are unaffected by that move.
+diff --git a/docs/glossary/index.md b/docs/glossary/index.md
+index 8681a75..3b0d09e 100644
+--- a/docs/glossary/index.md
++++ b/docs/glossary/index.md
+@@ -12,7 +12,7 @@ related:
+ # Glossary
+ 
+ These terms follow the canonical glossary in Spec Kitty core
+-([`docs/context/`](https://github.com/spec-kitty/spec-kitty/tree/main/docs/context)). Where core
++([`docs/context/`](https://github.com/open-kitty/spec-kitty/tree/main/docs/context)). Where core
+ and the charter differ on a pack's shape (the pack document, presets, retired files), this
+ repository follows the charter, as its `AGENTS.md` says; otherwise core wins.
+ 
+@@ -25,8 +25,8 @@ repository follows the charter, as its `AGENTS.md` says; otherwise core wins.
+ - **Pack tier** (`pack_level`) — `built-in`, `org` or `project`. The built-in level holds the default distribution (`built-in`, which aggregates `foundation` and `writing`) and ships with the CLI; org packs are registered by a project; the project layer is the project's own.
+ - **Compound pack** — A pack that depends on other packs (`depends_on`). `built-in` itself is one: a distribution pack aggregating `foundation` and `writing`. Every org pack here depends on the packs it references (for example `foundation` or `testing`); the charter service reads it, the as-is CLI rejects it.
+ - **Activation preset** — A named activation bundle a pack ships under `presets/<name>.yaml`. The `built-in` distribution pack ships `default` and `minimal`.
+-- **Governing preset** — An activation preset with at least one `must_have: true` item. Its must-have items are the required floor of every project whose closure holds the pack. It replaces the retired org charter (`org-charter.yaml`); see [Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md).
+-- **Enforcement level** — How strictly an in-force directive binds, ranked `required` > `lenient-adherence` > `advisory`: under `required`, a deviation outside the directive's own `explicit_allowances` is a defect; a `lenient-adherence` directive must also list at least one such allowance; and `advisory` is guidance an agent weighs. A directive's `enforcement` field is the pack-supplied default; which level applies in a project is the adopting charter's decision ([spec-kitty#5207](https://github.com/spec-kitty/spec-kitty/issues/5207)). Not the same as a governing preset's `must_have` items or `policy.yaml` levels, which decide which artefacts are in force. Defined once in `term:spec-kitty-core/enforcement-level`.
++- **Governing preset** — An activation preset with at least one `must_have: true` item. Its must-have items are the required floor of every project whose closure holds the pack. It replaces the retired org charter (`org-charter.yaml`); see [Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md).
++- **Enforcement level** — How strictly an in-force directive binds, ranked `required` > `lenient-adherence` > `advisory`: under `required`, a deviation outside the directive's own `explicit_allowances` is a defect; a `lenient-adherence` directive must also list at least one such allowance; and `advisory` is guidance an agent weighs. A directive's `enforcement` field is the pack-supplied default; which level applies in a project is the adopting charter's decision ([spec-kitty#5207](https://github.com/open-kitty/spec-kitty/issues/5207)). Not the same as a governing preset's `must_have` items or `policy.yaml` levels, which decide which artefacts are in force. Defined once in `term:spec-kitty-core/enforcement-level`.
+ - **Charter Offering** — Everything offered to a project: the built-in distribution (`built-in`, `foundation`, `writing`), each configured org pack, and the project layer.
+ - **Active Charter** — What a project has activated from its offering: its `activated_<kind>` keys and mission-type activations. Served by `ActiveCharterService`.
+ - **Charter context** — The action-scoped guidance the charter renders for a Mission step (`spec-kitty charter context --action <action>`).
+diff --git a/docs/guides/author-a-charter-pack.md b/docs/guides/author-a-charter-pack.md
+index da964b1..fc609e0 100644
+--- a/docs/guides/author-a-charter-pack.md
++++ b/docs/guides/author-a-charter-pack.md
+@@ -13,7 +13,7 @@ related:
+ 
+ This guide walks a pack author from an empty directory to a validated pack. It adapts the
+ canonical upstream reference,
+-[How to create an org Charter Pack (core)](https://github.com/spec-kitty/spec-kitty/blob/main/docs/guides/how-to/governance/create-an-org-doctrine-pack.md),
++[How to create an org Charter Pack (core)](https://github.com/open-kitty/spec-kitty/blob/main/docs/guides/how-to/governance/create-an-org-doctrine-pack.md),
+ for the open-packs marketplace. Where that guide and the artifact schemas disagree, the schemas
+ (`src/charter/offering/schemas/`) and `spec-kitty charter pack validate` win. You do **not** need a Spec Kitty project to author a pack.
+ 
+@@ -88,7 +88,7 @@ enforcement: required        # default level: required | lenient-adherence | adv
+ 
+ The `enforcement` value is the directive's **default** [enforcement level](../glossary/index.md); which
+ level applies in a project is the adopting charter's decision
+-([spec-kitty#5207](https://github.com/spec-kitty/spec-kitty/issues/5207)). A `lenient-adherence`
++([spec-kitty#5207](https://github.com/open-kitty/spec-kitty/issues/5207)). A `lenient-adherence`
+ directive must list at least one `explicit_allowances` entry: the deviations it permits. Write the
+ rule in the directive's text, never how strictly it binds ("advisory in v1", "this is mandatory",
+ "binding"), in the directive or in a step, tactic or graph edge that cites it. The vocabulary guard
+@@ -258,7 +258,7 @@ activated_directives:
+ Keep a pack opt-in by shipping only convenience presets (no must-have items).
+ `org-charter.yaml` and the `active_charter` key of `pack.yaml` are retired: the charter refuses a
+ pack that ships the file (`retired`) and cannot read a descriptor that declares the key. The
+-charter's guide [Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) shows how to convert one.
++charter's guide [Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) shows how to convert one.
+ 
+ ### Mission step inputs
+ 
+diff --git a/docs/guides/compose-packs.md b/docs/guides/compose-packs.md
+index 7c9de36..ecd188c 100644
+--- a/docs/guides/compose-packs.md
++++ b/docs/guides/compose-packs.md
+@@ -51,7 +51,7 @@ a testing pack for a single project.
+ Two packs must not declare the same artifact id: the later-listed pack silently shadows the
+ earlier one, and `doctor charter-packs` only reports it (this repository's CI fails on it).
+ 
+-> **Known gap ([spec-kitty#5779](https://github.com/spec-kitty/spec-kitty/issues/5779)).** Up to
++> **Known gap ([spec-kitty#5779](https://github.com/open-kitty/spec-kitty/issues/5779)).** Up to
+ > 4.0.0rc7, `charter context --include` and `charter activate KIND ID` see only the
+ > first-listed org pack; the action context and `doctor charter-packs` see all of them. Fixed by
+ > spec-kitty#6005.
+diff --git a/docs/guides/contribute-a-pack.md b/docs/guides/contribute-a-pack.md
+index 60a1263..b584a52 100644
+--- a/docs/guides/contribute-a-pack.md
++++ b/docs/guides/contribute-a-pack.md
+@@ -20,9 +20,9 @@ pack are in [Author a Charter Pack](author-a-charter-pack.md) and
+ [Validate a pack](validate-a-pack.md).
+ 
+ > **The pack contract still changes often.** The pack schemas, file rules and validation belong to
+-> [`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter), and this repository
++> [`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter), and this repository
+ > follows its releases ([ADR 2026-11-19-3](../architecture/adr/2026-11-19-3-pin-charter-releases-and-charter-owns-pack-logic.md),
+-> epic [#287](https://github.com/spec-kitty/spec-kitty-open-packs/issues/287)). A pin move can
++> epic [#287](https://github.com/open-kitty/open-packs/issues/287)). A pin move can
+ > require changes to every pack, sometimes weekly. Expect your pack to be migrated with the others
+ > after it lands, and expect a long-open pull request to need a rebase onto a new pin.
+ 
+@@ -34,10 +34,10 @@ Open an issue first, and wait until the scope is agreed before you write the pac
+ | --- | --- |
+ | Add a new pack | a **Pack proposal** issue |
+ | Change an existing pack (add, fix or remove an artifact) | an **Enhancement / idea** issue |
+-| Change how packs are validated, resolved or composed | an issue in [`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter/issues), not here |
++| Change how packs are validated, resolved or composed | an issue in [`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter/issues), not here |
+ 
+ Before you file, check the [pack catalog proposal](../packs/catalog-proposal.md) and the
+-[open issues](https://github.com/spec-kitty/spec-kitty-open-packs/issues): the pack may already be
++[open issues](https://github.com/open-kitty/open-packs/issues): the pack may already be
+ proposed. A small fix to wording or a broken reference can go straight to a pull request.
+ 
+ ## 2. Identity: `pack_id` and `name`
+@@ -81,7 +81,7 @@ well; the reviewer will tell you if your change does.
+ ## 4. Open the pull request
+ 
+ - Open it from your fork against `main`, and allow edits from maintainers.
+-- Fill in the [pull request template](https://github.com/spec-kitty/spec-kitty-open-packs/blob/main/.github/PULL_REQUEST_TEMPLATE.md),
++- Fill in the [pull request template](https://github.com/open-kitty/open-packs/blob/main/.github/PULL_REQUEST_TEMPLATE.md),
+   including its **New pack** checklist when you add one, and link the agreed issue.
+ - Add an entry under `## [Unreleased]` in the [changelog](../changelog/CHANGELOG.md).
+ - If an AI coding agent wrote much of the change, say so in the description.
+@@ -108,7 +108,7 @@ land by rebase.
+ 
+ The maintainers' landing flow is the `landing-contributor-prs` procedure of the
+ `spec-kitty-internal` pack. Its steps still name Spec Kitty core's repository and tooling, so
+-until [#270](https://github.com/spec-kitty/spec-kitty-open-packs/issues/270) makes it
++until [#270](https://github.com/open-kitty/open-packs/issues/270) makes it
+ repository-neutral, maintainers land pull requests here as [Contributing](contributing.md)
+ describes.
+ 
+diff --git a/docs/guides/contributing.md b/docs/guides/contributing.md
+index 35ba278..fa8400b 100644
+--- a/docs/guides/contributing.md
++++ b/docs/guides/contributing.md
+@@ -13,7 +13,7 @@ related:
+ # Contributing to Spec Kitty Open Packs
+ 
+ Thanks for your interest. This repository distributes **open, free Charter Packs** for
+-[Spec Kitty](https://github.com/spec-kitty/spec-kitty). It is deliberately **early and
++[Spec Kitty](https://github.com/open-kitty/spec-kitty). It is deliberately **early and
+ in-the-open** — a product-direction shift toward Charter-Packs-as-a-marketplace. Conventions
+ here will change; contributions that help shape them are welcome.
+ 
+@@ -23,16 +23,16 @@ here will change; contributions that help shape them are welcome.
+ | --- | --- |
+ | Propose or author a Charter Pack | **this repository** |
+ | Improve a usage or authoring guide | **this repository** |
+-| Change how charter artefacts are resolved, validated, or composed | [`spec-kitty/spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) |
+-| Change the pack schemas (`contracts/packs/`) | [`spec-kitty/spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) |
+-| Change how the CLI is assembled, installed or runs Missions | [`spec-kitty/spec-kitty`](https://github.com/spec-kitty/spec-kitty) |
++| Change how charter artefacts are resolved, validated, or composed | [`open-kitty/spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) |
++| Change the pack schemas (`contracts/packs/`) | [`open-kitty/spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) |
++| Change how the CLI is assembled, installed or runs Missions | [`open-kitty/spec-kitty`](https://github.com/open-kitty/spec-kitty) |
+ 
+ If you are unsure, open an issue here first and we will help route it. Cross-referencing
+ between the repositories is expected.
+ 
+ ### Contracts, not core releases
+ 
+-Packs align with the contracts in [`spec-kitty/spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter)
++Packs align with the contracts in [`open-kitty/spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter)
+ (operator ruling, 2026-11-06). A pack change is gated on those contracts, which
+ `scripts/ci/validate-packs.sh` and the charter service job check, and not on a Spec Kitty core release. Core becomes
+ compatible by wiring in the charter service's generated client. Following the contracts, and
+@@ -45,7 +45,7 @@ Authors outside the maintainer team: [Contribute a pack](contribute-a-pack.md) w
+ path, from the proposal issue through `pack_id` minting, the gates and review. In short:
+ 
+ 1. Check the [pack catalog proposal](../packs/catalog-proposal.md) and the
+-   [issue tracker](https://github.com/spec-kitty/spec-kitty-open-packs/issues) — the pack you
++   [issue tracker](https://github.com/open-kitty/open-packs/issues) — the pack you
+    have in mind may already be proposed or in progress.
+ 2. Open an issue using the **Pack proposal** template. Describe the pack's purpose, the
+    artifacts it would contain (ideally referencing existing built-in artifacts), any
+diff --git a/docs/guides/getting-started.md b/docs/guides/getting-started.md
+index 270cc97..fc48b83 100644
+--- a/docs/guides/getting-started.md
++++ b/docs/guides/getting-started.md
+@@ -45,7 +45,7 @@ charter_packs:
+       - name: qa
+         local_path: "${SPEC_KITTY_PACK_HOME}/qa"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<vX.Y.Z release tag or commit SHA>"   # pin a tag or SHA, never a branch
+         subdir: packs/qa
+ ```
+diff --git a/docs/guides/index.md b/docs/guides/index.md
+index c461b84..f658be5 100644
+--- a/docs/guides/index.md
++++ b/docs/guides/index.md
+@@ -49,6 +49,6 @@ For maintainers who want to *produce* and distribute packs.
+ 
+ The mechanics these guides drive live in Spec Kitty core. The most complete upstream
+ reference is
+-[How to create an org Charter Pack (core)](https://github.com/spec-kitty/spec-kitty/blob/main/docs/guides/how-to/governance/create-an-org-doctrine-pack.md).
++[How to create an org Charter Pack (core)](https://github.com/open-kitty/spec-kitty/blob/main/docs/guides/how-to/governance/create-an-org-doctrine-pack.md).
+ These guides adapt that material for the open-packs marketplace direction and will track it
+ as the pack ecosystem (`#2466`) evolves.
+diff --git a/docs/guides/publish-a-pack.md b/docs/guides/publish-a-pack.md
+index d1bf7ef..6f3ce72 100644
+--- a/docs/guides/publish-a-pack.md
++++ b/docs/guides/publish-a-pack.md
+@@ -76,11 +76,11 @@ Publishing a pack that others run is a supply-chain action. As the pack ecosyste
+ 
+ - Packs that ship **executable gate assets** must declare their executable paths/requirements,
+   and consumers are warned at activation
+-  ([core #2536](https://github.com/spec-kitty/spec-kitty/issues/2536),
+-  [#2542](https://github.com/spec-kitty/spec-kitty/issues/2542)).
++  ([core #2536](https://github.com/open-kitty/spec-kitty/issues/2536),
++  [#2542](https://github.com/open-kitty/spec-kitty/issues/2542)).
+ - **Content-hash integrity / tamper-evidence** and a graduated trust signal
+   (built-in / org-pack / third-party / verified) are on the roadmap
+-  ([core #2539](https://github.com/spec-kitty/spec-kitty/issues/2539)).
++  ([core #2539](https://github.com/open-kitty/spec-kitty/issues/2539)).
+ 
+ Read the [security position](../../SECURITY.md) before publishing a code-bearing pack.
+ 
+diff --git a/docs/guides/use-a-charter-pack.md b/docs/guides/use-a-charter-pack.md
+index b5ad3f7..b1e138f 100644
+--- a/docs/guides/use-a-charter-pack.md
++++ b/docs/guides/use-a-charter-pack.md
+@@ -17,7 +17,7 @@ cutover (`spec-kitty charter pack validate --help` works) and an initialized pro
+ 
+ > **Spec Kitty 3.x?** The `spec-kitty doctrine …` commands and the `doctrine.org` config key
+ > were removed in 4.x without aliases. Run `spec-kitty upgrade` once and follow the
+-> [Charter Pack cutover runbook](https://github.com/spec-kitty/spec-kitty/blob/main/docs/migrations/charter-pack-cutover.md).
++> [Charter Pack cutover runbook](https://github.com/open-kitty/spec-kitty/blob/main/docs/migrations/charter-pack-cutover.md).
+ 
+ ## 1. Point your config at the pack
+ 
+@@ -33,7 +33,7 @@ charter_packs:
+       - name: qa
+         local_path: "${SPEC_KITTY_PACK_HOME}/qa"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<vX.Y.Z release tag or commit SHA>"   # never a branch
+         subdir: packs/qa
+ ```
+@@ -83,7 +83,7 @@ A preset writes ordinary `activated_<kind>` keys into `.kittify/config.yaml`; ed
+ afterwards as you like. In the charter service, an org pack can also put artifacts in force for
+ every project whose closure holds it with a governing preset, whose `must_have: true` items cannot
+ be deactivated
+-([Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md)).
++([Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md)).
+ Spec Kitty core does not apply `must_have` yet.
+ 
+ ## 5. Confirm it participates in resolution
+@@ -114,7 +114,7 @@ Four artifacts changed kind or were folded into another artifact. Update `select
+ - **Pin versions** so a moving `main` doesn't silently change behaviour for every consumer on
+   every fetch. Each `vX.Y.Z` release also publishes every pack as a reproducible
+   `<pack>-vX.Y.Z.tar.gz` with a `.sha256`. Once core can fetch release archives
+-  ([spec-kitty/spec-kitty#6492](https://github.com/spec-kitty/spec-kitty/issues/6492)), you
++  ([open-kitty/spec-kitty#6492](https://github.com/open-kitty/spec-kitty/issues/6492)), you
+   will be able to pin and verify the archive digest instead of fetching the repository.
+   Release tags are never moved.
+ - **Opt in deliberately.** The point of packs is to *avoid* loading charter artefacts you don't need.
+diff --git a/docs/guides/validate-a-pack.md b/docs/guides/validate-a-pack.md
+index 8909991..c0e863c 100644
+--- a/docs/guides/validate-a-pack.md
++++ b/docs/guides/validate-a-pack.md
+@@ -12,7 +12,7 @@ related:
+ 
+ A Charter Pack is valid when every file in it matches the JSON Schema the charter assigns to
+ that kind of file. The schemas are owned by
+-[`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) (`contracts/packs/schemas/`,
++[`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) (`contracts/packs/schemas/`,
+ mapped to files by `contracts/packs/file-kinds.yaml`). This repository validates against them
+ directly; it does not use the spec-kitty core CLI as its validator, and compatibility with core's
+ own pack validator is not a requirement.
+@@ -176,7 +176,7 @@ canonical form. The meaning stays the same, but comments, quoting, key order and
+ (charter ADR-0036), and a key whose value is null or empty is dropped. Neither a comment in a modelled file, a
+ `pack.yaml` included, nor such a key survives a restamp (operator ruling `01M8A5ZNJTETCBFCC4H5G0VHQ6`). Files the
+ charter does not hold are left as they are. What `remediate` repairs and refuses is in the charter's guide,
+-[Check packs](https://github.com/spec-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md#repair-a-pack).
++[Check packs](https://github.com/open-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md#repair-a-pack).
+ 
+ The schema pass keeps two manifest checks of its own, both house rules in
+ [`validate_pack_schemas.py`](../../scripts/ci/validate_pack_schemas.py):
+@@ -194,7 +194,7 @@ The schema pass keeps two manifest checks of its own, both house rules in
+ ## The charter service job
+ 
+ **`Charter service validation`** asks the charter service itself (charter
+-[ADR-0070](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/adr/0070-charter-tests-own-example-packs-not-open-packs-content.md):
++[ADR-0070](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/adr/0070-charter-tests-own-example-packs-not-open-packs-content.md):
+ the charter no longer tests this repository's content, so this repository proves its own packs
+ valid through the service, at a pinned charter version). The job:
+ 
+@@ -216,7 +216,7 @@ valid through the service, at a pinned charter version). The job:
+    The report lists `RELATIONS` only when pack-doctor judged a root with it, which needs a root whose closure
+    composes and has no `REFERENCES` problem. What each check judges, the report and the exit codes are in the
+    charter's guide,
+-   [Check packs](https://github.com/spec-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md).
++   [Check packs](https://github.com/open-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md).
+    What pack-doctor judges and what stays in this repository is in
+    [What pack-doctor covers and what stays here](#what-pack-doctor-covers-and-what-stays-here).
+    - **The jar.** [`charter_pack_doctor_jar.sh`](../../scripts/ci/charter_pack_doctor_jar.sh) gets the jar of
+@@ -323,7 +323,7 @@ it: every row has a test in `RealPackDoctor` (above), which also checks, for a r
+ causes the refusal. What pack-doctor refuses is retired from the schema pass: the charter's answer is the rule
+ (#348). What it accepts stays here as a house rule, unless an operator ruling retires it (see
+ [The house rules](#the-house-rules)). For what pack-doctor judges beyond these rows, see the charter's
+-[Check packs](https://github.com/spec-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md#check-what-registration-checks).
++[Check packs](https://github.com/open-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/docs/guides/check-packs.md#check-what-registration-checks).
+ 
+ | Fault | pack-doctor at the pin | Judged by |
+ | --- | --- | --- |
+@@ -336,10 +336,10 @@ causes the refusal. What pack-doctor refuses is retired from the schema pass: th
+ | A stale `content_hash` or `manifest_hash` in `pack-manifest.yaml` | refused: `manifest_stale` | pack-doctor |
+ | An agent-profile reference that is bare and held only by another pack of the writer's `depends_on` closure, qualified with a pack outside that closure, or qualified with a pack that does not hold it. pack-doctor reads all five reference lists and their `excluding` values; the real-jar tests cover `directive-references`, `tactic-references` and `collaboration.operating-procedures` | refused: `pack_reference_unqualified`, `pack_reference_pack_missing`, `pack_reference_artifact_missing` (`REFERENCES`) | pack-doctor |
+ | A directive reference written as a short code (`010`, `foundation::003`) | refused: `validation_failed`, holding `artifact_schema_error` at `#/directive-references/<n>/code` (`PACK`) | pack-doctor |
+-| An agent-profile reference that is bare and held by no pack, or qualified with the profile's own pack | accepted ([spec-kitty-charter#685](https://github.com/spec-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8M3NHYPEKR3B1NMKQ0C0SPE` |
+-| An agent-profile reference that is bare and held only by a pack outside the writer's `depends_on` closure | accepted ([spec-kitty-charter#685](https://github.com/spec-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8SJ36Y18B648M35W63E3MEB`, which extends `01M8M3NHYPEKR3B1NMKQ0C0SPE` |
++| An agent-profile reference that is bare and held by no pack, or qualified with the profile's own pack | accepted ([spec-kitty-charter#685](https://github.com/open-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8M3NHYPEKR3B1NMKQ0C0SPE` |
++| An agent-profile reference that is bare and held only by a pack outside the writer's `depends_on` closure | accepted ([spec-kitty-charter#685](https://github.com/open-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8SJ36Y18B648M35W63E3MEB`, which extends `01M8M3NHYPEKR3B1NMKQ0C0SPE` |
+ | A cycle among agent profiles' `specializes_from` edges within one closure | refused: `specialization_cycle` (`RELATIONS`) | pack-doctor |
+-| A `specializes_from` cycle between packs that are never in one closure | accepted: from each root, the other pack's profile is a bare endpoint the root does not hold ([spec-kitty-charter#685](https://github.com/spec-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8M3NX792SNKX0EYTHMNTS36` |
++| A `specializes_from` cycle between packs that are never in one closure | accepted: from each root, the other pack's profile is a bare endpoint the root does not hold ([spec-kitty-charter#685](https://github.com/open-kitty/spec-kitty-charter/issues/685)) | no one: retired by operator ruling `01M8M3NX792SNKX0EYTHMNTS36` |
+ | An id declared by a pack of another level | accepted: a layer override | `--cross-pack` |
+ | A bare graph edge end that resolves to no node of any pack | accepted | `--cross-pack` (DIV-007) |
+ | A graph node that no file of the pack declares, left out of the manifest | accepted: `manifest_membership` derives its lists from the files | the schema pass (`unlisted_nodes`) |
+@@ -359,7 +359,7 @@ id, written `[<pack>::]DIRECTIVE_NNN`: bare for a directive of the profile's own
+ qualified for one of another pack (`foundation::DIRECTIVE_003`). The pinned charter refuses a short code (`010`,
+ `foundation::003`), because the `code` does not match the schema's pattern. pack-doctor reports
+ `validation_failed` holding `artifact_schema_error` at `#/directive-references/<n>/code`
+-([spec-kitty-charter#673](https://github.com/spec-kitty/spec-kitty-charter/issues/673)). It then runs only
++([spec-kitty-charter#673](https://github.com/open-kitty/spec-kitty-charter/issues/673)). It then runs only
+ `PACK` and `ROUND_TRIP`, and lists `CLOSURE`, `REFERENCES` and `RELATIONS` under `skipped`. Write the id, not a
+ number to expand.
+ 
+@@ -391,7 +391,7 @@ included. These Python rules are retired:
+   not hold the reference). Each has a real-jar test of the refusal;
+ - by operator ruling `01M8M3NHYPEKR3B1NMKQ0C0SPE`, the two stricter agent-profile reference rules, which
+   were never charter rules (charter
+-  [`kitty-specs/pack-doctor-coverage-01M7YMQK/research/rule-coverage.md`](https://github.com/spec-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/kitty-specs/pack-doctor-coverage-01M7YMQK/research/rule-coverage.md)
++  [`kitty-specs/pack-doctor-coverage-01M7YMQK/research/rule-coverage.md`](https://github.com/open-kitty/spec-kitty-charter/blob/acb4b140b0a69172556ad168fe66f54be82297d5/kitty-specs/pack-doctor-coverage-01M7YMQK/research/rule-coverage.md)
+   row 6): a bare reference that no pack holds, and a reference qualified with the profile's own pack.
+   pack-doctor accepts both;
+ - by operator ruling `01M8SJ36Y18B648M35W63E3MEB`, which extends `01M8M3NHYPEKR3B1NMKQ0C0SPE`, the refusal
+@@ -407,7 +407,7 @@ included. These Python rules are retired:
+   text, and pack-doctor accepts the pack.
+ 
+ `RealPackDoctor` pins the charter's acceptance of each case the retired house rules refused that pack-doctor accepts. Its tests cite
+-[spec-kitty/spec-kitty-charter#685](https://github.com/spec-kitty/spec-kitty-charter/issues/685), the charter
++[open-kitty/spec-kitty-charter#685](https://github.com/open-kitty/spec-kitty-charter/issues/685), the charter
+ issue the reference and cycle rulings asked for. A `--cross-pack` test checks that nothing is reported for
+ an own-pack-qualified profile reference, a bare profile reference no pack holds, or a two-profile
+ `specializes_from` cycle, so a retired rule cannot come back under another name.
+@@ -577,8 +577,8 @@ create pull requests):
+   charter's release notes prescribe:
+ 
+   ```bash
+-  gh attestation verify <jar> --repo spec-kitty/spec-kitty-charter \
+-    --signer-workflow spec-kitty/spec-kitty-charter/.github/workflows/service-release.yml \
++  gh attestation verify <jar> --repo open-kitty/spec-kitty-charter \
++    --signer-workflow open-kitty/spec-kitty-charter/.github/workflows/service-release.yml \
+     --source-ref refs/tags/<tag>
+   ```
+ 
+diff --git a/docs/index.md b/docs/index.md
+index d170b3e..dbc540f 100644
+--- a/docs/index.md
++++ b/docs/index.md
+@@ -13,7 +13,7 @@ related:
+ ---
+ # Spec Kitty Open Packs
+ 
+-**Open, free Charter Packs for [Spec Kitty](https://github.com/spec-kitty/spec-kitty).** A
++**Open, free Charter Packs for [Spec Kitty](https://github.com/open-kitty/spec-kitty).** A
+ Charter Pack is a distributable bundle of charter artefacts — directives, tactics,
+ styleguides, procedures, agent profiles, skills and more — that shapes how AI agents work on
+ a governed project. This repository is where those packs are authored, validated and
+@@ -28,8 +28,8 @@ Spec Kitty is organised in three product lines:
+ 
+ | Line | What it is | Repositories |
+ | --- | --- | --- |
+-| **Build Kitty** | The free CLI that runs Missions, plus its Mission Status Read API. | [`spec-kitty`](https://github.com/spec-kitty/spec-kitty) |
+-| **Brain Kitty** | Governance: the charter and the Charter Packs it serves. | **this repository**, [`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) |
++| **Build Kitty** | The free CLI that runs Missions, plus its Mission Status Read API. | [`spec-kitty`](https://github.com/open-kitty/spec-kitty) |
++| **Brain Kitty** | Governance: the charter and the Charter Packs it serves. | **this repository**, [`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) |
+ | **Team Kitty** | "Multiplayer Mode": UI and multiplayer surfaces that consume the open-core APIs. | — |
+ 
+ Open packs are the **content** half of Brain Kitty: governed, distributable behavioural
+@@ -86,8 +86,8 @@ Read the [architecture overview](architecture/overview.md) for the full picture.
+ | Concern | Lives in |
+ | --- | --- |
+ | Charter artefacts, packs, presets, authoring and usage guides | this repository |
+-| Pack schemas and structure, validation, resolution, DRG merge, activation | the charter, [`spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter) (canonical owner of the logic) |
+-| Assembling the CLI and running Missions | core, the Spec Kitty CLI ([`spec-kitty`](https://github.com/spec-kitty/spec-kitty)) |
++| Pack schemas and structure, validation, resolution, DRG merge, activation | the charter, [`spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter) (canonical owner of the logic) |
++| Assembling the CLI and running Missions | core, the Spec Kitty CLI ([`spec-kitty`](https://github.com/open-kitty/spec-kitty)) |
+ 
+ Issues here track **pack content**; issues in the charter track **charter behaviour**. Where the
+ work is going is on the [roadmap](plans/roadmap.md).
+diff --git a/docs/organisations/index.md b/docs/organisations/index.md
+index 928f9c5..740fa8e 100644
+--- a/docs/organisations/index.md
++++ b/docs/organisations/index.md
+@@ -63,7 +63,7 @@ activated_skills:
+ - To stop projects changing an artefact as well, lock it with `policy.yaml` (levels `open`,
+   `extendable`, `locked`).
+ - `org-charter.yaml`, its `required_<kind>` lists and `skill_namespace` are retired (charter #431; tracked here as #242). See the
+-  charter's [Enforce presets on an organization's projects](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) to convert one.
++  charter's [Enforce presets on an organization's projects](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/guides/enforce-org-presets.md) to convert one.
+ 
+ An org pack can also stay **inert**: ship artefacts and presets but require nothing, so each
+ project opts in. The open packs here (`qa`, `event-driven`, `cave-kitty`) are inert by design.
+@@ -101,7 +101,7 @@ spec-kitty charter pack list        # packs in the offering and the presets each
+ ## Planned
+ 
+ - **Compound packs in the CLI** — the charter service reads `depends_on` today, and the as-is CLI
+-  rejects it (core [#2467](https://github.com/spec-kitty/spec-kitty/issues/2467)). See
++  rejects it (core [#2467](https://github.com/open-kitty/spec-kitty/issues/2467)). See
+   [Compose packs](../guides/compose-packs.md).
+ - **Pack trust and verified distribution** (core
+-  [#2539](https://github.com/spec-kitty/spec-kitty/issues/2539)).
++  [#2539](https://github.com/open-kitty/spec-kitty/issues/2539)).
+diff --git a/docs/packs/catalog-proposal.md b/docs/packs/catalog-proposal.md
+index b57f238..726a268 100644
+--- a/docs/packs/catalog-proposal.md
++++ b/docs/packs/catalog-proposal.md
+@@ -15,7 +15,7 @@ related:
+ > is the grounding for the per-pack tracking issues in this repository. Names, boundaries,
+ > and membership are **subject to change** and will be refined issue-by-issue. Doctrine
+ > *logic* is owned by the charter repository,
+-> [`spec-kitty/spec-kitty-charter`](https://github.com/spec-kitty/spec-kitty-charter); this
++> [`open-kitty/spec-kitty-charter`](https://github.com/open-kitty/spec-kitty-charter); this
+ > repository owns the *content* and *packaging*.
+ 
+ > **Status (2026-11-11, #73).** `built-in` has been carved: it is now a distribution pack over
+@@ -40,10 +40,10 @@ inherits the whole multi-domain corpus and floods every session's context. Packs
+ monolith with opt-in slices. This proposal is the downstream content plan for the core
+ pack-ecosystem epics:
+ 
+-- [#2466 — Doctrine/Charter extensibility & pack ecosystem](https://github.com/spec-kitty/spec-kitty/issues/2466) (umbrella)
+-- [#2467 — Split built-in doctrine into packs + compound packs (KEYSTONE)](https://github.com/spec-kitty/spec-kitty/issues/2467)
+-- [#2471 — Standalone pack validator](https://github.com/spec-kitty/spec-kitty/issues/2471)
+-- [#2539 — Pack trust, verifiability & verified distribution](https://github.com/spec-kitty/spec-kitty/issues/2539)
++- [#2466 — Doctrine/Charter extensibility & pack ecosystem](https://github.com/open-kitty/spec-kitty/issues/2466) (umbrella)
++- [#2467 — Split built-in doctrine into packs + compound packs (KEYSTONE)](https://github.com/open-kitty/spec-kitty/issues/2467)
++- [#2471 — Standalone pack validator](https://github.com/open-kitty/spec-kitty/issues/2471)
++- [#2539 — Pack trust, verifiability & verified distribution](https://github.com/open-kitty/spec-kitty/issues/2539)
+ 
+ ## Design principles
+ 
+@@ -238,7 +238,7 @@ its way of working. Partly a curation of built-in artifacts that describe the pr
+ process, partly **net-new artifacts** derived from the repository's own maintainer/contributor
+ material (`HOW_TO_MAINTAIN.md`, `CONTRIBUTING.md`, `RELEASE_CHECKLIST.md`, tracker
+ conventions). Ships the project's own governing preset (must-have items). Grounded in the catfooding epic
+-[core #2196](https://github.com/spec-kitty/spec-kitty/issues/2196).
++[core #2196](https://github.com/open-kitty/spec-kitty/issues/2196).
+ 
+ - **Directives:** `039-lynn-cole-engineering-culture`, `025-boy-scout-rule` (curated),
+   `044-canonical-sources-and-unification` (curated); net-new: contributor-workflow and
+@@ -282,7 +282,7 @@ in consumers) for any team that builds that way.
+ ### 18. `rust`
+ 
+ **Materialized** in [`packs/rust/`](../../packs/rust/README.md) for
+-[#191](https://github.com/spec-kitty/spec-kitty-open-packs/issues/191). **Net-new** content: the
++[#191](https://github.com/open-kitty/open-packs/issues/191). **Net-new** content: the
+ built-in corpus holds no Rust doctrine. It is an opt-in stack pack (#73), which `built-in` does not
+ aggregate. It depends on `foundation` and `testing` from #73's split.
+ 
+@@ -294,7 +294,7 @@ aggregate. It depends on `foundation` and `testing` from #73's split.
+ ### 19. `go`
+ 
+ **Materialized** in [`packs/go/`](../../packs/go/README.md) for
+-[#192](https://github.com/spec-kitty/spec-kitty-open-packs/issues/192). **Net-new** content: the
++[#192](https://github.com/open-kitty/open-packs/issues/192). **Net-new** content: the
+ built-in corpus holds no Go doctrine. It is an opt-in stack pack (#73), which `built-in` does not
+ aggregate. It depends on `foundation` and `testing` from #73's split.
+ 
+@@ -332,5 +332,5 @@ Each of the **19 base packs** above maps to its own tracking issue in this repos
+ labelled `pack` + `doctrine` and cross-referencing the relevant core epic. The **four
+ compound packs** are tracked under a single `epic` + `compound-pack` umbrella issue rather
+ than one issue each. See the
+-[issue tracker](https://github.com/spec-kitty/spec-kitty-open-packs/issues). Membership lists
++[issue tracker](https://github.com/open-kitty/open-packs/issues). Membership lists
+ here are a **starting point** — each issue refines its own pack's contents during authoring.
+diff --git a/docs/packs/event-driven.md b/docs/packs/event-driven.md
+index 0dee306..1693838 100644
+--- a/docs/packs/event-driven.md
++++ b/docs/packs/event-driven.md
+@@ -21,8 +21,8 @@ generated:
+ 
+ - **Pack directory:** `packs/event-driven`
+ - **Pack level:** `org`
+-- **Declared version:** `4.1.0`
+-- **Content checksum (sha256):** `165f0e4e520dd19d81c1edd1dd895c7c132627d732c0cd2d758c3489fa45d059`
++- **Declared version:** `4.1.1`
++- **Content checksum (sha256):** `bb681432263e70ac3f43ef1a2ea318aec8fec7a6225400604becb9e69086731d`
+ - **Checksum recipe:** sha256 over the sorted `(relative-path + NUL + bytes + LF)` of every file in the pack directory. Re-hash a downloaded pack with the same recipe to verify integrity.
+ 
+ ## Purpose
+diff --git a/docs/packs/go.md b/docs/packs/go.md
+index d2cd4bf..3cb0e61 100644
+--- a/docs/packs/go.md
++++ b/docs/packs/go.md
+@@ -21,8 +21,8 @@ generated:
+ 
+ - **Pack directory:** `packs/go`
+ - **Pack level:** `org`
+-- **Declared version:** `2.0.0`
+-- **Content checksum (sha256):** `5870da0b1d55fb60a8b101ee529f37db4503e10097faceed133267163519c126`
++- **Declared version:** `2.0.1`
++- **Content checksum (sha256):** `2cd5f83e3dc5124e583af00aaa424ccedf45b3952296e6ef13743eda81f3e321`
+ - **Checksum recipe:** sha256 over the sorted `(relative-path + NUL + bytes + LF)` of every file in the pack directory. Re-hash a downloaded pack with the same recipe to verify integrity.
+ 
+ ## Purpose
+diff --git a/docs/packs/index.md b/docs/packs/index.md
+index 000c71e..74f1461 100644
+--- a/docs/packs/index.md
++++ b/docs/packs/index.md
+@@ -32,7 +32,7 @@ related:
+ # Packs
+ 
+ This is the landing page for the open **Charter Packs** distributed for
+-[Spec Kitty](https://github.com/spec-kitty/spec-kitty). A pack is a coherent,
++[Spec Kitty](https://github.com/open-kitty/spec-kitty). A pack is a coherent,
+ composable, opt-in slice of governance behaviour — directives, tactics,
+ styleguides, toolguides, paradigms, procedures, agent profiles, glossary packs,
+ and the DRG edges that wire them together — that a consumer project pulls in
+@@ -53,7 +53,7 @@ Each pack is a directory of artifact-kind subdirectories (`directives/`,
+ 
+ Content and packaging live in this repository; charter **logic** — resolution,
+ the DRG, activation, the manifest schema, and the pack validator — lives in
+-[`spec-kitty/spec-kitty`](https://github.com/spec-kitty/spec-kitty).
++[`open-kitty/spec-kitty`](https://github.com/open-kitty/spec-kitty).
+ 
+ ## When to use which
+ 
+diff --git a/docs/packs/qa.md b/docs/packs/qa.md
+index c56948f..0537155 100644
+--- a/docs/packs/qa.md
++++ b/docs/packs/qa.md
+@@ -21,8 +21,8 @@ generated:
+ 
+ - **Pack directory:** `packs/qa`
+ - **Pack level:** `org`
+-- **Declared version:** `5.3.1`
+-- **Content checksum (sha256):** `db4d632f4335ab3b5f5a8a725795d667bddc2de27d97f45f19cab52bbce2f1d8`
++- **Declared version:** `5.3.2`
++- **Content checksum (sha256):** `a5081cf52f630eac455726045ae7c58697029512b689f9fa75e997f45cf249ff`
+ - **Checksum recipe:** sha256 over the sorted `(relative-path + NUL + bytes + LF)` of every file in the pack directory. Re-hash a downloaded pack with the same recipe to verify integrity.
+ 
+ ## Purpose
+diff --git a/docs/packs/rust.md b/docs/packs/rust.md
+index 48a5f9e..5d41400 100644
+--- a/docs/packs/rust.md
++++ b/docs/packs/rust.md
+@@ -21,8 +21,8 @@ generated:
+ 
+ - **Pack directory:** `packs/rust`
+ - **Pack level:** `org`
+-- **Declared version:** `2.0.0`
+-- **Content checksum (sha256):** `a3530ffa020bbb63684148cbd343dee4efdb0b6829fd88f5b7e9c04d76f33990`
++- **Declared version:** `2.0.1`
++- **Content checksum (sha256):** `36a0bc739209e8294f510c4b8007a59cb39bbcec4d36c4548c7445a489338e1e`
+ - **Checksum recipe:** sha256 over the sorted `(relative-path + NUL + bytes + LF)` of every file in the pack directory. Re-hash a downloaded pack with the same recipe to verify integrity.
+ 
+ ## Purpose
+diff --git a/docs/plans/index.md b/docs/plans/index.md
+index cfbc2e3..f0fd6c1 100644
+--- a/docs/plans/index.md
++++ b/docs/plans/index.md
+@@ -18,7 +18,7 @@ and no page repeats what another page owns:
+ | --- | --- | --- |
+ | Why does this repository exist, and what does success look like? | [Vision](../architecture/vision.md) | Rarely changes; edited by ADR-level decisions. |
+ | Which themes are we pursuing, and in which horizon? | [Roadmap](roadmap.md) | A pull request at each horizon review. |
+-| What is in scope for an epic, and how far along is it? | The [issue tracker](https://github.com/spec-kitty/spec-kitty-open-packs/issues?q=is%3Aissue%20label%3Aepic) | The tracker itself (sub-issues). |
++| What is in scope for an epic, and how far along is it? | The [issue tracker](https://github.com/open-kitty/open-packs/issues?q=is%3Aissue%20label%3Aepic) | The tracker itself (sub-issues). |
+ | What has landed? | [Changelog](../changelog/CHANGELOG.md) | Every user-facing pull request. |
+ | Why was a structural choice made? | [ADRs](../architecture/adr/index.md) | One ADR per decision; superseded, never edited. |
+ 
+diff --git a/docs/plans/roadmap.md b/docs/plans/roadmap.md
+index 0c0d3f8..7b5b8a8 100644
+--- a/docs/plans/roadmap.md
++++ b/docs/plans/roadmap.md
+@@ -37,7 +37,7 @@ The roadmap turns the [vision](../architecture/vision.md) into themes. Each them
+   [changelog](../changelog/CHANGELOG.md).
+ 
+ Scope and progress live in the tracker: each epic's sub-issues are its scope, and GitHub shows their
+-progress on the epic. Open the [epics in the tracker](https://github.com/spec-kitty/spec-kitty-open-packs/issues?q=is%3Aissue%20label%3Aepic)
++progress on the epic. Open the [epics in the tracker](https://github.com/open-kitty/open-packs/issues?q=is%3Aissue%20label%3Aepic)
+ to see all of them at once. Rendering that progress here is planned in
+ [doc-kitty#350](https://github.com/spec-kitty/doc-kitty/issues/350).
+ 
+@@ -59,7 +59,7 @@ builds on the charter commit this repository pins; moving that pin first keeps l
+ (AGENTS.md), and packs follow the charter through one pin, a charter release by default
+ ([vision](../architecture/vision.md#division-of-responsibility)).
+ 
+-**Epics:** [#287](https://github.com/spec-kitty/spec-kitty-open-packs/issues/287)
++**Epics:** [#287](https://github.com/open-kitty/open-packs/issues/287)
+ 
+ **Exit criteria:**
+ 
+@@ -89,9 +89,9 @@ the catalog faster than missing content does.
+ ([vision](../architecture/vision.md#the-vision-statement)), with docs kept "in sync with shipped
+ behaviour" (charter, `DIRECTIVE_037`).
+ 
+-**Epics:** [#263](https://github.com/spec-kitty/spec-kitty-open-packs/issues/263),
+-[#207](https://github.com/spec-kitty/spec-kitty-open-packs/issues/207),
+-[#244](https://github.com/spec-kitty/spec-kitty-open-packs/issues/244)
++**Epics:** [#263](https://github.com/open-kitty/open-packs/issues/263),
++[#207](https://github.com/open-kitty/open-packs/issues/207),
++[#244](https://github.com/open-kitty/open-packs/issues/244)
+ 
+ **Exit criteria:**
+ 
+@@ -109,7 +109,7 @@ behaviour" (charter, `DIRECTIVE_037`).
+ **Goal:** "Content ownership is in the packs repositories" (charter, operator ruling 2026-11-16):
+ new doctrine is authored here, not extracted from core.
+ 
+-**Epics:** [#288](https://github.com/spec-kitty/spec-kitty-open-packs/issues/288)
++**Epics:** [#288](https://github.com/open-kitty/open-packs/issues/288)
+ 
+ **Exit criteria:**
+ 
+@@ -127,10 +127,10 @@ redistribution and on the charter's graph shape.
+ `built-in` ([vision](../architecture/vision.md#the-problem-this-repository-answers)), published as
+ versioned, checksummed releases.
+ 
+-**Epics:** [#190](https://github.com/spec-kitty/spec-kitty-open-packs/issues/190),
+-[#17](https://github.com/spec-kitty/spec-kitty-open-packs/issues/17),
+-[#245](https://github.com/spec-kitty/spec-kitty-open-packs/issues/245),
+-[#294](https://github.com/spec-kitty/spec-kitty-open-packs/issues/294)
++**Epics:** [#190](https://github.com/open-kitty/open-packs/issues/190),
++[#17](https://github.com/open-kitty/open-packs/issues/17),
++[#245](https://github.com/open-kitty/open-packs/issues/245),
++[#294](https://github.com/open-kitty/open-packs/issues/294)
+ 
+ **Exit criteria:**
+ 
+@@ -151,7 +151,7 @@ versioned, checksummed releases.
+ **Goal:** "Documented from source, not by hand" and "Verifiable by checksum"
+ ([vision](../architecture/vision.md#the-vision-statement)).
+ 
+-**Epics:** [#19](https://github.com/spec-kitty/spec-kitty-open-packs/issues/19)
++**Epics:** [#19](https://github.com/open-kitty/open-packs/issues/19)
+ 
+ **Exit criteria:**
+ 
+diff --git a/packs/event-driven.source.yaml b/packs/event-driven.source.yaml
+index 8dc369d..95b409e 100644
+--- a/packs/event-driven.source.yaml
++++ b/packs/event-driven.source.yaml
+@@ -4,4 +4,4 @@
+ # default `snapshot_sha256(root)`, `pack-manifest.yaml` excluded; not interchangeable with core's pin digests.
+ tree_digest:
+   algorithm: spec-kitty-snapshot-sha256
+-  value: 8c255ba5cf8af30f8ae766312ea9fc65f4dbc0b798800d10725254f5e715d230
++  value: 14813d00e3a3cb149e9645ab3c407e9a7ff7d905bdd0a8b811fd28386cb46c47
+diff --git a/packs/event-driven/README.md b/packs/event-driven/README.md
+index c26bbae..15273df 100644
+--- a/packs/event-driven/README.md
++++ b/packs/event-driven/README.md
+@@ -45,7 +45,7 @@ charter_packs:
+       - name: event-driven
+         local_path: "${SPEC_KITTY_PACK_HOME}/event-driven"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<commit SHA or pack/event-driven/vX.Y.Z tag>"   # never a branch; SPEC_KITTY_PACK_HOME is any directory
+         subdir: packs/event-driven
+ ```
+diff --git a/packs/event-driven/pack.yaml b/packs/event-driven/pack.yaml
+index c5a67c2..2f208fd 100644
+--- a/packs/event-driven/pack.yaml
++++ b/packs/event-driven/pack.yaml
+@@ -1,5 +1,5 @@
+ pack_id: 01M6MF4FV4FEBPHD67V9PECGTD
+-pack_version: 4.1.0
++pack_version: 4.1.1
+ name: event-driven
+ pack_level: org
+ pack_drg: drg/fragment.yaml
+diff --git a/packs/go.source.yaml b/packs/go.source.yaml
+index e5d01ad..a578ae6 100644
+--- a/packs/go.source.yaml
++++ b/packs/go.source.yaml
+@@ -4,4 +4,4 @@
+ # default `snapshot_sha256(root)`, `pack-manifest.yaml` excluded; not interchangeable with core's pin digests.
+ tree_digest:
+   algorithm: spec-kitty-snapshot-sha256
+-  value: 27f59b2643890dc3f5a276e79ea99a6859219dc1c957d92dee87cc0a6afaa1a9
++  value: 34467710418192b50857848e9404d483761abddfec2198c11c14514b8b0c3d6e
+diff --git a/packs/go/README.md b/packs/go/README.md
+index a0c0a4f..fd74869 100644
+--- a/packs/go/README.md
++++ b/packs/go/README.md
+@@ -26,7 +26,7 @@ charter_packs:
+       - name: go
+         local_path: "${SPEC_KITTY_PACK_HOME}/go"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<vX.Y.Z release tag or commit SHA>"   # never a branch
+         subdir: packs/go
+       # and its dependencies, the same way: foundation (subdir packs/foundation)
+@@ -44,7 +44,7 @@ Registering the pack activates nothing on its own. See
+ [Use a Charter Pack](../../docs/guides/use-a-charter-pack.md).
+ 
+ `built-in` does not include this pack. Stack packs are opt-in
+-([#73](https://github.com/spec-kitty/spec-kitty-open-packs/issues/73)).
++([#73](https://github.com/open-kitty/open-packs/issues/73)).
+ 
+ ## Not covered
+ 
+@@ -55,7 +55,7 @@ Registering the pack activates nothing on its own. See
+ ## Provenance
+ 
+ This pack is **not** a port. It was authored fresh in this repository for
+-[#192](https://github.com/spec-kitty/spec-kitty-open-packs/issues/192) and is distributed under the
++[#192](https://github.com/open-kitty/open-packs/issues/192) and is distributed under the
+ repository's MIT licence.
+ 
+ ### Seed
+diff --git a/packs/go/pack.yaml b/packs/go/pack.yaml
+index 0a688d6..3498859 100644
+--- a/packs/go/pack.yaml
++++ b/packs/go/pack.yaml
+@@ -1,6 +1,6 @@
+ schema_version: '1.0'
+ pack_id: 01M75J18RTS91ZFEQBKBHSS4GX
+-pack_version: 2.0.0
++pack_version: 2.0.1
+ name: go
+ pack_level: org
+ pack_drg: drg/fragment.yaml
+diff --git a/packs/qa.source.yaml b/packs/qa.source.yaml
+index ada27d2..462edc3 100644
+--- a/packs/qa.source.yaml
++++ b/packs/qa.source.yaml
+@@ -4,4 +4,4 @@
+ # default `snapshot_sha256(root)`, `pack-manifest.yaml` excluded; not interchangeable with core's pin digests.
+ tree_digest:
+   algorithm: spec-kitty-snapshot-sha256
+-  value: 4273be63ec115e186ec4bc0f74bb9f0f5e756f060b53d4dac88963ba1e10f7ba
++  value: 01ba03bcc6f0fdeb28eaf21009eb82d237e7d89423dcc20b4160a746eb9c4fe0
+diff --git a/packs/qa/README.md b/packs/qa/README.md
+index 43fd201..d408bbe 100644
+--- a/packs/qa/README.md
++++ b/packs/qa/README.md
+@@ -50,7 +50,7 @@ charter_packs:
+       - name: qa
+         local_path: "${SPEC_KITTY_PACK_HOME}/qa"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<commit SHA or pack/qa/vX.Y.Z tag>"   # never a branch; SPEC_KITTY_PACK_HOME is any directory
+         subdir: packs/qa
+ ```
+diff --git a/packs/qa/pack.yaml b/packs/qa/pack.yaml
+index 5ce6ff9..c4ee409 100644
+--- a/packs/qa/pack.yaml
++++ b/packs/qa/pack.yaml
+@@ -1,5 +1,5 @@
+ pack_id: 01M6MF4FV4AMQF4RC8CY6JNESX
+-pack_version: 5.3.1
++pack_version: 5.3.2
+ name: quality-assurance
+ pack_level: org
+ pack_drg: drg/fragment.yaml
+diff --git a/packs/rust.source.yaml b/packs/rust.source.yaml
+index 82c47f1..85bf18b 100644
+--- a/packs/rust.source.yaml
++++ b/packs/rust.source.yaml
+@@ -4,4 +4,4 @@
+ # default `snapshot_sha256(root)`, `pack-manifest.yaml` excluded; not interchangeable with core's pin digests.
+ tree_digest:
+   algorithm: spec-kitty-snapshot-sha256
+-  value: 7caecf2d35461f7c0d4984758c70ac8ba5aacfa0910aac26e80ec68fd78d2294
++  value: ce1395d01904125169e7e02f2dc1a6795873b3622fae5e4c37804023d2a87fcf
+diff --git a/packs/rust/README.md b/packs/rust/README.md
+index f42b569..ad77427 100644
+--- a/packs/rust/README.md
++++ b/packs/rust/README.md
+@@ -26,7 +26,7 @@ charter_packs:
+       - name: rust
+         local_path: "${SPEC_KITTY_PACK_HOME}/rust"
+         source_type: git
+-        url: "https://github.com/spec-kitty/spec-kitty-open-packs.git"
++        url: "https://github.com/open-kitty/open-packs.git"
+         ref: "<vX.Y.Z release tag or commit SHA>"   # never a branch
+         subdir: packs/rust
+       # and its dependencies, the same way: foundation (subdir packs/foundation)
+@@ -44,7 +44,7 @@ Registering the pack activates nothing on its own. See
+ [Use a Charter Pack](../../docs/guides/use-a-charter-pack.md).
+ 
+ `built-in` does not include this pack. Stack packs are opt-in
+-([#73](https://github.com/spec-kitty/spec-kitty-open-packs/issues/73)).
++([#73](https://github.com/open-kitty/open-packs/issues/73)).
+ 
+ ## Not covered
+ 
+@@ -56,7 +56,7 @@ Registering the pack activates nothing on its own. See
+ ## Provenance
+ 
+ This pack is **not** a port. It was authored fresh in this repository for
+-[#191](https://github.com/spec-kitty/spec-kitty-open-packs/issues/191) and is distributed under the
++[#191](https://github.com/open-kitty/open-packs/issues/191) and is distributed under the
+ repository's MIT licence.
+ 
+ ### Seed
+diff --git a/packs/rust/pack.yaml b/packs/rust/pack.yaml
+index 6228a9b..0afd652 100644
+--- a/packs/rust/pack.yaml
++++ b/packs/rust/pack.yaml
+@@ -1,6 +1,6 @@
+ schema_version: '1.0'
+ pack_id: 01M75J18PY5RDV7FM3F8K03PCN
+-pack_version: 2.0.0
++pack_version: 2.0.1
+ name: rust
+ pack_level: org
+ pack_drg: drg/fragment.yaml
+diff --git a/scripts/ci/charter_pack_doctor_jar.sh b/scripts/ci/charter_pack_doctor_jar.sh
+index 9cb0190..a573f78 100755
+--- a/scripts/ci/charter_pack_doctor_jar.sh
++++ b/scripts/ci/charter_pack_doctor_jar.sh
+@@ -4,7 +4,7 @@
+ #
+ #   scripts/ci/charter_pack_doctor_jar.sh <work-dir>
+ #
+-# - `release_tag` set: download pack-doctor-<version>.jar from that service-v* release of spec-kitty/spec-kitty-charter
++# - `release_tag` set: download pack-doctor-<version>.jar from that service-v* release of open-kitty/spec-kitty-charter
+ #   and refuse it unless its SHA-256 is `pack_doctor_sha256`. Never a floating "latest". The tag must point at the
+ #   lock's `commit`, the commit the schema pass reads its schemas at, so a hand-edited lock cannot judge the packs
+ #   against two charters.
+@@ -16,7 +16,7 @@
+ set -euo pipefail
+ 
+ here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+-repository="spec-kitty/spec-kitty-charter"
++repository="open-kitty/spec-kitty-charter"
+ # shellcheck source=charter_release_asset.sh
+ source "$here/charter_release_asset.sh"
+ 
+diff --git a/scripts/ci/charter_pin.py b/scripts/ci/charter_pin.py
+index 408640a..a833eb9 100755
+--- a/scripts/ci/charter_pin.py
++++ b/scripts/ci/charter_pin.py
+@@ -48,7 +48,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
+ import charter_lock  # noqa: E402
+ 
+ ROOT = Path(__file__).resolve().parents[2]
+-REPOSITORY = "spec-kitty/spec-kitty-charter"
++REPOSITORY = "open-kitty/spec-kitty-charter"
+ GIT_URL = f"https://github.com/{REPOSITORY}.git"
+ API = f"https://api.github.com/repos/{REPOSITORY}"
+ VERSION = re.compile(r"service-v(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?")
+diff --git a/scripts/ci/charter_service_jar.sh b/scripts/ci/charter_service_jar.sh
+index e3f0017..5d6012e 100755
+--- a/scripts/ci/charter_service_jar.sh
++++ b/scripts/ci/charter_service_jar.sh
+@@ -5,7 +5,7 @@
+ #   scripts/ci/charter_service_jar.sh <work-dir>
+ #
+ # - `release_tag` set: download spec-kitty-charter-service-<version>.jar from that service-v* release
+-#   of spec-kitty/spec-kitty-charter and refuse it unless its SHA-256 is `jar_sha256`. The tag must point at the lock's
++#   of open-kitty/spec-kitty-charter and refuse it unless its SHA-256 is `jar_sha256`. The tag must point at the lock's
+ #   `commit` (charter_release_asset.sh).
+ # - `release_tag` empty (no release exists yet): fetch the pinned `commit` and build the jar with
+ #   `./gradlew :deployable:bootJar`. Needs Java 25 on the PATH or in JAVA_HOME, and network access to
+@@ -15,7 +15,7 @@
+ set -euo pipefail
+ 
+ here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+-repository="spec-kitty/spec-kitty-charter"
++repository="open-kitty/spec-kitty-charter"
+ # shellcheck source=charter_release_asset.sh
+ source "$here/charter_release_asset.sh"
+ 
+diff --git a/scripts/ci/check_vocabulary.py b/scripts/ci/check_vocabulary.py
+index a23bc4a..cfc5b59 100755
+--- a/scripts/ci/check_vocabulary.py
++++ b/scripts/ci/check_vocabulary.py
+@@ -1,9 +1,9 @@
+ #!/usr/bin/env python3
+ """Vocabulary guard for pack content: retired names stay out of every pack.
+ 
+-Core (``spec-kitty/spec-kitty``) checks the same rules, but only after a pin bump,
++Core (``open-kitty/spec-kitty``) checks the same rules, but only after a pin bump,
+ over the synced ``packs/built-in`` and ``packs/internal`` trees
+-(spec-kitty/spec-kitty#6553). This script runs them here, on every pack, before a
++(open-kitty/spec-kitty#6553). This script runs them here, on every pack, before a
+ change can reach a pin. Keep the rules in step with core's guards:
+ 
+ * retired doctrine ids -- ``tests/charter_offering/test_retired_ids_absent.py``;
+@@ -12,13 +12,13 @@ change can reach a pin. Keep the rules in step with core's guards:
+ * the retired governing glossary surface --
+   ``tests/architectural/test_transition_guard_shrink_only.py``.
+ 
+-Two rules are this repository's own. The first (spec-kitty/spec-kitty-open-packs#202): a
++Two rules are this repository's own. The first (open-kitty/open-packs#202): a
+ language value names a language, never a runtime or platform family such as ``jvm``. It
+ applies to the values of a ``language`` facet and to applicability conditions on one
+ (charter I-1, A1). The charter compares facet values as plain ids with no family alias, so
+ a ``jvm`` value would never match a project that states ``language: java``.
+ 
+-The second (spec-kitty/spec-kitty-open-packs#233): pack prose never states how strictly a
++The second (open-kitty/open-packs#233): pack prose never states how strictly a
+ directive binds ("advisory in v1", "this is advisory guidance", "binding charter content").
+ The level is the directive's ``enforcement:`` field, read as the pack-supplied default, and
+ the adopting charter decides the level that applies (core spec-kitty#5207)
+@@ -98,7 +98,7 @@ PROVENANCE_PHRASES: tuple[tuple[str, str, str], ...] = (
+ #: The lane-consolidation command was renamed to ``consolidate``; the old name only
+ #: reaches a migration-error stub. A real command name is never followed by ``-``
+ #: or a word character, so ``merge-driver-*`` and prose such as "merges" or
+-#: "merged" are not matched (spec-kitty/spec-kitty#6570). No baseline: zero today.
++#: "merged" are not matched (open-kitty/spec-kitty#6570). No baseline: zero today.
+ #: Identical to core's ``_COMMAND_SURFACE_PHRASE_PATTERN`` on purpose: a looser rule
+ #: here would pass content that core then fails after a pin bump.
+ RETIRED_COMMAND = re.compile(r"spec-kitty merge(?![\w-])", re.IGNORECASE)
+diff --git a/scripts/ci/validate_pack_schemas.py b/scripts/ci/validate_pack_schemas.py
+index fb7b0cf..0b4e4cc 100755
+--- a/scripts/ci/validate_pack_schemas.py
++++ b/scripts/ci/validate_pack_schemas.py
+@@ -55,7 +55,7 @@ from jsonschema import Draft202012Validator
+ sys.path.insert(0, str(Path(__file__).resolve().parent))
+ import charter_lock  # noqa: E402
+ 
+-CHARTER_REPOSITORY = "spec-kitty/spec-kitty-charter"
++CHARTER_REPOSITORY = "open-kitty/spec-kitty-charter"
+ # The commit of spec-kitty-charter whose contracts/packs/ this repository validates against is the
+ # `commit` of charter.lock.yaml at the repository root, the one pin of every charter check (the
+ # charter service job reads the same file). Read by `charter_commit()`, which fails closed unless it is
+diff --git a/site/astro.config.mjs b/site/astro.config.mjs
+index 8e1f77d..78687ac 100644
+--- a/site/astro.config.mjs
++++ b/site/astro.config.mjs
+@@ -6,8 +6,8 @@ import { specKittyTheme } from '@spec-kitty/doc-toolkit/themes/spec-kitty/index.
+ // The docs tree lives at the repository root (../docs); this site/ project only
+ // renders it. GitHub Pages serves a project site under /<repo>, so BASE is that
+ // path. SITE and BASE can be overridden for a local preview at the domain root.
+-const SITE = process.env.DK_SITE ?? 'https://spec-kitty.github.io';
+-const BASE = process.env.DK_BASE ?? '/spec-kitty-open-packs';
++const SITE = process.env.DK_SITE ?? 'https://open-kitty.github.io';
++const BASE = process.env.DK_BASE ?? '/open-packs';
+ 
+ export default defineConfig({
+   site: SITE,
+diff --git a/site/package.json b/site/package.json
+index ca8d3ec..348bdf7 100644
+--- a/site/package.json
++++ b/site/package.json
+@@ -13,7 +13,7 @@
+     "build:astro": "astro build",
+     "preview": "astro preview",
+     "validate": "dockitty-validate-frontmatter ../docs --astro-config astro.config.mjs && dockitty-check-links ../docs --astro-config astro.config.mjs",
+-    "check:built-links": "dockitty-assert-no-broken-links dist --base /spec-kitty-open-packs --site https://spec-kitty.github.io"
++    "check:built-links": "dockitty-assert-no-broken-links dist --base /open-packs --site https://open-kitty.github.io"
+   },
+   "dependencies": {
+     "@astrojs/markdown-remark": "^7.3.3",
+diff --git a/tests/ci/test_charter_pack_doctor.py b/tests/ci/test_charter_pack_doctor.py
+index 9ca672b..f252c92 100644
+--- a/tests/ci/test_charter_pack_doctor.py
++++ b/tests/ci/test_charter_pack_doctor.py
+@@ -550,7 +550,7 @@ class JarScript(unittest.TestCase):
+     # script, the lock key holding its jar's digest, the jar it prints
+     SCRIPTS = (("charter_pack_doctor_jar.sh", "pack_doctor_sha256", "pack-doctor-1.0.0.jar"),
+                ("charter_service_jar.sh", "jar_sha256", "spec-kitty-charter-service-1.0.0.jar"))
+-    RELEASE = "https://github.com/spec-kitty/spec-kitty-charter/releases/download/service-v1.0.0/"
++    RELEASE = "https://github.com/open-kitty/spec-kitty-charter/releases/download/service-v1.0.0/"
+ 
+     def setUp(self) -> None:
+         self.tmp = Path(tempfile.mkdtemp())
+@@ -1099,7 +1099,7 @@ class RealPackDoctor(unittest.TestCase):
+                                                     f"({PARENT_ID}) is outside its depends_on closure")),
+             ("not-held-by-the-named-pack", "directive-references", ("base::B_404",),
+              artifact_missing("base::directive:B_404")),
+-            # FR-008, spec-kitty/spec-kitty-charter#685: a bare reference no pack holds, and a reference qualified with
++            # FR-008, open-kitty/spec-kitty-charter#685: a bare reference no pack holds, and a reference qualified with
+             # the profile's own pack, are accepted (the house rules that refused them retire by operator ruling
+             # 01M8M3NHYPEKR3B1NMKQ0C0SPE). The sibling base::B_404 on the same profile is refused, and it is the only
+             # problem, so the reference under test is judged and accepted. A REFERENCES problem carries no pointer at
+@@ -1109,7 +1109,7 @@ class RealPackDoctor(unittest.TestCase):
+             ("own-pack-qualifier", "directive-references", ("top::T_001", "base::B_404"),
+              artifact_missing("base::directive:B_404")),
+             # The same acceptance for a bare reference held only by a pack outside top's depends_on closure: O_001 is
+-            # held by other, which top does not depend on, and the jar accepts it (spec-kitty/spec-kitty-charter#685;
++            # held by other, which top does not depend on, and the jar accepts it (open-kitty/spec-kitty-charter#685;
+             # ruling 01M8SJ36Y18B648M35W63E3MEB extends 01M8M3NHYPEKR3B1NMKQ0C0SPE to this case). The sibling
+             # base::B_404 is again the only problem.
+             ("held-only-outside-the-closure", "directive-references", ("O_001", "base::B_404"),
+@@ -1194,7 +1194,7 @@ class RealPackDoctor(unittest.TestCase):
+                             "specializes_from edges among agent profiles form a cycle: amy -> bob -> amy")
+ 
+     def test_a_specializes_from_cycle_across_closures_passes_because_an_unheld_bare_endpoint_does(self) -> None:
+-        # US4 scenario 7, citing spec-kitty/spec-kitty-charter#685. Packs a and b are never in one closure; their
++        # US4 scenario 7, citing open-kitty/spec-kitty-charter#685. Packs a and b are never in one closure; their
+         # profiles specialize each other with bare endpoints, a cycle only when ids are pooled unqualified. The set
+         # passes with RELATIONS run, but not because the charter judged a cycle and tolerated it: from each root the
+         # other pack's profile is not in the closure, so the bare endpoint names nothing that root holds, and the pinned
+diff --git a/tests/ci/test_charter_pin.py b/tests/ci/test_charter_pin.py
+index f4b7a2d..c831b8c 100644
+--- a/tests/ci/test_charter_pin.py
++++ b/tests/ci/test_charter_pin.py
+@@ -126,7 +126,7 @@ class ReleaseListing(unittest.TestCase):
+             return f"{PACK_DIGEST}  pack-doctor-1.0.0.jar\n".encode()
+         with mock.patch.object(charter_pin, "_request", side_effect=fake):
+             self.assertEqual(charter_pin.jar_digest("service-v1.0.0", charter_pin.PACK_DOCTOR_JAR), PACK_DIGEST)
+-        self.assertEqual(urls, ["https://github.com/spec-kitty/spec-kitty-charter/releases/download/service-v1.0.0/"
++        self.assertEqual(urls, ["https://github.com/open-kitty/spec-kitty-charter/releases/download/service-v1.0.0/"
+                                 "pack-doctor-1.0.0.jar.sha256"])
+         with mock.patch.object(charter_pin, "_request",
+                                return_value=f"{PACK_DIGEST}  spec-kitty-charter-service-1.0.0.jar\n".encode()), \
+diff --git a/tests/ci/test_validate_pack_schemas.py b/tests/ci/test_validate_pack_schemas.py
+index 11f371a..3d387c4 100644
+--- a/tests/ci/test_validate_pack_schemas.py
++++ b/tests/ci/test_validate_pack_schemas.py
+@@ -969,7 +969,7 @@ class ClassifierConformance(unittest.TestCase):
+                 self.assert_case(case)
+ 
+     def test_the_changelog_paths_no_case_holds_are_classified_as_the_changelog_states(self) -> None:
+-        """House cases, citing spec-kitty/spec-kitty-charter contracts/packs/CHANGELOG.md at acb4b140 (#661)."""
++        """House cases, citing open-kitty/spec-kitty-charter contracts/packs/CHANGELOG.md at acb4b140 (#661)."""
+         held = {case["path"] for case in self.cases}
+         for case in self.HOUSE_CASES:
+             with self.subTest(case["path"]):
+diff --git a/tests/ci/test_workflows.py b/tests/ci/test_workflows.py
+index 9f54f6e..2a0db49 100644
+--- a/tests/ci/test_workflows.py
++++ b/tests/ci/test_workflows.py
+@@ -86,7 +86,7 @@ def dispatch_event(run_id: int = 4001) -> dict[str, Any]:
+ 
+ 
+ def contexts(github: dict[str, Any], needs: dict[str, str] | None = None) -> dict[str, Any]:
+-    github = {"repository": "spec-kitty/spec-kitty-open-packs", "workflow": "Validate packs",
++    github = {"repository": "open-kitty/open-packs", "workflow": "Validate packs",
+               "sha": "c" * 40, "token": "x", **github}
+     return {
+         "github": github,
+@@ -658,7 +658,7 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+                                                                  encoding="utf-8")
+             (work / "artifact" / "head").write_text(head + "\n" if head_file is None else head_file, encoding="utf-8")
+             env = {**os.environ, "RUNNER_TEMP": tmp, "ARTIFACT": str(work / "artifact"), "HEAD_SHA": "a" * 40,
+-                   "REPO": "spec-kitty/spec-kitty-open-packs", "BRANCH": branch,
++                   "REPO": "open-kitty/open-packs", "BRANCH": branch,
+                    "RELEASE_TAG": "service-v2.0.0", "COMMIT": "c" * 40, "CURRENT": "service-v1.0.0",
+                    "JAR_SHA256": "d" * 64, "PACK_DOCTOR_SHA256": "e" * 64, "RED": "12",
+                    "RUN_URL": "https://example.invalid/run/1", "ATTEST_SERVICE": states[0],
+@@ -685,7 +685,7 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+         self.assertEqual(code, 0, output)
+         self.assertEqual(request["query"], self.QUERY)
+         given = request["variables"]["input"]
+-        self.assertEqual(given["branch"], {"repositoryNameWithOwner": "spec-kitty/spec-kitty-open-packs",
++        self.assertEqual(given["branch"], {"repositoryNameWithOwner": "open-kitty/open-packs",
+                                            "branchName": "charter/service-release-service-v2.0.0"})
+         self.assertEqual(given["expectedHeadOid"], "a" * 40)
+         self.assertEqual([a["path"] for a in given["fileChanges"]["additions"]], self.REAL)
+@@ -876,7 +876,7 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+             log.touch()
+             output = work / "output"
+             given = {"GH_LOG": str(log), "RUNNER_TEMP": tmp, "ARTIFACT": str(artifact), "HEAD_SHA": "a" * 40,
+-                     "GH_TOKEN": "job", "PR_TOKEN": "pat", "REPO": "spec-kitty/spec-kitty-open-packs",
++                     "GH_TOKEN": "job", "PR_TOKEN": "pat", "REPO": "open-kitty/open-packs",
+                      "BRANCH": "charter/service-release-service-v2.0.0", "RELEASE_TAG": "service-v2.0.0",
+                      "COMMIT": "c" * 40, "CURRENT": "service-v1.0.0", "JAR_SHA256": "d" * 64,
+                      "PACK_DOCTOR_SHA256": "e" * 64, "RED": "", "RUN_URL": "https://example.invalid/run/1",
+@@ -987,7 +987,7 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+             with self.subTest(states=states):
+                 code, output, _, body = self.build_request(self.REAL, states=states)
+                 self.assertEqual(code, 0, output)
+-                self.assertEqual(body.count("verified against `spec-kitty/spec-kitty-charter`"), verified)
++                self.assertEqual(body.count("verified against `open-kitty/spec-kitty-charter`"), verified)
+                 self.assertEqual(body.count("**not verified**"), unverified)
+                 self.assertEqual("by hand" in body, by_hand)
+         code, _, request, _ = self.build_request(self.REAL, states=("mismatch", "verified"))
+@@ -1041,7 +1041,7 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+                 log = work / "gh.log"
+                 log.touch()
+                 env = {**os.environ, "PATH": f"{work / 'bin'}:{os.environ['PATH']}", "GH_LOG": str(log), "FAIL": fail,
+-                       "GH_TOKEN": "job", "PR_TOKEN": "pat", "REPO": "spec-kitty/spec-kitty-open-packs",
++                       "GH_TOKEN": "job", "PR_TOKEN": "pat", "REPO": "open-kitty/open-packs",
+                        "BRANCH": "charter/service-release-service-v2.0.0", "RELEASE_TAG": "service-v2.0.0",
+                        "RUNNER_TEMP": tmp, "GITHUB_STEP_SUMMARY": str(work / "summary.md")}
+                 done = subprocess.run(["bash", "-c", self.open["run"]], env=env, capture_output=True, text=True)
+@@ -1049,9 +1049,9 @@ class CharterTrackBumpBoundary(unittest.TestCase):
+         code, calls = run("")
+         self.assertEqual(code, 0)
+         self.assertTrue(calls[0].startswith("pat:pr create"))
+-        self.assertIn("pat:api -X PATCH repos/spec-kitty/spec-kitty-open-packs/pulls/5 -f state=closed", calls)
+-        self.assertIn("job:api -X DELETE repos/spec-kitty/spec-kitty-open-packs/git/refs/heads/charter/service-release-service-v1.0.0", calls)
+-        self.assertIn("job:api -X DELETE repos/spec-kitty/spec-kitty-open-packs/git/refs/heads/charter/service-release-service-v1.1.0", calls)
++        self.assertIn("pat:api -X PATCH repos/open-kitty/open-packs/pulls/5 -f state=closed", calls)
++        self.assertIn("job:api -X DELETE repos/open-kitty/open-packs/git/refs/heads/charter/service-release-service-v1.0.0", calls)
++        self.assertIn("job:api -X DELETE repos/open-kitty/open-packs/git/refs/heads/charter/service-release-service-v1.1.0", calls)
+         for fail in ("pulls/5", "refs/heads/charter/service-release-service-v1.0.0"):
+             with self.subTest(failing=fail):
+                 code, calls = run(fail)
+@@ -1087,7 +1087,7 @@ class CharterTrackProvenance(unittest.TestCase):
+     - A build attestation that is missing or does not verify (signer workflow and tag pinned) is a warning only
+       (operator ruling); the bump pull request says so."""
+ 
+-    SIGNER = "spec-kitty/spec-kitty-charter/.github/workflows/service-release.yml"
++    SIGNER = "open-kitty/spec-kitty-charter/.github/workflows/service-release.yml"
+ 
+     def setUp(self) -> None:
+         self.jobs = load(TRACK)["jobs"]
+@@ -1101,7 +1101,7 @@ class CharterTrackProvenance(unittest.TestCase):
+         self.assertNotIn("secrets.", text)
+         self.assertNotIn("actions/checkout", text)
+         self.assertNotIn("python", text)
+-        self.assertEqual(self.step["env"]["CHARTER"], "spec-kitty/spec-kitty-charter")
++        self.assertEqual(self.step["env"]["CHARTER"], "open-kitty/spec-kitty-charter")
+         # The states the bump body reports are the ones this step wrote, not a constant.
+         build = next(s for s in self.jobs["bump"]["steps"] if s.get("id") == "build")
+         for output, env in (("service", "ATTEST_SERVICE"), ("pack_doctor", "ATTEST_PACK_DOCTOR")):
+@@ -1112,7 +1112,7 @@ class CharterTrackProvenance(unittest.TestCase):
+         for job_id in ("provenance", "derive", "bump"):
+             condition = str(self.jobs[job_id]["if"])
+             for part in ("needs.resolve.outputs.track == 'release'", "needs.resolve.outputs.act == 'true'",
+-                         "github.repository == 'spec-kitty/spec-kitty-open-packs'", "github.ref == 'refs/heads/main'"):
++                         "github.repository == 'open-kitty/open-packs'", "github.ref == 'refs/heads/main'"):
+                 with self.subTest(job=job_id, part=part):
+                     self.assertIn(part, condition)
+             self.assertNotIn("always()", condition)
+@@ -1147,7 +1147,7 @@ class CharterTrackProvenance(unittest.TestCase):
+             out, summary = work / "out", work / "summary"
+             env = {**os.environ, "PATH": f"{work / 'bin'}:{os.environ['PATH']}", "RUNNER_TEMP": tmp,
+                    "GITHUB_OUTPUT": str(out), "GITHUB_STEP_SUMMARY": str(summary), "GH_TOKEN": "job",
+-                   "GH_LOG": str(log), "CHARTER": "spec-kitty/spec-kitty-charter", "RELEASE_TAG": "service-v2.0.0",
++                   "GH_LOG": str(log), "CHARTER": "open-kitty/spec-kitty-charter", "RELEASE_TAG": "service-v2.0.0",
+                    "JAR_SHA256": digest("spec-kitty-charter-service-2.0.0.jar") if digest_ok else "0" * 64,
+                    "PACK_DOCTOR_SHA256": digest("pack-doctor-2.0.0.jar"),
+                    "FAIL_DOWNLOAD": download, "FAIL_ATTEST": attest}
+@@ -1259,7 +1259,7 @@ class CharterTrackNightlyMain(unittest.TestCase):
+             log = work / "gh.log"
+             log.touch()
+             env = {**os.environ, "PATH": f"{work / 'bin'}:{os.environ['PATH']}", "GH_LOG": str(log),
+-                   "OPEN_ISSUE": open_issue, "OLD_TITLE": old_title, "REPO": "spec-kitty/spec-kitty-open-packs",
++                   "OPEN_ISSUE": open_issue, "OLD_TITLE": old_title, "REPO": "open-kitty/open-packs",
+                    "RUN_URL": "https://example.invalid/run/1", "RESOLVED": resolved, "RESULT": result,
+                    "COMMIT": "d" * 40, "CURRENT": "service-v1.0.0", "GITHUB_SHA": "c" * 40,
+                    "GITHUB_RUN_ID": "1", "RUNNER_TEMP": tmp}
+@@ -1369,7 +1369,7 @@ class CharterTrackReport(unittest.TestCase):
+                 "esac\n", encoding="utf-8")
+             gh.chmod(0o755)
+             env = {**os.environ, "PATH": f"{work / 'bin'}:{os.environ['PATH']}", "WORK": str(work), "GH_MODE": gh_mode,
+-                   "GITHUB_REPOSITORY": "spec-kitty/spec-kitty-open-packs"}
++                   "GITHUB_REPOSITORY": "open-kitty/open-packs"}
+             return subprocess.run(["bash", str(self.REPORT), "1"], env=env, capture_output=True, text=True, check=True)
+ 
+     def test_the_errors_of_a_failed_job_are_quoted_whichever_gh_reads_the_log(self) -> None:
+diff --git a/tests/vocabulary/test_check_vocabulary.py b/tests/vocabulary/test_check_vocabulary.py
+index 26d4f75..4f13140 100644
+--- a/tests/vocabulary/test_check_vocabulary.py
++++ b/tests/vocabulary/test_check_vocabulary.py
+@@ -1,4 +1,4 @@
+-"""Controls for the pack vocabulary guard (spec-kitty/spec-kitty#6553).
++"""Controls for the pack vocabulary guard (open-kitty/spec-kitty#6553).
+ 
+ Proves ``scripts/ci/check_vocabulary.py`` is neither vacuous nor over-eager.
+ Stdlib ``unittest`` only. Run it with::
