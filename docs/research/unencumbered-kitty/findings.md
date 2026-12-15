@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Unencumbered Kitty: findings"
-description: "What happened when Core's governance code was deleted in a laboratory clone, what the Charter service already answers when used directly, and the smallest replacement tried. Evidence and advice, 15 December 2026."
+description: "What broke when Core's governance code was deleted in a clone, what the Charter service answers directly, and the smallest replacement tried. Evidence and advice."
 doc_status: draft
 updated: 2026-12-15T00:00:00Z
 type: Context
