@@ -54,7 +54,7 @@ doing anyway, what is undecided, what is obsolete, and what comes next.
 > deferred." "No publication authority is implied."
 
 > [!IMPORTANT]
-> **Reconciled again the same evening.** A [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md)
+> **Reconciled again the same evening.** A [closeout dispatch](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)
 > from [the Architect's delegate], which says it relays direction the
 > Architect approved, settles four things this page had wrong or open.
 > They are marked *Closeout* below.
@@ -83,7 +83,7 @@ doing anyway, what is undecided, what is obsolete, and what comes next.
 | *Dispatch* | Detail from the delegate's dispatch of 14 December, "From reconnaissance to realisation", that the rulings accept but do not restate. As summarised to the session that prepared this page; the dispatch is not in this repository |
 | *Observed* | From the [direction check of 14 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md) at Core `4b9b2852379b` and Charter `b03865580a35`. It read source and ran nothing; most of its reading was by two sub-readers |
 | *Triage* | From two triage debriefs of 14 December (49 Core issues, 116 Charter issues), relayed to this session and not held in this repository. Their stated limits: Core issues were not readable by the Charter triager; long issue bodies were skimmed; most per-issue verdicts came from sub-readers |
-| *Closeout* | From the [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md) of 14 December, by its section number. It is the delegate's record of direction it says the Architect approved, kept verbatim by the dispatching session on a branch. It is not yet a source record in this repository, and where it supersedes a ruling it is cited beside that ruling, not in place of it |
+| *Closeout* | From the [closeout dispatch](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md) of 14 December, by its section number. It is the delegate's record of direction it says the Architect approved, kept as a source record, which also records the Architect's confirmation. Where it supersedes a ruling it is cited beside that ruling, not in place of it |
 | *Parallax* | Evidence from [Operation Parallax](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md) of 14 December, at its pins and with its limits |
 | **Candidate** | A reading by the session that prepared this page |
 
@@ -426,8 +426,8 @@ Left out on purpose; leaving them out decides nothing about them.
 - The reconciliation of the evening was made by the session that wrote
   the Parallax synthesis, from the closeout dispatch as the dispatching
   session recorded it. That dispatch is the delegate's account of what
-  the Architect approved; this page has no record of it in the
-  Architect's words. Statements marked *Parallax* are that research's,
+  the Architect approved; its source record, added since, holds the
+  Architect's confirmation. Statements marked *Parallax* are that research's,
   much of it relayed.
 - Nothing was run. Statements about Core and Charter are the check's, at
   its pins, and carry its limits: counts from git, not the tracker; two
