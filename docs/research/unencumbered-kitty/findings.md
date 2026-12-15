@@ -282,9 +282,31 @@ Gaps it hit, as distinct from friction:
 - **Pack guidance for the language does not reach the action by default.**
   No python-pack artefact at depth 0; `depth=1` brings three.
 
-The unchanged fingerprint after an exclusion was not investigated. If the
-fingerprint is what a work record cites (K-7), this needs an answer from
-Charter before a consumer relies on it.
+The unchanged fingerprint after an exclusion was investigated afterwards and
+is by design, not a defect. The two values digest different things:
+
+- `revision` digests the activation document: packs, selections,
+  exclusions.
+- `governanceFingerprint` digests the *content* of the packs in the
+  activation's closure. The contract says so
+  (`contracts/charter/schemas/EffectiveActionContext.yaml`: "the configured
+  id and level of each closure pack and the files of those packs … With
+  revision, it ties the answer to both the document and the packs of its
+  closure").
+
+Reproduced on a second instance of the service, reading the `implement`
+context after each step:
+
+| Step | `revision` | `governanceFingerprint` | Artefacts |
+|---|---|---|---|
+| Baseline | `71ec094c9392` | `0071a303f8bc` | 159 |
+| Exclude `DIRECTIVE_025` | `c2c0f673051a` | unchanged | 157 |
+| Edit a file in a pack inside the closure (`foundation`) | unchanged | `9c7b81ef56a0` | 157 |
+| Edit a file in a pack outside the closure (`python`) | unchanged | unchanged | 157 |
+
+So neither value identifies the governance on its own; the pair does. A
+work record that cites what applied (K-7) has to carry both. That is a
+consumer rule, not a change to ask of Charter.
 
 The helper the agent asked for is about 30 lines: `setup` (activation,
 preset, cascade selection, role profiles, environment facts, save the
@@ -403,8 +425,9 @@ served no skills, because the packs carry none.
   The JVM service started in 3.8 s here. Who starts it, and what a command
   does when it is not there, are not settled.
 - **No release of the service carries what was used.** The trial used `main`.
-- **The reference is not yet dependable.** No read by past revision, and a
-  fingerprint that did not move when a directive was excluded (section 6).
+- **The reference cannot be read back.** `revision` and
+  `governanceFingerprint` together identify what applied (section 6), but
+  there is no read by a past pair; a consumer must keep its own copy.
 - **Existing projects.** Not examined. Their `.kittify/charter` state has no
   path into an activation that this session saw.
 
@@ -463,9 +486,9 @@ nearly empty, so there is little historical behaviour to preserve.
 4. **Do pack instructions keep naming `spec-kitty charter …`?** Keeping the
    names makes them a consumer contract; changing them is an Open Packs
    change across 84 files.
-5. **What does a work record cite?** Revision, fingerprint, or the
-   consumer's saved configuration; the trial found the first two
-   insufficient on their own.
+5. **What does a work record cite?** The pair of revision and fingerprint
+   identifies what applied but cannot be read back later; is the pair
+   enough, or must the consumer also keep the configuration or the content?
 6. **Fresh projects first?** The closeout allows it. This evidence supports
    it and says nothing about migrating existing ones.
 
