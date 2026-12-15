@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Unencumbered Kitty, December 2026
-description: "A destructive laboratory experiment of 15 December 2026: Core's governance code deleted in a local clone, the Charter service used directly, and a minimal replacement tried. Evidence and advice."
+description: "Core's governance code deleted in a local clone, the Charter service used directly and a minimal replacement tried, 15 December 2026. Evidence and advice."
 doc_status: draft
 updated: 2026-12-15T00:00:00Z
 type: Context
