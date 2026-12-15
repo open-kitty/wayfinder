@@ -1,0 +1,79 @@
+diff --git a/src/runtime/next/prompt_builder.py b/src/runtime/next/prompt_builder.py
+index 384922a1..59f9271d 100644
+--- a/src/runtime/next/prompt_builder.py
++++ b/src/runtime/next/prompt_builder.py
+@@ -202,7 +202,7 @@ def _build_template_prompt(
+     # inactive the block that should have been removed.
+     from charter.spdd_reasons import apply_spdd_blocks_for_project  # noqa: PLC0415 — lazy: charter offering surface, not needed on the WP-prompt path
+ 
+-    template_content = apply_spdd_blocks_for_project(template_content, repo_root)
++    pass  # experiment: SPDD block substitution dropped (served prompt is already rendered by Charter)
+ 
+     header = _mission_context_header(mission_slug, feature_dir, agent)
+     governance = _governance_context(repo_root, action=action, feature_dir=feature_dir, owned=owned)
+diff --git a/src/specify_cli/cli/commands/__init__.py b/src/specify_cli/cli/commands/__init__.py
+index e323ec6b..030dc987 100644
+--- a/src/specify_cli/cli/commands/__init__.py
++++ b/src/specify_cli/cli/commands/__init__.py
+@@ -185,9 +185,9 @@ def _register_config(app: typer.Typer) -> None:
+ 
+ 
+ def _register_charter(app: typer.Typer) -> None:
+-    from . import charter as charter_module
++    from specify_cli.governance.cli import app as charter_app  # experiment: thin consumer
+ 
+-    app.add_typer(charter_module.app, name="charter")
++    app.add_typer(charter_app, name="charter")
+ 
+ 
+ def _register_context(app: typer.Typer) -> None:
+diff --git a/src/specify_cli/provisioning/default_charter.py b/src/specify_cli/provisioning/default_charter.py
+index 112f2f48..2547c06d 100644
+--- a/src/specify_cli/provisioning/default_charter.py
++++ b/src/specify_cli/provisioning/default_charter.py
+@@ -62,5 +62,4 @@ def provision_default_mission_type_activations(project_path: Path) -> bool:
+             malformed or lists no mission types (fail closed, never an empty or
+             implicit set). Raised before anything is written.
+     """
+-    written: bool = provision_mission_type_activations(project_path)
+-    return written
++    return False  # experiment: activation seeding removed (governance establishment belongs to Charter)
+diff --git a/src/specify_cli/skills/command_renderer.py b/src/specify_cli/skills/command_renderer.py
+index 5595525f..838b9206 100644
+--- a/src/specify_cli/skills/command_renderer.py
++++ b/src/specify_cli/skills/command_renderer.py
+@@ -330,7 +330,7 @@ def render(
+     # slash-command and skills pipelines (FR-013, FR-014, FR-015).
+     from charter.spdd_reasons import apply_spdd_blocks_for_project  # noqa: PLC0415
+ 
+-    raw_text = apply_spdd_blocks_for_project(raw_text, repo_root)
++    pass  # experiment: SPDD block substitution dropped
+ 
+     # Strip existing YAML frontmatter (templates carry metadata for the
+     # command-file pipeline that is not relevant to skills rendering).
+diff --git a/src/specify_cli/template/asset_generator.py b/src/specify_cli/template/asset_generator.py
+index f2efd2a6..c247dcc7 100644
+--- a/src/specify_cli/template/asset_generator.py
++++ b/src/specify_cli/template/asset_generator.py
+@@ -143,7 +143,7 @@ def render_command_template(
+     from charter.spdd_reasons import apply_spdd_blocks_for_project  # noqa: PLC0415
+ 
+     template_text = template_path.read_text(encoding="utf-8-sig").replace("\r", "")
+-    template_text = apply_spdd_blocks_for_project(template_text, repo_root)
++    pass  # experiment: SPDD block substitution dropped
+     requires_script = "{SCRIPT}" in template_text
+ 
+     def build_variables(metadata: dict[str, object]) -> Mapping[str, str]:
+diff --git a/tests/conftest.py b/tests/conftest.py
+index 97ed77fd..fc30a8f4 100644
+--- a/tests/conftest.py
++++ b/tests/conftest.py
+@@ -229,7 +229,7 @@ def pytest_configure(config: pytest.Config) -> None:
+ 
+     assert_checkout_source(specify_cli.__file__, Path(__file__).resolve().parents[1])
+     # #6451: a pin bump pulled without `make sync-packs` must not run against the old tree.
+-    assert_pack_tree_current(Path(__file__).resolve().parents[1])
++    pass  # experiment: pack tree pin guard removed (was charter.offering.packs.pack_pin)
+ 
+     # TEST-M2-03 (xdist-order-sensitive families): promote a silently-scattered
+     # bare `-n <N>` to `--dist loadfile`. See

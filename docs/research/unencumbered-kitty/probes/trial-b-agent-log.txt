@@ -1,0 +1,126 @@
+# Trial B raw log
+- `GET /api/v1/`  -> 200 339B 0.004489s
+- `GET /api/v1/info`  -> 200 283B 0.047818s
+- `GET /api/v1/openapi.yaml`  -> 200 1298335B 0.037207s
+- `GET /api/v1/offering`  -> 200 3675B 0.347913s
+- `GET /api/v1/offering/kinds`  -> 200 19549B 0.009836s
+- `GET /api/v1/offering`  -> 200 3675B 0.394993s
+- `GET /api/v1/packs/built-in/presets`  -> 200 1146B 0.064743s
+- `GET /api/v1/activations`  -> 200 327B 0.018719s
+- `POST /api/v1/activations` body=`{"schemaVersion":2,"packs":[{"packId":"built-in"},{"packId":"python"}]}` -> 201 2249B 0.090405s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/presets/default` body=`{}` -> 428 140B 0.008787s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/presets/default` body=`{}` If-Match=sha256:e1cf9f3557c3e1f6795518af7a9f30fb193421be9ad3fe3caa0ca7f7a05c4336 -> 200 847B 0.083278s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D`   -> 200 2358B 0.073131s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts`   -> 200 14303B 0.073444s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?kind=mission_type`   -> 200 2076B 0.068059s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/mission_type/software-dev`   -> 200 5068B 0.358878s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/context`   -> 200 1266B 0.101788s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/prompt`   -> 200 51437B 0.219001s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/profile-selection`   -> 200 386B 0.511396s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/context`   -> 200 1248B 0.089684s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/prompt`   -> 200 23283B 0.201381s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/profile-selection`   -> 200 383B 0.460111s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context`   -> 200 1278B 0.076278s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/prompt`   -> 200 19406B 0.215810s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/profile-selection`   -> 200 409B 0.462940s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/context`   -> 200 1260B 0.073641s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/prompt`   -> 200 18227B 0.219289s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/profile-selection`   -> 200 403B 0.409150s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/mission_type/software-dev/steps/implement`   -> 200 24893B 0.357183s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/mission_type/software-dev/references`   -> 200 3097B 0.343652s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?depth=3`   -> 400 108B 0.029993s
+- `GET /api/v1/packs/python/artifacts`   -> 200 1061B 0.081137s
+- `GET /api/v1/packs/python/presets`   -> 200 109B 0.060700s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/mission_type/software-dev` body=`{"cascade":["all"]}` If-Match=sha256:02cdf8c903f89610d08bdf6a27ced1bc752b0ab627a803b19afa599829dc17f7 -> 200 16097B 0.106462s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/context`   -> 200 58445B 0.100910s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/context`   -> 200 57222B 0.077031s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context`   -> 200 72389B 0.078837s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/context`   -> 200 69476B 0.074165s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?state=active&kind=agent_profile`   -> 200 1462B 0.069229s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?kind=styleguide`   -> 200 8783B 0.064246s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?kind=toolguide`   -> 200 6956B 0.076001s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/skill`   -> 200 167B 0.061463s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/asset`   -> 200 3290B 0.368635s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/routing_catalog`   -> 200 576B 0.236501s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/glossary`   -> 200 626B 0.227936s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/skipped`   -> 200 610B 0.068615s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/tensions`   -> 200 4271B 0.096376s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/packs`   -> 200 3283B 0.084035s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/context?include=body&include=considerations&env=language:python&env=medium:source-code`   -> 200 562716B 0.344099s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/context?include=body&include=considerations&env=language:python&env=medium:source-code`   -> 200 565595B 0.277397s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?include=body&include=considerations&env=language:python&env=medium:source-code`   -> 200 708148B 0.272312s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/context?include=body&include=considerations&env=language:python&env=medium:source-code`   -> 200 671119B 0.283666s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?depth=1&env=language:python`   -> 200 82593B 0.072936s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/styleguide/python-conventions`   -> 200 984B 0.102300s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/styleguide/python-conventions/references`   -> 200 3059B 0.185315s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/agent_profile/python-pedro`   -> 200 34766B 0.182672s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?kind=agent_profile`   -> 200 8373B 0.063696s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/agent_profile/python-pedro` body=`{"cascade":["all"]}` If-Match=sha256:fbb99dcec5c7675ca024902df410a522349a6cf436bf1b4829bc92d72ffe3e93 -> 200 585B 0.072856s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/agent_profile/reviewer-renata` body=`{"cascade":["all"]}` If-Match=sha256:f4744bb62d960af42e12492542bc77825d2a3aede97ea270bcab7179e63c5db4 -> 200 588B 0.063020s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/agent_profile/implementer-ivan` body=`{"cascade":["all"]}` If-Match=sha256:a83d9187142c793d96cc30c968fa51f5cf99dd7c89ffe390f22e5065fdf92650 -> 200 740B 0.074115s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/agent_profile/planner-priti` body=`{"cascade":["all"]}` If-Match=sha256:012d6c36cc8863a4622047022e4e33a49700eae2ce7e88c65e1a39dcc2f3dad0 -> 200 804B 0.075959s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/agent_profile/architect-alphonso` body=`{"cascade":["all"]}` If-Match=sha256:33c08f2f65d1e1567c64ff3b972f992608dc9fdbda58aa7a8c53b9bff7026247 -> 200 1226B 0.070392s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/profile-selection`   -> 200 386B 0.787952s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/profile-selection`   -> 200 383B 0.816053s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/profile-selection`   -> 200 590B 0.794288s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/profile-selection`   -> 200 494B 0.782993s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/profile-selection?env=language:python`   -> 200 760B 0.799680s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D`   -> 200 8422B 0.066539s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D` body=`{"schemaVersion": 2, "packs": [{"packId": "built-in"}, {"packId": "python"}], "selected": {"agent_profile": ["architect-alphonso", "implementer-ivan", "planner-priti", "python-pedro", "retrospective-facilitator", "reviewer-renata"], "directive": ["DIRECTIVE_001", "DIRECTIVE_003", "DIRECTIVE_010", "DIRECTIVE_018", "DIRECTIVE_024", "DIRECTIVE_025", "DIRECTIVE_028", "DIRECTIVE_029", "DIRECTIVE_030", "DIRECTIVE_031", "DIRECTIVE_032", "DIRECTIVE_033", "DIRECTIVE_034", "DIRECTIVE_036", "DIRECTIVE_037", "DIRECTIVE_039", "DIRECTIVE_040", "DIRECTIVE_041", "DIRECTIVE_043", "DIRECTIVE_044", "DIRECTIVE_045", "DIRECTIVE_046", "DIRECTIVE_051", "DIRECTIVE_052", "DIRECTIVE_053", "DIRECTIVE_054", "DIRECTIVE_055", "DIRECTIVE_056", "DISCIPLINED_REFACTORING", "RECONCILE_CHANGE_SCOPE_TENSIONS", "RED_MAIN_RELEASE_DISCIPLINE", "USE_C4_MODEL_TECHNIQUES", "USE_MUTATION_TESTING_TO_VALIDATE_TEST_QUALITY"], "mission_type": ["documentation", "plan", "research", "software-dev"], "paradigm": ["brownfield-onboarding", "c4-incremental-detail-modeling", "deep-module-design", "domain-driven-design", "tests-as-scaffold-not-friction", "trunk-based"], "procedure": ["adversarial-squad-deployment", "agent-commit-signing", "black-box-integration-test-design", "bounded-context-alignment", "c4-diagram-authoring", "canonical-source-discipline", "change-scope-tension-resolution", "component-boundary-definition", "decision-record-keeping", "defect-class-construction-gate", "development-assist-test-cleanup", "disciplined-defect-diagnosis", "disciplined-refactoring-cycle", "doctrine-version-change", "domain-aware-decision-interview", "drill-down-documentation", "durable-fix-investigation", "event-storming-discovery", "example-mapping-workshop", "failing-test-triage", "five-paradigm-structural-intervention", "git-flow", "issue-triage-state-machine", "keep-change-local", "land-changes-via-pull-request", "legacy-codebase-triage", "living-documentation-sync", "local-tooling-selection", "mutation-testing-review", "observable-contract-test-authoring", "op-or-mission-lifecycle", "post-merge-arch-gate-adjudication", "read-intent-before-high-risk-operation", "readable-pr-preparation", "red-first-bug-reproduction", "red-main-handling", "refactoring", "situational-assessment", "small-explicit-code-shaping", "specification-traceability-check", "targeted-staging", "tech-debt-point-cut-triage", "term-interpretation-alignment", "test-and-typecheck-gate-run", "test-first-bug-fixing", "test-first-cycle", "tidy-first-campsite-clean", "touched-area-cleanup", "unfake-an-over-mocked-test"], "routing_catalog": ["default"], "styleguide": ["aggregate-design-rules", "boring-code-review", "given-when-then-authoring", "kitty-glossary-writing", "mutation-aware-test-design", "planning-and-tracking", "python-conventions", "quadruple-a-test-format", "research-citation-discipline", "test-desiderata-and-boundaries", "testing-principles"], "tactic": ["acceptance-criteria-non-vacuity", "acceptance-test-first", "adr-drafting-workflow", "adversarial-qa-handoff", "aggregate-boundary-design", "ammerse-impact-analysis", "anti-corruption-layer", "architectural-gate-non-vacuity", "architecture-diagram-review-checklist", "atdd-adversarial-acceptance", "autonomous-operation-protocol", "avoid-gold-plating", "bdd-scenario-formulation", "black-box-integration-testing", "bounded-context-canvas-fill", "bounded-context-identification", "build-identity-stamp-verify-guard", "c4-zoom-in-architecture-documentation", "canonical-source-unification", "change-apply-smallest-viable-diff", "clean-linear-commit-history", "code-documentation-analysis", "code-review-incremental", "connascence-analysis", "context-boundary-inference", "context-mapping-classification", "decision-marker-capture", "deepening-opportunity-assessment", "delete-the-assertion-not-the-test", "dependency-hygiene", "development-bdd", "dialectic-research", "domain-event-capture", "easy-to-change", "eisenhower-prioritisation", "entity-value-object-classification", "five-paradigm-parallel-debugging", "focused-function-complexity-check", "forensic-repository-audit", "formalized-constraint-testing", "frozen-baseline-shrink-only-ratchet", "function-over-form-testing", "generated-code-stewardship", "glossary-curation-interview", "input-validation-fail-fast", "interface-variation-design", "lane-recovery", "language-driven-design", "model-task-routing", "mutation-testing-workflow", "no-parallel-duplicate-test-runs", "op-or-mission-selection", "ownership-map-leeway", "paula-patterns-architecture-scout-review", "planning-corpus-consistency", "pr-agent-worktree-isolation", "premortem-risk-identification", "problem-decomposition", "product-coherence-review", "quality-gate-verification", "refactoring-change-function-declaration", "refactoring-combine-functions-into-transform", "refactoring-conditional-to-strategy", "refactoring-consolidate-conditional-expression", "refactoring-encapsulate-record", "refactoring-encapsulate-variable", "refactoring-extract-class-by-responsibility-split", "refactoring-extract-first-order-concept", "refactoring-guard-clauses-before-polymorphism", "refactoring-inline-temp", "refactoring-introduce-null-object", "refactoring-move-field", "refactoring-move-method", "refactoring-replace-magic-number-with-symbolic-constant", "refactoring-replace-temp-with-query", "refactoring-retry-pattern", "refactoring-state-pattern-for-behavior", "refactoring-strangler-fig", "requirement-quality-ears", "requirements-validation-workflow", "reverse-speccing", "review-intent-and-risk-first", "reviewer-implementer-role-separation", "safe-to-fail-experiment", "secure-design-checklist", "shared-machine-test-measurement", "stakeholder-alignment", "stopping-conditions", "strategic-domain-classification", "supply-chain-install-safety", "tdd-red-green-refactor", "terminology-extraction-mapping", "test-boundaries-by-responsibility", "test-minimisation", "test-pyramid-progression", "test-readability-clarity-check", "test-scaffolding-as-design-smell", "test-to-system-reconstruction", "testing-select-appropriate-level", "traceable-decisions", "usage-examples-sync", "vertical-skeleton-first", "work-package-completion-validation", "wp-prompt-readiness-review", "zombies-tdd"], "toolguide": ["contextive", "efficient-local-tooling", "execution-lanes", "gherkin", "git-agent-commit-signing", "github-tracker", "mermaid-diagramming", "plantuml-diagramming", "python-mutation-tools", "python-review-checks", "python-supply-chain"]}, "environment": {"facts": [{"facet": "language", "values": ["python"]}, {"facet": "medium", "values": ["source-code"]}]}}` If-Match=sha256:0547b0fc201f38b2994e2c9ada3a9dcd62ae2fc9272517d6c21f16e9087440f5 -> 200 8557B 0.093846s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/profile-selection`   -> 200 855B 0.739748s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/routing_catalog/default`   -> 200 18041B 0.196343s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/implementation/model-recommendation`   -> 400 112B 0.011182s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/code-review/model-recommendation`   -> 400 112B 0.006910s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/mission_type/software-dev/skeletons/task-prompt-template.md`   -> 200 7370B 0.360874s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/context?include=body&include=considerations`   -> 200 616022B 0.299949s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/specify/prompt`   -> 200 51437B 0.193638s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/context?include=body&include=considerations`   -> 200 618901B 0.314107s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/plan/prompt`   -> 200 23283B 0.209237s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?include=body&include=considerations`   -> 200 761454B 0.291417s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/prompt`   -> 200 19406B 0.218040s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/context?include=body&include=considerations`   -> 200 724425B 0.324566s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/review/prompt`   -> 200 18227B 0.190475s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/agent_profile/python-pedro`   -> 200 36707B 0.298824s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/agent_profile/reviewer-renata`   -> 200 26647B 0.367953s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/implementation?agentProfile=python-pedro`   -> 404 34B 0.014296s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/code-review?agentProfile=reviewer-renata`   -> 404 34B 0.004708s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/implementation/model-recommendation?agentProfile=python-pedro`   -> 200 714B 0.405196s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/code-review/model-recommendation?agentProfile=reviewer-renata`   -> 200 701B 0.352064s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/agent_profile/python-pedro?include=body&depth=1`   -> 200 41389B 0.271056s
+- `GET /api/v1/packs/python/artifacts/styleguide/python-conventions`   -> 200 4998B 0.103312s
+- `GET /api/v1/packs/python/artifacts/toolguide/python-review-checks`   -> 200 6853B 0.108332s
+- `GET /api/v1/packs/python/artifacts/toolguide/python-supply-chain`   -> 200 7704B 0.102300s
+- (local) wp/: wrote test_tempconv.py first -> pytest red (ModuleNotFoundError); wrote tempconv.py -> 12 passed; mypy --strict clean; ruff check clean; ruff format applied; mutated formula (+32 -> +31) in a copy -> 5 failed (tests detect break)
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D?revision=sha256:02cdf8c903f89610d08bdf6a27ced1bc752b0ab627a803b19afa599829dc17f7`   -> 200 8557B 0.060628s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D`   -> 200 8557B 0.061593s
+- `GET .../implement/context?include=body&include=considerations` If-None-Match=<saved ETag> -> 304 0B 0.066257s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/exclusions/directive/DIRECTIVE_025` body=`{}` If-Match=sha256:e137e7d4f45d9373e0f6687c4a28d2ea55c47f62fb8f2fb943143e47dc7367a7 -> 200 584B 0.076500s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context`   -> 200 73808B 0.070674s
+- same conditional GET after exclusion -> 200 750876B 0.275459s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/exclusions/directive/DIRECTIVE_024` body=`{}` If-Match=sha256:e137e7d4f45d9373e0f6687c4a28d2ea55c47f62fb8f2fb943143e47dc7367a7 -> 412 156B 0.057216s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D` body=`<governance-worked-under.config.json>` If-Match=sha256:34b9dd1b8a46156ba52629aa6a9ab35d34d9b1011ed841861ad8d42156d732da -> 200 8557B 0.087085s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?include=body&include=considerations`   -> 200 761454B 0.288684s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/deploy/context`   -> 404 150B 0.060370s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/cooking/actions/implement/context`   -> 404 146B 0.067215s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MYZZ`   -> 404 143B 0.005303s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts/directive/DIRECTIVE_999`   -> 404 153B 0.067334s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/artifacts?kind=banana`   -> 400 267B 0.005743s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?env=python`   -> 400 36B 0.006226s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/mission-types/software-dev/actions/implement/context?env=language:klingon`   -> 422 546B 0.058929s
+- `GET /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/task-types/juggling/model-recommendation?agentProfile=python-pedro`   -> 404 153B 0.348432s
+- `POST /api/v1/activations` body=`{"schemaVersion":2,"packs":[{"packId":"built-in"}`  -> 422 273B 0.008032s
+- `POST /api/v1/activations` body=`{"schemaVersion":2}`  -> 422 253B 0.010203s
+- `POST /api/v1/activations` body=`{"schemaVersion":2,"packs":[{"packId":"nope"}],"languages":["python"]}`  -> 422 373B 0.006115s
+- `PUT /api/v1/activations/01M9XPX6XSTDVPAM15VF59MY9D/selections/directive/DIRECTIVE_999` body=`{}` If-Match=sha256:e137e7d4f45d9373e0f6687c4a28d2ea55c47f62fb8f2fb943143e47dc7367a7 -> 404 140B 0.062664s
+- GET /offering without token -> {"title":"Unauthorized","status":401} 401
+- timings (8 runs each, wall-clock):
+  - context: median 80 ms, min 77, max 86 (n=8)
+  - context?include=body&include=considerations: median 287 ms, min 278, max 311 (n=8)
+  - prompt: median 201 ms, min 189, max 248 (n=8)
+  - profile-selection: median 759 ms, min 689, max 929 (n=8)
+
+## Notes
+- Activation id 01M9XPX6XSTDVPAM15VF59MY9D left in place (final revision sha256:e137e7d4...67a7, governanceFingerprint sha256:38144055...c10c).
+- Served payloads kept in served/; work package in wp/; config snapshot in governance-worked-under.config.json.
+- Three failed POST /activations (422) stored nothing per their answers; not independently verified beyond that.
+- `GET /api/v1/activations`   -> 200 578B 0.005434s
