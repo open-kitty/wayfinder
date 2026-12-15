@@ -1,3 +1,17 @@
+---
+okf_version: "0.2"
+title: "Operation Bike Shed: the contributor's Charter API transcript"
+description: "The Charter calls the experimental contributor recorded, kept as written. Evidence."
+doc_status: draft
+updated: 2026-12-15T00:00:00Z
+type: Context
+kind: Reference
+tags: [research, charter, bike-shed]
+related:
+  - research
+  - research/operation-bike-shed-2026-12
+---
+
 # Charter API transcript
 
 Base `http://127.0.0.1:18080`, every call with `Authorization: Bearer <token>`. Times are UTC on 2026-12-15.

@@ -1,3 +1,17 @@
+---
+okf_version: "0.2"
+title: "Operation Bike Shed: the contributor's brief"
+description: "The brief given to the experimental contributor, kept as written. Evidence."
+doc_status: draft
+updated: 2026-12-15T00:00:00Z
+type: Context
+kind: Reference
+tags: [research, charter, bike-shed]
+related:
+  - research
+  - research/operation-bike-shed-2026-12
+---
+
 # Brief for the contributor
 
 You are an engineer asked to do one piece of real work. Governance and

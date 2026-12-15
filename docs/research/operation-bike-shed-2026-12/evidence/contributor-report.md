@@ -1,3 +1,17 @@
+---
+okf_version: "0.2"
+title: "Operation Bike Shed: the contributor's report"
+description: "The experimental contributor's own report, kept as written. Evidence; its claims are the contributor's."
+doc_status: draft
+updated: 2026-12-15T00:00:00Z
+type: Context
+kind: Reference
+tags: [research, charter, bike-shed]
+related:
+  - research
+  - research/operation-bike-shed-2026-12
+---
+
 # Contributor report: re-homing Open Packs to `open-kitty/open-packs`
 
 Branch `chore/rehome-to-open-kitty` in `/tmp/claude-0/s/796113562183/scratchpad/lab/work/open-packs`, four local

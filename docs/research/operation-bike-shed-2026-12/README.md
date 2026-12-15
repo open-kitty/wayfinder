@@ -1,8 +1,25 @@
-# Operation Bike Shed: assessment
+---
+okf_version: "0.2"
+title: Operation Bike Shed, December 2026
+description: "An experiment in consuming the Charter service directly, without the Spec Kitty CLI, and what it suggests for Core's governance machinery, 15 December 2026. Evidence and advice."
+doc_status: draft
+updated: 2026-12-15T00:00:00Z
+type: Context
+kind: Hub
+tags: [research, charter, core, open-packs, bike-shed]
+related:
+  - research
+  - research/operation-bike-shed-2026-12/evidence/contributor-brief
+  - research/operation-bike-shed-2026-12/evidence/contributor-report
+  - research/operation-bike-shed-2026-12/evidence/api-transcript
+  - architecture/domain/charter-domain
+  - plans/charter-integration-dependencies
+---
+
+# Operation Bike Shed, December 2026
 
 *Research evidence, 15 December 2026. Evidence and advice, not architecture
-and not a decision. Not indexed in `docs/`; placed here by the commission's
-working rules. One squad session, one experimental contributor started by
+and not a decision. One squad session, one experimental contributor started by
 it: the contributor is separate from the assessor but not independent of it
 (same dispatcher, same model family).*
 
@@ -67,7 +84,7 @@ Calls and answers observed by the assessor (`$api` is
 The contributor's own calls, including the failed ones, are in
 [`evidence/api-transcript.md`](evidence/api-transcript.md); its report in
 [`evidence/contributor-report.md`](evidence/contributor-report.md); its
-brief in [`evidence/CONTRIBUTOR-BRIEF.md`](evidence/CONTRIBUTOR-BRIEF.md);
+brief in [`evidence/contributor-brief.md`](evidence/contributor-brief.md);
 its change in [`evidence/open-packs-rehome.diff`](evidence/open-packs-rehome.diff).
 
 ## 3. Research questions
