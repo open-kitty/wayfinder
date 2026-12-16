@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
@@ -33,6 +33,8 @@ related:
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/sense-making-meta-model
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-direction-2026-12-15-operation-open-door
+  - context/architect-direction-2026-12-16-open-door-reconciliation
 sidebar:
   order: 5
 ---
@@ -219,7 +221,7 @@ execution apply them (**Candidate**).
 Charter does not model the organisation. A hierarchy of packs expresses
 tiers of governance; it need not match the organisation's hierarchy
 (**Candidate**: reported as a clarification of 1 December 2026 only by the
-[founding solution pages](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
 no committed source record states it).
 
 ## A deterministic service, judgement with actors
@@ -432,13 +434,125 @@ that it can never move. And the existing service's own vocabulary uses
 against this boundary on the
 [worklist](../../plans/open-decisions.md#charters-existing-enforcement-vocabulary-against-the-boundary).
 
+## Consulting a Charter, with or without an Undertaking
+
+**Decided** ([commission of 15 December 2026](../../context/architect-direction-2026-12-15-operation-open-door.md)):
+"Actors undertaking work within that context must be able to consult it
+regardless of how their work is coordinated." "Mission types and steps
+are legitimate contextual inputs, but must not be prerequisites for
+governance resolution." Asking what applies is not a step of an
+Undertaking's coordination: a person reading before deciding how to
+proceed, an engineer correcting a defect directly and an agent working
+under a recipe all ask the same question of the same Charter, and none
+needs a synthetic Mission to ask it.
+
+The [reconciliation direction of 16 December 2026](../../context/architect-direction-2026-12-16-open-door-reconciliation.md)
+gives the shape (**Decided**): "a coherent contextual resolution capability
+in which mission type, action, profile, environment and other relevant
+contextual dimensions can be combined where appropriate. Mission
+participation must not be a prerequisite." The dimensions are
+"complementary contextual dimensions, not necessarily separate resolution
+mechanisms" (commission): one resolution, asked with whatever the actor
+can state. A recipe and its step are one statement among others. That
+the answer for a step is the answer any other way of asking gives for
+the same circumstances is this page's reading (**Candidate**), from
+"should not require parallel implementations of the same domain
+semantics".
+
+Four further statements of the direction bound what a stated dimension
+may do (**Decided**):
+
+1. "Activities and other relevant contextual dimensions may qualify the
+   scope of established governance. Contextual declarations do not
+   independently establish, revoke or relax obligations." This completes
+   [resolution is not verification](#what-charter-answers-for-and-what-it-does-not)
+   and ruling D2 on [K-3](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work).
+2. "Artefact standing should be intelligible across relevant artefact
+   kinds, without requiring exhaustive reporting in every response."
+3. "Roles may inform consultation and contextual resolution. Charter does
+   not thereby acquire responsibility for organisational role assignment
+   or authority verification." Who holds a role stays with the
+   [organisational domain](./organisational-domain.md#decision-authority).
+4. "Authored profile material and structured relationships should be
+   semantically congruent. Mere textual references do not automatically
+   imply normative graph relationships."
+
+**What an answer lets the actor tell apart.** The commission asks that
+"consumers can distinguish applicable governance from merely available
+intellectual material"; the direction names what is to be preserved
+(**Decided**): "Mission-independent resolution", "Combined mission and
+profile context", "Intelligible artefact standing", "Identification of
+relevant unadopted requirements" and the "Distinction between governance
+scoped elsewhere and governance that is not in force". Read with the
+[five distinctions](#offering-selection-and-activation), the standings an
+item may have toward one consultation are, as this page reads them
+(**Candidate**). They are named in those distinctions' terms, and in
+ruling D1's for an item whose conditions are evaluated; the
+Architect asked on 16 December 2026 that the terms be Wayfinder's, and
+two qualified ones are proposed where none fits.
+
+| Standing | What it means for the actor |
+|---|---|
+| **Applicable** | In force, a stated circumstance reaches it, and it pertains: it is in the answer, with its force and why it pertains |
+| **Inapplicable**, **undetermined** | In force and reached, and its own condition is unmet, or cannot be evaluated, in the stated environment ([ruling D1](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work)). It stays in force; inapplicability is not an exemption |
+| **Available, suggested** | Something in the answer points to it, and it was not adopted: advice to consider, binding nothing. *Proposed* qualification |
+| **In force elsewhere** | Established and in force, for work the actor did not state, such as another recipe's step. It binds that work; whether the actor's work is that work is the actor's judgement. *Proposed* qualification |
+| **In force** | Established and in force, and nothing the actor stated reaches it |
+| **Available** | Offered and selectable, not established here. It binds nothing |
+| **Not available** | Nowhere on offer here |
+
+Separately from any one item's standing, an answer names each
+**unadopted requirement**: something in the answer requires it and it
+is not in force. The requirement is said, not passed over; adopting it
+is a decision for whoever may establish.
+
+*Selected* and *established* have no standing of their own here: the
+existing service records selection and activation in one act
+([where definitions disagree](../../context/glossary.md#where-definitions-disagree)).
+
+In force elsewhere binds other work; available binds none ("Distinction
+between governance scoped elsewhere and governance that is not in force",
+**Decided**). Neither is a verdict
+on the work.
+
+**No exhaustive inventories by default** (**Decided**): "Do not
+automatically return exhaustive inventories of excluded material.
+Consider ordinary consumption costs and explicit inspection needs." With
+the rule of 14 December, "Never silently truncate governance or
+misrepresent incomplete information as complete"
+([section 13](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#13-progressive-disclosure-and-governance-volume)),
+the reading is (**Candidate**) that an answer says how much it leaves out
+and how to retrieve it, and gives the inventory when asked.
+
+**Consulting material is not resolving governance** (**Decided**):
+"Preserve the distinction between consultation of intellectual material
+and resolution of applicable established governance." An actor may ask
+how one named piece of material stands here; the answer is its standing,
+and asking adds nothing to what applies. Reading material with nothing
+established remains a complete use ([K-1](./guidance-collaborations.md#k-1-reading-what-is-on-offer-with-nothing-but-the-material)).
+
+**Evidence, not intended architecture.** Charter's service proposes one
+realisation in its ADR-0088 (*Proposed*, amended 16 December 2026; not
+accepted), on pull request 780 of `open-kitty/spec-kitty-charter`
+(evidence: spec-kitty-charter `docs/adr/0088-a-charter-is-consulted-without-a-mission.md`
+at `b04bc71`). Run over 19 Open Packs packs, it showed three things about the
+material rather than the service (evidence: spec-kitty-charter
+`docs/plans/engineering-notes/open-door-open-packs-evidence-2026-12-16.md`
+at `b04bc71`): every directive the shipped minimal preset establishes is
+scoped to recipe steps, so an actor outside a recipe who states only
+its circumstances is told that nothing applies; profiles carry most of
+the guidance for ordinary work; and they require 12 to 18 artefacts
+that the presets do not adopt. What follows from that is
+[referred](../../plans/open-decisions.md#referred-by-operation-open-door-on-16-december-2026).
+
 ## Responsibilities
 
 What the domain must accomplish. No service, store or file layout is
 implied.
 
 - Say what applies to a piece of work in its context, with the adherence
-  expected and the kind of enforcement it calls for. Saying is the whole
+  expected and the kind of enforcement it calls for, however the work is
+  coordinated and whether or not a recipe is followed. Saying is the whole
   of it: Charter serves the expectation and does not execute it.
 - Say why each item applies: where it came from.
 - Hold reusable recipes for kinds of work, so that a new kind of work needs
@@ -932,6 +1046,6 @@ working held as a page, useful with no tooling at all.
 - How this page was reconciled, the earlier Charter pages and the
   correlation with the existing service (research evidence, not intended
   architecture):
-  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [cartography record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/README.md).
+  [cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md).

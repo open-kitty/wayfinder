@@ -910,6 +910,88 @@ practice.
 
 Sources: D-12, D-04.
 
+## Referred by Operation Open Door on 16 December 2026
+
+The [reconciliation direction of 16 December 2026](../context/architect-direction-2026-12-16-open-door-reconciliation.md)
+settled the shape of [consulting a Charter with or without an
+Undertaking](../architecture/domain/charter-domain.md#consulting-a-charter-with-or-without-an-undertaking).
+The work it reconciled left the matters below. None holds up that
+capability. Evidence is from `open-kitty/spec-kitty-charter` at
+`b04bc71779b62258c3ef0877e80ad58246b6c32d` (pull request 780, its
+ADR-0088 *Proposed*) and `open-kitty/open-packs` at `ce51f84`, and is
+evidence, not intended architecture. Every **Recommendation** is the
+preparing session's and nothing more.
+
+| | Referral | A decision is wanted |
+|---|---|---|
+| 1 | [Whether activities qualify scope through authored relationships](#whether-activities-qualify-scope-through-authored-relationships) | Before activity is represented beyond conditions |
+| 2 | [Role as a dimension of its own](#role-as-a-dimension-of-its-own) | When a consumer states a role with no profile; not now |
+| 3 | [Explaining a conditional requirement](#explaining-a-conditional-requirement) | Kept separate by the direction; with statement-level normative force |
+| 4 | [Governance for ordinary work in the offered material](#governance-for-ordinary-work-in-the-offered-material) | For Open Packs; soon, since consultation without a recipe now exists |
+
+### Whether activities qualify scope through authored relationships
+
+**Decided:** activities "may qualify the scope of established
+governance" and declarations "do not independently establish, revoke or
+relax obligations". **Unclear:** whether an activity qualifies scope
+only through an author's condition on an item, as today, or also through
+a relationship that whoever establishes may author, as a recipe step
+does. **Why it matters:** in the offered material an activity facet is
+declared and rarely written, so stating an activity changes almost
+nothing (evidence: spec-kitty-charter `docs/plans/engineering-notes/open-door-open-packs-evidence-2026-12-16.md`
+at `b04bc71`, finding 3). **Alternatives:** conditions only, which keeps
+one mechanism and leaves the scope with the author; or an establishable
+relationship, which lets an adopter scope to an activity as to a step,
+at the cost of a second mechanism for one meaning.
+**Recommendation:** conditions only, until a case needs the adopter to
+scope.
+
+### Role as a dimension of its own
+
+**Decided:** "Roles may inform consultation and contextual resolution.
+Charter does not thereby acquire responsibility for organisational role
+assignment or authority verification." **Unclear:** whether a stated
+role, with no profile, is a dimension of resolution, or reaches
+governance only through the profile that fills it. The proposed
+realisation accepts a profile, not a role (ADR-0088, decision 5).
+**Why it matters:** a binding expectation attached to a role is not
+advice carried in a profile
+([contextual governance](../architecture/domain/contextual-governance.md#contexts-that-govern-work)).
+**Recommendation:** wait for a consumer that states a role without a
+profile.
+
+### Explaining a conditional requirement
+
+**Unclear:** an answer says that an item is in it because another
+requires it, but not under what condition the requiring relationship
+holds, where the author wrote one. **Why it matters:** an actor cannot
+tell an unconditional requirement from one that pertains only in some
+circumstances, which [K-3](../architecture/domain/guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work)
+asks it to be able to do ("why it pertains"). The direction keeps it "as
+a separate referral unless it directly compromises the correctness of
+this contribution". **Recommendation:** carry the condition and reason
+of the reaching relationship on each item; decide with
+[statement-level normative force](#statement-level-normative-force).
+
+### Governance for ordinary work in the offered material
+
+**Observed** (evidence: spec-kitty-charter `docs/plans/engineering-notes/open-door-open-packs-evidence-2026-12-16.md`
+at `b04bc71`): an activation over the shipped minimal preset tells an
+actor outside a recipe, who states only its circumstances, that nothing
+applies, because each directive the preset establishes is scoped to
+recipe steps. Profiles carry most guidance for ordinary work and
+require 12 to 18 artefacts the presets do not adopt; some profiles name
+material in their text that their relationships do not (point 4 of the
+direction). **Unclear:** which material is meant for work outside any
+recipe, and whether starter arrangements should establish it.
+**Alternatives:** author that material unscoped; have profiles require
+it; or give the minimal arrangement unscoped governance. What a starter
+arrangement contains is already an open design question
+([initial establishment](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#8-q8--initial-charter-establishment)).
+**Recommendation:** refer to Open Packs, with the congruence of profile
+text and relationships, and reconcile what profiles require with what
+presets adopt.
+
 ## Referred on 14 December 2026
 
 The [direction of 14 December 2026](../context/architect-direction-2026-12-14-cartographers-compass.md#16-required-architectural-referrals)
