@@ -13,7 +13,6 @@ related:
   - context/architect-direction-2026-12-16-operation-native-kitty
   - architecture/logical-architecture
   - plans/open-decisions
-  - research/operation-native-kitty-2026-12
 ---
 
 # Architectural disposition of Operation Native Kitty

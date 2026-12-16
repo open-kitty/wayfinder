@@ -11,8 +11,6 @@ authors:
 related:
   - context/founding-sources
   - context/architect-disposition-2026-12-16-native-kitty
-  - research/operation-native-kitty-2026-12
-  - research/operation-native-kitty-2026-12/commission
   - architecture/logical-architecture
 ---
 
