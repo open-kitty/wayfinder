@@ -77,6 +77,13 @@ function attribute(tagSource, name) {
  * `<details><summary>label</summary><ul>…</ul></details>` and a page or
  * external link as `<a href>`. Returns null when the page has no sidebar.
  *
+ * A group whose label is the link to its overview page (the toolkit's
+ * title-as-index rendering, doc-kitty ADR-0075 and ADR-0091) comes out as
+ * `<a class="dk-group__label" href>label</a><details><summary/><ul>…</ul></details>`.
+ * It is read as the same group: the label is the group's label, and the link
+ * is the group's first entry, so the overview page is counted once, in its
+ * group, whichever way the build rendered it.
+ *
  * @param {string} html
  * @returns {RenderedEntry[] | null}
  */
@@ -105,7 +112,7 @@ export function parseSidebar(html) {
   const text = (/** @type {string} */ raw) => {
     const value = decodeEntities(raw).replace(/\s+/g, ' ');
     if (link) link.label += value;
-    else if (inSummary) stack[stack.length - 1].label += value;
+    else if (inSummary && !(/** @type {any} */ (stack[stack.length - 1]).titled)) stack[stack.length - 1].label += value;
   };
   while ((match = tag.exec(source))) {
     text(source.slice(last, match.index));
@@ -114,17 +121,34 @@ export function parseSidebar(html) {
     const name = match[2].toLowerCase();
     if (name === 'details') {
       if (!closing) {
-        stack.push({ type: 'group', label: '', open: attribute(match[3], 'open') !== null, entries: [] });
+        /** @type {RenderedGroup & { titled?: boolean }} */
+        const group = { type: 'group', label: '', open: attribute(match[3], 'open') !== null, entries: [] };
+        const siblings = stack[stack.length - 1].entries;
+        const before = /** @type {(RenderedEntry & { groupLabel?: boolean }) | undefined} */ (siblings[siblings.length - 1]);
+        if (before?.type === 'link' && before.groupLabel) {
+          siblings.pop();
+          delete before.groupLabel;
+          group.label = before.label;
+          group.titled = true;
+          group.entries.push(before);
+        }
+        stack.push(group);
       } else if (stack.length > 1) {
         const group = /** @type {RenderedGroup} */ (stack.pop());
         group.label = group.label.trim();
         stack[stack.length - 1].entries.push(group);
       }
+    } else if (name === 'li' && closing) {
+      // A titled group with no children has no <details>: its label stays a plain link.
+      const siblings = stack[stack.length - 1].entries;
+      const last = /** @type {(RenderedEntry & { groupLabel?: boolean }) | undefined} */ (siblings[siblings.length - 1]);
+      if (last?.type === 'link' && last.groupLabel) delete last.groupLabel;
     } else if (name === 'summary') {
       inSummary = !closing;
     } else if (name === 'a') {
       if (!closing) {
         link = { type: 'link', label: '', href: attribute(match[3], 'href') ?? '', current: attribute(match[3], 'aria-current') === 'page' };
+        if (/(?:^|\s)dk-group__label(?:\s|$)/.test(attribute(match[3], 'class') ?? '')) /** @type {any} */ (link).groupLabel = true;
       } else if (link) {
         link.label = link.label.trim();
         stack[stack.length - 1].entries.push(link);
@@ -515,7 +539,7 @@ function sourcePages(docsRoot, exclude, indexNames) {
 async function toolkit() {
   let evalUrl;
   try {
-    evalUrl = import.meta.resolve('@spec-kitty/doc-toolkit/scripts/site-config-eval.mjs');
+    evalUrl = import.meta.resolve('@open-kitty/doc-toolkit/scripts/site-config-eval.mjs');
   } catch {
     throw new Error('the Doc Kitty toolkit is not installed; run `npm ci` in site/ first');
   }
@@ -658,6 +682,27 @@ function renderForTest(entries, currentSlug) {
   return `<html><body><nav class="sidebar print:hidden" aria-label="Main"><script>if (1 < 2 && 3 > 2) {}</script><ul class="top-level">${entries.map(item).join('')}</ul></nav><nav><a href="/base/elsewhere/">not the sidebar</a></nav></body></html>`;
 }
 
+/**
+ * The same entries as the toolkit renders them when a group's first entry is its
+ * overview: the group's label is the link, and the overview is not listed below it.
+ */
+function renderTitledForTest(entries, currentSlug) {
+  const item = (/** @type {any} */ entry) => {
+    if (entry.entries) {
+      const open = JSON.stringify(entry).includes(`"/base/${currentSlug}/"`) ? ' open' : '';
+      const [first, ...rest] = entry.entries;
+      if (first && !first.entries && first.label === 'Overview') {
+        const current = first.href === `/base/${currentSlug}/` ? ' aria-current="page"' : '';
+        return `<li class="dk-group dk-disclosure"><a href="${first.href}"${current} class="dk-group__label large"><span>${entry.label}</span></a><details id="g"${open}><summary aria-label="Toggle ${entry.label}"><svg viewBox="0 0 1 1"><path d="m1 1"/></svg></summary><ul>${rest.map(item).join('')}</ul></details></li>`;
+      }
+      return `<li><details${open}><summary><span class="group-label"><span class="large">${entry.label}</span></span></summary><ul>${entry.entries.map(item).join('')}</ul></details></li>`;
+    }
+    const current = entry.href === `/base/${currentSlug}/` ? ' aria-current="page"' : '';
+    return `<li><a href="${entry.href}"${current} class="x"><span>${entry.label}</span></a></li>`;
+  };
+  return `<html><body><nav class="sidebar" aria-label="Main"><ul class="top-level">${entries.map(item).join('')}</ul></nav></body></html>`;
+}
+
 function selfTest() {
   const link = (/** @type {string} */ label, /** @type {string} */ slug) => ({ label, href: `/base/${slug}/` });
   const groupOf = (/** @type {string} */ label, /** @type {any[]} */ entries) => ({ label, entries });
@@ -684,8 +729,8 @@ function selfTest() {
     generated: [{ trail: ['Guide', 'People'], directory: 'guide/people', explicit: [] }],
     sections,
   });
-  const run = (/** @type {ReturnType<typeof good>} */ site) => {
-    const rendered = site.pages.map((slug) => ({ slug, tree: parseSidebar(renderForTest(site.sidebar, slug)) }));
+  const run = (/** @type {ReturnType<typeof good>} */ site, render = renderForTest) => {
+    const rendered = site.pages.map((slug) => ({ slug, tree: parseSidebar(render(site.sidebar, slug)) }));
     const tree = /** @type {RenderedEntry[]} */ (rendered[0].tree);
     const result = checkNavigation({ tree, pages: site.pages, excluded: site.excluded, sections: site.sections, siteExclude: ['hidden'], generated: site.generated, base: '/base', site: 'https://example.test' });
     return { ...result, faults: [...result.faults, ...checkPerPage(rendered, { base: '/base', site: 'https://example.test', excluded: site.excluded.map((e) => e.slug) })] };
@@ -737,6 +782,26 @@ function selfTest() {
     console.log(`${ok ? '✓' : '✗'} ${name}`);
   }
 
+  // A group whose label is the link to its overview is the same group to every check.
+  const titled = parseSidebar(renderTitledForTest(good().sidebar, 'guide')) ?? [];
+  const titledChecks = [
+    ['a group titled by its overview link keeps its label and counts the overview once, as its first entry',
+      titled.length === 2 && titled[0].type === 'group' && titled[0].label === 'Guide' && titled[0].entries.length === 4 &&
+      titled[0].entries[0].type === 'link' && titled[0].entries[0].href === '/base/guide/' && titled[0].entries[0].current && titled[0].open],
+    ['a consistent site passes with titled groups', run(good(), renderTitledForTest).faults.length === 0],
+    ['a titled group with no children does not give its label to the next group', (() => {
+      const html = '<nav class="sidebar"><ul><li class="dk-group"><a href="/base/solo/" class="dk-group__label"><span>Solo</span></a></li><li><details><summary><span>Next</span></summary><ul><li><a href="/base/next/one/"><span>One</span></a></li></ul></details></li></ul></nav>';
+      const tree = parseSidebar(html) ?? [];
+      return tree.length === 2 && tree[0].type === 'link' && tree[0].href === '/base/solo/' && tree[1].type === 'group' && tree[1].label === 'Next' && tree[1].entries.length === 1;
+    })()],
+    ['an omitted page is still detected with titled groups', run((() => { const s = good(); s.sidebar[1].entries.pop(); return s; })(), renderTitledForTest).faults.some((m) => m.startsWith('[omitted]'))],
+    ['a duplicate entry is still detected with titled groups', run((() => { const s = good(); s.sidebar[1].entries.push(link('Guide again', 'guide')); return s; })(), renderTitledForTest).faults.some((m) => m.startsWith('[duplicate]'))],
+  ];
+  for (const [name, ok] of titledChecks) {
+    if (!ok) failed += 1;
+    console.log(`${ok ? '✓' : '✗'} ${name}`);
+  }
+
   const footer = (/** @type {string} */ href) => `<main></main><footer><a href="${href}" rel="next" class="x"><span>Next</span></a></footer>`;
   const paginationChecks = [
     ['a next link that leaves the site is detected', checkPagination('guide/two', footer('https://example.org/research/')).length === 1],
@@ -747,7 +812,7 @@ function selfTest() {
     console.log(`${ok ? '✓' : '✗'} ${name}`);
   }
 
-  const total = cases.length + parserChecks.length + paginationChecks.length;
+  const total = cases.length + parserChecks.length + titledChecks.length + paginationChecks.length;
   if (failed) {
     console.error(`${TOOL} --self-test: FAILED, ${failed} of ${total} case(s) did not behave as expected.`);
     return 1;

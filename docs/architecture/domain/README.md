@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -126,7 +126,11 @@ not among the seven and are retained, as the direction asks: work
 context and the custody of contributions and results; operational
 awareness and presentation; providing places to work, which is the
 workspace and the execution environment; and delivering guidance to the
-performer, which is the harness.
+performer, which is the adaptation to the performer's harness
+([harness adaptation](../logical-architecture.md#harness-adaptation)).
+Harness adaptation is told apart from environment provisioning and
+product composition, with no boundary between them mandated
+([disposition of 16 December 2026](../../context/architect-disposition-2026-12-16-native-kitty.md), D3).
 
 Three readings follow from the correlation.
 

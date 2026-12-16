@@ -23,7 +23,7 @@ env:
   # install), and with the doc-kitty commit cited in docs/README.md and CONTRIBUTING.md.
   # ADR-0001 cites the same commit in its References. It is an accepted record and
   # keeps the commit it was decided against: do not bump it there.
-  DOC_TOOLKIT_VERSION: 0.8.0
+  DOC_TOOLKIT_VERSION: 0.8.3
 
 jobs:
   validate:
@@ -42,7 +42,7 @@ jobs:
         with:
           node-version: '22.22'
           registry-url: https://npm.pkg.github.com
-          scope: '@spec-kitty'
+          scope: '@open-kitty'
 
       - name: Install the Doc Kitty toolkit
         env:
@@ -50,9 +50,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/doc-toolkit"
           cd "$RUNNER_TEMP/doc-toolkit"
-          printf '@spec-kitty:registry=https://npm.pkg.github.com\nregistry=https://registry.npmjs.org/\n' > .npmrc
+          printf '@open-kitty:registry=https://npm.pkg.github.com\nregistry=https://registry.npmjs.org/\n' > .npmrc
           npm init -y > /dev/null
-          npm install --ignore-scripts --no-audit --no-fund "@spec-kitty/doc-toolkit@${DOC_TOOLKIT_VERSION}"
+          npm install --ignore-scripts --no-audit --no-fund "@open-kitty/doc-toolkit@${DOC_TOOLKIT_VERSION}"
           echo "$RUNNER_TEMP/doc-toolkit/node_modules/.bin" >> "$GITHUB_PATH"
 
       - name: Validate frontmatter

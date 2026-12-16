@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: read
-      # @spec-kitty/doc-toolkit is installed from GitHub Packages.
+      # @open-kitty/doc-toolkit is installed from GitHub Packages.
       packages: read
     defaults:
       run:
@@ -43,7 +43,7 @@ jobs:
         with:
           node-version: '22.22'
           registry-url: https://npm.pkg.github.com
-          scope: '@spec-kitty'
+          scope: '@open-kitty'
           cache: npm
           cache-dependency-path: site/package-lock.json
 

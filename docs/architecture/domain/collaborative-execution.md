@@ -2,7 +2,7 @@
 title: Collaborative execution
 description: The domain of performing work - what the performer of an Execution attempt owes, and why taking part in work confers no authority over it.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, collaborative-execution, intended-architecture]
@@ -113,7 +113,16 @@ reporting what happened" and "interrupting, refusing and recovering" of the
 - **The Charter domain** supplies the expectations that apply, directly or
   in a form adapted to the performer's tools. What applies, how it is
   expressed and who performs are three separate questions. Knowing what
-  applies is not the same as having complied.
+  applies is not the same as having complied. The two ways are
+  complementary: a performer may consult what applies itself, may find it
+  placed in its harness in the harness's own form, or both. Neither way
+  needs the work to be coordinated by any arrangement, and what is placed
+  in a harness says what it was derived from and what it left out
+  (**Candidate**; [harness adaptation](../logical-architecture.md#harness-adaptation)).
+  What is placed may be complete or a proportionate selection, summary or
+  reference, and may point to consultation or coordination without making
+  either compulsory where the performer can use it directly (**Decided**,
+  [disposition of 16 December 2026](../../context/architect-disposition-2026-12-16-native-kitty.md), D2 and D4).
 - **The organisational domain** bounds what the performer may decide alone.
   Working independently is not holding authority. A performer who needs a
   decision it may not make refers it.
@@ -137,7 +146,10 @@ first one's notes. There is one Work Package and there are two attempts
 
 **Other work.** An author drafts a chapter, an agent checks the references
 and an editor reads; each says what it did. An agent in a coding harness
-makes a change and reports the test results.
+makes a change and reports the test results. A developer with no Mission
+open asks the same agent to review a change; the review skill and the
+team's binding rules are already in the harness, in its own form, and the
+agent can still ask what applies to this change.
 
 ## Sources
 

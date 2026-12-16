@@ -847,6 +847,17 @@ that the answer be shaped around its own lifecycle, state names, storage
 or start-up. It does not treat "could not ask" as "nothing applies". It
 need not own or publish what it consumes. **Decided** ([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 3): "Do not assume that the tool consuming an intellectual artefact must own or publish that artefact."
 
+*With no coordinator.* The lower half of the diagram stands alone: a
+performer asks and is answered with nobody coordinating, and what
+pertains may also be waiting in its harness in the harness's own form
+(X-82), placed there earlier. That form names the answer it was derived
+from, so the performer can tell a stale copy and ask again
+(**Candidate**; [harness adaptation](../logical-architecture.md#harness-adaptation)).
+It may hold the whole answer, a selection, a summary or only a reference
+to it; it does not silently omit a consequential obligation, and a
+reference that cannot be followed is reported as such, not as "nothing
+applies" (**Decided**, [disposition of 16 December 2026](../../context/architect-disposition-2026-12-16-native-kitty.md), D4).
+
 *What resolution does not do.* It does not know the coordinator's
 arrangement. It does not read the environment, judge suitability, progress
 work, block it or record it. It does not need the coordinator to exist.

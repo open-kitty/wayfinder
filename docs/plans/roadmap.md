@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -153,6 +153,7 @@ Each is **Decided**, by the record named.
 | Calls to the Charter service | None | — |
 | Governance resolution | Its own Python charter, 77,521 lines; 574 import lines from it in 132 files | The service, with a contract that changed 22 times in the window, 11 of them breaking |
 | Where governance reaches a consumer | Not through the module once named as the seam. `charter.offering.api` has no importer in the command line; agents get their governance through the activation package and direct scans of the pack tree (*Parallax*; *Closeout*, §3 and §14). The charter package still imports nothing above it | A generated Python client, checked against the built service |
+| How guidance reaches a harness | A provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four, and is actively maintained. What it writes mostly directs the agent back to the command line: six of fourteen consumer commands are shims, and the instruction block says to run `spec-kitty dispatch` and not to answer directly (*Observed* on 16 December, [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md), a static reading) | It serves prompts and fragments and renders nothing. It has a skills read interface with nothing built in to serve (*Observed*, same source) |
 | Release | A re-scoped gate (Core pull request 8039): nothing that needs Charter or Events integration gates 4.0.0. Ratified on 14 December | No service release since rc.3 |
 | Rule on staging | "No new compatibility shims; callers migrate in one change" (Core pull request 8086) | No compatibility between candidates while unwired |
 
@@ -255,6 +256,8 @@ None of these is a condition of integration. Each stands on its merits.
 | The remaining work of Core's release line | Core | Independent: neither side waits on the other |
 | The domain refinement of section 5 | Wayfinder, Charter | "Only decisions materially affecting the capability being integrated need precede that increment" (**accepted in direction**, R-6) |
 | The [manual composition experiment](./composition-experiment.md) | Wayfinder | Not displaced. Charter's own demonstrations on real content are evidence towards it (*Observed*) |
+| Material that does not assume the command line. The served procedures name Core's commands, so a consumer without Core cannot perform their steps (*Observed*, [Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md), sections 5 and 6; [Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md), section 6) | Open Packs, as author | *Advice* of both studies; not directed. It serves step 6 and costs nothing in step 3 |
+| Native delivery that is useful without a Mission: skills that carry practice, pointers that do not make mediation compulsory, and proportionate projections that say what they left out ([harness adaptation](../architecture/logical-architecture.md#harness-adaptation)) | Whoever delivers to harnesses; today Core | The bounds are **Decided** ([disposition of 16 December](../context/architect-disposition-2026-12-16-native-kitty.md), D1 to D4): harness adaptation, environment provisioning and product composition are distinct responsibilities that may share an implementation, and no service, repository or deployment boundary is mandated. *Advice* of [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md). No implementation is commissioned |
 
 ## 5. Undecided
 
@@ -329,7 +332,7 @@ now. Nothing here adopts Charter into the product.*
 | 3 | **The first increment** (*Closeout*, §3): "Establishing project governance in Charter, consulting it from Charter and delivering the resulting guidance to actual operational consumers." Registration, retrieval and client preparation are supporting activities inside it; their order is the undertaking's | A fresh project may go first (*Closeout*, §4). "Do not introduce another facade solely to manufacture a nominal integration seam." The guarantee from Core issue 7908 applies |
 | 4 | Existing projects are carried over, and the superseded Python governance machinery is retired | This ends the transition of section 3. Needs the ownership questions of section 5 for project material |
 | 5 | An integrated baseline usable for our own work | |
-| 6 | Consumers that use Charter directly, and coordination by other means | Independent utility, exercised |
+| 6 | Consumers that use Charter directly, and coordination by other means | Independent utility, exercised. Two studies of 15 December tried it early, as research and not as this step: a capable contributor did consume the service directly for a bounded task, and could not learn what applies to work that is not a mission step (since addressed in direction by Operation Open Door, whose proposed revision of resolution is on the [candidate realisation](../architecture/candidate-realisations.md) page), nor leave a record of what governed its work ([Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md); one session); removing Core's own governance wholesale is not yet possible, and the served material still assumes Core's command line ([Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md); a local, destructive probe). Direct consultation and delivery into a harness's native form are complementary ways to the same answer ([harness adaptation](../architecture/logical-architecture.md#harness-adaptation); [commission of 16 December](../context/architect-direction-2026-12-16-operation-native-kitty.md)), and a native artefact may be a pointer to the direct route ([disposition](../context/architect-disposition-2026-12-16-native-kitty.md), D2), so the "delivering" of step 3 and the "direct consumption" of this step are not rivals |
 
 **Roles in the whole** (*Closeout*, §6). The aggregating product
 "provides convenient product composition and provisioning. It does not

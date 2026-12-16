@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -156,7 +156,7 @@ introduced to show adherence. The existing checks and the
 
 [`.github/workflows/docs-validate.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/workflows/docs-validate.yml)
 runs on every pull request and on pushes to `main`. It installs
-`@spec-kitty/doc-toolkit` from GitHub Packages, at the version pinned in the
+`@open-kitty/doc-toolkit` from GitHub Packages, at the version pinned in the
 workflow, and runs:
 
 | Check | Command |
@@ -214,6 +214,16 @@ readable from outside and is as the operator stated: GitHub Actions).
   published page is missing from it, is listed twice, or is listed but does
   not exist, and when the top-level groups differ from the section registry.
   A page left out on purpose is named in that module, with the reason.
+- **A section's title opens its overview.** In the module, a group's
+  overview page is its first item and carries the toolkit's group-index
+  mark. The toolkit makes the group's title the link to that page, does
+  not list the page again, and gives the group a separate chevron to open
+  and close it, at every depth. A hand-written sidebar can ask for this
+  from toolkit 0.8.3, the version the site pins, which contains Doc
+  Kitty's [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493).
+  The navigation check reads a titled group as one group. No address
+  changed. Evidence from a local build is with the
+  [research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/evidence/navigation-verification.md).
 - **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
   `scripts/`) are written as full repository URLs, because a relative link out
   of the docs tree does not exist on the site.

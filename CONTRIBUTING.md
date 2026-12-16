@@ -86,8 +86,12 @@ until the toolkit can group pages independently of folders.
 
 - **A new page** gets one line in that module, in the group it belongs to,
   with a short label. The label is presentation only; the page keeps its
-  title. A page in a folder that the module generates a group from (today
-  `docs/context/audience/` and `docs/operations/`) needs no line.
+  title. A page in a folder that the module generates a group from needs
+  no line; no group is generated today.
+- **A group's overview page** is the first item of its group, written with
+  `overview(...)`. Selecting the group opens it, and it is not listed again
+  as a child
+  ([repository governance](docs/operations/repository-governance.md#publication)).
 - **Its hub** (the `README.md` of its section) lists it under the same
   heading and in the same place, so that a reader on GitHub sees the same map.
 - **A new source record** is therefore entered in three places: the
@@ -112,7 +116,7 @@ npm run check:navigation
 ### Validation
 
 The `docs-validate` workflow checks every pull request with Doc Kitty's toolkit,
-`@spec-kitty/doc-toolkit`: frontmatter, internal links and the ADR index
+`@open-kitty/doc-toolkit`: frontmatter, internal links and the ADR index
 ([repository governance](docs/operations/repository-governance.md#continuous-validation)).
 To run the same four checks locally, install the toolkit through the `site/`
 project (it is published to GitHub Packages; reading it needs a GitHub token in

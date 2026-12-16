@@ -16,6 +16,8 @@ related:
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-direction-2026-12-16-operation-native-kitty
+  - context/architect-disposition-2026-12-16-native-kitty
 sidebar:
   order: 2
 ---
@@ -1702,6 +1704,54 @@ the organisational capability and for higher-level coordination when
 either is taken up, starting from the test already used for Charter:
 can it be used alone to achieve a goal.
 
+## Decided on 16 December 2026, after Operation Native Kitty
+
+### Harness adaptation and native delivery
+
+**Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md), D1 to D4).
+
+The [commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md) asked that harness adaptation
+be recovered and elaborated, and that outstanding questions be put to the
+Architect. The elaboration is on
+[harness adaptation](../architecture/logical-architecture.md#harness-adaptation).
+Four questions were put, each with alternatives and a recommendation,
+from the evidence of
+[Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)
+(a static reading of `open-kitty/spec-kitty` at `341cb19158`,
+`open-kitty/open-packs` at `ce51f84` and `open-kitty/spec-kitty-charter`
+at `6ce345d`; evidence, not intended architecture). The Architect decided
+all four the same day. The questions as put, with their evidence and
+alternatives, are in
+[pull request 60](https://github.com/open-kitty/wayfinder/pull/60), at
+[`f0fb943`](https://github.com/open-kitty/wayfinder/blob/f0fb943baed61cc202dc96a59f682ff0d11add0b/docs/plans/open-decisions.md#harness-adaptation-and-native-delivery).
+
+| Question put | Recommendation | Decided |
+|---|---|---|
+| 1. Are authored operational skills intellectual material, a delivery asset, or both told apart? | Both, told apart | **D1.** "An authored operational skill may contain intellectual material, constitute a native delivery asset, or fulfil both purposes." The concerns are distinguished semantically; separate artefacts, storage locations or ownership boundaries are not required to express the distinction. |
+| 2. May a native artefact be only a pointer into coordination? | Allow it for a recipe's steps, which narrows the drafted "must not be fused" row | **D2.** "Pointers are legitimate", including to Charter consultation or operational coordination. "The objection is to unnecessary compulsory mediation, not indirection itself." The [row](../architecture/logical-architecture.md#carried-together-and-not-fused) is narrowed accordingly. |
+| 3. Where does native provisioning sit: with delivery, with places to work, or with the aggregating product? | With delivery, for meaning | **D3.** Three logical responsibilities: harness adaptation, environment provisioning and product composition. They may share an implementation; no separate service, repository or deployment boundary is mandated. The recommendation is not taken: provisioning is told apart from preparing native forms. |
+| 4. How much must a native form carry? | In proportion | **D4.** "Proportionate delivery with authoritative access": complete material, a contextual selection, a summary or a reference, chosen for contributor capability, circumstances and harness affordances. Meaning, provenance and normative force are preserved; consequential obligations are never silently omitted; incompleteness and retrieval failures are made intelligible. Compulsory duplication of the entire applicable Charter is not required. |
+
+**Left to solution design.** Which component or product carries each of
+the three responsibilities of D3; the form of a pointer, of a selection
+and of a statement of what was left out; how a performer learns that a
+reference could not be followed. "No additional implementation
+commission or service decomposition is authorised by these decisions."
+
+**Also settled the same day.**
+
+- **The Open Door direction is recorded.** The three sentences an earlier
+  revision cited as relayed are items 1, 3 and 4 of the
+  [Open Door reconciliation direction](../context/architect-direction-2026-12-16-open-door-reconciliation.md),
+  which follows the
+  [Open Door commission](../context/architect-direction-2026-12-15-operation-open-door.md).
+- **The hypothesis is superseded.** The research findings are accepted,
+  with their counterexamples and limits. The hypothesis of recent harness
+  adaptation atrophy is superseded by "the more precise observation of
+  diminished independent utility despite increasing integration
+  breadth", and no further historical investigation is required for this
+  undertaking.
+
 ## What the design does not yet answer
 
 Work not done, rather than decisions waiting. Allocation to repositories
@@ -1719,6 +1769,11 @@ Besides those:
 - **The all-or-nothing monolith is not excluded.** The
   [five separability checks](../architecture/logical-architecture.md#five-separability-checks)
   are reasoning aids with no measure.
+- **Delivery into a native form is unexercised as a collaboration.**
+  X-81, X-82 and UCap-29 were written from a historical reading of one
+  implementation, within the bounds the
+  [disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md) sets. No worked collaboration
+  and no experiment has walked them.
 - **Unexercised:** Objectives above Undertakings; nested Undertakings and
   delegated fulfilment; publication and preservation as dispositions;
   reflection into recipes; storage other than version control. Nobody is
