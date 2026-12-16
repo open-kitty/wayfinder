@@ -2,7 +2,7 @@
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]
@@ -96,7 +96,12 @@ Three consequences follow.
   subject is the work bears on it whether the work was invoked directly,
   allocated by a person, dispatched by an agent or taken from a recipe.
   Governance attaches to the work and its circumstances, not to the name of
-  an arrangement. Autonomous does not mean ungoverned.
+  an arrangement. Autonomous does not mean ungoverned. What applies can be
+  asked in the same way: "Actors undertaking work within that context
+  must be able to consult it regardless of how their work is
+  coordinated" (**Decided**,
+  [Operation Open Door](../../context/architect-direction-2026-12-15-operation-open-door.md);
+  [consulting a Charter](./charter-domain.md#consulting-a-charter-with-or-without-an-undertaking)).
 - **Proportion is part of governance.** A correction of six misprints may be
   permitted by direct invocation, with a request that names the file, the
   intent and the constraints. A regulated release may require assessments

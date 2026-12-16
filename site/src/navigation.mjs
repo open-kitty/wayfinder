@@ -133,6 +133,8 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('16 Dec · Open Door: reconciliation direction', 'context/architect-direction-2026-12-16-open-door-reconciliation'),
+        page('15 Dec · Open Door: commission', 'context/architect-direction-2026-12-15-operation-open-door'),
         page('14 Dec · Closeout decisions: First Contact and Parallax', 'context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout'),
         page("14 Dec · Cartographer's Compass: conceptual agreements", 'context/architect-direction-2026-12-14-cartographers-compass'),
         page('14 Dec · Rulings on the roadmap and integration', 'context/architect-rulings-2026-12-14-roadmap-and-integration'),

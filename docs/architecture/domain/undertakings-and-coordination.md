@@ -2,7 +2,7 @@
 title: Undertakings and coordination arrangements
 description: An Undertaking is the pursuit of an Objective within an established scope, apart from how it is coordinated; arrangements, their characteristics and Mission Types.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, undertaking, operational-coordination, mission, governed-operation, mission-type, intended-architecture]
@@ -243,6 +243,13 @@ applicable governance
 It is advisory unless governance requires it. A recipe does not become
 binding by being used often. Holding and offering Mission Types is part of
 the [Charter domain](./charter-domain.md).
+
+Nor is a recipe a prerequisite for asking what applies. A Mission Type
+and its step are contextual inputs to that question, stated when one is
+followed, and work outside any recipe is answered from what its actor
+states (**Decided**,
+[Operation Open Door](../../context/architect-direction-2026-12-15-operation-open-door.md);
+[consulting a Charter](./charter-domain.md#consulting-a-charter-with-or-without-an-undertaking)).
 
 An example. An operator repeatedly coordinates writing through research
 (corroboration, counterpoints, alternatives), synthesis and drafting, an

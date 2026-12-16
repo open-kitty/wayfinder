@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -411,6 +411,10 @@ is a document or a conversation; how those affected are told.
 
 *Purpose.* Anyone establishes which expectations pertain to a piece of
 work, and how strongly, without following a recipe or invoking anything.
+Mission participation is not a prerequisite (**Decided**,
+[commission](../../context/architect-direction-2026-12-15-operation-open-door.md)
+and [reconciliation direction](../../context/architect-direction-2026-12-16-open-door-reconciliation.md)
+of Operation Open Door).
 
 *Takes part.* An asker (R8): a coordinator when work is stated, a
 performer when an attempt starts, or a person at any time. Resolution.
@@ -442,12 +446,26 @@ sequenceDiagram
 *What the asker states (X-73).* The environment the work is in, and what
 it knows of the forces that bear on the work: the kind of activity
 (analysis, implementation, review, drafting, revision); the medium worked
-in (a language, a kind of document); the performer's role; characteristics
-of the Undertaking, such as its expected life or a regulatory regime; and
-a recipe and a step, if one is being followed. Each but the first is
-optional. A fuller statement gets a narrower answer; an emptier one gets a
-wider answer, and never a wrong one. A preference is not a circumstance
-and is never stated as one.
+in (a language, a kind of document); the performer's role, and the
+reusable profile it acts as; characteristics of the Undertaking, such as
+its expected life or a regulatory regime; and a recipe and a step, if one
+is being followed. Each but the first is optional, and they combine: a
+profile and a step may be stated together, and neither needs the other.
+A fuller statement gets a narrower answer; an emptier one gets a wider
+answer, and never a wrong one. A preference is not a circumstance and is
+never stated as one. "Contextual declarations do not independently
+establish, revoke or relax obligations", and a stated role informs the
+answer without Charter assigning or verifying it (**Decided**,
+reconciliation direction, points 1 and 3).
+
+*The asker may also name material.* It then learns how that material
+stands here: reached, suggested, scoped to other work, in force and not
+reached, required and not adopted, available and not in force, or not
+available ([standings](./charter-domain.md#consulting-a-charter-with-or-without-an-undertaking)).
+Naming material is consultation of it, not a request to apply it, and
+adds nothing to what applies (**Decided**: "Preserve the distinction
+between consultation of intellectual material and resolution of
+applicable established governance").
 
 *Established and operational information are combined* (**Decided**,
 [ruling D2](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d2--environmental-information)). Whoever establishes states what holds for the environment as
@@ -511,6 +529,17 @@ conditions only. The same three outcomes hold for an item that advises.
 - An *inapplicable* item is not in the answer. That it was left out, by
   which condition and on which fact, can be learned, so that nothing
   disappears without a trace.
+- An item *in force that no stated circumstance reaches*, such as one
+  scoped to a recipe step the asker did not state, is not in the answer
+  either. The answer says how much is left out this way, keeping what is
+  scoped to other work apart from what nothing reaches, and lists it
+  when asked; it does not list it by default (**Decided**, reconciliation
+  direction: "Do not automatically return exhaustive inventories of
+  excluded material").
+- A requirement of an item in the answer that is *not adopted* is named
+  with what requires it. It does not apply; adopting it is for whoever
+  may establish (**Decided**, same direction: "Identification of relevant
+  unadopted requirements").
 - An *undetermined* item is in the answer, marked, with the open condition
   and what its author wrote. **Decided**
   ([ruling D3](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d3--undetermined-applicability)):
