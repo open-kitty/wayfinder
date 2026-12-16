@@ -32,7 +32,7 @@ You are one researcher in a bounded, READ-ONLY architectural reconnaissance of t
 |---|---|---|
 | open-kitty/spec-kitty-charter (Charter service: Java service, contracts, design docs) | <rosetta-workdir>/src/spec-kitty-charter | acb4b140b |
 | open-kitty/open-packs (pack sources: built-in, internal) | <rosetta-workdir>/src/spec-kitty-open-packs | f608be11b |
-| spec-kitty/spec-kitty-pack-composer | <rosetta-workdir>/src/spec-kitty-pack-composer | d40a8bac2 |
+| open-kitty/pack-composer | <rosetta-workdir>/src/spec-kitty-pack-composer | d40a8bac2 |
 | open-kitty/wayfinder (intended architecture knowledge base) | <rosetta-workdir>/src/wayfinder | 0c1b32965 |
 | open-kitty/spec-kitty (Core CLI; consumer; holds Python charter in src/charter) | <rosetta-workdir>/src/spec-kitty | 5b8f2318c |
 | open-kitty/spec-kitty-events (consumer contracts only where needed) | <rosetta-workdir>/src/spec-kitty-events | 1774473df |
