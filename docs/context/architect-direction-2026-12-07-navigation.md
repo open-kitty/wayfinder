@@ -22,7 +22,7 @@ related:
 > request. It was issued by an adviser and given and adopted by the
 > Architect. The Architect stated that advisers' designations are not
 > pertinent to Wayfinder and confirmed removing it from this record
-> ([confirmation on pull request #9](https://github.com/spec-kitty/wayfinder/pull/9#issuecomment-7490675457)), a departure, for this record
+> ([confirmation on pull request #9](https://github.com/open-kitty/wayfinder/pull/9#issuecomment-7490675457)), a departure, for this record
 > only, from the 4 December rule to keep designations for provenance. The
 > designation is replaced by a neutral phrase in square brackets. The text is
 > otherwise unchanged, except that lines that stand alone as titles, and the

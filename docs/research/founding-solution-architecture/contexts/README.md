@@ -60,7 +60,7 @@ Start a new candidate from the [canvas template](../../../handbook/bounded-conte
 
 ## Presentation and its limits
 
-On the site, a canvas page is shown as panels. The panels come from a stylesheet only ([`site/src/styles/canvas.css`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/styles/canvas.css)), applied to the HTML generated from the same Markdown. There is no second copy of the canvas, and the Markdown reads correctly on its own, on GitHub or anywhere else.
+On the site, a canvas page is shown as panels. The panels come from a stylesheet only ([`site/src/styles/canvas.css`](https://github.com/open-kitty/wayfinder/blob/main/site/src/styles/canvas.css)), applied to the HTML generated from the same Markdown. There is no second copy of the canvas, and the Markdown reads correctly on its own, on GitHub or anywhere else.
 
 - **It keys on the template's heading names.** A page gets the panel layout only when it has the template's headings. A renamed heading drops the page to the plain stacked layout, which still reads correctly.
 - **Each section is one block.** One paragraph, one table or one list under each heading. A second block joins its panel on narrow screens but falls out of place in the wide grid.

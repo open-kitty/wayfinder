@@ -65,7 +65,7 @@ note where; do not delete it.
 
 | Observation | Finding | Dossier |
 |---|---|---|
-| "Pending work must not require a blocked thread" is one bullet on [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). No register entry carries it. | 1.8 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
+| "Pending work must not require a blocked thread" is one bullet on [coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). No register entry carries it. | 1.8 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | "Keep mission, work package, execution attempt and session distinct. Preserve principal and agent attribution" is one bullet on the same page. No register entry carries it. | 1.8 | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
 | "Evidence" has three senses: what the engine evaluates, investigation findings, and verification evidence. "Outcome" has two: an execution report, and fulfilled versus unfulfilled. | 4.2 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | D-06 and D-08 carry questions that come only from the investigation: the end state of today's built-in guards, and who certifies the guarantees of a custom mission type. They are labelled with their origin. | 2.7 | none |
@@ -74,7 +74,7 @@ note where; do not delete it.
 
 | Observation | Finding | Dossier |
 |---|---|---|
-| "Integration and landing must preserve work and mission integrity" is one sentence on [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). It has no invariant, and the matching candidate scenario was left out (Q-06). | 1.8 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience), [08](../context/inception-dossier.md#08-candidate-acceptance-scenarios) |
+| "Integration and landing must preserve work and mission integrity" is one sentence on [coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). It has no invariant, and the matching candidate scenario was left out (Q-06). | 1.8 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience), [08](../context/inception-dossier.md#08-candidate-acceptance-scenarios) |
 | A tension on [quality attributes](../architecture/quality-attributes.md#tensions-to-review) refers to "the guarantees of the reference provider". No page states such a guarantee. | 1.10 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience) |
 | "Event model" in the glossary and the Events responsibility have the same purpose in different words. INV-03 says "the event model"; INV-04 says "Events". "Ledger", "event record" and "event history" are used and not defined. | 4.1, 4.2 | [03](../context/inception-dossier.md#03-logical-architecture) |
 | D-10, on the neutral state readout, comes only from the investigation. | 2.7 | none |

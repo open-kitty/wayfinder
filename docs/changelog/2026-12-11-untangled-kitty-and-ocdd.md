@@ -63,7 +63,7 @@ Methodology:
 
 Architecture, beside the domain pages of 7 December:
 
-- [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md):
+- [Untangled Kitty reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md):
   the hub, the register of differences from the existing pages, scenario
   coverage and the questions for the Architect.
 - [Undertakings and coordination arrangements](../architecture/domain/undertakings-and-coordination.md).
@@ -71,9 +71,9 @@ Architecture, beside the domain pages of 7 December:
 - [Work Packages, attempts and execution arrangements](../architecture/domain/work-packages-and-execution.md).
 - [Proportionate traceability, decisions and operational history](../architecture/domain/decisions-and-operational-history.md).
 - [Placement, incorporation and independent lifetimes](../architecture/domain/placement-and-lifetimes.md).
-- [Capability and collaboration views](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md).
-- [Coordination scenarios and behavioural view](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/coordination-scenarios.md).
-- [Critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md):
+- [Capability and collaboration views](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md).
+- [Coordination scenarios and behavioural view](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/coordination-scenarios.md).
+- [Critical review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md):
   four specialised reviewers on the commission's thirteen points, with
   their disagreements kept.
 
@@ -142,7 +142,7 @@ of identity; the pages say no concept is a record while listing guarantees
 that need something durable; and the claim that Work Packages mean the same
 under every arrangement was restated, not tested. These are now questions
 `UK-53` to `UK-55` in the
-[reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
+[reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
 Both review reports are on the pull request.
 
 ## The critical review of the design
@@ -152,7 +152,7 @@ design itself. Four reviewer sessions each took one lens: domain
 modelling; governance, authority and accountability; practice outside
 software; and operational guarantees and research evidence. They were
 started by the same coordinating session, and no person was among them.
-The [critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md)
+The [critical review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md)
 reports their verdicts on the commission's thirteen points and keeps their
 disagreements.
 
@@ -163,7 +163,7 @@ what must not be inferred and bind no one to act; and one responsible
 actor per allocation does not fit jointly held or self-selected work. The
 design pages are not changed in response. The challenges stand as
 questions for the Architect in the
-[reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
+[reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
 
 ## Second pass: reconciliation and continuation
 
@@ -194,7 +194,7 @@ built on the first pass's final commit.
 - **Historical Calcification.** A [failure-pattern page](../handbook/failure-patterns.md)
   and glossary entries for Historical Calcification and Accommodation Creep.
 - **Operation Switchyard.** The synthesis was supplied and is held as
-  [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md),
+  [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md),
   derived and not copied, at the version that records AD-5 as ruled in
   direction. The placement page's attribution of the destination roles to
   Switchyard is corrected.
@@ -232,7 +232,7 @@ proposition or implementation consequence." Every page stays a draft.
 - **Modelling restraint** is stated once, in the
   [handbook](../handbook/design-from-the-problem.md#modelling-restraint).
 - **An architectural worklist.** The remaining decision topics are a
-  [worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#architectural-worklist),
+  [worklist](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#architectural-worklist),
   reachable from the [architecture overview](../architecture/README.md),
   which also tells five kinds of statement apart: established direction,
   candidate propositions and acceptance criteria, open decisions, historical

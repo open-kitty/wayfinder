@@ -31,7 +31,7 @@ related:
 > that its title is a heading one level lower and designations of agents
 > and advisers are replaced by neutral phrases in square brackets, including in cited file names, as for
 > earlier records ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > It mostly concerns how the productivity stack works, which is
 > operational and not architectural knowledge; it is kept here as the
 > companion of the [architectural
@@ -48,7 +48,7 @@ related:
 
 **Operational debrief | 12 December 2026 | [the Architect's delegate], for Architect relay**
 
-Audience: dispatcher and constructive specialist sessions. Read alongside `wayfinder-architectural-direction-2026-12-12.md` and the current [Wayfinder reference](https://spec-kitty.github.io/wayfinder/). The Architect's clarification governs the direction; this debrief translates it into operating guidance. No publication or Core cutover is authorised.
+Audience: dispatcher and constructive specialist sessions. Read alongside `wayfinder-architectural-direction-2026-12-12.md` and the current [Wayfinder reference](https://open-kitty.github.io/wayfinder/). The Architect's clarification governs the direction; this debrief translates it into operating guidance. No publication or Core cutover is authorised.
 
 ## 1. What is going well
 

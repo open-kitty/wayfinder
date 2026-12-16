@@ -27,7 +27,7 @@ related:
 
 ### Mission: Wayfinder architectural inception
 
-**Repository:** https://github.com/spec-kitty/wayfinder
+**Repository:** https://github.com/open-kitty/wayfinder
 
 **Objective:** Establish the initial, navigable architectural knowledge base of the Spec Kitty ecosystem using Doc Kitty conventions.
 
@@ -39,7 +39,7 @@ Use the repository's existing README as the public statement of purpose and the 
 
 Follow the Doc Kitty documentation convention, particularly:
 
-https://github.com/spec-kitty/doc-kitty/blob/main/docs/context/convention.md
+https://github.com/open-kitty/doc-kitty/blob/main/docs/context/convention.md
 
 Use the completed architecture-recovery investigation as **reference evidence**, not as the source of the intended design.
 
@@ -234,6 +234,6 @@ coordinator of the earlier investigation: how to follow the Doc Kitty
 convention, how to cite the investigation as evidence, and the names "the
 legacy release (4.0.0)" and "the successor (5.0)", which record operator rulings
 of 2026-11-29 held in the Spec Kitty core repository
-([rulings R1 to R5](https://github.com/spec-kitty/spec-kitty/blob/main/docs/reports/architecture-recovery-assessment/2026-11-28/direction/rulings-2026-11-29e.md)).
+([rulings R1 to R5](https://github.com/open-kitty/spec-kitty/blob/main/docs/reports/architecture-recovery-assessment/2026-11-28/direction/rulings-2026-11-29e.md)).
 That guidance was stated to be subordinate to the brief. It carries no
 architectural intent and is not reproduced here.

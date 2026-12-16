@@ -32,7 +32,7 @@ related:
 > Designations of agents, sessions and roles are replaced by neutral
 > phrases in square brackets, and model names and session identifiers are
 > withheld the same way, as for earlier records ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > Where an attribution carries authority, the role is kept: the
 > Architect's attributions "via" the adviser read "Architect, via [the
 > Architect's delegate]". The replacements: the adviser's designation, 49
@@ -135,12 +135,12 @@ U-1 (honest Open-Packs content, clarification only); Charter #701; Charter #127 
 
 | Repository | Revision assessed |
 |---|---|
-| spec-kitty/wayfinder | `5722e8f` (`main`, includes Operation First Assembly) |
-| spec-kitty/spec-kitty-charter | `914d0e6`; service jar `v0.1.0-rc.3` run |
-| spec-kitty/spec-kitty-open-packs | `f3349a7` |
-| spec-kitty/doc-kitty | `1acc49f` |
+| open-kitty/wayfinder | `5722e8f` (`main`, includes Operation First Assembly) |
+| open-kitty/spec-kitty-charter | `914d0e6`; service jar `v0.1.0-rc.3` run |
+| open-kitty/open-packs | `f3349a7` |
+| open-kitty/doc-kitty | `1acc49f` |
 | sddevelopment-be/penguin-pragmatic-patterns | `fbffe04` (PPP source, read for Open-Packs §CA.3) |
-| spec-kitty/spec-kitty (core) | `c38b45f` (read for CLAUDE.md boundary evidence only; core source not assessed) |
+| open-kitty/spec-kitty (core) | `c38b45f` (read for CLAUDE.md boundary evidence only; core source not assessed) |
 
 ### B.2 Investigations and their records
 
@@ -1047,13 +1047,13 @@ Work not tracked by any issue:
 | Ref | Source | Baseline | Used for |
 | --- | --- | --- | --- |
 | **UP** | `sddevelopment-be/quickstart_agent-augmented-development`, `doctrine/` (the Architect's original agent doctrine) | `141d273` (2026-02-14) | Upstream originals |
-| **LED** | `spec-kitty/spec-kitty`, `src/doctrine/_reference/` import ledgers | `623057f97` (2026-03-30) | Recorded adaptation intent per import |
-| **S0** | `spec-kitty/spec-kitty`, `src/doctrine` (first schema-based doctrine) | `623057f97` (2026-03-30) | First shipped versions |
-| **S1** | `spec-kitty/spec-kitty`, `src/doctrine` (before the move to `packs/built-in`) | `cb5ebd98d` (2026-08-01) | Snapshot |
-| **S2** | `spec-kitty/spec-kitty`, `packs/built-in` (before sourcing from open-packs) | `35c092e28` (2026-10-19) | Snapshot |
-| **NOW** | `spec-kitty/spec-kitty-open-packs`, `packs/` | `f3349a7` (2026-12-10) | Current content |
-| **H** | `spec-kitty/spec-kitty-open-packs` full history (827 commits from 2026-07-12) | to `f3349a7` | Deletions, renames, restructurings |
-| **WF** | `spec-kitty/wayfinder` `docs/plans/charter-composition/terms-and-boundaries.md` | `5722e8f` | Candidate "kinds of statement" |
+| **LED** | `open-kitty/spec-kitty`, `src/doctrine/_reference/` import ledgers | `623057f97` (2026-03-30) | Recorded adaptation intent per import |
+| **S0** | `open-kitty/spec-kitty`, `src/doctrine` (first schema-based doctrine) | `623057f97` (2026-03-30) | First shipped versions |
+| **S1** | `open-kitty/spec-kitty`, `src/doctrine` (before the move to `packs/built-in`) | `cb5ebd98d` (2026-08-01) | Snapshot |
+| **S2** | `open-kitty/spec-kitty`, `packs/built-in` (before sourcing from open-packs) | `35c092e28` (2026-10-19) | Snapshot |
+| **NOW** | `open-kitty/open-packs`, `packs/` | `f3349a7` (2026-12-10) | Current content |
+| **H** | `open-kitty/open-packs` full history (827 commits from 2026-07-12) | to `f3349a7` | Deletions, renames, restructurings |
+| **WF** | `open-kitty/wayfinder` `docs/plans/charter-composition/terms-and-boundaries.md` | `5722e8f` | Candidate "kinds of statement" |
 
 The full specialist record is `docs/research/open-packs-content-review-2026-12.md` on
 `spec-kitty-open-packs` branch `claude/open-packs-content-review`, commits `901c5c3`, `39827ef`
@@ -2022,7 +2022,7 @@ Written before the direction of 12 December and before the specialists replied. 
 
 People who work together hold knowledge about how to do it well. For any
 piece of work someone needs to know which of it applies here, and how
-strongly ([Charter domain](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope)).
+strongly ([Charter domain](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope)).
 Four things are involved, and the commission asks that they be kept
 apart:
 
@@ -2053,7 +2053,7 @@ shows that each can be done with no software.
 | R2 | **Representing and offering** | Nothing about content. The form, and what a publisher must state for material to be offered | That a given revision of given material was offered, and by whom | The meaning of the kinds and relations (the Charter domain's). The material | A shelf of handbooks with a catalogue card each |
 | R3 | **Discovering and assessing** | Nothing. It is a reader's act | Nothing | Selection | Browsing the shelf |
 | R4 | **Selecting and composing** | Which ways of working make up a Charter for a context, and why | The selection, as a proposal: a candidate | Putting anything in force | A draft staff handbook, circulated for comment |
-| R5 | **Establishing and activating** | That a selection is in force in a context; the force of each item there; what may relax it; which revision is taken up and when | *What is in force where*, with the decision and its basis | Who holds the authority to decide: the [organisational domain](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/organisational-domain.md) locates that | The director signs the handbook into effect from Monday |
+| R5 | **Establishing and activating** | That a selection is in force in a context; the force of each item there; what may relax it; which revision is taken up and when | *What is in force where*, with the decision and its basis | Who holds the authority to decide: the [organisational domain](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/organisational-domain.md) locates that | The director signs the handbook into effect from Monday |
 | R6 | **Resolving what applies** | Nothing about the work. How items combine, within the stated rules | The answer for this work, here, now, and its reference | Content (R1). Force (R5). Compliance. Enforcement | Someone who knows the handbook answers "does this apply to me?" |
 | R7 | **Keeping history intelligible** | Nothing | Three different things, with three keepers: see section 3 | Judging past work | The archive keeps old editions; the minute book says when each took effect; the job file notes which edition was used |
 | R8 | **Consuming during work** | How to do the work; whether to report a deviation; when to ask again | Its own account of what it asked, what it was told and what it did | The answer. Any copy that competes with it | A worker who asks, is told, and says honestly what they did |
@@ -2063,7 +2063,7 @@ Three observations about the table.
 - **R1 and R5 both say something about strength, and they say different
   things.** The author says what a practice is designed for. The adopter
   says what it is here. Only the second is force
-  ([rules of combination](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination):
+  ([rules of combination](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination):
   "Force is a property of the item and of the authority behind it").
 - **R4 and R5 are different acts and may be different people.**
   **Decided:** selecting puts nothing in force.
@@ -2075,7 +2075,7 @@ Three observations about the table.
 
 The reference tells four parties to a fact apart: its author, its holder,
 its keeper and its witness
-([information ownership](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/information-ownership.md#author-holder-keeper-witness)).
+([information ownership](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/information-ownership.md#author-holder-keeper-witness)).
 Applied here:
 
 | Fact | Author | Keeper | Witness | A copy elsewhere is |
@@ -2102,9 +2102,9 @@ Two consequences carry most of the later design.
 #### 4. The exchanges
 
 The collaborations use the reference's exchanges
-([asking what applies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#2-asking-what-applies),
-[changing what applies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#3-changing-what-applies-while-work-is-under-way),
-[composition exchanges](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#charter-composition-exchanges)),
+([asking what applies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#2-asking-what-applies),
+[changing what applies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#3-changing-what-applies-while-work-is-under-way),
+[composition exchanges](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#charter-composition-exchanges)),
 and seven that this design adds or sharpens. The seven are **Candidate**
 and carry a `W-` id so that they are not mistaken for catalogue entries.
 
@@ -2293,7 +2293,7 @@ it, or knows that it could not ask.
   claims no currency.
 
 *Guarantee asked.* The reference's
-[applicable expectations](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/guarantees.md#applicable-expectations),
+[applicable expectations](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/guarantees.md#applicable-expectations),
 unchanged. This design adds one clause: an item that is in the answer only
 because another item suggests it says so, and is never presented as
 selected.
@@ -2356,7 +2356,7 @@ stays where it was (Candidate in the reference, by analogy with the
 Decided rule that silence in an attempt establishes nothing). The
 coordinator goes away: the open question is an outstanding obligation and
 passes with the role
-([information ownership](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/information-ownership.md#who-is-the-authority-for-what)).
+([information ownership](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/information-ownership.md#who-is-the-authority-for-what)).
 
 *Guarantee asked.* No performer is left bound by two expectations it
 cannot both meet without the conflict having been stated to someone who
@@ -2509,7 +2509,7 @@ work in flight.
 *What a coordinator relies on.* The answer, with source and force. The
 change facts. Recipes, with the force governance gave them. That a
 recipe's states say which shared fact each establishes
-([work progression](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#authority-over-meanings-and-contracts)).
+([work progression](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#authority-over-meanings-and-contracts)).
 
 *What a coordinator does not do.*
 
@@ -2527,7 +2527,7 @@ not need the coordinator to exist.
 *Guarantees asked.* Those of K-3 and K-5. One more, on the consumer: for
 each kind of governance information the coordinator keeps, it can be told
 which representation is authoritative
-([INV-03](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/invariants.md)), and it is never the
+([INV-03](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/invariants.md)), and it is never the
 coordinator's copy.
 
 *May vary.* Whether delivery is carried with resolution or apart from it;
@@ -2576,7 +2576,7 @@ Read with F.9, section 5, which adds rows A-23, A-24, B-16 and B-17, changes B-1
   how well? Charter is not measured by how well it fits Core, and Core is
   not measured by how well it fits Charter.
 - **Verdicts** are the seven of the
-  [evolutionary assessment](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/handbook/evolutionary-assessment.md):
+  [evolutionary assessment](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/handbook/evolutionary-assessment.md):
   retain, adapt, compose, extract, replace, introduce, retire. *Retire*
   always names the guarantee that must survive and where it would then
   live.
@@ -2585,7 +2585,7 @@ Read with F.9, section 5, which adds rows A-23, A-24, B-16 and B-17, changes B-1
   the same limits: Charter at `914d0e6`, Open Packs at `f3349a7`; most
   rows about Charter rest on its contract and decision records, not its
   sources. Rows about Core rest on
-  [Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)
+  [Hidden Treasure](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)
   at Core `b7b31eceeb` and on the relayed Charter triage at Core
   `c38b45f`; Core was not read here. They are *dated* and second-hand.
 - **Both directions were looked for.** The commission asks for evidence
@@ -2962,7 +2962,7 @@ meanwhile, and what the decision would otherwise be settled by.
 **Question.** The worklist asks whether the Charter service's design is
 the intended contract that Core adapts to, and where that contract is
 described
-([entry](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#the-contracts-core-adapts-to)). In
+([entry](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#the-contracts-core-adapts-to)). In
 the terms of ADR-0006: is Charter's published OpenAPI contract the
 *technical* contract only, with the *semantic* contract stated in
 Wayfinder, and are the differences between them Charter's to examine?
@@ -3072,7 +3072,7 @@ an adopter's choices. If it does not, 056's precedence needs a real
 carrier.
 
 **Evidence.** P-5, read directly. Candidate rule 6 of the
-[rules of combination](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination).
+[rules of combination](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination).
 The relayed review note that contradictions in the packs "are arbitrated
 … rather than removed" (unverified).
 
@@ -3101,7 +3101,7 @@ Candidate rules that rest on one scenario. Deciding "not yet" explicitly
 keeps a known limit from being read as the design.
 
 **Evidence.** C-9. The reference's own caution on the rules
-([what the design does not yet answer](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#what-the-design-does-not-yet-answer)).
+([what the design does not yet answer](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#what-the-design-does-not-yet-answer)).
 First Assembly's "retain … not a universal rule".
 
 **Alternatives.** Q-3 a, b and c on
@@ -3154,7 +3154,7 @@ software exists (P-8), and the first consumer will settle D-B by default.
 
 **Evidence.** C-20, read from the plan's headings and decision table; the
 bodies of the slices were not read. P-8. The
-[roadmap](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/roadmap.md#next-a-manual-composition-experiment)
+[roadmap](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/roadmap.md#next-a-manual-composition-experiment)
 prefers an undertaking that is "not software".
 
 **Alternatives.**
@@ -3215,8 +3215,8 @@ Reported to the dispatcher. None was acted on here.
 
 | | Matter | For |
 |---|---|---|
-| R-1 | **Wayfinder's plan pages are behind Charter's records.** [Strategic direction](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/strategic-direction.md#what-the-direction-says-about-charter) and [dependencies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#live-governance) still say Charter's ADR-0033 calls the local file "the source of truth" and that the Charter team "has been asked to examine" it. Charter accepted ADR-0084 and ADR-0085 on 5 December 2026, superseding those parts. The pages are plans with dated labels, so this is drift, not error. | Wayfinder's curator |
-| R-2 | **Charter's glossary contradicts its own ADR-0084** on the Active Charter (C-13). The [cartography correlation](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/cartography/capabilities-and-realisations.md) already noted it at an earlier revision. | Charter triage |
+| R-1 | **Wayfinder's plan pages are behind Charter's records.** [Strategic direction](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/strategic-direction.md#what-the-direction-says-about-charter) and [dependencies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#live-governance) still say Charter's ADR-0033 calls the local file "the source of truth" and that the Charter team "has been asked to examine" it. Charter accepted ADR-0084 and ADR-0085 on 5 December 2026, superseding those parts. The pages are plans with dated labels, so this is drift, not error. | Wayfinder's curator |
+| R-2 | **Charter's glossary contradicts its own ADR-0084** on the Active Charter (C-13). The [cartography correlation](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/cartography/capabilities-and-realisations.md) already noted it at an earlier revision. | Charter triage |
 | R-3 | **A rule that could be misread, noted and not judged a conflict.** Charter's `AGENTS.md` (line 22 on, read directly) says: "The charter's model is canonical. When a shape changes, define the rationalized shape and replace the old one outright: no deprecation window, no legacy reader beside the new one, no 'core first' ordering. `spec-kitty-open-packs` follows the model; core aligns later through the generated client." This session reads it as a rule about data shapes inside Charter's own model, which agrees with ADR-0004. It says nothing about moving operational authority from Core's ledger, which Wayfinder's Decided position reserves to an authorised transition. No material conflict between repository guidance and Wayfinder guidance was found. | The dispatcher, for information |
 | R-4 | **Two counts of `required` directives differ**: 50 of 63 counted here over `packs/**/*.directive.yaml`; 47 of 63 in the relayed review note. Probably a difference of scope. | Open Packs content review |
 | R-5 | **A hypothesis worth a quick check by someone who knows the sources**: that resolution is a function of packs, activation document and question, and could run without the register (page 1, section 5.1). Q-5 b and Q-10 b rest on it. | Charter triage |
@@ -3236,7 +3236,7 @@ possible conflicts look narrower on this session's reading.
   reference's Candidate reading is: "Live adoption is the default. Which
   revision is in force, and whether it is taken up at once, at a boundary
   or only on adoption, is a governance decision by whoever holds the
-  authority" ([evolution and applicability](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#evolution-and-applicability)).
+  authority" ([evolution and applicability](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#evolution-and-applicability)).
   A default with an explicit pin does not assume universal adoption or
   universal pinning. The records agree. What differs is the service as
   built: a pin is not honoured and is dropped without a decision (N-3),
@@ -3284,7 +3284,7 @@ Decided direction of 8 December and its Candidate reading, linked above.
 that cannot be honoured is told to whoever set it, and nothing is taken
 up in its place without a decision. The second is worth holding for the
 entry on
-[recipes and binding governance](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter),
+[recipes and binding governance](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter),
 where "work in flight keeps the recipe revision it started with" already
 needs it.
 
@@ -3300,13 +3300,13 @@ start it part of the intended contract, so that no reading of the
 contract may presuppose Core as the launcher?
 
 **Why it matters.** Deployment is Charter's to decide
-([ADR-0006](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/adr/0006-component-contracts-and-semantic-authority.md)).
+([ADR-0006](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/adr/0006-component-contracts-and-semantic-authority.md)).
 Independent utility is not. Until the two are told apart, the first
 slices of Charter's delivery plan wait on an operator decision (O6) that
 is really the application of a direction already given.
 
 **Evidence.** N-5 and N-6, relayed. Page 1, C-3 and section 5.1. The
-[dependencies page](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter):
+[dependencies page](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter):
 "Its defaults assume Core's launcher". Charter ADR-0011 was not read here.
 
 **Alternatives.**
@@ -3338,7 +3338,7 @@ eight. Together, without duplicates, ordered by what they block:
 | 5 | Whether a recipe may be the required address of "what applies" | (not raised) | D-B | A first consumer that is not a Mission |
 | 6 | Selected, in force, and whose decision | 5.9 | D-F | A shared service |
 | 7 | Revision uptake | 5.2 | D-I above | Nothing |
-| 8 | Which contexts Charter combines for now; what applies where nothing was selected | 5.3 | D-E, with N-2; the [worklist entry](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#how-expectations-from-several-contexts-combine) | Nothing |
+| 8 | Which contexts Charter combines for now; what applies where nothing was selected | 5.3 | D-E, with N-2; the [worklist entry](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#how-expectations-from-several-contexts-combine) | Nothing |
 | 9 | Whether an item may declare its own precedence | (not raised) | D-D | Nothing |
 | 10 | Which is the centre: service, answer or catalogue | (not raised) | D-H | Nothing; it orders the rest |
 
@@ -3797,7 +3797,7 @@ The reference: three things, and activation is an authorised decision
 | | Alternative | Gives | Costs |
 |---|---|---|---|
 | a | **A dry run is the candidate; a basis is recorded on the write.** Selection is a document a client holds and validates by dry run. Each write that puts something in force may carry who decided and how that authority is established, as the asker states it. | Small. Uses what exists. Keeps Charter out of modelling the organisation: it records a statement, as the reference says the record does. | The candidate lives with the client; two people cannot inspect the same candidate through Charter. The basis is asserted, not verified, which is the reference's present position on identity in general. |
-| b | **A selected Charter as a resource of its own.** It can be read, discussed and compared; an activation refers to it. | B-2 as written. Shared inspection. A natural place for a tension explanation and a candidate rationale (X-37, X-39). | New resource, new lifecycle, new questions (can two activations share one?). The composition design ([approach A](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-composition/questions-and-approaches.md)) already weighs this. |
+| b | **A selected Charter as a resource of its own.** It can be read, discussed and compared; an activation refers to it. | B-2 as written. Shared inspection. A natural place for a tension explanation and a candidate rationale (X-37, X-39). | New resource, new lifecycle, new questions (can two activations share one?). The composition design ([approach A](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-composition/questions-and-approaches.md)) already weighs this. |
 | c | **Leave it to the place of work.** A proposed change to a file, reviewed and merged, is the selection; applying it is the activation. | Zero work in Charter. Familiar where the place is a repository. | Only where the place of work reviews changes. Says nothing for a hosted or shared service. |
 
 ##### Q-5. What makes an earlier answer knowable later?
@@ -3818,7 +3818,7 @@ to watch.
 ##### Q-6. Recipes and binding governance
 
 Already on the
-[worklist](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)
+[worklist](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)
 with three alternatives and a recommendation ("one responsibility, a rule
 per kind"). **Observation** that adds to it: in Open Packs the recipes
 `software-dev`, `plan` and `research` sit in the `foundation` pack with 35
@@ -3931,8 +3931,8 @@ directly** by this session, except where stated.
 
 | Source | Where |
 |---|---|
-| Charter specialist, extended pass and answers | `spec-kitty/spec-kitty-charter`, branch `claude/charter-service-triage` at `5a118c6` and `a23553d`, `docs/plans/engineering-notes/charter-service-triage-extended-2026-12-12.md`, sections 4.2, 7 and 8 |
-| Open Packs specialist, continuity, structure and answers | `spec-kitty/spec-kitty-open-packs`, branch `claude/open-packs-content-review` at `39827ef`, `docs/research/open-packs-content-review-2026-12.md`, section 6 |
+| Charter specialist, extended pass and answers | `open-kitty/spec-kitty-charter`, branch `claude/charter-service-triage` at `5a118c6` and `a23553d`, `docs/plans/engineering-notes/charter-service-triage-extended-2026-12-12.md`, sections 4.2, 7 and 8 |
+| Open Packs specialist, continuity, structure and answers | `open-kitty/open-packs`, branch `claude/open-packs-content-review` at `39827ef`, `docs/research/open-packs-content-review-2026-12.md`, section 6 |
 | Core's stated intent for its consuming side | The dispatcher's reading of Core `main` at `c38b45f`, `CLAUDE.md`. The dispatcher has no channel to the Legacy environment and has put the question to the Architect |
 
 These are agent sessions started by one dispatcher. They challenged this
@@ -4024,7 +4024,7 @@ The third is the reference's "the Undertaking is itself a context"
 (Candidate) seen at the scale of one request. It can narrow or relax only
 what is not binding: "a request cannot waive a binding constraint merely
 by asking for something else"
-([contexts that govern work](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#contexts-that-govern-work)).
+([contexts that govern work](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#contexts-that-govern-work)).
 It is also what a carrier for *preference* would hold, which both
 specialists found missing.
 
@@ -4055,10 +4055,10 @@ glossary and the prose reasons on relations.
 **What the reference already says.** A Mission Type is a reusable recipe,
 and "A useful recipe captures four things, and not the trace of one past
 run": collaboration logic, conditions, rationale and discretion
-([Mission Types](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/undertakings-and-coordination.md#mission-types)).
+([Mission Types](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/undertakings-and-coordination.md#mission-types)).
 It also says: "A 'Mission definition' handed to an interpreter is
 configuration that a recipe supplies"
-([logical architecture](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#authority-over-meanings-and-contracts)).
+([logical architecture](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#authority-over-meanings-and-contracts)).
 Holding and offering recipes is the Charter domain's, as Candidate.
 
 **Interpretation.** The reference distinguishes two things that the
@@ -4144,15 +4144,15 @@ later, and is now between AA-6 followed by a transfer of R5, and AA-5.
 
 The baseline statements B-1 to B-17, the observations C-1 to C-20 (Charter) and P-1 to P-12 (Open Packs) with their sources, the first reading of the contract against the reference, what follows for each component, and the first-round peer findings N-1 to N-9. Sections D and E of the consolidated report hold the specialists' fuller evidence; this is only what [the design session]'s decision support rests on.
 
-Short names for sources: *Charter* is `spec-kitty/spec-kitty-charter` at
-`914d0e6`; *Open Packs* is `spec-kitty/spec-kitty-open-packs` at `f3349a7`;
+Short names for sources: *Charter* is `open-kitty/spec-kitty-charter` at
+`914d0e6`; *Open Packs* is `open-kitty/open-packs` at `f3349a7`;
 paths under those names are in those repositories. *ROS* is
-[Rosetta's synthesis](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/operation-rosetta/00-synthesis.md) (Charter at
+[Rosetta's synthesis](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/operation-rosetta/00-synthesis.md) (Charter at
 `acb4b140b`, Open Packs at `f608be11b`). *HT-G* is
-[Hidden Treasure's governance evidence](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)
+[Hidden Treasure's governance evidence](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)
 (Charter at `3c2d7f6a6e`, Open Packs at `f3349a75a4`). *FA5* is the
-[First Assembly synthesis](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/first-assembly/5-synthesis.md). *CS-A* is
-[Crime Scene's Charter addendum](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/crime-scene/charter-addendum.md)
+[First Assembly synthesis](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/first-assembly/5-synthesis.md). *CS-A* is
+[Crime Scene's Charter addendum](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/crime-scene/charter-addendum.md)
 (Charter at `174a07290`).
 
 #### 1. The baseline
@@ -4164,39 +4164,39 @@ reading aid; the pages linked are the reference.
 
 | | Statement | Where |
 |---|---|---|
-| B-1 | Charter stays useful on its own, to "any client, agent or human", with the test a scenario and not a feature list. | [Charter domain](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope) |
-| B-2 | Offering, Charter and Activation are three things. Selecting puts nothing in force. Selection is decision support. | [Offering, selection and activation](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#offering-selection-and-activation) |
-| B-3 | Governance is contextual and not solely a property of a profile. Work is governed whatever coordinates it. | [Contexts that govern work](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#contexts-that-govern-work) |
-| B-4 | Combining expectations from several contexts belongs within the Charter problem space. Five things are distinguished: applicability, normative strength, compatibility and conflict, authority to establish or relax, and resolution or referral. Neither "most restrictive wins" nor "most specific wins" is universal. An unresolved conflict is surfaced. | [Establishing what applies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#establishing-what-applies) |
-| B-5 | Applicability is not compliance. Charter expresses expected adherence; others observe and respond. Desirability, obligation and enforcement are kept apart. | [Proportionate enforcement](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#proportionate-enforcement) |
-| B-6 | Charter says the *kind* of authority a rule requires; the organisational domain says who holds it. | [Three responsibilities](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#three-responsibilities) |
-| B-7 | A Mission Type is a reusable recipe, never a prerequisite for work; advisory unless governance requires it. | [Mission Types](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/undertakings-and-coordination.md#mission-types) |
-| B-8 | The Charter service is the intended authority for what is in force; a local copy never competes. Intended authority transfers no operational authority until an authorised transition. | [Authority and local copies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#authority-and-local-copies) |
-| B-9 | Governance is live. Being able to say what applied earlier is a second capability beside it; a fingerprint is not enough unless what it names stays retrievable. Revision selection is a governance concern. No reconstruction mechanism is to be chosen prematurely. | [Live governance and historical provenance](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#live-governance-and-historical-provenance) |
-| B-10 | A component owns its technical contract; a domain responsibility owns the meaning the contract expresses. A consumer adapts to an intended, governed contract, and may show that the contract has a real defect. | [ADR-0006](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/adr/0006-component-contracts-and-semantic-authority.md), [ADR-0004](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md) |
-| B-11 | Verification and enforcement may be provided by external actors and systems; a practice met elsewhere needs to be able to say so. | [External controls](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#external-controls) |
+| B-1 | Charter stays useful on its own, to "any client, agent or human", with the test a scenario and not a feature list. | [Charter domain](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope) |
+| B-2 | Offering, Charter and Activation are three things. Selecting puts nothing in force. Selection is decision support. | [Offering, selection and activation](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#offering-selection-and-activation) |
+| B-3 | Governance is contextual and not solely a property of a profile. Work is governed whatever coordinates it. | [Contexts that govern work](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#contexts-that-govern-work) |
+| B-4 | Combining expectations from several contexts belongs within the Charter problem space. Five things are distinguished: applicability, normative strength, compatibility and conflict, authority to establish or relax, and resolution or referral. Neither "most restrictive wins" nor "most specific wins" is universal. An unresolved conflict is surfaced. | [Establishing what applies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#establishing-what-applies) |
+| B-5 | Applicability is not compliance. Charter expresses expected adherence; others observe and respond. Desirability, obligation and enforcement are kept apart. | [Proportionate enforcement](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#proportionate-enforcement) |
+| B-6 | Charter says the *kind* of authority a rule requires; the organisational domain says who holds it. | [Three responsibilities](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#three-responsibilities) |
+| B-7 | A Mission Type is a reusable recipe, never a prerequisite for work; advisory unless governance requires it. | [Mission Types](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/undertakings-and-coordination.md#mission-types) |
+| B-8 | The Charter service is the intended authority for what is in force; a local copy never competes. Intended authority transfers no operational authority until an authorised transition. | [Authority and local copies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#authority-and-local-copies) |
+| B-9 | Governance is live. Being able to say what applied earlier is a second capability beside it; a fingerprint is not enough unless what it names stays retrievable. Revision selection is a governance concern. No reconstruction mechanism is to be chosen prematurely. | [Live governance and historical provenance](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#live-governance-and-historical-provenance) |
+| B-10 | A component owns its technical contract; a domain responsibility owns the meaning the contract expresses. A consumer adapts to an intended, governed contract, and may show that the contract has a real defect. | [ADR-0006](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/adr/0006-component-contracts-and-semantic-authority.md), [ADR-0004](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md) |
+| B-11 | Verification and enforcement may be provided by external actors and systems; a practice met elsewhere needs to be able to say so. | [External controls](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#external-controls) |
 
 ##### Candidate
 
 | | Statement | Where |
 |---|---|---|
-| B-12 | "What applies here?" has three answers: *these apply*, *nothing applies*, *not established*. "Could not ask" is none of them. | [Rules of combination](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination) |
+| B-12 | "What applies here?" has three answers: *these apply*, *nothing applies*, *not established*. "Could not ask" is none of them. | [Rules of combination](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/contextual-governance.md#rules-of-combination) |
 | B-13 | To be combined at all, an item carries its source and its force. Force belongs to the item and the authority behind it, not to its position among contexts. Six rules of combination, from one scenario. | Same |
-| B-14 | The answer is obtained when work is stated and when each attempt starts. The attempt and any acceptance keep a reference that names the revision of the governing content, not the text. | Same; [asking what applies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#2-asking-what-applies) |
-| B-15 | *Establishing what applies* and *delivering guidance to the performer* are two responsibilities that may be carried together; the neutral answer must exist without its native form. | [Logical architecture](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#carried-together-and-not-fused) |
-| B-16 | Charter holds and offers recipes; recipes and binding governance behave as one responsibility with a rule per kind. | [Charter domain](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope) |
-| B-17 | The composition exchanges X-36 to X-46: interview definition, candidate Charter, recommendations, tension explanation, reassessment notice, selection decision, value declaration. | [Charter composition exchanges](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#charter-composition-exchanges) |
+| B-14 | The answer is obtained when work is stated and when each attempt starts. The attempt and any acceptance keep a reference that names the revision of the governing content, not the text. | Same; [asking what applies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/collaboration-catalogue.md#2-asking-what-applies) |
+| B-15 | *Establishing what applies* and *delivering guidance to the performer* are two responsibilities that may be carried together; the neutral answer must exist without its native form. | [Logical architecture](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#carried-together-and-not-fused) |
+| B-16 | Charter holds and offers recipes; recipes and binding governance behave as one responsibility with a rule per kind. | [Charter domain](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#purpose-and-scope) |
+| B-17 | The composition exchanges X-36 to X-46: interview definition, candidate Charter, recommendations, tension explanation, reassessment notice, selection decision, value declaration. | [Charter composition exchanges](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/domain/charter-domain.md#charter-composition-exchanges) |
 
 ##### Open on the worklist
 
 - Whether the Charter service's design is the intended Charter contract,
   and where that contract is described
-  ([the contracts Core adapts to](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#the-contracts-core-adapts-to)).
+  ([the contracts Core adapts to](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#the-contracts-core-adapts-to)).
 - Whether recipes and binding governance are one responsibility
-  ([recipes and binding governance](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
+  ([recipes and binding governance](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
 - Whether the rules of combination stand; whether the terms of an
   Undertaking bind; what applies where nothing was selected
-  ([how expectations combine](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#how-expectations-from-several-contexts-combine)).
+  ([how expectations combine](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#how-expectations-from-several-contexts-combine)).
 - Left to solution design: which repository carries which responsibility,
   which consumer integrates first, who maintains local copies, activation
   per context, how a practice says it is met elsewhere, how expectations
@@ -4214,7 +4214,7 @@ reference travels with the work"); the service's revision and fingerprint
 *adapt* ("per state the shared fact it establishes; per guard its force").
 It says of itself that "force per item is not carried by anything that
 exists" and that the packs "get two requirements"
-(FA5, [section 2h](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/first-assembly/5-synthesis.md#2h-realisation-and-alternatives)
+(FA5, [section 2h](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/first-assembly/5-synthesis.md#2h-realisation-and-alternatives)
 and section 4). These verdicts are Candidate advice.
 
 #### 2. Charter at `914d0e6`
@@ -4233,7 +4233,7 @@ and section 4). These verdicts are Candidate advice.
 | C-8 | Failure and absence are told apart to a degree: unknown Mission Type or action is a 404; a Mission Type not in force answers an empty context and says so; an offering that cannot be read or a closure that cannot merge is a 500; a tension "never refuses a read or a write". | The same path file; `schemas/ActivationTensions.yaml` (read directly) |
 | C-9 | Contexts are three fixed levels, `built-in`, `org`, `project`, merged in that order; the winning level's version is the one in force. One Active Charter per project. | Charter `contracts/charter/schemas/PackLevel.yaml`; `docs/glossary/charter/README.md` line 60 (read directly) |
 | C-10 | The activation document holds `packs`, `selected`, `deactivated` and `languages` (programming languages). The activation schemas carry no actor, approver or basis of authority. Access is one bearer token per worktree. | Charter `contracts/charter/schemas/ActivationConfig.yaml`, `Activation*.yaml` (read directly); HT-G headline 7 |
-| C-11 | There is no selected-but-not-in-force state. Writes have a dry run. | [Composition reconciliation](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-composition/reconciliation.md); Charter ADR-0081 (title and description read directly) |
+| C-11 | There is no selected-but-not-in-force state. Writes have a dry run. | [Composition reconciliation](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-composition/reconciliation.md); Charter ADR-0081 (title and description read directly) |
 | C-12 | ADR-0084 (accepted 5 December 2026): "The service's stored activation document is the authoritative active charter"; a local copy is optional. ADR-0085 (same day): governance is live; a deliberate version pin is an operator's choice; "The service as built does not yet honor this"; "what applied to earlier work can be cited but not reconstructed". Both cite the Architect's direction of 1 December. | Charter `docs/adr/0084-…md`, `0085-…md` (read directly) |
 | C-13 | Charter's own glossary still defines the Active Charter as "The project's local `activation.yaml` is the source of truth". | Charter `docs/glossary/charter/README.md` line 60 (read directly) |
 | C-14 | A separate read renders a step's prompt; others select a profile for a role or a step and recommend a model for a task type. | Charter `contracts/charter/paths/…_prompt.yaml`, `…_profile-selection.yaml`, `…_model-recommendation.yaml` (listed directly); ADR-0078, ADR-0080 (survey) |
@@ -4241,7 +4241,7 @@ and section 4). These verdicts are Candidate advice.
 | C-16 | Values, creeds and impact annotations are decided and not built; tension is built. | Charter first-light reconnaissance synthesis (survey); ROS section 1 item 10 |
 | C-17 | A whole-pack checker runs as one jar "with no service to build or start". | Charter `docs/guides/check-packs.md` (survey) |
 | C-18 | Software-specific fixtures in the packs contract: six `builtin:` guard names (among them `spec-kitty-pre-review`), skills that expand to a `spec-kitty` command line, `languages` as programming languages. | Charter `contracts/packs/schemas/guard.schema.json`, `skill.schema.json`, `contracts/charter/schemas/LanguageToken.yaml` (read directly) |
-| C-19 | One malformed pack makes the whole offering unreadable; recorded as an open question in Charter. | [Dependencies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#a-known-limitation); Charter `docs/plans/open-questions.md` row 36 (survey) |
+| C-19 | One malformed pack makes the whole offering unreadable; recorded as an open question in Charter. | [Dependencies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#a-known-limitation); Charter `docs/plans/open-questions.md` row 36 (survey) |
 | C-20 | Charter's delivery plan has six slices. M4 "A composed charter for the undertaking" waits on the Architect for its content (decision A2); M6 "First automated integration" waits on the Architect for the first consumer (A1, Wayfinder's D-14). | Charter `docs/plans/charter-delivery-2026-12-01.md` sections 2, 3 and 6 (headings and decision table read directly) |
 
 #### 3. Open Packs at `f3349a7`
@@ -4282,7 +4282,7 @@ against what was observed.
 | X-36 to X-43, X-45, X-46 composing with values | Tension built; values, creeds, interview and candidate not (C-16) | Mostly absent, by Charter's own record. |
 | Delivering guidance, apart from the neutral answer (B-15) | The context read and the prompt read are two reads (C-14) | Fits the separation. Whether profile selection and model recommendation belong with Charter is not settled by the reference. |
 | Contexts and combination (B-3, B-4) | Three ordered levels and a winner (C-9) | One realisation of rules 2 and 6 where contexts are layered, as the reference already says. The Undertaking, the place of work and anything outside packs are not contexts here. |
-| Recipes (B-7, B-16) | `mission_type` is one activatable kind among thirteen | Fits "one responsibility". The update rule is the same for a style hint and a running recipe (HT-G; [worklist](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)). |
+| Recipes (B-7, B-16) | `mission_type` is one activatable kind among thirteen | Fits "one responsibility". The update rule is the same for a style hint and a running recipe (HT-G; [worklist](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter)). |
 
 #### 5. What follows
 
@@ -4298,7 +4298,7 @@ Three separate utilities are present, and they are not equally reachable.
   software doctrine and a declared force that is mostly `required` (P-3).
 - *Asking what applies* needs a running service, a token, registered packs,
   an activation and a Mission Type to address (C-4, C-10;
-  [dependencies](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter)).
+  [dependencies](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter)).
 
 **Interpretation.** The reference also says that "establishing what applies
 is not a component" and that a person who has read the rules has
@@ -4316,7 +4316,7 @@ the way the checker already is. This was not verified in the sources.
 
 **Interpretation.** The reference puts force with "whoever adopted the
 item" (B-13,
-[logical architecture](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#the-responsibilities)).
+[logical architecture](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/architecture/logical-architecture.md#the-responsibilities)).
 Three parties then have three different things to say about one practice:
 
 | Party | Can say | Says it today through |
@@ -4342,7 +4342,7 @@ other doctrine, and a shipped preset does not activate it (P-5).
 standing under rule 6 of the Candidate rules, where only whoever made
 something binding may relax it, and no carrier in the model. In Wayfinder
 the same directive prevails because the Architect directed it
-([source record](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/context/architect-direction-2026-12-08-purpose-before-proxy.md)),
+([source record](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/context/architect-direction-2026-12-08-purpose-before-proxy.md)),
 which is adoption by an authority. The pack has only the sentence.
 
 ##### 5.3 Capability boundaries
@@ -4412,9 +4412,9 @@ semantic one. Two things about it:
 
 | Source | Where | How it was used here |
 |---|---|---|
-| Charter service triage | `spec-kitty/spec-kitty-charter`, branch `claude/charter-service-triage` at `afec6f7`, `docs/plans/engineering-notes/charter-service-triage-2026-12-12.md` | Section 5 (nine alignment rows) read directly. The rest as relayed. Its findings T4 to T9 and its citations of First Light (A1, A2) were not re-checked |
-| Open Packs content review | `spec-kitty/spec-kitty-open-packs`, branch `claude/open-packs-content-review` at `901c5c3`, `docs/research/open-packs-content-review-2026-12.md` | As relayed only. Not read |
-| Doc Kitty triage | `spec-kitty/doc-kitty`, branch `claude/doc-kitty-triage` at `e9e10fa` | As relayed only. Not read |
+| Charter service triage | `open-kitty/spec-kitty-charter`, branch `claude/charter-service-triage` at `afec6f7`, `docs/plans/engineering-notes/charter-service-triage-2026-12-12.md` | Section 5 (nine alignment rows) read directly. The rest as relayed. Its findings T4 to T9 and its citations of First Light (A1, A2) were not re-checked |
+| Open Packs content review | `open-kitty/open-packs`, branch `claude/open-packs-content-review` at `901c5c3`, `docs/research/open-packs-content-review-2026-12.md` | As relayed only. Not read |
+| Doc Kitty triage | `open-kitty/doc-kitty`, branch `claude/doc-kitty-triage` at `e9e10fa` | As relayed only. Not read |
 
 All three are agent sessions started by the same dispatcher. Agreement
 between them and this session is not independent corroboration.
@@ -4425,7 +4425,7 @@ between them and this session is not independent corroboration.
 
 | | Finding | From | Bears on |
 |---|---|---|---|
-| N-1 | The cascade writes the target of a `suggests` edge as `selected`, so a suggestion arrives looking like a choice. An unmet `requires` is silent. An anti-pattern reads like guidance. | Charter triage, citing First Light A2 D1, D4, D9; consistent with [Crime Scene](https://github.com/spec-kitty/wayfinder/blob/5722e8f/docs/research/crime-scene/charter-addendum.md) at an earlier revision | D-C; Q-2 |
+| N-1 | The cascade writes the target of a `suggests` edge as `selected`, so a suggestion arrives looking like a choice. An unmet `requires` is silent. An anti-pattern reads like guidance. | Charter triage, citing First Light A2 D1, D4, D9; consistent with [Crime Scene](https://github.com/open-kitty/wayfinder/blob/5722e8f/docs/research/crime-scene/charter-addendum.md) at an earlier revision | D-C; Q-2 |
 | N-2 | An activation that names no packs closes over every configured pack. | Charter triage, row 5.3 | D-E; the worklist's "what applies where nothing was selected" |
 | N-3 | A pin to a version no longer held is dropped into `droppedPins` on the next write. The notice that a Charter is outdated is not built. | Charter triage; Charter ADR-0085 context (read directly on page 1) | D-I below |
 | N-4 | The only structured applicability filter is `applies_to_languages`. An edge's `when` and `reason` are accepted and never served or evaluated. | Charter triage, citing First Light A1 G3, G9 | D-B; Q-1 b |
@@ -4487,7 +4487,7 @@ between them and this session is not independent corroboration.
 # Part G (Doc Kitty) — by the Doc Kitty triage specialist
 ## Doc Kitty: state, backlog and alignment (transfer section, 2026-12-12)
 
-**Scope.** This is a read-only assessment of `spec-kitty/doc-kitty` against the
+**Scope.** This is a read-only assessment of `open-kitty/doc-kitty` against the
 Wayfinder direction. It covers `main` at `1acc49f` (committed 2026-11-24), the
 four open PRs, the open issues as of 2026-12-12, and Wayfinder at `5722e8f`. The
 full record is `research/2026-12-12-doc-kitty-triage/README.md` on branch

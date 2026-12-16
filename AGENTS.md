@@ -14,7 +14,7 @@ Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
   the record must say where that instruction was given.
 - Apply the engineering directive
   Purpose before proxy, Charter's
-  [`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml):
+  [`DIRECTIVE_056`](https://github.com/open-kitty/open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml):
   practices serve their benefits, and observable adherence is not a
   substitute for them. Where other guidance conflicts with it, it prevails
   ([repository governance](docs/operations/repository-governance.md#engineering-directive);

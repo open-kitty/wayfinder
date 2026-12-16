@@ -28,7 +28,7 @@ related:
 ## Status
 
 Accepted on 2026-12-11 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
-holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
+holder of the role per [`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
 four decisions this record carries were approved by the Architect in the
 [disposition of 11 December 2026](../context/architect-disposition-2026-12-11-hidden-treasure.md),
 which closes: "The four decisions and supplementary directions above are
@@ -49,7 +49,7 @@ record. The Architect confirmed the record in the
 [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
 of 11 December 2026, section 2.1, in these words: "ADR-0005 is confirmed."
 The disposition asks that the confirmation be recorded against pull request
-[spec-kitty/wayfinder#28](https://github.com/spec-kitty/wayfinder/pull/28),
+[open-kitty/wayfinder#28](https://github.com/open-kitty/wayfinder/pull/28),
 which introduces this record.
 
 In a separate answer of the same day (answer 2) the Architect ruled that
@@ -64,7 +64,7 @@ section 1, require. No decision text changed.
 
 | Date | Correction | Where |
 |---|---|---|
-| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
 

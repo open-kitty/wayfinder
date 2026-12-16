@@ -72,7 +72,7 @@ intended model. Wayfinder references such evidence where it helps explain a
 choice and does not maintain descriptions of implementations
 ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), decision 2).
 What has been observed so far is listed under
-[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
+[research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md).
 
 ## Testing a line of reasoning
 

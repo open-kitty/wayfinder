@@ -33,20 +33,20 @@ related:
 ## Status
 
 Accepted on 2026-12-01 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
-holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
+holder of the role per [`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
 Architect first approved the record in principle, "subject to final
 inspection and explicit acceptance of the wording"
 ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
 section 1), and then gave the acceptance in these words, to the coordinating
 agent session, in the preparation of
-[spec-kitty/wayfinder#6](https://github.com/spec-kitty/wayfinder/pull/6):
+[open-kitty/wayfinder#6](https://github.com/open-kitty/wayfinder/pull/6):
 "Agreed on ADR. You may mark ready."
 ([record](../context/architect-acceptance-2026-12-01-adr-0004.md))
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2 asks
 for confirmation in the pull request that introduces the record. The Architect
 confirmed the acceptance on 2026-12-01 in the maintainer landing pass of
-[#6](https://github.com/spec-kitty/wayfinder/pull/6), and this is recorded in
-[this comment](https://github.com/spec-kitty/wayfinder/pull/6#issuecomment-7328376560).
+[#6](https://github.com/open-kitty/wayfinder/pull/6), and this is recorded in
+[this comment](https://github.com/open-kitty/wayfinder/pull/6#issuecomment-7328376560).
 
 > Note, 11 December 2026: Part A is qualified by
 > [ADR-0005](./0005-problem-space-direction-and-authority-over-meanings.md)
@@ -86,7 +86,7 @@ section 1, require. No decision text changed.
 | 2026-12-11 | The pointer note to ADR-0005 added to Status, on the Architect's instruction given in answer to Operation Clear Deck's referral. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
-| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-01), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-01), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
 
@@ -184,7 +184,7 @@ release scope and component boundaries."
 - **Activation authority.** "Do not treat ADR-0004 as implicitly resolving the
   conflicting records concerning activation authority." The passages of those
   records are set out, without a reconciliation, in the
-  [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
+  [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 - **Allocation.** It assigns no logical responsibility to any component.
   Allocation stays open
   ([D-05](../plans/open-decisions.md#left-to-solution-design)).
@@ -320,4 +320,4 @@ strategic decision and the broader architectural principle".
   (approval) and §7 (component authority).
 - [Logical architecture](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation),
   "Contracts and the direction of adaptation".
-- [The activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
+- [The activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).

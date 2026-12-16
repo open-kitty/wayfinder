@@ -55,9 +55,9 @@ here is a candidate, an option or a question for the session.
 | Source | Revision | Role here |
 |---|---|---|
 | The design proposal and its illustrations | [source record](../../context/charter-composition-proposal.md) | The subject |
-| The Wayfinder charter proposal trial | [`docs/research/wayfinder-charter-proposal-trial.md`](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md), added in the same pull request, [#7](https://github.com/spec-kitty/wayfinder/pull/7) | Research evidence |
-| Charter service design documentation | `spec-kitty/spec-kitty-charter@5999af1` | The intended direction (evidence of Charter's design, not Wayfinder architecture) |
-| Open Packs model and content | `spec-kitty/spec-kitty-open-packs@88c38e6` | The aligned packs (evidence) |
+| The Wayfinder charter proposal trial | [`docs/research/wayfinder-charter-proposal-trial.md`](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md), added in the same pull request, [#7](https://github.com/open-kitty/wayfinder/pull/7) | Research evidence |
+| Charter service design documentation | `open-kitty/spec-kitty-charter@5999af1` | The intended direction (evidence of Charter's design, not Wayfinder architecture) |
+| Open Packs model and content | `open-kitty/open-packs@88c38e6` | The aligned packs (evidence) |
 | Wayfinder principles, domain language and research | `main` at `b5638e8` | Architectural context |
 
 The Legacy CLI is not treated as a compatibility requirement. Where it
@@ -68,7 +68,7 @@ appears, it is evidence of what the trial exercised.
 - No Charter was activated, no interview answers were synthesised, and no Op
   was opened for this work.
 - Nothing was written to any repository other than Wayfinder.
-- The charter proposed in [#7](https://github.com/spec-kitty/wayfinder/pull/7)
+- The charter proposed in [#7](https://github.com/open-kitty/wayfinder/pull/7)
   is not adopted. It is referred to only as research evidence and a candidate
   configuration.
 - Where a choice needs the Architect's preference, it is left as a question.

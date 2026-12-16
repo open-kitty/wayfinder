@@ -41,7 +41,7 @@ Sibling lines: [architectural review](./architectural-review.md),
 
 ## Pins and labels
 
-- Core, `spec-kitty/spec-kitty`, at
+- Core, `open-kitty/spec-kitty`, at
   `b7b31eceeb1a84342a4707726191bd95f5b69356` (`main`, 11 December 2026).
   Paths are cited as `path:line` under this pin unless a branch is named.
 - Comparison pin: Core at `7b376ae019` (10 December 2026), the pin of

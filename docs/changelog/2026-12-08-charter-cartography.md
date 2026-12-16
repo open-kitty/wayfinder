@@ -45,15 +45,15 @@ section.
   discipline, the coordinating agent's witness account, the intervention
   horizons U0 to U4, and the Charter urgency assessments as an evidence
   question.
-- **[Charter's collaboration contracts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-collaboration.md)**:
+- **[Charter's collaboration contracts](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/charter-collaboration.md)**:
   what Charter and its six neighbours contribute and rely on, candidate
   exchanges, six material interactions and six diagrams.
-- **[Charter scenarios and counterexamples](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md)**:
+- **[Charter scenarios and counterexamples](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md)**:
   the twelve scenarios the commission names, with illustrative non-software
   examples marked as such, and counterexamples where strictness is
   legitimate.
 - **Questions DA-22 to DA-33** on the
-  [questions page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#raised-by-the-commission-of-8-december-2026),
+  [questions page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#raised-by-the-commission-of-8-december-2026),
   and a reading of how the 8 December direction bears on eight earlier ones.
 - **Exchanges X-36 to X-50** in the
   [collaboration catalogue](../architecture/domain/collaboration-catalogue.md).
@@ -67,12 +67,12 @@ section.
 - **[Glossary](../context/glossary.md)**: a fourth sense of "Charter";
   sections on values and creeds, enforcement and adherence, evolutionary
   assessment and research vocabulary; a table of where definitions disagree.
-- **[Complementary perspectives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md)**:
+- **[Complementary perspectives](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md)**:
   six perspectives instead of four, with the earlier position kept.
 - **[Capabilities and realisations](../architecture/domain/capabilities-and-realisations.md)**:
   an existing Charter correlation, replacing the earlier deferral, which is
   quoted; CH-3 and CH-4 now cite the service.
-- **[Charter](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)**: dated notes where the evidence
+- **[Charter](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)**: dated notes where the evidence
   of 6 December made statements inaccurate.
 - Hubs, source-record indexes and the sidebar list the new pages.
 
@@ -119,7 +119,7 @@ section.
   known only from the transfer archive.
 - ADR-0004 is now named Accepted in the handbook.
 - The Architect confirmed publishing the witness account and the Crime Scene
-  summaries ([pull request #23](https://github.com/spec-kitty/wayfinder/pull/23#issuecomment-7542888919)).
+  summaries ([pull request #23](https://github.com/open-kitty/wayfinder/pull/23#issuecomment-7542888919)).
 - A review in three lenses (governance and sources, architectural coherence,
   site and publish safety) found no boundary breach; the site builds and its
   link and navigation checks pass. The Mermaid diagrams were not parsed by a

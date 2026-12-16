@@ -39,7 +39,7 @@ related:
 > track later decisions.
 >
 > **Confirmed by the Architect** on 14 December 2026, in a
-> [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248): the commission and its three
+> [comment on pull request 53](https://github.com/open-kitty/wayfinder/pull/53#issuecomment-7712297248): the commission and its three
 > supplements are the Architect's decisions. "Passages these records
 > support may be marked Decided." The paragraphs below describe the
 > record as it was received, before that confirmation. On its strength
@@ -89,7 +89,7 @@ related:
 **Commissioned by:** The Architect
 **Architectural liaison:** [the Architect's delegate]
 **Date:** 14 December 2026
-**Target repository:** `spec-kitty/wayfinder`
+**Target repository:** `open-kitty/wayfinder`
 **Nature:** Architectural formalisation, grounding, documentation reconciliation and visualisation
 
 ## 1. Commission

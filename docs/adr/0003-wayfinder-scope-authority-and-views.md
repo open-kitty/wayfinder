@@ -23,14 +23,14 @@ related:
 ## Status
 
 Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
-holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
+holder of the role per [`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
 Architect gave the acceptance explicitly, as
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
 requires, in the maintainer landing pass of
-[spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3), in
+[open-kitty/wayfinder#3](https://github.com/open-kitty/wayfinder/pull/3), in
 these words, given to the coordinating agent session: "approve 0003, update,
 run review squad, merge". The session recorded them on that pull request
-([comment](https://github.com/spec-kitty/wayfinder/pull/3#issuecomment-7263134269)).
+([comment](https://github.com/open-kitty/wayfinder/pull/3#issuecomment-7263134269)).
 
 **Editorial corrections.** Recorded as the Architect's
 [rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
@@ -39,7 +39,7 @@ section 1, require. No decision text changed.
 | Date | Correction | Where |
 |---|---|---|
 | 2026-12-11 | The target of the D-03 link in References changed to `#settled-earlier`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
-| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
 

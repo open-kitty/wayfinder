@@ -40,7 +40,7 @@ Round 2. Read-only, with the same boundaries as round 1. The original `report.md
 
 They were used as pointers and corroboration, never as a source of truth. Every claim relied on was checked against core at `f8affddd`.
 
-**Limit.** Attaching `spec-kitty/wayfinder` read-only was refused by this session's permission policy. The IL dossier (`docs/research/independent-lives/`, including its probes and `relayed-release-assurance-findings.md`) was therefore **not read**. Claims that exist only in that dossier are marked unverifiable.
+**Limit.** Attaching `open-kitty/wayfinder` read-only was refused by this session's permission policy. The IL dossier (`docs/research/independent-lives/`, including its probes and `relayed-release-assurance-findings.md`) was therefore **not read**. Claims that exist only in that dossier are marked unverifiable.
 
 **Probes this round.** All ran in a separate clone under the session scratchpad, which was removed afterwards.
 

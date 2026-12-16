@@ -50,7 +50,7 @@ architecture (a proposal here), or by accepting it explicitly.
 ## Proposing knowledge
 
 1. Branch from `main` and open a pull request.
-2. Follow the [Doc Kitty convention](https://github.com/spec-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md):
+2. Follow the [Doc Kitty convention](https://github.com/open-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md):
    the section tree, kebab-case file names, one concern per file, full
    frontmatter, relative links inside `docs/`, and links to other repositories
    pinned to a commit.

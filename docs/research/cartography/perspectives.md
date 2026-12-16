@@ -144,7 +144,7 @@ the contract, as the diagram shows. Examining what existing realisations
 contract that already exists in practice. Operation Independent Lives did
 this before any synthesis was drawn, and found the Architect's expectation of
 existing alignment supported within Core "by reading and not by running"
-([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#1-executive-synthesis),
+([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#1-executive-synthesis),
 section 1). So realisation assessment is a peer perspective, and the
 diagram's last step is one use made of all six.
 
@@ -219,7 +219,7 @@ here from other pages. Both are readings, **proposed here**.
 A third candidate is the subject of Wayfinder's own coherence research:
 locally successful work producing a systemic failure. It is evidence, not
 guidance, and is kept under
-[research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
+[research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
 
 ## Where they are exercised
 

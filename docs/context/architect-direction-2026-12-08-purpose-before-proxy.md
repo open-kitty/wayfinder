@@ -30,7 +30,7 @@ related:
 > edited to track later decisions.
 >
 > **Its home since 2026-12-10.** The directive landed in Charter's foundation
-> pack as [`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml),
+> pack as [`DIRECTIVE_056`](https://github.com/open-kitty/open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml),
 > at open-packs commit `f3349a75`. Its wording there matches the text below;
 > the pack sets each rule out with its section label as a prefix.
 

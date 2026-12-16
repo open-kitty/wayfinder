@@ -32,7 +32,7 @@ related:
 > text carries. The texts are otherwise unchanged, with one kind of
 > exception: designations of agents, sessions and roles are replaced by
 > neutral phrases in square brackets, as for earlier records
-> ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > This page ratifies nothing, changes no status and is not edited to track
 > later decisions.
 >
@@ -54,7 +54,7 @@ related:
 > the matters it leaves open on the
 > [worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026);
 > the commission and findings it refers to, as historical research, in the
-> [productivity stack record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md).
+> [productivity stack record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md).
 
 ## Part 1 — Supplementary instruction — Sense-making foundation
 

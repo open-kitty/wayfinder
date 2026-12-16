@@ -70,7 +70,7 @@ proposal's illustration: "Decision authority: unresolved; nothing activated."
 **Decided:** nothing. This is the counter-scenario to the trial. There, the
 agent synthesised every answer, composed by activating, and presented its own
 choices as "open choices with recommended answers"
-([trial](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
+([trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
 P-1, P-2, F-10).
 
 ## S3. A publishing house, in conversation

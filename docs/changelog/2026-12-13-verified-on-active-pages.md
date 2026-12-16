@@ -13,13 +13,13 @@ related:
 
 # 2026-12-13 — A verified stamp on every active page
 
-On the Architect's instruction, given in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)) on 2026-12-13, in the Architect's words:
+On the Architect's instruction, given in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)) on 2026-12-13, in the Architect's words:
 "enforce verified on active pages through that follow-up PR".
 
 ## Added
 
 - **The docs charter,
-  [`docs/_meta/charter.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/charter.yaml).**
+  [`docs/_meta/charter.yaml`](https://github.com/open-kitty/wayfinder/blob/main/docs/_meta/charter.yaml).**
   It requires `verified` on every page whose `doc_status` is `active`, with
   Doc Kitty's `required_fields.when_status` (from 0.8.0). The `docs-validate`
   frontmatter check and the site build both fail without it. The check is for
@@ -59,5 +59,5 @@ On the Architect's instruction, given in the dispatching session ([recorded on t
   change itself.
 - The instruction was cited only by a session identifier, which a reader
   of the repository cannot open. It is now
-  [recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589),
+  [recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589),
   and the correction logs and this entry cite that record.

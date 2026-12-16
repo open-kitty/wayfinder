@@ -89,11 +89,11 @@ correct statement of its scope.** Several things can be left alone
 
 | Repository | Revision | Committed | Against |
 |---|---|---|---|
-| [spec-kitty/spec-kitty](https://github.com/spec-kitty/spec-kitty/tree/55a30704515e71ce613df58826d13754aef7ccee) (Core) | `55a30704515e` | 14 Dec 2026, 11:57 UTC | The direction check's `4b9b2852379b`: 58 commits, 188 files, +3,332 / −2,966 [O] |
-| [spec-kitty/spec-kitty-charter](https://github.com/spec-kitty/spec-kitty-charter/tree/0d08a187a71093e9760aeee81e12eaf6552f7d51) (Charter) | `0d08a187a710` | 14 Dec 2026, 11:56 UTC | The direction check's `b03865580a35`: 2 pull requests (#770, #771), 49 files [O] |
-| [spec-kitty/spec-kitty-open-packs](https://github.com/spec-kitty/spec-kitty-open-packs/tree/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee) | `fbc03a45e9cb` | 13 Dec 2026, 22:11 UTC | Not in the direction check; read whole, with pull requests #383 to #402 |
-| [spec-kitty/spec-kitty-events](https://github.com/spec-kitty/spec-kitty-events/tree/86df42496c945afbc9cf9c55063edcb431db72ed) | `86df42496c94` | 10 Dec 2026 | Not in the direction check; decision-point and admissibility semantics only |
-| spec-kitty/wayfinder | `c390458e21f4` | 14 Dec 2026, 12:03 UTC | — |
+| [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty/tree/55a30704515e71ce613df58826d13754aef7ccee) (Core) | `55a30704515e` | 14 Dec 2026, 11:57 UTC | The direction check's `4b9b2852379b`: 58 commits, 188 files, +3,332 / −2,966 [O] |
+| [open-kitty/spec-kitty-charter](https://github.com/open-kitty/spec-kitty-charter/tree/0d08a187a71093e9760aeee81e12eaf6552f7d51) (Charter) | `0d08a187a710` | 14 Dec 2026, 11:56 UTC | The direction check's `b03865580a35`: 2 pull requests (#770, #771), 49 files [O] |
+| [open-kitty/open-packs](https://github.com/open-kitty/open-packs/tree/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee) | `fbc03a45e9cb` | 13 Dec 2026, 22:11 UTC | Not in the direction check; read whole, with pull requests #383 to #402 |
+| [open-kitty/spec-kitty-events](https://github.com/open-kitty/spec-kitty-events/tree/86df42496c945afbc9cf9c55063edcb431db72ed) | `86df42496c94` | 10 Dec 2026 | Not in the direction check; decision-point and admissibility semantics only |
+| open-kitty/wayfinder | `c390458e21f4` | 14 Dec 2026, 12:03 UTC | — |
 
 **Landing status checked** [O]. Wayfinder pull request 49 (the
 [direction check](../direction-check-2026-12-14.md)) merged at 07:59 UTC
@@ -140,7 +140,7 @@ are [S].
 ### Limits
 
 - **Charter's tracker was not readable.** `gh api` answered 403 for
-  spec-kitty/spec-kitty-charter. Epic 768 is known here only as the
+  open-kitty/spec-kitty-charter. Epic 768 is known here only as the
   dispatching session relayed it after these findings were formed,
   "near verbatim", fetched by it at 12:15 UTC on 14 December [T]: open,
   with sub-issues 13, 73, 76, 127, 128, 130, 133, 452 and 724. The
@@ -184,7 +184,7 @@ is a precedent worth noting: a dormant integration seam kept "for
 later" was judged not worth keeping.
 
 **The #7908 guarantee is stated where an integration can use it.** [O]
-[`tests/charter/test_context_policy_summary_complete.py`](https://github.com/spec-kitty/spec-kitty/blob/55a30704515e71ce613df58826d13754aef7ccee/tests/charter/test_context_policy_summary_complete.py)
+[`tests/charter/test_context_policy_summary_complete.py`](https://github.com/open-kitty/spec-kitty/blob/55a30704515e71ce613df58826d13754aef7ccee/tests/charter/test_context_policy_summary_complete.py)
 opens: "The guarantee, stated at the public command surface so it
 survives a reimplementation of the rendering: the governance context an
 agent receives is complete, or it is visibly marked incomplete, naming
@@ -209,7 +209,7 @@ generated client").
 At `55a30704`:
 
 - [O] The module's own text,
-  [`src/charter/offering/api.py`](https://github.com/spec-kitty/spec-kitty/blob/55a30704515e71ce613df58826d13754aef7ccee/src/charter/offering/api.py):
+  [`src/charter/offering/api.py`](https://github.com/open-kitty/spec-kitty/blob/55a30704515e71ce613df58826d13754aef7ccee/src/charter/offering/api.py):
   "`charter/offering/api.py` exists **for the charter facades**, not as
   a runtime door … Runtime code under `src/specify_cli/` must NOT
   `from charter.offering.api import …` directly; the charter facades
@@ -341,7 +341,7 @@ governance comes from.
   the contract.
 - `enforcement` is authored directive data, served as it is. [O] The
   contract: "Charter emits no permission"
-  ([`EffectiveApplicability.yaml`](https://github.com/spec-kitty/spec-kitty-charter/blob/0d08a187a71093e9760aeee81e12eaf6552f7d51/contracts/charter/schemas/EffectiveApplicability.yaml)).
+  ([`EffectiveApplicability.yaml`](https://github.com/open-kitty/spec-kitty-charter/blob/0d08a187a71093e9760aeee81e12eaf6552f7d51/contracts/charter/schemas/EffectiveApplicability.yaml)).
 - Tokens are digests the deployer configures. Scopes name operations,
   not organisational roles. There is no issuer.
 - [P] Resolution is deterministic under shuffled inputs and generated
@@ -400,7 +400,7 @@ selection. It does not touch offering reads.
 
 [O] Charter's contract separates adoption, force and applicability as
 "three facts" (scenario at
-[`applicable-environments.feature:165`](https://github.com/spec-kitty/spec-kitty-charter/blob/0d08a187a71093e9760aeee81e12eaf6552f7d51/contracts/charter/scenarios/applicable-environments.feature#L165)):
+[`applicable-environments.feature:165`](https://github.com/open-kitty/spec-kitty-charter/blob/0d08a187a71093e9760aeee81e12eaf6552f7d51/contracts/charter/scenarios/applicable-environments.feature#L165)):
 a required directive reads `state: active`, `enforcement: required`,
 `applicability: inapplicable`. "Inapplicability changes neither the
 adoption nor the force, and is no exemption." [S] Facts the composer
@@ -501,7 +501,7 @@ direction, practised.
 ### A-6. A relationship that carries adoption
 
 [O] The Open-Packs glossary defines `requires`
-([`spec-kitty-core.glossary.yaml:859`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee/packs/foundation/glossaries/spec-kitty-core.glossary.yaml#L859)):
+([`spec-kitty-core.glossary.yaml:859`](https://github.com/open-kitty/open-packs/blob/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee/packs/foundation/glossaries/spec-kitty-core.glossary.yaml#L859)):
 "A directional DRG relation marking a mandatory prerequisite … Charter
 context resolution for an action follows `requires` edges transitively,
 with no hop limit, and activating the source pulls the target in. The
@@ -574,7 +574,7 @@ Charter's authoritative answer. It needs no change to pack data now.
   Scout rule and tidy-first (Martin, Beck), F.I.R.S.T., several
   refactorings from Fowler's catalogue.
 - [O] One fidelity error:
-  [`secure-design-checklist.tactic.yaml:5`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee/packs/foundation/tactics/secure-design-checklist.tactic.yaml#L5)
+  [`secure-design-checklist.tactic.yaml:5`](https://github.com/open-kitty/open-packs/blob/fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee/packs/foundation/tactics/secure-design-checklist.tactic.yaml#L5)
   attributes "nine foundational secure design principles" including
   Defense in Depth to Saltzer and Schroeder. [M] Their paper gives
   eight, and Defense in Depth is not one of them.
@@ -598,7 +598,7 @@ check of who may emit what, and `force` with any non-blank actor and
 reason bypasses the lane check and guards.
 
 **A-8.** [O] The decision-point reducer has an "authority policy"
-([`decisionpoint.py:639`](https://github.com/spec-kitty/spec-kitty-events/blob/86df42496c945afbc9cf9c55063edcb431db72ed/src/spec_kitty_events/decisionpoint.py#L639)):
+([`decisionpoint.py:639`](https://github.com/open-kitty/spec-kitty-events/blob/86df42496c945afbc9cf9c55063edcb431db72ed/src/spec_kitty_events/decisionpoint.py#L639)):
 a resolved or overridden decision "requires actor_type='human',
 authority_role='mission_owner', and mission_owner_authority_flag=True".
 Every one of those is a field of the event being checked. [I] The

@@ -23,7 +23,7 @@ related:
 > that prepared the [domain architecture pages](../architecture/domain/README.md).
 > It names the Architect as commissioner, and the Architect and an adviser as
 > design contributors. The Architect has since stated ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) that the advisers'
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)) that the advisers'
 > designations are not pertinent to Wayfinder; they are replaced by neutral
 > phrases in square brackets, marked in place. The text is otherwise
 > unchanged, except that:
@@ -47,7 +47,7 @@ related:
 Commissioned by: Architect
 Design contributors: Architect and [an adviser]
 Date: 7 December 2026
-Repository: spec-kitty/wayfinder
+Repository: open-kitty/wayfinder
 Nature of undertaking: Architectural documentation and conceptual elaboration
 
 ### 1. Objective

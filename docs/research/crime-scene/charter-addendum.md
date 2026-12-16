@@ -50,7 +50,7 @@ against charter and labelled **corroborated**, **contradicted**, **refined** or 
 
 **Limits.**
 
-- `spec-kitty/wayfinder` could not be attached: the permission classifier refused the read-only add. The Wayfinder
+- `open-kitty/wayfinder` could not be attached: the permission classifier refused the read-only add. The Wayfinder
   dossiers behind the write-ups (synthesis, WP reports, the C1 matrix, reviews) were therefore not read. Claims that
   rest only on them are marked unverifiable.
 - The GitHub API is not enabled for `spec-kitty-open-packs`. Open-packs text was read from a local clone at `88c38e6`.

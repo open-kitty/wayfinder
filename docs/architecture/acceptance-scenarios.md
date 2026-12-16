@@ -129,4 +129,4 @@ authority from mandatory manual approval at every step.
 - [Untangled Kitty acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md):
   the journeys, their criteria and the desiderata.
 - The wording of this page before 11 December 2026 is preserved at
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/acceptance-scenarios.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/acceptance-scenarios.md).

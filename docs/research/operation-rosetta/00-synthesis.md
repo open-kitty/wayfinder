@@ -35,12 +35,12 @@ Synthesis of the nine researcher reports R1 to R9. Research evidence only.
 
 | Repo | Role | Revision |
 |---|---|---|
-| spec-kitty/spec-kitty-charter | Charter service: Java service, contracts, design docs | acb4b140b |
-| spec-kitty/spec-kitty-open-packs | pack sources | f608be11b |
+| open-kitty/spec-kitty-charter | Charter service: Java service, contracts, design docs | acb4b140b |
+| open-kitty/open-packs | pack sources | f608be11b |
 | spec-kitty/spec-kitty-pack-composer | pack composer | d40a8bac2 |
-| spec-kitty/wayfinder | intended architecture knowledge base | 0c1b32965 |
-| spec-kitty/spec-kitty | Core CLI; consumer; holds the Python charter | 5b8f2318c |
-| spec-kitty/spec-kitty-events | consumer contracts | 1774473df |
+| open-kitty/wayfinder | intended architecture knowledge base | 0c1b32965 |
+| open-kitty/spec-kitty | Core CLI; consumer; holds the Python charter | 5b8f2318c |
+| open-kitty/spec-kitty-events | consumer contracts | 1774473df |
 | sddevelopment-be/quickstart_agent-augmented-development | historical origins | 141d273c7 |
 
 **Authority order (Amendment 1).** The Charter service's design documents are the primary source of intended semantics, each subject to its own status (proposed, accepted, superseded, draft). Historical Core documents and the original stack give provenance only. An implementation limitation is not evidence against the intended model. Conflicting documents are reported as ambiguity; no winner is picked.

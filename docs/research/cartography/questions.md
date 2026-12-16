@@ -608,7 +608,7 @@ Complexity Accumulation be one term?
 *Assumed meanwhile:* both urgency assessments stand side by side; no
 remediation is initiated here.
 
-*Updated 2026-12-09, with the [Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md):*
+*Updated 2026-12-09, with the [Crime Scene dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md):*
 the bypass concern was one of the Charter stream's two U0 flags, revised after
 review to U2 at evidence level E4 (14 of about 243 merges bypassed the check,
 2 ended red, none since 13 November). Both assessments therefore concern the
@@ -667,7 +667,7 @@ Operation Hidden Treasure, commissioned the same day
 ([commission](../../context/architect-direction-2026-12-11-hidden-treasure.md)),
 reviewed these pages and assessed the existing ecosystem against them. It
 adds no `DA-` or `UK-` number. What it returns to the worklist is on its
-[architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md):
+[architectural feedback](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md):
 proposed refinements, the open topics its evidence narrows, the decisions
 that remain the Architect's, and the questions it judges unnecessary. It is
 research evidence and recommendation; nothing in it is ratified.

@@ -126,7 +126,7 @@ architecture.
 | **Open decisions** | The consequential decisions not yet taken, in one worklist. | [Open decisions](./plans/open-decisions.md) |
 | **Source records** | Commissions, directions and debriefs, kept as given. | [Source records](./context/founding-sources.md) |
 | **Reusable guidance** | How to design, reason with evidence and keep distinctions. | [Design handbook](./handbook/README.md), [Methodology](./context/methodology.md) |
-| **History and evidence** | Earlier descriptions, reviews, reconciliation records and observations of existing implementations, kept as written. They explain; they do not bind. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
+| **History and evidence** | Earlier descriptions, reviews, reconciliation records and observations of existing implementations, kept as written. They explain; they do not bind. | [Research evidence](https://github.com/open-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
 
 An earlier formulation does not keep authority because it was kept
 ([Historical Calcification](./handbook/failure-patterns.md#historical-calcification)).
@@ -160,7 +160,7 @@ and to agents, with no integration with Charter.
 | Roadmap | Communicate meaningful increments, dependencies, and learning opportunities. | [Roadmap](./plans/roadmap.md) |
 | Component-local design | Establish how individual responsibilities are realised. | Each component's own repository |
 | Operational coordination | Organise and execute actual work. | Each component's own tracker and tools |
-| Research evidence | Inform and challenge our understanding without acquiring normative authority. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+| Research evidence | Inform and challenge our understanding without acquiring normative authority. | [Research evidence](https://github.com/open-kitty/wayfinder/tree/main/docs/research/) |
 
 The first two columns are the Architect's words
 ([direction of 2026-12-01](./context/architect-direction-2026-12-01-coherence.md),
@@ -174,7 +174,7 @@ should be a compass, not a railway track."
 | **How we design** | The [design handbook](./handbook/) |
 | **What we have designed** | [Architecture](./architecture/), with the vision, principles and glossary in [Context](./context/) and the open decisions in [Plans](./plans/) |
 | **What we have decided** | The accepted [decision records](./adr/) |
-| **What we have observed** | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/): records and findings about existing implementations |
+| **What we have observed** | [Research evidence](https://github.com/open-kitty/wayfinder/tree/main/docs/research/): records and findings about existing implementations |
 
 ## Where to go next
 
@@ -183,7 +183,7 @@ should be a compass, not a railway track."
 | What Spec Kitty is for | [Vision](./context/vision.md) |
 | How Wayfinder works: the methodology | [Methodology (OCDD)](./context/methodology.md), [OCDD in practice](./context/methodology-in-practice.md) |
 | Undertakings, coordination arrangements, Work Packages and attempts | [Undertakings and coordination](./architecture/domain/undertakings-and-coordination.md), [Work Packages, attempts and contributions](./architecture/domain/work-packages-and-execution.md) |
-| Earlier descriptions and how the current understanding came about | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), starting with the [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
+| Earlier descriptions and how the current understanding came about | [Research evidence](https://github.com/open-kitty/wayfinder/tree/main/docs/research/), starting with the [record of the reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
 | The logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
 | Who is the authority for each operational fact, and worked collaborations | [Information ownership](./architecture/domain/information-ownership.md) |
 | What an arrangement declares it provides | [Arrangement statements](./architecture/arrangement-statements.md) |
@@ -209,7 +209,7 @@ section 4). Three kinds of knowledge follow from that:
 |---|---|
 | Ratified architectural intent | The accepted [decision records](./adr/README.md): ADR-0001, ADR-0003, ADR-0004 and ADR-0005 |
 | Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and any proposed [decision record](./adr/) |
-| Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
+| Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 
 **View and authority.** Each page states its view (domain decomposition,
 bounded contexts, logical architecture) and its authority (candidate or
@@ -229,12 +229,12 @@ current.
   listed with the Architect's later directions and the design proposals in
   [source records](./context/founding-sources.md).
 - Convention: Doc Kitty
-  [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md)
+  [`docs/context/convention.md`](https://github.com/open-kitty/doc-kitty/blob/c43678ef2d58149530b472b3bd3f5300a8fcd295/docs/context/convention.md)
   at commit `c43678e` (Doc Kitty v0.8.0).
 - Historical evidence: the architecture-recovery investigation in
-  [`spec-kitty/spec-kitty`](https://github.com/spec-kitty/spec-kitty/tree/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28)
+  [`open-kitty/spec-kitty`](https://github.com/open-kitty/spec-kitty/tree/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28)
   at commit `b77416b`. It is evidence, not design, and it stays there.
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md) for issues, proposals and approval.
+See [CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md) for issues, proposals and approval.

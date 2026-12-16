@@ -25,7 +25,7 @@ related:
 > The three diagrams are redrawn as Mermaid. Adviser and operator
 > designations are replaced by neutral words in square brackets, on the
 > Architect's instruction recorded on
-> [pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)
+> [pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)
 > of this repository. The name of the system the debrief was kept in is
 > replaced by "[an external knowledge store]": on 8 December 2026, in the
 > session that carried out

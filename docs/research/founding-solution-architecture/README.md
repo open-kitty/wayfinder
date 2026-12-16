@@ -52,8 +52,8 @@ kept as a [candidate realisation](../../architecture/candidate-realisations.md).
 
 The quality attributes and the acceptance scenarios were rewritten in place
 and are not copied. Their earlier text is at revision `173498b`:
-[quality attributes](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/quality-attributes.md),
-[acceptance scenarios](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/acceptance-scenarios.md).
+[quality attributes](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/quality-attributes.md),
+[acceptance scenarios](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/acceptance-scenarios.md).
 
 ## How the pages are kept
 

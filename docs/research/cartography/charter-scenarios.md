@@ -84,9 +84,9 @@ They are "exploratory categories, not a ratified universal hierarchy".
 |---|---|---|
 | The Architect's examples of 8 December (unsigned commits, model names, manufactured test-first, structural refactoring tests, getter/setter tests, linear history) | **Reported observation** | "These are reported observations, not independently inspected incidents" (transfer archive, `sources/wayfinder.md` § Proportionate enforcement and purpose fidelity — 8 December). |
 | The coordinating agent's witness account (exported 8 December 2026; roughly three weeks of dispatching work across four repositories; see the [research programme](../../plans/research-programme.md#the-coordinating-agents-witness-account)) | Mostly E1 to E2, a few E4, as the witness grades them | E1: an artefact seen. E2: a purpose mismatch inferred in context. E4: rework or delay actually incurred. E3 was not defined in the archive; the Crime Scene synthesis gives the scale (see the next row). "I have **not** measured frequencies, so nothing below is a prevalence claim." The witness enforced several of the rules itself and says this biases it "toward noticing their cost" (transfer archive, `sources/supporting/orchestrator-friction-analysis.md`, header and § 7). |
-| The Core investigation and the Charter investigation (8 December), together Operation Crime Scene | **Research evidence**, reviewed in two rounds by a separate reviewer subagent with a fresh brief, run from the same session (see the [synthesis, section 7.6](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)); not reviewed by the Architect | The archive held only a **loading summary** of each. *Updated 2026-12-09:* the full reports, reviews, round-2 addenda and a [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) are in the [Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md); its corrected findings take precedence, and corrected figures are given below. It names the commission's hypotheses H1 (procedural proxy) to H6 (reinforcing deterioration). It gives the evidence levels as the researchers used them: E0 reported only, E1 a suspicious artefact, E2 a purpose mismatch in context, E3 history links the artefact to proxy behaviour, E4 a material consequence shown, E5 recurrence across independent cases. U0 to U4 are not defined in the research files. No session transcripts; association is not causation; targeted samples are not prevalence. |
+| The Core investigation and the Charter investigation (8 December), together Operation Crime Scene | **Research evidence**, reviewed in two rounds by a separate reviewer subagent with a fresh brief, run from the same session (see the [synthesis, section 7.6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)); not reviewed by the Architect | The archive held only a **loading summary** of each. *Updated 2026-12-09:* the full reports, reviews, round-2 addenda and a [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) are in the [Crime Scene dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md); its corrected findings take precedence, and corrected figures are given below. It names the commission's hypotheses H1 (procedural proxy) to H6 (reinforcing deterioration). It gives the evidence levels as the researchers used them: E0 reported only, E1 a suspicious artefact, E2 a purpose mismatch in context, E3 history links the artefact to proxy behaviour, E4 a material consequence shown, E5 recurrence across independent cases. U0 to U4 are not defined in the research files. No session transcripts; association is not causation; targeted samples are not prevalence. |
 | First Light reconnaissance, cited below as "reconnaissance" (6 December; `spec-kitty-charter` `main` at `80f820fa`, release rc.3). Its limitations L1 to L9 are numbered in the consumer evidence v2 (transfer archive, `sources/supporting/operation-first-light-delivery-mapping-v2.md` § 2.2). | **Inspected** and run (its tags OBS and SRC) | One investigator per strand; the composition verdicts were not independently reviewed at that stage (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` § Limits and uncertainties). Historical, not current operational qualification. |
-| Operation Rosetta, cited as R4 and R8 (`spec-kitty-charter` at `acb4b140b`) | **Inspected** by reading; the service was not run | [R8](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md) in Wayfinder's research. |
+| Operation Rosetta, cited as R4 and R8 (`spec-kitty-charter` at `acb4b140b`) | **Inspected** by reading; the service was not run | [R8](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md) in Wayfinder's research. |
 | The directive "Purpose before proxy" | **Direction** of 8 December, recorded in the [source record](../../context/architect-direction-2026-12-08-purpose-before-proxy.md) | Quoted from that record: "Engineering practices exist to realise benefits. Observable adherence is not a substitute for those benefits." The record ratifies nothing and changes no status. |
 
 Pull request and commit numbers below belong to other repositories. They are
@@ -270,7 +270,7 @@ and enforcement.
   vestigial; it stopped around 21 November. No repository rule required
   signing. In Core, signing rework is not corroborated in the repository (E0,
   "not found by this method"). The synthesis keeps both readings
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#71-signing-both-readings-and-why-they-differ),
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#71-signing-both-readings-and-why-they-differ),
   section 7.1; charter report I-01; core report E-12).
 
 **A non-software example** (illustrative, proposed here). A kitchen's
@@ -354,14 +354,14 @@ in [Charter's collaboration contracts](./charter-collaboration.md#observation-de
 - Core investigation (loading summary): "H1 · E3 retro-ordered red-first: 2 of
   122". *Updated 2026-12-09:* H1 is the commission's "procedural proxy"
   hypothesis, and E3 means that history links the artefact to proxy
-  behaviour ([Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated)).
+  behaviour ([Crime Scene dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated)).
   The figure stands after review: 2 of 122 paired test commits were authored
   after their fix and ordered before it. A probed one was "genuinely red at
   its commit and green after the fix"; the review calls that single case
   "Illustrative only". In Charter, red-first claims cannot be read from
   `main`, because the landing regroups commits; 8 of 9 cited red commits
   survive on branches, with no sign of fabrication (E2)
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#72-commit-order-as-evidence-of-test-first),
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#72-commit-order-as-evidence-of-test-first),
   section 7.2).
 - Witness, item L10: red-first was "Useful in #8021 (exactly 7 reds), ritual
   for dependency bumps". "Where a red-first is reconstructed after the fix, H1
@@ -414,7 +414,7 @@ whose consequence is new low-value artefacts. See the
   coverage tests are "essentially absent" in Charter. In Core, six test files
   say they exist for coverage (E2, U4). The two streams' figures were
   measured differently and are not directly comparable
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#4-test-suite-assessment), sections 4
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#4-test-suite-assessment), sections 4
   and 7.3).
 
 **A non-software example** (illustrative, proposed here). A hospital
@@ -468,7 +468,7 @@ misapplications as part of a practice. See the
   use the renamed helpers, so it is "not a rate". After review, Charter's
   retired-name scans are "legitimate guards under the no-legacy rule" (E4);
   their cost lies in scope and routing, and one turned `main` red
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#4-test-suite-assessment), section 4;
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#4-test-suite-assessment), section 4;
   charter report section 10, R6).
 
 **A non-software example** (illustrative, proposed here). A building
@@ -614,7 +614,7 @@ exchanges [X-18 and X-31](../../architecture/domain/collaboration-catalogue.md).
 - **Reproduced**, by probe, in Core's own Python charter rather than the
   service: a deactivation made after a Mission was created changed the next
   context read, "38 directives before, 37 after, with no Mission-level pin
-  consulted" ([Rosetta R4](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md),
+  consulted" ([Rosetta R4](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md),
   F4).
 - **Inspected:** in the service, replacing a whole shared artefact "has no
   upstream-change notice" (limitation L2; transfer archive,
@@ -760,14 +760,14 @@ verification or substantial assurance cost is suspect in itself.
 
 | Case | Source and standing |
 |---|---|
-| A ceiling on git process spawns "caught a 67% git-spawn regression (#8003)". The same check ran only nightly, so its placement delayed the signal. | Witness § 5 and item L11. The Core investigation reports the regression at head (834 against 500) as U1 (loading summary). *Updated 2026-12-09:* E4, U1 after review; the ceiling is "a deliberate proxy whose margin is being eroded by genuine new guard reads", never raised, and the figure of 497 is a forecast ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#6-incident-register), Core E-3). |
+| A ceiling on git process spawns "caught a 67% git-spawn regression (#8003)". The same check ran only nightly, so its placement delayed the signal. | Witness § 5 and item L11. The Core investigation reports the regression at head (834 against 500) as U1 (loading summary). *Updated 2026-12-09:* E4, U1 after review; the ceiling is "a deliberate proxy whose margin is being eroded by genuine new guard reads", never raised, and the figure of 497 is a forecast ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#6-incident-register), Core E-3). |
 | "The origin and CAS discipline prevented the #4996 class of silent overwrites." | Witness § 5. |
 | "Holding #8008 while it was stacked on a stale #7967 avoided landing stale commits." | Witness § 5. |
 | The operator rejected an option on the ground that "a warning alone is not containment". "That is strict and correct." | Witness § 5. |
 | An approval stamp that forces re-review after any later commit: "Legitimate assurance; severity uniform regardless of the diff". | Witness item L1. Legitimate, though its uniform severity is questioned. |
 | Architectural absence tests that "encode an intended boundary". | Witness item A11. |
 | A terminology guard: "Not observed as friction in this period. Cheap." | Witness item A4: "Counterexample (legitimate, low cost)". |
-| "The test suite and the core guarantees are largely sound"; "4 / 5 kernel mutants caught". | Charter investigation, loading summary. *Updated 2026-12-09:* the full report confirms both; the surviving mutant is probably masked upstream (inferred, not run). It lists what must not be weakened, among them the contract compatibility check, the whole-pack round trip and the architecture rules ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#77-can-enforcement-and-verification-costs-be-reduced-without-weakening-guarantees), section 7.7). |
+| "The test suite and the core guarantees are largely sound"; "4 / 5 kernel mutants caught". | Charter investigation, loading summary. *Updated 2026-12-09:* the full report confirms both; the surviving mutant is probably masked upstream (inferred, not run). It lists what must not be weakened, among them the contract compatibility check, the whole-pack round trip and the architecture rules ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#77-can-enforcement-and-verification-costs-be-reduced-without-weakening-guarantees), section 7.7). |
 
 Two further cases show **under-enforcement**, where proportionate means
 stronger or better placed, not weaker:
@@ -784,7 +784,7 @@ stronger or better placed, not weaker:
   and none since 13 November. Removing the bypass outright was withdrawn as
   an option, because it would block every merge during a CI stall. So the
   two assessments concern the same object, on different bases
-  ([charter report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#10-independent-review-originals-and-corrections),
+  ([charter report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#10-independent-review-originals-and-corrections),
   section 10, R1). Neither urgency is adopted here. The disposition is to
   "reconcile earlier bypass concern rather than assume resolved" (transfer
   archive, `sources/wayfinder.md` § Charter — enforcement evidence and
@@ -846,7 +846,7 @@ What the scenarios reveal, as **proposed interpretations** of this page:
   accept deviations" (loading summary). *Updated 2026-12-09:* the full report
   confirms this at E3. Its round-1 reviewer reads the deviation authority as
   "implicit (operator)", and the synthesis keeps both readings
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#9-relationship-to-existing-research),
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#9-relationship-to-existing-research),
   section 9).
 - Does a practice's adherence level belong to the offering, to the selected
   Charter, or to a contextual activation?
@@ -880,13 +880,13 @@ What the scenarios reveal, as **proposed interpretations** of this page:
   assurance checkpoint.
 - Transfer archive, `sources/supporting/crime-scene-core.md` and
   `crime-scene-charter-a7a9fbab.md`: loading summaries only.
-- [Operation Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md): the full reports, reviews,
-  addenda and [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) (added 2026-12-09): research
+- [Operation Crime Scene dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md): the full reports, reviews,
+  addenda and [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) (added 2026-12-09): research
   evidence.
 - Transfer archive, `sources/supporting/operation-first-light-reconnaissance.md`
   and `operation-first-light-delivery-mapping-v2.md` (6 December;
   `spec-kitty-charter` `80f820fa`, rc.3): evidence.
-- [Operation Rosetta R8](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md)
+- [Operation Rosetta R8](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md)
   (`spec-kitty-charter` `acb4b140b`): evidence.
 - Related pages: [Charter domain](../../architecture/domain/charter-domain.md);
   [Charter's collaboration contracts](./charter-collaboration.md);

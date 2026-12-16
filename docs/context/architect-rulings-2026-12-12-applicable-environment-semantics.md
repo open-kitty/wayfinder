@@ -28,7 +28,7 @@ related:
 > unchanged, except that designations of agents and sessions are replaced
 > by neutral phrases in square brackets, as for earlier records ([pull
 > request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > where an attribution carries authority, the role is kept, so the
 > authority line reads "Architect, following decision support from [the
 > Architect's delegate]". This page ratifies nothing, changes no status

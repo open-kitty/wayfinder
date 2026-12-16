@@ -23,7 +23,7 @@ related:
 > was given in a second message, after the first was cut off. Designations of
 > agent instances and of the system that prepared the archive are replaced by
 > neutral phrases in square brackets, as the Architect instructed when giving
-> the commission (the designation instruction is recorded in [pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)); the archive itself is not reproduced in Wayfinder, also on
+> the commission (the designation instruction is recorded in [pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)); the archive itself is not reproduced in Wayfinder, also on
 > the Architect's instruction. The text is otherwise unchanged, except that
 > section titles are headings and the boundaries of section 13, given as
 > plain lines, are a list. The line "Explore neighbouring domains only to the

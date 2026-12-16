@@ -117,7 +117,7 @@ responsibly be removed.
   debrief is treated as a reference, not as a description of the code. Its
   hypotheses were treated as leads. The debrief is not held in this
   repository.
-- **Pinned revisions.** Core, `spec-kitty/spec-kitty` at `7b376ae019`
+- **Pinned revisions.** Core, `open-kitty/spec-kitty` at `7b376ae019`
   (2026-12-10). Wayfinder at `25b31b5`. Charter at `80f820fa`. Code
   references below are paths in Core at that revision, relative to `src/`
   unless they begin with `tests/` or `docs/`.
@@ -714,5 +714,5 @@ weaker than believed.
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 4.
 - [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026, "Evidence and counterevidence".
 - The Architect's instruction of 11 December 2026, given with the recovered [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md), for the standing: "Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies." The acceptance material's "Status and use" has the matching line.
-- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`, with the AD-5 ruling and the migrations finding from version `081d2036…d554`. The `ff397f71` version adds the AD-5 operator decision block to the first-published version (63,757 bytes, SHA-256 `23c39232…a676`); neither is held in this repository. Core `spec-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
+- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`, with the AD-5 ruling and the migrations finding from version `081d2036…d554`. The `ff397f71` version adds the AD-5 operator decision block to the first-published version (63,757 bytes, SHA-256 `23c39232…a676`); neither is held in this repository. Core `open-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
 - Related: [failure patterns](../handbook/failure-patterns.md); [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md); [research programme](../plans/research-programme.md#operation-switchyard).

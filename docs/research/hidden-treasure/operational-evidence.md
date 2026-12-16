@@ -42,7 +42,7 @@ The executive debrief and the index of the investigation are on the
 
 ## Pin, labels and method
 
-**Pin.** Core `spec-kitty/spec-kitty` at
+**Pin.** Core `open-kitty/spec-kitty` at
 `b7b31eceeb1a84342a4707726191bd95f5b69356`. The CLI reports itself as
 `0.5.0-dev`. Source and test files are cited as `path:line` under that pin,
 as evidence and never as intended architecture. No other repository was

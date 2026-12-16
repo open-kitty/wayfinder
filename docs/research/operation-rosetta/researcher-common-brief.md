@@ -19,7 +19,7 @@ related:
 > [evidence limitations](./README.md#evidence-limitations) first. "Draft" above
 > means unapproved; the record itself is not edited.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 # Operation Rosetta: common brief for every researcher
@@ -30,12 +30,12 @@ You are one researcher in a bounded, READ-ONLY architectural reconnaissance of t
 
 | Repo | Path | Revision |
 |---|---|---|
-| spec-kitty/spec-kitty-charter (Charter service: Java service, contracts, design docs) | <rosetta-workdir>/src/spec-kitty-charter | acb4b140b |
-| spec-kitty/spec-kitty-open-packs (pack sources: built-in, internal) | <rosetta-workdir>/src/spec-kitty-open-packs | f608be11b |
+| open-kitty/spec-kitty-charter (Charter service: Java service, contracts, design docs) | <rosetta-workdir>/src/spec-kitty-charter | acb4b140b |
+| open-kitty/open-packs (pack sources: built-in, internal) | <rosetta-workdir>/src/spec-kitty-open-packs | f608be11b |
 | spec-kitty/spec-kitty-pack-composer | <rosetta-workdir>/src/spec-kitty-pack-composer | d40a8bac2 |
-| spec-kitty/wayfinder (intended architecture knowledge base) | <rosetta-workdir>/src/wayfinder | 0c1b32965 |
-| spec-kitty/spec-kitty (Core CLI; consumer; holds Python charter in src/charter) | <rosetta-workdir>/src/spec-kitty | 5b8f2318c |
-| spec-kitty/spec-kitty-events (consumer contracts only where needed) | <rosetta-workdir>/src/spec-kitty-events | 1774473df |
+| open-kitty/wayfinder (intended architecture knowledge base) | <rosetta-workdir>/src/wayfinder | 0c1b32965 |
+| open-kitty/spec-kitty (Core CLI; consumer; holds Python charter in src/charter) | <rosetta-workdir>/src/spec-kitty | 5b8f2318c |
+| open-kitty/spec-kitty-events (consumer contracts only where needed) | <rosetta-workdir>/src/spec-kitty-events | 1774473df |
 | sddevelopment-be/quickstart_agent-augmented-development (historical origins) | <rosetta-workdir>/src/quickstart | 141d273c7 |
 
 Core fetched packs may be absent in the core worktree; read pack content from open-packs.

@@ -122,7 +122,7 @@ vision rejects.
 
 - Founding direction: the four
   [founding source records](../context/founding-sources.md). They are the
-  repository [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md), the
+  repository [README](https://github.com/open-kitty/wayfinder/blob/main/README.md), the
   [inception dossier](../context/inception-dossier.md), the
   [inception brief](../context/inception-brief.md) and the
   [Architect's rulings](../context/architect-rulings-2026-11-29.md).

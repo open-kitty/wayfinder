@@ -31,7 +31,7 @@ related:
 **Authority:** Architect-approved direction  
 **Reference:** Wayfinder PR #27, main `173498b`  
 **Status:** Research accepted; architectural direction established  
-**Documentation:** https://spec-kitty.github.io/wayfinder/
+**Documentation:** https://open-kitty.github.io/wayfinder/
 
 ### 1. Disposition of the investigation
 

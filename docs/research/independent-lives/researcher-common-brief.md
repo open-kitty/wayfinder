@@ -36,13 +36,13 @@ Paths below are placeholders. The research sandbox used `/home/user/...` paths f
 
 | Repository | Path | Baseline |
 |---|---|---|
-| spec-kitty/spec-kitty (Core: the existing implementation) | `<spec-kitty checkout>/spec-kitty` | `831a3271` (origin/main, 2026-12-05), checked out detached. History is shallow (about 400 commits). |
+| open-kitty/spec-kitty (Core: the existing implementation) | `<spec-kitty checkout>/spec-kitty` | `831a3271` (origin/main, 2026-12-05), checked out detached. History is shallow (about 400 commits). |
 | spec-kitty/spec-kitty-planning | `<spec-kitty-planning checkout>` | `2bd1229` (2026-12-01) |
-| spec-kitty/spec-kitty-events | `<spec-kitty checkout>/spec-kitty-events` | `14a1ec4` |
-| spec-kitty/spec-kitty-charter | `<spec-kitty checkout>/spec-kitty-charter` | `5999af1` |
-| spec-kitty/wayfinder (intended architecture; branch `research/independent-lives`, stacked on the Cartography draft) | `<wayfinder checkout>` | working tree |
+| open-kitty/spec-kitty-events | `<spec-kitty checkout>/spec-kitty-events` | `14a1ec4` |
+| open-kitty/spec-kitty-charter | `<spec-kitty checkout>/spec-kitty-charter` | `5999af1` |
+| open-kitty/wayfinder (intended architecture; branch `research/independent-lives`, stacked on the Cartography draft) | `<wayfinder checkout>` | working tree |
 
-Public issue and pull-request pages of `spec-kitty/spec-kitty` can be read on the web at `https://github.com/spec-kitty/spec-kitty/issues/<n>` if you have a web-fetch tool. The `gh` CLI has no access to that repository. If you cannot read an issue, say so; do not reconstruct it.
+Public issue and pull-request pages of `open-kitty/spec-kitty` can be read on the web at `https://github.com/open-kitty/spec-kitty/issues/<n>` if you have a web-fetch tool. The `gh` CLI has no access to that repository. If you cannot read an issue, say so; do not reconstruct it.
 
 Records named "Operation Legacy", "L0–L2", "D1/D2" and "repair treadmill" were not found in these checkouts when the squad was briefed. If you find them, cite them. If you do not, say "not found in the sources available" and work from what is there. Never reconstruct a record from its name.
 
@@ -110,7 +110,7 @@ Then this note, then your report:
 
 Report structure: a one-paragraph scope statement with baselines; **Findings** (numbered, each labelled); **Counterevidence and limits** (what would weaken your findings, what you could not verify); **Open questions**; **Sources read** (a table: source, revision, what it was read for).
 
-Link to files in other repositories by full GitHub URL pinned to a commit (`https://github.com/spec-kitty/spec-kitty/blob/<40-char-sha>/<path>#L<n>`; the Core baseline sha is `831a32710f591b9620091d799cbade1046bcab43`). Link to Wayfinder pages outside `docs/research/` by `https://github.com/spec-kitty/wayfinder/blob/main/docs/...`, and to sibling research files relatively (`./file.md`). Mermaid diagrams are welcome where they help; caption each "Exploratory. Not a design."
+Link to files in other repositories by full GitHub URL pinned to a commit (`https://github.com/open-kitty/spec-kitty/blob/<40-char-sha>/<path>#L<n>`; the Core baseline sha is `831a32710f591b9620091d799cbade1046bcab43`). Link to Wayfinder pages outside `docs/research/` by `https://github.com/open-kitty/wayfinder/blob/main/docs/...`, and to sibling research files relatively (`./file.md`). Mermaid diagrams are welcome where they help; caption each "Exploratory. Not a design."
 
 Plain UK English, short sentences, written for a reader who was not there. Aim for 250 to 450 lines. Depth over breadth.
 

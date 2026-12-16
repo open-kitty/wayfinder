@@ -367,7 +367,7 @@ governance to the Mission Engine as well as to Charter (C-08).
 
 *Added 2026-12-01.* What the Architect confirmed about recursion, and an
 adviser's candidate interpretation, are on
-[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#recursive-composition).
+[coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#recursive-composition).
 The questions below stay as asked.
 
 **6.1 Is delegation one concept or several?** A work package delegates
@@ -408,7 +408,7 @@ underlying capability."
 *Added 2026-12-01.* Exploratory wordings for Mission, Workspace, Contribution
 and Consolidation, including whether a domain-independent "consolidation"
 exists at all, are in the
-[glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified). They are not
+[glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified). They are not
 ratified and not numbered as questions here.
 
 **7.1 Does "Mission" mean the same in work definition and in work coordination,
@@ -524,20 +524,20 @@ to Context boundaries.
 [ei3]: ./elaboration-inputs.md#3-execution-and-outcomes
 [ei4]: ./elaboration-inputs.md#4-responsibility-allocation
 [cf]: ./strategic-design-conflicts.md
-[dd]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-decomposition.md
-[dl]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-language.md
-[drm]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md
+[dd]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-decomposition.md
+[dl]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-language.md
+[drm]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md
 [gl]: ../context/glossary.md
 [inv]: ../architecture/invariants.md
 [as]: ../architecture/acceptance-scenarios.md
 [dos]: ../context/inception-dossier.md
 [brf]: ../context/inception-brief.md
-[mc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md
-[mc-in]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#inbound-communication
-[mc-out]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#outbound-communication
-[mc-own]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#owned-concepts-and-ubiquitous-language
-[mc-auth]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#decision-authority
-[mc-gua]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#business-rules-and-candidate-guarantees
-[mc-exc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#explicit-exclusions-and-non-responsibilities
-[mc-ver]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#boundary-verification-and-observable-acceptance
-[mc-odq]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#open-design-questions
+[mc]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md
+[mc-in]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#inbound-communication
+[mc-out]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#outbound-communication
+[mc-own]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#owned-concepts-and-ubiquitous-language
+[mc-auth]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#decision-authority
+[mc-gua]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#business-rules-and-candidate-guarantees
+[mc-exc]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#explicit-exclusions-and-non-responsibilities
+[mc-ver]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#boundary-verification-and-observable-acceptance
+[mc-odq]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#open-design-questions

@@ -22,7 +22,7 @@ related:
 > [!NOTE]
 > **Source record.** The Architect's response of 29 November 2026 (late
 > evening) to the report that pull request
-> [#3](https://github.com/spec-kitty/wayfinder/pull/3) was ready for review. It
+> [#3](https://github.com/open-kitty/wayfinder/pull/3) was ready for review. It
 > reached this repository from the Architect through the coordinating agent
 > session, which committed it in pull request #3. The text is the Architect's,
 > unchanged. Formatting only was adjusted: the seven numbered section titles are
@@ -30,7 +30,7 @@ related:
 > ruling of the Architect, not a founding source
 > ([source records](./founding-sources.md)).
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 Wayfinder — Preparatory phase closeout

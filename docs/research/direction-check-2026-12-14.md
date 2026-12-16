@@ -29,8 +29,8 @@ related:
 |---|---|---|---|
 | 2026-12-14, 06:57Z | 2026-12-11T06:57Z to 2026-12-14T06:57Z | Core `4b9b2852379b`, Charter `b03865580a35`, Wayfinder `ec033e5` | [The Architect] · the dispatching session |
 
-This page reports what was merged into Core (spec-kitty/spec-kitty) and
-Charter (spec-kitty/spec-kitty-charter) in 72 hours, and reads it against
+This page reports what was merged into Core (open-kitty/spec-kitty) and
+Charter (open-kitty/spec-kitty-charter) in 72 hours, and reads it against
 Wayfinder's direction and the
 [Sense-making meta model](../context/sense-making-meta-model.md). It was
 commissioned by the dispatching session on the Architect's behalf, as input
@@ -250,7 +250,7 @@ goes.
 offering read-only behind one module. [I] Those two facts make the offering
 the cleanest place to cut. Against that: #8065 and #8068 invest in the
 in-process activation that
-[Charter's ADR-0084](https://github.com/spec-kitty/spec-kitty-charter/blob/b03865580a35b1a1060e1a1a2a45df67940bce2e/docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md)
+[Charter's ADR-0084](https://github.com/open-kitty/spec-kitty-charter/blob/b03865580a35b1a1060e1a1a2a45df67940bce2e/docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md)
 means to replace, and #8190 makes the charter package the owner of the asset
 tier order used by Core's runtime resolver. The first is small and useful to
 today's users. The second is an ownership question: when the Python charter
@@ -282,7 +282,7 @@ describe the retired plan, and there is no integration epic.
 
 - **Duplication that persists.** [S] Core resolves governance with 77,521
   lines of its own Python and calls no service. Each day both evolve, the
-  [ecosystem note's](https://github.com/spec-kitty/spec-kitty-charter/blob/b03865580a35b1a1060e1a1a2a45df67940bce2e/docs/plans/engineering-notes/charter-ecosystem-journeys-gaps-2026-12-12.md)
+  [ecosystem note's](https://github.com/open-kitty/spec-kitty-charter/blob/b03865580a35b1a1060e1a1a2a45df67940bce2e/docs/plans/engineering-notes/charter-ecosystem-journeys-gaps-2026-12-12.md)
   list of semantic differences can grow: an absent kind means "none" in
   Charter and "all" in Core; presets and the floor differ. [I] The window
   closed several such gaps on the Charter side and opened none that this

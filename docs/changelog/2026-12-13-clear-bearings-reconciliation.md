@@ -25,7 +25,7 @@ related:
 
 - **A reconciliation record** in the research section, beside the
   synthesis and debrief of the lab of the Architect's delegate:
-  [reconciliation with the reference](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md).
+  [reconciliation with the reference](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md).
   It holds what was observed, reported and relayed, five traces for
   rejection and stale transitions, the lab's corrected hypotheses, a
   referral to the Architect and a handover note for the Architect's delegate.

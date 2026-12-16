@@ -30,7 +30,7 @@ written: UK-01 to UK-70 in the
 DA-01 to DA-33 in the
 [domain questions](../cartography/questions.md), and D-01 to D-16 with
 Q-01 to Q-14 in
-[open decisions at `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498b/docs/plans/open-decisions.md).
+[open decisions at `173498b`](https://github.com/open-kitty/wayfinder/blob/173498b/docs/plans/open-decisions.md).
 The glossary as it stood, with the examples and earlier wordings the
 rewrite cut, is [kept beside this page](./glossary-as-at-173498b.md).
 
@@ -282,7 +282,7 @@ rulings of the Architect on the knowledge base.
 |---|---|---|
 | Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../../context/inception-dossier.md). |
 | Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Decided in [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), accepted 2026-11-29. |
-| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/labels.yml)). |
+| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/labels.yml)). |
 | Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../../context/principles.md#operator-experience) page, cross-referenced through `related`. |
 | Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |
 | Q-06 | Keep the dossier's two extra acceptance scenarios? | Keep AS-09; leave out the release-qualification scenario. |
@@ -342,7 +342,7 @@ The page is retired to `docs/research/cartography/questions.md`. A link
 that cited an entry for what is now stated goes to the architecture page; a
 link that cited an open question goes to the worklist; a link kept only for
 provenance goes to the retired page by full URL
-(`https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md`).
+(`https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md`).
 
 | Old anchor | Inbound | Of which in docs/research | New target |
 |---|---|---|---|

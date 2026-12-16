@@ -46,7 +46,7 @@ Its section list, order and headings follow item 3 of the Architect's
 only "Purpose and strategic classification" is split into two headings. The
 one canvas drawn so far, Mission Coordination, described a lifecycle
 interpreter as a context. It is kept as written in the
-[founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md)
+[founding solution architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md)
 record and is not current.
 
 ## Purpose
@@ -106,7 +106,7 @@ record and is not current.
 - This section is guidance. Leave it out of a copied canvas.
 - Copy the section headings into a new page of the architecture reference. Where canvases live is settled when the first one is drawn; the folder that held the earlier canvas was retired. Open the page with what the context is, then its view: *View: bounded contexts.*
 - Fill only what is known. Write "Not yet stated" for the rest. An empty section is honest. An invented one is not.
-- Keep the section headings and their order unchanged. The site shows a page with these headings as panels, from a stylesheet alone ([`site/src/styles/canvas.css`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/styles/canvas.css)). A renamed heading drops the page to a plain stacked layout, which still reads correctly. This page has the headings, so the site may show it as panels too.
+- Keep the section headings and their order unchanged. The site shows a page with these headings as panels, from a stylesheet alone ([`site/src/styles/canvas.css`](https://github.com/open-kitty/wayfinder/blob/main/site/src/styles/canvas.css)). A renamed heading drops the page to a plain stacked layout, which still reads correctly. This page has the headings, so the site may show it as panels too.
 - Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.
 - A canvas is a candidate until the Architect approves it under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 - One canvas describes one candidate context. A candidate subdomain is not yet a bounded context.

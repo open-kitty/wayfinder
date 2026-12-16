@@ -249,7 +249,7 @@ The table is a selection, not every undertaking in the record.
 | Undertaking | Record | How it was run |
 |---|---|---|
 | Operation Cartography, 7 December | [changelog](../changelog/2026-12-07-domain-architecture.md) | A commission and design handover from the Architect; a first draft; a clarification from the Architect after the draft was reported; four further pages. |
-| Operation Independent Lives, from 7 December | [dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md) | A commission; a [common brief](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/researcher-common-brief.md) to every researcher; work-package reports written separately; a synthesis; an [adversarial review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/adversarial-review.md); a [corrections register](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/corrections.md). |
+| Operation Independent Lives, from 7 December | [dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md) | A commission; a [common brief](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/researcher-common-brief.md) to every researcher; work-package reports written separately; a synthesis; an [adversarial review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/adversarial-review.md); a [corrections register](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/corrections.md). |
 | Operation Crime Scene, 8 December | [changelog](../changelog/2026-12-08-operation-crime-scene.md) | Two research streams, each with a review; a synthesis revised after review; a corrections register. |
 | Purpose before proxy, 8 December | [changelog](../changelog/2026-12-08-purpose-before-proxy.md) | A directive recorded and adopted in guidance. "Reviewed by the landing agent alone, not by an independent squad: the change is small and its checks pass." |
 
@@ -290,7 +290,7 @@ These are from the record. They are the more useful half of the case study.
   ([changelog](../changelog/2026-12-09-organisational-domain.md)). The
   correction is partial: it was made in later changelog entries, and the
   Independent Lives dossier still uses the word (register row UKR-62 on the
-  [reconciliation page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-and-wayfinders-own-practice)).
+  [reconciliation page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-and-wayfinders-own-practice)).
   The directive says: "Do not describe delegated review as independent
   without explaining its actual independence."
   *Candidate* reading, since the Architect's
@@ -316,7 +316,7 @@ These are from the record. They are the more useful half of the case study.
 | Governance | ADR-0001 and the ways of working. Every page of the undertaking is a draft, and no approval is recorded by an agent on its own initiative. |
 | Coordination | A coordinating session; several writers working in parallel from one common brief, each responsible for named pages; one owner for the reconciliation edits to existing pages. No recipe was selected; the arrangement resembles the one used for the earlier undertakings. |
 | Evidence | The commissions, the two debriefs and the recovered [acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md) are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the debriefs' words, the Architect's unverified reports, candidates and proposals apart. |
-| Decisions | Consequential questions are collected for the Architect on the [reconciliation page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md). They are referred, not taken. |
+| Decisions | Consequential questions are collected for the Architect on the [reconciliation page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md). They are referred, not taken. |
 | Continuation | After the first pass was reported, the Architect gave a [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and a [companion on Historical Calcification](./architect-direction-2026-12-11-historical-calcification.md). They set the established direction, restated OCDD as the approved principal methodology, and asked for it to be applied to the reconciliation itself. A second session took the pull request over on the Architect's instruction and revised the current pages. The Architect then supplied the acceptance material and the Switchyard synthesis that the first pass had lacked, and the current pages were refined from them. |
 
 What did not go smoothly:
@@ -335,17 +335,17 @@ What did not go smoothly:
   first pass ran, and the gap was closed by asking. The first pass worked
   from the debrief's summaries, said so on each page that rested on them,
   invented no criteria, and put the gap to the Architect as a question
-  ([UK-12](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-12-material-not-received)).
+  ([UK-12](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-12-material-not-received)).
   The Architect then supplied both sources. The Switchyard synthesis is held
   as research evidence
-  ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)).
+  ([Operation Switchyard](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)).
   The full desiderata, invariants, journeys and acceptance criteria are held
   as a [source record](./untangled-kitty-acceptance-material-2026-12-11.md),
   with the standing "agreed design direction and candidate criteria, not
   blanket ratification of implementation consequences". Comparing them with
   the summaries confirmed the numbering the first pass had inferred and
   found
-  [differences](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#how-the-debriefs-summaries-differ-from-the-full-material)
+  [differences](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#how-the-debriefs-summaries-differ-from-the-full-material)
   that a summary could not show, such as the sentence that several facts
   may "legitimately become established through one action". The lesson is
   an evidence one: a page that rests on a summary should say so, so that the
@@ -403,7 +403,7 @@ emphasis, not exhaustive definitions or externally researched claims".
 
 Each consideration ends with the question it raises for the Architect. The
 questions themselves are stated once, on the
-[reconciliation page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#questions-for-the-architect).
+[reconciliation page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#questions-for-the-architect).
 
 ### 1. Does OCDD make meaningful distinctions from existing approaches?
 
@@ -426,7 +426,7 @@ clearly than they say what conduct would be contrary to it.
 including typo corrections, can say that in its context ambiguity always
 warrants it. Nothing in the definition says it is mistaken.
 
-**For the Architect:** [UK-45](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes). Candidates
+**For the Architect:** [UK-45](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes). Candidates
 for what is contrary to OCDD, all drawn from the sources: work with no stated
 objective; equal ceremony regardless of need; technical permission treated as
 authority; a practice followed for its trace and not its benefit; a finding
@@ -452,7 +452,7 @@ conclusions and each call theirs proportionate.
 change. Before the work, direct invocation was proportionate. Afterwards it
 was not. The principle is clearer in hindsight than in advance.
 
-**For the Architect:** [UK-35](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion). A
+**For the Architect:** [UK-35](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion). A
 reading, proposed here: it is a decision like any other, and belongs to
 whoever holds authority over the undertaking unless governance says
 otherwise. The sources do not say this.
@@ -486,7 +486,7 @@ each side a home.
 a long list of constraints will, reasonably, spend its judgement on satisfying the
 constraints.
 
-**For the Architect:** [UK-47](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense).
+**For the Architect:** [UK-47](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense).
 Wayfinder's own allocation gives agents almost no delegated decision
 authority. It may be the right local allocation; the ways of working say it
 "is not an ecosystem-wide rule". But Wayfinder then demonstrates referral far
@@ -521,7 +521,7 @@ what happens then.
 - An agent given a commission cannot negotiate it and rarely declines it. In
   that case "contract" may overstate what is a one-sided instruction.
 
-**For the Architect:** [UK-46](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract).
+**For the Architect:** [UK-46](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract).
 Any minimum content for a contract would have to avoid becoming the mandatory
 fields the commission rules out.
 
@@ -546,7 +546,7 @@ undertaking must be able to rely on what was done; the actors disagree about
 what the objective means; the same question has been asked twice.
 
 **For the Architect:** who may add or remove coordination during an
-undertaking is part of [UK-35](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion).
+undertaking is part of [UK-35](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion).
 
 ### 6. Is OCDD at risk of becoming an overly broad umbrella term?
 
@@ -565,7 +565,7 @@ presented as an organising philosophy for one ecosystem, with software as its
 collaboration-driven about it is thin; what makes it an instance of OCDD is
 mostly that nothing heavier was imposed.
 
-**For the Architect:** [UK-45](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes), as under
+**For the Architect:** [UK-45](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes), as under
 consideration 1. Stating what is contrary to OCDD is the plainest protection
 against the term meaning everything.
 
@@ -583,9 +583,9 @@ No flat contradiction was found. Several tensions were.
 | Evolutionary, "Learn from practice" | The same arrangement, a commission, parallel specialists, a separate review and corrections by note, has now been used repeatedly: for Independent Lives, for Crime Scene and for this undertaking, at least. No record reflects on whether it is effective or under what conditions. It is repeated practice of exactly the kind the debrief says does not establish effectiveness. |
 | Living demonstration | Much of the collaboration the commission lists in section 3B, the design discussions and the other initiatives, happens outside this repository. Wayfinder records the commissions that result. The demonstration is partial. |
 
-**For the Architect:** [UK-48](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing)
+**For the Architect:** [UK-48](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing)
 on the recurring arrangement, and
-[UK-47](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense) on whether
+[UK-47](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense) on whether
 "heterogeneous" and "shared" are meant in the strong sense.
 
 ### 8. Can collaboration overhead outweigh its benefits?
@@ -607,7 +607,7 @@ applied.
 written a more consistent page set than parallel writers reconciled
 afterwards. Wayfinder cannot say, because it did not try.
 
-**For the Architect:** [UK-49](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost).
+**For the Architect:** [UK-49](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost).
 Any such record would be new record-keeping and must be weighed against "Do
 not manufacture administrative work solely to demonstrate that administrative
 requirements were satisfied."
@@ -631,7 +631,7 @@ The uncertainty about OCDD itself is also unaddressed. The sources say what
 may not be claimed for it. They do not say what observation would lead the
 Architect to revise or withdraw it.
 
-**For the Architect:** [UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition).
+**For the Architect:** [UK-44](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition).
 The [methodology page](./methodology.md#limitations-and-unresolved-questions)
 proposes kinds of observation for and against, as a starting list.
 
@@ -643,7 +643,7 @@ All four are **proposed here**.
   actors working under it, commissioned by the authority that approved it.
   This page is an example. A challenge from someone with no stake in the
   undertaking has not been made
-  ([UK-51](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside)).
+  ([UK-51](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside)).
 - **The name.** "Development" sits in the name of an approach said to apply to
   "other purposeful undertakings", and two of the six scenarios, editing and
   release, are not development in the usual sense. The name is approved; this
@@ -657,23 +657,23 @@ All four are **proposed here**.
   already states, with authority, much of what OCDD says about practices and
   their purpose. How the two relate, as directive and as methodology, is not
   stated in either
-  ([UK-50](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy)).
+  ([UK-50](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy)).
 
 ## Open questions
 
 Each question is stated once, on the
-[reconciliation page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#questions-for-the-architect), and is for the
+[reconciliation page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#questions-for-the-architect), and is for the
 Architect.
 
-- [UK-45](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD (considerations 1 and 6).
-- [UK-35](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion): whose judgement of proportion prevails (considerations 2 and 5).
-- [UK-46](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract): what to do with an incomplete or contradictory contract (consideration 4).
-- [UK-47](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense): whether three terms of the definition are meant in a strong sense (considerations 3 and 7).
-- [UK-48](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing): whether the arrangement Wayfinder keeps reusing should be reflected on (consideration 7).
-- [UK-49](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost): whether a record of what coordination cost is wanted (consideration 8).
-- [UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would count as evidence against OCDD (consideration 9).
-- [UK-50](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy): how OCDD and Purpose before proxy relate.
-- [UK-51](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): whether a challenge from outside the undertaking is wanted.
+- [UK-45](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD (considerations 1 and 6).
+- [UK-35](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion): whose judgement of proportion prevails (considerations 2 and 5).
+- [UK-46](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract): what to do with an incomplete or contradictory contract (consideration 4).
+- [UK-47](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense): whether three terms of the definition are meant in a strong sense (considerations 3 and 7).
+- [UK-48](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing): whether the arrangement Wayfinder keeps reusing should be reflected on (consideration 7).
+- [UK-49](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost): whether a record of what coordination cost is wanted (consideration 8).
+- [UK-44](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would count as evidence against OCDD (consideration 9).
+- [UK-50](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy): how OCDD and Purpose before proxy relate.
+- [UK-51](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): whether a challenge from outside the undertaking is wanted.
 
 ## Traceability
 

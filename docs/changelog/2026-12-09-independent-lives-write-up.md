@@ -15,7 +15,7 @@ related:
 ## Added
 
 - **A write-up for readers.**
-  [What the research found](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md)
+  [What the research found](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md)
   tells the research's findings, with two incidents in plain words, for
   readers who were not in it. It adds no finding; where it and the synthesis
   differ, the synthesis prevails. It stays with the research, off the site.
@@ -29,7 +29,7 @@ related:
 ## Landing
 
 - Requested by the Architect in the Cartography closeout of 7 December 2026,
-  as quoted in [pull request #20](https://github.com/spec-kitty/wayfinder/pull/20).
+  as quoted in [pull request #20](https://github.com/open-kitty/wayfinder/pull/20).
   That closeout is not recorded in this repository.
 - Reviewed by one agent of the session that rebased it, against the dossier,
   not against Core; its findings were applied. A later pass replaced the

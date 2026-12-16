@@ -474,6 +474,6 @@ copy for someone to decide on and changes nothing in the schedule.
   [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md):
   the shared semantics of work; technical contract and semantic meaning.
 - The design record, kept as written:
-  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
   It holds the scenario walks behind the table and the diagrams, and
   each scenario told in full as non-software work. It decides nothing.

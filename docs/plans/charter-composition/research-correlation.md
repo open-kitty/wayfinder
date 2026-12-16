@@ -17,8 +17,8 @@ related:
 *Plan.* Design-session material: [index](./README.md).
 
 This page relates the
-[Wayfinder charter proposal trial](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md)
-(3 December 2026, the branch of [#7](https://github.com/spec-kitty/wayfinder/pull/7))
+[Wayfinder charter proposal trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md)
+(3 December 2026, the branch of [#7](https://github.com/open-kitty/wayfinder/pull/7))
 to the existing research and principles. Three things are kept apart:
 
 - **Observation:** what a record shows happened.
@@ -36,9 +36,9 @@ to the existing research and principles. Three things are kept apart:
 
 Research sources, all on Wayfinder `main`:
 
-- [architectural coherence synthesis](https://github.com/spec-kitty/wayfinder/blob/b5638e8/docs/research/architectural-coherence/00-synthesis.md)
+- [architectural coherence synthesis](https://github.com/open-kitty/wayfinder/blob/b5638e8/docs/research/architectural-coherence/00-synthesis.md)
   and its stream reports;
-- [Operation Rosetta synthesis](https://github.com/spec-kitty/wayfinder/blob/b5638e8/docs/research/operation-rosetta/00-synthesis.md)
+- [Operation Rosetta synthesis](https://github.com/open-kitty/wayfinder/blob/b5638e8/docs/research/operation-rosetta/00-synthesis.md)
   and its reports R7 to R9.
 
 ## The Airlock Problem

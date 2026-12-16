@@ -77,7 +77,7 @@ and the direction on the
 - **Research evidence and ADR-0003.** An ADR-0005 was drafted to supersede one
   sentence of ADR-0003 decision 2 and was withdrawn before review: the
   Architect prefers clarification to supersession. The research index now
-  says [how keeping evidence here sits with ADR-0003](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003).
+  says [how keeping evidence here sits with ADR-0003](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003).
 - **Wayfinder as compass and map.** The repository README, the knowledge base
   index and the strategic direction page state the six concerns and their
   purposes: intended architecture, strategic direction, roadmap,
@@ -88,10 +88,10 @@ and the direction on the
   adapts to them. The strategic
   direction and the roadmap state the planning approach that follows.
 - **Research material.**
-  [Architectural coherence under distributed execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md):
+  [Architectural coherence under distributed execution](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md):
   the problem statement, the working hypothesis and its diagrams, with the
   research squad's four stream reports and synthesis, as research, not
-  guidance. [The activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md):
+  guidance. [The activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md):
   the passages of the Charter and Core records, without a reconciliation.
 - **Glossary discrepancies stated explicitly.** Mission, Mission type and
   Fulfilment keep their earlier wording and quote the design guidance of
@@ -111,7 +111,7 @@ committed.
   understands what they authorise). A candidate scenario, AS-10, and notes on
   INV-12, QA-10 and QA-11 point to it.
 - **Mission and coordination.** The
-  [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md),
+  [coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md),
   [logical architecture](../architecture/logical-architecture.md),
   [distinctions](../handbook/distinctions.md), glossary and domain language
   pages gained the Architect's later clarifications, each marked with its
@@ -137,7 +137,7 @@ committed.
   as current facts.
 - **Research.** A fifth stream on narrow delegation and experiential
   knowledge was added to the
-  [coherence research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
+  [coherence research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
 
 ## Review and the Architect's answers
 
@@ -149,7 +149,7 @@ slow to reach their subject. The Architect then answered seven questions
 - **Status is said once**, in the [docs index](../README.md#status), and
   carried in each page's metadata. Pages open with their subject. Repeated
   tables and summaries are kept in one place and linked.
-- **[Charter](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)**, a new overview page: what it is
+- **[Charter](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)**, a new overview page: what it is
   for, what it holds, who uses it, where the selected governance lives, live
   governance, and what is open.
 - **Architecture pages speak of logical responsibilities**, not of Core. The
@@ -175,7 +175,7 @@ Applied from the
   discrepancy, not which copy is authoritative. Who maintains copies and who
   detects discrepancies is left to standalone use and the experiment.
 - **Live governance and historical provenance** are complementary. The
-  [Charter page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md#live-governance-and-historical-provenance)
+  [Charter page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md#live-governance-and-historical-provenance)
   carries the Architect's diagram and the four things kept distinct.
 - **ADR-0004 is accepted.** The Architect approved it in principle and then
   accepted its wording

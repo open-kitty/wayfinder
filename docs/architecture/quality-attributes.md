@@ -206,8 +206,8 @@ mediation can be enjoyable without becoming an operational dependency.
   sentences under QA-11 and QA-12 were first recorded in section 9 of a
   steer filed with the architecture-recovery investigation,
   `docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md`
-  in `spec-kitty/spec-kitty` at commit
-  [`b77416b`](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel).
+  in `open-kitty/spec-kitty` at commit
+  [`b77416b`](https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel).
   Appearing there gives a statement no authority.
 - The wording of this page before 11 December 2026 is preserved at
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/quality-attributes.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/quality-attributes.md).

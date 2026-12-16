@@ -390,7 +390,7 @@ as to the distinction
 "Distinguish: Domain lifecycle legality. Actor authorisation. Event
 admissibility against the current authoritative state." The rest of this
 paragraph is **Candidate**, from the
-[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#a-rejection-authority-and-stale-information).
+[reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#a-rejection-authority-and-stale-information).
 Whether a change is one the domain allows, whether this actor may make
 it, and whether it fits what is recorded now are three questions with
 three answers. A change states what it changes from; if the record has
@@ -575,8 +575,8 @@ specialist stays responsible for it; the specialist performs an attempt
   [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
   answer 2. The design behind the Candidate statements on identity, the
   attempt minimum, taking on, and need and hold:
-  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - How this page was reconciled, the page as it stood before
-  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-packages-and-execution.md))
+  ([revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-packages-and-execution.md))
   and the evidence behind it:
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

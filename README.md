@@ -4,7 +4,7 @@
 
 **A compass for architectural evolution.**
 
-Read it as a site: **[spec-kitty.github.io/wayfinder](https://spec-kitty.github.io/wayfinder/)**, published from `main`.
+Read it as a site: **[open-kitty.github.io/wayfinder](https://open-kitty.github.io/wayfinder/)**, published from `main`.
 
 Wayfinder is where the Spec Kitty ecosystem keeps its architecture: what the system is meant to be, how we intend to get there, and what must stay true along the way. It guides design decisions. It does not dictate implementation.
 
@@ -30,7 +30,7 @@ Wayfinder maintains ecosystem-level architectural knowledge, including:
 - **Architectural invariants and acceptance criteria:** the guarantees that must survive implementation changes.
 - **Responsibility allocation:** the architectural expectations assigned to individual components.
 
-The pages follow the documentation conventions of [Doc Kitty](https://github.com/spec-kitty/doc-kitty).
+The pages follow the documentation conventions of [Doc Kitty](https://github.com/open-kitty/doc-kitty).
 
 ## A compass as well as a map
 
@@ -118,7 +118,7 @@ Wayfinder distinguishes between:
 
 The accepted [ADR-0003](docs/adr/0003-wayfinder-scope-authority-and-views.md) sets this model; [How to read a page](docs/README.md#how-to-read-a-page) explains it.
 
-Evidence about existing implementations is kept apart from guidance, under [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/). It can explain a decision. It does not become architecture by being kept here. Where two sources differ, the pages say so.
+Evidence about existing implementations is kept apart from guidance, under [docs/research/](https://github.com/open-kitty/wayfinder/tree/main/docs/research/). It can explain a decision. It does not become architecture by being kept here. Where two sources differ, the pages say so.
 
 ## Architectural assurance
 
@@ -155,7 +155,7 @@ Wayfinder is moving from architectural preparation to composing the ecosystem: C
 | What we have designed: the domains, and the logical responsibilities | [docs/architecture/domain/](docs/architecture/domain/README.md), [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
 | What we have designed: quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
 | Where each kind of knowledge lives: current pages, decisions, the worklist, source records and history | [docs/README.md](docs/README.md#where-each-kind-of-knowledge-lives) |
-| What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+| What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/open-kitty/wayfinder/tree/main/docs/research/) |
 | Decisions still open: the one worklist | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
 | Decision records, with the status of each | [docs/adr/](docs/adr/) |
 | How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |

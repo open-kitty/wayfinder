@@ -23,7 +23,7 @@ related:
 > composed a Spec Kitty project charter for Wayfinder from the existing
 > offering. The charter it produced is a **suggestion**: no charter interview
 > took place, and no human, the Architect included, decided any of its choices. It was
-> proposed in [spec-kitty/wayfinder#7](https://github.com/spec-kitty/wayfinder/pull/7).
+> proposed in [open-kitty/wayfinder#7](https://github.com/open-kitty/wayfinder/pull/7).
 > On the Architect's decision of 4 December 2026 the exact files are kept as
 > [configuration evidence](./wayfinder-charter-proposal-trial-configuration/README.md),
 > outside any operational path, and were never active on `main`. The findings were
@@ -63,11 +63,11 @@ rather than work around them or repair the ecosystem.
 | Item | Version |
 |---|---|
 | Wayfinder | `main` at `b5638e88e` |
-| Core CLI (`spec-kitty`) | `spec-kitty/spec-kitty` at `538f41cfc`, 4.0.0rc9, installed from source (`uv tool install -e .`, `make sync-packs`) |
-| Packs resolved by the CLI | `spec-kitty/spec-kitty-open-packs` at `a79c363` (`packs/built-in`, the pin in Core's `packs/built-in.source.yaml`) |
-| Packs surveyed | `spec-kitty/spec-kitty-open-packs` `main` at `1c8959f24` |
-| Form references | Core's `.kittify/charter/` at `538f41cfc`; `spec-kitty/doc-kitty` at `1acc49fbe` |
-| Charter service | Not run. `spec-kitty/spec-kitty-charter` at `5999af1d3` was cloned but not exercised. |
+| Core CLI (`spec-kitty`) | `open-kitty/spec-kitty` at `538f41cfc`, 4.0.0rc9, installed from source (`uv tool install -e .`, `make sync-packs`) |
+| Packs resolved by the CLI | `open-kitty/open-packs` at `a79c363` (`packs/built-in`, the pin in Core's `packs/built-in.source.yaml`) |
+| Packs surveyed | `open-kitty/open-packs` `main` at `1c8959f24` |
+| Form references | Core's `.kittify/charter/` at `538f41cfc`; `open-kitty/doc-kitty` at `1acc49fbe` |
+| Charter service | Not run. `open-kitty/spec-kitty-charter` at `5999af1d3` was cloned but not exercised. |
 
 The commands used were `/spec-kitty.charter`, `charter interview`, `generate`,
 `activate`, `deactivate`, `list`, `context`, `status`, `bundle validate`,

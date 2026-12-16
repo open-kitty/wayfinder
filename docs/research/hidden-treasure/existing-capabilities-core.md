@@ -35,7 +35,7 @@ related:
 
 ## Pin, labels and classification
 
-**Pin.** Core `spec-kitty/spec-kitty` at
+**Pin.** Core `open-kitty/spec-kitty` at
 `b7b31eceeb1a84342a4707726191bd95f5b69356` (11 December 2026, package version
 `4.0.0rc9`). Every `path:line` below is relative to the Core repository root
 at that pin, unless another repository is named. Line numbers will drift;

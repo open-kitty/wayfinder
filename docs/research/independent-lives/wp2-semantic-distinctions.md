@@ -39,7 +39,7 @@ related:
 ## Scope
 
 This report answers work package WP2 of the
-[commission](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md)
+[commission](https://github.com/open-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md)
 (section 5). It reasons from the problem of collaborative work, not from any
 tool. It asks, of each thing the commission names: when it begins and ends,
 who or what may end it, what else must exist for it to mean anything, and
@@ -120,7 +120,7 @@ are not among the five. The four questions keep running into them.
 3.1 **[OBSERVATION]** Wayfinder's glossary, exploratory section, has
 Contribution as "An identifiable output intended to advance an undertaking,
 independent of the environment that produced it."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified),
+([glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified),
 working tree.)
 
 3.2 **[INTERPRETATION]** The independence in that wording is the result of an
@@ -302,7 +302,7 @@ judge of the undertaking (fulfilment), the provider of the resource
 coordination's safety example: "The programme reaches its last step with
 every session held. Whether injuries fell is a separate question, asked later
 and elsewhere."
-([operational coordination](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#example),
+([operational coordination](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#example),
 working tree.) The glossary: "a terminal state can be unfulfilled".
 
 5.5 **[INTERPRETATION]** *Pairs that do not come apart, within a domain.* No
@@ -386,11 +386,11 @@ apart.
 6.5 **[OBSERVATION]** Wayfinder agrees with the third act and has the first
 two as a reading. Collaborative execution, on an incoming Assignment: "Take
 it on, or decline explicitly."
-([collaborative execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#collaboration).)
+([collaborative execution](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#collaboration).)
 The organisational domain: "A standing allocation of responsibility and an
 assignment within one undertaking may be different things. **Proposed here**
 as a reading."
-([organisational domain](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/organisational-domain.md#boundaries).)
+([organisational domain](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/organisational-domain.md#boundaries).)
 Both at the working tree.
 
 6.6 **[INTERPRETATION]** *A naming hazard.* "Acceptance" is used for two
@@ -474,9 +474,9 @@ The glossary has Evidence as "What the engine evaluates when it decides on
 progression". Coordination semantics lists "evidence validity" among open
 contract questions under D-08. Interaction semantics says of contextual
 information that "how current it is" is "not stated in any source".
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#execution);
-[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#event-mediated-execution);
-[interaction semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md).)
+([glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/context/glossary.md#execution);
+[coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#event-mediated-execution);
+[interaction semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md).)
 Working tree. **[INTERPRETATION]** Finding 7 extends these pages and
 contradicts none. It also bears on Wayfinder's live governance: the glossary
 says "when a pack is updated, work in flight sees the change", which is
@@ -485,10 +485,10 @@ condition 4 arising in practice.
 7.8 **[OBSERVATION]** Core at `831a3271` contains a rule of this kind. The
 function `acceptance_is_fresh` is documented as "True iff the acceptance is
 newer than the board's latest WP transition"
-([runtime_bridge_io.py](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/runtime/next/runtime_bridge_io.py#L1007)).
+([runtime_bridge_io.py](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/runtime/next/runtime_bridge_io.py#L1007)).
 Core's glossary defines an "origin freshness check" that evidence gates run
 "before it trusts a local branch"
-([orchestration.md](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L752)).
+([orchestration.md](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L752)).
 Read, not run. **[INTERPRETATION]** These are counterevidence to any claim
 that the existing implementation has no notion of applicability. The first
 uses time order as a stand-in for condition 2. Whether the stand-in is
@@ -517,10 +517,10 @@ changes who can be asked why.
 
 8.4 **[OBSERVATION]** Wayfinder keeps report and decision apart, which fits.
 "An outcome is evidence, not authority to advance state"
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#execution));
+([glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/context/glossary.md#execution));
 of participants, "It does not decide that the work is accepted or that the
 undertaking moves on"
-([collaborative execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#responsibilities)).
+([collaborative execution](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#responsibilities)).
 **[INTERPRETATION]** In this report's words, completion is an outcome and
 acceptance is a disposition. Wayfinder has "Outcome" (the report) and the
 exploratory "Contribution" (the thing). It has no word for the family of
@@ -587,8 +587,8 @@ what the work produces, so that later work and later judgement can rely on
 it" and "Say whether a needed thing is available", and then states
 "Decisions it concerns: none identified." Its outgoing exchange X-23,
 "Resource availability", is catalogued as a fact.
-([work context](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/work-context.md#responsibilities);
-[collaboration catalogue](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaboration-catalogue.md).)
+([work context](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/work-context.md#responsibilities);
+[collaboration catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/collaboration-catalogue.md).)
 Working tree. **[INTERPRETATION]** The first two sentences agree with 9.3.
 The third is strained by it: preserving and retiring are decisions, and on
 the pages read they have no stated home. Availability reported as a present
@@ -626,7 +626,7 @@ acceptance evidence, dependency settlement, infrastructure retirement,
 recovery and Mission finalisation", and records an adviser's hypothesis that
 "a Mission definition may prescribe integration, selection, reconciliation
 or another treatment of outputs."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
+([glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
 **[INTERPRETATION]** Finding 10 agrees. It adds the third column: the
 treatments differ most in what they oblige someone to keep. It does not
 establish that no domain-independent concept exists. One candidate common
@@ -645,7 +645,7 @@ yields many datasets.
 
 11.2 **[OBSERVATION]** The glossary's exploratory Workspace is "The context
 and resources for execution, isolation and collaboration."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
+([glossary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
 The logical architecture, quoted on the work context page, keeps apart "What
 an artefact means, where it is stored and how the workspace isolates and
 integrates it".
@@ -656,7 +656,7 @@ fits this report's separation of contribution, holding and environment.
 
 11.3 **[OBSERVATION]** Operational coordination lists "Dependencies between
 units of work" among its responsibilities
-([operational coordination](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#purpose-and-scope)).
+([operational coordination](https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#purpose-and-scope)).
 **[INTERPRETATION]** That phrasing covers ordering (4.4, first sense). The
 commission speaks of "Dependencies upon those contributions and resources",
 which are the second and third senses. The page is not wrong; it is
@@ -670,7 +670,7 @@ the canonical lifecycle FSM". The other is "Execution lane: a group of work
 packages that `finalize-tasks` computes into `lanes.json`, which runs in one
 place. A code lane has its own lane branch and `.worktrees/` lane worktree".
 It instructs: "Never write bare \"lane\" when the sense matters".
-([orchestration.md, lines 174 to 179](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L174).)
+([orchestration.md, lines 174 to 179](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L174).)
 
 12.2 **[INTERPRETATION]** One word thus covers a position in the course of
 work and a place where work runs. The execution sense itself joins three
@@ -684,7 +684,7 @@ operations honour the split is outside this report.
 consolidation of completed lane branches into the mission branch", calls it
 "`merge` **Sense 1** — the first of three distinct \"merge\" operations", and
 names the other two as Branch Integration and publishing.
-([orchestration.md, line 595](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L595).)
+([orchestration.md, line 595](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/context/orchestration.md#L595).)
 `accept` appears in that glossary as one example of a Mission Action. A
 search of the headings of `docs/context/*.md` found no entry for retirement
 of a lane or worktree. The search was by heading only.

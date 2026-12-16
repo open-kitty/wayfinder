@@ -42,7 +42,7 @@ an architecture page.
 > ([clarification](../../context/architect-interview-2026-12-04-wayfinder-charter.md#architectural-clarification-on-the-composition-findings-2026-12-05)),
 > the intended composition semantics were investigated. Both claims were wrong
 > as stated. The first reading is kept as
-> [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md),
+> [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md),
 > with its qualification. This section replaces it.
 
 The question is whether Charter's model and resolution support the adaptation
@@ -201,7 +201,7 @@ What follows:
     Architect said of fingerprints ([direction](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
     section 3).
   - Operational evidence is incorporated deliberately when it serves a
-    purpose. The [configuration evidence page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)
+    purpose. The [configuration evidence page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)
     is a worked example: an explicit decision, a stated purpose, a place
     outside operational paths, checksums, a provenance table and a status
     banner. It is an example, not a procedure.
@@ -259,7 +259,7 @@ None is applied. Each names the page that is the authoritative home.
 | D5 | [Quality attributes](../../architecture/quality-attributes.md), QA-07 | A note recording CQ-24; no rewording | The register entry | Any rewording: the Architect |
 | D6 | [Distinctions](../../handbook/distinctions.md), "What the Architect has since clarified" | The three traceability concerns, quoting A13, and "recording is not authority", quoting A6 | Holds the Architect's confirmed distinctions | Review |
 | D7 | [Charter page](../../architecture/domain/charter-domain.md), "Live governance and historical provenance" | Map the direction's four elements onto the three concerns; add CQ-23 to "What is still open" | The direction's elements live there | Review |
-| D8 | [Research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) | One paragraph on deliberately incorporated operational evidence, linking the worked example | It says what research holds and on what terms | Review |
+| D8 | [Research index](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md) | One paragraph on deliberately incorporated operational evidence, linking the worked example | It says what research holds and on what terms | Review |
 | D9 | [Open decisions](../open-decisions.md) | CQ-19 and CQ-20 as notes under D-11 and the Charter / Harness Adaptation line, not as new D-numbers | The list of record for what is undecided | Review |
 | D10 | The [ways-of-working page](../../operations/ways-of-working.md) under `docs/operations/` (A4; drafted on 2026-12-05 for review) | Name each practice's local realisation, so the page can serve as the reference case for evaluating Charter (A4); proportionate traceability; link versus incorporate | Home of Wayfinder's own practice | The Architect, by the ADR-0001 act |
 

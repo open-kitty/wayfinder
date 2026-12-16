@@ -52,10 +52,10 @@ repository.
 
 | Prefix | Repository | Commit |
 |---|---|---|
-| `core:` | `spec-kitty/spec-kitty` | `b7b31eceeb1a84342a4707726191bd95f5b69356` |
-| `events:` | `spec-kitty/spec-kitty-events` | `86df42496c945afbc9cf9c55063edcb431db72ed` |
-| `charter:` | `spec-kitty/spec-kitty-charter` | `3c2d7f6a6e7f6c8757601fc64f15a26921a82d8c` |
-| `packs:` | `spec-kitty/spec-kitty-open-packs` | `f3349a75a4c345549d981d55514cd5baa2a82f6c` |
+| `core:` | `open-kitty/spec-kitty` | `b7b31eceeb1a84342a4707726191bd95f5b69356` |
+| `events:` | `open-kitty/spec-kitty-events` | `86df42496c945afbc9cf9c55063edcb431db72ed` |
+| `charter:` | `open-kitty/spec-kitty-charter` | `3c2d7f6a6e7f6c8757601fc64f15a26921a82d8c` |
+| `packs:` | `open-kitty/open-packs` | `f3349a75a4c345549d981d55514cd5baa2a82f6c` |
 
 The investigation as a whole pins Wayfinder at `a9d6475`. This line did not
 read it.

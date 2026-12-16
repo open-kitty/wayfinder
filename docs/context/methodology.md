@@ -53,7 +53,7 @@ leave the manner of doing the work to those who do it.
 > ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#3-ocdd),
 > section 3). The definition below is the current working definition; the
 > commission does not call it approved, and what would settle it is open
-> ([UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition)).
+> ([UK-44](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition)).
 > This page is a draft and has not been approved.
 >
 > Three marks are used below. **Architect's direction (2026-12-11)** is a
@@ -119,7 +119,7 @@ collaboration contracts and actor discretion. They sit beside the ecosystem's
 existing motto, "Coordinate through contracts. Collaborate through events.
 Specialise through configuration." ([vision](./vision.md)); the commission
 does not replace it. How the two relate is open
-([UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
+([UK-43](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
 
 ## Rationale and history
 
@@ -164,7 +164,7 @@ the characteristics of the approved methodology. The table quotes two glosses
 of each. The second column is the **Architect's direction (2026-12-11)**. The
 third is the **debrief (primary source named by the commission)**, section
 01. The two differ in emphasis; which gloss is the working one is open
-([UK-42](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle)).
+([UK-42](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle)).
 
 | Principle | Commission, section 2 | Debrief, "Practical meaning" |
 |---|---|---|
@@ -249,8 +249,8 @@ coordination are recognisable combinations, not a menu of four modes.
 Mission and Governed Operation are useful names for some of them, not a
 classification every arrangement must fit (Architect's direction,
 reconciliation commission, section 2). Their precise definitions are open
-([UK-01](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
-[UK-02](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+([UK-01](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
+[UK-02](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-02-governed-operation)).
 *How this changed:* the first sources named the arrangements variously as
 "coordination" or "Mission"; the 11 December reconciliation commission
 settles that no binary classification is imposed.
@@ -411,7 +411,7 @@ execution topology, persistence mechanism or event architecture."
 How the concepts are placed, and how their lifetimes differ, is on
 [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md).
 Differences from earlier Wayfinder pages are registered on the
-[Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
+[Untangled Kitty reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
 
 ### Conceptual foundation
 
@@ -516,7 +516,7 @@ presented as one.
 
 Where the two appear to differ, the ratified page holds, and the difference
 is raised, not settled here
-([UK-41](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working)).
+([UK-41](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working)).
 
 ### Applying OCDD to the way we evolve OCDD
 
@@ -685,21 +685,21 @@ list and not a measurement programme:
 ### Open questions
 
 Each question is stated once, on the
-[Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-ocdd),
+[Untangled Kitty reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-ocdd),
 and is for the Architect. The direction of 11 December settles that OCDD is
 the approved principal methodology and names its seven characteristics; it
 does not settle these. They are questions about the methodology, not
 architectural decisions, so they are not on the architectural worklist; the
-[question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-methodology-questions-uk-40-to-uk-51)
+[question triage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-methodology-questions-uk-40-to-uk-51)
 keeps them for the methodology's maintainers.
 
-- [UK-40](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
-- [UK-41](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.
-- [UK-42](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which gloss of each principle is the working one.
-- [UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle): how the motto and the guiding principle relate.
-- [UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would settle or revise the working definition.
-- [UK-45](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD. The statement that no instrument is a universally mandatory organising mechanism bears on it without answering it.
-- [UK-46](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract) to [UK-51](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): incomplete contracts, terms in a strong sense, the recurring arrangement, the cost of coordination, Purpose before proxy and an outside challenge; set out with the [critical challenge](./methodology-in-practice.md#open-questions).
+- [UK-40](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
+- [UK-41](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.
+- [UK-42](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which gloss of each principle is the working one.
+- [UK-43](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle): how the motto and the guiding principle relate.
+- [UK-44](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would settle or revise the working definition.
+- [UK-45](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD. The statement that no instrument is a universally mandatory organising mechanism bears on it without answering it.
+- [UK-46](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract) to [UK-51](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): incomplete contracts, terms in a strong sense, the recurring arrangement, the cost of coordination, Purpose before proxy and an outside challenge; set out with the [critical challenge](./methodology-in-practice.md#open-questions).
 
 ## Traceability
 

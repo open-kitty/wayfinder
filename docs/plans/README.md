@@ -60,10 +60,10 @@ consequential and is not on the worklist should be raised there.
   the earlier registers (D-01 to D-16, the questions DA-01 onwards on the
   domain architecture, and the worklist of 11 December 2026). What became
   of each entry is in the
-  [question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md).
+  [question triage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md).
   The domain questions and the worklist of 11 December are kept as written
   in the research record; the text of D-01 to D-16 is at
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498b/docs/plans/open-decisions.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498b/docs/plans/open-decisions.md).
 - [Design session companion](./design-sessions.md), **sessions 1 to 7**: the
   questions to challenge an emerging model against, grouped by design
   session. Written for the design of 29 November 2026.

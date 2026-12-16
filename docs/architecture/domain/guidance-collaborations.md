@@ -339,7 +339,7 @@ undecided.*
 
 The earlier design material for an interview, the Charter service's
 "plain budget form" of 100 points over values among it (Charter
-ADR-0014, as read on `spec-kitty/spec-kitty-charter` at `0d08a18`;
+ADR-0014, as read on `open-kitty/spec-kitty-charter` at `0d08a18`;
 evidence, not intended architecture), is one elicitation technique among
 several and is not the shape of the interview. The direction of
 14 December says: "Do not introduce a mandatory value-scoring system, a
@@ -920,7 +920,7 @@ It is walked through on
   for the artefacts, and
   [strand E1's](../../context/architect-direction-2026-12-12-operation-enlightened-kitty.md#3-e1--applicable-environments-and-intellectual-representation)
   scenario list, from which S-1 to S-6 are taken. S-7 comes from the design transfer.
-- The worked examples under K-1: `spec-kitty/spec-kitty-open-packs`,
+- The worked examples under K-1: `open-kitty/open-packs`,
   branch `claude/e3-intellectual-recovery` at `470b825`,
   `docs/research/e3/drafts/` (`avoid-gold-plating.md`,
   `safe-to-fail-experiment.md`, `directive-050-credential-handling.md`).
@@ -985,11 +985,11 @@ It is walked through on
   above.
 - What an asker states, and the judging of each item on its own
   conditions: the design of applicable environments by strand E1 of the
-  same commission (`spec-kitty/spec-kitty-charter`, branch
+  same commission (`open-kitty/spec-kitty-charter`, branch
   `claude/e1-applicable-environments` at `4072725`, not read here). It
   takes an item's force as an input and leaves its source open.
 - The design preparation these contracts come from, kept as research:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
+  [Wayfarer](https://github.com/open-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   page 5 with the corrections of section F.2.4. That branch is not merged.
   The earlier identifiers W-1 to W-7 there are X-73 to X-79 here, except
   that W-3, the candidate preview, is X-37 (X-75 is withdrawn in its

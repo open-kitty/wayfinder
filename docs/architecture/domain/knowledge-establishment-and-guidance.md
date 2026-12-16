@@ -274,7 +274,7 @@ and the
 **Evidence, not intended architecture.** In the existing Charter service
 a principle is a `{name, description}` entry inside a paradigm or a
 styleguide and is not a kind of artefact
-(`spec-kitty/spec-kitty-charter` at `0d08a18`,
+(`open-kitty/spec-kitty-charter` at `0d08a18`,
 `docs/adr/0067-paradigms-and-styleguides-state-named-principles.md`). The
 discussion package merged by Charter pull request 762
 (`docs/plans/engineering-notes/open-book-d-discussion-package-2026-12-13.md`,
@@ -1480,7 +1480,7 @@ the direction of 12 December 2026. It has not been carried out.
   discretion. All are **Decided** on the Architect's confirmation of the record;
   the worked scenario of section 6 and the counterexample of section 8
   are illustrations of it.
-- Evidence on the representation of principles: `spec-kitty/spec-kitty-charter`
+- Evidence on the representation of principles: `open-kitty/spec-kitty-charter`
   at `0d08a187a71093e9760aeee81e12eaf6552f7d51`, read by a research
   agent of the session that prepared this revision. Pull request 762 was
   read from git (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged
@@ -1498,14 +1498,14 @@ the direction of 12 December 2026. It has not been carried out.
   artefacts asked for.
 - The three kinds of fidelity and their example: the review of Open Packs
   content by strand E3 of the same commission
-  (`spec-kitty/spec-kitty-open-packs`, branch
+  (`open-kitty/open-packs`, branch
   `claude/open-packs-content-review` at `f6ed0b7`), relayed by that
   session and not read at source here.
 - Values, creeds and what may be calculated: interim results of strand E4
   of the same commission, given as recommendations with their own marks
   of what is documented and what is interpretation; relayed by that
   session on 12 December 2026. Its record is to be on
-  `spec-kitty/spec-kitty-charter`, branch `claude/e4-values-creeds` at
+  `open-kitty/spec-kitty-charter`, branch `claude/e4-values-creeds` at
   `8794627`, `docs/plans/engineering-notes/e4-values-and-creeds-2026-12-12.md`,
   not read here; its section 9 lists nine decisions it refers. It cites the Architect's direction of 8 December 2026 for
   the four things kept apart.
@@ -1517,7 +1517,7 @@ the direction of 12 December 2026. It has not been carried out.
   semantics](../../context/architect-rulings-2026-12-12-applicable-environment-semantics.md), D1 to D4.
 - The two transitional arrangements as stated, and what the first
   increment does with request information: the specification by strand
-  E1 of the same commission (`spec-kitty/spec-kitty-charter`, branch
+  E1 of the same commission (`open-kitty/spec-kitty-charter`, branch
   `claude/e1-applicable-environments` at `24ec4c3`, and as revised at
   `b1adb45`, sections 3.1 and 3.2, `i1-specification.md`), quoted as
   that session relayed it and not read at source here. The convergence item is Charter issue 712.
@@ -1575,5 +1575,5 @@ the direction of 12 December 2026. It has not been carried out.
   statements this page builds on.
 - The design preparation this page is drawn from, kept as research and
   not as guidance:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
+  [Wayfarer](https://github.com/open-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   pages 5 and 9 and section F.2. That branch is not merged.

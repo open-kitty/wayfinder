@@ -164,7 +164,7 @@ Engineering progress approves nothing.
   charter", and that a local copy is optional and never competes; it
   supersedes ADR-0033 d1 to d3 (evidence: spec-kitty-charter `docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md` at `914d0e6`, Accepted,
   5 December 2026; first reported in the
-  [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
+  [consolidated research transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
   section C). This is intended authority. Operationally, Core's own
   activation ledger is still the only owner, because Core does not call
   the service (same source, section D). Intended authority transfers
@@ -178,7 +178,7 @@ Engineering progress approves nothing.
   active charter pins a version, as the operator's choice; it supersedes
   ADR-0033 d7 (evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted). The service as
   built does not yet honour a pin (evidence: the
-  [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
+  [consolidated research transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
   section D). Being able to reconstruct what applied to earlier work is a
   complementary capability, not an alternative; see the
   [Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance).
@@ -241,7 +241,7 @@ compass support the navigator. They do not command the ship."
   Components keep authority over their own contracts and design.
 - **What Wayfinder describes.** The intended architecture
   ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)). Research
-  and experiment records are [evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md), kept apart
+  and experiment records are [evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md), kept apart
   from guidance.
 - **How design is done.** The [design handbook](../handbook/README.md) stands.
 - **The discussion agenda.** It stays "available for subsequent architectural
@@ -352,7 +352,7 @@ dependencies, incremental adoption, transfer of operational responsibility
 and retirement of superseded mechanisms apart: "These need not share
 identical boundaries or occur simultaneously." (supplementary commission
 of 12 December 2026, section 3, kept as
-[historical research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/supplementary-commission.md)).
+[historical research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/supplementary-commission.md)).
 "No change to the 4.0/5.0 release planning is authorised" (direction of
 12 December).
 
@@ -370,7 +370,7 @@ contributors lack architectural context, responsibility boundaries or
 strategic orientation. Wayfinder may be one of the candidate interventions;
 that is a candidate, not a finding. The problem statement, the hypothesis and
 the research that tests it are kept as
-[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md), not here.
+[research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md), not here.
 The principle that guides it: "A contributor must understand not only what
 they are trying to accomplish, but also what must remain true whilst
 accomplishing it."
@@ -382,8 +382,8 @@ assessment behind that of 12 December.
 
 | Evidence | What it shows | Limits |
 |---|---|---|
-| [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md), 2026-11-30: a reading of the Charter ecosystem's documents, contracts and source | What the Charter ecosystem can express, and how the existing consumer uses it | The Java Charter service was not run; live probes used Core's Python charter |
-| [Productivity stack assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md), 2026-12-12: Charter triage, Open-Packs content review and design preparation | Charter's release candidate rc.3 runs on its own; its resolution is already deterministic; Core does not use it; pins are dropped, force does not reach the answer and applicability is mostly prose; Charter delivery has stalled since 28 November | Sessions started by one dispatching session, not independent of one another; most Charter issues classified from their titles; the design session did not read Core |
+| [Operation Rosetta](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md), 2026-11-30: a reading of the Charter ecosystem's documents, contracts and source | What the Charter ecosystem can express, and how the existing consumer uses it | The Java Charter service was not run; live probes used Core's Python charter |
+| [Productivity stack assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md), 2026-12-12: Charter triage, Open-Packs content review and design preparation | Charter's release candidate rc.3 runs on its own; its resolution is already deterministic; Core does not use it; pins are dropped, force does not reach the answer and applicability is mostly prose; Charter delivery has stalled since 28 November | Sessions started by one dispatching session, not independent of one another; most Charter issues classified from their titles; the design session did not read Core |
 | Operation First Light, 2026-12-01: an assessment that ran the Charter service | The Charter service, built from its main branch and run without Core, registered packs, composed and changed an Active Charter (the governance in force for one project), resolved guidance for a task and traced its provenance | One assessment in one agent session; seven of eleven checks demonstrated, three with friction, one gap. Being recorded in the Charter repository, not here |
 
 Rosetta never ran the Charter service. First Light did, so that caveat no
