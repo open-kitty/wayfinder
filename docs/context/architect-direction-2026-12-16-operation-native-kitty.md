@@ -1,6 +1,6 @@
 ---
 title: Operation Native Kitty commission
-description: "The Architect's commission of 2026-12-16: research on harness capability evolution, refining harness adaptation in the intended architecture, and remediating the site's section navigation."
+description: "The Architect's commission of 2026-12-16: research on harness capability evolution, harness adaptation refined, and the site's section navigation remediated."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context

@@ -1,6 +1,6 @@
 ---
 title: "Operation Native Kitty: harness adaptation and section navigation"
-description: "Harness adaptation elaborated and reconciled with the Architect's disposition D1 to D4, two source records added, the plans reconciled with three research records, and section titles on the site prepared to open their overviews."
+description: "Harness adaptation reconciled with the Architect's disposition D1 to D4, two source records, the plans reconciled, and section titles prepared to open their overviews."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Changelog
