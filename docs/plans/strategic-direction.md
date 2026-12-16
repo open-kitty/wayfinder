@@ -188,15 +188,23 @@ Engineering progress approves nothing.
   independent utility without requiring a Mission, Core's historical
   governance machinery or compulsory CLI mediation", and a native form
   keeps "authoritative meaning, provenance and applicable normative
-  distinctions" (commission of 16 December 2026, as relayed; no source
-  record of the Architect's own is in this repository). The reading of it
-  is a *Candidate*, on
+  distinctions" ([commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md)). The Architect's
+  [disposition of the same day](../context/architect-disposition-2026-12-16-native-kitty.md) decides the bounds: a native artefact
+  may be a pointer, the objection being to unnecessary compulsory
+  mediation (D2); harness adaptation, environment provisioning and product
+  composition are distinct responsibilities that may share an
+  implementation (D3); and delivery is proportionate with authoritative
+  access, never silently omitting a consequential obligation (D4). The
+  rest of the reading is a *Candidate*, on
   [harness adaptation](../architecture/logical-architecture.md#harness-adaptation).
   The first answer above, "Any client, agent or human", already implies
   the first way. Research of 15 and 16 December found the first way
   workable for a capable contributor on a bounded task, with
   qualifications, and found that what the existing implementation
-  delivers natively mostly leads back to its own command line (evidence:
+  delivers natively mostly leads back to its own command line: in the
+  Architect's words, "diminished independent utility despite increasing
+  integration breadth" (evidence, accepted with its counterexamples and
+  limits by the disposition:
   [Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md),
   [Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md) and
   [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md);

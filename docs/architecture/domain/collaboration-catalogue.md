@@ -206,7 +206,7 @@ Most of the exchanges are shown in sequence in the
 | X-75 | Withdrawn | — | — | **Candidate, withdrawn.** The same exchange as X-37 (restated), on the [Charter domain](./charter-domain.md#charter-composition-exchanges). The id stays so that references remain stable. |
 | X-76 | Reference resolution | Anyone holding a reference → the keepers of content and of what is in force | Query | **Candidate.** "What did this reference name?" The content, or *no longer retrievable* with the reason. |
 | X-81 | Statement of what a harness can take | A performer, or whoever provisions its harness → whoever delivers guidance | Part of a request for delivery | **Candidate.** Which native forms this harness has (commands, skills, instruction or rule files, named agents, tool configuration) and where it looks for them. The stater's reading; it establishes nothing about what applies. |
-| X-82 | Guidance in a harness's native form | Whoever delivers guidance → the performer, by way of its harness | Derived representation | **Candidate.** The answer X-16, or a piece of authored material, in this harness's form. It names what it was derived from and at which revision, keeps what binds apart from what advises, and says what it could not express or left out. It confers no force, asks for no work and is never the authority for what applies. |
+| X-82 | Guidance in a harness's native form | Whoever delivers guidance → the performer, by way of its harness | Derived representation | **Candidate**, within **Decided** bounds ([disposition](../../context/architect-disposition-2026-12-16-native-kitty.md), D2 and D4). The answer X-16, or a piece of authored material, in this harness's form: complete, a contextual selection, a summary or a reference to the authoritative source, chosen for the performer, its circumstances and its harness. It names what it was derived from and at which revision, keeps what binds apart from what advises, never silently omits a consequential obligation, and says what it could not express or left out. It may point to consultation or to coordination. It confers no force, asks for no work and is never the authority for what applies. |
 
 **Delivery is a second way to the same answer, not a second answer**
 (**Candidate**; [harness adaptation](../logical-architecture.md#harness-adaptation)).
@@ -214,8 +214,12 @@ A performer may ask with X-29 and read X-16 itself, may read X-82 where
 its harness keeps it, or both. X-82 needs no coordination arrangement:
 no exchange of interactions 4 to 9 precedes it. Where the harness's form
 cannot carry something, the delivering side says so (INV-06); it does not
-drop it. Placing, updating, repairing and removing native artefacts is
-provisioning. It carries no meaning of its own and has no row.
+drop it. Where X-82 is a reference and the reference cannot be followed,
+that failure is made intelligible to the performer, and is not read as
+"nothing applies" (D4). Placing, updating, repairing and removing native
+artefacts is environment provisioning, a responsibility distinct from
+preparing them (**Decided**, D3). It carries no meaning of its own and has
+no row.
 
 The exchanges by which a Charter is composed and selected (X-36 to X-39,
 X-42 and X-43) are listed on the
@@ -637,8 +641,8 @@ the contracts above are read within that boundary.
   representations.
 - [Commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md),
   for the Charter exchanges X-36 to X-50.
-- [Commission of 16 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/commission.md),
-  as relayed, for X-81 and X-82.
+- [Commission of 16 December 2026](../../context/architect-direction-2026-12-16-operation-native-kitty.md) and the
+  [disposition of the same day](../../context/architect-disposition-2026-12-16-native-kitty.md), D2 to D4, for X-81 and X-82.
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
   for the invariants and journeys the contracts draw on.
 - How this page was reconciled, the pages folded into it and

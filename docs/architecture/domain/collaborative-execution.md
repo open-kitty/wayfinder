@@ -119,6 +119,10 @@ reporting what happened" and "interrupting, refusing and recovering" of the
   needs the work to be coordinated by any arrangement, and what is placed
   in a harness says what it was derived from and what it left out
   (**Candidate**; [harness adaptation](../logical-architecture.md#harness-adaptation)).
+  What is placed may be complete or a proportionate selection, summary or
+  reference, and may point to consultation or coordination without making
+  either compulsory where the performer can use it directly (**Decided**,
+  [disposition of 16 December 2026](../../context/architect-disposition-2026-12-16-native-kitty.md), D2 and D4).
 - **The organisational domain** bounds what the performer may decide alone.
   Working independently is not holding authority. A performer who needs a
   decision it may not make refers it.

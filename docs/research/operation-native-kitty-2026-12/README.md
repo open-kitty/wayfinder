@@ -10,6 +10,8 @@ tags: [research, core, harness, charter, open-packs, native-kitty]
 related:
   - research
   - research/operation-native-kitty-2026-12/commission
+  - context/architect-direction-2026-12-16-operation-native-kitty
+  - context/architect-disposition-2026-12-16-native-kitty
   - research/operation-native-kitty-2026-12/evidence/historical-sweep
   - research/operation-native-kitty-2026-12/evidence/navigation-verification
   - research/operation-bike-shed-2026-12
@@ -25,7 +27,22 @@ and not a decision. One squad session and one research agent started by it;
 the agent is separate from the session but not independent of it. Nothing in
 Core was run or changed.*
 
-**The hypothesis**, the Architect's, as [commissioned](./commission.md):
+> [!NOTE]
+> **Disposition.** On 16 December 2026 the Architect accepted these
+> findings, "including the counterexamples and methodological
+> limitations". The hypothesis below "is superseded by the more precise
+> observation of diminished independent utility despite increasing
+> integration breadth", and "no additional historical investigation is
+> required for this undertaking"
+> ([disposition](../../context/architect-disposition-2026-12-16-native-kitty.md), research disposition). The same disposition
+> decided the four questions of section 7 (D1 to D4). Where it differs
+> from this page's advice, it prevails: in particular, D2 holds that a
+> native artefact may legitimately be a pointer to consultation or
+> coordination, the objection being to unnecessary compulsory mediation,
+> and D3 tells environment provisioning apart from harness adaptation.
+> The findings below are kept as written.
+
+**The hypothesis**, the Architect's, as [commissioned](../../context/architect-direction-2026-12-16-operation-native-kitty.md):
 Spec Kitty's native harness adaptation capabilities have atrophied in recent
 months, whilst its internal governance, coordination and enforcement
 machinery has expanded.
@@ -234,6 +251,7 @@ them.
 
 The questions this leaves for the Architect are on the
 [worklist](../../plans/open-decisions.md#harness-adaptation-and-native-delivery).
+They were decided on 16 December 2026 ([disposition](../../context/architect-disposition-2026-12-16-native-kitty.md)).
 
 ## 8. Limits
 

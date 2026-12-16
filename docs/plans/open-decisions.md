@@ -16,6 +16,8 @@ related:
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-direction-2026-12-16-operation-native-kitty
+  - context/architect-disposition-2026-12-16-native-kitty
 sidebar:
   order: 2
 ---
@@ -1620,177 +1622,53 @@ the organisational capability and for higher-level coordination when
 either is taken up, starting from the test already used for Charter:
 can it be used alone to achieve a goal.
 
-## Referred on 16 December 2026
+## Referred by Operation Native Kitty on 16 December 2026
 
 ### Harness adaptation and native delivery
 
-The [commission of 16 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/commission.md),
-relayed as the Architect's, asks that harness adaptation be recovered and
-elaborated, and that outstanding questions be put to the Architect. The
-elaboration is on
-[harness adaptation](../architecture/logical-architecture.md#harness-adaptation),
-as Candidate. Four questions remain. Evidence is from
-[Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md),
-a static reading of `open-kitty/spec-kitty` at `341cb19158`,
+**Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md), D1 to D4).
+
+The [commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md) asked that harness adaptation
+be recovered and elaborated, and that outstanding questions be put to the
+Architect. The elaboration is on
+[harness adaptation](../architecture/logical-architecture.md#harness-adaptation).
+Four questions were put, each with alternatives and a recommendation,
+from the evidence of
+[Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)
+(a static reading of `open-kitty/spec-kitty` at `341cb19158`,
 `open-kitty/open-packs` at `ce51f84` and `open-kitty/spec-kitty-charter`
-at `6ce345d`; it is evidence, not intended architecture. Every
-**Recommendation** is the preparing session's and nothing more.
+at `6ce345d`; evidence, not intended architecture). The Architect decided
+all four the same day. The questions as put, with their evidence and
+alternatives, are in
+[pull request 60](https://github.com/open-kitty/wayfinder/pull/60), at
+[`f0fb943`](https://github.com/open-kitty/wayfinder/blob/f0fb943baed61cc202dc96a59f682ff0d11add0b/docs/plans/open-decisions.md#harness-adaptation-and-native-delivery).
 
-#### 1. Are authored operational skills intellectual material?
+| Question put | Recommendation | Decided |
+|---|---|---|
+| 1. Are authored operational skills intellectual material, a delivery asset, or both told apart? | Both, told apart | **D1.** "An authored operational skill may contain intellectual material, constitute a native delivery asset, or fulfil both purposes." The concerns are distinguished semantically; separate artefacts, storage locations or ownership boundaries are not required to express the distinction. |
+| 2. May a native artefact be only a pointer into coordination? | Allow it for a recipe's steps, which narrows the drafted "must not be fused" row | **D2.** "Pointers are legitimate", including to Charter consultation or operational coordination. "The objection is to unnecessary compulsory mediation, not indirection itself." The [row](../architecture/logical-architecture.md#carried-together-and-not-fused) is narrowed accordingly. |
+| 3. Where does native provisioning sit: with delivery, with places to work, or with the aggregating product? | With delivery, for meaning | **D3.** Three logical responsibilities: harness adaptation, environment provisioning and product composition. They may share an implementation; no separate service, repository or deployment boundary is mandated. The recommendation is not taken: provisioning is told apart from preparing native forms. |
+| 4. How much must a native form carry? | In proportion | **D4.** "Proportionate delivery with authoritative access": complete material, a contextual selection, a summary or a reference, chosen for contributor capability, circumstances and harness affordances. Meaning, provenance and normative force are preserved; consequential obligations are never silently omitted; incompleteness and retrieval failures are made intelligible. Compulsory duplication of the entire applicable Charter is not required. |
 
-**What is unclear.** Whether a skill, written for a performer to use
-directly, is one more kind of intellectual material, offered, registered
-and resolved as the rest is, or a thing of its own that belongs to
-whoever delivers to harnesses.
+**Left to solution design.** Which component or product carries each of
+the three responsibilities of D3; the form of a pointer, of a selection
+and of a statement of what was left out; how a performer learns that a
+reference could not be followed. "No additional implementation
+commission or service decomposition is authorised by these decisions."
 
-**Why it matters.** It decides who authors skills, where a consumer
-finds them, and whether one may be bound or only offered.
+**Also settled the same day.**
 
-**Evidence.** Core keeps 45 skills inside its own package and states
-that they "teach agents how to operate Spec Kitty correctly"
-(`src/charter/offering/skills/README.md`). Open Packs carries five
-internal skills and no built-in ones. The Charter service has a skills
-read interface with nothing built in to serve. Core's ADR
-`docs/adr/3.x/2026-09-27-1` lets a team's pack ship skills.
-
-**Alternatives and their consequences.**
-
-- *A kind of intellectual material.* One home for authored knowledge,
-  with provenance and revision. Skills about operating one product would
-  then be that product's material, kept apart from practice.
-- *A delivery asset.* Skills stay with whoever writes native forms.
-  Simple today. Practice written as a skill then has no author's home
-  and no way to be consulted directly.
-- *Both, told apart.* Skills that carry practice are material; skills
-  that are instructions for a tool are that tool's.
-
-**Decision required now?** No. It is wanted before skills are moved or
-a skills offering is designed.
-
-**Recommendation.** The third.
-
-#### 2. May a native artefact be only a pointer into coordination?
-
-**What is unclear.** The proposed row under
-[must not be fused](../architecture/logical-architecture.md#carried-together-and-not-fused)
-excludes a native command, skill or instruction file whose only content
-is an instruction to enter a coordination arrangement. The existing
-implementation chose exactly that, deliberately, for part of its
-commands.
-
-**Why it matters.** It is the point at which the intended architecture
-and a component's considered decision differ. It also settles whether
-an instruction file may tell an agent never to answer without a
-particular tool.
-
-**Evidence.** Core's ADR
-`docs/adr/3.x/2026-03-09-1-prompts-do-not-discover-context-commands-do.md`:
-"Legacy slash commands remain supported, but they become thin wrappers
-around command-owned context resolution instead of free-form workflow
-guides." Its reason is sound for what it addresses: a prompt that
-discovers its own context gets it wrong. Six of fourteen consumer
-commands are such wrappers. The instruction block written into every
-harness says to "ALWAYS run `spec-kitty dispatch`" and "do NOT answer
-directly" (`src/specify_cli/session_presence/content.py`).
-
-**Alternatives and their consequences.**
-
-- *Exclude it, as drafted.* Delivery always carries something usable.
-  The existing wrappers fall short of the intended design.
-- *Allow it for the steps of a recipe, and say so.* A step of a Mission
-  Type is only meaningful inside that recipe, so a wrapper there loses
-  nothing, provided it says it belongs to the recipe. General skills and
-  instruction files stand alone. An instruction to route every request
-  through one tool is a local choice a project may make, not a default
-  delivered to all.
-- *Leave it to the component.* No architectural statement. Independent
-  utility then depends on each component's choice.
-
-**Decision required now?** A confirmation is wanted before the row is
-relied on.
-
-**Recommendation.** The second, which narrows the drafted row.
-
-#### 3. Where does native provisioning sit?
-
-**What is unclear.** Placing, updating, repairing and removing native
-artefacts is drawn as a duty of *Delivering guidance to the performer*.
-It could as well be read as preparing a place to work, or as the
-provisioning the aggregating product is said to provide.
-
-**Why it matters.** Provisioning writes into a user's or a project's
-harness folders and decides whose files those are. It is where delivery
-most easily acquires a compulsory tool.
-
-**Evidence.** Core provisions through `init`, `upgrade`, `agent config`
-and `doctor`, with manifests and drift detection, and lets a project
-declare that "a harness or plugin supplies the commands, skills and
-profiles" (`src/specify_cli/cli/commands/init.py`). It builds plugin
-bundles for four harnesses and by its own decision never installs or
-publishes them. The closeout decisions of 14 December say the
-aggregating product "provides convenient product composition and
-provisioning. It does not own the constituent domains."
-
-**Alternatives and their consequences.**
-
-- *A duty of delivery.* As drafted. Meaning stays in one place;
-  realisation is free.
-- *Part of providing places to work.* Treats native artefacts as
-  environment. Loses the link to what they were derived from.
-- *The aggregating product's.* Matches the closeout wording. Then
-  delivery without the product needs another provisioner, such as the
-  harness's own plugin mechanism.
-
-**Decision required now?** No. Solution design can begin from the
-drafted reading.
-
-**Recommendation.** The first for meaning. Treat the third as one
-realisation among several, with a harness's own plugin mechanism as
-another.
-
-#### 4. How much must a native form carry?
-
-**What is unclear.** The commission asks that a projection preserve
-meaning, provenance and normative distinctions and not discard silently.
-It does not say whether each native artefact must carry all of that, or
-whether a reference and a way to consult the rest suffice.
-
-**Why it matters.** Native forms are short and are read on every
-request. A full account in each is costly and may defeat its purpose. A
-bare reference makes the direct route compulsory, which delivery was
-meant to avoid.
-
-**Evidence.** Projected agent profiles carry a name, a description,
-roles, purpose and focus, and say only that they were "Projected from
-Spec Kitty agent profile" (`src/specify_cli/tool_surface/profiles/_render_helpers.py`).
-Nothing was found that tells binding from advisory content in any
-native form.
-
-**Alternatives and their consequences.**
-
-- *Everything in every artefact.* Faithful and heavy.
-- *In proportion.* A reference always. The distinction between what
-  binds and what advises wherever a binding item is projected. What was
-  left out stated at least once, where the artefacts are placed.
-- *A reference only.* Light. Guidance that binds reaches the performer
-  only if it asks.
-
-**Decision required now?** No. It is wanted before a projection is
-specified.
-
-**Recommendation.** The second.
-
-#### Also noted
-
-- **A direction of 16 December 2026 is quoted and not recorded.** The
-  dispatching session quoted three sentences from an "Open Door"
-  direction of the Architect's. No source record of it is in this
-  repository, so the pages cite the sentences as relayed. A source
-  record would let them be cited properly.
-- **The hypothesis itself.** The research does not support "atrophied"
-  as worded and supports a nearby statement. Whether the Architect
-  restates the hypothesis is the Architect's; nothing here depends on
-  it.
+- **The Open Door direction is recorded.** The three sentences an earlier
+  revision cited as relayed are items 1, 3 and 4 of the
+  [Open Door reconciliation direction](../context/architect-direction-2026-12-16-open-door-reconciliation.md),
+  which follows the
+  [Open Door commission](../context/architect-direction-2026-12-15-operation-open-door.md).
+- **The hypothesis is superseded.** The research findings are accepted,
+  with their counterexamples and limits. The hypothesis of recent harness
+  adaptation atrophy is superseded by "the more precise observation of
+  diminished independent utility despite increasing integration
+  breadth", and no further historical investigation is required for this
+  undertaking.
 
 ## What the design does not yet answer
 
@@ -1811,8 +1689,9 @@ Besides those:
   are reasoning aids with no measure.
 - **Delivery into a native form is unexercised as a collaboration.**
   X-81, X-82 and UCap-29 were written from a historical reading of one
-  implementation. No worked collaboration and no experiment has walked
-  them.
+  implementation, within the bounds the
+  [disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md) sets. No worked collaboration
+  and no experiment has walked them.
 - **Unexercised:** Objectives above Undertakings; nested Undertakings and
   delegated fulfilment; publication and preservation as dispositions;
   reflection into recipes; storage other than version control. Nobody is

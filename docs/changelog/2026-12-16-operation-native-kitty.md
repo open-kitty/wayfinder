@@ -1,6 +1,6 @@
 ---
 title: "Operation Native Kitty: harness adaptation and section navigation"
-description: "Harness adaptation elaborated as Candidate, the plans reconciled with three research records, and section titles on the site prepared to open their overviews."
+description: "Harness adaptation elaborated and reconciled with the Architect's disposition D1 to D4, two source records added, the plans reconciled with three research records, and section titles on the site prepared to open their overviews."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Changelog
@@ -14,16 +14,18 @@ related:
   - plans/roadmap
   - plans/strategic-direction
   - operations/repository-governance
+  - context/architect-direction-2026-12-16-operation-native-kitty
+  - context/architect-disposition-2026-12-16-native-kitty
 ---
 
 # 2026-12-16 — Operation Native Kitty: harness adaptation and section navigation
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every page touched is a draft, and everything added to the
-> architecture is Candidate. The work was done under a
-> [commission](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/commission.md)
-> that a dispatching session relayed as the Architect's.
+> nothing. Every page touched is a draft. What is added to the
+> architecture is Candidate, except what the Architect's
+> [disposition](../context/architect-disposition-2026-12-16-native-kitty.md) decided, which is marked **Decided**. The work was
+> done under the Architect's [commission](../context/architect-direction-2026-12-16-operation-native-kitty.md).
 
 ## Research added
 
@@ -33,11 +35,29 @@ related:
   while its governance machinery grew. The growth is supported. Atrophy is
   not, as worded: delivery into harnesses became broader and better kept,
   and what is delivered became less usable without the coordinating
-  command line. It is a static reading with stated limits.
+  command line. It is a static reading with stated limits. The Architect
+  accepted the findings, with their counterexamples and limits, and
+  superseded the hypothesis by "diminished independent utility despite
+  increasing integration breadth" ([disposition](../context/architect-disposition-2026-12-16-native-kitty.md)).
+
+## Source records added
+
+- **[Operation Native Kitty commission](../context/architect-direction-2026-12-16-operation-native-kitty.md)**, recorded on the
+  Architect's ruling of 16 December that it may stand as a source record.
+  The research keeps the dispatcher's notes and points to it.
+- **[Architectural disposition of Operation Native Kitty](../context/architect-disposition-2026-12-16-native-kitty.md)**: D1 to
+  D4, the research disposition and the landing authority.
 
 ## Architecture: refined, not added to
 
-No architecture page was added. All of the following is **Candidate**.
+No architecture page was added. The following is **Candidate**, except
+where it states the disposition's D1 to D4, which are **Decided**: an
+operational skill may be intellectual material, a delivery asset or both
+(D1); a native artefact may be a pointer, and what must not be fused is
+unnecessary compulsory mediation (D2); harness adaptation, environment
+provisioning and product composition are three logical responsibilities
+with no boundary mandated (D3); delivery is proportionate with
+authoritative access (D4).
 
 - **[Logical architecture](../architecture/logical-architecture.md#harness-adaptation)**
   gains a section, *Harness adaptation*, the founding name of the
@@ -59,8 +79,9 @@ No architecture page was added. All of the following is **Candidate**.
   the [domain hub](../architecture/domain/README.md#seven-concerns-correlated),
   the delivery row of the
   [candidate realisation](../architecture/candidate-realisations.md) and
-  two [glossary](../context/glossary.md) entries, *harness adaptation* and
-  *native form*.
+  [glossary](../context/glossary.md) entries: *harness adaptation*,
+  *native form*, *environment provisioning*, *operational skill* and
+  *product composition*.
 
 ## Plans reconciled
 
@@ -68,11 +89,11 @@ No architecture page was added. All of the following is **Candidate**.
   (section 2), two improvements worth doing on their own (section 4), and
   step 6 read against the direct-consumption research of 15 December.
 - **[Strategic direction](../plans/strategic-direction.md#what-the-direction-says-about-charter)**:
-  how guidance reaches whoever does the work, with the commission quoted
-  as relayed.
+  how guidance reaches whoever does the work, citing the commission and
+  the disposition.
 - **[Open decisions](../plans/open-decisions.md#harness-adaptation-and-native-delivery)**:
-  four questions for the Architect, each with alternatives and a
-  recommendation.
+  four questions put to the Architect and decided the same day, recorded
+  as **Decided** with their source.
 
 ## Site navigation
 
@@ -99,9 +120,12 @@ No architecture page was added. All of the following is **Candidate**.
 ## Not changed
 
 - No decision record, no approval marker and no page status.
-- No source record was added for the commission: it is kept with the
-  research, as relayed. A direction of 16 December that the dispatcher
-  quoted has no record here, which the worklist notes.
+- The three sentences of the Open Door direction that the dispatcher
+  quoted are cited from its
+  [source record](../context/architect-direction-2026-12-16-open-door-reconciliation.md),
+  not as relayed.
+- The toolkit pin is not moved. It follows in a separate change, to the
+  next Doc Kitty release that contains doc-kitty pull request 493.
 - Links and the site address still name the `spec-kitty` organisation,
   although the repositories now live under `open-kitty`. New links in
   this change use `open-kitty`. The rest is left for a separate decision.

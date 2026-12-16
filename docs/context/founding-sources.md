@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -39,6 +39,8 @@ related:
   - context/architect-rulings-2026-12-12-b2-b3
   - context/architect-definition-2026-12-13-proportionate-review-and-corroboration
   - context/architect-confirmation-2026-12-13-option-a
+  - context/architect-disposition-2026-12-16-native-kitty
+  - context/architect-direction-2026-12-16-operation-native-kitty
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-rulings-2026-12-14-roadmap-and-integration
@@ -182,6 +184,8 @@ Approving a page or a decision record remains the separate act of
 | [Closeout decisions on First Contact and Parallax](./architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md), 2026-12-14 | The Architect, by approval; the text an adviser's, "relaying Architect-approved direction" | Recorded by a dispatching agent session on its working branch and read there by the agent session that copied it; text unchanged, designations of advisers replaced by neutral phrases, the Architect named by role; confirmed by the Architect as their decisions on [pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248) |
 | [Operation Cartographer's Compass: conceptual agreements](./architect-direction-2026-12-14-cartographers-compass.md), 2026-12-14 | The Architect, as commissioner; the text signed by an adviser as architectural liaison | Relayed by a dispatching agent session in the message commissioning the agent session that recorded it; the conversation it formalises was not read; text unchanged, the adviser's designation replaced by a neutral phrase, the title line and section titles made headings; the Architect's steer and a transcription of an image, both as relayed, set apart at the end; the image not committed; confirmed by the Architect as their decisions on [pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248) |
 | [Rulings on the roadmap and the Charter integration undertaking](./architect-rulings-2026-12-14-roadmap-and-integration.md), 2026-12-14 | The Architect | Two messages given in a dispatching agent session's conversation and relayed by it, as checked against its transcript, to the agent session that recorded them; that session did not read the conversation; text unchanged, designations replaced by neutral phrases, two headings added and the first message's headings lowered |
+| [Operation Native Kitty commission](./architect-direction-2026-12-16-operation-native-kitty.md), 2026-12-16 | The Architect | Given to a dispatching agent session and relayed by it to the agent session that carried out the undertaking, which first kept it with the research as relayed; recorded as a source record on the Architect's ruling of the same day, relayed in the dispatching session's brief; text unchanged, title line a heading, the header's session, model and effort level left out |
+| [Architectural disposition of Operation Native Kitty](./architect-disposition-2026-12-16-native-kitty.md), 2026-12-16 | The Architect | Given in the Architect's own message to a dispatching agent session and relayed verbatim by it to the agent session that recorded it; text unchanged, title line and the lines naming each decision and section made headings |
 | [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md), 2026-12-13 | The Architect | Typed directly into the conversation of the agent session landing Wayfinder pull requests; text unchanged |
 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md), 2026-12-13 | The Architect | Given in a dispatching agent session's conversation and relayed to the agent session that recorded it; checked against that session's transcript by the curator session, which supplied the full message; text unchanged, the title line and a section after the definition made headings |
 | [Rulings on B2 and B3: tokens, authority and composition](./architect-rulings-2026-12-12-b2-b3.md), 2026-12-12 | The Architect | Given in a dispatching agent session's conversation; relayed in part to the curator session, which copied the full message from that session's transcript; text unchanged |

@@ -128,6 +128,9 @@ awareness and presentation; providing places to work, which is the
 workspace and the execution environment; and delivering guidance to the
 performer, which is the adaptation to the performer's harness
 ([harness adaptation](../logical-architecture.md#harness-adaptation)).
+Harness adaptation is told apart from environment provisioning and
+product composition, with no boundary between them mandated
+([disposition of 16 December 2026](../../context/architect-disposition-2026-12-16-native-kitty.md), D3).
 
 Three readings follow from the correlation.
 
