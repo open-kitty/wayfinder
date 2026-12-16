@@ -29,6 +29,10 @@ related:
 > from the organisation `spec-kitty` to `open-kitty`. This page ratifies
 > nothing, changes no status and is not edited to track later decisions.
 >
+> **Confirmed by the Architect** on 16 December 2026, in a
+> [comment on pull request 61](https://github.com/open-kitty/wayfinder/pull/61#issuecomment-7782061409): "Passages these records support
+> may be marked Decided."
+>
 > **What it holds.** The objective that Charter provide applicable
 > governance "independently of formal Mission participation", the
 > contextual dimensions an actor may state, six intended capabilities,

@@ -531,9 +531,9 @@ conditions only. The same three outcomes hold for an item that advises.
   disappears without a trace.
 - An item *in force that no stated circumstance reaches*, such as one
   scoped to a recipe step the asker did not state, is not in the answer
-  either. The answer says how much is left out this way, keeping what is
+  either. *Candidate:* the answer says how much is left out this way, keeping what is
   scoped to other work apart from what nothing reaches, and lists it
-  when asked; it does not list it by default (**Decided**, reconciliation
+  when asked. It does not list it by default (**Decided**, reconciliation
   direction: "Do not automatically return exhaustive inventories of
   excluded material").
 - A requirement of an item in the answer that is *not adopted* is named

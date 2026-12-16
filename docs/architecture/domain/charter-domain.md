@@ -498,8 +498,9 @@ item may have toward one consultation are, as this page reads them
 | **Available, not in force** | Offered and selectable, not established here. It binds nothing |
 | **Not available** | Nowhere on offer here |
 
-Scoped elsewhere is governance; not in force is not. Neither is a verdict
-on the work.
+Scoped elsewhere binds other work; not in force binds none ("Distinction
+between governance scoped elsewhere and governance that is not in force",
+**Decided**). Neither is a verdict on the work.
 
 **No exhaustive inventories by default** (**Decided**): "Do not
 automatically return exhaustive inventories of excluded material.
