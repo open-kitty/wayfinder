@@ -107,7 +107,7 @@ Limits, stated once:
 - **Issue bodies in Charter and Open Packs could not be read** from this
   session; charter #773, #781 to #783 and open-packs #406, #407 are known
   through documents only.
-- "Operation Saving Grace" and "Custodian remediation and qualification
+- "Operation Saving Grace" and "[the delegate lab's] remediation and qualification
   findings" were not found as documents in any of the five repositories.
 - One session, no independent review. A sub-reader produced the import
   inventory and another the digest of prior work; both were started by this

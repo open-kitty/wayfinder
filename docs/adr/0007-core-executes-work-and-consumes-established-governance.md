@@ -97,7 +97,9 @@ or require today:
 4. Operational interpretation and execution.
 5. Native delivery of relevant material to actors and harnesses.
 
-Core holds the fourth and the fifth. "Relocation may be a useful
+The correction gives Core the fourth. This record proposes the fifth as
+well, on the strength of D-3's "Core delivers applicable guidance through
+native mechanisms". "Relocation may be a useful
 evolutionary intervention, but it is not evidence of correct architectural
 allocation."
 
@@ -145,10 +147,10 @@ not imply compulsory use or central mediation.
 ### 4. What is prospective, and not decided by this record
 
 - **That Charter integration is part of stable 4.0.0.** The extension
-  calls it "the Captain's preferred prospective direction", to be included
+  calls it "[the Architect]'s preferred prospective direction", to be included
   "if the experimental evidence and transition assessment support that
   decision", and says "the final release decision remains with the
-  Captain".
+  [the Architect]".
 - **Any implementation.** "Production demolition, implementation landing
   and release publication are not authorised."
 - **The other open decisions of the research record** (D-1b, D-3a, D-2,
@@ -180,7 +182,7 @@ not imply compulsory use or central mediation.
 | D-1a, execution with no provider (section 1a) | Agreed direction; wording awaits confirmation | Closeout (named); research record (wording) |
 | D-3, three provider situations (section 2) | Agreed direction | Extension; closeout |
 | D-10, one evolving line (section 3) | Agreed direction | Extension; closeout |
-| Charter integration in stable 4.0.0 | **Outstanding release decision.** The Captain's | Extension |
+| Charter integration in stable 4.0.0 | **Outstanding release decision.** [The Architect]'s | Extension |
 | Any implementation | **Outstanding.** Not authorised by these records; taken forward by Operation Saving Grace | Extension; closeout |
 | Acceptance of this record | **Outstanding.** The Architect's explicit act | ADR-0001 |
 | ADR-0004 A4 against the 4.0.0 direction | **Outstanding reconciliation.** The Architect's | Section 5 |
