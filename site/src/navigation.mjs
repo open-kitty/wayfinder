@@ -23,7 +23,12 @@
  *      to. The slug is the page's path under docs/ without `.md`; a folder's
  *      README.md is the folder itself (`plans/charter-composition`).
  *   2. A page in a folder listed with `folder(...)` needs no line: that group
- *      is generated from the folder. Today this is Operations only.
+ *      is generated from the folder. No group is generated today.
+ *
+ * A group and its overview. Where a group has an overview page, it is the
+ * group's first item, written with `overview(...)`. Selecting the group opens
+ * that page; the chevron beside it opens and closes the group. A group with no
+ * overview page is a plain toggle. The same holds at every depth.
  *   3. Add the page to its hub (the README.md of its section), under the same
  *      heading and in the same order, so that a reader on GitHub sees the same
  *      map.
@@ -55,6 +60,16 @@ export const DOCS_DIR = '../docs';
 
 /** A page of this site, by slug, with the label the sidebar shows. */
 const page = (label, slug) => ({ label, slug });
+
+/**
+ * A group's overview page: the page a reader gets by selecting the group itself.
+ * It is the FIRST item of its group. The mark is the Doc Kitty toolkit's
+ * (`data-dk-group-index`, doc-kitty ADR-0091): with a toolkit that reads it, the
+ * group's label is the link to this page and the page is not listed again below
+ * it. A toolkit that does not read it lists the page as the group's first entry,
+ * under `label`. The label is also what "previous" and "next" fall back to.
+ */
+const overview = (slug, label = 'Overview') => ({ label, slug, attrs: { 'data-dk-group-index': '' } });
 
 /** A group that exists only here. It starts closed and opens for the current page. */
 const group = (label, items, { collapsed = true } = {}) => ({ label, collapsed, items });
@@ -96,7 +111,7 @@ export const excludedFromNavigation = [
 /** The sidebar, in the form Starlight takes. */
 export const sidebar = [
   group('Context', [
-    page('Overview', 'context'),
+    overview('context'),
     page('Vision', 'context/vision'),
     page('Principles', 'context/principles'),
     // The principal methodology (the Architect's direction of 2026-12-11) and its worked examples.
@@ -107,7 +122,7 @@ export const sidebar = [
     page('Glossary', 'context/glossary'),
     // Listed, not generated: the hub's reading order is not file-name order.
     group('Audiences', [
-      page('Overview', 'context/audience'),
+      overview('context/audience'),
       page('The Innocent Bystander', 'context/audience/innocent-bystander'),
       page('The Software Engineer', 'context/audience/software-engineer'),
       page('The Architect (reader)', 'context/audience/architect'),
@@ -115,7 +130,7 @@ export const sidebar = [
     ]),
     // The three kinds are those docs/context/founding-sources.md defines.
     group('Source records', [
-      page('About the source records', 'context/founding-sources'),
+      overview('context/founding-sources', 'About the source records'),
       // Reading order.
       group('Founding sources', [
         page('Inception dossier', 'context/inception-dossier'),
@@ -198,7 +213,7 @@ export const sidebar = [
   // Listed, not generated: the pages carry `sidebar.order`, which would put the
   // hub last in a generated group.
   group('Design handbook', [
-    page('Overview', 'handbook'),
+    overview('handbook'),
     page('Design from the problem', 'handbook/design-from-the-problem'),
     page('Reasoning and evidence', 'handbook/reasoning-and-evidence'),
     page('Distinctions to preserve', 'handbook/distinctions'),
@@ -216,9 +231,9 @@ export const sidebar = [
   // The subgroups follow the hubs docs/architecture/README.md and
   // docs/architecture/domain/README.md.
   group('Architecture', [
-    page('Overview', 'architecture'),
+    overview('architecture'),
     group('Problem space: domain architecture', [
-      page('Domain architecture', 'architecture/domain'),
+      overview('architecture/domain', 'Domain architecture'),
       group('The domains', [
         page('Strategic coordination', 'architecture/domain/strategic-coordination'),
         page('Operational coordination', 'architecture/domain/operational-coordination'),
@@ -268,7 +283,7 @@ export const sidebar = [
 
   // Listed, not generated: the template is not a record, and the labels are short.
   group('Decision Records', [
-    page('Overview', 'adr'),
+    overview('adr'),
     page('ADR-0001 Authority and lifecycle', 'adr/0001-architectural-authority-and-knowledge-lifecycle'),
     page('ADR-0002 Founding logical architecture (withdrawn)', 'adr/0002-founding-logical-architecture'),
     page('ADR-0003 Scope, authority and views', 'adr/0003-wayfinder-scope-authority-and-views'),
@@ -278,7 +293,7 @@ export const sidebar = [
   ]),
 
   group('Plans', [
-    page('Overview', 'plans'),
+    overview('plans'),
     group(
       'Direction and order of work',
       [
@@ -299,7 +314,7 @@ export const sidebar = [
     ]),
     // Listed, not generated: the order is the reading order of the folder's hub.
     group('Charter composition', [
-      page('Overview', 'plans/charter-composition'),
+      overview('plans/charter-composition'),
       page('Reconciliation', 'plans/charter-composition/reconciliation'),
       page('Terms and boundaries', 'plans/charter-composition/terms-and-boundaries'),
       page('Discovery and elicitation', 'plans/charter-composition/discovery-and-elicitation'),
@@ -316,11 +331,17 @@ export const sidebar = [
     ]),
   ]),
 
-  folder('Operations', 'operations'),
+  // Listed, not generated: a generated group cannot name its overview.
+  group('Operations', [
+    overview('operations'),
+    page('Repository governance', 'operations/repository-governance'),
+    page('Ways of working', 'operations/ways-of-working'),
+  ]),
 
-  // Newest first. A new entry goes directly under Overview.
+  // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
-    page('Overview', 'changelog'),
+    overview('changelog'),
+    page('2026-12-16 Operation Native Kitty', 'changelog/2026-12-16-operation-native-kitty'),
     page("2026-12-14 Cartographer's Compass", 'changelog/2026-12-14-cartographers-compass'),
     page('2026-12-14 Adviser designations replaced', 'changelog/2026-12-14-designations-and-drawbridge'),
     page('2026-12-14 Roadmap reconciled', 'changelog/2026-12-14-roadmap-reconciled'),
@@ -367,8 +388,9 @@ export const sidebar = [
  *     reader off the site, and the reading order would stop there. A previous
  *     or next link that is external is replaced by the nearest page in the
  *     same direction.
- *   - A hub is labelled 'Overview'. At the foot of a page of another group
- *     that says nothing, so the link shows the name of the hub's group.
+ *   - A group's overview is labelled 'Overview', or by its own short name.
+ *     At the foot of a page that says little, so the link shows the name of
+ *     the group, which is also what the sidebar shows for it.
  *
  * @param {{ locals: { starlightRoute: any } }} context
  */
@@ -388,7 +410,9 @@ export function onRequest(context) {
   if (at === -1) return;
   const pages = (/** @type {typeof links} */ list) => list.filter(({ link }) => !isExternal(link));
   const named = (/** @type {typeof links[number] | undefined} */ found) =>
-    found && found.link.label === 'Overview' && found.groupLabel ? { ...found.link, label: found.groupLabel } : found?.link;
+    found && found.groupLabel && (found.link.label === 'Overview' || 'data-dk-group-index' in (found.link.attrs ?? {}))
+      ? { ...found.link, label: found.groupLabel }
+      : found?.link;
   const fix = (/** @type {'prev' | 'next'} */ side, /** @type {typeof links[number] | undefined} */ neighbour, /** @type {typeof links} */ beyond) => {
     const shown = route.pagination[side];
     // Only a link that follows the sidebar is touched: one a page set for itself differs from its neighbour.
