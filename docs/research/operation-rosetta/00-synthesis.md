@@ -37,7 +37,7 @@ Synthesis of the nine researcher reports R1 to R9. Research evidence only.
 |---|---|---|
 | open-kitty/spec-kitty-charter | Charter service: Java service, contracts, design docs | acb4b140b |
 | open-kitty/open-packs | pack sources | f608be11b |
-| spec-kitty/spec-kitty-pack-composer | pack composer | d40a8bac2 |
+| open-kitty/pack-composer | pack composer | d40a8bac2 |
 | open-kitty/wayfinder | intended architecture knowledge base | 0c1b32965 |
 | open-kitty/spec-kitty | Core CLI; consumer; holds the Python charter | 5b8f2318c |
 | open-kitty/spec-kitty-events | consumer contracts | 1774473df |
