@@ -126,6 +126,5 @@ authoritative access (D4).
   not as relayed.
 - The toolkit pin is not moved. It follows in a separate change, to the
   next Doc Kitty release that contains doc-kitty pull request 493.
-- Links and the site address still name the `spec-kitty` organisation,
-  although the repositories now live under `open-kitty`. New links in
-  this change use `open-kitty`. The rest is left for a separate decision.
+- Links and the site address: repointed to `open-kitty` separately on
+  `main`; this change follows it.
