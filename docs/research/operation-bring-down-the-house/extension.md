@@ -17,6 +17,7 @@ related:
   - research/operation-bring-down-the-house/findings
   - context/architect-direction-2026-12-16-bring-down-the-house-extension
   - context/architect-correction-2026-12-16-bring-down-the-house-d1
+  - context/architect-closeout-2026-12-16-bring-down-the-house
   - adr/0007-core-executes-work-and-consumes-established-governance
   - research/unencumbered-kitty/findings
   - research/operation-native-kitty-2026-12
@@ -27,9 +28,13 @@ related:
 Evidence and advice from the same laboratory session, 16 December 2026,
 after two further instructions: the operator's
 [experimental extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md)
-and the Architect's
-[correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md).
-Nothing here is architecture or a decision. Every experiment ran in
+the Architect's
+[correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md),
+and the
+[research closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md),
+which accepts the research as a foundation for Operation Saving Grace,
+names the agreed direction and corrects one further reading (section
+10a). Nothing here is architecture or a decision. Every experiment ran in
 throwaway local copies; nothing was pushed to Core, Charter or Open Packs.
 
 The [initial findings](./findings.md) stand as first written, as the record
@@ -315,11 +320,17 @@ findings.
 | 3. Adopt, do not establish | **Qualified.** Core should not own establishment. But *nothing* owns a usable one: a fresh activation has one artefact in force, and the path from there to the charter used here was a create, a mission-type selection and one further selection for each profile. Someone has to offer a prepared arrangement (section 7, D-4) |
 | 4. Presentation must become proportionate | **Confirmed as the largest unbuilt piece.** 127 KB complete, 14 KB as a list of names. Neither is yet what a performer should receive |
 
-A fifth point the run added: **the generated client is 237 files and
-53,279 lines**, for the five reads Core needs, and brings
-`python-dateutil` and `urllib3` as direct dependencies. It generated in
-six seconds and worked first time. It is also two thirds the size of the
-governance code the experiment removed.
+A fifth point the run added, **as corrected** (section 10a, correction
+2): the client is generated from Charter's OpenAPI contract, 237 files and
+53,279 lines, of which Core uses about five reads. It generated in six
+seconds from the running service's contract and worked first time. It is
+build output, not application logic anyone maintains, so its line count
+says nothing about implementation complexity and is not comparable with
+the handwritten governance code the experiment removed. What it does cost
+is real and smaller: two direct dependencies (`python-dateutil`,
+`urllib3`), a generator and a pinned contract in the build, and a decision
+about whether the output is committed, packaged or generated at build
+time, which PR #8257 leaves open.
 
 ## 5. What Core retains, reassessed
 
@@ -412,7 +423,9 @@ from, and the reader it used is bound to a format its author has left.
 useful without Charter" and "Mission Types are not Core's" are both
 agreed. Together they leave one question that no record answers: *with no
 provider established, what does Core execute?* Three answers are
-possible, and they are the Architect's (D-1a, section 7):
+possible. They were put to the Architect as D-1a; the
+[closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md)
+names D-1a as agreed, recorded here as (a) (section 7):
 
 | | With no provider, Core runs… | Cost |
 |---|---|---|
@@ -421,8 +434,9 @@ possible, and they are the Architect's (D-1a, section 7):
 | (c) | One minimal workflow that is Core's own operational default, not a Mission Type offering | A second representation of process, however small |
 
 The evidence favours (a): the executor demonstrably needs only a readable
-definition, and a single-source read is input parsing, not offering. It is
-a recommendation.
+definition, and a single-source read is input parsing, not offering. It
+was written as a recommendation and is now recorded as the agreed
+direction, with the caveat of section 7 on its wording.
 
 ## 6. Target arrangement and sequence, revised
 
@@ -473,26 +487,41 @@ the slice", and it is now "replace the slice's reader".
 
 ## 7. Decisions
 
-**Agreed in the relay of 16 December** (source records linked at the top;
-neither is confirmed in a public record yet, so nothing is marked
-Decided):
+**Agreed direction**, by three source records of 16 December: the
+[extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md)
+(relayed), the
+[correction](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md)
+and the
+[closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md)
+(both typed to the session). The closeout names the four below as "the
+agreed D-1, D-1a, D-3 and D-10 direction". No record has been marked
+Accepted on their strength: that act is the Architect's, and no source
+instructs it.
 
-| | Direction |
-|---|---|
-| D-1, as corrected | Core owns operational interpretation, execution and coordination. Mission Types are not intrinsically Core's. Five responsibilities are distinguished and allocated on their merits |
-| D-3 | Three situations stay distinguishable. Unavailability is never read as absence. Unrelated operations are not blocked. No shadow resolver, no fallback engine, no compulsory provider |
-| D-10 | One evolving line, topic branches, capability replacement. Charter integration in stable 4.0.0 if the evidence and the transition assessment support it. The release decision is the Captain's |
+| | Direction | Wording from |
+|---|---|---|
+| D-1 | Core owns operational interpretation, execution and coordination. Mission Types are not intrinsically Core's. Five responsibilities are distinguished and allocated on their merits | The correction, verbatim |
+| D-1a | With no provider established, Core executes pack material present locally, read directly in the packs contract's format, with no layering and no selection: what is present is what is available. Which packs are present is product composition, outside Core | **The research record's recommendation (a).** The closeout names D-1a as agreed and does not restate it; this wording awaits the Architect's confirmation |
+| D-3 | Three situations stay distinguishable. Unavailability is never read as absence. Unrelated operations are not blocked. No shadow resolver, no fallback engine, no compulsory provider | The extension, verbatim |
+| D-10 | One evolving line, topic branches, capability replacement, no long-lived successor branch | The extension, verbatim |
+
+**Outstanding, and not settled by the above:**
+
+- **Release.** Whether Charter integration is part of stable 4.0.0. The
+  extension calls it a prospective direction whose "final release decision
+  remains with the Captain".
+- **Implementation.** None is authorised by any of the three records.
+  Operation Saving Grace takes the findings forward.
 
 **Open, for the Architect:**
 
 | | Decision | Evidence | Recommendation |
 |---|---|---|---|
-| **D-1a** | With no provider established, what does Core execute? | Section 5.4 | (a): pack material present locally, read directly |
 | **D-1b** | Is the work-package lifecycle Core's code, or authored material Core executes? | Open Packs authors a lifecycle and guards "as core's status model names them"; Core does not read them | Core's code, for now. The authored copy is a description; say so, or remove it. Not on the critical path |
 | **D-3a** | Is "what to do when the provider cannot be asked" one statement per project, or per operation? | One statement worked in both values | Per project, defaulting to refuse on hand-offs. Revisit if a project needs both |
 | **D-2** | Where the pack material a distribution carries comes from | Superseded in part by D-1a; the wheel build hook still imports the governance package | Product composition decides; Core's wheel should need no hook |
 | **D-4** | Who offers a prepared arrangement | A fresh activation has 1 of 568 artefacts in force; a full cascade leaves 23 of 25 profiles out | Open Packs, as a preset. Core adopts; it does not establish |
-| **D-5** | Generated client or a small reader | Generated: 53,279 lines, two new dependencies, works. Needed: about five reads | A small typed reader with a conformance check against the pinned contract. Keep #8257's handshake, refusal codes and write rule |
+| **D-5** | How the client reaches Core's distribution | The generated client works unchanged against current Charter and needs two new dependencies and a generator in the build. PR #8257 does not commit or package its output, so CI cannot import it. Its size is not a cost (section 10a, correction 2) | A maintainer's choice between packaging the generated client and a small typed reader checked against the pinned contract. The first recommendation here leaned on line count and is withdrawn; decide on build, packaging and dependency grounds. Keep #8257's handshake, refusal codes and write rule either way |
 | **D-6** | Establishment by interview and synthesis | Unchanged from the initial findings | Not in Core |
 | **D-7** | Old migrations | Unchanged | A version floor |
 | **D-8** | Pack instructions naming `spec-kitty charter …` | The served `implement` step still begins with `spec-kitty charter context --action implement --json` | Keep the one thin command |
@@ -586,9 +615,12 @@ true, none of which is true today:
 - **37 unadopted requirements** in the translation of Core's own ledger
   mean the activation is not coherent by Charter's own account. The
   incumbent never reported that.
-- **The generated client contradicts the motive.** Removing 78,000 lines
-  of governance code and adding 53,000 of generated client is not a
-  simplification, whatever a diff of hand-written code says.
+- **~~The generated client contradicts the motive.~~** *Withdrawn; see
+  section 10a, correction 2.* As first written this compared 78,000 lines
+  of handwritten governance code with 53,000 lines of generated client.
+  Generated output is not maintained logic and the comparison does not
+  hold. The limit that stands is narrower: the client's packaging is
+  unsolved in PR #8257, and it adds two dependencies.
 - **Deletion volume proves nothing here.** The measurement that matters is
   the journey, and on the governed side it rests on a build nobody
   released.
@@ -625,8 +657,23 @@ The three conditions that would turn "direction" into "commit": a Charter
 release as in section 8; the executor's adapter written and the lifecycle
 journey passing on Open Packs' current Mission Types; and Core's own
 repository taken across with a Mission run under it. The first is
-Charter's and can start today. The second is Core's and needs D-1a. The
+Charter's and can start today. The second is Core's and follows from D-1a. The
 third needs the first two.
+
+## 10a. Correction history
+
+The research was corrected twice by the Architect. Both corrections are
+kept visible; the text they replaced is still in the record.
+
+| | What was claimed | By whom | The correction | Where the original stays |
+|---|---|---|---|---|
+| 1 | "Process definition, Core's": mission types and steps are Core's own data, to be moved out of the governance package and kept (initial findings, D-1, sections 1.2 and 2.2) | The research session, from the removal experiment | [Correction of 16 December](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md): the experiment shows the machinery separates from governance, not that Core should own it. Reassessed in section 5 of this page | [Initial findings](./findings.md), unchanged and marked as replaced |
+| 2 | The generated Charter client's 53,279 lines weigh against the replacement, being "two thirds the size of the governance code the experiment removed", and justify preferring a small handwritten reader | The research session, in sections 4, 7 (D-5) and 9 of this page | [Closeout of 16 December](../../context/architect-closeout-2026-12-16-bring-down-the-house.md), point 4: the client is generated from OpenAPI and is not actively maintained application logic; its source volume is not equivalent to handwritten implementation complexity | This row, and the struck bullet in section 9. The three passages now state the corrected reading |
+
+What the two errors have in common: a measurement that was true (the slice
+closes cleanly; the client is 53,279 lines) was read as answering a
+question it does not answer (who should own it; what it costs to
+maintain).
 
 ## 11. Reproducing
 

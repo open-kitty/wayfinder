@@ -11,9 +11,6 @@ authors:
 related:
   - context/founding-sources
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
-  - research/operation-bring-down-the-house
-  - research/operation-bring-down-the-house/findings
-  - research/operation-bring-down-the-house/commission
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
 ---
 
@@ -38,7 +35,7 @@ related:
 > Accepted or Decided on their strength.
 >
 > **What it refers to.** The initial findings are
-> [Operation Bring Down the House](../research/operation-bring-down-the-house/README.md).
+> [Operation Bring Down the House](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/README.md).
 > "D-1", "D-3" and "D-10" are the decisions of that name in section 7 of
 > the findings as first written. "#8257" is Core pull request 8257
 > (First Contact). This page ratifies nothing, changes no status and is not

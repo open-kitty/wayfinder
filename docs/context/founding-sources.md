@@ -45,6 +45,7 @@ related:
   - context/architect-direction-2026-12-16-operation-native-kitty
   - context/architect-direction-2026-12-16-bring-down-the-house-extension
   - context/architect-correction-2026-12-16-bring-down-the-house-d1
+  - context/architect-closeout-2026-12-16-bring-down-the-house
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-rulings-2026-12-14-roadmap-and-integration
@@ -194,6 +195,7 @@ Approving a page or a decision record remains the separate act of
 | [Architectural disposition of Operation Native Kitty](./architect-disposition-2026-12-16-native-kitty.md), 2026-12-16 | The Architect | Given in the Architect's own message to a dispatching agent session and relayed verbatim by it to the agent session that recorded it; text unchanged, title line and the lines naming each decision and section made headings |
 | [Operation Bring Down the House: experimental extension](./architect-direction-2026-12-16-bring-down-the-house-extension.md), 2026-12-16 | The operator, as relayed ("the Captain") | Given to a dispatching agent session and relayed by it to the agent session that recorded it; text unchanged, section titles made headings and one table re-ruled. Not confirmed in a public record |
 | [Operation Bring Down the House: architectural correction to D-1](./architect-correction-2026-12-16-bring-down-the-house-d1.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Not confirmed in a public record |
+| [Operation Bring Down the House: research closeout](./architect-closeout-2026-12-16-bring-down-the-house.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Names D-1, D-1a, D-3 and D-10 as agreed direction and instructs no acceptance |
 | [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md), 2026-12-13 | The Architect | Typed directly into the conversation of the agent session landing Wayfinder pull requests; text unchanged |
 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md), 2026-12-13 | The Architect | Given in a dispatching agent session's conversation and relayed to the agent session that recorded it; checked against that session's transcript by the curator session, which supplied the full message; text unchanged, the title line and a section after the definition made headings |
 | [Rulings on B2 and B3: tokens, authority and composition](./architect-rulings-2026-12-12-b2-b3.md), 2026-12-12 | The Architect | Given in a dispatching agent session's conversation; relayed in part to the curator session, which copied the full message from that session's transcript; text unchanged |
