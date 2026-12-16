@@ -27,6 +27,10 @@ related:
 > relay. The text is unchanged. The dispatching session's notes that
 > followed it are not part of it and are not recorded here.
 >
+> **Confirmed by the Architect** on 16 December 2026, in a
+> [comment on pull request 61](https://github.com/open-kitty/wayfinder/pull/61#issuecomment-7782061409): "Passages these records support
+> may be marked Decided."
+>
 > **What it refers to.** The [commission of 15 December
 > 2026](./architect-direction-2026-12-15-operation-open-door.md) produced
 > two implementations in Charter's repository. "#780" is the pull
