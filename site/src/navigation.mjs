@@ -24,11 +24,6 @@
  *      README.md is the folder itself (`plans/charter-composition`).
  *   2. A page in a folder listed with `folder(...)` needs no line: that group
  *      is generated from the folder. No group is generated today.
- *
- * A group and its overview. Where a group has an overview page, it is the
- * group's first item, written with `overview(...)`. Selecting the group opens
- * that page; the chevron beside it opens and closes the group. A group with no
- * overview page is a plain toggle. The same holds at every depth.
  *   3. Add the page to its hub (the README.md of its section), under the same
  *      heading and in the same order, so that a reader on GitHub sees the same
  *      map.
@@ -37,6 +32,11 @@
  *   5. Run `npm run build` and then `npm run check:navigation`. The check reads
  *      the sidebar of the built site and fails when a published page is
  *      missing, listed twice, or listed but absent.
+ *
+ * A group and its overview. Where a group has an overview page, it is the
+ * group's first item, written with `overview(...)`. Selecting the group opens
+ * that page; the chevron beside it opens and closes the group. A group with no
+ * overview page is a plain toggle. The same holds at every depth.
  *
  * Rules the check enforces. Every published page appears exactly once, or is
  * in `excludedFromNavigation`. The top-level groups are the sections of
@@ -335,7 +335,8 @@ export const sidebar = [
     ]),
   ]),
 
-  // Listed, not generated: a generated group cannot name its overview.
+  // Listed, not generated: a group generated from a folder inside this
+  // hand-written sidebar cannot mark its overview.
   group('Operations', [
     overview('operations'),
     page('Repository governance', 'operations/repository-governance'),

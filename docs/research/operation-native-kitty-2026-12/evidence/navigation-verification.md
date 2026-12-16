@@ -22,7 +22,7 @@ It approves nothing.*
 | | Before | After |
 |---|---|---|
 | Pages | `docs/` of this branch | The same |
-| Navigation | `site/src/navigation.mjs` of `main` at `5464449` | The module of this branch |
+| Navigation | `site/src/navigation.mjs` of `main` at `5464449` | The module of this branch at `f0fb943`. Pages and navigation lines added to the branch later were not part of this run |
 | Toolkit | A tarball packed from `open-kitty/doc-kitty` branch `claude/consumer-sidebar-group-index` (the released 0.8.1 at `b570498` plus the one commit of doc-kitty pull request 493) | The same |
 | Build | `DK_PUBLISH_DRAFTS=on DK_DIAGRAM_BUILD_RENDER=client npm run build`, 188 pages | The same |
 

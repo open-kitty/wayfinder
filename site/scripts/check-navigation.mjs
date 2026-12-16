@@ -138,6 +138,11 @@ export function parseSidebar(html) {
         group.label = group.label.trim();
         stack[stack.length - 1].entries.push(group);
       }
+    } else if (name === 'li' && closing) {
+      // A titled group with no children has no <details>: its label stays a plain link.
+      const siblings = stack[stack.length - 1].entries;
+      const last = /** @type {(RenderedEntry & { groupLabel?: boolean }) | undefined} */ (siblings[siblings.length - 1]);
+      if (last?.type === 'link' && last.groupLabel) delete last.groupLabel;
     } else if (name === 'summary') {
       inSummary = !closing;
     } else if (name === 'a') {
@@ -784,6 +789,11 @@ function selfTest() {
       titled.length === 2 && titled[0].type === 'group' && titled[0].label === 'Guide' && titled[0].entries.length === 4 &&
       titled[0].entries[0].type === 'link' && titled[0].entries[0].href === '/base/guide/' && titled[0].entries[0].current && titled[0].open],
     ['a consistent site passes with titled groups', run(good(), renderTitledForTest).faults.length === 0],
+    ['a titled group with no children does not give its label to the next group', (() => {
+      const html = '<nav class="sidebar"><ul><li class="dk-group"><a href="/base/solo/" class="dk-group__label"><span>Solo</span></a></li><li><details><summary><span>Next</span></summary><ul><li><a href="/base/next/one/"><span>One</span></a></li></ul></details></li></ul></nav>';
+      const tree = parseSidebar(html) ?? [];
+      return tree.length === 2 && tree[0].type === 'link' && tree[0].href === '/base/solo/' && tree[1].type === 'group' && tree[1].label === 'Next' && tree[1].entries.length === 1;
+    })()],
     ['an omitted page is still detected with titled groups', run((() => { const s = good(); s.sidebar[1].entries.pop(); return s; })(), renderTitledForTest).faults.some((m) => m.startsWith('[omitted]'))],
     ['a duplicate entry is still detected with titled groups', run((() => { const s = good(); s.sidebar[1].entries.push(link('Guide again', 'guide')); return s; })(), renderTitledForTest).faults.some((m) => m.startsWith('[duplicate]'))],
   ];

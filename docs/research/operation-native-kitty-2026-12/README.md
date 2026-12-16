@@ -147,9 +147,10 @@ All *Observed*, in the sweep unless marked.
 - **Skills are scoped to operating the product.** *Observed (checked)*:
   `src/charter/offering/skills/README.md` opens "Shipped skills that teach
   agents how to operate Spec Kitty correctly", and says skills should "not
-  become a second source of truth for mission behavior". *Observed:* of 45
-  skills, about 34 are short routers to a command. A handful are usable
-  with no Mission, and they are the exception.
+  become a second source of truth for mission behavior". *Interpretation:*
+  of 45 skills, about 34 look like short routers to a command. That count
+  is by name prefix (`spk-`) and size (0.7 to 3.8 KB); about ten skills
+  were read. Of those read, a handful are usable with no Mission.
 - **The instruction file redirects the agent to the command line.**
   *Observed (checked)*: `src/specify_cli/session_presence/content.py` writes
   "ALWAYS run `spec-kitty dispatch "<request verbatim>"` - do NOT answer
@@ -210,13 +211,13 @@ research agent chose. Proportion, not measurement: the largest package,
 |---|---|---|---|
 | `v0.5.0`, November 2025 | 61 KB (22%) | 59 KB (21%) | none |
 | `v2.0.0`, February 2026 | 126 KB (4%) | 1,218 KB (44%) | none |
-| `v3.2.0`, June 2026 | 571 KB (5%) | 5,757 KB (59%) | 60 |
+| `v3.2.0`, June 2026 | 571 KB (6%) | 5,757 KB (59%) | 60 |
 | `v4.0.0rc9`, December 2026 | 1,150 KB (5%) | 14,053 KB (62%) | 434 |
 
 - The turn is at `v2.0.0`, in February 2026. The months since June
   continued an established slope.
-- Harness code doubled since June and held a flat share. It was not
-  starved.
+- Harness code doubled since June while its share went from about 6% to
+  about 5%. It was not starved.
 - **Counterexamples**, machinery removed: the service synchronisation
   transport, the bundled dashboard (commit `3d5c85d09c`), several team
   surfaces, half of the upgrade migrations, and built-in doctrine content,
@@ -228,8 +229,9 @@ verdict on (a) rests on sections 3 to 5, not on this table.
 
 ## 7. What it suggests for the architecture
 
-*Advice.* The reconciled pages state these as Candidates; the links go to
-them.
+*Advice.* The reconciled pages stated these as Candidates; the
+disposition of the same day has since decided some of them, and the pages
+say which. The links go to them.
 
 - **Delivery and coordination are separable, and the evidence shows them
   fused.** A native artefact whose only content is an instruction to enter

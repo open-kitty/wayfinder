@@ -104,10 +104,10 @@ authoritative access (D4).
   hand, so that it behaves like the others.
 - **The behaviour comes from the toolkit, not from a local workaround.**
   A generated sidebar could already make a section title the link to its
-  overview. A hand-written one could not ask for it. That is proposed to
-  Doc Kitty as
-  [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493), a
-  draft. **Until a toolkit release with it is pinned here, the published
+  overview. A hand-written one could not ask for it. Doc Kitty's
+  [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493)
+  adds that. It was merged there on 16 December 2026 as `fdb36a7` and is
+  in no release yet. **Until a toolkit release with it is pinned here, the published
   site is unchanged**: the mark is inert and each overview stays listed
   as its section's first entry.
 - **The navigation check** reads both renderings as the same group, and

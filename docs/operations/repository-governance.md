@@ -221,9 +221,9 @@ readable from outside and is as the operator stated: GitHub Actions).
   gives the group a separate chevron to open and close it, at every
   depth. Toolkit 0.8.0, which the site pins, does not read it: the
   generated sidebar has this behaviour, a hand-written one could not ask
-  for it. The change is proposed to Doc Kitty as
-  [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493),
-  a draft. Until a release with it is pinned here, the published site
+  for it. Doc Kitty's
+  [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493)
+  adds it. Until a release with it is pinned here, the published site
   lists each overview as its section's first entry, as before. The
   navigation check reads both renderings as the same group. No address
   changes either way. Evidence from a local build with the proposed

@@ -129,7 +129,7 @@ sides.
 | A grouping, such as a lane, with work identity, a hold or an environment | Grouping is [optional](./domain/work-packages-and-execution.md#decomposition-and-execution-arrangement), an arrangement and not an identity. | A hold or a dependency addressed to a lane. |
 | The performer-neutral answer on what applies with its native form | The reference is kept by the neutral answer ([separations](#separations-the-boundaries-protect)). | Guidance that exists only as one harness's prompt. |
 | The operation that incorporates with bookkeeping, teardown and retention | Each has its own authority and its own failure. | One command that cannot incorporate without retiring. |
-| Delivering into a performer's native form with compulsory mediation | Delivery informs a performer. A native artefact may be a pointer to another capability, including consultation or coordination; what must not be fused is unnecessary compulsory mediation ([harness adaptation](#pointers-and-mediation)). **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md), D2). | A native artefact that makes every interaction go through Mission coordination or one command line, where the contributor could consume the capability directly. |
+| Delivering into a performer's native form with compulsory mediation | Delivery informs a performer. A native artefact may be a pointer to another capability, including consultation or coordination; what must not be fused is unnecessary compulsory mediation ([harness adaptation](#pointers-and-mediation)). **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md), D2). | A native artefact that makes every interaction go through Mission coordination or Core, where the contributor could consume the capability directly. |
 
 ### Five separability checks
 
@@ -173,7 +173,7 @@ flowchart LR
     AUT -- "a holder, no one, or not established" --> COO
     AUT -. "entitles" .-> DEC
     DEC -. "decisions, dispositions: the holder's statements" .-> REC
-    DEL -- "native form, complete for this attempt" --> PER
+    DEL -- "native form, in proportion; says what it left out" --> PER
     PLA -- "a place to perform" --> PER
     COO -- "intended work; the decision to incorporate" --> PER
     PER -- "reports, as evidence" --> COO
@@ -289,15 +289,20 @@ what was meant, and still is.
 
 | Responsibility | What it does |
 |---|---|
-| **Harness adaptation** | Prepares suitable native representations and operational assets. On this page it is *Delivering guidance to the performer*. |
-| **Environment provisioning** | Makes those assets available within the environment where work takes place: placing, updating, repairing and removing them. |
+| **Harness adaptation** | Prepares suitable native representations and operational assets. |
+| **Environment provisioning** | Makes those assets available within the environment where work takes place. |
 | **Product composition** | Provides convenient acquisition, configuration and use of capabilities together. |
 
 "These responsibilities may share an implementation. No separate service,
-repository or deployment boundary is mandated." The table of
-responsibilities above keeps its ten rows: this is a distinction of
-meaning, not a decomposition. Reading it against those rows
-(**Candidate**): environment provisioning sits beside *Providing places
+repository or deployment boundary is mandated."
+
+The rest of this subsection is this page's reading (**Candidate**).
+Harness adaptation is the row *Delivering guidance to the performer*.
+Making assets available covers placing, updating, repairing and removing
+them. The table of responsibilities above keeps its ten rows, although
+two of the three have no row of their own there: the three are read as a
+distinction of meaning, not as a new decomposition. Environment
+provisioning sits beside *Providing places
 to work*, which provides the environment it places assets into; product
 composition is the role the
 [closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)
@@ -316,7 +321,11 @@ Read against the rest of the architecture (**Candidate**):
   material can have that material in the harness's form. If governance is
   established for their context, they can have what applies in that form
   too. Neither needs an Undertaking, a Mission or a Governed Operation to
-  exist. This is the composability asked of every capability
+  exist. For asking what applies this is already **Decided**, by Operation
+  Open Door
+  ([consulting a Charter with or without an Undertaking](./domain/charter-domain.md#consulting-a-charter-with-or-without-an-undertaking));
+  for delivery in a native form it is the composability asked of every
+  capability
   ([D-12](./domain/guarantees.md#design-qualities-d-01-to-d-27)).
 - **Delivery asks for no work.** What is delivered informs a performer.
   It does not start an attempt, enter an arrangement or write a record.
@@ -358,7 +367,8 @@ delivery are complementary possibilities."
 flowchart LR
     AUTH["Authors<br/>intellectual material,<br/>operational skills"]
     EST["Establishing what applies<br/>the performer-neutral answer,<br/>with its reference"]
-    DEL["Delivering guidance<br/>translate, materialise,<br/>place and maintain"]
+    DEL["Harness adaptation<br/>prepare: translate, materialise"]
+    ENV["Environment provisioning<br/>place and maintain"]
     NAT["Native artefacts in the harness<br/>derived: each names its source,<br/>its force here and what was left out"]
     PER["Performer in a harness<br/>judges and does the work"]
     COO["Coordinating work<br/>optional: any arrangement or none"]
@@ -366,10 +376,12 @@ flowchart LR
     AUTH -- "offered material" --> EST
     AUTH -. "material used as written,<br/>where nothing is established" .-> DEL
     EST -- "the answer" --> DEL
-    DEL -- "in this harness's form" --> NAT
+    DEL -- "in this harness's form" --> ENV
+    ENV -- "made available" --> NAT
     NAT -- "read in place" --> PER
     EST -- "consulted directly" --> PER
-    PER -. "what it can take;<br/>its circumstances" .-> EST
+    PER -. "its circumstances" .-> EST
+    PER -. "what its harness can take" .-> DEL
     COO -. "a request to perform, when there is one" .-> PER
 
     classDef charter fill:#c18a32,color:#fff,stroke:#986c26
@@ -379,8 +391,9 @@ flowchart LR
 ```
 
 *Two routes from what applies to the performer. On the upper route the
-answer is translated and placed in the harness, and the performer reads
-it there. On the lower route the performer asks and reads the answer
+answer is translated into the harness's form, then made available in the
+harness, and the performer reads it there. Preparing and making available
+are two responsibilities (D3) and may share an implementation. On the lower route the performer asks and reads the answer
 itself. They are not alternatives to choose between once: a performer may
 have standing instructions placed natively and still consult for the
 work in hand. Coordination is drawn dashed and apart because neither
