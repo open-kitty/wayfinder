@@ -221,7 +221,7 @@ execution apply them (**Candidate**).
 Charter does not model the organisation. A hierarchy of packs expresses
 tiers of governance; it need not match the organisation's hierarchy
 (**Candidate**: reported as a clarification of 1 December 2026 only by the
-[founding solution pages](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
 no committed source record states it).
 
 ## A deterministic service, judgement with actors
@@ -486,21 +486,34 @@ relevant unadopted requirements" and the "Distinction between governance
 scoped elsewhere and governance that is not in force". Read with the
 [five distinctions](#offering-selection-and-activation), the standings an
 item may have toward one consultation are, as this page reads them
-(**Candidate**):
+(**Candidate**). They are named in those distinctions' terms, and in
+ruling D1's for an item whose conditions are evaluated; the
+Architect asked on 16 December 2026 that the terms be Wayfinder's, and
+two qualified ones are proposed where none fits.
 
 | Standing | What it means for the actor |
 |---|---|
-| **Reached** | In force, and a stated circumstance reaches it: it is in the answer, with its force and why it pertains |
-| **Suggested** | Something in the answer points to it, and it was not adopted: advice to consider, binding nothing |
-| **Scoped elsewhere** | Established and in force, for work the actor did not state, such as another recipe's step. It binds that work; whether the actor's work is that work is the actor's judgement |
-| **In force, not reached** | Established and in force, and nothing the actor stated reaches it |
-| **Unadopted requirement** | Required by something in the answer, and not in force. The requirement is said, not passed over; adopting it is a decision for whoever may establish |
-| **Available, not in force** | Offered and selectable, not established here. It binds nothing |
+| **Applicable** | In force, a stated circumstance reaches it, and it pertains: it is in the answer, with its force and why it pertains |
+| **Inapplicable**, **undetermined** | In force and reached, and its own condition is unmet, or cannot be evaluated, in the stated environment ([ruling D1](./guidance-collaborations.md#k-3-asking-what-applies-to-a-piece-of-work)). It stays in force; inapplicability is not an exemption |
+| **Available, suggested** | Something in the answer points to it, and it was not adopted: advice to consider, binding nothing. *Proposed* qualification |
+| **In force elsewhere** | Established and in force, for work the actor did not state, such as another recipe's step. It binds that work; whether the actor's work is that work is the actor's judgement. *Proposed* qualification |
+| **In force** | Established and in force, and nothing the actor stated reaches it |
+| **Available** | Offered and selectable, not established here. It binds nothing |
 | **Not available** | Nowhere on offer here |
 
-Scoped elsewhere binds other work; not in force binds none ("Distinction
+Separately from any one item's standing, an answer names each
+**unadopted requirement**: something in the answer requires it and it
+is not in force. The requirement is said, not passed over; adopting it
+is a decision for whoever may establish.
+
+*Selected* and *established* have no standing of their own here: the
+existing service records selection and activation in one act
+([where definitions disagree](../../context/glossary.md#where-definitions-disagree)).
+
+In force elsewhere binds other work; available binds none ("Distinction
 between governance scoped elsewhere and governance that is not in force",
-**Decided**). Neither is a verdict on the work.
+**Decided**). Neither is a verdict
+on the work.
 
 **No exhaustive inventories by default** (**Decided**): "Do not
 automatically return exhaustive inventories of excluded material.
@@ -1033,6 +1046,6 @@ working held as a page, useful with no tooling at all.
 - How this page was reconciled, the earlier Charter pages and the
   correlation with the existing service (research evidence, not intended
   architecture):
-  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [cartography record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/README.md).
+  [cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md).

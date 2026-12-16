@@ -459,9 +459,9 @@ answer without Charter assigning or verifying it (**Decided**,
 reconciliation direction, points 1 and 3).
 
 *The asker may also name material.* It then learns how that material
-stands here: reached, suggested, scoped to other work, in force and not
-reached, required and not adopted, available and not in force, or not
-available ([standings](./charter-domain.md#consulting-a-charter-with-or-without-an-undertaking)).
+stands here: applicable, inapplicable or undetermined, available and
+suggested, in force elsewhere, in force, available, or not available
+([standings](./charter-domain.md#consulting-a-charter-with-or-without-an-undertaking)).
 Naming material is consultation of it, not a request to apply it, and
 adds nothing to what applies (**Decided**: "Preserve the distinction
 between consultation of intellectual material and resolution of
