@@ -18,16 +18,18 @@ related:
 
 > [!NOTE]
 > **Source record.** An extension the operator gave to the dispatching
-> session of the Custodian Lab on 16 December 2026, relayed to the session
+> session of the lab of [the Architect's delegate] on 16 December 2026, relayed to the session
 > running Operation Bring Down the House between the markers "EXTENSION
 > (operator, verbatim)" and "END EXTENSION". The session that prepared this
-> page copied it from that relay. The text is unchanged. The dispatching
+> page copied it from that relay. The text is unchanged apart from
+> designations, replaced by neutral phrases in square brackets as on
+> earlier records. The dispatching
 > session's notes that followed it are not part of it and are not recorded
 > here.
 >
 > **Provenance, stated plainly.** The session did not receive this from the
 > operator directly. The relay names its author "the operator (the
-> Captain)" and gives "Authorisation: Captain"; the original commission
+> [the Architect])" and gives "Authorisation: [the Architect]"; the original commission
 > names the operator as the Architect. The attribution is the dispatcher's.
 > **It has not been confirmed by the Architect in a pull request or other
 > public record.** Until it is, the decisions in section 3 are recorded
@@ -43,15 +45,15 @@ related:
 
 Operation Bring Down the House — Experimental extension
 
-Authorisation: Captain
-Engineering direction: Captain and K5::Custodian
+Authorisation: [the Architect]
+Engineering direction: [the Architect] and [the Architect's delegate]
 Scope: Research, local experimentation and architectural preparation.
 
 ## 1. Commander's intent
 
 The initial removal experiment has produced sufficiently encouraging results to warrant investigating the complete Charter-enabled alternative.
 
-The Captain is considering making the replacement of Core's internal governance machinery with Charter integration a defining architectural change of release 4.0.0.
+[The Architect] is considering making the replacement of Core's internal governance machinery with Charter integration a defining architectural change of release 4.0.0.
 
 This is a prospective release direction, contingent upon acceptable experimental results, a credible transition approach and subsequent explicit implementation authorisation.
 
@@ -107,7 +109,7 @@ Investigate the practical implications of this decision, including how relevant 
 
 Retain one evolving product line, ordinary topic branches and coherent capability replacement.
 
-The Captain's preferred prospective direction is:
+[The Architect]'s preferred prospective direction is:
 
 - Use RC9 as the remediation baseline and catfooding instrument.
 - Undertake the governance capability replacement on the evolving product line.
@@ -118,7 +120,7 @@ Charter must retain its independent utility. Inclusion in the product compositio
 
 No long-lived successor branch.
 
-The final release decision remains with the Captain.
+The final release decision remains with [the Architect].
 
 ## 4. Outstanding research
 
@@ -150,7 +152,7 @@ Publish the findings through the ordinary Wayfinder contribution process. Reconc
 
 ### B. WTF debrief
 
-Produce a separate, candid engineering retrospective for the Captain and Kira.
+Produce a separate, candid engineering retrospective for [the Architect] and Kira.
 
 Deliver both Markdown and PDF versions as unversioned session artefacts. Do not commit them to Wayfinder or another product repository.
 
@@ -180,6 +182,6 @@ Production demolition, implementation landing and release publication are not au
 
 Events and I/O redesign remain outside scope, except for identifying incidental dependencies and consequences.
 
-Return the completed findings, Wayfinder PR reference, Markdown and PDF debriefs, and an explicit recommendation for the Captain's decision.
+Return the completed findings, Wayfinder PR reference, Markdown and PDF debriefs, and an explicit recommendation for [the Architect]'s decision.
 
 Prepare the firing solution. Do not fire until ordered.

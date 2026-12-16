@@ -13,10 +13,11 @@ related:
 
 # Operation Bring Down the House: the commission as given
 
-Given on 16 December 2026 by the dispatching session of the Custodian Lab,
+Given on 16 December 2026 by the dispatching session of the lab of [the Architect's delegate],
 which relayed it as the commission of the operator and Architect. The squad
 did not receive it from the Architect directly; the attribution is the
-dispatcher's. The commission text below is verbatim. The dispatcher's notes
+dispatcher's. The commission text below is verbatim, apart from designations,
+replaced by neutral phrases in square brackets as on earlier records. The dispatcher's notes
 after it are summarised.
 
 ## The commission
@@ -56,7 +57,7 @@ after it are summarised.
 > - Operation Open Door.
 > - Operation Native Kitty.
 > - Relevant Wayfinder architectural decisions.
-> - Custodian remediation and qualification findings.
+> - [the delegate lab's] remediation and qualification findings.
 >
 > Use the current Open Kitty repositories as the implementation baseline.
 >

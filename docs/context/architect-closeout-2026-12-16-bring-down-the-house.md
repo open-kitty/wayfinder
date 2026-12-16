@@ -1,6 +1,6 @@
 ---
 title: "Operation Bring Down the House: research closeout"
-description: "The operator's closeout of 2026-12-16: the research is accepted as a foundation for Operation Saving Grace; D-1, D-1a, D-3 and D-10 are named as agreed direction."
+description: "The operator's closeout of 2026-12-16: the research accepted as \"a valuable foundation for Operation Saving Grace\"; D-1, D-1a, D-3 and D-10 are named as agreed direction."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context
@@ -21,8 +21,10 @@ related:
 > **Source record.** Typed by the operator into the session running
 > Operation Bring Down the House on 16 December 2026, after the research
 > record and the debrief had been delivered. The session received it
-> directly, not through a relay. The text is unchanged; the closing line of
-> thanks is part of it.
+> directly, not through a relay. The text is unchanged apart from designations, replaced
+> by neutral phrases in square brackets as on earlier records; the closing line of
+> thanks is part of it. The commission names the operator as the
+> Architect.
 >
 > **What it refers to.** The research is
 > [Operation Bring Down the House](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/README.md).
@@ -46,7 +48,7 @@ related:
 
 Operation Bring Down the House — Research closeout
 
-The Captain and K5::Custodian accept the research as a valuable foundation for Operation Saving Grace.
+[The Architect] and [the Architect's delegate] accept the research as a valuable foundation for Operation Saving Grace.
 
 Please:
 

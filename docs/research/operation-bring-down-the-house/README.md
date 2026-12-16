@@ -24,7 +24,8 @@ related:
 
 *Research evidence, 16 December 2026, closed the same day: the operator's
 [closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md)
-accepts it as a foundation for Operation Saving Grace. Evidence and advice,
+records that [the Architect] and [the Architect's delegate] accept it as
+"a valuable foundation for Operation Saving Grace". Evidence and advice,
 not architecture and not a decision. One laboratory session; two sub-readers it started are
 not independent of it. Nothing was pushed to Core, Charter or Open Packs.*
 
@@ -72,7 +73,7 @@ breaks on the way, and in what order should it be done?
 | Operation | Taken as given | Added or revised here |
 |---|---|---|
 | [Unencumbered Kitty](../unencumbered-kitty/README.md) | Wholesale deletion breaks import and the main journey; test fallout at rc9; Charter answers action context, prompts, mission types as data | The journey passes **without** Charter once the process-definition slice is moved. Its "67% to 86% dragged back" holds for keeping modules in place, not for moving them |
-| [Bike Shed](../operation-bike-shed-2026-12/README.md) | The service is consumable directly; "do not build the compatibility seam first"; the step prompt is a Core command page | The latter is evidence for keeping mission definitions in Core |
+| [Bike Shed](../operation-bike-shed-2026-12/README.md) | The service is consumable directly; "do not build the compatibility seam first"; the step prompt is a Core command page | Read by the first pass as evidence for keeping mission definitions in Core; the correction to D-1 rejects that reading (extension, section 5) |
 | [Native Kitty](../operation-native-kitty-2026-12/README.md) | Delivery mechanism is broad and maintained; D1 to D4 | Byte-level check: 183 installed files are unaffected by the removal; the projected agent profiles are the one native delivery lost |
 | Open Door (Charter ADR-0088) | Charter is consulted without a Mission | The consultation context, not the action context, is the read Core should use |
 | First Contact (Core PR #8257) | Adapter, journey, rendering; live counts of 56 to 88 artefacts per action | Reuse, with four departures (findings, section 1.3) |

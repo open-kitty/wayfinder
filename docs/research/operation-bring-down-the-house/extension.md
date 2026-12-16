@@ -32,7 +32,8 @@ the Architect's
 [correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md),
 and the
 [research closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md),
-which accepts the research as a foundation for Operation Saving Grace,
+in which [the Architect] and [the Architect's delegate] accept the
+research as "a valuable foundation for Operation Saving Grace",
 names the agreed direction and corrects one further reading (section
 10a). Nothing here is architecture or a decision. Every experiment ran in
 throwaway local copies; nothing was pushed to Core, Charter or Open Packs.
@@ -509,7 +510,7 @@ instructs it.
 
 - **Release.** Whether Charter integration is part of stable 4.0.0. The
   extension calls it a prospective direction whose "final release decision
-  remains with the Captain".
+  remains with [the Architect]".
 - **Implementation.** None is authorised by any of the three records.
   Operation Saving Grace takes the findings forward.
 

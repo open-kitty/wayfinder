@@ -49,8 +49,9 @@ related:
   typed to the research session: Mission Types are not intrinsically
   Core's.
 - **[Research closeout](../context/architect-closeout-2026-12-16-bring-down-the-house.md)**,
-  typed to the research session: the research is accepted as a foundation
-  for Operation Saving Grace, D-1, D-1a, D-3 and D-10 are named as agreed
+  typed to the research session: "[The Architect] and [the Architect's
+  delegate] accept the research as a valuable foundation for Operation
+  Saving Grace"; D-1, D-1a, D-3 and D-10 are named as agreed
   direction, and one reading about a generated client is corrected.
 
 ## Decision record proposed
@@ -73,3 +74,25 @@ related:
 
 - The three source records, ADR-0007 and this entry are added to the
   sidebar.
+
+## Landing
+
+- Designations replaced as on earlier records: "Captain" reads
+  "[the Architect]", "K5::Custodian" "[the Architect's delegate]", and
+  "the Custodian Lab" "the lab of [the Architect's delegate]". The
+  records say so in their notes.
+- The closeout is quoted as written: "[The Architect] and [the Architect's
+  delegate] accept the research as a valuable foundation for Operation
+  Saving Grace".
+- ADR-0007 no longer presents Core's holding of native delivery as agreed:
+  the correction gives Core the fourth responsibility, and the fifth is
+  this record's proposal.
+- The research overview no longer reads Bike Shed as evidence for keeping
+  mission definitions in Core, which the correction rejects.
+- The correction and closeout notes say that the commission names the
+  operator as the Architect.
+- None of the three records is confirmed in a public record, and nothing
+  here is marked Decided or Accepted; ADR-0007 stays Proposed.
+- Review at landing: the ADR, the three records, the changelog and the
+  overview were read against each other; frontmatter and link checks pass
+  on all of `docs/`.

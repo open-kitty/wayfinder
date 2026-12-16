@@ -21,7 +21,8 @@ related:
 > [experimental extension](./architect-direction-2026-12-16-bring-down-the-house-extension.md)
 > had been relayed and while the Charter-enabled experiment was running.
 > Unlike the extension, the session received this directly, not through a
-> relay. The text is unchanged.
+> relay. The text is unchanged. The commission names the operator as the
+> Architect.
 >
 > **It has not been confirmed in a pull request or other public record.**
 > Until it is, nothing in Wayfinder is marked Accepted or Decided on its
