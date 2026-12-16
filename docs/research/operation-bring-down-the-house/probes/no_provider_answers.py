@@ -39,3 +39,4 @@ NEUTRAL.update({
     "charter.activation.api.build_with_scope": _ctx,
 })
 NEUTRAL.update({"specify_cli.charter_runtime.preflight.hook.run_preflight_or_abort": lambda *a, **k: None})
+NEUTRAL.update({"specify_cli.charter_runtime.preflight.ambient_warning._reset_surfaced_for_testing": lambda *a, **k: None})

@@ -15,6 +15,7 @@ audience:
 related:
   - research/operation-bring-down-the-house
   - research/operation-bring-down-the-house/commission
+  - research/operation-bring-down-the-house/extension
   - research/unencumbered-kitty/findings
   - research/operation-bike-shed-2026-12
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
@@ -22,6 +23,18 @@ related:
 ---
 
 # Operation Bring Down the House: findings
+
+> [!IMPORTANT]
+> **Read with the extension.** This page is the record of the removal
+> experiment as first written, and its measurements stand. Three things in
+> it were **replaced** on the same day by
+> [the extension record](./extension.md), after the Architect's
+> [correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md):
+> decision D-1 (section 7), the first responsibility of the target
+> arrangement (section 1.2, "Process definition is Core's own data"), and
+> the sequence (section 6). The classification "Retain" in section 2.2 is
+> reassessed in section 5 of the extension. The text below is kept as
+> written so the reasoning that was corrected stays visible.
 
 Evidence and advice from one laboratory session on 16 December 2026. Nothing
 here is architecture or a decision. Every experiment ran in throwaway local
@@ -118,7 +131,7 @@ it today.
 
 Core keeps three governance-related responsibilities and no governance model.
 
-**(1) Process definition is Core's own data.** Mission types, steps, step
+**(1) Process definition is Core's own data.** *(Replaced: see [extension](./extension.md), sections 5.4 and 6.1.)* Mission types, steps, step
 contracts, expected artefacts and templates are what the coordinator runs
 on. Core reads them as plain files: shipped with Core, overridable in the
 project (`.kittify/missions`, `.kittify/overrides`). A mission type exists
@@ -233,6 +246,8 @@ importers. There is no narrow seam today: importers reach private names, and
 the same).
 
 ### 2.2 Retain (move, do not rewrite)
+
+*Reassessed in [extension](./extension.md), section 5: "retain" here meant "the journey needs it", which the correction separates from "Core owns it".*
 
 | Asset | Size | Why it is not governance | Evidence |
 |---|---|---|---|
@@ -528,6 +543,8 @@ subcommand has no such caller that this operation found.
 
 ## 6. Recommended sequence
 
+*Replaced by [extension](./extension.md), section 6.2. Kept as first written.*
+
 Ordinary topic branches and pull requests against `main`. The first two
 steps change no behaviour and do not integrate a service, so they do not
 wait for the adoption decision, and Wayfinder ADR-0004 A4 ("no additional
@@ -574,7 +591,7 @@ to 3.
 
 | | Decision | What the evidence says | Recommendation |
 |---|---|---|---|
-| **D-1** | Are mission types and steps Core's process definition or governance? | Core cannot run without them and can run with nothing else. "Core must remain independently useful without Charter" cannot be met if they are only Charter's to serve | Process definition, Core's. Charter may also publish them for contributors who do not use Core |
+| **D-1** *(not accepted as formulated; see [extension](./extension.md) 5.4)* | Are mission types and steps Core's process definition or governance? | Core cannot run without them and can run with nothing else. "Core must remain independently useful without Charter" cannot be met if they are only Charter's to serve | Process definition, Core's. Charter may also publish them for contributors who do not use Core |
 | **D-2** | Where do Core's mission definitions live? | Today in Open Packs, fetched by pin through the governance package. Bike Shed found the step prompt is "a Core command page" | In Core's own tree, as package data. One representation, no build hook. Open Packs keeps what is tool-neutral |
 | **D-3** | Provider named but unanswering: refuse, or proceed and say so? | The incumbent proceeds, silently degraded. K-7 and Native Kitty D4 forbid silence, not proceeding | Refuse on the four commands that hand work to a performer; never on the rest. An explicit per-invocation override is a smaller decision inside this one |
 | **D-4** | Does Core establish governance, or only adopt an existing activation? | #8257 does both. The closeout warns against reproducing implicit adoption | Adopt only. Establishment is Charter's journey |
