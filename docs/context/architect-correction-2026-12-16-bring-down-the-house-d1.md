@@ -1,6 +1,6 @@
 ---
 title: "Operation Bring Down the House: architectural correction to D-1"
-description: "The Architect's correction of 2026-12-16: Mission Types are not intrinsically Core's responsibility; five responsibilities are distinguished and the retained process-definition machinery is to be reassessed against them."
+description: "The Architect's correction of 2026-12-16: Mission Types are not intrinsically Core's; the retained process-definition machinery is reassessed against five responsibilities."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context

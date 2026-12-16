@@ -1,6 +1,6 @@
 ---
 title: "ADR-0007: Core executes work and consumes established governance"
-description: "Proposed. Core's responsibility is operational interpretation, execution, coordination and native delivery; Mission Types are authored, offered and established elsewhere; three provider situations stay distinguishable; the replacement is done on one evolving line."
+description: "Proposed. Core executes, coordinates and delivers natively; Mission Types are authored, offered and established elsewhere; three provider situations stay distinguishable."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: ADR

@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Bring Down the House: findings"
-description: "What Core keeps, adapts, hands to Charter and removes when its internal governance machinery goes; a removal experiment in which Core runs a whole Mission with neither that machinery nor a Charter service; a proposed target arrangement and sequence. Evidence and advice."
+description: "The removal experiment: Core runs a whole Mission with its governance machinery deleted and no Charter service; inventory, measurements and first sequence. Evidence and advice."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context
@@ -338,7 +338,7 @@ One scripted journey drove each tree through the CLI as an agent would
 identity, `acceptance-verdict`, `accept`, `consolidate`, then `doctor`,
 `upgrade --dry-run`, `charter context` and `dispatch`. The script was first
 made to pass 19 of 19 on the baseline, so a failure on the slice tree is
-attributable. Results: [`probes/lifecycle-results.md`](probes/lifecycle-results.md).
+attributable. Results: [`probes/lifecycle-results.txt`](probes/lifecycle-results.txt).
 
 ### 3.2 The process-definition slice closes
 
