@@ -1,0 +1,85 @@
+--- a/src/charter/activation/mission_type_profiles.py	2026-12-16 19:25:58.182493452 +0000
++++ b/src/charter/activation/mission_type_profiles.py	2026-12-16 19:31:48.757117414 +0000
+@@ -64,12 +64,28 @@
+ from kernel.mission_runtime_shape import step_ids_declare_wp_iteration
+ from kernel.pack_tiers import BUILT_IN
+ 
+-from charter.activation.action_grain import aggregate_action_grain
+-from charter.activation.activations import ActivationEntry
+-from charter.bundle import CHARTER_YAML
+-from charter.activation.charter_yaml_io import load_charter_yaml
++ActivationEntry = Any  # BDTH: governance removed
+ from charter.activation.mission_type_key import canonical_mission_type_key, read_mission_type
+-from charter.activation.sync import require_canonical_governance
++
++
++@dataclass(frozen=True)
++class _PlainPackContext:
++    """BDTH experiment: the process-definition roots, with no activation and no governance layers."""
++
++    repo_root: Path
++    pack_roots: tuple[Path, ...] = ()
++    activated_mission_types: frozenset[str] = frozenset()
++
++    @classmethod
++    def from_config(cls, repo_root: Path) -> "_PlainPackContext":
++        from charter.offering.missions.repository import MissionTemplateRepository  # noqa: PLC0415
++
++        found: set[str] = set()
++        for d in (MissionTemplateRepository.default_missions_root() / "mission_types", repo_root / ".kittify" / "missions" / "mission_types"):
++            if d.is_dir():
++                found |= {f.name.split(".")[0] for f in d.iterdir() if f.suffix in (".yaml", ".yml")}
++        return cls(repo_root=repo_root, activated_mission_types=frozenset(found))
++
+ from charter.offering.missions.capabilities import BUILTIN_TYPE_CAPABILITIES
+ 
+ if TYPE_CHECKING:
+@@ -630,7 +646,7 @@
+     list[str]
+         Sorted, deduplicated activated mission type IDs.
+     """
+-    from charter.activation.pack_context import PackContext  # noqa: PLC0415 — lazy; avoids circular
++    PackContext = _PlainPackContext
+ 
+     pack_context = PackContext.from_config(repo_root)
+     return sorted(pack_context.activated_mission_types)
+@@ -709,7 +725,7 @@
+     # UnknownMissionTypeError.registered_ids keeps its documented list shape.
+     registered = existing_mission_types(repo_root)
+     is_registered = type_key in registered
+-    has_override = _project_has_pack_overrides(repo_root)
++    has_override = False
+ 
+     # FR-002 (WP04): construct the real PackContext and thread it into both
+     # projection slots below -- sibling to (not a replacement for) the
+@@ -722,17 +738,13 @@
+     # repo_root. PackContext.from_config() is a plain read (no caching of
+     # its own) and is called this way at every other charter call site
+     # (see e.g. charter.activation.compiler, charter.activation.action_governance_bundle).
+-    from charter.activation.pack_context import PackContext  # noqa: PLC0415 — lazy; avoids circular
++    PackContext = _PlainPackContext
+ 
+     pack_context = PackContext.from_config(repo_root)
+ 
+-    governance_provenance, governance_text, governance_thunk = _resolve_governance_slot(
+-        type_key,
+-        registered=registered,
+-        is_registered=is_registered,
+-        has_override=has_override,
+-        repo_root=repo_root,
+-    )
++    if not is_registered:
++        raise UnknownMissionTypeError(type_key, registered_ids=registered)
++    governance_provenance, governance_text, governance_thunk = BUILT_IN, "", None
+     action_sequence = _resolve_action_slot(
+         type_key,
+         registered=registered,
+@@ -1216,7 +1228,7 @@
+         If the candidate's own action sequence, or its single-level ``extends``
+         fallback, is empty.
+     """
+-    from charter.activation.pack_context import PackContext  # noqa: PLC0415 — lazy; avoids circular
++    PackContext = _PlainPackContext
+     from charter.offering.missions.mission_type_repository import (  # noqa: PLC0415
+         resolve_layered_mission_types,
+     )
