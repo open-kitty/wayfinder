@@ -30,7 +30,7 @@ related:
 > guidance in its section 3.3 is guidance on distinctions to preserve; it
 > ratifies nothing.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Operation Rosetta — Evidence preservation and design handbook

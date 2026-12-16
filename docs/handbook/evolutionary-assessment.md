@@ -250,7 +250,7 @@ the present direction comes from short windows:
 
 - Operation Independent Lives read Core's history over sixteen days, 20
   November to 5 December 2026, during a release push
-  ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#12-limits-of-this-synthesis),
+  ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#12-limits-of-this-synthesis),
   section 12).
 - The coordinating agent's witness account rests on "roughly the last three
   weeks" of dispatching work (`sources/supporting/orchestrator-friction-analysis.md`,
@@ -269,7 +269,7 @@ standing.
 | 29 Nov | Qualify 4.0 as a "release-and-abandon" legacy baseline and move to a redesigned successor. Successor sequence: Wayfinder inception, invariants and acceptance, assurance and CLI remediation, integrate Charter, successor pre-release, integrate Events, reassess Core. "Logical prerequisites, not a scheduled roadmap." | Architect-steered proposed sequence. `sources/wayfinder.md` § Planning reset and reconciliation — 29 November 2026; in the repository as [inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks), section 10, and [rulings](../context/architect-rulings-2026-11-29.md#3-legacy-release-qualification), section 3. |
 | 1 Dec | Core adapts to the intended Charter and Events contracts. | [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md), Accepted 2026-12-01. The archive notes acceptance "not independently verified"; the repository record is the authority. |
 | 5 Dec | Evolve towards the destination, "preserving valuable capabilities rather than assuming a wholesale redesign is necessary". A fresh design is available "if evidence demonstrates that the CLI is fundamentally flawed". "The destination is deliberate. The route is negotiable." | Architect-endorsed direction. [Charter undertaking](../context/architect-direction-2026-12-05-charter-undertaking.md#5-evolve-towards-the-architectural-destination), section 5. |
-| 7 Dec | "Existing repositories may align with envisioned needs more closely than initially apparent. Treat this as a hypothesis to test, not an adequacy conclusion." "No predetermined rewrite or release change." | Architect direction; the alignment is a **research hypothesis**. `sources/wayfinder.md` § Evolutionary realisation assessment. Independent Lives found it supported within Core, for Git-hosted Missions, "by reading and not by running" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#1-executive-synthesis), section 1). |
+| 7 Dec | "Existing repositories may align with envisioned needs more closely than initially apparent. Treat this as a hypothesis to test, not an adequacy conclusion." "No predetermined rewrite or release change." | Architect direction; the alignment is a **research hypothesis**. `sources/wayfinder.md` § Evolutionary realisation assessment. Independent Lives found it supported within Core, for Git-hosted Missions, "by reading and not by running" ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md#1-executive-synthesis), section 1). |
 | 8 Dec | "Architect explicitly retains starting over as a legitimate option after causal investigation and coherent domain design. Neither preservation nor replacement is presumed." Bias-aware assessment endorsed, "including replacement or retirement where justified". "No rewrite, implementation or cleanup authorised." | Architect direction. `sources/wayfinder.md` § Evolutionary decision checkpoint — 8 December; `sources/actual-projects.md` § Wayfinder — formalisation checkpoint (8 December); [commission](../context/architect-direction-2026-12-08-charter-cartography.md#evolutionary-assessment). |
 
 **What changed.** The 5 December direction leans toward preservation, with
@@ -317,7 +317,7 @@ and counterexamples are on the
 
 - Whether existing capability realisation assessment is a peer perspective or
   a use made of the others' synthesis; see
-  [complementary perspectives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md),
+  [complementary perspectives](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md),
   a page of 7 December 2026 kept in the research record.
 - The meanings of confirmation, novelty and status-quo bias given here are
   proposed. Are they the ones intended?
@@ -342,4 +342,4 @@ and counterexamples are on the
 - Transfer archive, `sources/actual-projects.md` §§ Execution infrastructure (28 November 2026); Wayfinder — formalisation checkpoint (8 December).
 - Transfer archive, `sources/emerging-patterns-and-experiments.md` § Candidate anti-pattern — Rewrite Death Spiral (8 December 2026); `sources/terminology.md`; `index/unresolved-questions.md`.
 - [Operation Cartography commission](../context/architect-direction-2026-12-07-operation-cartography.md), section 5; [closeout](../context/architect-response-2026-11-29-closeout.md), section 2; [Charter undertaking](../context/architect-direction-2026-12-05-charter-undertaking.md), section 5; [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md).
-- [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md), sections 1 and 12.
+- [Independent Lives synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md), sections 1 and 12.

@@ -42,7 +42,7 @@ related:
 > this record.
 >
 > **Confirmed by the Architect** on 14 December 2026, in a
-> [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248): the closeout decisions are the
+> [comment on pull request 53](https://github.com/open-kitty/wayfinder/pull/53#issuecomment-7712297248): the closeout decisions are the
 > Architect's own. "Passages these records support may be marked
 > Decided."
 >

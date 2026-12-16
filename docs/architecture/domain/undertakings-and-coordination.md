@@ -331,5 +331,5 @@ coordination, and nothing in it excludes the others).
 - [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md)
   records the four decisions of the disposition.
 - Historical record: the page as it stood before this rewrite is at
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/undertakings-and-coordination.md). How it was reconciled:
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/undertakings-and-coordination.md). How it was reconciled:
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

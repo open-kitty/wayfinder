@@ -40,7 +40,7 @@ related:
 
 This report covers two incidents named in the commission, #7931 and #7881, and
 two related records, #7941 and #7956. All code observations are at the Core
-baseline `spec-kitty/spec-kitty@831a3271` (origin/main, 2026-12-05), read in a
+baseline `open-kitty/spec-kitty@831a3271` (origin/main, 2026-12-05), read in a
 detached, clean checkout. History is shallow. The public issue pages for all
 four numbers were read on the web on 2026-12-07 through a tool that returns a
 summary, not the page text; anything taken from them is marked "issue page
@@ -59,25 +59,25 @@ before landing; `consolidate` is the command that lands it on the target branch.
    sharing one worktree and branch", with the fields `wp_ids`, `write_scope`,
    `depends_on_lanes` ("Lane IDs that must complete before this lane starts")
    and `parallel_group`
-   ([`lanes/models.py:74-91`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/models.py#L74)).
+   ([`lanes/models.py:74-91`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/models.py#L74)).
    The lanes of a Mission are stored in one file, `lanes.json`.
 
 2. **[OBSERVATION]** A lane's branch is not created with the lane. The code
    states that "A lane branch is created only when a WP of the lane moves past
    those lanes (a claim creates it, and so does ``agent action review`` on a WP
    forced into ``for_review``)"
-   ([`consolidation/wp_attribution.py:278-280`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/wp_attribution.py#L278)).
+   ([`consolidation/wp_attribution.py:278-280`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/wp_attribution.py#L278)).
    So `lanes.json` can list a lane that has never had a branch or a worktree.
 
 3. **[OBSERVATION]** A lane dependency is realised in Git history. The code
    says "the allocator fast-forwards a dependency lane into its dependent, so
    the canceled commits sit on the dependent lane's first-parent spine"
-   ([`consolidation/reconciliation_canceled.py:721-723`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L721)).
+   ([`consolidation/reconciliation_canceled.py:721-723`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L721)).
 
 4. **[OBSERVATION]** A lane also has a recovery reference,
    `refs/spec-kitty/lane-tip/<branch>`. It is cleared "once EVERY WP sharing
    this lane is terminal"
-   ([`lanes/claim_base.py:133-134`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L133)).
+   ([`lanes/claim_base.py:133-134`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L133)).
 
 5. **[INTERPRETATION]** From 1 to 4: one identifier (`lane-a`) and one branch
    name stand for five things at once. (a) A scheduling group of work packages
@@ -128,13 +128,13 @@ before landing; `consolidate` is the command that lands it on the target branch.
    branch" in `lanes.json`. The real run already skipped a fully cancelled
    lane: `phase_advance` skips it because "its lane branch may never have been
    created"
-   ([`consolidation/phase_advance.py:402-409`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_advance.py#L402)).
+   ([`consolidation/phase_advance.py:402-409`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_advance.py#L402)).
    At `831a3271` the forecast applies the same predicate
-   ([`consolidation/forecast.py:413-423`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/forecast.py#L413)).
+   ([`consolidation/forecast.py:413-423`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/forecast.py#L413)).
 
 10. **[OBSERVATION]** Status at baseline. Fixed by `4b203b0d` and pinned by
     `4fa8b433`, both ancestors of `831a3271`. Changelog fragment
-    [`docs/changelog/unreleased/7881-forecast-skips-canceled-lane.fixed.md`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7881-forecast-skips-canceled-lane.fixed.md)
+    [`docs/changelog/unreleased/7881-forecast-skips-canceled-lane.fixed.md`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7881-forecast-skips-canceled-lane.fixed.md)
     is under `unreleased/`; `pyproject.toml` reads `4.0.0rc9`. Issue page
     (summarised): closed twice early (once by a documentation pull request's
     closing keyword, once by pull request #7921), reopened each time, the
@@ -150,10 +150,10 @@ before landing; `consolidate` is the command that lands it on the target branch.
     never-claimed work package for an implementer, and "the repair it printed
     (`move-task --to canceled --agent <name>`) failed with an illegal `canceled
     -> canceled` transition, so only `--lenient` got past it"
-    ([`docs/changelog/unreleased/7936.fixed.md`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7936.fixed.md)).
+    ([`docs/changelog/unreleased/7936.fixed.md`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7936.fixed.md)).
     Fixed by `214e8116` (2026-11-29). At baseline the check returns no issue for
     a `canceled` work package with operator provenance
-    ([`acceptance/summary_core.py:86-113`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/summary_core.py#L86)).
+    ([`acceptance/summary_core.py:86-113`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/summary_core.py#L86)).
     **[INTERPRETATION]** I read the commission's phrase as covering both: the
     forecast (#7881) and the acceptance gate (#7936) each assumed that a work
     package in the Mission had been started. The #7936 issue page was not read.
@@ -167,7 +167,7 @@ before landing; `consolidate` is the command that lands it on the target branch.
     follow-up: "The 2026-10-03 amendment REFUSEs a fully-canceled dependency
     lane whose branch is deleted or unreadable"; the one exception is a lane the
     event log proves never started
-    ([`docs/adr/3.x/2026-09-29-1-closed-world-refuse-on-mixed-lanes.md:126, 217-229`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-29-1-closed-world-refuse-on-mixed-lanes.md#L217)).
+    ([`docs/adr/3.x/2026-09-29-1-closed-world-refuse-on-mixed-lanes.md:126, 217-229`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-29-1-closed-world-refuse-on-mixed-lanes.md#L217)).
     The reason is in the code: without the cancelled lane's range "the canceled
     content would be attributed as approved authorship and ship"
     (`reconciliation_canceled.py:723-726`).
@@ -179,7 +179,7 @@ before landing; `consolidate` is the command that lands it on the target branch.
     that nothing waits for the asynchronous merge"; SC-006: "After a committed
     `accept --mode pr`, 0 lane worktrees remain whose tips the pushed PR head
     absorbs, before the PR merges"
-    ([`spec.md:267, 401`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/kitty-specs/lane-worktree-model-hardening-01M6QY1M/spec.md#L267)).
+    ([`spec.md:267, 401`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/kitty-specs/lane-worktree-model-hardening-01M6QY1M/spec.md#L267)).
     The function was introduced on 2026-11-23 (`git log -S` on
     `def pr_mode_lane_cleanup`, within the shallow history).
 
@@ -197,7 +197,7 @@ before landing; `consolidate` is the command that lands it on the target branch.
 15. **[OBSERVATION]** The removal proof was satisfied by inheritance. The
     end-to-end test's #7931 shape is a lane "claimed and canceled with no
     commit" with an approved dependant
-    ([`tests/integration/test_accept_consolidate_canceled_lane_7881.py:12-15`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/integration/test_accept_consolidate_canceled_lane_7881.py#L12)).
+    ([`tests/integration/test_accept_consolidate_canceled_lane_7881.py:12-15`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/integration/test_accept_consolidate_canceled_lane_7881.py#L12)).
     **[INTERPRETATION]** The cleanup guard asks one question: does the pushed
     head carry this lane's tip? For a cancelled lane the answer is yes for
     reasons that have nothing to do with its work being accepted: either the
@@ -212,7 +212,7 @@ before landing; `consolidate` is the command that lands it on the target branch.
     show accept leaves it as it was" (same file, lines 17-19), matching finding
     4. And the refusal text itself is conditional: "when a lane-tip ref was
     recorded, or from `git reflog`"
-    ([`reconciliation_canceled.py:777-781`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L777)).
+    ([`reconciliation_canceled.py:777-781`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L777)).
     **[INTERPRETATION]** In the usual case the recovery ref was already gone
     before `accept` ran, removed by the terminal-transition hook. So three
     mechanisms, each locally justified, combined: the cancel cleared the
@@ -223,12 +223,12 @@ before landing; `consolidate` is the command that lands it on the target branch.
     It did three things. It added one public predicate,
     `canceled_dependency_lane_ids`: "The fully canceled code lanes some live
     code lane depends on, transitively"; "The one rule both sides read"
-    ([`consolidation/reconciliation_kernel.py:212-227`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_kernel.py#L212)).
+    ([`consolidation/reconciliation_kernel.py:212-227`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_kernel.py#L212)).
     It made consolidate's refusal read that predicate instead of an inline set
     comprehension. And it made `pr_mode_lane_cleanup` filter those lanes out of
     the cleanup plan and report them `CANCELED_DEPENDENCY_LANE_KEPT`
-    ([`acceptance/__init__.py:2296-2306`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296);
-    [`consolidation/lane_cleanup.py:363-381`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L363)).
+    ([`acceptance/__init__.py:2296-2306`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296);
+    [`consolidation/lane_cleanup.py:363-381`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L363)).
     The kept result deliberately offers no prune command: "running one before
     ``consolidate`` would remove the lane".
 
@@ -267,10 +267,10 @@ before landing; `consolidate` is the command that lands it on the target branch.
     canceled work package from its summary while consolidate read only those
     with operator provenance, so the two agreed only because an earlier gate
     blocked a non-operator cancel"
-    ([`7941-pr-mode-canceled-lane-wording.fixed.md`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7941-pr-mode-canceled-lane-wording.fixed.md)).
+    ([`7941-pr-mode-canceled-lane-wording.fixed.md`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7941-pr-mode-canceled-lane-wording.fixed.md)).
     At baseline `accept` reads `acceptably_canceled_wp_ids`, "The one source
     consolidate reads for its own hold"
-    ([`acceptance/__init__.py:2309-2320`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2309)),
+    ([`acceptance/__init__.py:2309-2320`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2309)),
     and a test fails if the sources diverge
     (`tests/acceptance/test_pr_mode_lane_cleanup.py:232`; it passed in my run).
 
@@ -347,7 +347,7 @@ dependencies):
   separated to fix it. The predicate's own docstring records an earlier
   instance of the same ordinary fault: "previously duplicated with divergent
   semantics"
-  ([`lanes/compute.py:199-211`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/compute.py#L199)).
+  ([`lanes/compute.py:199-211`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/compute.py#L199)).
 - **[INTERPRETATION]** #7936 is a validation rule that did not consider one
   status. It concerns no environment, contribution or dependency.
 - **[INTERPRETATION]** The #7931 fix did not separate any lifetime. It added a

@@ -13,7 +13,7 @@ related:
 ---
 
 > [!WARNING]
-> **Research evidence. Not guidance and not architecture.** The round-1 report of the charter research stream (`spec-kitty/spec-kitty-charter`). It is kept
+> **Research evidence. Not guidance and not architecture.** The round-1 report of the charter research stream (`open-kitty/spec-kitty-charter`). It is kept
 > as its researcher wrote it. Where it and its own review section differ, the
 > review section takes precedence; where it and the
 > [synthesis](./00-synthesis.md) differ on a corrected point, the
@@ -30,7 +30,7 @@ related:
 
 # Operation Crime Scene: spec-kitty-charter
 
-**Read-only forensic report, 2026-12-08.** Scope: `spec-kitty/spec-kitty-charter` (the charter service, its ADRs and
+**Read-only forensic report, 2026-12-08.** Scope: `open-kitty/spec-kitty-charter` (the charter service, its ADRs and
 the governance doctrine it serves). Nothing in the repository was changed. No branch, PR, issue or comment was made.
 Probes ran only in an isolated clone (`work/cs2-copy`).
 

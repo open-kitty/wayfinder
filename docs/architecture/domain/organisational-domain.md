@@ -525,22 +525,22 @@ clearance theirs to give.
   answer 2: who may end another's attempt. The accountable party's
   defaults and the basis of an acceptance are Candidates of the design
   recorded under
-  [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [Direction of 11 December 2026 on the reconciliation](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md):
   the collaboration with coordination on accountability and authority.
 - [Direction of 7 December 2026](../../context/architect-direction-2026-12-07-operation-cartography.md),
   sections 3.6 and 4, and the Architect's responses of that day on standing
   responsibility, allocation and acceptance, and on the deferred
   organisational capability, recorded in the
-  [earlier question list](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
+  [earlier question list](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
 - The Architect's clarification of 5 December 2026 on
   [participation and authority](../../plans/charter-composition/participation-and-authority.md).
 - "Chain of Accountability", a published model; its earlier correlation
   with the domains is in the
-  [historical record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/chain-of-accountability.md).
+  [historical record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/chain-of-accountability.md).
 - Evidence, not intended architecture: the
-  [Operation Crime Scene synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md)
+  [Operation Crime Scene synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md)
   (sections 1, 8, 9 and 14) and the
-  [Hidden Treasure capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md).
+  [Hidden Treasure capability assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md).
 - The text of this page before Operation Clear Deck is at revision
   `173498b`.

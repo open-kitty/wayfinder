@@ -13,7 +13,7 @@
 # kept. Needs the GitHub CLI (gh), authenticated with rights to manage labels.
 set -euo pipefail
 
-repo="spec-kitty/wayfinder"
+repo="open-kitty/wayfinder"
 apply=false
 prune=false
 manifest="$(cd "$(dirname "$0")/.." && pwd)/.github/labels.yml"

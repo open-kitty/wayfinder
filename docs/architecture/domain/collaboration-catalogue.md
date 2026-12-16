@@ -646,5 +646,5 @@ the contracts above are read within that boundary.
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
   for the invariants and journeys the contracts draw on.
 - How this page was reconciled, the pages folded into it and
-  [its earlier text](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaboration-catalogue.md):
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  [its earlier text](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaboration-catalogue.md):
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

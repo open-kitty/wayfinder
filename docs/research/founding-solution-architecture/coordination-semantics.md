@@ -81,9 +81,9 @@ the engine; the advisers' collection records that last sentence as a
 
 Earlier descriptions (evidence, pinned to spec-kitty at `b77416b`), in the
 repository of the existing implementation, of
-[Ops and Missions](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/context/ops-vs-missions.md),
-[governed profile invocation](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/architecture/governed-profile-invocation.md)
-and the four [Mission types](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/context/mission-types.md)
+[Ops and Missions](https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/context/ops-vs-missions.md),
+[governed profile invocation](https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/architecture/governed-profile-invocation.md)
+and the four [Mission types](https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/context/mission-types.md)
 inform lineage and compatibility analysis only; the collection says they "do not
 define the 5.0 Mission domain".
 

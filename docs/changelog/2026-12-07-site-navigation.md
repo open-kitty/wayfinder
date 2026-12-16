@@ -33,7 +33,7 @@ accepted a review of the site's navigation and commissioned this change.
   listed in the [Context hub](../context/README.md) and in
   [source records](../context/founding-sources.md).
 - **A grouped sidebar**, written by hand in
-  [`site/src/navigation.mjs`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/navigation.mjs).
+  [`site/src/navigation.mjs`](https://github.com/open-kitty/wayfinder/blob/main/site/src/navigation.mjs).
   The direction accepts it as an interim realisation, until the Doc Kitty
   toolkit can group pages independently of folders.
   - **Context** shows the orientation pages first. The source records follow
@@ -67,7 +67,7 @@ accepted a review of the site's navigation and commissioned this change.
   sidebar's short labels. They no longer lead off the site.
 - **Templates are no longer in the sidebar.** The ADR template is linked from
   the [Decision Records hub](../adr/README.md), and the canvas template from
-  the [Bounded contexts hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/README.md).
+  the [Bounded contexts hub](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/README.md).
 - **`CONTRIBUTING.md`** says how to add a page to the navigation and how to
   run the check.
 
@@ -84,6 +84,6 @@ accepted a review of the site's navigation and commissioned this change.
 
 - The navigation record cites the Architect's confirmation of the neutral
   phrase that replaces the adviser's designation
-  ([pull request #9](https://github.com/spec-kitty/wayfinder/pull/9#issuecomment-7490675457)).
+  ([pull request #9](https://github.com/open-kitty/wayfinder/pull/9#issuecomment-7490675457)).
 - An adversarial review found no fault in the navigation check: it fails on
   an omitted page, a missing page, an empty build and a wrong base path.

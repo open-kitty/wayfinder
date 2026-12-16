@@ -235,7 +235,7 @@ None is preferred beyond the reasons given, none is decided, and none is a
 cutover: existing mechanisms keep their operational authority
 ([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
 Statements about existing software are evidence from
-[Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+[Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 
 **Where coordination records live.** The default is a separate product
 decision
@@ -281,7 +281,7 @@ and [collaborations around ways of working](./domain/guidance-collaborations.md)
 **Candidate** throughout: a responsibility is not a component, and nothing here
 transfers operational authority (ADR-0006). The evidence, at pinned revisions,
 the realisations one by one and the consumer journeys are kept as research:
-[Realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
+[Realisations of the Charter responsibilities](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
 Marks: *read* is read in the repository at the pinned revision; *relayed* is
 reported by another session and not read at source; *dated* is older research,
 not re-checked. The readings (retain, adapt, compose, introduce) are advice on
@@ -387,7 +387,7 @@ proposed on a relayed reading of Core that has since been corrected, and is
 dearer than it first appeared. The choice for existing work is the open "initial
 integration responsibility and transitional activation arrangement"; the six are
 set out with their trade-offs and thresholds in the
-[research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
+[research page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
 
 ## Open design questions
 
@@ -423,7 +423,7 @@ and are not on the
   Decision 1, and
   [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
   the standing of these mechanisms.
-- [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
+- [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
   the three structural choices and their evidence.
 - [Inception brief](../context/inception-brief.md) and
   [inception dossier](../context/inception-dossier.md), sections 04 to 06:
@@ -434,8 +434,8 @@ and are not on the
   the ruling on declared states and current state.
 - The design as first described, with the Architect's confirmations of
   29 November to 1 December 2026, kept as written:
-  [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md),
-  [the Mission Coordination canvas](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md)
+  [coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md),
+  [the Mission Coordination canvas](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md)
   and the
-  [logical architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/logical-architecture.md)
+  [logical architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/logical-architecture.md)
   of that date.

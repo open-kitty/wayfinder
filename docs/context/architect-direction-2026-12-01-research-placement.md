@@ -45,12 +45,12 @@ Recorded by the coordinating session, not by the Architect:
   [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), decision 2,
   under which evidence is "kept in investigation records or the relevant
   component repositories". See
-  [how this sits with ADR-0003](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#how-this-sits-with-adr-0003).
+  [how this sits with ADR-0003](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#how-this-sits-with-adr-0003).
 
 ## Decided later
 
 On 2026-12-01, in the landing of
-[spec-kitty/wayfinder#5](https://github.com/spec-kitty/wayfinder/pull/5), the
+[open-kitty/wayfinder#5](https://github.com/open-kitty/wayfinder/pull/5), the
 Architect answered the first point above: the research evidence is kept in the
 repository and **not** published on the documentation site. The site
 configuration excludes `docs/research`, and site pages link to it on GitHub.

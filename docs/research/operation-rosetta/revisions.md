@@ -25,12 +25,12 @@ All repositories were read at the tip of their default branch on 2026-11-30.
 
 | Repository | Revision | Commit date |
 |---|---|---|
-| spec-kitty/spec-kitty-charter | `acb4b140b0a69172556ad168fe66f54be82297d5` | 2026-11-28 |
-| spec-kitty/spec-kitty-open-packs | `f608be11b7199ec757a0bcb3643766fe1221e2ac` | 2026-11-29 |
-| spec-kitty/spec-kitty-pack-composer | `d40a8bac24b24bac340d485760c896ebd8d7f253` | 2026-08-25 |
-| spec-kitty/wayfinder | `0c1b329657880148fe87fa5e2c01ad2b0f4fa41d` | 2026-11-29 |
-| spec-kitty/spec-kitty (Core) | `5b8f2318c216a5c60313a90201f057a35ccc59f2` | 2026-11-30 |
-| spec-kitty/spec-kitty-events | `1774473df7c902429f9c4e4dc3e26fc67414efbd` | 2026-11-30 |
+| open-kitty/spec-kitty-charter | `acb4b140b0a69172556ad168fe66f54be82297d5` | 2026-11-28 |
+| open-kitty/open-packs | `f608be11b7199ec757a0bcb3643766fe1221e2ac` | 2026-11-29 |
+| open-kitty/pack-composer | `d40a8bac24b24bac340d485760c896ebd8d7f253` | 2026-08-25 |
+| open-kitty/wayfinder | `0c1b329657880148fe87fa5e2c01ad2b0f4fa41d` | 2026-11-29 |
+| open-kitty/spec-kitty (Core) | `5b8f2318c216a5c60313a90201f057a35ccc59f2` | 2026-11-30 |
+| open-kitty/spec-kitty-events | `1774473df7c902429f9c4e4dc3e26fc67414efbd` | 2026-11-30 |
 | sddevelopment-be/quickstart_agent-augmented-development | `141d273c7e5aa7284b18753270b67c8b4a1f2bde` | 2026-02-14 |
 
 Other revisions that matter to the findings:

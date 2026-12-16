@@ -50,13 +50,13 @@ Some numbered items hold two closely related questions; the count is of
 subjects, not of question marks.
 
 The full catalogue of fifty questions is kept whole in section 7 of the
-[synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), and the
-[classification table](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/question-classification.md)
+[synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), and the
+[classification table](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/question-classification.md)
 shows where each one went. Report codes such as "R4 F3" refer to the reports
-under [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). Statements
+under [Operation Rosetta](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). Statements
 under "What exists" about existing implementations are research
 observations; read the
-[evidence limitations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#evidence-limitations).
+[evidence limitations](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#evidence-limitations).
 The conversations C1 to C8 are not the rulings C-01 to C-25 of the
 [strategic design rulings](./strategic-design-conflicts.md).
 
@@ -149,7 +149,7 @@ open decision D-06).
 *Pointer, 2026-12-01.* The Architect has confirmed that Mission phases and
 work-package lifecycles are both configurable state machines defined in Charter's
 Mission types; see
-[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#a-generic-interpreter).
+[coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#a-generic-interpreter).
 The two questions above stay open.
 
 **Traces to**

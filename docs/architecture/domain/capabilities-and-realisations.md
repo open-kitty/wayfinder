@@ -175,7 +175,7 @@ The same placements are used by the
 ## Relation to existing realisations
 
 The existing ecosystem is assessed against this view in the
-[capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md)
+[capability assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md)
 of Operation Hidden Treasure. That page is evidence with stated limits. It
 compares rows `UCap-01` to `UCap-19` with what the implementations do, and
 gives each a class and a verdict. It is not restated here and it prevails
@@ -199,7 +199,7 @@ Three cautions.
   contributions and partial success, from its findings on reviewer
   independence, and from its rows for UCap-01, 14 and 16, whose scope has
   narrowed. The reading for UCap-28 is drawn from the
-  [First Assembly record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [First Assembly record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - **A reading is not a decision.** The alternatives for each existing
   mechanism remain retain, adapt, compose, extract, replace, introduce or
   retire, as the
@@ -228,11 +228,11 @@ Three cautions.
   for D-01 and D-12 and the invariants cited by id.
 - [Clarification of 7 December 2026](../../context/architect-direction-2026-12-07-cartography-clarification.md),
   for the principle that a capability does not imply a component.
-- [Capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md),
+- [Capability assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md),
   evidence from the four repositories at the commits it records.
 - Earlier text of this view:
-  [capability and collaboration views](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md),
+  [capability and collaboration views](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md),
   as it stood on 11 December 2026. The per-domain seed rows and the
   correlation with the existing Charter service that this page held until
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/capabilities-and-realisations.md) are in
-  [the cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/capabilities-and-realisations.md) are in
+  [the cartography record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation).

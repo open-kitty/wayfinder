@@ -25,7 +25,7 @@ related:
 > eight numbered section titles are headings. Editorial substitutions are
 > made, each in square brackets: a private reference store is named by a
 > neutral phrase, and the designation of one adviser is replaced by one. The designations
-> K1 and K6 are the original's; the Architect's informal designation is replaced by "[the Architect]", at the Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). The collection itself is not committed: it is "a curated input to
+> K1 and K6 are the original's; the Architect's informal designation is replaced by "[the Architect]", at the Architect's instruction ([pull request #35](https://github.com/open-kitty/wayfinder/pull/35#issuecomment-7654392671)). The collection itself is not committed: it is "a curated input to
 > Wayfinder, not a new normative authority", it carries private provenance,
 > and its content is integrated into the existing pages, each statement with
 > its standing. This page is not edited to track later decisions. It is a
@@ -33,7 +33,7 @@ related:
 > ([source records](./founding-sources.md)). It ratifies no design and changes
 > no accepted ADR.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 Attached: [a collection of documents]

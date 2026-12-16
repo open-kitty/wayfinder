@@ -1,5 +1,5 @@
 # Authored section registry for this docs tree, following the Doc Kitty convention
-# (doc-kitty ADR-0004 and docs/architecture/section-registry.md in spec-kitty/doc-kitty).
+# (doc-kitty ADR-0004 and docs/architecture/section-registry.md in open-kitty/doc-kitty).
 # It carries display only: label, order and section type. It approves nothing and
 # changes no page's status. Reserved, non-content: a Doc Kitty build excludes it
 # from the docs collection.

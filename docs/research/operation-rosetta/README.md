@@ -136,7 +136,7 @@ the result in the narrower form given here.
 
 The probe definitions, sample packs, scripts and captured outputs are kept in
 the repository beside these pages, in
-[`docs/research/operation-rosetta/probes/`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/operation-rosetta/probes).
+[`docs/research/operation-rosetta/probes/`](https://github.com/open-kitty/wayfinder/tree/main/docs/research/operation-rosetta/probes).
 They are files, not pages. Like the rest of `docs/research`, they are kept in the repository and not published on the documentation site.
 
 **Paths in the records.** The reports, the probe scripts and the captured

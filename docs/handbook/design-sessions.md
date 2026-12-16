@@ -60,7 +60,7 @@ and none is a questionnaire, a backlog or a list of approvals to give.
 |---|---|---|
 | [Design session companion](../plans/design-sessions.md) | 45 questions drawn from the founding sources and the strategic domain proposal | Material to challenge an emerging model against |
 | [Discussion agenda](../plans/discussion-agenda.md) | A small number of design conversations, drawn from the questions the Operation Rosetta research raised | A way into each subject: the problem, an example, what exists, what is open |
-| [Operation Rosetta catalogue](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md) | The 50 questions the research raised, kept whole as evidence (section 7 of the synthesis) | Drawn on selectively; the discussion agenda is the way in |
+| [Operation Rosetta catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md) | The 50 questions the research raised, kept whole as evidence (section 7 of the synthesis) | Drawn on selectively; the discussion agenda is the way in |
 
 "A single coherent conceptual decision may resolve several questions across
 multiple sessions"
@@ -81,7 +81,7 @@ which a fictional publishing house was written as a Charter Pack and exercised
 with the existing tooling. It is useful as a source of concrete cases, such as
 an editorial and a legal glossary that both define "release", or a libel
 clearance that must not be skipped. Its limits are stated under
-[Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#the-meridian-press-experiment):
+[Operation Rosetta](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#the-meridian-press-experiment):
 it does not demonstrate the Java Charter service, and it is not a complete
 Mission execution.
 

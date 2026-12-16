@@ -58,7 +58,7 @@ first-published Switchyard synthesis, unchanged:
 
 The Switchyard file supplied is the first-published synthesis (63,757 bytes,
 sha256 `23c3923217cac59f8a7bac207f671f3fb567c5e00a438d313a3c9636c1eea676`).
-The [research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)
+The [research page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)
 was derived from a later version (sha256 `ff397f71…`), which differs from it
 only by one added block recording the operator's decision on AD-5; the lead
 session compared the two files.

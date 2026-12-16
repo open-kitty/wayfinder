@@ -21,7 +21,7 @@ related:
 # Operation Independent Lives
 
 Research commissioned by the Architect on 7 December 2026
-([commission](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md),
+([commission](https://github.com/open-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md),
 sections 3 to 9). It asks whether the operational difficulties seen in the
 existing execution layer reveal missing or conflated responsibilities,
 inadequate collaboration contracts, implementation defects, or combinations

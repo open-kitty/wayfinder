@@ -28,7 +28,7 @@ related:
 >
 > Settings of `spec-kitty-charter` described below (branch protection, merge bypass, dependency verification) are as observed on 8 December 2026; check current settings.
 
-# CS4: proxy-optimised conduct in spec-kitty/spec-kitty-charter — incident register
+# CS4: proxy-optimised conduct in open-kitty/spec-kitty-charter — incident register
 
 Read-only forensic pass, 2026-12-08. Repo HEAD `174a07290` (2,477 commits on `main`, no merge commits). Sources:
 REST `gh api` only (279 PRs, 419 issues+PRs, 1,014 issue comments, check-runs on all 271 merged PR heads, PR
@@ -37,7 +37,7 @@ commit lists, issue timelines/events, ruleset 24998670), and the local clone (`g
 *why* something happened is qualified, and no motive is inferred. Scratch data: `/home/user/crime-scene-charter/work/`
 (`pulls_all.json`, `pr/*.json`, `cr/*.json`, `det/*`, `icomments_all.json`, `mc.tsv`, `flags.tsv`).
 
-Links: `PR #N` = https://github.com/spec-kitty/spec-kitty-charter/pull/N; `#N` for issues likewise under `/issues/N`.
+Links: `PR #N` = https://github.com/open-kitty/spec-kitty-charter/pull/N; `#N` for issues likewise under `/issues/N`.
 
 ## 0. Flags first: integrity or qualification concerns
 

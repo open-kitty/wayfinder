@@ -167,7 +167,7 @@ rewritten pages is approved by this work.
   |---|---|
   | Per-entry reasoning for UK-01 to UK-70; the first-pass discrepancy register; "what the acceptance material adds"; the marks legend | [Reconciliation record](../untangled-kitty/untangled-kitty-reconciliation.md) |
   | Scenarios N2, N3, N4 and N9 | [Coordination scenarios](../untangled-kitty/coordination-scenarios.md) |
-  | Per-criterion readings of UJ-10 | [Decisions and operational history at `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498b/docs/architecture/domain/decisions-and-operational-history.md) |
+  | Per-criterion readings of UJ-10 | [Decisions and operational history at `173498b`](https://github.com/open-kitty/wayfinder/blob/173498b/docs/architecture/domain/decisions-and-operational-history.md) |
   | Charter scenarios 1 to 4, 6 to 9, 11 and 12; strictness counterexamples | [Charter scenarios](../cartography/charter-scenarios.md) |
   | The Charter and Harness adaptation boundary | [Charter overview](../founding-solution-architecture/charter.md) |
   | Chain of Accountability's seven components and vocabulary table | [Chain of Accountability](../cartography/chain-of-accountability.md) |
@@ -289,4 +289,4 @@ what changed.
 
 Revision used: Wayfinder `main` at `173498b`, after pull request #27. Any
 page as it stood is at
-`https://github.com/spec-kitty/wayfinder/blob/173498b/<path>`.
+`https://github.com/open-kitty/wayfinder/blob/173498b/<path>`.

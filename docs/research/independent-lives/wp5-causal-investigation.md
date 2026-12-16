@@ -53,7 +53,7 @@ mechanisms may increase implementation complexity and cross-operation coupling,
 reinforcing the original problem." This report tests each link of that loop,
 and gives equal effort to the six competing explanations the commission lists.
 
-Baseline: Core `spec-kitty/spec-kitty@831a3271` (origin/main, 2026-12-05),
+Baseline: Core `open-kitty/spec-kitty@831a3271` (origin/main, 2026-12-05),
 detached and clean. **The history is shallow: 400 commits, author dates
 2026-11-20 to 2026-12-05.** Anything older is known here only through Core's
 own documents. Public issue and pull-request pages were read on 2026-12-07
@@ -460,14 +460,14 @@ flowchart TD
 | [Hypothesis assessment][ha], [verdict ledger][vl], pre-registration (first reconnaissance) | Core `831a3271` | H01 and the "refix" measure |
 | Issue pages #7300, #7935, #7944, #7956, #8009, #8010, #8011; pull-request pages #7932, #7959 | Web, 2026-12-07, summarised by the fetch tool | Attribution statements, states, dates |
 
-[c02]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/02-essential-vs-accidental-complexity.md
-[m7]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/mechanisms/M7.md
-[st]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/challenge/steelman.md
-[c21]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
-[c19]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/19-dialectic-record.md
-[ts]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/tracker/TR-core-landing-summary.md
-[td]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/tracker/TR-core-landing-deepening.md
-[fr]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/plans/engineering-notes/2026-11-06-lane-worktree-friction-research.md
-[tr]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/tracer-friction-recon/2026-09-26/README.md
-[ha]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/wayfinder-reconnaissance/2026-11-28/synthesis/hypothesis-assessment.md
-[vl]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/wayfinder-reconnaissance/2026-11-28/evaluation/verdict-ledger.csv
+[c02]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/02-essential-vs-accidental-complexity.md
+[m7]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/mechanisms/M7.md
+[st]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/challenge/steelman.md
+[c21]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
+[c19]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/19-dialectic-record.md
+[ts]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/tracker/TR-core-landing-summary.md
+[td]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/architecture-recovery-assessment/2026-11-28/tracker/TR-core-landing-deepening.md
+[fr]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/plans/engineering-notes/2026-11-06-lane-worktree-friction-research.md
+[tr]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/tracer-friction-recon/2026-09-26/README.md
+[ha]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/wayfinder-reconnaissance/2026-11-28/synthesis/hypothesis-assessment.md
+[vl]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/reports/wayfinder-reconnaissance/2026-11-28/evaluation/verdict-ledger.csv

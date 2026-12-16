@@ -55,7 +55,7 @@ session through its dispatcher.
   activation management, deterministic resolution, consumer interfaces and
   generated clients, relevant Core capabilities and Doc Kitty, and the consumer
   journeys) lives in research, as
-  [Realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+  [Realisations of the Charter responsibilities](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
   moved there at landing on the Architect's decision.
 
 ## Changed
@@ -128,7 +128,7 @@ session through its dispatcher.
 ## Not changed
 
 No research record was edited, except one row: the J1 row of the
-[Charter realisations evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+[Charter realisations evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
 changed with the reconciliation with the Architect's clarification on
 AI-assisted establishment. The glossary, the Sense-making meta model page
 and the methodology were not touched; of the plans, only
@@ -165,8 +165,8 @@ reviewed.
   guarantee no longer contradicts X-79; the eight responsibilities are
   mapped to the logical architecture's ten, and R5 is renamed Adopting.
 - On the Architect's decision at landing
-  ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34#issuecomment-7655766360)), the Charter realisations evidence moved to
-  [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
+  ([pull request #34](https://github.com/open-kitty/wayfinder/pull/34#issuecomment-7655766360)), the Charter realisations evidence moved to
+  [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md),
   and its short reading is in
   [candidate realisations](../architecture/candidate-realisations.md).
 - A designation in a cited file name is neutralised, and links to a working

@@ -138,7 +138,7 @@ presentation and interaction. *Serves:* QA-07.
 **Decided** for placement, topology and storage (disposition, Decision 4).
 That Git is a tactical choice is **Candidate**: a confirmation of
 29 November 2026 is reported only by the
-[founding coordination-semantics page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+[founding coordination-semantics page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
 no committed source record contains it.
 
 The shared work semantics do not change with the storage arrangement, the
@@ -292,6 +292,6 @@ semantic invariants I-01 to I-08 have their one home
   [principle, views and authorisation](../context/architect-direction-2026-12-01-principle-views-authorisation.md)
   (INV-12 and authorisation integrity).
 - How this page was reconciled:
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
   The page as it stood before, as written:
-  [historical record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/invariants.md).
+  [historical record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/invariants.md).

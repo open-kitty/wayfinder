@@ -52,7 +52,7 @@ protections, one approval if feasible and a pull-request-only bypass for the sol
 maintainer. The applied ruleset matches that, under the name `main_protected`.
 
 **Checked on 2026-11-29** against the live rules for `main`, read from GitHub's
-public API (`/repos/spec-kitty/wayfinder/rules/branches/main`): the four rule
+public API (`/repos/open-kitty/wayfinder/rules/branches/main`): the four rule
 types above are in force, and `docs-validate` is the one required status check
 (added by the operator when the inception pull request merged). `docs-build`
 ([publication](#publication)) is not required yet. The Architect decided on
@@ -64,7 +64,7 @@ through that API; its row is from the operator's export.
 
 ## CODEOWNERS
 
-[`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists `@stijn-dejongh` for the
+[`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists `@stijn-dejongh` for the
 whole repository. Under the accepted
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), that
 entry names the holder of the **Architect** role. Because the ruleset does not
@@ -126,7 +126,7 @@ The engineering directive **Purpose before proxy** applies to all work in
 this repository, by people and agents: engineering practices exist to realise
 benefits, and observable adherence is not a substitute for them. Its home is
 Charter's foundation pack, as
-[`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml)
+[`DIRECTIVE_056`](https://github.com/open-kitty/open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml)
 (open packs at commit `f3349a75`, from 2026-12-10); the
 [source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md)
 keeps the text as the Architect gave it. The two match. It is not repeated
@@ -154,7 +154,7 @@ introduced to show adherence. The existing checks and the
 
 ## Continuous validation
 
-[`.github/workflows/docs-validate.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/workflows/docs-validate.yml)
+[`.github/workflows/docs-validate.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/workflows/docs-validate.yml)
 runs on every pull request and on pushes to `main`. It installs
 `@spec-kitty/doc-toolkit` from GitHub Packages, at the version pinned in the
 workflow, and runs:
@@ -167,7 +167,7 @@ workflow, and runs:
 | ADR numbers are unique | `dockitty-adr-index --check-ids` |
 
 The frontmatter check also applies the docs charter,
-[`docs/_meta/charter.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/charter.yaml):
+[`docs/_meta/charter.yaml`](https://github.com/open-kitty/wayfinder/blob/main/docs/_meta/charter.yaml):
 a page whose `doc_status` is `active` must carry a `verified` entry, the
 approval stamp of
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2.
@@ -184,9 +184,9 @@ access; whether it is public was not verified (see
 
 ## Publication
 
-[`.github/workflows/docs-site.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/workflows/docs-site.yml)
+[`.github/workflows/docs-site.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/workflows/docs-site.yml)
 renders `docs/` with the same toolkit and publishes it to GitHub Pages at
-`https://spec-kitty.github.io/wayfinder/`. The operator enabled Pages on
+`https://open-kitty.github.io/wayfinder/`. The operator enabled Pages on
 2026-11-29 (the repository reports Pages as enabled; its source setting is not
 readable from outside and is as the operator stated: GitHub Actions).
 
@@ -198,18 +198,18 @@ readable from outside and is as the operator stated: GitHub Actions).
 - **A published page is not an approved page.** Drafts are published, marked as
   drafts and kept out of search engines, because almost every page is a draft.
 - **The site is a rendering, not a dependency.** The site project lives in
-  [`site/`](https://github.com/spec-kitty/wayfinder/tree/main/site) and reads
+  [`site/`](https://github.com/open-kitty/wayfinder/tree/main/site) and reads
   `../docs`; no page depends on it, and the Markdown reads the same on GitHub.
   Section labels and order come from
-  [`docs/_meta/sections.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/sections.yaml),
+  [`docs/_meta/sections.yaml`](https://github.com/open-kitty/wayfinder/blob/main/docs/_meta/sections.yaml),
   the convention's section registry.
 - **The sidebar is written by hand**, in
-  [`site/src/navigation.mjs`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/navigation.mjs),
+  [`site/src/navigation.mjs`](https://github.com/open-kitty/wayfinder/blob/main/site/src/navigation.mjs),
   because the toolkit's generated sidebar can only group by folder. It is an
   interim arrangement
   ([direction of 2026-12-07](../context/architect-direction-2026-12-07-navigation.md)).
   It groups pages for reading and moves none. After the build,
-  [`site/scripts/check-navigation.mjs`](https://github.com/spec-kitty/wayfinder/blob/main/site/scripts/check-navigation.mjs)
+  [`site/scripts/check-navigation.mjs`](https://github.com/open-kitty/wayfinder/blob/main/site/scripts/check-navigation.mjs)
   reads the sidebar from the built pages and fails the `docs-build` job when a
   published page is missing from it, is listed twice, or is listed but does
   not exist, and when the top-level groups differ from the section registry.
@@ -249,14 +249,14 @@ readable from outside and is as the operator stated: GitHub Actions).
   public. That was not verified: the package's settings page could not be read
   when this was written. Two records point that way and neither proves it:
   - The toolkit's manifest requests public access (`publishConfig.access: public`,
-    [doc-kitty `src/package.json` at `1acc49f`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/src/package.json)).
+    [doc-kitty `src/package.json` at `1acc49f`](https://github.com/open-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/src/package.json)).
     That is what the publisher asked for, not the package's visibility on
     GitHub.
   - `spec-kitty-events` installs the same package (an earlier version) in a
     required `docs-build` check, and its contributing guide states that three
     of its four required checks "run on fork PRs as on any other, once a
     maintainer approves the run where GitHub asks for approval"
-    ([guide at `646e330`](https://github.com/spec-kitty/spec-kitty-events/blob/646e330b/docs/guides/contributing.md#pull-requests-from-forks)).
+    ([guide at `646e330`](https://github.com/open-kitty/spec-kitty-events/blob/646e330b/docs/guides/contributing.md#pull-requests-from-forks)).
     That is a statement of how it is meant to work, not a record of a fork's
     run.
 
@@ -278,11 +278,11 @@ npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md
 ## Labels
 
 The label families, their colours and the retired defaults are in
-[`.github/labels.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/labels.yml), the only authoritative copy.
+[`.github/labels.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/labels.yml), the only authoritative copy.
 Colours follow the [inception dossier](../context/inception-dossier.md#12-issue-templates-and-labels)
 (operator's answer to Q-03).
 
-[`scripts/apply-labels.sh`](https://github.com/spec-kitty/wayfinder/blob/main/scripts/apply-labels.sh) applies the manifest
+[`scripts/apply-labels.sh`](https://github.com/open-kitty/wayfinder/blob/main/scripts/apply-labels.sh) applies the manifest
 with the GitHub CLI:
 
 ```sh
@@ -301,6 +301,6 @@ label.
 
 ## Issue forms
 
-Six forms under [`.github/ISSUE_TEMPLATE/`](https://github.com/spec-kitty/wayfinder/tree/main/.github/ISSUE_TEMPLATE/), one per
+Six forms under [`.github/ISSUE_TEMPLATE/`](https://github.com/open-kitty/wayfinder/tree/main/.github/ISSUE_TEMPLATE/), one per
 `type:` label; blank issues stay enabled. What an issue is, and is not, is set out
-in [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md).
+in [CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md).

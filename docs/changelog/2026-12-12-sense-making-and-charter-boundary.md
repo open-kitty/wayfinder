@@ -40,7 +40,7 @@ recorded in the
   Charter assessment model transcribed as a candidate subordinate to the
   original. The screenshot of the derived model is not committed.
 - **A research record**,
-  [productivity stack, Charter and Open-Packs](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md):
+  [productivity stack, Charter and Open-Packs](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md):
   the supplementary commission as given, the mobilisation and executive
   debriefs, the consolidated research transfer, and where the specialist
   records are kept.

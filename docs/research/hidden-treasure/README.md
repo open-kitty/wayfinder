@@ -83,11 +83,11 @@ Two working hypotheses were under test, neither assumed:
 
 | Subject | Repository | Revision examined | Date of revision |
 |---|---|---|---|
-| Architectural reference | `spec-kitty/wayfinder` | `a9d6475` | 2026-12-11 |
-| Spec Kitty Core | `spec-kitty/spec-kitty` | `b7b31eceeb1a84342a4707726191bd95f5b69356` (4.0.0rc9 line) | 2026-12-11 |
-| Kitty Events | `spec-kitty/spec-kitty-events` | `86df42496c945afbc9cf9c55063edcb431db72ed` | 2026-12-10 |
-| Charter | `spec-kitty/spec-kitty-charter` | `3c2d7f6a6e7f6c8757601fc64f15a26921a82d8c` | 2026-12-11 |
-| Reusable governance, profile, skill and Mission Type assets | `spec-kitty/spec-kitty-open-packs` | `f3349a75a4c345549d981d55514cd5baa2a82f6c`; and the packs Core pins and runs (built-in `a79c36318b7a`, internal `ecda7b00c789`) | 2026-12-10 |
+| Architectural reference | `open-kitty/wayfinder` | `a9d6475` | 2026-12-11 |
+| Spec Kitty Core | `open-kitty/spec-kitty` | `b7b31eceeb1a84342a4707726191bd95f5b69356` (4.0.0rc9 line) | 2026-12-11 |
+| Kitty Events | `open-kitty/spec-kitty-events` | `86df42496c945afbc9cf9c55063edcb431db72ed` | 2026-12-10 |
+| Charter | `open-kitty/spec-kitty-charter` | `3c2d7f6a6e7f6c8757601fc64f15a26921a82d8c` | 2026-12-11 |
+| Reusable governance, profile, skill and Mission Type assets | `open-kitty/open-packs` | `f3349a75a4c345549d981d55514cd5baa2a82f6c`; and the packs Core pins and runs (built-in `a79c36318b7a`, internal `ecda7b00c789`) | 2026-12-10 |
 | Comparison pin | Core `7b376ae019` | [Operation Switchyard](../operation-switchyard.md)'s pin | 2026-12-10 |
 
 Core's two pins are 33 commits and one day apart. Every file that carries

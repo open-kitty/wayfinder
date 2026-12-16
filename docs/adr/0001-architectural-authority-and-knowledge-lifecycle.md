@@ -20,20 +20,20 @@ related:
 ## Status
 
 Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
-holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
+holder of the role per [`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
 Architect gave the acceptance explicitly in the inception pull request,
-[spec-kitty/wayfinder#1](https://github.com/spec-kitty/wayfinder/pull/1), as §2
+[open-kitty/wayfinder#1](https://github.com/open-kitty/wayfinder/pull/1), as §2
 requires.
 
 **Reconfirmed on 2026-11-29.** The last commit of the inception pull request
 changed §1, §2 and §4 after the acceptance above was recorded. The Architect
 reconfirmed acceptance of the record as it stands in
-[spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2), in
+[open-kitty/wayfinder#2](https://github.com/open-kitty/wayfinder/pull/2), in
 these words: "#2 : accept & approved. this counts as confirmation". The
 Architect gave them to the coordinating agent session and ruled that they count
 as the confirmation §2 asks for; the session recorded them on that pull request
 on his instruction
-([comment](https://github.com/spec-kitty/wayfinder/pull/2#issuecomment-7261749547)).
+([comment](https://github.com/open-kitty/wayfinder/pull/2#issuecomment-7261749547)).
 
 This record is now immutable: change it only by superseding it.
 
@@ -49,7 +49,7 @@ This record is now immutable: change it only by superseding it.
 > Note, 13 December 2026: Consequences says that Doc Kitty does not check
 > that an `active` page carries a human `verified` entry. That check now
 > exists for presence: the docs charter
-> ([`docs/_meta/charter.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/charter.yaml))
+> ([`docs/_meta/charter.yaml`](https://github.com/open-kitty/wayfinder/blob/main/docs/_meta/charter.yaml))
 > requires `verified` on every `active` page, and the docs checks fail
 > without it. It does not check that the entry names the Architect; that
 > still relies on review. This note is a pointer; the record's text is
@@ -66,15 +66,15 @@ correction changes how the record is maintained, never what was decided.
 
 | Date | Correction | Where |
 |---|---|---|
-| 2026-11-29 | Three links to files outside `docs/` (`.github/CODEOWNERS` twice, `CONTRIBUTING.md` once) changed from relative paths to full repository URLs, so that they resolve on the published site. No wording changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
-| 2026-11-29 | This paragraph and table added, to record corrections. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
-| 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
-| 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
-| 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3) |
+| 2026-11-29 | Three links to files outside `docs/` (`.github/CODEOWNERS` twice, `CONTRIBUTING.md` once) changed from relative paths to full repository URLs, so that they resolve on the published site. No wording changed. | [open-kitty/wayfinder#2](https://github.com/open-kitty/wayfinder/pull/2) |
+| 2026-11-29 | This paragraph and table added, to record corrections. | [open-kitty/wayfinder#2](https://github.com/open-kitty/wayfinder/pull/2) |
+| 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [open-kitty/wayfinder#2](https://github.com/open-kitty/wayfinder/pull/2) |
+| 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [open-kitty/wayfinder#2](https://github.com/open-kitty/wayfinder/pull/2) |
+| 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [open-kitty/wayfinder#3](https://github.com/open-kitty/wayfinder/pull/3) |
 | 2026-12-11 | Five link targets on the open-decisions page changed, because that page was reorganised into one worklist: the D-01 link (Context) now points to `#settled-earlier`; the four D-12 links (§2, §4, Risks, Alternatives) now point to `#approval-in-wayfinder-beyond-adr-0001`. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | A pointer note added to Status: §7 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks. No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
-| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
-| 2026-12-13 | The pointer note on the `verified` check added to Status. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [spec-kitty/wayfinder#43](https://github.com/spec-kitty/wayfinder/pull/43) |
+| 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-11-29), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
+| 2026-12-13 | The pointer note on the `verified` check added to Status. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
 
@@ -110,7 +110,7 @@ with its holder recorded in CODEOWNERS.
 
 Architectural decision authority for Wayfinder belongs to the **Architect** role,
 not to a named person. The current holder is whoever
-[`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists at the commit in
+[`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists at the commit in
 question; changing the holder is a change to that file, made through a pull
 request like any other. Human in Charge applies: the role is held by a human.
 
@@ -263,9 +263,9 @@ under [D-12](../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001).
 ## References
 
 - Doc Kitty convention, frontmatter and ADR status reconciliation:
-  [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
+  [`docs/context/convention.md`](https://github.com/open-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at `1acc49f`; the `verified` field in
-  [`docs/architecture/metadata-model.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/architecture/metadata-model.md).
-- [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md) applies this record to issues and
+  [`docs/architecture/metadata-model.md`](https://github.com/open-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/architecture/metadata-model.md).
+- [CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md) applies this record to issues and
   pull requests.
 - [INV-13](../architecture/invariants.md#inv-13-distribution-confers-no-authority).

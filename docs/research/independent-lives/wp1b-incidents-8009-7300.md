@@ -69,7 +69,7 @@ related:
 This report covers incident #7300 with two recovery defects that the
 commission calls "D1" and "D2", incident #8009 with its follow-ups #8010 and
 #8011, and what the implementation retains and retires. All code observations
-are at the Core baseline `spec-kitty/spec-kitty@831a3271` (origin/main,
+are at the Core baseline `open-kitty/spec-kitty@831a3271` (origin/main,
 2026-12-05), read in a detached, clean checkout with shallow history and no
 tags. Public issue and pull-request pages were read on the web on 2026-12-07
 through a tool that returns a summary, not the page text. Anything taken from
@@ -104,12 +104,12 @@ exactly is **not verified here**.
 2. **[OBSERVATION]** The intended workflow and the stated guarantee. The
    terminus-safety ADR (status Accepted) says "every completion command must
    **gate-then-mutate-with-rollback**"
-   ([`2026-09-19-1-terminus-safety-invariant.md:59-60`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-19-1-terminus-safety-invariant.md#L59)),
+   ([`2026-09-19-1-terminus-safety-invariant.md:59-60`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-19-1-terminus-safety-invariant.md#L59)),
    and listed #7300 as a residual "named, not closed" (line 625). The
    guarantee the fix was built to is written in its test: "The guarantee: at
    exit 0 the change is on the target; otherwise teardown kept the branch
    with the commit"
-   ([`test_7300_pre_landing_foreign_commit.py:132`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/terminus/test_7300_pre_landing_foreign_commit.py#L132)).
+   ([`test_7300_pre_landing_foreign_commit.py:132`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/terminus/test_7300_pre_landing_foreign_commit.py#L132)).
    The pull-request page (summarised) states the same guarantee: a
    consolidate never loses a committed coordination-branch commit while
    reporting success.
@@ -120,7 +120,7 @@ exactly is **not verified here**.
    a commit another writer made earlier in the run was never judged. Such a
    commit is "carried only by the integration, which can resolve it away (a
    planning file whose committer-date tiebreak the target wins)"
-   ([`phase_teardown.py:1016-1018`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1016)).
+   ([`phase_teardown.py:1016-1018`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1016)).
    The assumption was that between the claim and the landing nobody but the
    run writes to the coordination branch. Other commands do write there by
    design: the fix's own test injects "A writer committing in the
@@ -131,15 +131,15 @@ exactly is **not verified here**.
    `c788f45c`, 2026-11-29; pull request #7932 merged as `44205daa`). Three
    parts, all read at `831a3271`:
    - the late window starts at the coordination tip the landing integrated
-     ([`phase_gate.py:172-187`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_gate.py#L172));
+     ([`phase_gate.py:172-187`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_gate.py#L172));
    - a first run lists the commits in its pre-landing window that none of its
      own recorded branch advances made, and stores the list in the
      consolidation record as `pre_landing_foreign_commits`
-     ([`phase_gate.py:143-157`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_gate.py#L143),
-     [`pre_landing_window.py:82-89`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/pre_landing_window.py#L82));
+     ([`phase_gate.py:143-157`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_gate.py#L143),
+     [`pre_landing_window.py:82-89`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/pre_landing_window.py#L82));
    - teardown refuses, keeping the triple, while a Mission-directory change
      from one of those commits is not on the target ("the containment",
-     [`phase_teardown.py:1013-1056`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1013)).
+     [`phase_teardown.py:1013-1056`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1013)).
 
    *Corrected: see the note at the top of this page.*
 
@@ -202,7 +202,7 @@ exactly is **not verified here**.
     "`spec-kitty consolidate --abort` does not clear it (the landing is
     already verified, so an abort keeps it and refuses)", then gives the
     remedy and ends "Then run `spec-kitty consolidate --resume` again"
-    ([`phase_teardown.py:801-808`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L801)).
+    ([`phase_teardown.py:801-808`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L801)).
     The containment reuses the remedy of an older refusal kind. It names two
     recoveries: "land the change on {target!r} yourself, or revert it on
     {branch!r}", with the instruction "Merge your intended change into
@@ -231,10 +231,10 @@ exactly is **not verified here**.
 13. **[OBSERVATION]** Why, from the code. The containment passes a path when
     its content at the coordination tip equals the target's copy or equals
     the content before the foreign commit
-    ([`pre_landing_window.py:157-165`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/pre_landing_window.py#L157));
+    ([`pre_landing_window.py:157-165`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/pre_landing_window.py#L157));
     its docstring says the refusal therefore "clears either way the remedy
     names" (lines 181-182). But the late window runs first in the same
-    teardown ([`phase_teardown.py:1083-1086`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1083))
+    teardown ([`phase_teardown.py:1083-1086`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1083))
     and applies a different test to a planning file. The baseline's own test
     says so: "the late window refuses a revert on the coordination branch for
     the same reason: a primary file is the target's own" (test file, lines
@@ -255,7 +255,7 @@ exactly is **not verified here**.
     running. The violated guarantee is the refusal's own promise ("To clear
     it: ..."), and the guide's statement that such a refusal "names its own
     repair"
-    ([`recover-from-interrupted-merge.md:238-241`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/guides/how-to/recovery/recover-from-interrupted-merge.md#L238)).
+    ([`recover-from-interrupted-merge.md:238-241`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/guides/how-to/recovery/recover-from-interrupted-merge.md#L238)).
     The recovery guides do not describe the containment refusal at all (no
     match for "another writer" or "pre-landing" under `docs/guides/`).
     Classification: **local**, with one qualification in finding 30.
@@ -266,7 +266,7 @@ exactly is **not verified here**.
     `--abort`: "Each branch goes back to the commit it had before the run, and
     only while it is still at the commit this run recorded. A commit that
     someone else added since then is never overwritten"
-    ([`recover-from-interrupted-merge.md:285`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/guides/how-to/recovery/recover-from-interrupted-merge.md#L285)).
+    ([`recover-from-interrupted-merge.md:285`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/guides/how-to/recovery/recover-from-interrupted-merge.md#L285)).
 
 17. **[OBSERVATION]** What happened in the probe. After the containment
     refusal I followed the remedy's first step (commit the change on the
@@ -282,7 +282,7 @@ exactly is **not verified here**.
 
 18. **[OBSERVATION]** The mechanism. The rollback restores a branch "only when
     its live tip is this run's *effective post tip*"
-    ([`rollback.py:13-19`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/rollback.py#L13),
+    ([`rollback.py:13-19`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/rollback.py#L13),
     applied at lines 1040-1055). That is a test of tip equality. It does not
     ask whether every commit between the snapshot and that tip is the run's
     own. Here the run's recorded tip sat on top of the foreign commit, so the
@@ -299,7 +299,7 @@ exactly is **not verified here**.
     off the verified landing", that the operator should "run what each message
     names until the record clears", and that "`--abort` removes that branch's
     worktree and keeps the branch"
-    ([`phase_teardown.py:684-691`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L684)).
+    ([`phase_teardown.py:684-691`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L684)).
     In the probe the branch name was kept but its tip was moved back, and the
     worktree was still present (the abort stopped at exit 1 before that
     step).
@@ -310,11 +310,11 @@ exactly is **not verified here**.
     coordination-branch tip whose records a reconciliation PASS ... showed
     are on the target"; `archive reclaim` reads it to decide whether a kept
     branch may be deleted
-    ([`landed_coordination.py:1-21`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/landed_coordination.py#L1)).
+    ([`landed_coordination.py:1-21`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/landed_coordination.py#L1)).
     Commit `538f41cf` made a containment refusal delete that ref, "so
     without this a later ``archive reclaim`` of the kept branch would delete
     the very change the refusal protects"
-    ([`phase_teardown.py:1173-1184`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1173)).
+    ([`phase_teardown.py:1173-1184`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1173)).
     I re-ran the sequence of finding 17 with only that deletion disabled in
     the first run. After the abort the foreign commit was still contained in
     the landed-coordination ref. The abort's branch reset is the same either
@@ -346,11 +346,11 @@ exactly is **not verified here**.
     fully cancelled lanes that a live lane depends on, and sends every other
     lane to the guarded remover with the pull-request head as the landing
     proof
-    ([`acceptance/__init__.py:2296-2306`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296)).
+    ([`acceptance/__init__.py:2296-2306`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296)).
     Nothing in it asks whether the Mission will still be consolidated.
     Consolidate's claim refuses a missing approved lane: "created branch
     '{branch}' does not exist in git; the lane's work cannot be attributed"
-    ([`reconciliation_claim.py:465-471`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_claim.py#L465)).
+    ([`reconciliation_claim.py:465-471`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_claim.py#L465)).
     I did not run the sequence. The draft pull request #8017 (page,
     summarised) reports its end-to-end test failing on `origin/main` before
     the change. Status: **open on `main` at `831a3271`**, verified by reading
@@ -360,20 +360,20 @@ exactly is **not verified here**.
     workflows.
     - *Accept, then consolidate.* `accept` picks pr mode by default whenever
       the repository has a remote
-      ([`acceptance/__init__.py:1749-1758`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L1749)),
+      ([`acceptance/__init__.py:1749-1758`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L1749)),
       and its pr-mode output says "Run the mission consolidation when ready:
       `spec-kitty consolidate --mission {summary.feature}`" (line 2198).
     - *Accept in pr mode instead of consolidating.* An accepted ADR
       amendment states as its premise: "`accept --mode pr` never runs
       `consolidate`, and the lane branches are normally pruned once the
       landing is on the target"
-      ([ADR 2026-10-04-5, Amendment 2026-10-31, line 238](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-10-04-5-approval-stamp-bounds-the-approved-claim.md#L238)).
+      ([ADR 2026-10-04-5, Amendment 2026-10-31, line 238](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-10-04-5-approval-stamp-bounds-the-approved-claim.md#L238)).
       The Mission spec that added the cleanup wanted lanes gone "so that
       nothing waits for the asynchronous merge" (FR-036; see
       [WP1a](./wp1a-incidents-7931-7881.md) finding 13). Other code shares
       the premise: a Mission accepted in pr mode "never passes through
       ``spec-kitty consolidate``"
-      ([`migrate_cmd.py:658-659`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/cli/commands/migrate_cmd.py#L658)).
+      ([`migrate_cmd.py:658-659`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/cli/commands/migrate_cmd.py#L658)).
 
 25. **[DECISION]** ADR 2026-10-04-5 with its Amendment 2026-10-31 is Accepted
     (frontmatter `status: Accepted`). It decides how a pruned lane is judged
@@ -408,17 +408,17 @@ exactly is **not verified here**.
       reproduction. At baseline the rule is in code: a Mission counts as
       released when it is "Consolidated (``merged_at``) or accepted in pr
       mode"
-      ([`landed_worktrees.py:485-489`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L485)).
+      ([`landed_worktrees.py:485-489`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L485)).
       Linked pull request #8014; its state was not shown.
     - #8011: a fully cancelled lane loses its lane-tip ref when its work
       packages are cancelled, so a refusal that tells the operator to restore
       the branch from that ref usually cannot be followed. At baseline the
       hook exists to "clear the lane-tip ref once EVERY WP sharing this lane
       is terminal"
-      ([`claim_base.py:133-134`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L133)),
+      ([`claim_base.py:133-134`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L133)),
       and the refusal names that ref "when a lane-tip ref was recorded, or
       from `git reflog`"
-      ([`reconciliation_canceled.py:780`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L780)).
+      ([`reconciliation_canceled.py:780`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_canceled.py#L780)).
       Linked pull request #8013; its state was not shown.
 
 28. **[INTERPRETATION]** From 22 to 27: #8009 is **interaction-related**, and
@@ -426,7 +426,7 @@ exactly is **not verified here**.
     the workflow it was specified for. The guard it uses proves that a
     lane's commits are safe; no obligation in the guard's list asks whether
     another operation still has to read the lane
-    ([ADR 2026-11-06-1, lines 55-66](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-11-06-1-a-destructive-git-operation-discharges-named-proof-obligations.md#L55)).
+    ([ADR 2026-11-06-1, lines 55-66](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-11-06-1-a-destructive-git-operation-discharges-named-proof-obligations.md#L55)).
     The violated guarantee, that an accepted Mission can still be
     consolidated, was **implied, not stated** at baseline; the operator
     ruling of 2026-12-07 is its first statement.
@@ -452,7 +452,7 @@ exactly is **not verified here**.
       That is a Git plumbing gap. The same codebase already keeps otherwise
       unreachable commits when it deletes a branch through the destructive
       guard (`refs/spec-kitty/discarded/...`,
-      [`destructive_guard.py:84-103`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/git/destructive_guard.py#L84));
+      [`destructive_guard.py:84-103`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/git/destructive_guard.py#L84));
       the rollback's restore primitive does not.
     - Support: the worsening came through one ref doing two jobs. The
       landed-coordination ref is evidence ("this landing covered these
@@ -491,11 +491,11 @@ exactly is **not verified here**.
 
 | Retained thing | Retired by | Checks first | Gap seen |
 |---|---|---|---|
-| Lane branch and worktree | `accept --mode pr`; consolidate's lane cleanup; `doctor workspaces --prune`; `mission close --discard`; `orchestrator-api consolidate-mission` ([`lane_cleanup.py:1-7`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L1)) | The eight obligations of ADR 2026-11-06-1 (clean tree, no live process, commits landed, reflog-only commits kept, compare-and-swap delete, no force, recreate hint); the Mission's retention policy; for accept and consolidate, the cancelled-dependency hold | Approved lane removed before consolidate (#8009, finding 23). Prune releases on pr-mode acceptance (#8010, finding 27). *Corrected: see the note at the top of this page.* |
-| Lane-tip ref `refs/spec-kitty/lane-tip/<branch>` | The work-package terminal hook; lane cleanup after a confirmed branch delete ([`lane_cleanup.py:558`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L558)) | Every work package of the lane is terminal; or the branch delete succeeded | Cleared at cancel while a refusal still names it as the recovery source (#8011) |
-| Coordination triple | Consolidate teardown; `archive reclaim`; `mission close --discard`; `--abort` (worktree only, and the branch is reset by the rollback) | Teardown: unlanded primary changes, late window, status fold, pre-landing containment, compare-and-swap delete ([`phase_teardown.py:1083-1093`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1083)). Reclaim: archived, and the live tip is at or behind the landed-coordination ref ([`archive_reclaim.py:8-20`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/missions/archive_reclaim.py#L8)) | Original #7300, fixed. Rollback reset below a foreign commit ("D2") |
+| Lane branch and worktree | `accept --mode pr`; consolidate's lane cleanup; `doctor workspaces --prune`; `mission close --discard`; `orchestrator-api consolidate-mission` ([`lane_cleanup.py:1-7`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L1)) | The eight obligations of ADR 2026-11-06-1 (clean tree, no live process, commits landed, reflog-only commits kept, compare-and-swap delete, no force, recreate hint); the Mission's retention policy; for accept and consolidate, the cancelled-dependency hold | Approved lane removed before consolidate (#8009, finding 23). Prune releases on pr-mode acceptance (#8010, finding 27). *Corrected: see the note at the top of this page.* |
+| Lane-tip ref `refs/spec-kitty/lane-tip/<branch>` | The work-package terminal hook; lane cleanup after a confirmed branch delete ([`lane_cleanup.py:558`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L558)) | Every work package of the lane is terminal; or the branch delete succeeded | Cleared at cancel while a refusal still names it as the recovery source (#8011) |
+| Coordination triple | Consolidate teardown; `archive reclaim`; `mission close --discard`; `--abort` (worktree only, and the branch is reset by the rollback) | Teardown: unlanded primary changes, late window, status fold, pre-landing containment, compare-and-swap delete ([`phase_teardown.py:1083-1093`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/phase_teardown.py#L1083)). Reclaim: archived, and the live tip is at or behind the landed-coordination ref ([`archive_reclaim.py:8-20`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/missions/archive_reclaim.py#L8)) | Original #7300, fixed. Rollback reset below a foreign commit ("D2") |
 | Landed-coordination ref | Teardown after the branch delete; a containment refusal; the rollback when it restores the target; reclaim | "It exists only while its landing stands" (module docstring) | Its removal also removes reachability ("D2", finding 20) |
-| Consolidation record `state.json` (snapshot, recorded tips, pass anchor, foreign-commit list) | Successful finish; `--abort` after a full restore | Every snapshotted branch restored, or a verified landing kept | The foreign-commit list is dropped with the pass anchor ([`state.py:489-491`](https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/state.py#L489)) and is not read by the rollback |
+| Consolidation record `state.json` (snapshot, recorded tips, pass anchor, foreign-commit list) | Successful finish; `--abort` after a full restore | Every snapshotted branch restored, or a verified landing kept | The foreign-commit list is dropped with the pass anchor ([`state.py:489-491`](https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/state.py#L489)) and is not read by the rollback |
 | Status event log on the coordination branch | Not deleted; folded onto the target before the marker is flattened | Event-id containment on the target | None seen. #7935 records the limit of the proof for other paths |
 | Acceptance record in `meta.json` (`accepted_at`, `acceptance_mode`) | Not retired | n/a | Read by prune as permission to release lanes (finding 27) |
 | `refs/spec-kitty/discarded/...` | Not established here | n/a | Not examined |

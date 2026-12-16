@@ -38,11 +38,11 @@ related:
 > with these exceptions: its title is a heading one level lower;
 > designations of agents and advisers are replaced by neutral phrases in
 > square brackets, including in cited file names, as for earlier records ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > and four links to a system outside this repository, in section 11, are
 > replaced by a neutral phrase, keeping their names and revisions. The
 > Architect's informal designation is replaced by "[the Architect]", at the
-> Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page
+> Architect's instruction ([pull request #35](https://github.com/open-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page
 > ratifies nothing and is not edited to track later decisions.
 >
 > **What it holds.** Charter's purpose and boundaries; operator-reported

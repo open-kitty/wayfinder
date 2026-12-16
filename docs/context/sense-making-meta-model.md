@@ -292,7 +292,7 @@ sense-making meta model". The delegate's remark beside it reads, as far as
 the screenshot shows it: "I would regard this as a subordinate model
 explaining how Charter can assist judgement, rather than a replacement for
 y[our model]". The Architect confirmed that this remark may be published
-([PR #30](https://github.com/spec-kitty/wayfinder/pull/30#issuecomment-7651891530)).
+([PR #30](https://github.com/open-kitty/wayfinder/pull/30#issuecomment-7651891530)).
 The screenshot is not committed. Its boxes, transcribed:
 
 | Level | Box | Contents as shown |

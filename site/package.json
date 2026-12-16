@@ -12,8 +12,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "validate": "dockitty-validate-frontmatter ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes && dockitty-check-links ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes",
-    "check:built-links": "dockitty-assert-no-broken-links dist --base /wayfinder --site https://spec-kitty.github.io",
-    "check:navigation": "node scripts/check-navigation.mjs --self-test && node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io"
+    "check:built-links": "dockitty-assert-no-broken-links dist --base /wayfinder --site https://open-kitty.github.io",
+    "check:navigation": "node scripts/check-navigation.mjs --self-test && node scripts/check-navigation.mjs dist --base /wayfinder --site https://open-kitty.github.io"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.3",

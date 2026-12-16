@@ -102,7 +102,7 @@ and it adds no verdict of its own.
 > desiderata or the full invariants "are not held", or asks for them to be
 > supplied, that is now answered by the recovered sources: the
 > [acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md)
-> and [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), as recorded under
+> and [Operation Switchyard](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), as recorded under
 > [UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received);
 > the reviewers did not read them, their findings are unchanged, and the
 > reviews write the identifiers as I01 and UJ10 where the source has I-01
@@ -185,7 +185,7 @@ Two further limits follow from the timing.
 - *Genuine* means the reviewer called the weakness a conceptual deficiency.
   *Naming* means the reviewer called it a preference.
 - Issue numbers such as #7931 are those of the
-  [Independent Lives dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
+  [Independent Lives dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
   and are kept only where a reviewer argued from them.
 - UK ids link to the questions on the
   [reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect).
@@ -1384,7 +1384,7 @@ this review, since no person took part.
   [decisions and operational history](../../architecture/domain/decisions-and-operational-history.md),
   [placement and lifetimes](../../architecture/domain/placement-and-lifetimes.md) and the
   [reconciliation page](./untangled-kitty-reconciliation.md).
-- The [Independent Lives dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md),
+- The [Independent Lives dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md),
   for the issue numbers and research findings the *guarantees* reviewer
   argues from. They are evidence about one implementation at one time and
   are not intended architecture.

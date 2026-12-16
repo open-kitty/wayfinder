@@ -216,7 +216,7 @@ Proposed by an adviser; not confirmed.
 
 The collection also states: "Successor design does not inherit Legacy
 remediation requirements." What was learned from the existing implementation is evidence
-for design ([research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)), not a requirement.
+for design ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)), not a requirement.
 
 ## The Airlock Problem
 
@@ -328,7 +328,7 @@ Exact mechanisms remain to be designed.
   operator has to understand in order to act.
 - [AS-10](../../architecture/acceptance-scenarios.md#scenario-notes) is the candidate scenario.
 - Research, not guidance: the
-  [semantic firewall](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#a-candidate-practice-the-semantic-firewall)
+  [semantic firewall](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#a-candidate-practice-the-semantic-firewall)
   is a neighbouring candidate practice about how a decision is put to the
   person deciding. The two are kept separate.
 

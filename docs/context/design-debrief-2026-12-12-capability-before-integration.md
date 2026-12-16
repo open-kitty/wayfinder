@@ -30,7 +30,7 @@ related:
 > these exceptions: its title is a heading one level lower; designations
 > of agents and advisers are replaced by neutral phrases in square
 > brackets, including in cited file names, as for earlier records ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > in the second diagram the two node identifiers that carried designations
 > are renamed and their labels quoted, so that it still renders; and one
 > link to a system outside this repository is replaced by a neutral
@@ -125,4 +125,4 @@ Reconcile Wayfinder's current problem-domain and solution-domain descriptions, s
 - Later Core integration removes redundant responsibilities and improves extensibility rather than adding another layer.
 - Capabilities remain useful if particular consumers or tools are replaced.
 
-Sources: Architect's 12 December clarification and approved rulings; Wayfinder reference (https://spec-kitty.github.io/wayfinder/); Central Databank Wayfinder page ([a link to a system outside this repository]); WTF debrief, 12:49 UTC, and later E2/E8 messages. Implementation status is reported, not independently reproduced. No repository changes or dispatch by [the Architect's delegate].
+Sources: Architect's 12 December clarification and approved rulings; Wayfinder reference (https://open-kitty.github.io/wayfinder/); Central Databank Wayfinder page ([a link to a system outside this repository]); WTF debrief, 12:49 UTC, and later E2/E8 messages. Implementation status is reported, not independently reproduced. No repository changes or dispatch by [the Architect's delegate].

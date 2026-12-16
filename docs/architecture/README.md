@@ -85,7 +85,7 @@ Problem before solution; what must hold before how it might be built.
    A section of the candidate realisations page: what carries the
    responsibilities around ways of working today, what is a consumer's own and
    the evolutionary alternatives. The evidence is kept as
-   [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
+   [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
    With it, for the problem:
    [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
    and
@@ -127,7 +127,7 @@ component and to solution design, and are said to be so.
 
 - [Observed implementation](./observed-implementation.md) points to what is
   known about existing software.
-- [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
+- [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)
   is the research collection. It is kept in the repository and is not
   published on the site, so the link leaves the site.
 - Earlier descriptions of the architecture, and the records of the reviews
@@ -154,15 +154,15 @@ component and to solution design, and are said to be so.
 - [Founding sources](../context/founding-sources.md): the index of source
   records.
 - Kept as written, in the research collection:
-  - [the founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md)
+  - [the founding solution architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md)
     of 29 November to 1 December 2026: coordination semantics, the bounded
     context canvas, the domain-to-responsibility mapping, the first domain
     decomposition and domain language;
-  - [the domain pages of 7 to 9 December 2026](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/cartography);
-  - [the reconciliation record and critical review of 11 December 2026](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/untangled-kitty);
-  - [Operation Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
+  - [the domain pages of 7 to 9 December 2026](https://github.com/open-kitty/wayfinder/tree/main/docs/research/cartography);
+  - [the reconciliation record and critical review of 11 December 2026](https://github.com/open-kitty/wayfinder/tree/main/docs/research/untangled-kitty);
+  - [Operation Hidden Treasure](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
     the assessment of existing capabilities against this architecture;
-  - [the record of this reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md):
+  - [the record of this reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md):
     what was moved, merged and retired;
-  - [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
+  - [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
     the design lines and synthesis behind the solution design.

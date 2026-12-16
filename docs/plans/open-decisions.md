@@ -336,7 +336,7 @@ No change to the 4.0/5.0 release planning is authorised.
 The identifiers D-A, D-C and D-M are those of the decision support
 prepared for the supplementary commission of 12 December 2026, kept with
 its alternatives and recommendations in the
-[productivity stack record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md).
+[productivity stack record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md).
 They are not this page's earlier D-01 to D-16. The recommendations there
 are advice, not decisions.
 
@@ -541,7 +541,7 @@ where the two differ. In their words:
   established governance and preservation of historical evidence."
   Suitable realisations and retention are to be investigated.
 - Design direction for twelve consumer journeys, J1 to J12, set out on
-  [realisations of the Charter responsibilities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md#design-direction-for-twelve-consumer-journeys).
+  [realisations of the Charter responsibilities](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md#design-direction-for-twelve-consumer-journeys).
   J2, "Prefer explicit adoption over implicit universal inclusion", bears
   on the policy point "what applies where nothing was selected" under
   [how expectations combine](#how-expectations-from-several-contexts-combine);
@@ -834,7 +834,7 @@ activation increment; the first dedicated non-software consumer, which
 [D-14](#left-to-solution-design) still leaves open.
 
 Sources: the [roadmap](./roadmap.md); the
-[direction check of 14 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md).
+[direction check of 14 December](https://github.com/open-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md).
 
 ### Who holds the legality of a change of standing
 
@@ -883,7 +883,7 @@ apart whatever is chosen
 admissibility becomes a guarantee; the Events semantic contract.
 
 Sources: the
-[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md),
+[reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md),
 sections A and F, with its limits; Core issue 8177.
 
 ### Approval in Wayfinder beyond ADR-0001
@@ -950,11 +950,11 @@ In order of consequence:
 
 Evidence from other repositories was read on 14 December 2026 by
 research agents of the preparing session and is evidence, not intended
-architecture: `spec-kitty/spec-kitty-charter` at
+architecture: `open-kitty/spec-kitty-charter` at
 `0d08a187a71093e9760aeee81e12eaf6552f7d51`, with pull request 762 read
 from git only (head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`, merged as
 `ac031396d8b187ff80794914e1bbf4aee7ddf17f`); and
-`spec-kitty/spec-kitty-events` at
+`open-kitty/spec-kitty-events` at
 `86df42496c945afbc9cf9c55063edcb431db72ed`. The Core command line was
 not read: what a client actually does with Charter's answers is not
 established here.
@@ -1310,7 +1310,7 @@ inside that repository: its documentation's state diagram allows an
 override from open, widened or discussing, and its code allows it only
 from resolved. Earlier research here found 983 resolved decision points
 in a ledger, all of the planning-interview form
-([Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)).
+([Hidden Treasure](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/existing-capabilities-governance-and-events.md)).
 The Architect's
 [confirmation of 13 December 2026](../context/architect-confirmation-2026-12-13-option-a.md)
 already keeps lifecycle legality, actor authorisation and event
@@ -1774,7 +1774,7 @@ Not open. Listed so that an old question is not asked again.
 | The Charter service is authoritative for the Active Charter, as intended architectural authority; operational authority stays where it is until an authorised transition (disposition of Operation Clear Deck, section 3) | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
 | The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
-| How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
+| How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
 
 The Architect's answers of 11 December 2026 were given to the reconciliation's
 referral and are kept in their own
@@ -1784,21 +1784,21 @@ ruled on the five matters that shape the solution architecture and named
 Operation First Assembly, whose design the reference now carries as Candidate.
 Its record, with the scenarios the Candidate answers were derived from, is
 under
-[First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+[First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 
 ## Sources
 
 This page replaces three registers: the Untangled Kitty questions (UK-01
 to UK-70), the domain questions (DA-01 to DA-33) and the earlier open
 decisions (D-01 to D-16). The
-[record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
+[record of the worklist](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
 lists every entry with where it went, and maps the old anchors of this
 page to the new ones. The UK and DA registers as they stood are kept in
 the research record, which the
-[record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+[record of the reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
 indexes. The earlier text of this page, with the decisions D-01 to D-16,
 is at
-[revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/plans/open-decisions.md).
+[revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/plans/open-decisions.md).
 
 The direction the entries build on is in the Architect's
 [disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md),
@@ -1808,10 +1808,10 @@ and the
 [answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md).
 
 Hidden Treasure's
-[architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
-[architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md)
+[architectural feedback](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
+[architectural review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md)
 and
-[evolutionary options](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/evolutionary-options.md)
+[evolutionary options](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/evolutionary-options.md)
 are research evidence and recommendation. Statements here about existing
 components are its observations. Nothing in them is decided by being used
 here.

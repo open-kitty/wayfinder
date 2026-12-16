@@ -17,6 +17,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 - [2026-12-14 — Operation Cartographer's Compass](./2026-12-14-cartographers-compass.md)
 - [2026-12-14 — Adviser designations replaced; a positioning reference removed](./2026-12-14-designations-and-drawbridge.md)
 - [2026-12-14 — Roadmap reconciled: from reconnaissance to realisation](./2026-12-14-roadmap-reconciled.md)
+- [2026-12-16 — Repository references moved to the open-kitty organisation](./2026-12-16-open-kitty-org-move.md)
 - [2026-12-13 — Confirmation of Option A](./2026-12-13-option-a-confirmation.md)
 - [2026-12-13 — Reconciliation with the Evolutionary Bridge research](./2026-12-13-clear-bearings-reconciliation.md)
 - [2026-12-13 — Proportionate review and corroboration](./2026-12-13-proportionate-review-and-corroboration.md)

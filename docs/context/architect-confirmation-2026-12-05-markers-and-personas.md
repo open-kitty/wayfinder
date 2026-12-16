@@ -22,7 +22,7 @@ related:
 > unchanged. This page is not edited to track later decisions.
 >
 > - **The confirmation:** a comment on pull request
->   [#7](https://github.com/spec-kitty/wayfinder/pull/7#issuecomment-7438421537),
+>   [#7](https://github.com/open-kitty/wayfinder/pull/7#issuecomment-7438421537),
 >   posted at 13:02:35 UTC.
 > - **The persona approval:** a message to the agent session conducting the
 >   undertaking, which also said that the Architect had posted the

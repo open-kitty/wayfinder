@@ -28,9 +28,9 @@ related:
 > designation of the adviser named as architectural coordination is
 > replaced by a neutral phrase in square brackets, as for earlier records
 > ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > The authority line is kept as given, on the Architect's decision
-> ([pull request #31](https://github.com/spec-kitty/wayfinder/pull/31#issuecomment-7653262612)). This page ratifies nothing, changes
+> ([pull request #31](https://github.com/open-kitty/wayfinder/pull/31#issuecomment-7653262612)). This page ratifies nothing, changes
 > no status and is not edited to track later decisions.
 >
 > **What it holds.** The authorisation to construct I-1, the first

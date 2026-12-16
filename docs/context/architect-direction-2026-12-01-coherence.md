@@ -26,7 +26,7 @@ related:
 > two-column lists are tables, and the two diagrams are fenced. Where the
 > original names the Architect's external advisers, the name is replaced by a
 > bracketed neutral phrase, at the Architect's earlier request; the Architect's informal designation is replaced by "[the Architect]",
-> at the Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page is not edited to track later decisions. It is a
+> at the Architect's instruction ([pull request #35](https://github.com/open-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page is not edited to track later decisions. It is a
 > later direction of the Architect, not a founding source
 > ([source records](./founding-sources.md)). It ratifies no design and changes
 > no accepted ADR.

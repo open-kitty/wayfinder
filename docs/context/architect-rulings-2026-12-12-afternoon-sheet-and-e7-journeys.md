@@ -37,7 +37,7 @@ related:
 > title line and the nine numbered section lines are headings, so that
 > they can be linked; and designations of an adviser and a coordinator are replaced by neutral
 > phrases in square brackets, as for earlier records ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > This page ratifies nothing, changes no status and is not edited to track
 > later decisions.
 >

@@ -25,7 +25,7 @@ related:
 > numbered section titles are headings. This page marks nothing approved, and
 > it is not edited to track later decisions. The investigation it
 > commissions is kept under
-> [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md).
+> [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md).
 
 ## Operation Hidden Treasure
 

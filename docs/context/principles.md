@@ -20,7 +20,7 @@ related:
   - ref: context/architect-rulings-2026-11-29
     note: Section 1 retains the operator-experience principles as intended direction.
 sources:
-  - resource: https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
+  - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
     title: Evidence only - the steer of 2026-11-29, section 9, where the six operator-experience principles were first recorded. Not a founding source.
 ---
 
@@ -28,7 +28,7 @@ sources:
 
 The principles that guide architectural decisions for Spec Kitty, and what
 each one means for design. The repository
-[README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#architectural-principles)
+[README](https://github.com/open-kitty/wayfinder/blob/main/README.md#architectural-principles)
 states the first six in full. This page adds their consequences, the six
 operator-experience principles, and two principles from the
 [inception dossier](./inception-dossier.md).

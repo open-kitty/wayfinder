@@ -283,9 +283,9 @@ makes a choice intelligible to the person asked.
 - [Inception dossier](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy):
   the three assurance layers.
 - Research, not guidance: the
-  [semantic firewall](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#a-candidate-practice-the-semantic-firewall),
+  [semantic firewall](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#a-candidate-practice-the-semantic-firewall),
   a neighbouring candidate practice about how a decision is put to the
   person deciding.
 - The wording of this page before 11 December 2026, including the candidate
   guardrail ideas and the table of named failure patterns, is preserved at
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/assurance.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/assurance.md).

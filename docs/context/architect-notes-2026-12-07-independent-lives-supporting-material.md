@@ -26,7 +26,7 @@ related:
 > the fragments appear to follow. Three screenshots are kept as images, with
 > capture metadata removed. Two, the progression and a causal-loop diagram,
 > carried an adviser's designation; the Architect has stated
-> ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) that such
+> ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)) that such
 > designations are not pertinent to Wayfinder, so they are redrawn here as
 > editable diagrams with a neutral phrase in square brackets, and those
 > images are not kept.
@@ -138,4 +138,4 @@ flowchart LR
 Candidate reinforcing causal loop, derived from [an adviser]'s hypothesis. Not an empirically validated causal model.
 
 The research tests this loop in
-[WP5](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/wp5-causal-investigation.md).
+[WP5](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/wp5-causal-investigation.md).

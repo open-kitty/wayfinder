@@ -28,7 +28,7 @@ related:
 ## Added
 
 - **The agent-proposed charter configuration, as research evidence**
-  ([configuration](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)).
+  ([configuration](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)).
   An agent composed a Spec Kitty charter for Wayfinder from Wayfinder's records
   with the legacy CLI. No interview took place, and the Architect has stated
   that it "has not been adopted" and that "Neither your synthesised interview
@@ -37,7 +37,7 @@ related:
   provenance, versions and checksums, outside any operational configuration
   path. No `.kittify/` configuration is added to the repository.
 - **Research record: the Wayfinder charter proposal trial**
-  ([record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md)).
+  ([record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md)).
   It covers:
   - reusable Charter components, project-specific additions, gaps in the
     offering and adoption friction;
@@ -48,9 +48,9 @@ related:
   - why the agent opened governed Ops;
   - the agent's own errors.
 
-  It is listed in the [research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
+  It is listed in the [research index](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md).
 - **Research record: Charter composition, first reading of the interview**
-  ([record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md)).
+  ([record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md)).
   The synthesis's first reading of how Charter represents the interview's
   composition patterns, kept unchanged with a qualifying note: a local
   override is not a fork, and `refines` is live in the service.
@@ -114,18 +114,18 @@ related:
 - **Source record:** the Architect's
   [follow-up brief](../context/charter-composition-follow-up-brief.md) of
   5 December 2026, with the participation images it came with
-  ([`docs/context/assets/participation/`](https://github.com/spec-kitty/wayfinder/tree/main/docs/context/assets/participation)).
+  ([`docs/context/assets/participation/`](https://github.com/open-kitty/wayfinder/tree/main/docs/context/assets/participation)).
 - **Source record:** the Architect's
   [confirmation of the markers and approval of the personas](../context/architect-confirmation-2026-12-05-markers-and-personas.md)
   of 5 December 2026.
 - **Landing.** The Architect confirmed the persona markers in the landing pass
   on 2026-12-06
-  ([comment](https://github.com/spec-kitty/wayfinder/pull/7#issuecomment-7452418963)).
+  ([comment](https://github.com/open-kitty/wayfinder/pull/7#issuecomment-7452418963)).
   The branch history was cleaned up and rebased, and the confirmed revisions
   are preserved as the tags
-  [`confirmed/ways-of-working-c89f718`](https://github.com/spec-kitty/wayfinder/tree/confirmed/ways-of-working-c89f718)
+  [`confirmed/ways-of-working-c89f718`](https://github.com/open-kitty/wayfinder/tree/confirmed/ways-of-working-c89f718)
   and
-  [`confirmed/personas-69f1aa2`](https://github.com/spec-kitty/wayfinder/tree/confirmed/personas-69f1aa2).
+  [`confirmed/personas-69f1aa2`](https://github.com/open-kitty/wayfinder/tree/confirmed/personas-69f1aa2).
 - **Design material:**
   [participation and delegated authority](../plans/charter-composition/participation-and-authority.md),
   kept for later consideration.
@@ -133,10 +133,10 @@ related:
 ## Changed
 
 - [Context index](../context/README.md): lists the audiences.
-- [`AGENTS.md`](https://github.com/spec-kitty/wayfinder/blob/main/AGENTS.md):
+- [`AGENTS.md`](https://github.com/open-kitty/wayfinder/blob/main/AGENTS.md):
   points to the ways of working, and labels its two guardrails as summaries
   of applicable governance.
-- [`CONTRIBUTING.md`](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md):
+- [`CONTRIBUTING.md`](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md):
   references the ways of working, and keeps the mechanics; steps 5 to 7 link
   there.
 - [Repository governance](../operations/repository-governance.md): a draft
@@ -148,5 +148,5 @@ related:
 - [Source records](../context/founding-sources.md) and the
   [context index](../context/README.md): list the direction, the composition
   proposal and its assignment.
-- [Research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md):
+- [Research index](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md):
   lists the trial record.
