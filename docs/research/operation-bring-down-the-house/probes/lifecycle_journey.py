@@ -7,7 +7,7 @@ topology = sys.argv[4] if len(sys.argv) > 4 else "single_branch"
 shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
 env = dict(os.environ, HOME=str(work/"home"), XDG_CONFIG_HOME=str(work/"xc"), XDG_CACHE_HOME=str(work/"xcache"), XDG_DATA_HOME=str(work/"xd"),
            SPEC_KITTY_NO_UPGRADE_CHECK="1", SPEC_KITTY_NON_INTERACTIVE="1", SPEC_KITTY_NO_NAG="1", SPEC_KITTY_WORKTREE_REMOVAL_DELAY="0", NO_COLOR="1",
-           PYTHONPATH=(f"{S}/tomb:" if tomb else "") + str(src), TOMB_SRC=str(src), TOMB_LOG=str(work/"tomb.log"), TOMB_NEUTRAL=str(S/"neutral.py"))
+           PYTHONPATH=(f"{S}/tomb:" if tomb else "") + str(src) + (":" + os.environ["BDTH_EXTRA_PATH"] if os.environ.get("BDTH_EXTRA_PATH") else ""), TOMB_SRC=str(src), TOMB_LOG=str(work/"tomb.log"), TOMB_NEUTRAL=os.environ.get("BDTH_NEUTRAL", str(S/"neutral.py")))
 for k in ("home","xc","xcache","xd"): (work/k).mkdir()
 PY = "<core-venv>/bin/python"
 repo = work/"repo"; repo.mkdir(); out = work/"out"; out.mkdir()
@@ -27,6 +27,8 @@ def js(p):
     t = p.stdout; return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
 for a in (("init","-q","-b","trunk"),("config","user.name","QA"),("config","user.email","qa@example.invalid"),("config","commit.gpgsign","false"),("commit","-q","--allow-empty","-m","root")): git(*a)
 sk("init","init","--ai","claude,codex","--non-interactive")
+if os.environ.get("BDTH_POINTER"):
+    (repo/".kittify"/"charter").mkdir(parents=True, exist_ok=True); (repo/".kittify"/"charter"/"charter-service.json").write_text(os.environ["BDTH_POINTER"] + chr(10))
 if git("status","--porcelain"): git("add","-A"); git("commit","-qm","init")
 print("   init committed files:", len(git("ls-files").splitlines()))
 git("checkout","-qb","dev")

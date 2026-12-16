@@ -11,6 +11,8 @@ related:
   - research
   - research/operation-bring-down-the-house/findings
   - research/operation-bring-down-the-house/commission
+  - research/operation-bring-down-the-house/extension
+  - adr/0007-core-executes-work-and-consumes-established-governance
   - research/unencumbered-kitty
   - research/operation-bike-shed-2026-12
   - research/operation-native-kitty-2026-12
@@ -29,29 +31,39 @@ removed and replaced by proportionate consumption of Charter, with Core
 remaining useful without Charter. What does Core keep, what goes, what
 breaks on the way, and in what order should it be done?
 
-**Short answer.**
+**Short answer, after the extension.**
 
-- With the machinery deleted in a local copy (94,208 lines of `src/`, 17.9%
-  of Core's Python) and **no Charter service**, a Mission still runs from
-  `init` to a consolidated change, on two topologies: 16 of 19 journey
-  steps, against 19 on unmodified Core. The three failures are the removed
-  surfaces themselves.
-- What has to stay is process definition and Core's own distribution
-  assets: 26 modules (about 7,500 lines) and 153 files, stored today inside
-  the governance package. Moved out, they stand alone.
-- Core's remaining responsibility is one question to a governance provider,
-  with three states: none configured, answered, and named but unanswering.
-  First Contact's adapter (Core PR #8257) is the right material for it,
-  with four departures.
-- Most of the demolition does not wait for the decision to adopt Charter.
+- **Ungoverned:** with the machinery deleted (94,208 lines of `src/`) and
+  no Charter service, a Mission runs from `init` to a consolidated change
+  on two topologies: 16 of 19 journey steps, against 19 on unmodified
+  Core. The three failures are the removed surfaces themselves.
+- **Governed:** with First Contact's adapter (Core PR #8257) and about 100
+  lines of integration, the same journey runs with Charter's answer in the
+  prompts (159 applicable items for `implement`). No provider, provider
+  answering and provider unavailable are three distinguishable outcomes.
+  *On a source build of Charter.*
+- **The latest Charter release cannot read current packs.** No release
+  exists that Core could pin.
+- **What the first pass kept as "Core's process definition" is mostly not
+  Core's.** After the Architect's correction, about 15% of it reads as
+  executor input, and about 62% as offering, acquisition, composition and
+  establishment bound to a format Open Packs no longer authors.
+- **The 50 missing agent-profile projections** are an unresolved delivery
+  and establishment responsibility, not lost material.
+- **Recommendation:** proceed on the evolving line as the direction for
+  4.0.0; do not commit the release to it until three conditions hold
+  ([extension, section 10](./extension.md#10-recommendation)).
 
 ## Pages
 
 | Page | Holds |
 |---|---|
-| [Findings](./findings.md) | The seven deliverables: target arrangement and journeys, inventory, experiments with counterexamples, guarantees and verification, transition, sequence, decisions |
+| [Findings](./findings.md) | The removal experiment as first written: journeys, inventory, measurements, guarantees, transition, and the first sequence and decisions. Its D-1, first responsibility and sequence are replaced by the extension |
+| [Extension](./extension.md) | The Charter-enabled experiment, agent profiles, the reassessment after the correction to D-1, the revised arrangement and sequence, transition and release implications, and the recommendation |
 | [The commission as given](./commission.md) | The commission, verbatim, with the dispatcher's working rules |
-| [`probes/`](./probes/lifecycle-results.md) | The journey results, the instrument, the answer table, the journey script, the closure and import scans, and the two patches |
+| Source records | [The experimental extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md) and [the correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md), verbatim |
+| [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) | Proposed: the reconciliation of decision records with the direction of 16 December. Not accepted |
+| [`probes/`](./probes/lifecycle-results.md) | Journey results ([ungoverned](./probes/lifecycle-results.md), [governed](./probes/lifecycle-results-governed.md)), the instrument, the answer tables, the experimental provider module, the journey script, the scans and the patches |
 
 ## How it relates to earlier operations
 
@@ -66,7 +78,8 @@ breaks on the way, and in what order should it be done?
 
 ## Limits
 
-No Charter service was run. Core's test suite was not run on the cut tree.
-One work package, a fresh project, two harnesses, Linux. No existing
-governed project was migrated. The findings page states each limit where it
-bears.
+The governed results rest on a build of Charter `main`, not a release. No
+harness or agent consumed what was delivered. Core still read its mission
+definitions from its pinned pack in every run. Four test directories were
+run, not the suite. One project, one work package, Linux. Each page states
+its limits where they bear.
