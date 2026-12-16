@@ -614,6 +614,8 @@ git rm -r src/specify_cli/cli/commands/charter src/specify_cli/cli/commands/char
   src/specify_cli/cli/commands/_charter_pack_collect.py src/specify_cli/cli/commands/_charter_pack_health.py
 
 # Put the retained slice back from 8d34df67 (23 modules + 3), with package __init__ files that
+# Each package __init__.py under the restored src/charter defines a module __getattr__ that calls
+# sitecustomize.lookup(__name__, name). (Omitted from the first version of these notes; extension 10a.)
 # defer to the instrument; restore offering/skills, offering/templates, offering/schemas, offering/workflows.
 # Apply probes/mission-type-context-without-governance.patch and probes/consumer-edits.patch.
 
