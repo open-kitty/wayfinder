@@ -1704,7 +1704,7 @@ the organisational capability and for higher-level coordination when
 either is taken up, starting from the test already used for Charter:
 can it be used alone to achieve a goal.
 
-## Referred by Operation Native Kitty on 16 December 2026
+## Decided on 16 December 2026, after Operation Native Kitty
 
 ### Harness adaptation and native delivery
 
