@@ -1,6 +1,6 @@
 ---
 title: "Operation Bring Down the House: experimental extension"
-description: "The operator's extension of 2026-12-16 to the Bring Down the House commission: a Charter-enabled experiment, three agreed decisions (D-1, D-3, D-10) and a prospective direction for release 4.0.0."
+description: "The operator's extension of 2026-12-16: a Charter-enabled experiment, three agreed decisions (D-1, D-3, D-10) and a prospective direction for release 4.0.0."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context

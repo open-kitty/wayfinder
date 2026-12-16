@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Bring Down the House, December 2026
-description: "Which of Core's internal governance machinery can go, what Core keeps, and how it would consume Charter without depending on it, 16 December 2026. A removal experiment and a proposed arrangement. Evidence and advice."
+description: "Which of Core's governance machinery can go, what Core keeps, and how it consumes Charter without depending on it, 16 December 2026. Evidence and advice."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context
@@ -63,7 +63,7 @@ breaks on the way, and in what order should it be done?
 | [The commission as given](./commission.md) | The commission, verbatim, with the dispatcher's working rules |
 | Source records | [The experimental extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md) and [the correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md), verbatim |
 | [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) | Proposed: the reconciliation of decision records with the direction of 16 December. Not accepted |
-| [`probes/`](./probes/lifecycle-results.md) | Journey results ([ungoverned](./probes/lifecycle-results.md), [governed](./probes/lifecycle-results-governed.md)), the instrument, the answer tables, the experimental provider module, the journey script, the scans and the patches |
+| [`probes/`](./probes/lifecycle-results.txt) | Journey results ([ungoverned](./probes/lifecycle-results.txt), [governed](./probes/lifecycle-results-governed.txt)), the instrument, the answer tables, the experimental provider module, the journey script, the scans and the patches |
 
 ## How it relates to earlier operations
 

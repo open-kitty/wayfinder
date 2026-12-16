@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Bring Down the House: the Charter-enabled extension"
-description: "The second half of the experiment: reduced Core run against a live Charter service and Open Packs, the agent profiles question, the reassessment of what Core retains after the Architect's correction to D-1, and the revised arrangement, sequence and recommendation. Evidence and advice."
+description: "Reduced Core against a live Charter service and Open Packs, agent profiles, the reassessment after the correction to D-1, and the revised sequence and recommendation."
 doc_status: draft
 updated: 2026-12-16T00:00:00Z
 type: Context
@@ -225,7 +225,7 @@ represent. The four distinctions it asks for:
 No infrastructure was built to reproduce the file layout or the count. One
 profile was rendered once, by 20 lines outside Core, to see the
 representation
-([`probes/sample-native-profile.md`](probes/sample-native-profile.md)):
+([`probes/sample-native-profile.txt`](probes/sample-native-profile.txt)):
 1.8 KB, naming the 33 items the profile works under and the activation
 they come from, with no bodies. Native Kitty's elaboration asks that "a
 native form names the answer it was derived from"; that is cheap to do.
@@ -255,7 +255,7 @@ exactly the established ones. The count follows the charter.
   ([`probes/provider_answers.py`](probes/provider_answers.py)).
 
 **Four variants of the same journey**
-([`probes/lifecycle-results-governed.md`](probes/lifecycle-results-governed.md)):
+([`probes/lifecycle-results-governed.txt`](probes/lifecycle-results-governed.txt)):
 
 | Situation | Pointer file | Service | Journey | What the performer received |
 |---|---|---|---|---|
