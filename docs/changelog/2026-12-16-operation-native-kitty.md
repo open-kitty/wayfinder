@@ -106,10 +106,13 @@ authoritative access (D4).
   A generated sidebar could already make a section title the link to its
   overview. A hand-written one could not ask for it. Doc Kitty's
   [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493)
-  adds that. It was merged there on 16 December 2026 as `fdb36a7` and is
-  in no release yet. **Until a toolkit release with it is pinned here, the published
-  site is unchanged**: the mark is inert and each overview stays listed
-  as its section's first entry.
+  adds that. It was merged there on 16 December 2026 as `fdb36a7` and
+  released in the toolkit 0.8.3, now published as
+  `@open-kitty/doc-toolkit`.
+- **The toolkit is pinned to `@open-kitty/doc-toolkit` 0.8.3**, from
+  `@spec-kitty/doc-toolkit` 0.8.0: in `site/package.json`, the lockfile,
+  `site/.npmrc`, the site's imports and both workflows. When this merges,
+  the published site makes each section title open its overview.
 - **The navigation check** reads both renderings as the same group, and
   its self-test covers the new one.
 - **No address changes, and no page moves.**
@@ -124,7 +127,5 @@ authoritative access (D4).
   quoted are cited from its
   [source record](../context/architect-direction-2026-12-16-open-door-reconciliation.md),
   not as relayed.
-- The toolkit pin is not moved. It follows in a separate change, to the
-  next Doc Kitty release that contains doc-kitty pull request 493.
 - Links and the site address: repointed to `open-kitty` separately on
   `main`; this change follows it.

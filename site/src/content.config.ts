@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { docKittyDocsSchema, docKittyDocsLoader } from '@spec-kitty/doc-toolkit/schema';
+import { docKittyDocsSchema, docKittyDocsLoader } from '@open-kitty/doc-toolkit/schema';
 
 export const collections = {
   docs: defineCollection({

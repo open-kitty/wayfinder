@@ -539,7 +539,7 @@ function sourcePages(docsRoot, exclude, indexNames) {
 async function toolkit() {
   let evalUrl;
   try {
-    evalUrl = import.meta.resolve('@spec-kitty/doc-toolkit/scripts/site-config-eval.mjs');
+    evalUrl = import.meta.resolve('@open-kitty/doc-toolkit/scripts/site-config-eval.mjs');
   } catch {
     throw new Error('the Doc Kitty toolkit is not installed; run `npm ci` in site/ first');
   }

@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import { defineDocKittyIntegrations } from '@spec-kitty/doc-toolkit/config';
-import { specKittyTheme } from '@spec-kitty/doc-toolkit/themes/spec-kitty/index.ts';
+import { defineDocKittyIntegrations } from '@open-kitty/doc-toolkit/config';
+import { specKittyTheme } from '@open-kitty/doc-toolkit/themes/spec-kitty/index.ts';
 import { DOCS_DIR, sidebar } from './src/navigation.mjs';
 
 // The knowledge base is the docs/ tree at the repository root; this site/ project

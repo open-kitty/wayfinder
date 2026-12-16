@@ -66,8 +66,8 @@ const page = (label, slug) => ({ label, slug });
  * It is the FIRST item of its group. The mark is the Doc Kitty toolkit's
  * (`data-dk-group-index`, doc-kitty ADR-0091): with a toolkit that reads it, the
  * group's label is the link to this page and the page is not listed again below
- * it. A toolkit that does not read it lists the page as the group's first entry,
- * under `label`. The label is also what "previous" and "next" fall back to.
+ * it (toolkit 0.8.3 and later). A toolkit that does not read it lists the page as
+ * the group's first entry, under `label`. The label is also what "previous" and "next" fall back to.
  */
 const overview = (slug, label = 'Overview') => ({ label, slug, attrs: { 'data-dk-group-index': '' } });
 
