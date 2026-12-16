@@ -24,7 +24,7 @@ The proposal's central move is to "Ask people what matters and what they intend 
 accomplish, not which directives they want to activate." The trial showed the
 alternative. The agent read YAML to judge fit, chose ids from about 125
 references, and asked nothing
-([trial](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
+([trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
 F-2, P-1).
 
 A human can answer three kinds of question well:
@@ -80,7 +80,7 @@ Which carrier fits is [CQ-1](./questions-and-approaches.md#questions).
 A pack that says it supports "intellectual honesty" is making a claim. Wayfinder
 already distinguishes governance applicability from compliance, and research
 found that "governance content can be a cause as well as a remedy"
-([coherence synthesis](https://github.com/spec-kitty/wayfinder/blob/b5638e8/docs/research/architectural-coherence/00-synthesis.md)).
+([coherence synthesis](https://github.com/open-kitty/wayfinder/blob/b5638e8/docs/research/architectural-coherence/00-synthesis.md)).
 Self-description informs choice. It is not evidence that the guidance
 achieves what it describes.
 
@@ -237,7 +237,7 @@ question and its options, describe trade-offs, and recommend. It records only
 what the human says, under the question's id. If the human is away, the
 interview stays pending. The trial's counterexample was an agent that filled
 every answer itself because the human was away
-([trial](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
+([trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md),
 P-1).
 
 ## Recommendations without scores

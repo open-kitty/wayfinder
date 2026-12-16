@@ -23,17 +23,17 @@ related:
 > [domain architecture pages](../architecture/domain/README.md) of pull
 > request #8. The Architect states that it was co-created by the Architect
 > with an adviser, and that the advisers' designations are not pertinent to
-> Wayfinder ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)). They are therefore replaced by neutral phrases in square
+> Wayfinder ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)). They are therefore replaced by neutral phrases in square
 > brackets, marked in place; nothing else is changed, except that lines that
 > stand alone as titles are headings and the tables, supplied with `|`
 > separators, are set as Markdown tables.
 >
-> Section 2 answers the [questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md)
+> Section 2 answers the [questions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md)
 > `DA-01` to `DA-21`. By its own words it "includes [adviser] interpretations
 > and research direction. It does not constitute blanket ratification of the
 > candidate domain architecture." Sections 3 to 9 commission the research
 > kept under
-> [Operation Independent Lives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md).
+> [Operation Independent Lives](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md).
 > This is a direction and a commission, not an accepted decision record. This
 > page is not edited to track later decisions.
 

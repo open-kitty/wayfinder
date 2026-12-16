@@ -31,7 +31,7 @@ coherent account of the intended architecture, applying the
 It authorises rewriting, consolidating, relocating and retiring pages. It
 authorises no implementation change and no ratification of open decisions.
 The work started from revision `173498b`. The debrief is in the
-[undertaking record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+[undertaking record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
 
 ## What was added
 
@@ -98,14 +98,14 @@ The work started from revision `173498b`. The debrief is in the
 Kept as written in the research collection, and no longer part of the
 current reference:
 
-- to [`research/untangled-kitty`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/untangled-kitty):
+- to [`research/untangled-kitty`](https://github.com/open-kitty/wayfinder/tree/main/docs/research/untangled-kitty):
   the Untangled Kitty reconciliation, its critical review, the capability
   and collaboration views, and the coordination scenarios;
-- to [`research/cartography`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/cartography):
+- to [`research/cartography`](https://github.com/open-kitty/wayfinder/tree/main/docs/research/cartography):
   the domain questions, interaction semantics, Charter collaboration,
   Charter scenarios, behavioural influence, Chain of Accountability,
   perspectives, the earlier reconciliation and generic capabilities;
-- to [`research/founding-solution-architecture`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/founding-solution-architecture):
+- to [`research/founding-solution-architecture`](https://github.com/open-kitty/wayfinder/tree/main/docs/research/founding-solution-architecture):
   coordination semantics, the bounded contexts hub and the Mission
   Coordination canvas, domain decomposition, domain language, the
   domain-to-responsibility mapping and the Charter overview.
@@ -122,7 +122,7 @@ the capability page and the glossary are kept beside them.
 - The acceptance material: the desiderata, invariants, journeys and their
   85 criteria keep the standing the Architect gave them.
 - No open decision was ratified. The
-  [question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
+  [question triage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
   shows where each earlier question went.
 
 ## After the Architect's disposition
@@ -157,4 +157,4 @@ Decided on a page rests on the writer's reading of the source record it
 links. The pages were rewritten by parallel agent writers briefed from one
 coordinating session; they are not independent of one another. What review
 was done is stated in the
-[undertaking record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md#review).
+[undertaking record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md#review).

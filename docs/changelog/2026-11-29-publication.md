@@ -16,7 +16,7 @@ related:
 # 2026-11-29 — Publication, founding sources and the elaboration model
 
 **The knowledge base can be read as a site.** A workflow renders `docs/` and
-publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
+publishes it to `https://open-kitty.github.io/wayfinder/` on every push to
 `main`. Publication approves nothing: drafts are published as drafts.
 
 ## What changed
@@ -52,7 +52,7 @@ publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
   check and the 25 labels are applied; the governance page said both were
   planned.
 - **Five answers from the Architect** (Q-09 to Q-13 in
-  the [operator's answers](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026)): other
+  the [operator's answers](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026)): other
   domains *must* be expressible; ADR-0001's count of perspectives is corrected
   editorially; pages that hold no architectural knowledge may say so; three
   sentences first recorded in a steer are ratified as intended direction; Charter

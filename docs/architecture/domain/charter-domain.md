@@ -219,7 +219,7 @@ execution apply them (**Candidate**).
 Charter does not model the organisation. A hierarchy of packs expresses
 tiers of governance; it need not match the organisation's hierarchy
 (**Candidate**: reported as a clarification of 1 December 2026 only by the
-[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+[founding solution pages](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
 no committed source record states it).
 
 ## A deterministic service, judgement with actors
@@ -932,6 +932,6 @@ working held as a page, useful with no tooling at all.
 - How this page was reconciled, the earlier Charter pages and the
   correlation with the existing service (research evidence, not intended
   architecture):
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md).
+  [cartography record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/README.md).

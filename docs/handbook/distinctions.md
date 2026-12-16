@@ -48,7 +48,7 @@ scope
 ([baseline instruction](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)). The brief's own wording and diagram are
 kept in the [source record](../context/architect-brief-2026-12-01-design-handbook.md#33-conceptual-distinctions-to-preserve)
 (UKR-02 in the
-[reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
+[reconciliation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
 The terms are now stated on
 [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking).
 
@@ -125,7 +125,7 @@ before the direction of 11 December. The current understanding:
 *How this changed.* On 2026-11-30 the Mission was the particular undertaking,
 and a goal was "pending allocation to a Mission type". Those wordings stay in
 the source records; the
-[reconciliation record of 7 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md#terms-whose-meaning-changed)
+[reconciliation record of 7 December](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md#terms-whose-meaning-changed)
 lists each with its date.
 
 Open: who may establish an Undertaking and who assesses fulfilment
@@ -137,7 +137,7 @@ Goal and Project are defined in the
 [glossary](../context/glossary.md).
 
 *What Charter's own documents say.* This is reported from Charter, not decided
-here. Charter's [conceptual model](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/context/conceptual-model.md) and [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describe Mission
+here. Charter's [conceptual model](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/context/conceptual-model.md) and [glossary](https://github.com/open-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describe Mission
 types as activated recipes whose steps request roles, not fixed specialist
 profiles. The glossary records one Active Charter per project, not an
 independently activated Charter per Mission; the Mission type contributes
@@ -175,7 +175,7 @@ illustrations, not definitions and not requirements.
 The Architect records these as emerging from the Architect's discussions with an adviser and
 the Operation Rosetta research. That research is evidence about what exists;
 it is not the source of authority for this page. See
-[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) for what it is and how far it
+[research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md) for what it is and how far it
 can be trusted.
 
 ## What is not settled here

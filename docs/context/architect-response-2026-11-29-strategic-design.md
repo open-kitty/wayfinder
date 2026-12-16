@@ -22,7 +22,7 @@ related:
 > [!NOTE]
 > **Source record.** The Architect's response of 29 November 2026 (evening) to
 > an open questions report on Wayfinder pull requests #2 and
-> [#3](https://github.com/spec-kitty/wayfinder/pull/3) and on the legacy
+> [#3](https://github.com/open-kitty/wayfinder/pull/3) and on the legacy
 > release. The Architect reviewed the report with [an adviser]; the response is the
 > Architect's. It reached this repository from the Architect through the
 > coordinating agent session, which committed it in pull request #3. The text is the
@@ -34,7 +34,7 @@ related:
 > ruling of the Architect, not a founding source
 > ([source records](./founding-sources.md)).
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 Architect's response — Wayfinder alignment and open questions

@@ -29,7 +29,7 @@ related:
 
 # Operation Independent Lives: synthesis
 
-This page answers section 6 of the [commission][commission]. It stands on the sibling reports. Every substantive statement carries one label from the [common brief](./researcher-common-brief.md) and cites the report and finding it rests on, for example "WP1a 15". Here **[OBSERVATION]** means "read in the cited sibling finding", which gives its own baseline: Core `spec-kitty/spec-kitty@831a3271` unless it says otherwise. The source references and baselines are in the [evidence register](./evidence-register.md).
+This page answers section 6 of the [commission][commission]. It stands on the sibling reports. Every substantive statement carries one label from the [common brief](./researcher-common-brief.md) and cites the report and finding it rests on, for example "WP1a 15". Here **[OBSERVATION]** means "read in the cited sibling finding", which gives its own baseline: Core `open-kitty/spec-kitty@831a3271` unless it says otherwise. The source references and baselines are in the [evidence register](./evidence-register.md).
 
 Three conventions were added in the revision.
 
@@ -588,17 +588,17 @@ Each is a thing to examine or decide next. None is a design.
 
 [DECISION] The commission's own completion criterion applies to all of the above: "An explicitly documented uncertainty is preferable to an unsupported architectural decision" ([commission][commission], section 9).
 
-[commission]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md
-[notes]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-notes-2026-12-07-independent-lives-supporting-material.md
-[glossary]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md
-[oc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md
-[ce]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md
-[wc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/work-context.md
-[oa]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-awareness.md
-[bi]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md
-[cat]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaboration-catalogue.md
-[q]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md
-[ix]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md
+[commission]: https://github.com/open-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md
+[notes]: https://github.com/open-kitty/wayfinder/blob/main/docs/context/architect-notes-2026-12-07-independent-lives-supporting-material.md
+[glossary]: https://github.com/open-kitty/wayfinder/blob/main/docs/context/glossary.md
+[oc]: https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md
+[ce]: https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md
+[wc]: https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/work-context.md
+[oa]: https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/operational-awareness.md
+[bi]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md
+[cat]: https://github.com/open-kitty/wayfinder/blob/main/docs/architecture/domain/collaboration-catalogue.md
+[q]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md
+[ix]: https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md
 [1a]: ./wp1a-incidents-7931-7881.md
 [1b]: ./wp1b-incidents-8009-7300.md
 [2]: ./wp2-semantic-distinctions.md
@@ -608,20 +608,20 @@ Each is a thing to examine or decide next. None is a design.
 [6]: ./wp6-existing-realisations.md
 [R]: ./relayed-release-assurance-findings.md
 [rev]: ./adversarial-review.md
-[c-kernel]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_kernel.py#L212-L227
-[c-kept]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L340-L358
-[c-tipclear]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L558
-[c-prune]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L451-L452
-[c-released]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L485-L510
-[c-oblig]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-11-06-1-a-destructive-git-operation-discharges-named-proof-obligations.md#L55-L64
-[c-adr0403]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-04-03-2-review-approval-and-integration-completion-are-distinct.md#L4-L11
-[c-acclands]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2323-L2365
-[c-acccall]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2411-L2426
-[c-accclean]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296-L2306
-[c-hook]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L132-L180
-[c-test]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/integration/test_accept_consolidate_canceled_lane_7881.py#L17-L19
-[c-rollback]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/rollback.py#L66-L70
-[c-adrterm]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-19-1-terminus-safety-invariant.md#L239-L242
-[c-7929]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7929.fixed.md#L2
-[c-7940]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7940-orchestrator-consolidate-moved-mission-branch.fixed.md
-[c-pyproject]: https://github.com/spec-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/pyproject.toml#L3
+[c-kernel]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/reconciliation_kernel.py#L212-L227
+[c-kept]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L340-L358
+[c-tipclear]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/lane_cleanup.py#L558
+[c-prune]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L451-L452
+[c-released]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/workspace/landed_worktrees.py#L485-L510
+[c-oblig]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/4.x/2026-11-06-1-a-destructive-git-operation-discharges-named-proof-obligations.md#L55-L64
+[c-adr0403]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-04-03-2-review-approval-and-integration-completion-are-distinct.md#L4-L11
+[c-acclands]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2323-L2365
+[c-acccall]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2411-L2426
+[c-accclean]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/acceptance/__init__.py#L2296-L2306
+[c-hook]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/lanes/claim_base.py#L132-L180
+[c-test]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/tests/integration/test_accept_consolidate_canceled_lane_7881.py#L17-L19
+[c-rollback]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/src/specify_cli/consolidation/rollback.py#L66-L70
+[c-adrterm]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/adr/3.x/2026-09-19-1-terminus-safety-invariant.md#L239-L242
+[c-7929]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7929.fixed.md#L2
+[c-7940]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/docs/changelog/unreleased/7940-orchestrator-consolidate-moved-mission-branch.fixed.md
+[c-pyproject]: https://github.com/open-kitty/spec-kitty/blob/831a32710f591b9620091d799cbade1046bcab43/pyproject.toml#L3

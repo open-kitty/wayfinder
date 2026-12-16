@@ -17,7 +17,7 @@ related:
 > [!NOTE]
 > **Source record.** Messages given on 3 December 2026 to the agent session
 > that proposed a Spec Kitty charter for Wayfinder (pull request
-> [#7](https://github.com/spec-kitty/wayfinder/pull/7)). The human who gave
+> [#7](https://github.com/open-kitty/wayfinder/pull/7)). The human who gave
 > them identifies the statements as the Architect's: "The compatibility
 > explanation is supplied by the Architect" (message 4). The texts are
 > unchanged and in the order given; typing slips are kept as typed.
@@ -26,7 +26,7 @@ related:
 > page is not edited to track later decisions.
 >
 > The research evidence these messages prompted is kept in
-> [the Wayfinder charter proposal trial](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md).
+> [the Wayfinder charter proposal trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md).
 
 ## 1. On being away
 

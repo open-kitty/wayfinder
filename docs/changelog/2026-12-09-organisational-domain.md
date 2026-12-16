@@ -51,7 +51,7 @@ It landed in the same pull request as the Operation Crime Scene dossier.
   considerations, which need no dedicated service. A new section sets the
   Crime Scene findings on deviation authority and on Charter's merge bypass
   beside the guarantees, as evidence.
-- **[Questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md):** the debrief's bearing
+- **[Questions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md):** the debrief's bearing
   on DA-04, DA-05, DA-06 and DA-12. DA-06 now records the classification as
   direction; this page reads DA-05 as largely settled.
 - **[Glossary](../context/glossary.md):** the organisational domain entry
@@ -66,11 +66,11 @@ It landed in the same pull request as the Operation Crime Scene dossier.
     two U0 flags, revised after review to U2. Neither urgency is adopted
     here. The archive's summary figures stay, dated, with the dossier's
     corrections beside them;
-  - the [Charter scenarios](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md) cite
+  - the [Charter scenarios](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md) cite
     the dossier's corrected figures;
-  - [DA-32](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#da-32-research-evidence-to-settle)
+  - [DA-32](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#da-32-research-evidence-to-settle)
     records what the dossier answers;
-  - the [research hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
+  - the [research hub](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)
     lists Crime Scene once.
   On who commissioned Crime Scene: the dossier says "the operator", which the
   Architect clarified on 9 December means the actor driving the sessions,
@@ -86,7 +86,7 @@ It landed in the same pull request as the Operation Crime Scene dossier.
   (synthesis §7.6).
 - The Architect confirmed the meaning of **Operator**, and the entry is
   simplified: the one at the wheel
-  ([pull request #22](https://github.com/spec-kitty/wayfinder/pull/22#issuecomment-7554478032)).
+  ([pull request #22](https://github.com/open-kitty/wayfinder/pull/22#issuecomment-7554478032)).
 - Descriptions of `spec-kitty-charter`'s branch protection and dependency
   verification carry the date they were observed, on the Architect's
   instruction; the supply-chain gaps are raised in that repository.

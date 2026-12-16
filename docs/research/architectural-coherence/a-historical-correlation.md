@@ -36,7 +36,7 @@ Read in full or in the cited sections:
 - The first reconnaissance, `docs/reports/wayfinder-reconnaissance/2026-11-28/`: `synthesis/hypothesis-assessment.md` (summary, H01, H06), `synthesis/decision-timeline.md` (all), `evaluation/verdict-ledger.csv` (H01 row), `05-status.md` (one passage).
 - Operation Rosetta in Wayfinder, `docs/research/operation-rosetta/`: `README.md` (head), `00-synthesis.md` (sections 4.2 and 6.3 and index), `r5-ecosystem-boundaries.md` (F1 to F4, F6, F7).
 - Core's own records: `CLAUDE.md` (all); ADRs `2026-10-04-5` (approval stamp: context, decision, reversed decisions, residuals, follow-up 2026-10-07, all amendment headings), `2026-09-29-1` closed world and `2026-09-19-1` terminus safety (amendment headings), `2026-11-08-2` (amendment headings), `2026-10-17-1` migration ledger (context, opening lines of each amendment), `2026-02-09-3` event-log merge semantics (decision, the 2026-09 note, Amendment 2026-10-22); the 50 available commits of git history (subjects only).
-- Public GitHub records of `spec-kitty/spec-kitty`, by REST: title, dates and state of 26 issues or pull requests; the opening of the body of nine (#4941, #5046, #5604, #5720, #6233, #6770, #7802, #7881, #7954).
+- Public GitHub records of `open-kitty/spec-kitty`, by REST: title, dates and state of 26 issues or pull requests; the opening of the body of nine (#4941, #5046, #5604, #5720, #6233, #6770, #7802, #7881, #7954).
 
 "Operation Dung Heap": no record with that name was found in the core repository or in Wayfinder (a name search of both). `docs/reports/` in core also holds `dead-code-review/2026-09-30`, `test-sanitation/` and `tracer-friction-recon/2026-09-26`. I did not establish that any of them is what the brief means, and I did not read them. [OPEN]
 

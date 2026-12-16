@@ -33,7 +33,7 @@ strength:
 
 | Source | Wording |
 |---|---|
-| [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#vision) | The architecture "should accommodate different domains, organisational structures, execution environments, and ways of working". |
+| [README](https://github.com/open-kitty/wayfinder/blob/main/README.md#vision) | The architecture "should accommodate different domains, organisational structures, execution environments, and ways of working". |
 | [Inception dossier](./inception-dossier.md#02-vision-and-design-principles) | "Writing, research, cooking, board games and organisational work should be expressible". |
 | [Inception brief](./inception-brief.md#vision) | "research, writing, organisational work, and personal projects, must be expressible". |
 
@@ -67,7 +67,7 @@ flexible about execution.", sits beside the motto above and does not replace
 it. The working reading is that the motto is about the product's
 architecture and the guiding principle about how work is conducted; the
 Architect has not confirmed it
-([UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
+([UK-43](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
 
 Wayfinder describes the architecture as currently understood. Earlier
 formulations stay in source records as evidence of what was understood at
@@ -89,7 +89,7 @@ Three kinds of knowledge are distinguished:
 |---|---|
 | Ratified architectural intent currently in force | Wayfinder |
 | Candidate architectural intent under development | Wayfinder |
-| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder references them where useful for provenance or rationale, and keeps pertinent evidence apart from guidance under [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). |
+| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder references them where useful for provenance or rationale, and keeps pertinent evidence apart from guidance under [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). |
 
 The accepted [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
 records this scope.
@@ -105,7 +105,7 @@ Wayfinder is a design-time capability:
 
 ## Out of scope
 
-The repository [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#scope) lists what Wayfinder does not aim
+The repository [README](https://github.com/open-kitty/wayfinder/blob/main/README.md#scope) lists what Wayfinder does not aim
 to become. The [inception dossier](./inception-dossier.md#02-vision-and-design-principles)
 adds one item to that list: an operational ledger.
 

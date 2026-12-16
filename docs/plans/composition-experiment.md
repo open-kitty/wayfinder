@@ -92,7 +92,7 @@ relevant terminology, editorial judgement, and assessment of the actual
 outcome".
 
 The Meridian Press material in the
-[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#the-meridian-press-experiment)
+[research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#the-meridian-press-experiment)
 offers publishing cases if a publication is chosen. Its packs were written for
 a probe and are not qualified content.
 
@@ -116,7 +116,7 @@ Provisional distributions are permitted for this exploratory work.
 These come from the First Light planning work in the Charter repository. The
 full baseline, with the build command, checksums, packs and start flags, is
 kept there, in the First Light plan of
-[spec-kitty-charter pull request 689](https://github.com/spec-kitty/spec-kitty-charter/pull/689);
+[spec-kitty-charter pull request 689](https://github.com/open-kitty/spec-kitty-charter/pull/689);
 it is not restated here.
 
 Results obtained on a provisional distribution are exploratory observations.
@@ -187,7 +187,7 @@ the Architect's
 Keep observation apart from interpretation, as the
 [handbook](../handbook/reasoning-and-evidence.md) describes. A limitation of
 an existing tool is recorded as an observation about that tool. The record is
-kept as [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md), marked exploratory.
+kept as [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md), marked exploratory.
 
 ## Reading the result
 

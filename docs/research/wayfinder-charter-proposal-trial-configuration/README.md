@@ -31,7 +31,7 @@ related:
 On 4 December 2026 the Architect chose to keep the exact proposed
 configuration as research evidence, outside any operational configuration
 path, and to remove the operational `.kittify/` configuration from pull
-request [#7](https://github.com/spec-kitty/wayfinder/pull/7)
+request [#7](https://github.com/open-kitty/wayfinder/pull/7)
 ([answer 3](../../context/architect-interview-2026-12-04-wayfinder-charter.md)). In the
 Architect's words: "We are not deferring adoption of these particular files;
 we are establishing our intended ways of working independently of their
@@ -64,9 +64,9 @@ records. They are not interview answers given by a human.
 |---|---|
 | Composed by | An agent session, 3 December 2026, under a dispatched brief; revised after three in-session reviews and a three-lens content review |
 | Proposed at | Wayfinder pull request #7, branch `proposal/spec-kitty-charter`, commit `aed625d` ("Propose a Spec Kitty charter for Wayfinder, not adopted"), as it stood at `75d648a` |
-| Tool | Spec Kitty CLI 4.0.0rc9, installed from source at `spec-kitty/spec-kitty@538f41c` (`uv sync --frozen --all-extras`, `uv tool install -e .`, `make sync-packs`). The Architect describes this legacy CLI as incompatible with the packs aligned with the Charter service. |
-| Packs resolved | `spec-kitty/spec-kitty-open-packs@a79c363` (`packs/built-in`, the pin in the CLI's `packs/built-in.source.yaml`) |
-| Packs surveyed, not resolved | `spec-kitty/spec-kitty-open-packs@1c8959f` and `@88c38e6` |
+| Tool | Spec Kitty CLI 4.0.0rc9, installed from source at `open-kitty/spec-kitty@538f41c` (`uv sync --frozen --all-extras`, `uv tool install -e .`, `make sync-packs`). The Architect describes this legacy CLI as incompatible with the packs aligned with the Charter service. |
+| Packs resolved | `open-kitty/open-packs@a79c363` (`packs/built-in`, the pin in the CLI's `packs/built-in.source.yaml`) |
+| Packs surveyed, not resolved | `open-kitty/open-packs@1c8959f` and `@88c38e6` |
 | Commands | `/spec-kitty.charter`; `charter interview --defaults --narrow-activation`, with the synthesised answers then written in place of the defaults; `charter generate --from-interview`; `charter activate … --only` and `charter deactivate` per artifact; hand edits to `charter.yaml` `governance`, `config.yaml` and `charter.md` |
 | Charter service | Not run |
 

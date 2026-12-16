@@ -13,7 +13,7 @@ related:
 ---
 
 > [!WARNING]
-> **Research evidence. Not guidance and not architecture.** The round-1 report of the core research stream (`spec-kitty/spec-kitty`). It is kept
+> **Research evidence. Not guidance and not architecture.** The round-1 report of the core research stream (`open-kitty/spec-kitty`). It is kept
 > as its researcher wrote it. Where it and its own review section differ, the
 > review section takes precedence; where it and the
 > [synthesis](./00-synthesis.md) differ on a corrected point, the
@@ -26,7 +26,7 @@ related:
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
 
-# Operation Crime Scene: core CLI (spec-kitty/spec-kitty)
+# Operation Crime Scene: core CLI (open-kitty/spec-kitty)
 
 Proxy optimisation, accidental complexity and enforcement complexity. A read-only forensic assessment.
 

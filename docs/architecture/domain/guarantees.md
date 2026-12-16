@@ -436,7 +436,7 @@ Which of them bind, and in which form, is on the
 - [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
   answer 3. The design behind the common condition, the Candidate wording
   and the breach tests:
-  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
   11 December 2026: D-01 to D-27 and I-01 to I-08 in full, with the
   journeys and their criteria. Its standing: agreed design direction and
@@ -447,6 +447,6 @@ Which of them bind, and in which form, is on the
   of 11 December 2026: the kinds of statement; existing supported
   guarantees.
 - Evidence and feasibility arguments, and how this page was reconciled:
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [Hidden Treasure capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md).
+  [Hidden Treasure capability assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md).

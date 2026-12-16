@@ -87,7 +87,7 @@ language styleguides, and "documentation mirrors shipped code". See
 
 Everything below would be used as shipped, with no copies or local variants. It
 resolves from `spec-kitty-open-packs@a79c363` (`packs/built-in`), the pin of
-`spec-kitty/spec-kitty@538f41c` (`packs/built-in.source.yaml`).
+`open-kitty/spec-kitty@538f41c` (`packs/built-in.source.yaml`).
 
 | Kind | Artifact | Why it fits |
 |---|---|---|
@@ -356,9 +356,9 @@ open.
 
 All of the following is evidence, not intended architecture.
 
-- CLI: `spec-kitty/spec-kitty@538f41c` (4.0.0rc9, installed from source),
+- CLI: `open-kitty/spec-kitty@538f41c` (4.0.0rc9, installed from source),
   `/spec-kitty.charter`, `charter interview|generate|activate|deactivate|list|context|bundle validate`.
 - Packs: `spec-kitty-open-packs@a79c363` (`packs/built-in`, resolved), and
   `@1c8959f` (`main`, surveyed).
-- Form references: `spec-kitty/spec-kitty@538f41c:.kittify/charter/` and
-  `spec-kitty/doc-kitty@1acc49f:.kittify/charter/`.
+- Form references: `open-kitty/spec-kitty@538f41c:.kittify/charter/` and
+  `open-kitty/doc-kitty@1acc49f:.kittify/charter/`.

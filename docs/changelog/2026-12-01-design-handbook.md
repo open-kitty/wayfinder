@@ -39,7 +39,7 @@ which is committed verbatim as a source record.
   carrying nineteen open questions, drawn from the 50 questions the research
   exercise Operation Rosetta raised. An aid for conversation, not a
   questionnaire.
-- **Research evidence.** A new section, [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md),
+- **Research evidence.** A new section, [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md),
   kept apart from guidance. It holds the Operation Rosetta records: the
   synthesis, the nine reports, the assignment, the verification report, the
   inspected revisions, the researchers' common brief, the verification

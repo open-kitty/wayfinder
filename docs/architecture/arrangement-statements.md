@@ -110,16 +110,16 @@ whose branches and tracked files play all three roles, with Core's `lanes`
 topology on its command-line paths, and a directly invoked operation
 beside it.
 
-- *Baseline.* Core, `spec-kitty/spec-kitty`, at
+- *Baseline.* Core, `open-kitty/spec-kitty`, at
   `b7b31eceeb1a84342a4707726191bd95f5b69356`. Paths named below are
   relative to that repository.
 - *Limits.* One topology, one clone, no remote. Each cell inherits the
   limits of the probe or reading behind it. Nothing was re-run for this
   page.
 - *Where the evidence is.*
-  [Guarantees and arrangements](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md)
+  [Guarantees and arrangements](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md)
   gives each statement with its evidence label and probe;
-  [operational evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)
+  [operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)
   holds the probes.
 
 | The arrangement says | Git, co-located records (evidence) |
@@ -167,7 +167,7 @@ kept apart (**Decided**;
 [existing supported guarantees](./domain/guarantees.md#existing-supported-guarantees)).
 The table gives three of them; observed behaviour and incidental
 constraints are in the
-[research record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md).
+[research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md).
 
 | Purpose | Intended and applicable guarantee, and its path | Evidence and its limits | Candidate or unresolved |
 |---|---|---|---|
@@ -224,13 +224,13 @@ supported guarantees are not silently weakened
   boundary of a supported operation; restoration as the Git arrangement's
   guarantee.
 - Evidence, kept as written:
-  [guarantees and arrangements](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md),
+  [guarantees and arrangements](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/4-guarantees-and-arrangements.md),
   with the fourteen existing guarantees in full, three arrangements
   compared and the limits of the reading;
-  [Hidden Treasure, operational evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)
+  [Hidden Treasure, operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)
   and
-  [existing capabilities of Core](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/existing-capabilities-core.md).
-- Core `spec-kitty/spec-kitty` at
+  [existing capabilities of Core](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/existing-capabilities-core.md).
+- Core `open-kitty/spec-kitty` at
   `b7b31eceeb1a84342a4707726191bd95f5b69356`, cited as evidence by path:
   `src/specify_cli/consolidation/rollback.py`, and the decision records
   whose file names begin `docs/adr/3.x/2026-09-19-1`,

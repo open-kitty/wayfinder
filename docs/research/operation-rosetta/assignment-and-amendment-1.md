@@ -19,7 +19,7 @@ related:
 > [evidence limitations](./README.md#evidence-limitations) first. "Draft" above
 > means unapproved; the record itself is not edited.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 # Operation Rosetta: assignment and Amendment 1
@@ -38,10 +38,10 @@ This is a bounded research exercise, not a remediation programme.
 
 Sources
 
-- "spec-kitty/spec-kitty-charter"
-- "spec-kitty/spec-kitty-open-packs"
+- "open-kitty/spec-kitty-charter"
+- "open-kitty/open-packs"
 - "spec-kitty/spec-kitty-pack-composer"
-- "spec-kitty/wayfinder"
+- "open-kitty/wayfinder"
 - "sddevelopment-be/quickstart_agent-augmented-development" — historical origins
 - Core and Events repositories where necessary to inspect actual consumer contracts.
 

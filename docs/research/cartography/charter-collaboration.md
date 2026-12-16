@@ -298,7 +298,7 @@ reconciliation; it does not settle which applies where.
 | Context and provenance | Which revision, selection and activation applied when; what changed and why. | Direction (1 December): historical provenance is a capability beside live governance |
 | Authority and discretion | "Revision selection is a governance concern, not merely a version-management operation." Live adoption is the default reading, not a universal property. | Commission; **Proposed reconciliation** on [evolution and applicability](../../architecture/domain/charter-domain.md#evolution-and-applicability) |
 | Expected guarantees | Continuity of required guidance: what an undertaking relies on stays available, or is replaced or renegotiated. Earlier work is judged by what applied then. | Proposed here, from the archive's research vocabulary |
-| Failure or uncertainty | A change arrives unnoticed: "Whole-artefact replacement has no upstream-change notice" (First Light, L2). A deactivation changed the next read at once, "38 directives before, 37 after" ([R4](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md), F4). | Evidence |
+| Failure or uncertainty | A change arrives unnoticed: "Whole-artefact replacement has no upstream-change notice" (First Light, L2). A deactivation changed the next read at once, "38 directives before, 37 after" ([R4](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md), F4). | Evidence |
 | Open design questions | What a Mission under way must do; whether those who selected an earlier revision are told; who may grant transitions and exceptions ([D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter), [D-13](../../plans/open-decisions.md#settled-earlier)). | **Open** |
 
 ### Observation, deviation and proportionate enforcement
@@ -399,7 +399,7 @@ supplied here.
 - Transfer archive, `sources/supporting/charter-composition.md` (3 December), held in Wayfinder as the [composition proposal](../../context/charter-composition-proposal.md).
 - Transfer archive, `sources/legacy-remediation.md` and `sources/supporting/orchestrator-friction-analysis.md` (the coordinating agent's witness account): evidence levels as recorded there.
 - Transfer archive, `sources/supporting/operation-first-light-delivery-mapping-v2.md`: L2, L5, L7.
-- [Operation Rosetta R4](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md): F4, F11.
+- [Operation Rosetta R4](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md): F4, F11.
 - [Collaboration catalogue](../../architecture/domain/collaboration-catalogue.md): existing rows and X-36 to X-50.
 - [Interaction semantics](./interaction-semantics.md): interactions 2 and 3, which this page elaborates for Charter.
 - [Charter domain](../../architecture/domain/charter-domain.md): the reconciliations referred to.

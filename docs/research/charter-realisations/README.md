@@ -24,7 +24,7 @@ related:
 # Realisations of the Charter responsibilities
 
 > [!NOTE]
-> Moved from the architecture reference at landing, on the Architect's decision ([pull request #34](https://github.com/spec-kitty/wayfinder/pull/34#issuecomment-7655766360)): evidence and candidates at pinned revisions, kept as research. The short reading of responsibilities against carriers, what is a consumer's own and the evolutionary alternatives are in [candidate realisations](../../architecture/candidate-realisations.md).
+> Moved from the architecture reference at landing, on the Architect's decision ([pull request #34](https://github.com/open-kitty/wayfinder/pull/34#issuecomment-7655766360)): evidence and candidates at pinned revisions, kept as research. The short reading of responsibilities against carriers, what is a consumer's own and the evolutionary alternatives are in [candidate realisations](../../architecture/candidate-realisations.md).
 
 *View: logical architecture, read against existing and candidate
 realisations.*
@@ -202,8 +202,8 @@ noted on the worklist and not applied there by this page.
 | *relayed* | Reported by another agent session through the dispatcher on 12 December 2026, and not read at source here. |
 | *dated* | From earlier research at an older revision; not re-checked. |
 
-Revisions: Charter (`spec-kitty/spec-kitty-charter`) at `914d0e6`; Open
-Packs (`spec-kitty/spec-kitty-open-packs`) at `f3349a7`; Core at
+Revisions: Charter (`open-kitty/spec-kitty-charter`) at `914d0e6`; Open
+Packs (`open-kitty/open-packs`) at `f3349a7`; Core at
 `b7b31eceeb` for dated rows and `c38b45f` for relayed ones. Nothing was
 executed. The full findings, with paths, are in the research record linked
 under Sources. Readings use the vocabulary of the
@@ -578,24 +578,24 @@ detail; generated-client integration; release readiness.
 
 - The design preparation and assessments this page summarises, kept as
   research and not as guidance:
-  [Wayfarer](https://github.com/spec-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
+  [Wayfarer](https://github.com/open-kitty/wayfinder/blob/e16f726/docs/research/wayfarer-charter-open-packs/README.md) (evidence on a working branch, at `e16f726`),
   pages 1, 6, 7 and 9 (that branch is not merged), and the
-  [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md)
+  [consolidated research transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md)
   with the two specialists' findings.
 - E2's account of the machinery, for the confirmations and corrections
-  marked E2: `spec-kitty/spec-kitty-charter`, branch
+  marked E2: `open-kitty/spec-kitty-charter`, branch
   `claude/e2-charter-machinery` at `2db5fd0`,
   `docs/plans/engineering-notes/charter-machinery-e2-2026-12-12.md`.
   Relayed by that session on 12 December 2026 and not read at source
   here.
 - E3's review of Open Packs content, for the counts, the history of
   declared strength and the three kinds of fidelity:
-  `spec-kitty/spec-kitty-open-packs`, branch
+  `open-kitty/open-packs`, branch
   `claude/open-packs-content-review` at `f6ed0b7`. Relayed by that session
   on 12 December 2026 and not read at source here.
 - E7's interim facts on generated clients and on Core's boundaries,
   relayed by that session on 12 December 2026; its report is to be on
-  `spec-kitty/spec-kitty-charter`, branch `claude/e7-client-integration`,
+  `open-kitty/spec-kitty-charter`, branch `claude/e7-client-integration`,
   `docs/plans/engineering-notes/core-client-integration-2026-12-12.md`,
   not read here.
 - [The Architect's authorisation of 12 December 2026 to construct the
@@ -632,14 +632,14 @@ detail; generated-client integration; release readiness.
 - [The Architect's rulings of 12 December 2026 on intellectual
   representation](../../context/architect-rulings-2026-12-12-intellectual-representation.md), D5 to D10.
 - E8's release-readiness assessment, for the classification of gaps and
-  the guarantees served in part: `spec-kitty/spec-kitty-charter`, branch
+  the guarantees served in part: `open-kitty/spec-kitty-charter`, branch
   `claude/e8-release-readiness` at `b0a7e55`,
   `docs/plans/engineering-notes/charter-release-readiness-2026-12-12.md`,
   section 7. Relayed by that session on 12 December 2026 and not read at
   source here.
-- [Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md)
+- [Hidden Treasure](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md)
   and
-  [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
+  [First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
   for the dated rows.
 - [Direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md):
   the Decided statements cited.

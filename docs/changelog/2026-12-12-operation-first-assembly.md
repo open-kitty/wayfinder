@@ -30,7 +30,7 @@ end-to-end collaborations. Four design lines and a synthesis produced one
 design. Three of its referrals were put to the Architect and
 [answered on 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md).
 The design was then written into the reference. The debrief is in the
-[undertaking record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+[undertaking record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 
 ## What was added
 
@@ -103,7 +103,7 @@ reading of the source record it links. The design lines, the synthesis and
 the pages were written by agent sessions started from one coordinating
 session; they are not independent of one another. Nothing was executed.
 What review was done is stated in the
-[undertaking record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md#review).
+[undertaking record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md#review).
 
 ## Landing
 

@@ -26,7 +26,7 @@ related:
 > proposal and "does not acquire authority merely through inclusion in the
 > repository" (ruling C-05).
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Preference-driven Charter composition — design exploration

@@ -431,8 +431,8 @@ not see the loss.
 
 The second story has been observed in software, once, as research evidence
 and not as a description of intended behaviour. In a probe of the existing
-tool (Core `spec-kitty/spec-kitty` at `b7b31ece`, finding F7 of the
-[operational evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)),
+tool (Core `open-kitty/spec-kitty` at `b7b31ece`, finding F7 of the
+[operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)),
 one work package's change outside its declared scope replaced another's
 reviewed change on the target, and both stayed recorded as done.
 
@@ -533,14 +533,14 @@ design.
 - [Handover of 7 December 2026](../../context/architect-direction-2026-12-07-operation-cartography.md):
   the walk through every domain.
 - Evidence for scenario 9:
-  [Hidden Treasure, operational evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md),
-  finding F7 and probe P-5, at Core `spec-kitty/spec-kitty`
+  [Hidden Treasure, operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md),
+  finding F7 and probe P-5, at Core `open-kitty/spec-kitty`
   `b7b31eceeb1a84342a4707726191bd95f5b69356`. Observed once, by execution,
   in one arrangement.
 - The fuller sets these were drawn from are in the historical record, as
   written:
-  [nine coordination scenarios](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/coordination-scenarios.md)
+  [nine coordination scenarios](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/coordination-scenarios.md)
   and
-  [twelve Charter scenarios](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md).
+  [twelve Charter scenarios](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md).
   The earlier text of this page, with a walk through the extraction of the
-  Charter service, is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/scenarios.md).
+  Charter service, is at [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/scenarios.md).

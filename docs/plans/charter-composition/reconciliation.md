@@ -77,7 +77,7 @@ mechanisms.
   [answer kinds](./discovery-and-elicitation.md#kinds-of-answer).
 - **Earlier research agrees.** Operation Rosetta R8: "values make trade-offs
   visible but never decide them"; creed and value impact were concepts only
-  ([R8](https://github.com/spec-kitty/wayfinder/blob/b5638e8/docs/research/operation-rosetta/r8-creeds-values-judgement.md)).
+  ([R8](https://github.com/open-kitty/wayfinder/blob/b5638e8/docs/research/operation-rosetta/r8-creeds-values-judgement.md)).
 
 ## Paradigms and applicability
 

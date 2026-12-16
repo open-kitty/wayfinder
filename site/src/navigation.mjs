@@ -261,7 +261,7 @@ export const sidebar = [
       // link to it; it is evidence, not architecture.
       external(
         'Research evidence (external, on GitHub)',
-        'https://github.com/spec-kitty/wayfinder/tree/main/docs/research/',
+        'https://github.com/open-kitty/wayfinder/tree/main/docs/research/',
       ),
     ]),
   ]),
@@ -324,6 +324,7 @@ export const sidebar = [
     page("2026-12-14 Cartographer's Compass", 'changelog/2026-12-14-cartographers-compass'),
     page('2026-12-14 Adviser designations replaced', 'changelog/2026-12-14-designations-and-drawbridge'),
     page('2026-12-14 Roadmap reconciled', 'changelog/2026-12-14-roadmap-reconciled'),
+    page('2026-12-16 Repositories moved to open-kitty', 'changelog/2026-12-16-open-kitty-org-move'),
     page('2026-12-13 Confirmation of Option A', 'changelog/2026-12-13-option-a-confirmation'),
     page('2026-12-13 Reconciliation with the Evolutionary Bridge research', 'changelog/2026-12-13-clear-bearings-reconciliation'),
     page('2026-12-13 Proportionate review and corroboration', 'changelog/2026-12-13-proportionate-review-and-corroboration'),

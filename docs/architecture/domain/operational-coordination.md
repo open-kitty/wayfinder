@@ -174,7 +174,7 @@ silence.
   distinction from strategic coordination; ending and fulfilment.
 - Historical record: the Architect's answers of 7 December on establishment,
   fulfilment and the coordination canvas are in the
-  [questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md);
+  [questions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md);
   the earlier engine-centred account is in the
-  [founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md).
-  This page as it stood before is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/operational-coordination.md).
+  [founding solution architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md).
+  This page as it stood before is at [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/operational-coordination.md).

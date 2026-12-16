@@ -166,4 +166,4 @@ same case as the old procedure (scenario 8 of the
 - [Proposal of 29 November 2026](../../context/strategic-domain-proposal.md):
   the concern, "what information and resources are needed?".
 - This page as it stood before:
-  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-context.md).
+  [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-context.md).

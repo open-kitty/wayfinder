@@ -41,8 +41,8 @@ about a mismatch between two records; not a recommendation.
 | Wayfinder pull request 49, the direction check | Merged 2026-12-14T07:59:43Z | [O] API |
 | Wayfinder pull request 50, the reconciled roadmap | Merged 2026-12-14T12:03:33Z | [O] API |
 | Wayfinder tracker: open issues, pull requests, labels, milestones, the ruleset for `main` | 2026-12-14, about 12:30Z | [O] API (REST) |
-| Core `main` (spec-kitty/spec-kitty) | `55a30704515e71ce613df58826d13754aef7ccee` | [O] head only, by `git ls-remote`; no file read |
-| Charter `main` (spec-kitty/spec-kitty-charter) | `0d08a187a71093e9760aeee81e12eaf6552f7d51` | [O] head only, by `git ls-remote`; no file read |
+| Core `main` (open-kitty/spec-kitty) | `55a30704515e71ce613df58826d13754aef7ccee` | [O] head only, by `git ls-remote`; no file read |
+| Charter `main` (open-kitty/spec-kitty-charter) | `0d08a187a71093e9760aeee81e12eaf6552f7d51` | [O] head only, by `git ls-remote`; no file read |
 | Charter epic 768 and the Charter and Core trackers | Not read | See [access gaps](#access-gaps) |
 
 The direction check and the roadmap are pinned to Core `4b9b2852379b` and

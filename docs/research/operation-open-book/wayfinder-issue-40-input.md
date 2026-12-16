@@ -21,7 +21,7 @@ related:
 > **Research record, for a discussion.** Prepared on 13 December 2026 for
 > Operation Open Book, Workstream D, as the Wayfinder part of one
 > discussion package. It answers
-> [Wayfinder issue 40](https://github.com/spec-kitty/wayfinder/issues/40).
+> [Wayfinder issue 40](https://github.com/open-kitty/wayfinder/issues/40).
 > Everything quoted is from Wayfinder `main` at `dcc4f32` unless a different
 > commit is named, and links point to that commit. **Everything here is
 > Candidate.** The pages quoted are `doc_status: draft`; that they landed
@@ -60,7 +60,7 @@ Not decided: any of the five wordings below.
 
 **Original** is the catalogue row on `main` at `5722e8f`, before the
 restatement. **Restated** is the row on `main` at `dcc4f32`
-([Charter domain, composition exchanges](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/charter-domain.md#charter-composition-exchanges)).
+([Charter domain, composition exchanges](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/charter-domain.md#charter-composition-exchanges)).
 
 ### X-37
 
@@ -199,7 +199,7 @@ at `3421071`, before landing; that commit is no longer on any branch):
 |---|---|---|---|---|
 | X-75 | Consequences of a selection | Resolution → whoever selects | Query: the answer (X-37, restated) | "For a selection the asker proposes: what it would bring into force, what it requires, which stated tensions and exclusions it contains, and what would change against what is in force. Puts nothing in force. Where values are declared, it may add what can be calculated within the boundary: per value, what the selection enables, deters, leaves neutral or leaves unknown. Unknowns are listed and never filled in. …" |
 
-**As landed** ([collaborations, exchanges](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#exchanges)):
+**As landed** ([collaborations, exchanges](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#exchanges)):
 "X-75, is withdrawn as a separate exchange: it is the same exchange as
 X-37 (restated), so seven are defined here. Its id stays so that
 references to it remain stable."
@@ -358,16 +358,16 @@ logical architecture, not as a property of these eight.
 
 ## Annex A. R1 to R8, as worded
 
-From [knowledge, establishment and guidance](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#responsibilities).
+From [knowledge, establishment and guidance](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#responsibilities).
 
 #### Responsibilities
 
 **Candidate.** Eight logical responsibilities. None is assumed to be a
 service, a repository or a component; one party may carry several, and
 each can be done with no software. They do not replace the ten
-[responsibilities of the logical architecture](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/logical-architecture.md#the-responsibilities),
+[responsibilities of the logical architecture](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/logical-architecture.md#the-responsibilities),
 and they do not all elaborate *establishing what applies*: the
-[mapping below](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#how-these-relate-to-the-logical-architecture) says which
+[mapping below](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#how-these-relate-to-the-logical-architecture) says which
 do, and which are acts of an actor that is not among the ten.
 
 | | Responsibility | Decides | Authority for | Does not own | With no software |
@@ -378,7 +378,7 @@ do, and which are acts of an actor that is not among the ten.
 | R4 | **Selecting and composing** | Which ways of working to propose for an environment, and why; which relationships to add between material from different authors | The proposal, and the relationships the composer added | Putting anything in force. The relationships authors stated | A draft staff handbook, circulated, with cross-references between the manuals it draws on |
 | R5 | **Adopting** (putting in force) | That a selection is in force for an environment; the force of each item there; what may relax it; which revision is taken up and when | What is in force where, with the decision and its stated basis | Who holds the authority: the organisational domain locates that | The director signs the handbook into effect from Monday |
 | R6 | **Resolving** what pertains | Nothing about the work. How established items combine, by stated rules | The answer for the stated circumstances, and its reference | Content. Force. Suitability. Compliance. Enforcement | Someone who knows the handbook says which chapters concern you |
-| R7 | **Keeping history intelligible** | Nothing | Three things with three keepers: see [information ownership](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#information-ownership) | Judging past work | Old editions in the archive; the minute book; the job file |
+| R7 | **Keeping history intelligible** | Nothing | Three things with three keepers: see [information ownership](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#information-ownership) | Judging past work | Old editions in the archive; the minute book; the job file |
 | R8 | **Using** what applies during work | How to do the work; what suits; whether to report a deviation; when to ask again | Its own account of what it asked, was told and did | The answer. Any copy that competes with it | A worker who asks, weighs, acts and says honestly what they did |
 
 R3, R4 and R8 are judgement. R5 is authorised decision. R6 is the only one
@@ -387,12 +387,12 @@ keeping.
 
 ## Annex B. The mapping to the ten, as worded
 
-From [the same page](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#how-these-relate-to-the-logical-architecture).
+From [the same page](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#how-these-relate-to-the-logical-architecture).
 
 ##### How these relate to the logical architecture
 
 **Candidate.** Read against the ten responsibilities of the
-[logical architecture](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/logical-architecture.md#the-responsibilities):
+[logical architecture](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/logical-architecture.md#the-responsibilities):
 
 | | Eight responsibilities here | The logical architecture's ten |
 |---|---|---|
@@ -402,7 +402,7 @@ From [the same page](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c4
 | R4 | Selecting and composing | Not among the ten. An actor's act of judgement; the proposal puts nothing in force |
 | R5 | Adopting (putting in force) | Not among the ten. An authorised decision by whoever may decide, located by *Establishing who may decide*; what is in force is then drawn on by *Establishing what applies* |
 | R6 | Resolving what pertains | *Establishing what applies* |
-| R7 | Keeping history intelligible | In part *Operational record*; in part *Establishing what applies*, for its references. The other keepers are on [information ownership](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#information-ownership) |
+| R7 | Keeping history intelligible | In part *Operational record*; in part *Establishing what applies*, for its references. The other keepers are on [information ownership](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#information-ownership) |
 | R8 | Using what applies during work | *Performing work*; *Coordinating work* where the asker is a coordinator |
 
 R5 is named *Adopting* so that it is not read as the logical architecture's
@@ -413,11 +413,11 @@ direction of 12 December, part 3). R1 and R2 are therefore not tied to R8:
 a recipe followed by one coordinating tool may be written and published by
 anyone. Who authors, publishes and may carry over such workflow artefacts
 is
-[open](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+[open](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
 
 ## Annex C. K-1 to K-7, as worded
 
-From [collaborations around ways of working](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md).
+From [collaborations around ways of working](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md).
 
 #### Reading the diagrams
 
@@ -432,7 +432,7 @@ Three participants recur.
 | **Resolution** | The deterministic part (R6): it evaluates and combines, and judges nothing. |
 
 The page's participants and the
-[collaboration catalogue's](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/collaboration-catalogue.md) are the same
+[collaboration catalogue's](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/collaboration-catalogue.md) are the same
 things under different names. The exchange tables below use this page's
 names.
 
@@ -451,11 +451,11 @@ names.
 
 **Decided:** resolution is deterministic, and actors interpret
 circumstances, assess suitability and decide
-([Charter domain](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors)).
+([Charter domain](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors)).
 In every diagram a note marks where an actor judges.
 
 In the terms of the library example on
-[knowledge, establishment and guidance](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#a-library-as-a-way-of-seeing-it)
+[knowledge, establishment and guidance](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#a-library-as-a-way-of-seeing-it)
 (*direction, as relayed*): K-1 is browsing the shelves; K-2 is choosing
 books and deciding to live by them; K-3 and K-7 are consulting the
 relevant teachings as activities change; K-4 is asking whoever has the
@@ -564,7 +564,7 @@ organisation. The added relationships are the composer's and are told
 apart from the authors'. Connecting two things confers no authority, and
 adopting a principle does not adopt every practice derived from it.
 
-*What the selector intends* (**Decided**, [the Architect's revised rulings of 12 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), section
+*What the selector intends* (**Decided**, [the Architect's revised rulings of 12 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), section
 7, J2 and J3). "Prefer explicit adoption over implicit universal
 inclusion. Distinguish omitted update fields from explicitly empty
 selections." "Preserve unmentioned selections unless replacement is
@@ -581,8 +581,8 @@ independently provide the deterministic knowledge, relationship,
 value-assessment and establishment capabilities that support an
 incremental interview."
 
-*The interview is intelligent and adaptive* (**Decided**, [the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
-sections [1](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#1-immediate-correction-of-interpretation) to [3](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a) and [8](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#8-requested-reconciliation); see [Sources](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#sources)). Questions chosen by a model
+*The interview is intelligent and adaptive* (**Decided**, [the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
+sections [1](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#1-immediate-correction-of-interpretation) to [3](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a) and [8](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#8-requested-reconciliation); see [Sources](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#sources)). Questions chosen by a model
 and AI-assisted selection of aligned material are "intended
 capabilities, not departures required by the deterministic boundary".
 An interviewing agent should be able to interpret earlier answers and
@@ -598,7 +598,7 @@ interviewee develop, challenge and articulate an informed position." "Do
 not reduce this capability to a fixed questionnaire."
 
 *Authored interview material.* **Decided**, same clarification, section
-[3](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a): "An authored question bank is a useful addition to the intellectual
+[3](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#3-authored-interview-material--i-a): "An authored question bank is a useful addition to the intellectual
 offering." Questions, scenarios and exercises may be associated with
 values, principles, paradigms and environmental forces, and serve
 "human-led, AI-assisted or otherwise automated interviews". It is not
@@ -610,14 +610,14 @@ dedicated interview subsystem."
 **Candidate**, a reading of the above and not part of it: X-36 offers
 material to draw on; it does not fix what is asked.
 
-*Ways of eliciting.* **Decided**, section [5](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence): "Forced-choice exercises,
+*Ways of eliciting.* **Decided**, section [5](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#5-trade-offs-and-acquiescence): "Forced-choice exercises,
 constant-sum allocation, comparative scenarios and explicit
 deprioritisation are useful elicitation techniques. They should remain
 available without becoming universally prescribed interview procedures."
 Their purpose is "to reveal meaningful preferences and tensions, not to
 manufacture a complete numerical profile".
 
-*Whose statement it is.* **Decided**, section [6](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#6-provenance-and-establishment--cr-6). Five things are told
+*Whose statement it is.* **Decided**, section [6](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-clarification-2026-12-12-ai-assisted-establishment.md#6-provenance-and-establishment--cr-6). Five things are told
 apart and attributed: "Statements made directly by the interviewee";
 "Interpretations inferred from their answers"; "Recommendations
 generated by an interview agent"; "Inherited organisational or project
@@ -648,7 +648,7 @@ recorded and those affected told, or nothing changed.
 
 - *The selection cannot be composed* (a required item is missing, or a
   binding exclusion applies to it): the answer says so. Nothing is
-  recorded. **Decided** ([the Architect's revised rulings of 12 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), section 4, V-B): "Refusal requires a
+  recorded. **Decided** ([the Architect's revised rulings of 12 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#4-values-creeds-and-principles), section 4, V-B): "Refusal requires a
   legitimately established binding constraint applicable to the attempted
   composition, not merely an attributed statement." An author's statement
   that two things are incompatible, and an organisation's preference
@@ -663,7 +663,7 @@ recorded and those affected told, or nothing changed.
 
 *Guarantees asked.* Selecting puts nothing in force (**Decided** as to the
 distinction of selection from activation, in the
-[direction of 8 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-08-charter-cartography.md#offering-selection-and-activation);
+[direction of 8 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-08-charter-cartography.md#offering-selection-and-activation);
 that selecting therefore puts nothing in force is this page's reading, a
 **Candidate**). What is
 in force is attributable to a decider and a stated basis. A change says
@@ -715,7 +715,7 @@ wider answer, and never a wrong one. A preference is not a circumstance
 and is never stated as one.
 
 *Established and operational information are combined* (**Decided**,
-[ruling D2](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d2--environmental-information)). Whoever establishes states what holds for the environment as
+[ruling D2](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d2--environmental-information)). Whoever establishes states what holds for the environment as
 a whole. Whoever asks states what holds for this work. The answer uses
 both. Four things are told apart (**Decided**, ruling D2 and the
 authorisation of the first increment, section 5):
@@ -728,7 +728,7 @@ authorisation of the first increment, section 5):
 | **Deliberate circumvention** | Evading an applicable obligation on purpose | It is a matter of conduct, for people to judge on evidence |
 
 "Charter must not infer intent from contradictory information"
-(**Decided**, [the authorisation of the first increment](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md), section 5). The first three can be told from the information itself.
+(**Decided**, [the authorisation of the first increment](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-authorisation-2026-12-12-enlightened-kitty-i1.md), section 5). The first three can be told from the information itself.
 The fourth cannot: it is never concluded by the deterministic part, and a
 contradiction is never reported as one.
 
@@ -753,7 +753,7 @@ that whoever established the item gave it. Both are explicit, and either
 can narrow the answer.
 
 *Five states of an obligation are kept distinct* (**Decided**,
-[ruling D1](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d1--conditional-obligations)). "Applicability conditions may define the scope of binding
+[ruling D1](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d1--conditional-obligations)). "Applicability conditions may define the scope of binding
 obligations."
 
 | State | Means | Who establishes it |
@@ -761,7 +761,7 @@ obligations."
 | **Applicable** | Its conditions are met by what is established and stated. It binds this work | Evaluation |
 | **Inapplicable** | An explicit condition is unmet. It is outside its own scope here | Evaluation |
 | **Undetermined** | A condition cannot be evaluated from what is known | Evaluation says so; an actor resolves it or refers it |
-| **Authorised exception** | It is applicable, and someone with authority over it decided that it need not be met in this case | A decision ([K-4](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#k-4-competing-expectations)) |
+| **Authorised exception** | It is applicable, and someone with authority over it decided that it need not be met in this case | A decision ([K-4](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#k-4-competing-expectations)) |
 | **Unauthorised circumvention** | It is applicable and was evaded, with no such decision | People, on evidence. It is never inferred from the information supplied |
 
 "Inapplicability is not an exemption." An inapplicable obligation was
@@ -778,7 +778,7 @@ conditions only. The same three outcomes hold for an item that advises.
   disappears without a trace.
 - An *undetermined* item is in the answer, marked, with the open condition
   and what its author wrote. **Decided**
-  ([ruling D3](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d3--undetermined-applicability)):
+  ([ruling D3](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d3--undetermined-applicability)):
   "Preserve uncertainty explicitly. Do not silently discard potentially
   applicable obligations when information is insufficient. Equally, do not
   automatically treat undetermined applicability as established
@@ -805,20 +805,20 @@ the knowledge declare, under a grammar that knows nothing of any domain
 
 A binding item is never left out because its suitability is in doubt:
 suitability does not remove an obligation, and the absence of suitability
-does not create a prohibition. **Decided** ([direction of 12 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 1):
+does not create a prohibition. **Decided** ([direction of 12 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 1):
 "Suitability does not imply obligation. Unfavourable circumstances do not
 automatically imply prohibition." That suitability does not remove an
 obligation is this page's reading of it (**Candidate**).
 
 *Adoption and operational applicability are separate* (**Decided**,
-[ruling D4](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d4--adoption-and-operational-applicability)). "An adopted artefact may remain part of an established
+[ruling D4](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md#d4--adoption-and-operational-applicability)). "An adopted artefact may remain part of an established
 Charter without pertaining to every activity. Changing activities need
 not change the activation." Scenario S-3 below and the
-[worked example](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#example) show
+[worked example](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/knowledge-establishment-and-guidance.md#example) show
 it.
 
 The rulings settle meaning. **Decided**
-([applicable-environment semantics](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md),
+([applicable-environment semantics](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-applicable-environment-semantics.md),
 closing instruction): "Do not interpret these rulings as approval of a
 particular schema, facet grammar, migration mechanism or API change." How
 the existing service's behaviour changes, where it admits without a mark an
@@ -844,7 +844,7 @@ never reported as any of them.
   claims no currency.
 
 *Guarantee asked.* The
-[applicable expectations](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guarantees.md#applicable-expectations)
+[applicable expectations](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guarantees.md#applicable-expectations)
 guarantee, with two clauses added: an item that is in the answer only
 because another points to it says so and is never presented as selected;
 and a requirement that is not met is said, not passed over.
@@ -857,7 +857,7 @@ reference is computed; whether the asker is a person reading a page.
 *Purpose.* Where two expectations that bind cannot both be met, the
 conflict reaches someone who may judge it. It is not settled by the
 performer, by a tool or by reading order (**Candidate**). **Decided**
-([disposition of 11 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-disposition-2026-12-11-hidden-treasure.md),
+([disposition of 11 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-disposition-2026-12-11-hidden-treasure.md),
 section 3.2): "Surface unresolved conflicts for appropriate judgement."
 
 ```mermaid
@@ -912,14 +912,14 @@ neither item touches is not held.
 *Fails or is interrupted when.* The referral is not answered: authority
 stays where it was. The coordinator goes away: the open question is an
 outstanding obligation and passes with the role
-([information ownership](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/information-ownership.md#who-is-the-authority-for-what)).
+([information ownership](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/information-ownership.md#who-is-the-authority-for-what)).
 
 *Guarantee asked.* No performer is left bound by two expectations it
 cannot both meet without the conflict having been stated to someone who
 may judge it.
 
 *Limit.* It rests on the one scenario behind the
-[rules of combination](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/contextual-governance.md#rules-of-combination).
+[rules of combination](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/contextual-governance.md#rules-of-combination).
 
 #### K-5. What applies changes while work is under way
 
@@ -958,8 +958,8 @@ before it says anything: it sends the notice X-40 and the fact X-18, and
 the offering sends neither.
 
 *Meaning.* **Decided**
-([interview of 1 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-interview-2026-12-01.md), question 5:
-"Intended: governance is live"; [direction of 8 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-08-charter-cartography.md), work package D:
+([interview of 1 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-interview-2026-12-01.md), question 5:
+"Intended: governance is live"; [direction of 8 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-08-charter-cartography.md), work package D:
 "Do not assume universal revision pinning or universal immediate
 adoption."). Read here as: taking a
 revision up at once is a standing decision that an authority holder may
@@ -974,7 +974,7 @@ coordinator's.
 *A change has a scope.* Work the change does not touch is not reassessed.
 Evidence gathered earlier remains evidence of what it showed.
 
-*Four things about a revision* (**Decided**, [the Architect's revised rulings of 12 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), N3).
+*Four things about a revision* (**Decided**, [the Architect's revised rulings of 12 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md), N3).
 "Distinguish availability of offering revisions, authorised adoption of
 revisions, operational use of established governance and preservation of
 historical evidence. Deployment-level availability control and
@@ -982,14 +982,14 @@ consumer-level revision adoption are complementary responsibilities."
 X-31 concerns the first, X-78 the second, K-3 the third and K-6 the
 fourth.
 *Direction, as relayed* (the delegate's fuller afternoon response; see
-[Sources](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#sources)): "Publication of a third edition does not by itself
+[Sources](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/domain/guidance-collaborations.md#sources)): "Publication of a third edition does not by itself
 mean an organisation adopted it in place of its second edition.
 Explicitly established live-update policies may legitimately choose that
 behaviour; the architecture must not silently equate publication with
 adoption in every case."
 
 *Recipes.* Whether work in flight keeps the recipe revision it began with
-is [open](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter).
+is [open](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 "At a stated boundary" is where that question would be answered.
 
 *Fails or is interrupted when.* Nobody was told: the next answer carries a
@@ -1028,7 +1028,7 @@ sequenceDiagram
     Note over Rd: Whether the old evidence assures anything now is a separate judgement
 ```
 
-*Meaning.* Four things stay distinct (**Decided**, [direction of 1 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-01-wayfinder-and-charter.md#3-live-governance-and-historical-reproducibility),
+*Meaning.* Four things stay distinct (**Decided**, [direction of 1 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-01-wayfinder-and-charter.md#3-live-governance-and-historical-reproducibility),
 section 3): what applies now, what applied then, the evidence of what was
 done, and the recipe the work followed. The direction's fourth is "The
 definition of the Mission being undertaken"; reading it as the recipe is
@@ -1081,7 +1081,7 @@ Recipes, with the force governance gave them.
 revision. It does not turn applicability into compliance. It does not ask
 that the answer be shaped around its own lifecycle, state names, storage
 or start-up. It does not treat "could not ask" as "nothing applies". It
-need not own or publish what it consumes. **Decided** ([direction of 12 December 2026](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 3): "Do not assume that the tool consuming an intellectual artefact must own or publish that artefact."
+need not own or publish what it consumes. **Decided** ([direction of 12 December 2026](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 3): "Do not assume that the tool consuming an intellectual artefact must own or publish that artefact."
 
 *What resolution does not do.* It does not know the coordinator's
 arrangement. It does not read the environment, judge suitability, progress
@@ -1089,4 +1089,4 @@ work, block it or record it. It does not need the coordinator to exist.
 
 *Guarantee asked.* For each kind of governance information a consumer
 keeps, it can be told which representation is authoritative
-([INV-03](https://github.com/spec-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/invariants.md)), and it is never the consumer's copy.
+([INV-03](https://github.com/open-kitty/wayfinder/blob/dcc4f32c7c65c433d609ceddb9f68e92ab39988a/docs/architecture/invariants.md)), and it is never the consumer's copy.

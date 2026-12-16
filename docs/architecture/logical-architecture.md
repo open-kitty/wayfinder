@@ -326,7 +326,7 @@ with ADR-0005):
   and is reported as extensive and tested (envelope, conformance
   fixtures, a bounded version pin); it is evidence, and it does not
   supply the meanings
-  ([reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#f-across-domains)). Core is not required to
+  ([reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#f-across-domains)). Core is not required to
   conform to an intended Events contract that has not been sufficiently
   described
   ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
@@ -367,7 +367,7 @@ boundary of all operational coordination.
   [the Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md):
   the standing of the responsibilities and the two readings of custody.
 - The design the present set comes from:
-  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
   the durable record of those decisions.
 - [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md):
@@ -385,6 +385,6 @@ boundary of all operational coordination.
   Several of them also name existing software, which is a different
   thing.
 - How this page was reconciled, and the page as it stood before:
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md).
+  [founding solution architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md).

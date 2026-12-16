@@ -29,7 +29,7 @@ related:
 > [!NOTE]
 > **Draft, adapted.** Adapted by an agent on 5 December 2026 from the writing
 > pack's persona `writing-audience-software-engineer`
-> ([`spec-kitty-open-packs@88c38e6`, `packs/writing/assets/audiences/software_engineer.md`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/88c38e6/packs/writing/assets/audiences/software_engineer.md)).
+> ([`spec-kitty-open-packs@88c38e6`, `packs/writing/assets/audiences/software_engineer.md`](https://github.com/open-kitty/open-packs/blob/88c38e6/packs/writing/assets/audiences/software_engineer.md)).
 > The pack persona describes an engineer adopting agentic tooling. This
 > adaptation keeps its shape and describes the same engineer as a reader of
 > Wayfinder. The Architect approved it on 5 December 2026.

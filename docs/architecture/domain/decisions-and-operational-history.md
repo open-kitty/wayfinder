@@ -293,7 +293,7 @@ distinction in the table guards the other side: a decision moment for
 every tactical choice trains the holder to assent without reading.
 
 **Beside the existing decision-point contract.** *Evidence, not intended
-architecture:* `spec-kitty/spec-kitty-events` at
+architecture:* `open-kitty/spec-kitty-events` at
 `86df42496c945afbc9cf9c55063edcb431db72ed` (package version 11.5.1),
 `src/spec_kitty_events/decisionpoint.py`, `decision_moment.py` and
 `docs/events/review-audit-decisions.md`, read by a research agent of
@@ -505,12 +505,12 @@ For exchanges between domains, the same distinctions are applied on the
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md),
   8 December 2026: the same concern stated for engineering practice.
 - Evidence for the F7 case:
-  [Hidden Treasure, operational evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md),
+  [Hidden Treasure, operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md),
   finding F7 and probe P-5, reproduced by execution against
-  `spec-kitty/spec-kitty` at commit
+  `open-kitty/spec-kitty` at commit
   `b7b31eceeb1a84342a4707726191bd95f5b69356`. One implementation, one
   commit, mechanical reviews; the probe did not test a stray change that
   causes no conflict.
 - How this page was reconciled, and the earlier text
-  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/decisions-and-operational-history.md)):
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  ([revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/decisions-and-operational-history.md)):
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

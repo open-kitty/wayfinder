@@ -35,7 +35,7 @@ related:
 > specification or release decision." It sets priorities and direction. It
 > authorises no implementation, remediation or architectural ratification.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 ## How it relates to other records
@@ -55,7 +55,7 @@ The record is linked here, not restated elsewhere.
 - **Section 4 names failures the trial recorded:** synthetic answers, skipped
   questions, assumed technical choices and implementation anchoring. The
   evidence is in the
-  [trial record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md).
+  [trial record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md).
 - **Section 5 is consistent with the strategic direction** that Charter
   matures before composition ([strategic direction](../plans/strategic-direction.md)),
   and with ADR-0004 (Core adapts to the intended contracts). It does not

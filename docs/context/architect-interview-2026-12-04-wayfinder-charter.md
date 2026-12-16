@@ -16,7 +16,7 @@ related:
 # Architect's answers in the Wayfinder charter discussion
 
 The agent session that proposed a charter for Wayfinder (pull request
-[#7](https://github.com/spec-kitty/wayfinder/pull/7)) is interviewing the
+[#7](https://github.com/open-kitty/wayfinder/pull/7)) is interviewing the
 Architect about Wayfinder's intended ways of working. The Architect set the
 rules for the discussion
 ([direction](./architect-direction-2026-12-03-charter-proposal.md), section 5).
@@ -26,7 +26,7 @@ adoption of the entire Charter."
 The questions are summarised. The answers are the Architect's words, or the
 option the Architect chose. The page is extended as the discussion proceeds.
 It is a source record and is not edited to track later decisions. On the Architect's instruction of
-7 December 2026 ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+7 December 2026 ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 advisers' designations are replaced by neutral phrases in square brackets; the
 images are kept unchanged. **No charter is adopted by any answer here.**
 

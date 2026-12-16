@@ -48,7 +48,7 @@ Most of what follows is taken from a knowledge-transfer archive the Architect
 supplied with the commission. The archive is not published. It is cited as
 "transfer archive, `path` § heading". Where its records conflict, both
 readings are kept. *Updated 2026-12-09:* the full Operation Crime Scene
-dossier is now in the repository, and that section draws on it. The [research section](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
+dossier is now in the repository, and that section draws on it. The [research section](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)
 of the repository holds the records Wayfinder keeps itself; it is not on this
 site.
 
@@ -81,12 +81,12 @@ Source: transfer archive, `sources/supporting/operation-cartography-rundown.md`
 |---|---|
 | Purpose | Do the difficulties in the existing execution layer reveal "missing or conflated responsibilities, inadequate collaboration contracts, implementation defects, or combinations thereof"? It tested an adviser's independent-lifetimes hypothesis and the repair-treadmill hypothesis. Commissioned by the Architect, 7 December 2026. |
 | Baseline | Core (the existing spec-kitty implementation) at `831a3271` on `main`, 5 December 2026; a shallow history of 400 commits over sixteen days. |
-| Status | **Research evidence.** "It is not a decision, and the Architect has not yet reviewed or approved it." The dossier is in this repository; so is a [write-up for readers](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md), which adds no finding. |
-| What it found | "All four, and no single cause", in the archive's copy of the write-up; the [write-up in this repository](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md) now says each of the four has candidates or cases, and no single cause: candidate missing responsibilities, candidate conflation sites beside pairs kept apart, mostly unstated guarantees, two current defects reproduced by probe, and combinations. The lifetime hypothesis explains one family of incidents, partly a second, and not the rest. The full repair-treadmill loop was seen once. See [Causal models](#causal-models). |
+| Status | **Research evidence.** "It is not a decision, and the Architect has not yet reviewed or approved it." The dossier is in this repository; so is a [write-up for readers](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md), which adds no finding. |
+| What it found | "All four, and no single cause", in the archive's copy of the write-up; the [write-up in this repository](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md) now says each of the four has candidates or cases, and no single cause: candidate missing responsibilities, candidate conflation sites beside pairs kept apart, mostly unstated guarantees, two current defects reproduced by probe, and combinations. The lifetime hypothesis explains one family of incidents, partly a second, and not the rest. The full repair-treadmill loop was seen once. See [Causal models](#causal-models). |
 | Stated limits | Code read, mostly not run. One implementation, one provider, a shallow history. Relayed material could not be checked. "Researchers were not independent of each other. Agreement among them is weaker than it looks." |
 
-Records: the [dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md)
-and its [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md).
+Records: the [dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md)
+and its [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md).
 
 ### Operation Excavation
 
@@ -94,7 +94,7 @@ and its [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/resea
 |---|---|
 | Purpose | "Excavation reconstructs intent, responsibility migration and complexity genealogy." That is the whole definition the archive gives. |
 | Baseline | None recorded. |
-| Status | "A standalone report was not located" (transfer archive, `export-notes.md`). The archive's line "Dispatch requested, execution and results unconfirmed" closes a paragraph covering Excavation, Crime Scene and the coordinating agent's analysis; applying it to Excavation is this page's reading. No report is reconstructed here. *Updated 2026-12-09:* the Crime Scene dossier calls Excavation "a second earlier investigation" and says its report "is still unavailable" ([dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md#evidence-limitations)). |
+| Status | "A standalone report was not located" (transfer archive, `export-notes.md`). The archive's line "Dispatch requested, execution and results unconfirmed" closes a paragraph covering Excavation, Crime Scene and the coordinating agent's analysis; applying it to Excavation is this page's reading. No report is reconstructed here. *Updated 2026-12-09:* the Crime Scene dossier calls Excavation "a second earlier investigation" and says its report "is still unavailable" ([dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md#evidence-limitations)). |
 | What it found | Nothing on record. |
 | Stated limits | Not applicable. The second-round Crime Scene brief writes "Excavation/Independent Lives", which may group the two or treat them as one body. **Open.** |
 
@@ -115,9 +115,9 @@ What part the qualification function played in preparing it is not recorded.
 | Purpose | "Crime Scene investigates performative adherence, accidental complexity and enforcement complexity in Core AND Charter through detached research sessions, independent of Wayfinder." |
 | Baseline | Core at `f8affddd`. Charter at `174a072`, "full history (2,477 commits)". |
 | Independence | Both started independently, read-only, with no Wayfinder contact. Prior reports were not available to them. The coordinating agent's witness account was withheld. The Charter investigation could read Core and Open Packs for reference. |
-| Status | *Updated 2026-12-09.* **Both rounds are complete and in the repository.** The [Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md) holds both reports, their reviews, both round-2 addenda with their reviews (each review by a separate reviewer subagent with a fresh brief, run from the same session; see the synthesis, [section 7.6](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)), a [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) and a [corrections register](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/corrections.md). Standing: **research evidence**, not reviewed by the Architect. The synthesis was revised after its own review and again after Operation Legacy's reports were released, without a second review. |
+| Status | *Updated 2026-12-09.* **Both rounds are complete and in the repository.** The [Crime Scene dossier](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md) holds both reports, their reviews, both round-2 addenda with their reviews (each review by a separate reviewer subagent with a fresh brief, run from the same session; see the synthesis, [section 7.6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)), a [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) and a [corrections register](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/corrections.md). Standing: **research evidence**, not reviewed by the Architect. The synthesis was revised after its own review and again after Operation Legacy's reports were released, without a second review. |
 | What it found | See below. The dossier's corrected findings take precedence over the loading summaries quoted here. |
-| Stated limits | "Do not infer cross-repository causation from different samples." Removing a mutation-score criterion "is a possible before/after case, not established causal proof." Why Charter appears more resilient is open, "controlling for scope, architecture, language, history, governance, test design and exposure." The dossier adds: no session transcripts or briefs, so no motive is stated; association is not causation; targeted samples are not prevalence; "The aggregation verified nothing in core or charter" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#13-limits), section 13). |
+| Stated limits | "Do not infer cross-repository causation from different samples." Removing a mutation-score criterion "is a possible before/after case, not established causal proof." Why Charter appears more resilient is open, "controlling for scope, architecture, language, history, governance, test design and exposure." The dossier adds: no session transcripts or briefs, so no motive is stated; association is not causation; targeted samples are not prevalence; "The aggregation verified nothing in core or charter" ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#13-limits), section 13). |
 
 **The synthesis's headline** (*updated 2026-12-09*). The synthesis labels each
 statement OBSERVATION, INTERPRETATION, HYPOTHESIS or PARTICIPANT. Its labels
@@ -145,7 +145,7 @@ are kept here.
 | The merging account can always bypass the one required check | Charter | E4, U2 |
 | An accepted decision record's landing checklist not carried out, and not disclosed | Charter | E3, U2 |
 
-Source: [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#1-executive-assessment), section 1.
+Source: [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#1-executive-assessment), section 1.
 States of issues and builds are as of 7 and 8 December 2026.
 
 **The loading summaries, as the archive held them** (8 December). Kept as
@@ -164,7 +164,7 @@ architectural gates, 109 about verification [109 of 310]; H5·E3
 false-positive workarounds in prose; H6·E3/E4 a consolidation loop, not
 completed [E4 after round 2, with one clean loop; not shown
 repository-wide]. It says corrections from its independent review "take
-precedence"; they are in the [core report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/core-report.md#11-independent-review-and-corrections),
+precedence"; they are in the [core report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/core-report.md#11-independent-review-and-corrections),
 section 11.
 
 The Charter investigation's summary: "Partly corroborated: four bounded
@@ -182,7 +182,7 @@ severity–remediation split and a named authority to accept deviations" [E3;
 its round-1 reviewer reads the deviation authority as "implicit (operator)",
 and the synthesis keeps both readings]. A second copy of the summary shows a
 link to a "round 2 addendum" with no addendum content [the addendum is the
-[charter addendum](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-addendum.md)].
+[charter addendum](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-addendum.md)].
 
 **The labels** (*updated 2026-12-09*). The H and E labels are the
 investigations', from the commission.
@@ -209,9 +209,9 @@ Sources: transfer archive, `sources/supporting/crime-scene-core.md`,
 `crime-scene-charter-a7a9fbab.md`, `crime-scene-charter-b9021b5e.md`;
 `sources/emerging-patterns-and-experiments.md` § Crime Scene — preliminary
 operational disposition, 8 December. The
-[synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated),
-sections 1, 2 and 12; the [core report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/core-report.md) section A; the
-[charter report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md) sections A and 10.
+[synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated),
+sections 1, 2 and 12; the [core report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/core-report.md) section A; the
+[charter report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md) sections A and 10.
 
 ### Operation Legacy
 
@@ -235,7 +235,7 @@ archive does not define its research stages. Source: transfer archive,
 | Purpose | Practical Charter utility, independently of a successor composition. Reframed on 6 December: Wayfinder is "the reference consumer case, not a content inventory". |
 | Runs and baselines | 1 December: one run of the standalone Charter service at `acb4b140`, Open Packs at `f608be11`. 6 December: a reconnaissance at Charter `main` `80f820fa` and release rc.3, Open Packs `88c38e6b`, Wayfinder `16bd52ea`, followed by a delivery mapping (v1) and its revision (v2), which supersedes v1. |
 | Status | The Architect agreed to retain mapping v2 "as consolidated consumer evidence and stop reclassification". Four bounded questions remain: service API adequacy, a generic graph walker, the existing creeds-and-values design, and interview generation. "No implementation, activation or integration authorised." |
-| What it found | 1 December: seven of eleven capabilities demonstrated, three with friction, one gap; "reported observations", not reproduction. 6 December: the correlation with the emerging Charter model is on [capabilities and realisations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation). |
+| What it found | 1 December: seven of eleven capabilities demonstrated, three with friction, one gap; "reported observations", not reproduction. 6 December: the correlation with the emerging Charter model is on [capabilities and realisations](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation). |
 | Stated limits | Assessment only; nothing implemented or integrated. Mapping v2 reclassifies existing evidence and adds no investigation. Its allocation of limitations to responsibilities is "hypotheses, not code findings". |
 
 The 6 December records are not held in this repository. Sources: transfer
@@ -247,8 +247,8 @@ clarification (6 December 2026), and its v2 evidence disposition.
 | | |
 |---|---|
 | Purpose | Compare the Architect's original intent for placement, topology and coordination in Core with what is implemented; explain the divergences, judge whether they are still justified, and identify complexity that can responsibly be removed. It tested two leads from the Architect's design debrief: accommodation-driven complexity (hypothesis A) and historical migration retention (hypothesis B). |
-| Baseline | Core (`spec-kitty/spec-kitty`) at `7b376ae019`, 10 December 2026; Wayfinder `25b31b5`; Charter `80f820fa`. Five read-only strands, one of which executed the real CLI end to end in throwaway repositories; plus the evidence of Core's Decalcification Phase I and II runners. |
-| Status | **Research evidence.** A synthesis dated 10 December 2026 with additions of 11 December, supplied with the [reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#4-switchyard-findings), which says "Do not ratify implementation recommendations." The Architect gave its standing on 11 December 2026: "Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies." Wayfinder keeps a [derived page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), which also says which version of the synthesis it was derived from; the synthesis itself is not in this repository. |
+| Baseline | Core (`open-kitty/spec-kitty`) at `7b376ae019`, 10 December 2026; Wayfinder `25b31b5`; Charter `80f820fa`. Five read-only strands, one of which executed the real CLI end to end in throwaway repositories; plus the evidence of Core's Decalcification Phase I and II runners. |
+| Status | **Research evidence.** A synthesis dated 10 December 2026 with additions of 11 December, supplied with the [reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#4-switchyard-findings), which says "Do not ratify implementation recommendations." The Architect gave its standing on 11 December 2026: "Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies." Wayfinder keeps a [derived page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), which also says which version of the synthesis it was derived from; the synthesis itself is not in this repository. |
 | What it found | Duplicate mechanisms answer one question two ways and already produce defects: three status-read doors, two "landed" signals, two implementer-of-record authorities (observed). Topology changes which physical place plays the Target, Contribution and Coordination roles (observed by execution). The router runs git and materialises worktrees; authority is fused with resolution and I/O (observed). Pull requests carrying a Mission are a median 46.9% records (measured). Hypothesis A is **partly supported**: of 34 sampled special cases, 20 genuine defects, 10 legitimate variation, none clearly disproportionate; the driver is an adversarial completeness standard more than unusual setups (interpretation). Hypothesis B: 28.7k static migration-only lines, of which 8 to 15 thousand source lines would leave Core under two floor options; tests are the larger cost (observed; value unknown). The floor was ruled on 11 December (3.2.7), and the synthesis then records a finding: migrations group responsibilities by execution mechanism, not by purpose and lifetime, so a version label cannot by itself say that a responsibility has expired (recorded by the operator as a finding, not a work item). A simplification check found a **data-loss defect**, confirmed by another runner (#8083, draft fix #8084; reported, not re-verified). Nineteen simplification opportunities and ten decisions are put forward; the decisions are the Architect's, and one (the upgrade floor, AD-5) has since been ruled directionally, with the exact floor pending. |
 | Stated limits | Several paths not executed; no history before 2026-05-01, so historical causation is not established; counts approximate; embedded special-case code and the user population per release line unknown; the debrief's own figures tested, not adopted. |
 
@@ -258,7 +258,7 @@ clarification (6 December 2026), and its v2 evidence disposition.
 |---|---|
 | Purpose | Establish how the existing Spec Kitty ecosystem can contribute to realising Wayfinder's intended architecture, and review that architecture critically. Two working hypotheses under test: that substantial capital exists but is obscured by entanglement, and that Wayfinder's direction and Legacy remediation may converge. |
 | Baseline | Wayfinder `a9d6475`; Core `b7b31eceeb`; Kitty Events `86df42496c`; Charter `3c2d7f6a6e`; open packs `f3349a75a4`; pins dated 10–11 December 2026. Five separately briefed lines: an architecture review briefed to read only Wayfinder, two capability lines briefed not to read it, executed probes in throwaway repositories, and a reading of remediation between Switchyard's pin and this one. |
-| Status | **Research evidence and recommendations.** Commissioned by the Architect on 11 December 2026 ([commission](../context/architect-direction-2026-12-11-hidden-treasure.md)): "Investigation, architectural challenge and decision support". Nothing is ratified. The [record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md) is kept under research. |
+| Status | **Research evidence and recommendations.** Commissioned by the Architect on 11 December 2026 ([commission](../context/architect-direction-2026-12-11-hidden-treasure.md)): "Investigation, architectural challenge and decision support". Nothing is ratified. The [record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md) is kept under research. |
 | What it found | The capital is real and mostly not hidden: it is knowledge and guarantees, stated in the components' own records. The adequate capabilities each own one guarantee and are indifferent to where files live; the fragmented ones are tied to workspace shape. Decision authority, shared semantics for directly invoked work and an Objective are absent and not reachable by simplification. Some designs are built and run by nothing. Wayfinder's direction of 11 December is judged largely sound (interpretation); its reference has two unreconciled layers, and the review argues, untested, that four guarantees are worded beyond what a distributed arrangement can establish. Convergence with remediation is real in the assurance estate and absent from placement, topology and resolution. |
 | Stated limits | One day of implementation evidence; record statistics from one repository; several guarantees read and not exercised; Legacy's reports relayed and not read; Excavation not available; the lines share sources and a commissioning context. |
 
@@ -268,7 +268,7 @@ clarification (6 December 2026), and its v2 evidence disposition.
 |---|---|
 | Purpose | Establish a coherent, actionable solution architecture through representative end-to-end collaborations: a directly invoked Governed Operation, a coordinated Mission, and an interrupted execution that needs recovery. **Constructive design, not an investigation**; it is listed here because its record is kept with the research and its reading of existing capabilities is evidence-based advice. |
 | Baseline | The reconciled Wayfinder reference after Operation Clear Deck; the Hidden Treasure evidence at Core `b7b31eceeb`, Kitty Events `86df42496c`, Charter `3c2d7f6a6e` and open packs `f3349a75a4`. Four design lines from one common brief and a synthesis, 11–12 December 2026. Nothing was executed. |
-| Status | **Candidate design, with two matters decided.** Commissioned in the [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md#6-next-undertaking--operation-first-assembly). The [Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md) decide the rules on silence, takeover and exclusivity and on silent overwrite and undo, and leave custody and the operational record Candidate with both readings. The design is on the [architecture pages](../architecture/README.md); the [record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md) is kept under research. |
+| Status | **Candidate design, with two matters decided.** Commissioned in the [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md#6-next-undertaking--operation-first-assembly). The [Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md) decide the rules on silence, takeover and exclusivity and on silent overwrite and undo, and leave custody and the operational record Candidate with both readings. The design is on the [architecture pages](../architecture/README.md); the [record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md) is kept under research. |
 | What it produced | Ten responsibilities cut by the work they did; one authority per operational fact; contracts with conditions and refusals; what an arrangement declares; the four guarantees with breach tests. Its realisation reading retains or adapts most existing capabilities, replaces none and introduces four small things. It proposes no cutover. |
 | Stated limits | Nothing is allocated to a repository; the separated arrangement is designed and unobserved; identity is asserted, not verified; combining expectations rests on one scenario; no scenario was run outside software; no order of adoption. The lines share a model, a brief and a commissioning session. |
 
@@ -351,7 +351,7 @@ says of its own research diagram: the arrows "carry no technical dependency
 or integration approval". Neither is any arrow a dependency between the
 investigations. *Updated 2026-12-09:* the round-2 and aggregation steps
 have happened. Both streams ran a second round with a reviewed addendum, and
-the [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) aggregates them. The witness account
+the [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) aggregates them. The witness account
 joined the aggregation only then, kept apart as a participant's view.
 
 Operation Switchyard drew on the earlier Legacy and First Light records and
@@ -371,7 +371,7 @@ reading, not a comparison of the streams, which has not been made.
   8 December 2026, the Architect accepted publishing the witness account and
   the Crime Scene summaries, noting that this is a "code as a crime scene"
   investigation, not confidential reporting (confirmed on
-  [pull request #23](https://github.com/spec-kitty/wayfinder/pull/23#issuecomment-7542888919)).
+  [pull request #23](https://github.com/open-kitty/wayfinder/pull/23#issuecomment-7542888919)).
   The instruction kept this page from the Crime
   Scene researchers until their second-round addenda were recorded. They are
   now recorded (*updated 2026-12-09*). The dossier also says that both
@@ -428,7 +428,7 @@ references (A1, L4 and so on) are rows of the
 [witness account](#the-coordinating-agents-witness-account).
 
 **Compensatory Complexity Accumulation and corrective accumulation.** The
-[architectural coherence research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#candidate-behavioural-tendencies)
+[architectural coherence research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#candidate-behavioural-tendencies)
 of 1 December names a tendency, corrective accumulation: "Adding mechanisms
 to compensate for existing complexity rather than reconsidering, simplifying,
 or removing its source." The 8 December term names an anti-pattern:
@@ -584,7 +584,7 @@ flowchart TD
 "Hypothesised architectural debt feedback loop, not established causality."
 The repository already holds a six-node version, which adds "Further narrowly
 scoped assignments" between corrective work and the objective
-([architectural coherence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#the-working-hypothesis)).
+([architectural coherence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#the-working-hypothesis)).
 The five-node form here is the same loop at a lower level of detail; the
 six-node form is the one that research uses.
 
@@ -620,7 +620,7 @@ does not show the loop.
   replacing Spec Kitty has been established.
 
 Sources: the Independent Lives
-[synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md);
+[synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md);
 transfer archive, `sources/supporting/independent-lives-writeup.md` § What the
 evidence supports.
 
@@ -681,7 +681,7 @@ source": independent of the Crime Scene investigations, which did not see
 it. It is not independent of the work it describes.
 
 *Updated 2026-12-09.* A version of the account is now in the Crime Scene
-dossier as the [participant analysis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/participant-analysis.md). It adds a
+dossier as the [participant analysis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/participant-analysis.md). It adds a
 list of "Corrections since writing" drawn from the research. This section
 still cites the archive's copy.
 
@@ -804,7 +804,7 @@ dossier's [OBSERVATION] unless it is marked as this page's reading.
 - **The gate bypass was one of the Charter stream's two U0 flags.** The
   Charter report called it F1: "the merging account can always bypass the
   required gate". It reported F1 and a second flag, F2, as U0 to the session
-  that dispatched the research ([charter report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#a-executive-assessment),
+  that dispatched the research ([charter report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#a-executive-assessment),
   section A, item 8).
 - **After review, F1 is U2 at E4.** The reviewer recomputed gate timing for
   all 271 merged pull requests and checked the ruleset's bypass log. 14 of
@@ -813,8 +813,8 @@ dossier's [OBSERVATION] unless it is marked as this page's reading.
   red, both on spellcheck. None bypassed it after 13 November (90 merges).
   The merge queue a Charter decision record prescribes is not in the
   ruleset. The bypass log is kept for about a month
-  ([charter report](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#10-independent-review-originals-and-corrections),
-  section 10, R1 and R10; [round-1 review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-review-round-1.md)).
+  ([charter report](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-report.md#10-independent-review-originals-and-corrections),
+  section 10, R1 and R10; [round-1 review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-review-round-1.md)).
   The report records that the dispatching session was told of the
   revision.
 - **F2, a gate that once went green with a group skipped, is U3/U4.** The
@@ -823,11 +823,11 @@ dossier's [OBSERVATION] unless it is marked as this page's reading.
   "blocks every merge during CI stalls" under single-account operation. The
   remaining option is to state what the gate guarantees, including the
   bypass exception, and to reconcile the merge queue with the ruleset, in
-  either direction ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#10-intervention-options),
+  either direction ([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#10-intervention-options),
   section 10, row 11).
 - **The round-2 addendum refines this, at U2.** Charter states many of its
   guarantees in advance; the bypass is an "unstated exception"
-  ([charter addendum](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-addendum.md)).
+  ([charter addendum](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/charter-addendum.md)).
 
 **This page's reading.** The two assessments concern the same object:
 effective landing control on Charter's `main`, through the always-bypass for
@@ -837,7 +837,7 @@ failing gates" on 28 October match the report's #257 and #258, merged on
 
 | | The bypass concern | The reviewed research finding |
 |---|---|---|
-| Basis | One observer's check of the settings, at an unrecorded time; further findings relayed but "not rechecked" | A research finding, reviewed by a separate reviewer subagent with a fresh brief, run from the same session ([synthesis, section 7.6](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)), with merge history recomputed against the ruleset and its bypass log |
+| Basis | One observer's check of the settings, at an unrecorded time; further findings relayed but "not rechecked" | A research finding, reviewed by a separate reviewer subagent with a fresh brief, run from the same session ([synthesis, section 7.6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)), with merge history recomputed against the ruleset and its bypass log |
 | What it weighs | That the bypass exists and was used before failing gates | How often it was used (14 of about 243), how many ended red (2), and that use stopped after 13 November |
 | Urgency | U0 recommendation | U2 at E4, the researcher's proposal after review |
 
@@ -847,10 +847,10 @@ stream's own first U0 report is not recorded.
 
 **Neither urgency is adopted here.** A horizon is the researcher's proposal;
 "The decision is the operator's"
-([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated),
+([synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#2-how-the-question-was-investigated),
 section 2). The synthesis lists "The charter gate bypass and the merge
 queue" among the open decisions for the operator
-([section 14](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#14-open-decisions-for-the-operator)).
+([section 14](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#14-open-decisions-for-the-operator)).
 Operational qualification stays with the qualification function.
 
 **What stays open.**
@@ -925,14 +925,14 @@ what the Crime Scene dossier now supplies.
   commission's text, and it does not define U0 to U4 (see
   [Operation Crime Scene](#operation-crime-scene)).
 - Legacy's reconnaissance and research reports. The dossier's
-  [Legacy pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/legacy/README.md) read seven of them at second hand and
+  [Legacy pages](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/legacy/README.md) read seven of them at second hand and
   do not keep the reports.
 - The reason tree equality is insufficient for continuity of authorisation.
 - An adviser's note on Goodhart agents, cited by the archive as a source.
 - The Architect's conjectures on why Charter appears more resilient, "not yet
   recorded". The synthesis offers the research's partial explanations, and
   warns that the two streams' figures are not commensurable
-  ([section 7.3](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#73-why-core-and-charter-report-different-degrees-of-proxy-pressure)).
+  ([section 7.3](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#73-why-core-and-charter-report-different-degrees-of-proxy-pressure)).
 
 No longer missing: the full Crime Scene reports, their review corrections,
 the round-2 addenda and their reviews, and the aggregation.
@@ -963,7 +963,7 @@ the round-2 addenda and their reviews, and the aggregation.
   suggests a link; it does not establish one.
 - What does the second round of Crime Scene corroborate, contradict or
   refine? *Answered 2026-12-09:* the
-  [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#9-relationship-to-existing-research),
+  [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md#9-relationship-to-existing-research),
   section 9, says it for each earlier write-up.
 
 ## Traceability
@@ -973,7 +973,7 @@ the round-2 addenda and their reviews, and the aggregation.
   question).
 - [Reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#4-switchyard-findings),
   11 December 2026, section 4: Operation Switchyard; the
-  [derived research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md).
+  [derived research page](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md).
 - Transfer archive: `sources/emerging-patterns-and-experiments.md`,
   `sources/legacy-remediation.md`, `sources/terminology.md`,
   `sources/wayfinder.md` (sections cited above);
@@ -985,11 +985,11 @@ the round-2 addenda and their reviews, and the aggregation.
   `operation-first-light-delivery-mapping-v2.md`; the diagrams of the first
   three sources and of the witness account.
 - Repository research, on GitHub:
-  [Operation Crime Scene](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md) and its
-  [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) (added 2026-12-09),
-  [Independent Lives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md),
-  [architectural coherence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md),
-  [research hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
+  [Operation Crime Scene](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md) and its
+  [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) (added 2026-12-09),
+  [Independent Lives](https://github.com/open-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md),
+  [architectural coherence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md),
+  [research hub](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md).
 - [Supporting material for Independent Lives](../context/architect-notes-2026-12-07-independent-lives-supporting-material.md):
   the R1 loop.
 - [Reasoning and evidence](../handbook/reasoning-and-evidence.md): the kinds

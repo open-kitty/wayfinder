@@ -55,7 +55,7 @@ A contributor needs to know not only what they are trying to accomplish but
 also what must remain true while accomplishing it. Whether a lack of that
 orientation explains recurring architectural compromise is a working
 hypothesis under research, not a finding; see
-[architectural coherence under distributed execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
+[architectural coherence under distributed execution](https://github.com/open-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
 
 ## What the handbook reuses
 
@@ -68,5 +68,5 @@ It does not restate these; it points to them.
 | Scope, authority and architectural views | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | Who approves, and how | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | The question catalogue for design sessions | [Design session companion](../plans/design-sessions.md) |
-| The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
+| The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
 | Where semantic boundaries stand | [Logical architecture](../architecture/logical-architecture.md#semantic-boundaries) |

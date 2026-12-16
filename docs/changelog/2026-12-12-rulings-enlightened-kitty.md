@@ -72,6 +72,6 @@ work is under way separately and is not part of this change.
 - The designation surviving in three cited file names is replaced by
   "[designation]". The authority lines naming the Architect are kept, on
   the Architect's decision at landing
-  ([pull request #31](https://github.com/spec-kitty/wayfinder/pull/31#issuecomment-7653262612)).
+  ([pull request #31](https://github.com/open-kitty/wayfinder/pull/31#issuecomment-7653262612)).
 - Not checked: the content of the 14:22 CET clarification, which is
   relayed, not recorded.

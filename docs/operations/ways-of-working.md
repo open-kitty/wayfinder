@@ -295,7 +295,7 @@ rationale in proportion to their weight; pull requests, commits, source
 records and ADRs serve. Operational records may be brought into Wayfinder
 deliberately when they serve an architectural or research purpose, with their
 provenance and limits stated. The
-[proposed charter configuration](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)
+[proposed charter configuration](https://github.com/open-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)
 is a worked example.
 
 ## Attributing agent contributions

@@ -54,10 +54,10 @@ the first increment now depends on.
 |---|---|
 | **First Light** | Run on the Charter service by the First Light assessment of 2026-12-01: one assessment in one agent session, against a service built from Charter's main branch without Core. It is being recorded in the Charter repository. |
 | **Reported** | Told to this session by the dispatcher (the coordinator of the Charter work), and not verified here. |
-| **Research** | Read by [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md) in documents, contracts or source, or observed in Core's own Python charter. That research did not run the Charter service. |
+| **Research** | Read by [Operation Rosetta](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md) in documents, contracts or source, or observed in Core's own Python charter. That research did not run the Charter service. |
 | **Decision** | An accepted decision record of the named repository. A dagger (†) means "accepted, superseded in part". |
-| **Assessment** | Reported by the productivity stack's Charter triage and design preparation of 2026-12-12, at Charter `914d0e6` and its release candidate `v0.1.0-rc.3`, and kept in the [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md). Not re-verified here; its sessions were not independent of one another. |
-| **Check** | Read by the [direction check of 14 December 2026](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md) at Core `4b9b2852379b` and Charter `b03865580a35`. It read source, mostly through two sub-readers, and ran nothing. |
+| **Assessment** | Reported by the productivity stack's Charter triage and design preparation of 2026-12-12, at Charter `914d0e6` and its release candidate `v0.1.0-rc.3`, and kept in the [consolidated research transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md). Not re-verified here; its sessions were not independent of one another. |
+| **Check** | Read by the [direction check of 14 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md) at Core `4b9b2852379b` and Charter `b03865580a35`. It read source, mostly through two sub-readers, and ran nothing. |
 | **Triage** | From two triage debriefs of 14 December 2026, relayed and not held in this repository. Core issues were not readable by the Charter triager, long issue bodies were skimmed, and most verdicts came from sub-readers. |
 | **Ruled** | The Architect's [rulings of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md) on six recommendations, R-1 to R-6, with the qualifier used there. |
 | **Dispatch** | Detail from the dispatch of 14 December 2026 by the Architect's delegate that the rulings accept but do not restate, as summarised to this session. |
@@ -118,7 +118,7 @@ has the Architect's diagram. A fingerprint alone is not enough unless what it
 refers to stays retrievable. No mechanism is chosen.
 
 Charter's ADR-0033 (d6 and d7) decided project-level version pins and
-opt-in upgrades (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)),
+opt-in upgrades (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)),
 and the Charter team was asked to examine the difference. Charter's
 ADR-0085, accepted on 5 December 2026, now agrees with the direction:
 governance is live, a pack update applies at once, unless the active
@@ -128,7 +128,7 @@ version the service no longer holds is dropped on the next write and
 reported only as `droppedPins` or `pinNotHeld`; the notice that a Charter
 is outdated is not built; and a cited fingerprint cannot be resolved back
 to the guidance it covered, which ADR-0085 itself calls "a gap against the
-stated goal" (Assessment; [transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md), section D).
+stated goal" (Assessment; [transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md), section D).
 
 The same subject appears in two other places. First Light lists "update
 semantics" as a Charter product decision (section 3), and
@@ -181,7 +181,7 @@ today: Core's files are the authority until activation is routed to the
 service. For the state after routing they contradicted in words on which
 copy is the authoritative record, and on deployment topology. The passages
 are in
-[the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
+[the activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 The Architect's direction of 2026-12-01 is quoted in section 3. On the
 record, Charter's ADR-0084 has since followed that direction (Assessment). On deployment
 topology, the direction of 12 December endorses independent deployment.
@@ -222,7 +222,7 @@ it and now has direction: for a client that uses Charter on
 its own, which copy of the selected governance is the record. The activation
 records show that the two readings of the component records differ for such
 a client
-([section 4 (a)](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md#4-consequences)).
+([section 4 (a)](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md#4-consequences)).
 
 The Architect answered it as direction on 2026-12-01: "In a multi-user
 environment, the service wins by default. Though, in general: the service is
@@ -238,7 +238,7 @@ which copy is authoritative. The four things the Architect keeps apart are on
 the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
 
 Charter's own record ADR-0033 called the local file "the source of truth"
-(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
+(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
 Architect asked the Charter team to examine this and the other affected
 records, and to propose explicit supersession where necessary
 ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4).
@@ -287,7 +287,7 @@ These bear on the direction's conditions. None is a precondition.
 | What is the first increment? | **Decided** at closeout on 14 December: establishing project governance in Charter, consulting it and delivering the guidance to operational consumers ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). It supersedes the offering-read-first increment (R-3). The first dedicated non-software consumer stays open. | [Closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3); [D-14](./open-decisions.md#left-to-solution-design) |
 | What is the semantic collaboration contract with Charter, and where does force come from? | Open for further design (D-A, D-C). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Does the tool that consumes a workflow artefact own or publish it? | Not to be assumed (direction of 12 December). Ownership and portability are open (D-M). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
+| How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
 | What does work in flight see when governance changes? | Direction given (answer 5): it sees the change. Reproducing past work is open. | [Live governance](#live-governance); [agenda](./discussion-agenda.md) C5 |
 | Does a record of work cite the governance that applied? | Open. | Agenda C5 |
 | Where does Charter's serving stop and Harness Adaptation start? | Not drawn yet: "Let the experiment show" (answer 6). | [Experiment](./composition-experiment.md#what-to-record) |

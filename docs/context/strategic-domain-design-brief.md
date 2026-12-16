@@ -32,7 +32,7 @@ related:
 > beside the proposal. The PDF of the proposal that came with it is not
 > committed.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Wayfinder — Strategic domain design preparation

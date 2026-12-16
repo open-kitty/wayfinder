@@ -1153,7 +1153,7 @@ needs them.
   commission and both supplements agree word for word apart from the
   designations and the descriptions of two images. A branch may not
   persist; the hash is the reference.
-- Evidence, not intended architecture. `spec-kitty/spec-kitty-charter`
+- Evidence, not intended architecture. `open-kitty/spec-kitty-charter`
   at `0d08a187a71093e9760aeee81e12eaf6552f7d51`:
   `contracts/charter/paths/offering.yaml`,
   `contracts/charter/responses/OfferingUnreadable.yaml`,
@@ -1168,7 +1168,7 @@ needs them.
   0059, 0067 and 0087. The discussion package:
   `docs/plans/engineering-notes/open-book-d-discussion-package-2026-12-13.md`
   at pull request 762's head `c97ad35ccbba2a45756a6fd6902d5a18f0871798`.
-- Evidence, not intended architecture. `spec-kitty/spec-kitty-open-packs`
+- Evidence, not intended architecture. `open-kitty/open-packs`
   at `fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee`: the graph files under
   `packs/`; `packs/foundation/glossaries/spec-kitty-core.glossary.yaml`
   (the definition of enforcement);

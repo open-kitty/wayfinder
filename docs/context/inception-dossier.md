@@ -25,7 +25,7 @@ related:
 > founding source and is not edited to track later decisions; the pages that
 > elaborate it are listed in its `related` metadata.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 Dated 29 November 2026. Founding design baseline and productivity-stack hand-off.
@@ -323,13 +323,13 @@ absence of usage figures.
 
 ## 11 Founding documentation and publication
 
-Repository: `https://github.com/spec-kitty/wayfinder`. Public description: A compass
+Repository: `https://github.com/open-kitty/wayfinder`. Public description: A compass
 for architectural evolution. The authoritative architectural knowledge repository
 of the Spec Kitty ecosystem, defining its vision, quality attributes, invariants,
 and design direction to support coherent, independent evolution.
 
 **Doc Kitty conventions.** Follow
-`https://github.com/spec-kitty/doc-kitty/blob/main/docs/context/convention.md`.
+`https://github.com/open-kitty/doc-kitty/blob/main/docs/context/convention.md`.
 Use `docs/README.md` as root index, `context/` for purpose and terminology,
 `architecture/` for evidenced present design, `plans/` for future direction,
 `adr/` for decisions. Use section README indices, lowercase kebab-case filenames,

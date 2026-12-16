@@ -29,7 +29,7 @@ no ratification and no new gate.
 
 - **The commission**, as a source record under context, unchanged.
 - **The investigation record**, under
-  [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
+  [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
   an executive debrief and index; an architectural review of Wayfinder's
   reference; a capability assessment set against the existing capability
   view, with two evidence pages on what the ecosystem does at pinned
@@ -43,7 +43,7 @@ no ratification and no new gate.
   index, the changelog index and the site navigation.
 - The [research programme](../plans/research-programme.md#operation-hidden-treasure)
   has an entry for the operation.
-- [Domain questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#raised-by-the-commission-of-11-december-2026)
+- [Domain questions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#raised-by-the-commission-of-11-december-2026)
   has one paragraph pointing to the feedback. No question was added,
   renumbered or closed.
 

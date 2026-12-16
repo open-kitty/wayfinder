@@ -7,7 +7,7 @@ import { DOCS_DIR, sidebar } from './src/navigation.mjs';
 // The knowledge base is the docs/ tree at the repository root; this site/ project
 // only renders it. GitHub Pages serves a project site under /<repo>. SITE and BASE
 // can be overridden for a local preview at the domain root.
-const SITE = process.env.DK_SITE ?? 'https://spec-kitty.github.io';
+const SITE = process.env.DK_SITE ?? 'https://open-kitty.github.io';
 const BASE = process.env.DK_BASE ?? '/wayfinder';
 
 export default defineConfig({

@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Wayfinder knowledge base
-    url: https://github.com/spec-kitty/wayfinder/blob/main/docs/README.md
+    url: https://github.com/open-kitty/wayfinder/blob/main/docs/README.md
     about: Read the current architectural knowledge first; an issue requests consideration and approves nothing.

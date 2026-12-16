@@ -147,7 +147,7 @@ nothing about where work stands. Whether work has landed is read from a
 record of the landing, not from the presence of a branch or directory
 ([things that end separately](#things-that-end-separately)). The
 evidence is in the
-[reconciliation of the Evolutionary Bridge research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#d-placement).
+[reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#d-placement).
 
 For existing software products, supported upgrade, integrity and recovery
 guarantees stay binding through any change of placement
@@ -496,7 +496,7 @@ interrupting, refusing and recovering.
   [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
   answers 1 and 3. The design behind the Candidate statements on
   incorporation, operation intent, recovery and presence:
-  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+  [Operation First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [Reconciliation direction](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
   of 11 December 2026: the seven things kept apart; roles that may
   coincide or be distributed.
@@ -510,7 +510,7 @@ interrupting, refusing and recovering.
   I-07, I-08; journeys UJ-04, UJ-07 to UJ-09, UJ-11, UJ-13, UJ-14,
   UJ-16 and UJ-17 with their criteria.
 - How this page was reconciled, the earlier text
-  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/placement-and-lifetimes.md))
+  ([revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/placement-and-lifetimes.md))
   and the research behind it (Switchyard, Independent Lives, Hidden
   Treasure):
-  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  [Operation Clear Deck](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

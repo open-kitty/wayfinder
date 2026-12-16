@@ -21,7 +21,7 @@ related:
 ## Added
 
 - **Research evidence:
-  [Operation Crime Scene](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md).**
+  [Operation Crime Scene](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crime-scene/README.md).**
   It asks whether the existing Spec Kitty CLI and Charter service
   repositories show engineering practice optimised for observable proxies
   instead of their intended benefits. The dossier holds:
@@ -35,7 +35,7 @@ related:
     release-qualification effort, against the findings. Those reports are
     not kept in the repository.
 - **An entry in the
-  [research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#bodies-of-research).**
+  [research index](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#bodies-of-research).**
 
 ## Not changed
 

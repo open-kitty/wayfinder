@@ -28,7 +28,7 @@ in it is a proposal, except ADR-0001: pages are `draft`, and ADR-0002 is
   and a [glossary](../context/glossary.md) set out purpose and terms.
 - **Logical architecture.** Seven responsibilities and their
   [relationships](../architecture/logical-architecture.md), and the
-  [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md) of a generic,
+  [coordination semantics](https://github.com/open-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md) of a generic,
   configuration-driven Mission Engine.
 - **Candidate registers.** [Quality attributes](../architecture/quality-attributes.md)
   QA-01 to QA-13, [invariants](../architecture/invariants.md) INV-01 to INV-13 and

@@ -84,7 +84,7 @@ reviewed by anyone else.
 - The Architect confirmed, when the landing session asked, that the
   [record of the rulings](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)
   stands as the Architect's ruling
-  ([recorded on the pull request](https://github.com/spec-kitty/wayfinder/pull/50#issuecomment-7698052438)).
+  ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/50#issuecomment-7698052438)).
 - At landing, a reviewer compared the Decided and Accepted passages on the
   plans pages with the record. The limits are carried, and no text from
   before the rulings remains. Folded:

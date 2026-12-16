@@ -159,12 +159,12 @@ and by what means.
 
 Charter's own record, ADR-0033, is worded differently: the local file is "the
 source of truth" and the service holds a "written-through copy"
-(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
+(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
 Architect has asked the Charter team to examine that difference and others
 like it, to tell genuine contradictions from differences of terminology or
 implementation assumption, and to propose explicit supersession where it is
 needed ([direction](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
-[the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
+[the activation authority records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 
 *Updated 2026-12-08 (Evidence):* Charter's ADR-0084, reported by the transfer archive as accepted
 2026-12-05 (not verified in this repository), makes the service-stored activation the authoritative record. Charter's own
@@ -258,7 +258,7 @@ the contract has a real defect
 ## What research found
 
 Evidence, not guidance. The first two lines are from
-[Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md#1-the-picture-in-one-page)
+[Operation Rosetta](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md#1-the-picture-in-one-page)
 (2026-11-30), which did not run the service. The last two are from Operation
 First Light (2026-12-01), one assessment in one session, as reported in the
 [dependencies account](../../plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter).

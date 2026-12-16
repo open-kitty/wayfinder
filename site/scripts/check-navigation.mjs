@@ -8,7 +8,7 @@
  * generated from a folder are checked as they came out, not as they were
  * configured. Run it after `npm run build`:
  *
- *   node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+ *   node scripts/check-navigation.mjs dist --base /wayfinder --site https://open-kitty.github.io
  *
  * What it verifies:
  *   - every published page is in the sidebar exactly once, or is in the one
@@ -525,7 +525,7 @@ async function toolkit() {
 }
 
 function parseArguments(argv) {
-  const options = { dist: 'dist', base: process.env.DK_BASE ?? '/wayfinder', site: process.env.DK_SITE ?? 'https://spec-kitty.github.io', selfTest: false, printTree: false, treeOnly: false };
+  const options = { dist: 'dist', base: process.env.DK_BASE ?? '/wayfinder', site: process.env.DK_SITE ?? 'https://open-kitty.github.io', selfTest: false, printTree: false, treeOnly: false };
   const positional = [];
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];

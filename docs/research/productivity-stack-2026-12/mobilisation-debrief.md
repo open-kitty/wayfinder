@@ -28,7 +28,7 @@ related:
 > agents, sessions and roles are replaced by neutral phrases in square
 > brackets, and model names and session identifiers are withheld the same
 > way; file names in cited paths are treated the same way, as for earlier records ([pull
-> request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
+> request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > The text is otherwise unchanged.
 
 **To:** [the Architect's delegate], for the Architect

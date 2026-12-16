@@ -46,7 +46,7 @@ related:
 > The reading also mixed limitations of the shipped content (bundled
 > directives, a paradigm that requires tactical guidance) with limitations
 > of the model. The revised synthesis is in
-> [What the charter interview showed](https://github.com/spec-kitty/wayfinder/blob/main/docs/plans/charter-composition/interview-insights.md).
+> [What the charter interview showed](https://github.com/open-kitty/wayfinder/blob/main/docs/plans/charter-composition/interview-insights.md).
 > The text below is kept as it was written.
 
 ### 1. Practices and their realisation
@@ -55,7 +55,7 @@ related:
 
 The brief named five patterns. The interview shows three more. "Representable"
 means the intended Charter model can express the pattern. The status words
-follow the [index](https://github.com/spec-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/README.md#how-to-read-the-status-words).
+follow the [index](https://github.com/open-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/README.md#how-to-read-the-status-words).
 
 | # | Pattern | Interview | Can the intended model represent it? |
 |---|---|---|---|
@@ -73,7 +73,7 @@ These are observed candidate patterns, not a taxonomy.
 #### Seven distinctions against the model
 
 The brief lists seven things to keep apart. They are layers of *what* is
-adopted. The [seven semantic distinctions](https://github.com/spec-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/terms-and-boundaries.md#the-seven-distinctions)
+adopted. The [seven semantic distinctions](https://github.com/open-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/terms-and-boundaries.md#the-seven-distinctions)
 are stages of *how*. The two sets cross without contradicting each other.
 
 | Distinction | Carried by today | Collapses into |
@@ -83,7 +83,7 @@ are stages of *how*. The two sets cross without contradicting each other.
 | Offered guidance | Offering artifacts | Supporting mechanism, when both sit in one artifact (044, 045) |
 | Supporting mechanism | Resources; `supports` is "candidate, undecided" as a relation | Offered guidance |
 | Existing local realisation | Project-layer artifacts only | A declined artifact: both show only as absence |
-| Adoption decision | Nothing distinct ([reconciliation](https://github.com/spec-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/reconciliation.md#active-charter-semantics); CG-4, CG-5) | Operational activation |
+| Adoption decision | Nothing distinct ([reconciliation](https://github.com/open-kitty/wayfinder/blob/21b872b/docs/plans/charter-composition/reconciliation.md#active-charter-semantics); CG-4, CG-5) | Operational activation |
 | Operational activation | The activation document's selections and exclusions | Adoption decision |
 
 #### Agreeing with a purpose without taking every prescription

@@ -479,9 +479,9 @@ coordination, are Decided.
 - [Proposal of 29 November 2026](../../context/strategic-domain-proposal.md):
   the earlier ten subdomains and the generic capabilities.
 - Historical record, kept as written: the
-  [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md),
+  [Untangled Kitty reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md),
   the
-  [questions of 7 December with the Architect's answers](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md),
+  [questions of 7 December with the Architect's answers](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md),
   and the
-  [reconciliation with the earlier decomposition](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md).
-  This page as it stood before the reconciliation is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/README.md).
+  [reconciliation with the earlier decomposition](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md).
+  This page as it stood before the reconciliation is at [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/README.md).

@@ -434,7 +434,7 @@ answered, or when a delegation is exceeded is open:
   section 2.5: the five things distinguished and the limits on a
   universal rule. The six rules of combination and the two policy points
   are Candidates of the design recorded under
-  [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
+  [First Assembly](https://github.com/open-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
   which holds the scenario they were derived from.
 - [Commission of 11 December 2026](../../context/architect-direction-2026-12-11-untangled-kitty.md),
   section 5: what governance may influence, no rigid inheritance or
@@ -449,18 +449,18 @@ answered, or when a delegation is exceeded is open:
   guide, signpost, signal and guard; the five responsibilities. The
   Architect's responses of that day on guards and on signals are recorded
   in the
-  [earlier question list](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
+  [earlier question list](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
 - [Direction of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md):
   the earlier statement of the division between Charter, the organisational
   domain, coordination and execution.
 - Evidence, not intended architecture: the layered composition and the
   recorded override of the existing ecosystem, in the
-  [Hidden Treasure architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
+  [Hidden Treasure architectural feedback](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
   section 2, and the alternatives weighed in its
-  [architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md).
+  [architectural review](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md).
 - Historical record: the earlier page on
-  [guides, signposts, signals and guards](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md)
+  [guides, signposts, signals and guards](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md)
   and the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
+  [reconciliation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
   The text of this page before Operation Clear Deck is at revision
   `173498b`.

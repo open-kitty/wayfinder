@@ -153,4 +153,4 @@ makes a change and reports the test results.
   happened?".
 - The [invariants](../invariants.md) on explicit refusal and on outcomes as
   evidence.
-- This page as it stood before is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaborative-execution.md).
+- This page as it stood before is at [revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaborative-execution.md).

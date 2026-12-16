@@ -104,7 +104,7 @@ related:
 - Rebased on `main` after Operation Parallax (#52).
 - The Architect confirmed the commission with its supplements, and the
   closeout decisions, in a
-  [comment on pull request 53](https://github.com/spec-kitty/wayfinder/pull/53#issuecomment-7712297248).
+  [comment on pull request 53](https://github.com/open-kitty/wayfinder/pull/53#issuecomment-7712297248).
   Both source records cite it, so the passages marked Decided on them now
   rest on the Architect's own confirmation, not only on a relayed approval.
 - After landing: statements that the pages still hedged as relayed or

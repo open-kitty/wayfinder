@@ -30,7 +30,7 @@ related:
 > repository." It is listed among the [source records](./founding-sources.md#architectural-design-proposals)
 > as a design proposal. The PDF that accompanied the proposal is not committed.
 > On the Architect's instruction of 7 December 2026 ([pull request
-> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 > advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Wayfinder: Strategic domain decomposition

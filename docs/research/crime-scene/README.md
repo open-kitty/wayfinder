@@ -38,8 +38,8 @@ enforcement, change friction, misleading assurance, reduced utility or
 architectural deterioration.
 
 Two existing implementations were examined, read-only: the Spec Kitty CLI
-(`spec-kitty/spec-kitty`, called core here) and the Charter service
-(`spec-kitty/spec-kitty-charter`, called charter here). The commission's rule
+(`open-kitty/spec-kitty`, called core here) and the Charter service
+(`open-kitty/spec-kitty-charter`, called charter here). The commission's rule
 for every finding is "Preserve the purpose, not the ritual". It also says: do
 not infer motive from artefacts, and do not treat all complexity or
 enforcement as bad.
@@ -66,7 +66,7 @@ enforcement as bad.
 | [Operation Legacy as a reference](./legacy/README.md) | Added afterwards. Seven reports of the release-qualification effort for core 4.0, read against the findings: [the claims that bear on a finding](./legacy/legacy-correlation.md) and [the release plan read with the findings](./legacy/legacy-release-plan.md). The reports themselves are not kept here |
 
 The core stream's data bundle is under
-[`data/core`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/crime-scene/data/core):
+[`data/core`](https://github.com/open-kitty/wayfinder/tree/main/docs/research/crime-scene/data/core):
 the scanner, its summary and the tables the core report cites. They are files,
 not pages. The 10.7 MB per-function inventory behind the summary is not kept
 here. The core reviews are sections of the core report and addendum; the core

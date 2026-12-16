@@ -600,12 +600,12 @@ Smallest steps first. None is needed before rc9.
 up with …"). The format is defined, including the title convention, in:
 
 - Open Packs, internal pack:
-  [`executive-debrief.styleguide.yaml`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/styleguides/executive-debrief.styleguide.yaml),
-  [`executive-debrief-generation.procedure.yaml`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/procedures/executive-debrief-generation.procedure.yaml)
+  [`executive-debrief.styleguide.yaml`](https://github.com/open-kitty/open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/styleguides/executive-debrief.styleguide.yaml),
+  [`executive-debrief-generation.procedure.yaml`](https://github.com/open-kitty/open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/procedures/executive-debrief-generation.procedure.yaml)
   and, for voice,
-  [`report-writing.styleguide.yaml`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/styleguides/report-writing.styleguide.yaml);
+  [`report-writing.styleguide.yaml`](https://github.com/open-kitty/open-packs/blob/6572c0b9152aec6eb8261fdf44468430bfad960f/packs/internal/styleguides/report-writing.styleguide.yaml);
 - Core:
-  [`docs/development/reporting/debrief-styleguide.md`](https://github.com/spec-kitty/spec-kitty/blob/07efe7d464f11b93125319da7e1bec306b0e97cd/docs/development/reporting/debrief-styleguide.md);
+  [`docs/development/reporting/debrief-styleguide.md`](https://github.com/open-kitty/spec-kitty/blob/07efe7d464f11b93125319da7e1bec306b0e97cd/docs/development/reporting/debrief-styleguide.md);
 - precedent here: the
   [executive debrief of 12 December](../productivity-stack-2026-12/executive-debrief.md).
 

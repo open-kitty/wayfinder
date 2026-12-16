@@ -399,7 +399,7 @@ increment relies on.
 In order of what each unblocks. Rows 1 and 2 are the only ones before
 the first increment. The referrals of pull request 53 are on the
 worklist of that branch under
-["Referred on 14 December 2026"](https://github.com/spec-kitty/wayfinder/blob/437bcf8f29fcb4df8b1e57cbcf69439f54e45991/docs/plans/open-decisions.md#referred-on-14-december-2026)
+["Referred on 14 December 2026"](https://github.com/open-kitty/wayfinder/blob/437bcf8f29fcb4df8b1e57cbcf69439f54e45991/docs/plans/open-decisions.md#referred-on-14-december-2026)
 and are cited, not restated.
 
 | | Decision | Needed | Drawn from | Note |
@@ -562,8 +562,8 @@ increment.
 | Commission A's report | Branch `research/parallax-a` at `33b81c18bd437cf34b252c4f33c1a1863d44d898` | C | In full |
 | Commission B's report | Branch `research/parallax-b` at `9df89cc8d400014a872bcc8e2328c84548828fb7` | C | In full |
 | Wayfinder tracker: eleven open issues, comments, cross-references, labels, the ruleset for `main` | 2026-12-14, about 12:30Z | C | API |
-| Core (spec-kitty/spec-kitty) | `55a30704515e71ce613df58826d13754aef7ccee` | A | Source and tests run. C recorded the head only |
-| Charter (spec-kitty/spec-kitty-charter) | `0d08a187a71093e9760aeee81e12eaf6552f7d51`; pull request 762 at `c97ad35ccbba2a45756a6fd6902d5a18f0871798` | A, B, 53 | Source by git; A ran tests. C recorded the head only |
+| Core (open-kitty/spec-kitty) | `55a30704515e71ce613df58826d13754aef7ccee` | A | Source and tests run. C recorded the head only |
+| Charter (open-kitty/spec-kitty-charter) | `0d08a187a71093e9760aeee81e12eaf6552f7d51`; pull request 762 at `c97ad35ccbba2a45756a6fd6902d5a18f0871798` | A, B, 53 | Source by git; A ran tests. C recorded the head only |
 | Open-Packs | `fbc03a45e9cbad0a26779f30c42131fe9e9ef5ee` | A, B | Source |
 | Events | `86df42496c945afbc9cf9c55063edcb431db72ed` | A, 53 | Source, narrowly. Not B |
 | Charter epic 768 and issues 127, 452, 130, 133, 724, 16, 725, 196; Core issues 7908, 8177, 7909 | Fetched by the dispatching session at 2026-12-14T12:15:23Z | Relayed to C | [T]; not read by any Parallax session |
@@ -1277,7 +1277,7 @@ operator's.
 Added on 14 December 2026 at about 17:30 UTC. Sections 1 to 12 are
 unchanged.
 
-**What arrived.** A [closeout dispatch](https://github.com/spec-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md)
+**What arrived.** A [closeout dispatch](https://github.com/open-kitty/wayfinder/blob/82e796a8b97c6379ec61fdd9583b743d57642611/dispatch/2026-12-14-k4-first-contact-parallax-closeout.md)
 from the Architect's delegate, which says it relays direction the
 Architect approved. It is recorded verbatim by the dispatching session
 on a branch and was read here in full. It names itself "the portable

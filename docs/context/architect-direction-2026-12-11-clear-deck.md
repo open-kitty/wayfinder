@@ -48,8 +48,8 @@ This undertaking is about improving the architecture's intelligibility, coherenc
 
 Consult the current Wayfinder repository and published documentation:
 
-- https://github.com/spec-kitty/wayfinder
-- https://spec-kitty.github.io/wayfinder/
+- https://github.com/open-kitty/wayfinder
+- https://open-kitty.github.io/wayfinder/
 
 Use the following as primary architectural inputs:
 
@@ -266,7 +266,7 @@ Preserve traceability without imposing permanent narrative accumulation on the r
 
 Use the following page as an initial worked example of the editorial problem:
 
-https://spec-kitty.github.io/wayfinder/architecture/domain/untangled-kitty-reconciliation/
+https://open-kitty.github.io/wayfinder/architecture/domain/untangled-kitty-reconciliation/
 
 The page currently combines:
 
