@@ -22,8 +22,10 @@ related:
 
 # Operation Bring Down the House, December 2026
 
-*Research evidence, 16 December 2026. Evidence and advice, not architecture
-and not a decision. One laboratory session; two sub-readers it started are
+*Research evidence, 16 December 2026, closed the same day: the operator's
+[closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md)
+accepts it as a foundation for Operation Saving Grace. Evidence and advice,
+not architecture and not a decision. One laboratory session; two sub-readers it started are
 not independent of it. Nothing was pushed to Core, Charter or Open Packs.*
 
 **Question.** Core's internal governance and guidance machinery is to be
@@ -59,9 +61,9 @@ breaks on the way, and in what order should it be done?
 | Page | Holds |
 |---|---|
 | [Findings](./findings.md) | The removal experiment as first written: journeys, inventory, measurements, guarantees, transition, and the first sequence and decisions. Its D-1, first responsibility and sequence are replaced by the extension |
-| [Extension](./extension.md) | The Charter-enabled experiment, agent profiles, the reassessment after the correction to D-1, the revised arrangement and sequence, transition and release implications, and the recommendation |
+| [Extension](./extension.md) | The agreed direction (section 7) and the [correction history](./extension.md#10a-correction-history). The Charter-enabled experiment, agent profiles, the reassessment after the correction to D-1, the revised arrangement and sequence, transition and release implications, and the recommendation |
 | [The commission as given](./commission.md) | The commission, verbatim, with the dispatcher's working rules |
-| Source records | [The experimental extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md) and [the correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md), verbatim |
+| Source records | [The experimental extension](../../context/architect-direction-2026-12-16-bring-down-the-house-extension.md) and [the correction to D-1](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md) and [the research closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md), verbatim |
 | [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) | Proposed: the reconciliation of decision records with the direction of 16 December. Not accepted |
 | [`probes/`](./probes/lifecycle-results.txt) | Journey results ([ungoverned](./probes/lifecycle-results.txt), [governed](./probes/lifecycle-results-governed.txt)), the instrument, the answer tables, the experimental provider module, the journey script, the scans and the patches |
 

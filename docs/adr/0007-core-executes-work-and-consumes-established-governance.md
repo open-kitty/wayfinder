@@ -11,8 +11,8 @@ related:
     note: Source record for D-3 and D-10, and for D-1 as first restated. Relayed; not confirmed in a public record.
   - ref: context/architect-correction-2026-12-16-bring-down-the-house-d1
     note: Source record for D-1 as corrected. Typed to the session directly; not confirmed in a public record.
-  - research/operation-bring-down-the-house/extension
-  - research/operation-bring-down-the-house/findings
+  - ref: context/architect-closeout-2026-12-16-bring-down-the-house
+    note: Source record naming D-1, D-1a, D-3 and D-10 as agreed direction. Typed to the session directly. Instructs no acceptance.
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - adr/0006-component-contracts-and-semantic-authority
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
@@ -31,14 +31,22 @@ asks for ("Reconcile relevant architectural decision records, clearly
 distinguishing agreed direction from prospective implementation and
 release decisions").
 
-**This record is not Accepted and carries no approval.** Its Decision
-section restates direction given in two source records. One was relayed by
-a dispatching session and one was typed to the preparing session; neither
-is yet confirmed by the Architect in a public record. Approval is the
-Architect's act alone
+Revised the same day after the
+[research closeout](../context/architect-closeout-2026-12-16-bring-down-the-house.md),
+which names "the agreed D-1, D-1a, D-3 and D-10 direction" and asks that
+the proposed records distinguish "accepted direction from outstanding
+implementation and release decisions". Section 6 of the Decision does
+that.
+
+**This record is not Accepted and carries no approval.** Three source
+records give the direction it restates. One was relayed by a dispatching
+session and two were typed to the preparing session. They agree, and the
+closeout calls the direction agreed. None of them instructs that this
+record be marked Accepted, and approval of a record is the Architect's
+explicit act
 ([ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)).
-Until then the passages below are direction *as recorded in those
-sources*, and the accepted records they touch read as they did.
+Until that instruction is given and recorded, the accepted records this
+one touches read as they did.
 
 ## Context
 
@@ -53,7 +61,7 @@ Charter, consult from Charter, deliver to operational consumers), required
 one unambiguous provider per project, and left adoption of Charter as a
 product dependency to a later decision.
 
-[Operation Bring Down the House](../research/operation-bring-down-the-house/README.md)
+[Operation Bring Down the House](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/README.md)
 then ran the removal. Its evidence, in one paragraph: with the machinery
 deleted, Core coordinates a whole Mission with no provider; with First
 Contact's adapter and a small integration it does the same with Charter's
@@ -93,6 +101,23 @@ Core holds the fourth and the fifth. "Relocation may be a useful
 evolutionary intervention, but it is not evidence of correct architectural
 allocation."
 
+### 1a. What Core executes with no provider established (D-1a)
+
+Agreed direction, named in the
+[closeout](../context/architect-closeout-2026-12-16-bring-down-the-house.md)
+and not restated there. The wording below is the research record's, which
+was the only formulation on record when the closeout named it; **it awaits
+the Architect's confirmation or replacement**:
+
+> With no provider established, Core executes pack material present in
+> the installation or project, read directly in the packs contract's
+> format, with no layering and no selection: what is present is what is
+> available. Which packs are present is product composition, outside Core.
+
+The two alternatives the research record set beside it (Core executes
+nothing without a provider; Core carries one minimal workflow of its own)
+are in Alternatives considered.
+
 ### 2. Governance provider availability (D-3)
 
 Agreed direction, from the
@@ -126,8 +151,8 @@ not imply compulsory use or central mediation.
   Captain".
 - **Any implementation.** "Production demolition, implementation landing
   and release publication are not authorised."
-- **What Core executes when no provider is established** (D-1a of the
-  research record), and the other open decisions listed there.
+- **The other open decisions of the research record** (D-1b, D-3a, D-2,
+  D-4 to D-9, D-11).
 
 ### 5. How the accepted records read with this direction
 
@@ -146,6 +171,19 @@ not imply compulsory use or central mediation.
 - **The closeout of 14 December**, which leaves adoption of Charter as a
   product dependency to "an explicit subsequent Architect decision", is
   unchanged. Section 4 is that decision still pending.
+
+### 6. Accepted direction, and what is outstanding
+
+| | Standing | Source |
+|---|---|---|
+| D-1, Core's responsibility (section 1) | Agreed direction | Correction; closeout |
+| D-1a, execution with no provider (section 1a) | Agreed direction; wording awaits confirmation | Closeout (named); research record (wording) |
+| D-3, three provider situations (section 2) | Agreed direction | Extension; closeout |
+| D-10, one evolving line (section 3) | Agreed direction | Extension; closeout |
+| Charter integration in stable 4.0.0 | **Outstanding release decision.** The Captain's | Extension |
+| Any implementation | **Outstanding.** Not authorised by these records; taken forward by Operation Saving Grace | Extension; closeout |
+| Acceptance of this record | **Outstanding.** The Architect's explicit act | ADR-0001 |
+| ADR-0004 A4 against the 4.0.0 direction | **Outstanding reconciliation.** The Architect's | Section 5 |
 
 ## Consequences
 
@@ -169,9 +207,9 @@ not imply compulsory use or central mediation.
 
 ### Risks
 
-- With Mission Types not Core's, what an ungoverned Core executes is
-  undecided. A wrong answer either re-creates an offering inside Core or
-  makes "independently useful" hollow.
+- D-1a keeps a reader of pack material in Core. Kept small it is input
+  parsing. Allowed to grow layering or selection, it re-creates an
+  offering inside Core.
 - No Charter release can read current packs. A release direction that
   depends on Charter depends on Charter's release cadence.
 - Proportionate delivery of guidance is a principle with no demonstrated
@@ -179,8 +217,9 @@ not imply compulsory use or central mediation.
 
 ## Not decided here
 
-The open decisions of the research record, section 7: D-1a, D-1b, D-3a,
-D-2, D-4 to D-9 and D-11.
+The open decisions of the research record, section 7: D-1b, D-3a, D-2,
+D-4 to D-9 and D-11. The release and implementation decisions of section
+6.
 
 ## Alternatives considered
 
@@ -189,6 +228,15 @@ D-2, D-4 to D-9 and D-11.
 Proposed by the research session on the strength of the removal
 experiment and rejected by the correction: the experiment shows the
 machinery separates from governance, not that Core should own it.
+
+### With no provider, Core executes nothing, or its own minimal workflow
+
+The two alternatives to D-1a. The first makes coordinating a Mission
+require a provider, which narrows "independently useful" to Core's
+work-package, lane, review and consolidation machinery. The second gives
+Core a second representation of process, however small. The removal
+experiment showed the executor needs only a readable definition, which is
+what D-1a supplies.
 
 ### Refuse every command when an established provider is unavailable
 
@@ -203,8 +251,8 @@ and Charter's ADR-0011.
 
 ## References
 
-- [Operation Bring Down the House, findings](../research/operation-bring-down-the-house/findings.md)
-  and [extension](../research/operation-bring-down-the-house/extension.md).
+- [Operation Bring Down the House, findings](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/findings.md)
+  and [extension](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/extension.md).
 - Charter ADR-0011, ADR-0084, ADR-0086, ADR-0088, in
   `open-kitty/spec-kitty-charter` at `7c0ff2f`: evidence of Charter's own
   decisions, not Wayfinder architecture.

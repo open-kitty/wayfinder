@@ -34,7 +34,8 @@ related:
 > arrangement (section 1.2, "Process definition is Core's own data"), and
 > the sequence (section 6). The classification "Retain" in section 2.2 is
 > reassessed in section 5 of the extension. The text below is kept as
-> written so the reasoning that was corrected stays visible.
+> written so the reasoning that was corrected stays visible. The full
+> correction history is in the extension, section 10a.
 
 Evidence and advice from one laboratory session on 16 December 2026. Nothing
 here is architecture or a decision. Every experiment ran in throwaway local
