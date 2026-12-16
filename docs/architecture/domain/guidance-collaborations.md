@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -817,6 +817,13 @@ revision. It does not turn applicability into compliance. It does not ask
 that the answer be shaped around its own lifecycle, state names, storage
 or start-up. It does not treat "could not ask" as "nothing applies". It
 need not own or publish what it consumes. **Decided** ([direction of 12 December 2026](../../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md), part 3): "Do not assume that the tool consuming an intellectual artefact must own or publish that artefact."
+
+*With no coordinator.* The lower half of the diagram stands alone: a
+performer asks and is answered with nobody coordinating, and what
+pertains may also be waiting in its harness in the harness's own form
+(X-82), placed there earlier. That form names the answer it was derived
+from, so the performer can tell a stale copy and ask again
+(**Candidate**; [harness adaptation](../logical-architecture.md#harness-adaptation)).
 
 *What resolution does not do.* It does not know the coordinator's
 arrangement. It does not read the environment, judge suitability, progress

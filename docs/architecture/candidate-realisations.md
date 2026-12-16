@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -327,7 +327,7 @@ package or distribution architecture is not inherently required."
 | **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally. The code reads only its arguments; the register and pack store enter through two ports (*relayed*). Keyed by Mission Type and action (*read*) | **Retain** the mechanism. **Adapt** what the question may state and what the answer says of each item. **Introduce**: a way to resolve without the register |
 | **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen |
 | **R8 Using what applies** | Generated clients, Core, a person reading. A Java client generated from the published contract (*read*); Core does not consume the service (*relayed*) | Per consumer, in the research page |
-| *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service | **Retain** the separation from the neutral answer |
+| *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service. In Core, a provider model writes native commands, skills, instruction files, agent definitions and plugin bundles for 17 harnesses; six of fourteen consumer commands are shims to the command line, and projected agent profiles carry a name, a description and a purpose only (*read*, 16 December 2026: [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)) | **Retain** the separation from the neutral answer, and the mechanism that knows each harness. **Adapt** what is delivered, so that it is useful without the coordinating command line and says what it left out ([harness adaptation](./logical-architecture.md#harness-adaptation)). A reading, not a decision |
 
 ### What is a consumer's own
 

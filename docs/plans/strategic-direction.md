@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -182,6 +182,25 @@ Engineering progress approves nothing.
   section D). Being able to reconstruct what applied to earlier work is a
   complementary capability, not an alternative; see the
   [Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance).
+- **How guidance reaches whoever does the work.** Two ways, which
+  complement each other: the performer consults what applies, or finds it
+  delivered in the native form of its harness. Delivery "should provide
+  independent utility without requiring a Mission, Core's historical
+  governance machinery or compulsory CLI mediation", and a native form
+  keeps "authoritative meaning, provenance and applicable normative
+  distinctions" (commission of 16 December 2026, as relayed; no source
+  record of the Architect's own is in this repository). The reading of it
+  is a *Candidate*, on
+  [harness adaptation](../architecture/logical-architecture.md#harness-adaptation).
+  The first answer above, "Any client, agent or human", already implies
+  the first way. Research of 15 and 16 December found the first way
+  workable for a capable contributor on a bounded task, with
+  qualifications, and found that what the existing implementation
+  delivers natively mostly leads back to its own command line (evidence:
+  [Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md),
+  [Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md) and
+  [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md);
+  each states its limits).
 - **How Charter is deployed.** Independently, with the lifecycle chosen by
   whoever deploys it; a start managed by Core is one supported arrangement,
   not a prerequisite (direction of 12 December). Charter's ADR-0011 (one service per worktree, started by Core) appears

@@ -2,7 +2,7 @@
 title: Glossary
 description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -412,7 +412,8 @@ coordinated work. Described on
 |---|---|
 | **execution provider** | A participant that performs delegated work within its capabilities and authorisation. |
 | **harness** | An environment in which agents or tools execute, such as a coding assistant. |
-| **harness adaptation** | Translating applicable guidance into a harness-native form: capability negotiation, translation, materialisation and validation. *Candidate.* |
+| **harness adaptation** | Putting applicable guidance, and authored material a performer may use, into the form a harness takes, and placing and maintaining it there: capability negotiation, translation, materialisation, provisioning and validation. What it produces is derived, says what it was derived from and what it left out, and is useful without a Mission. The founding name of the responsibility *Delivering guidance to the performer*. *Candidate.* See [harness adaptation](../architecture/logical-architecture.md#harness-adaptation). |
+| **native form** | The form in which one harness takes guidance or capabilities: for example its commands, skills, instruction or rule files, named agents or tool configuration. A native form is a derived representation, never the authority for what applies. *Candidate.* |
 
 ## Persistence and presentation
 

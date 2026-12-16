@@ -2,7 +2,7 @@
 title: Capability view
 description: What the ecosystem must be able to do for work to be coordinated as intended, whose concern each capability is, what it must preserve and how existing realisations stand.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, capabilities, realisation, candidate, intended-architecture]
@@ -113,6 +113,7 @@ rows. None is assumed by any row.
 | UCap-26 | Incorporate a contribution into its target | A contribution is brought to where it belongs without harming independent work, and that is recorded for each contribution. A separate acceptance is not required where the context does not call for one. | The decision: operational coordination. The operation: the party performing it. The effect on the Target, applied only if the place is as expected: work context. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
 | UCap-27 | Establish what an assurance claim means and what supports it | A statement that something was checked says what, by whom, what review was actually performed and with what limits. A different reviewer label does not establish independence. | Organisational domain | [Assurance claims](./organisational-domain.md#assurance-claims) | Guarantee needs qualification. |
 | UCap-28 | Establish the standing of an attempt, and replace a performer or a coordinator explicitly | A returning performer can learn whether its attempt is current. A takeover is attributed and reasoned, and the later effects of the earlier attempt can be told apart. | Operational coordination. Who may replace: organisational domain. | I-07; I-08. **Decided:** silence establishes nothing. Ending someone else's attempt is an explicit, attributed decision by whoever allocated it, else the accountable party; a taken-over attempt's late effects are refused or arrive as conflict, never as progress. | Adapt: an explicit takeover exists; an attempt identity and a standing answer do not. |
+| UCap-29 | Deliver what applies, and authored skills, in a harness's native form | A performer finds guidance where its harness looks for it, in the form the harness uses, with or without any coordination arrangement. The native form names what it was derived from, tells what binds from what advises and says what it left out. Consulting what applies directly (UCap-03) stays possible beside it. | Collaborative execution is served. The neutral answer is the Charter domain's. Delivery itself is no domain's meaning: all of it is derived. | D-12; [INV-06](../invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly); a consumer's copy never competes (G-K11). | Entangled. The mechanism is adequate and maintained for many harnesses; what it delivers mostly points back into the coordinating command line, and projections omit without saying so (*evidence:* [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)). |
 
 The parts of UCap-05, UCap-25 and UCap-28 marked **Decided** follow the
 [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md).
@@ -120,6 +121,9 @@ The rest of what those rows and UCap-02, 06 to 08, 10, 12, 14, 16, 17, 19,
 22 to 24 and 26 say beyond the capability itself is **Candidate**, and is
 exercised in the
 [worked collaborations](./information-ownership.md#worked-collaborations).
+UCap-29 was added on 16 December 2026 with the elaboration of
+[harness adaptation](../logical-architecture.md#harness-adaptation). It is
+**Candidate**, and no worked collaboration has exercised it.
 
 No worked collaboration exercised UCap-18, UCap-20, or the publication and
 preservation decisions under UCap-16. They are neither confirmed nor

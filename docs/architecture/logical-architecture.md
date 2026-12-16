@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-16T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -55,7 +55,7 @@ the authority for each operational fact is on
 | **Establishing what applies** | Gives one combined, referable answer for this work, here, now. Offers recipes with the force governance gave them. | Nothing about the work. How items combine, within the Charter problem space. | The answer and its reference; the standing of each item against the others. Force belongs to whoever adopted the item. | Who holds authority. Enforcement. Compliance. The native form a performer takes. |
 | **Establishing who may decide** | For a decision, says: a holder with scope, no one, or not established. | Nothing. | The answer, and how the holder's authority was established. It may be a person's answer or a document. | The decision. Technical permission and labels establish none of it. |
 | **Performing work** | Carries out attempts, and operations on destinations: handing in, incorporating, reconciling, recovering. Reports attributably. | How to do the work; whether a finding is worth reporting; whether a decision is its own to make. | Its own report, as evidence; taking on, declining or giving back work (X-51); the operation intent it declared; what it reconciled. | The standing of work. Dispositions. What follows. |
-| **Delivering guidance to the performer** | Puts the answer on what applies into the form this performer takes, complete for this attempt, naming what it could not express or left out. | Nothing. | Nothing; all it produces is derived. | Deciding what applies. The performer-neutral answer exists without it. |
+| **Delivering guidance to the performer** | Puts the answer on what applies, and authored material a performer may use, into the form this performer takes, complete for this attempt, naming what it could not express or left out. Where a harness keeps such things as installed artefacts, places and maintains them ([harness adaptation](#harness-adaptation)). | Nothing. | Nothing; all it produces is derived, and says what it was derived from. | Deciding what applies. The performer-neutral answer exists without it. Starting, coordinating or recording work. |
 | **Providing places to work** | Provides a place to perform, isolated where that is wanted and not otherwise. | Nothing about the work. | That an environment exists, and for whom. | Anything that must outlive the environment. |
 | **Custody of contributions and results** | Holds what work produced, in the Target and Contribution roles. Applies conditional effects. Answers what is held and whether named content is present. Keeps holds. Carries out retirement. | To refuse an effect, a hold or a retirement, with the reason. | What each destination holds now; contribution identity; holds; that a retirement happened and where the content went. | Acceptance, incorporation and retirement decisions. Reconciliation. The meaning of coordination entries. |
 | **Operational record** | (Three-way reading; under the other, custody keeps these facts and this row states only what must be kept.) Keeps operational facts in the Coordination role: accepts an attributable entry, preserves it, checks it against the witnesses it holds, answers what was recorded and what is open. | Whether an entry is admissible. Nothing about work. | That a fact was recorded, by whom and when; the integrity of the record. | The meaning of a fact, which stays with its author. Progression. Dispatch. |
@@ -129,6 +129,7 @@ sides.
 | A grouping, such as a lane, with work identity, a hold or an environment | Grouping is [optional](./domain/work-packages-and-execution.md#decomposition-and-execution-arrangement), an arrangement and not an identity. | A hold or a dependency addressed to a lane. |
 | The performer-neutral answer on what applies with its native form | The reference is kept by the neutral answer ([separations](#separations-the-boundaries-protect)). | Guidance that exists only as one harness's prompt. |
 | The operation that incorporates with bookkeeping, teardown and retention | Each has its own authority and its own failure. | One command that cannot incorporate without retiring. |
+| Delivering into a performer's native form with coordinating the work | Delivery informs a performer. It asks for no work, and it is useful where nothing coordinates ([harness adaptation](#harness-adaptation)). **Candidate**, added on 16 December 2026. | A native command, skill or instruction file whose only content is an instruction to enter a coordination arrangement. |
 
 ### Five separability checks
 
@@ -140,6 +141,11 @@ bookkeeping; retire a place without an incorporation; write a coordination
 fact without writing the Target; ask what applies without invoking work.
 Where one of these cannot be had alone, the realisation falls short of
 D-12 on that point. They are reasoning aids, not a gate.
+
+A sixth is proposed with [harness adaptation](#harness-adaptation)
+(**Candidate**): receive applicable guidance, or an authored skill, in a
+harness's native form without a Mission and without a particular command
+line in between.
 
 ### Flows of meaning
 
@@ -161,6 +167,7 @@ flowchart LR
     COO -- "outcome and what is outstanding" --> ANS
     APP -- "the answer and its reference" --> COO
     APP -- "the answer" --> DEL
+    APP -. "the answer, consulted directly" .-> PER
     AUT -- "a holder, no one, or not established" --> COO
     AUT -. "entitles" .-> DEC
     DEC -. "decisions, dispositions: the holder's statements" .-> REC
@@ -181,7 +188,10 @@ flowchart LR
 
 The diagram shows flows of meaning between responsibilities, under the
 three-way split. A dotted edge is proportionate: it is used where the work
-warrants a record. No transport, call direction, process boundary or
+warrants a record. The dotted edge from *Establishing what applies* to
+*Performing work* is of another kind: a performer may consult the answer
+directly, as well as or in place of receiving it in a native form
+([two ways for guidance to reach a performer](#two-ways-for-guidance-to-reach-a-performer)). No transport, call direction, process boundary or
 component is shown, and no exchange is required to be an asynchronous
 event. The exchanges, with their semantic contracts, are in the
 [collaboration view](./domain/collaboration-catalogue.md#principal-interactions);
@@ -200,7 +210,8 @@ three are drawn in full as
   reference, exists without it. In the collaborations delivery was a duty
   and was not shown to need a boundary; where establishing stops and
   delivering starts is not drawn, and the Architect's answer is to let an
-  experiment show.
+  experiment show. The delivering side is elaborated under
+  [harness adaptation](#harness-adaptation).
 - **Four questions about execution.** What a contract can express, what a
   performer supports, what a deployment permits and what governance
   authorises are four questions with four answers
@@ -230,6 +241,169 @@ three are drawn in full as
   semantics. A real organisational restriction is enforced through
   governance, not by hiding controls. A visible representation never limits
   what the system can do.
+
+## Harness adaptation
+
+*View: logical architecture.*
+
+"Harness adaptation" is the founding name of the responsibility the table
+calls *Delivering guidance to the performer* ([sources](#sources)). A
+harness is an environment in which agents or tools execute, such as a
+coding assistant. This section says what the responsibility covers, what
+it is kept apart from, and what must survive when guidance is put into a
+harness's own form.
+
+Standing: a sentence marked *Commissioned* is quoted from the
+[commission of 16 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/commission.md),
+which a dispatching session relayed as the Architect's. It is direction
+as relayed; no source record of the Architect's own is in this
+repository. Everything else in this section is **Candidate**, proposed by
+the session that prepared it. Nothing here is **Decided**.
+
+### Seven things kept apart
+
+*Commissioned:* the seven are the commission's list. The other columns
+are this page's.
+
+| | What it is | Where it belongs | What it is not |
+|---|---|---|---|
+| **Authored intellectual material** | What is known and written about ways of working: principles, directives, procedures, profiles and the rest. | Its authors. Offering it is [intellectual provision](./domain/charter-domain.md) in the Charter domain. | In force because it exists or is installed. |
+| **Authored operational skills** | Material written for a performer to use directly while doing a kind of task: how to carry it out, with what care. It has an author, a revision and a provenance like any other material. | Its authors. Whether a skill is a kind of intellectual material, offered as the rest is, is [open](../plans/open-decisions.md#harness-adaptation-and-native-delivery). | Instructions for operating one product. A skill may mention a tool; a skill that is only a pointer to a tool carries no practice. |
+| **Governance establishment and contextual resolution** | Someone entitled puts a way of working in force for a context; anyone may then ask what applies to this work, here, now. | *Establishing what applies*; the [Charter domain](./domain/charter-domain.md). | Shaped by any harness. The answer favours no performer. |
+| **Harness-specific translation and materialisation** | Putting the answer, or a piece of authored material, into the form one harness takes: its command, skill, instruction, rule, agent or tool-configuration format. | *Delivering guidance to the performer*. | A source. What it produces is a derived representation and never competes with what it was derived from ([G-K11](./domain/guidance-collaborations.md#guarantees-gathered)). |
+| **Native capability provisioning and installation** | Placing those forms where the harness looks for them, and keeping them: installing, updating, repairing, removing, and knowing which of the files there are one's own. | A duty of *Delivering guidance*, as far as the collaborations show. Who carries it is left to solution design. | Establishment. Installing a skill or an instruction file adopts nothing, as registering a pack adopts nothing ([provision is not establishment](./domain/charter-domain.md)). |
+| **Agent interaction and execution** | The performer, in its harness, reading what it was given, judging and doing the work. | *Performing work*; [collaborative execution](./domain/collaborative-execution.md). | Decided by what was delivered. Knowing what applies is not having complied. |
+| **Operational coordination and progression** | Deciding what work there is, who is asked and what follows. | *Coordinating work*; [operational coordination](./domain/operational-coordination.md). | A condition of delivery. Delivery needs no arrangement to exist. |
+
+The four duties named earlier for delivery (capability negotiation,
+translation, materialisation and validation) sit in rows four and five.
+Capability negotiation is learning what this harness can take.
+Validation is checking that what was placed is what was meant, and still
+is.
+
+### Useful without a Mission
+
+*Commissioned:* "Harness adaptation should provide independent utility
+without requiring a Mission, Core's historical governance machinery or
+compulsory CLI mediation."
+
+Read against the rest of the architecture (**Candidate**):
+
+- **No arrangement is needed.** A person with a harness and some authored
+  material can have that material in the harness's form. If governance is
+  established for their context, they can have what applies in that form
+  too. Neither needs an Undertaking, a Mission or a Governed Operation to
+  exist. This is the composability asked of every capability
+  ([D-12](./domain/guarantees.md#design-qualities-d-01-to-d-27)).
+- **Delivery asks for no work.** What is delivered informs a performer.
+  It does not start an attempt, enter an arrangement or write a record.
+  Material that describes the steps of a recipe, such as a Mission Type,
+  is useful only where that recipe is followed, and should say so. That is
+  a property of that material, not of delivery.
+- **No one tool stands in between.** A delivered artefact that can only
+  be used by calling one particular command line is a pointer and not a
+  delivery. A tool may still be the convenient way to place and maintain
+  artefacts. A short artefact that says where and how to consult what
+  applies is honest and useful: it serves the direct route below, and is
+  not a delivery of the guidance itself.
+
+*Evidence, not direction:* in the existing implementation the mechanism
+of delivery is broad and maintained, and most of what it delivers points
+back into the coordinating command line
+([Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)).
+
+### Two ways for guidance to reach a performer
+
+*Commissioned:* "Direct consultation of Charter and harness-native
+delivery are complementary possibilities."
+
+```mermaid
+flowchart LR
+    AUTH["Authors<br/>intellectual material,<br/>operational skills"]
+    EST["Establishing what applies<br/>the performer-neutral answer,<br/>with its reference"]
+    DEL["Delivering guidance<br/>translate, materialise,<br/>place and maintain"]
+    NAT["Native artefacts in the harness<br/>derived: each names its source,<br/>its force here and what was left out"]
+    PER["Performer in a harness<br/>judges and does the work"]
+    COO["Coordinating work<br/>optional: any arrangement or none"]
+
+    AUTH -- "offered material" --> EST
+    AUTH -. "material used as written,<br/>where nothing is established" .-> DEL
+    EST -- "the answer" --> DEL
+    DEL -- "in this harness's form" --> NAT
+    NAT -- "read in place" --> PER
+    EST -- "consulted directly" --> PER
+    PER -. "what it can take;<br/>its circumstances" .-> EST
+    COO -. "a request to perform, when there is one" .-> PER
+
+    classDef charter fill:#c18a32,color:#fff,stroke:#986c26
+    classDef operational fill:#16877d,color:#fff,stroke:#12665f
+    class EST charter
+    class COO operational
+```
+
+*Two routes from what applies to the performer. On the upper route the
+answer is translated and placed in the harness, and the performer reads
+it there. On the lower route the performer asks and reads the answer
+itself. They are not alternatives to choose between once: a performer may
+have standing instructions placed natively and still consult for the
+work in hand. Coordination is drawn dashed and apart because neither
+route passes through it. The edge from authors straight to delivery is
+material used as its author wrote it, with nothing established; it then
+carries its author's account and no force. No component, transport or
+call direction is shown.*
+
+- **Direct consultation** gives the current answer, complete, with the
+  force and source of each item. It needs a performer able to ask and a
+  place to ask.
+- **Native delivery** puts guidance where the harness already looks, in
+  the form it already uses, and works where the performer cannot ask. It
+  is a copy made at a moment, in a form that may not express everything.
+- **Each covers the other's weakness.** A native artefact can say how to
+  consult. An answer consulted directly can be the check on a native
+  artefact that has gone stale.
+
+### What a native form must keep
+
+*Commissioned:* "Preserve authoritative meaning, provenance and
+applicable normative distinctions when projecting governance into native
+harness representations. Do not silently discard unsupported
+information."
+
+What that asks of a projection (**Candidate**):
+
+| Kept | Meaning | Fails when |
+|---|---|---|
+| **Meaning** | The projected text says what its source says. Shortening is allowed; changing the sense is not. | A practice is reduced to its title, or to a pointer, and presented as the practice. |
+| **Provenance** | The artefact names what it was derived from: the material and its revision, and for governance in force, the reference of the answer. | A reader cannot tell which revision an installed file reflects, or that it is a copy. |
+| **Normative distinctions** | What binds here is told apart from what advises, and from what is only on offer. An item whose applicability is undetermined is not shown as applicable or dropped ([G-K5](./domain/guidance-collaborations.md#guarantees-gathered)). | Everything arrives in one imperative voice, or advice is written as "always" and "never". |
+| **What was left out** | Where the harness's form cannot carry something, the artefact, or the act of delivering it, says what and why ([INV-06](./invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly)). | A profile is projected as a name and a description, and nothing says the rest exists. |
+
+Three honest outcomes exist where a form cannot express something: carry
+it as plain prose, point to where the whole can be consulted, or decline
+to deliver and say so. Dropping it silently is not one of them.
+
+A projection is a derived representation. It confers no force and is
+never the authority for what applies
+([INV-03](./invariants.md)). A statement a performer or a harness makes
+about its role or circumstances may inform what is resolved for it. It
+does not establish, revoke or relax an obligation
+([G-K13](./domain/guidance-collaborations.md#guarantees-gathered); the
+commission's dispatcher relayed the same from a direction of 16 December
+2026 that is not recorded here).
+
+### What is not prescribed
+
+*Commissioned:* "Do not prematurely prescribe a new service, universal
+intermediate representation or component allocation."
+
+This section therefore names no component for delivery, no format between
+the neutral answer and the native forms, and no service. Which existing
+or new thing carries each of the seven rows is
+[left to solution design](../plans/open-decisions.md#left-to-solution-design),
+and the questions that need the Architect are on the
+[worklist](../plans/open-decisions.md#harness-adaptation-and-native-delivery).
+The exchanges are X-81 and X-82 in the
+[collaboration view](./domain/collaboration-catalogue.md#2-asking-what-applies).
 
 ## Authority over meanings and contracts
 
@@ -374,6 +548,10 @@ boundary of all operational coordination.
   who adapts, and the principle.
 - [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md): the three
   views.
+- Harness adaptation: the
+  [commission of 16 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/commission.md),
+  as relayed, and the evidence of
+  [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md).
 - [The Architect's response of 29 November 2026](../context/architect-response-2026-11-29-strategic-design.md):
   the rulings that keep subdomain, bounded context, responsibility and
   component apart.
