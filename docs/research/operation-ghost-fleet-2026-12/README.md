@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Ghost Fleet, December 2026
-description: "Historical research: the unattended agent fleet (SkyKitty, KittyFleet, FleetKitty) that worked Core's tracker in September to November 2026, what the record shows of it, and how it was retired from Core on 17 December 2026."
+description: "Historical research: the unattended agent fleet (SkyKitty) that worked Core's tracker in autumn 2026, what the record shows, and its retirement from Core."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
