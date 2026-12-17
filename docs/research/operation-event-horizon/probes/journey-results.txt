@@ -1,0 +1,158 @@
+===== versions
+spec-kitty-cli version 4.0.0rc9
+===== A. positive control: built-in software-dev, incumbent transitions
+
+$ spec-kitty agent status emit WP01 --to planned --actor lab --mission control-01MA27XX --json
+{"event_id": "01MA27Y07XPHJAS5DR65F9C570", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "genesis", "to_lane": "planned", "status_events_path": "<scratch>/control/kitty-specs/control-01MA27XX/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to claimed --actor lab --mission control-01MA27XX --json
+{"event_id": "01MA27Y2KED7TJGSN0MZWZ0MQ1", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "planned", "to_lane": "claimed", "status_events_path": "<scratch>/control/kitty-specs/control-01MA27XX/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to in_progress --actor lab --mission control-01MA27XX --json
+{"event_id": "01MA27Y51MZ3D8R7WSQDRW7EGC", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "claimed", "to_lane": "in_progress", "status_events_path": "<scratch>/control/kitty-specs/control-01MA27XX/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to for_review --actor lab --mission control-01MA27XX --subtasks-complete --implementation-evidence-present --json
+{"event_id": "01MA27Y7EDPG3EGYEV72JM5GNR", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "in_progress", "to_lane": "for_review", "status_events_path": "<scratch>/control/kitty-specs/control-01MA27XX/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+----- incumbent negative control: an edge the incumbent lifecycle does not have
+
+$ spec-kitty agent status emit WP01 --to done --actor lab --mission control-01MA27XX --json
+{"error": "Illegal transition: for_review -> done"}
+[exit 1]
+
+===== B. novel Mission Type field-note (definition supplied explicitly; no Charter)
+
+$ spec-kitty mission list
+┏━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ ID            ┃ SOURCE   ┃ DISPLAY NAME         ┃ ACTION SEQUENCE                                              ┃
+┡━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ documentation │ built-in │ Documentation        │ discover, audit, design, generate, validate, publish, accept │
+│ plan          │ built-in │ Plan                 │ specify, research, plan, review                              │
+│ research      │ built-in │ Research             │ scoping, methodology, gathering, synthesis, output           │
+│ software-dev  │ built-in │ Software Development │ specify, plan, tasks, implement, review                      │
+└───────────────┴──────────┴──────────────────────┴──────────────────────────────────────────────────────────────┘
+Experimental Mission type (research, documentation): known workflow gaps are tracked in #4221, #4034 and #4906; prefer software-dev for work you need to accept.
+[exit 0]
+
+$ spec-kitty mission show field-note
+Error: Unknown mission type 'field-note'. Registered types: documentation, plan, research, software-dev.
+[exit 1]
+
+$ spec-kitty mission run field-note --mission note-one --json
+{
+  "result": "success",
+  "mission_key": "field-note",
+  "mission_slug": "note-one",
+  "mission_id": null,
+  "feature_dir": "<scratch>/custom/kitty-specs/note-one",
+  "run_dir": "<scratch>/custom/.kittify/runtime/runs/6fe191fb64dd4b739292f01269ed3b64",
+  "warnings": []
+}
+[exit 0]
+
+----- recorded definition
+19:  "template_hash": "4d59c2e439cac9073734f6c84cedf1d00cbfba7a4210e8eb84fb7c0a7158d978",
+20:  "template_path": "<scratch>/custom/.kittify/missions/field-note/mission.yaml"
+38
+31:work_package_lifecycle:
+
+----- Mission-level progression under the custom step graph
+
+$ spec-kitty next --agent claude --mission note-one --result success --json
+{'kind': 'step', 'mission_state': 'draft', 'action': 'plan', 'step_id': 'draft'}
+prompt: # field-note — plan |  | Perform the `plan` step for this Mission according to its charter and spec. |  | When the step is done, advance with: |  |     spec-kitty next --agent claude --mission note-one
+
+$ spec-kitty next --agent claude --mission note-one --result success --json
+{'kind': 'step', 'mission_state': 'fact-check', 'action': 'fact-check', 'step_id': 'fact-check'}
+prompt: # field-note — fact-check |  | Perform the `fact-check` step for this Mission according to its charter and spec. |  | When the step is done, advance with: |  |     spec-kitty next --agent claude --mission note-one
+
+$ spec-kitty next --agent claude --mission note-one --result success --json
+{'kind': 'step', 'mission_state': 'publish', 'action': 'publish', 'step_id': 'publish'}
+prompt: # field-note — publish |  | Perform the `publish` step for this Mission according to its charter and spec. |  | When the step is done, advance with: |  |     spec-kitty next --agent claude --mission note-one
+
+$ spec-kitty next --agent claude --mission note-one --result success --json
+{'kind': 'step', 'mission_state': 'retrospective', 'action': 'retrospective', 'step_id': 'retrospective'}
+prompt: # field-note — retrospective |  | Perform the `retrospective` step for this Mission according to its charter and spec. |  | When the step is done, advance with: |  |     spec-kitty next --agent claude --mission note-one
+
+$ spec-kitty next --agent claude --mission note-one --result success --json
+{'kind': 'blocked', 'mission_state': 'retrospective', 'step_id': 'retrospective', 'reason': 'composition failed for field-note/retrospective: No step contract found for mission/action field-note/retrospective'}
+{"event_type": "MissionRunStarted", "payload": {"actor": {"actor_id": "system", "actor_typ
+{"event_type": "NextStepIssued", "payload": {"actor": {"actor_id": "claude", "actor_type":
+{"event_type": "NextStepAutoCompleted", "payload": {"actor": {"actor_id": "claude", "actor
+{"event_type": "NextStepIssued", "payload": {"actor": {"actor_id": "claude", "actor_type":
+{"event_type": "NextStepAutoCompleted", "payload": {"actor": {"actor_id": "claude", "actor
+{"event_type": "NextStepIssued", "payload": {"actor": {"actor_id": "claude", "actor_type":
+{"event_type": "NextStepAutoCompleted", "payload": {"actor": {"actor_id": "claude", "actor
+{"event_type": "NextStepIssued", "payload": {"actor": {"actor_id": "claude", "actor_type":
+
+----- T1: legitimate under field-note, novel state names
+
+$ spec-kitty agent status emit WP01 --to drafted --actor lab --mission note-one --json
+{"error": "Unknown lane: drafted"}
+[exit 1]
+
+$ spec-kitty agent status emit WP01 --to fact_checked --actor lab --mission note-one --force --reason legitimate under field-note --json
+{"error": "Unknown lane: fact_checked"}
+[exit 1]
+
+----- N: negative control, illegal under field-note (published is not reachable from the initial state)
+
+$ spec-kitty agent status emit WP01 --to published --actor lab --mission note-one --json
+{"error": "Unknown lane: published"}
+[exit 1]
+
+----- T2: legitimate under a no-review lifecycle, incumbent state names (in_progress -> done)
+
+$ spec-kitty agent status emit WP01 --to planned --actor lab --mission note-one --json
+{"event_id": "01MA27ZEAZ885T8Z76TMWVWEY6", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "genesis", "to_lane": "planned", "status_events_path": "<scratch>/custom/kitty-specs/note-one/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to claimed --actor lab --mission note-one --json
+{"event_id": "01MA27ZGM75NR4ZHDP5B7J32AW", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "planned", "to_lane": "claimed", "status_events_path": "<scratch>/custom/kitty-specs/note-one/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to in_progress --actor lab --mission note-one --json
+{"event_id": "01MA27ZJZ0T2XTZWP3VX0JBYMX", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "claimed", "to_lane": "in_progress", "status_events_path": "<scratch>/custom/kitty-specs/note-one/status.events.jsonl", "actor": "lab"}
+[exit 0]
+
+$ spec-kitty agent status emit WP01 --to done --actor lab --mission note-one --json
+{"error": "Illegal transition: in_progress -> done"}
+[exit 1]
+
+$ spec-kitty agent status emit WP01 --to done --actor lab --mission note-one --force --reason field-note has no review state --json
+{"event_id": "01MA27ZQS2Y7R43131RGE279TJ", "wp_id": "WP01", "work_package_id": "WP01", "from_lane": "in_progress", "to_lane": "done", "status_events_path": "<scratch>/custom/kitty-specs/note-one/status.events.jsonl", "actor": "lab"}
+[exit 0]
+{"actor": {"model": null, "profile": null, "role": "reviewer", "tool": "lab"}, "at": "2026-12-17T14:55:02.434045+00:00", "event_id": "01MA27ZQS2Y7R43131RGE279TJ", "evidence": null, "execution_mode": "worktree", "force": true, "from_lane": "in_progress", "mission_slug": "note-one", "policy_metadata": null, "reason": "field-note has no review state", "review_ref": null, "to_lane": "done", "wp_id": "WP01"}
+24:      "force_count": 1,
+26:      "lane": "done",
+
+===== C. the same forced event, offered to the Events library's wire model (bundled 11.5.0)
+{'from_lane': 'planned', 'to_lane': 'claimed'} -> TransitionValidationResult(valid=True, violations=())
+{'from_lane': 'in_progress', 'to_lane': 'done', 'force': True, 'reason': 'field-note has no review state'} -> refused: 1 validation error for StatusTransitionPayload   Value error, to_lane in {'approved', 'done'} requires evidence [type=value_error, input_value={'mission_slug': 'note-on...te has no review state'}, input_type=dict]     For further 
+{'from_lane': 'in_progress', 'to_lane': 'done', 'force': True, 'reason': 'x', 'evidence': {'review': {'reviewer': 'lab', 'verdict': 'approved', 'reference': 'n/a'}}} -> refused: 1 validation error for StatusTransitionPayload evidence.repos   Field required [type=missing, input_value={'review': {'reviewer': '...d', 'reference': 'n/a'}}, input_type=dict]     For further information visit https://errors.pyda
+{'from_lane': 'genesis', 'to_lane': 'drafted'} -> refused: 1 validation error for StatusTransitionPayload to_lane   Input should be 'genesis', 'planned', 'claimed', 'in_progress', 'for_review', 'in_review', 'approved', 'done', 'blocked' or 'canceled' [type=enum, input_value='drafted', inp
+
+===== D. EXPERIMENTALLY INTRODUCED: the row Core would write if it honoured field-note, appended by hand
+
+$ spec-kitty agent status materialize --mission note-one
+Error: Invalid event structure on line 5: 'drafted' is not a valid Lane
+[exit 1]
+
+$ spec-kitty agent tasks status --mission note-one
+Branch: main (target for this mission)
+Error: The status log of note-one cannot be read: Invalid event structure on line 5: 'drafted' is not a valid Lane. Run `spec-kitty agent status validate --mission note-one` to find the bad entries.
+[exit 1]
+
+$ spec-kitty next --mission note-one --json
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+StoreError: Invalid event structure on line 5: 'drafted' is not a valid Lane
+[exit 1]
+----- an unrelated, incumbent-legal request for another Work Package in the same Mission
+
+$ spec-kitty agent status emit WP01 --to planned --actor lab --mission note-one --force --reason probe --json
+{"error": "Invalid event structure on line 5: 'drafted' is not a valid Lane"}
+[exit 1]

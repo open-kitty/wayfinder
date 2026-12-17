@@ -1,0 +1,40 @@
+mission:
+  key: field-note
+  name: Field Note
+  version: 0.1.0
+  description: >
+    Editorial Mission Type. A field note is drafted, fact-checked and published.
+    There is no code review and no merge.
+
+# Mission-level lifecycle: the step graph below.
+steps:
+  - id: draft
+    title: Draft the field note
+    description: Write the note in notes/<slug>.md from the brief.
+    agent_profile: researcher-robbie
+  - id: fact-check
+    title: Fact-check the note
+    description: Check every factual claim against its source and record the result.
+    agent_profile: researcher-robbie
+    depends_on: [draft]
+  - id: publish
+    title: Publish the note
+    description: Move the note to published/ and record publication.
+    agent_profile: implementer-ivan
+    depends_on: [fact-check]
+  - id: retrospective
+    title: Retrospective
+    agent_profile: researcher-robbie
+    depends_on: [publish]
+
+# Work Package lifecycle of this Mission Type (the FSM the pack author intends).
+work_package_lifecycle:
+  initial: drafted
+  states: [drafted, fact_checked, published, withdrawn]
+  terminal: [published, withdrawn]
+  transitions:
+    - {from: drafted, to: fact_checked}
+    - {from: fact_checked, to: published}
+    - {from: fact_checked, to: drafted}
+    - {from: drafted, to: withdrawn}
+    - {from: fact_checked, to: withdrawn}

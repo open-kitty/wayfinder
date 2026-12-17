@@ -1,0 +1,8 @@
+schema_version: '1.0'
+id: field-note
+title: Field note
+description: Draft, fact-check and publish a short field note.
+steps:
+- {id: draft, title: Draft, description: Write the note., role: researcher, prompt_path: steps/draft.prompt.md}
+- {id: fact-check, title: Fact-check, description: Check every claim against its source., role: reviewer, prompt_path: steps/fact-check.prompt.md}
+- {id: publish, title: Publish, description: Publish the note., role: implementer, prompt_path: steps/publish.prompt.md}
