@@ -217,13 +217,16 @@ bootstrap alone:
   pull request, and only the environment's owner can change it. That suits
   an operator's arrangement. It does not suit architectural knowledge,
   which is why none should be put there.
-- **[Observation]** **Drift already visible.** The orientation names
-  `/root/.local/bin/spec-kitty` as the instrument. In this session that
-  path did not exist: the CLI was 4.0.0rc9 at `/usr/local/bin/spec-kitty`,
-  the `pip` fallback, which suggests the `uv` install failed at setup. The
-  hooks found it through their fallback; the orientation's text did not
-  say there was one. A session that follows the text literally could
-  conclude the instrument is missing.
+- **[Observation]** **The install path is not the one the script
+  prefers.** The hooks look first for `/root/.local/bin/spec-kitty`, where
+  `uv tool install` puts the CLI. In this session and in a later one
+  (both on 17 December 2026) that path did not exist: the CLI was 4.0.0rc9
+  at `/usr/local/bin/spec-kitty`, the `pip` fallback, which suggests the
+  `uv` install fails at setup. The hooks found it through their fallback,
+  and the orientation's text names "the released `spec-kitty` on PATH",
+  not a path, so a session that follows the text finds the instrument.
+  **[Interpretation]** The fallback is doing the work the script means as
+  an exception; why the `uv` install fails is not examined here.
 - **[Observation]** **An Op can open where the brief assumes it cannot.**
   In a scratch clone of Wayfinder, `spec-kitty dispatch` opened an Op
   without `.kittify/` and created `.kittify/events/` and `kitty-ops/`. The
