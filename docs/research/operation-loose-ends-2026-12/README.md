@@ -59,7 +59,7 @@ what does it teach about working with external work-management systems?
    triple (system, container, item); ownership can be stated per field;
    a field owned by one side should never be overwritten by the other;
    consent attaches to what is sent. The package itself is recorded with
-   its digests and licence ([preserved artefact](./preserved-artifact.md)).
+   its digests and licence, and kept here as received ([preserved artefact](./preserved-artifact.md)).
 6. **Most wanted interactions need much less than synchronisation.**
    Keeping a reference, importing once and publishing progress need no
    mapping and no conflict handling, and existing MCP servers and CLIs
@@ -81,7 +81,7 @@ note. A bounded proposal is ready if the Captain authorises it
 | 4 | Representative future interoperability scenarios | [Scenarios and questions](./scenarios-and-questions.md) |
 | 5 | Architectural questions for a later design session | [Scenarios and questions](./scenarios-and-questions.md#questions-for-a-later-design-session) |
 | 6 | Bounded retirement proposal (Option B) | [Retirement](./retirement.md#bounded-retirement-proposal-option-b) |
-| — | Preserved artefact and provenance | [Preserved artefact](./preserved-artifact.md) |
+| — | Preserved artefact (files, licence) and provenance | [Preserved artefact](./preserved-artifact.md); files in `artefact/` |
 
 ## Correlation with the intended model
 
