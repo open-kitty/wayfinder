@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Standing orientation for cloud sessions, December 2026
-description: "The operator's standing orientation for the SpecKitty cloud environment after Operation False Dawn: what it does, why, and how it differs from a commission's context. Evidence and proposals."
+description: "The SpecKitty cloud environment's standing orientation after Operation False Dawn: what it does, why, and how it differs from a commission's context. Evidence."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
