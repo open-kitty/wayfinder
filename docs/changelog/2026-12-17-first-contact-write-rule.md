@@ -7,7 +7,6 @@ type: Changelog
 kind: Changelog
 tags: [research, core, charter, integration, first-contact]
 related:
-  - research/first-contact-write-rule
   - adr/0007-core-executes-work-and-consumes-established-governance
 ---
 
