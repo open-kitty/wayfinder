@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-17 — Completing the governance responsibility transfer: research record](./2026-12-17-governance-responsibility-transfer.md)
 - [2026-12-19 — Operation Front Door: concluded without a Receptionist](./2026-12-19-front-door-conclusion.md)
 - [2026-12-18 — Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim](./2026-12-18-event-horizon-reconciliation.md)
 - [2026-12-18 — Operation Front Door: trials, and the decisions referred to the worklist](./2026-12-18-front-door-trials.md)
