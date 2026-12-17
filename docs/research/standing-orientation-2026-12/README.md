@@ -28,7 +28,7 @@ related:
 *Research evidence, 17 December 2026. A record of an operational
 arrangement and of what it means for Wayfinder: evidence and proposals,
 not architecture and not a decision of the Architect. One contributing
-session, working ad hoc; nothing here was reviewed independently. The
+session, with corrections at landing, working ad hoc; nothing here was reviewed independently. The
 commission is on [its own page](./commission.md).*
 
 **Labels.** **[Decision]** is a ruling, with whose it is and whether it is
@@ -219,7 +219,8 @@ bootstrap alone:
   which is why none should be put there.
 - **[Observation]** **The install path is not the one the script
   prefers.** The hooks look first for `/root/.local/bin/spec-kitty`, where
-  `uv tool install` puts the CLI. In this session and in a later one
+  `uv tool install` puts the CLI. In this session and, seen by the lander,
+  in a later one
   (both on 17 December 2026) that path did not exist: the CLI was 4.0.0rc9
   at `/usr/local/bin/spec-kitty`, the `pip` fallback, which suggests the
   `uv` install fails at setup. The hooks found it through their fallback,
@@ -228,7 +229,7 @@ bootstrap alone:
   **[Relayed, the page's author]** An earlier text of the orientation
   named that path; it was changed the same day, after verification in a
   fresh session.
-  **[Observation]** The `uv` install fails for two reasons the script's
+  **[Observation, the lander]** The `uv` install fails for two reasons the script's
   own comment now names: the session proxy answers its probe of the
   release asset with 401, and RC9 needs `spec-kitty-events` below 12
   (and a tracker 0.5) that the release index does not serve. uv takes a
