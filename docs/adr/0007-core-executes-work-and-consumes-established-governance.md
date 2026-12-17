@@ -90,7 +90,7 @@ section 1, require. No decision text changed.
 
 | Date | Correction | Where |
 |---|---|---|
-| 2026-12-17 | A pointer note added to Status: D-1b has since been decided elsewhere, and sections 1 and 2 are read with the agreed design of 17 December 2026. Both source records reached the recording session by relay and were confirmed there by the operator, as each states. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
+| 2026-12-17 | A pointer note added to Status: D-1b has since been decided elsewhere, and sections 1 and 2 are read with the agreed design of 17 December 2026. Both source records reached the recording session by relay and were confirmed there by the operator, as each states. The note's wording was drafted by the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71), and the note awaits the Architect's review in that pull request. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
 
 **History of this proposal.**
 

@@ -78,6 +78,10 @@ Worth keeping from the incumbent, by the
 "configurable Mission step sequences, definition freezing and hashing,
 and generic event integrity capabilities".
 
+[ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
+(proposed, not accepted) gathers the intended direction into one decision
+record.
+
 ## Obstacles by scenario
 
 The investigation's observations of obstacles to the behaviours the candidate

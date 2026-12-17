@@ -63,6 +63,7 @@ does:
 |---|---|---|
 | Architectural direction | Decision, sections 1 to 6 | Accepted with the record |
 | Exclusions and the interim arrangement | Decision, sections 7 and 8 | Direction about what not to build and how to proceed meanwhile; the interim arrangement ends when the direction is realised |
+| How the accepted records read | Decision, section 9 | The drafting session's reading, as that section says. No standing of its own |
 | Experimental findings | Evidence | What was observed, at stated revisions, with stated limits. Evidence, never intended architecture |
 | Deferred and undecided | Not decided here | Not decided by this record |
 
@@ -112,9 +113,9 @@ alternatives followed the same day, with rulings on D-1b after it.
 > supplies a definition explicitly, through the same executor boundary.
 
 ([Rulings on executable lifecycles](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
-D-1b.) This decides the question ADR-0007 left open. The authored
-definition is what runs. It is not a description of a machine that lives
-elsewhere.
+D-1b.) This records the decision of the question ADR-0007 left open.
+The authored definition is what runs. It is not a description of a
+machine that lives elsewhere.
 
 "Lifecycle definitions may constitute independently reusable
 intellectual material. Mission-level progression and Work Package
@@ -251,8 +252,8 @@ This record commissions nothing.
 
 ### 9. How the accepted records read with this direction
 
-No accepted record's text changes. The table is the drafting session's
-reading.
+No accepted record's decision text changes; pointer notes are added to
+ADR-0004 and ADR-0007. The table is the drafting session's reading.
 
 | Record | Provision | Read with this record |
 |---|---|---|
@@ -261,7 +262,7 @@ reading.
 | [ADR-0006](./0006-component-contracts-and-semantic-authority.md) | Decision 1: a component owns its technical contract, a domain responsibility owns the meaning | Applied to Events for lifecycle legality. Events keeps its envelope, ordering and continuity guarantees |
 | [ADR-0006](./0006-component-contracts-and-semantic-authority.md) | Decision 2: event mediation is a candidate realisation | Unchanged. This record allocates who decides and who records. It does not make an event record mandatory for coordinated work |
 | [ADR-0007](./0007-core-executes-work-and-consumes-established-governance.md) | Sections 1 and 2: Core interprets, executes and coordinates; governed and ungoverned operation share an executor | Extended to the Work Package lifecycle: it is among the definitions the executor obtains and interprets |
-| [ADR-0007](./0007-core-executes-work-and-consumes-established-governance.md) | "Not decided here": D-1b | Decided by section 1 of this record. A pointer note of 17 December 2026 on that record says so |
+| [ADR-0007](./0007-core-executes-work-and-consumes-established-governance.md) | "Not decided here": D-1b | Decided by the rulings of 17 December 2026; recorded in section 1 of this record. A pointer note of 17 December 2026 on that record says so |
 
 ## Evidence
 
