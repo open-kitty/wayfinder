@@ -148,6 +148,9 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('16 Dec · ADR-0007 accepted', 'context/architect-acceptance-2026-12-16-adr-0007'),
+        page("16 Dec · Saving Grace SG-6: the delegate's response", 'context/delegate-response-2026-12-16-saving-grace-sg6'),
+        page('16 Dec · Saving Grace SG-6: reconciliation, as relayed', 'context/architect-direction-2026-12-16-saving-grace-sg6'),
         page('16 Dec · Bring Down the House: research closeout', 'context/architect-closeout-2026-12-16-bring-down-the-house'),
         page('16 Dec · Bring Down the House: correction to D-1', 'context/architect-correction-2026-12-16-bring-down-the-house-d1'),
         page('16 Dec · Bring Down the House: experimental extension', 'context/architect-direction-2026-12-16-bring-down-the-house-extension'),
@@ -297,7 +300,7 @@ export const sidebar = [
     page('ADR-0004 Core adapts', 'adr/0004-core-adapts-to-the-intended-charter-and-events-contracts'),
     page('ADR-0005 Direction and authority over meanings', 'adr/0005-problem-space-direction-and-authority-over-meanings'),
     page('ADR-0006 Component contracts and semantic authority', 'adr/0006-component-contracts-and-semantic-authority'),
-    page('ADR-0007 Core executes work and consumes governance (proposed)', 'adr/0007-core-executes-work-and-consumes-established-governance'),
+    page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
   ]),
 
   group('Plans', [
@@ -350,6 +353,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-16 Saving Grace SG-6: reconciliation', 'changelog/2026-12-16-saving-grace-sg6-reconciliation'),
     page('2026-12-16 Operation Bring Down the House', 'changelog/2026-12-16-operation-bring-down-the-house'),
     page('2026-12-16 Operation Native Kitty', 'changelog/2026-12-16-operation-native-kitty'),
     page("2026-12-14 Cartographer's Compass", 'changelog/2026-12-14-cartographers-compass'),

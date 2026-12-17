@@ -18,6 +18,7 @@ related:
   - context/architect-direction-2026-12-16-bring-down-the-house-extension
   - context/architect-correction-2026-12-16-bring-down-the-house-d1
   - context/architect-closeout-2026-12-16-bring-down-the-house
+  - context/architect-direction-2026-12-16-saving-grace-sg6
   - adr/0007-core-executes-work-and-consumes-established-governance
   - research/unencumbered-kitty/findings
   - research/operation-native-kitty-2026-12
@@ -426,7 +427,8 @@ agreed. Together they leave one question that no record answers: *with no
 provider established, what does Core execute?* Three answers are
 possible. They were put to the Architect as D-1a; the
 [closeout](../../context/architect-closeout-2026-12-16-bring-down-the-house.md)
-names D-1a as agreed, recorded here as (a) (section 7):
+names D-1a as agreed, first recorded here as (a) and since replaced by [the Architect]'s
+wording (section 7; section 10a, row 3):
 
 | | With no provider, Core runs… | Cost |
 |---|---|---|
@@ -502,7 +504,7 @@ instructs it.
 | | Direction | Wording from |
 |---|---|---|
 | D-1 | Core owns operational interpretation, execution and coordination. Mission Types are not intrinsically Core's. Five responsibilities are distinguished and allocated on their merits | The correction, verbatim |
-| D-1a | With no provider established, Core executes pack material present locally, read directly in the packs contract's format, with no layering and no selection: what is present is what is available. Which packs are present is product composition, outside Core | **The research record's recommendation (a).** The closeout names D-1a as agreed and does not restate it; this wording awaits the Architect's confirmation |
+| D-1a | "An ungoverned project can explicitly supply executable Mission Type definitions. A definition that is present and valid is available. Duplicate identifiers must produce an intelligible refusal rather than implicit precedence. No organisational layering, project-over-installation overrides, or embedded offering-resolution machinery. A governed project obtains its applicable definition through Charter. It must not silently fall back to local definitions." | [The Architect]'s wording, as relayed in the [SG-6 record](../../context/architect-direction-2026-12-16-saving-grace-sg6.md), section 3. It replaces this page's own wording (section 10a, row 3) |
 | D-3 | Three situations stay distinguishable. Unavailability is never read as absence. Unrelated operations are not blocked. No shadow resolver, no fallback engine, no compulsory provider | The extension, verbatim |
 | D-10 | One evolving line, topic branches, capability replacement, no long-lived successor branch | The extension, verbatim |
 
@@ -520,7 +522,7 @@ instructs it.
 |---|---|---|---|
 | **D-1b** | Is the work-package lifecycle Core's code, or authored material Core executes? | Open Packs authors a lifecycle and guards "as core's status model names them"; Core does not read them | Core's code, for now. The authored copy is a description; say so, or remove it. Not on the critical path |
 | **D-3a** | Is "what to do when the provider cannot be asked" one statement per project, or per operation? | One statement worked in both values | Per project, defaulting to refuse on hand-offs. Revisit if a project needs both |
-| **D-2** | Where the pack material a distribution carries comes from | Superseded in part by D-1a; the wheel build hook still imports the governance package | Product composition decides; Core's wheel should need no hook |
+| **D-2** | Where the pack material a distribution carries comes from | The wheel build hook still imports the governance package | **Direction since given** (SG-6 record, section 4, the dispatcher's summary): the intended 4.0.0 arrangement is that Core no longer bundles the incumbent governance pack. Recorded in ADR-0007 as an implementation decision |
 | **D-4** | Who offers a prepared arrangement | A fresh activation has 1 of 568 artefacts in force; a full cascade leaves 23 of 25 profiles out | Open Packs, as a preset. Core adopts; it does not establish |
 | **D-5** | How the client reaches Core's distribution | The generated client works unchanged against current Charter and needs two new dependencies and a generator in the build. PR #8257 does not commit or package its output, so CI cannot import it. Its size is not a cost (section 10a, correction 2) | A maintainer's choice between packaging the generated client and a small typed reader checked against the pinned contract. The first recommendation here leaned on line count and is withdrawn; decide on build, packaging and dependency grounds. Keep #8257's handshake, refusal codes and write rule either way |
 | **D-6** | Establishment by interview and synthesis | Unchanged from the initial findings | Not in Core |
@@ -580,11 +582,11 @@ The 290, attributed against the baseline:
 | Cause | Tests | Reading |
 |---|---|---|
 | Construct `CharterPreflightResult` | 180 | Tests of the bundle-staleness gate, or fixtures that build its result. Retire with the gate |
-| A subprocess of the test environment failed | 27 | The test venv installs Core through the wheel hook, which imports the governance package. Harness, fixed by step 1 |
+| A subprocess of the test environment failed | 27 | ~~The test venv installs Core through the wheel hook, which imports the governance package.~~ *Corrected, section 10a row 4:* a child `spec-kitty` process started by the test cannot start, because the CLI imports governance at module level and the child does not carry the instrument. Harness and start-up coupling, not a lost guarantee |
 | Package-default path lookups on `ActiveCharterService` | 30 | Locating shipped mission assets through the governance service. Replaced by step 2 |
 | `compute_bundle_content_hash`, `clean_tree_digest`, pack pin | 27 | Bundle and pack identity. Retire |
 | Assert the incumbent's prompt text ("Charter Context (Bootstrap):", "Template set: software-dev-default", an SPDD marker) | 3 | Assert incidental wording. Rewrite against the guarantee or retire |
-| Other removed symbols and unexplained | 23 | To examine |
+| Other removed symbols and unexplained | 23 | To examine. *Since examined by a reproduction, section 10a row 4: all attributed, most to an artefact of the instrument* |
 
 93.8% pass with no test changed, and the largest single cause is a gate
 whose subject no longer exists. No failure was found that points at a
@@ -671,7 +673,53 @@ kept visible; the text they replaced is still in the record.
 | 1 | "Process definition, Core's": mission types and steps are Core's own data, to be moved out of the governance package and kept (initial findings, D-1, sections 1.2 and 2.2) | The research session, from the removal experiment | [Correction of 16 December](../../context/architect-correction-2026-12-16-bring-down-the-house-d1.md): the experiment shows the machinery separates from governance, not that Core should own it. Reassessed in section 5 of this page | [Initial findings](./findings.md), unchanged and marked as replaced |
 | 2 | The generated Charter client's 53,279 lines weigh against the replacement, being "two thirds the size of the governance code the experiment removed", and justify preferring a small handwritten reader | The research session, in sections 4, 7 (D-5) and 9 of this page | [Closeout of 16 December](../../context/architect-closeout-2026-12-16-bring-down-the-house.md), point 4: the client is generated from OpenAPI and is not actively maintained application logic; its source volume is not equivalent to handwritten implementation complexity | This row, and the struck bullet in section 9. The three passages now state the corrected reading |
 
-What the two errors have in common: a measurement that was true (the slice
+| 3 | D-1a as "(a)": with no provider, Core executes pack material present in the installation or project, read directly, with no layering and no selection (sections 5.4 and 7, and ADR-0007 as first revised) | The research session, as a recommendation; recorded as agreed when the closeout named D-1a without restating it | Replaced by [the Architect]'s wording, relayed in the [SG-6 record](../../context/architect-direction-2026-12-16-saving-grace-sg6.md): supply is explicit, duplicates are refused, a governed project never falls back to local definitions. Not an error of fact, but the session's wording was silent on duplicates and fallback and its "installation or project" invited a precedence rule | Section 5.4, unchanged |
+
+| 4 | Test attribution on the reduced tree (section 8): 27 failures put down to the wheel build hook, and 23 left as "other removed symbols and unexplained" | The research session | **Correction of 16 December 2026 from SG-2 of Operation Saving Grace**, which reproduced section 8 on Core `150c5dc3` with the instrument from `probes/`, relayed by the dispatching session. See the note below this table | Section 8's table, with the two cells marked |
+
+**Correction 4, as SG-2 reports it** (its reproduction, not re-run by the
+research session except where said):
+
+- **An artefact of the instrument.** The recorder treats a module as
+  present only if `X.py` or `X/__init__.py` exists. `charter/offering/schemas/`
+  and `templates/` are data directories, and where one has no
+  `__init__.py` the recorder replaced it with an empty stand-in package,
+  so `importlib.resources.files("charter.offering.schemas")` returned an
+  orphan path and every schema load failed: about 51 tests in SG-2's
+  reproduction. With the recorder also accepting directories, SG-2 counts
+  308 failures against this record's 290, all attributed.
+- **SG-2's attribution of the 308:** 180 construct `CharterPreflightResult`;
+  48 are package-default path lookups through `ActiveCharterService`; 29
+  are a CLI child process that cannot start; 27 are bundle hash and pack
+  pin; 3 assert prompt text and 12 more are prompt-builder hand-off tests;
+  4 are a gap in the retained slice around `MissionTypeProfileRepository`;
+  1 `resolve_org_dirs`; 1 an artefact of `git add`; 1 a vacuous status
+  self-check; 1 a concurrency test whose precondition fails, which is
+  untested and not lost; and 2 where a corrupt `.kittify/config.yaml` no
+  longer blocks `next`.
+- **The 29 child-process failures are not the wheel hook.** The CLI
+  imports governance at module level on start-up, so a child process the
+  test starts fails before it runs. *Checked by the research session
+  against its own run:* its failures of this kind are
+  `python -m specify_cli consolidate --help` exiting 1 in a child that
+  does not carry the instrument. SG-2 is right and this record's cause was
+  wrong.
+- **Two deviations SG-2 notes in reproducing.** It rebuilt
+  `no_provider_answers.py` from a summary, and it had to give the slice's
+  package `__init__` files a module `__getattr__` that defers to the
+  instrument's lookup, a step this record's reproduction notes did not
+  state. The research session's tree had those files; the omission was in
+  the notes, and is now added to them.
+- **What does not change.** SG-2's conclusion matches this record's: no
+  failure points at a lost coordination guarantee. The two tests where a
+  corrupt configuration no longer blocks `next` are the nearest thing to
+  one and are worth a look by whoever takes the executor's input boundary.
+
+The observation of section 8 (4,552 passed, 290 failed or errored, on four
+directories at `8d34df67`) stands as observed. What is corrected is the
+cause given for 27 of the failures and the 23 left unexplained.
+
+What the first two errors have in common: a measurement that was true (the slice
 closes cleanly; the client is 53,279 lines) was read as answering a
 question it does not answer (who should own it; what it costs to
 maintain).

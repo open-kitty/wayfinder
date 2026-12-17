@@ -10,6 +10,7 @@ related:
   - architecture/domain
   - architecture/domain/undertakings-and-coordination
   - context/architect-direction-2026-12-16-open-door-reconciliation
+  - context/delegate-response-2026-12-16-saving-grace-sg6
   - architecture/domain/work-packages-and-execution
   - architecture/domain/placement-and-lifetimes
   - architecture/domain/charter-domain
@@ -440,8 +441,8 @@ coordinated work. Described on
 | Term | Meaning |
 |---|---|
 | **Core** | The existing `spec-kitty` implementation, which carries several responsibilities at once. Not a logical responsibility. See [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md). |
-| **Legacy** | The 4.0 release line of the existing implementation. "rc9" is its ninth release candidate. |
-| **Successor** | The ecosystem built to the intended architecture, developed on a separate track from Legacy. |
+| **Legacy** | The incumbent implementation and associated responsibilities, particularly as assessed during the remediation undertakings preceding Saving Grace. A historical term: it does not denote a mandatory branch, repository, deployment or independently maintained release track. Records written before 16 December 2026 use it for the 4.0 release line of the existing implementation, of which "rc9" is the ninth release candidate, at a time when that line and the Successor were treated as two tracks; read them in that sense. Proposed wording, from [the Architect's delegate]'s [response](./delegate-response-2026-12-16-saving-grace-sg6.md), section 4; see [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md). |
+| **Successor** | The intended architectural realisation of those responsibilities, historically investigated as a distinct prospective direction and now pursued through capability replacement within the evolving product line. A historical term: it does not denote a mandatory branch, repository, deployment or independently maintained release track. Records written before 16 December 2026 use it for an ecosystem developed on a separate track from Legacy; read them in that sense. Proposed wording, from the same response. |
 | **Catfooding** | Using Spec Kitty to build Spec Kitty. |
 | **Operation** (as in Operation Rosetta) | The name of a research or documentation undertaking of this repository. Its record is under [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md). Unrelated to Governed Operation. |
 

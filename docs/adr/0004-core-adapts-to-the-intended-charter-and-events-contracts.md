@@ -63,6 +63,15 @@ confirmed the acceptance on 2026-12-01 in the maintainer landing pass of
 > semantic meaning it expresses. This note is a pointer; the record's text
 > is unchanged.
 
+> Note, 16 December 2026: A4 ("No additional service integration is to be
+> introduced into Legacy merely to satisfy the successor architecture") is
+> read with
+> [ADR-0007](./0007-core-executes-work-and-consumes-established-governance.md),
+> section 7: with one evolving product line, A4 does not constrain the
+> governance capability replacement on that line; it still keeps
+> integration out of the RC9 baseline when architecture is its only
+> reason. This note is a pointer; the record's text is unchanged.
+
 The record carries two things at different levels of abstraction, and the
 Architect asks that they stay distinct:
 
@@ -86,6 +95,7 @@ section 1, require. No decision text changed.
 | 2026-12-11 | The pointer note to ADR-0005 added to Status, on the Architect's instruction given in answer to Operation Clear Deck's referral. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+| 2026-12-16 | A third pointer note added to Status: A4 is read with ADR-0007, section 7 (proposed when the note was written; accepted by the Architect later the same day, and the note's wording updated to match). Added in the pull request that reconciles ADR-0007 for Operation Saving Grace, whose commission asks to "Reconcile ADR-0004 A4 and your proposed ADR-0007 with this direction" and to make sure the Legacy restriction "does not accidentally constrain the successor direction on the single product line". The commission was relayed by a dispatching session and the operator confirmed the work in the recording session; the note awaits the Architect's review in that pull request. No decision text changed. | Operation Saving Grace SG-6 ([record](../context/architect-direction-2026-12-16-saving-grace-sg6.md)) |
 | 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-01), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
