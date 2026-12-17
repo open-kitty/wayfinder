@@ -75,8 +75,8 @@ Three distinctions keep the arrangement honest:
   delegated to it
   ([decision authority](../architecture/domain/organisational-domain.md#decision-authority)).
 
-Four habits this page recommends to dispatchers (**Candidate** guidance)
-keep the arrangement productive rather than busy:
+This page recommends four habits to dispatchers (**Candidate** guidance).
+They keep the arrangement productive rather than busy:
 
 - **Calibrate forecasts against what happens.** Check estimates against
   observed execution: an agent-day is not an engineer-day. Where a bounded
@@ -90,20 +90,26 @@ keep the arrangement productive rather than busy:
   who decides what, the applicable sources, and the contextual decisions and
   authorised deviations. Point to the procedures, profiles, operational
   guidance and architectural descriptions that apply, say how to retrieve
-  them, and ask the specialist to consult them; do not retype them in their
-  place. A retyped rule drifts in the relay and goes stale where it was
+  them, and ask the specialist to consult them. Do not retype them in their
+  place: a retyped rule drifts in the relay and goes stale where it was
   copied. The specialist stays responsible for retrieving, understanding and
-  applying what it was pointed to, in proportion to the work. Nothing here
-  asks it to prove that it did. Where *delegate outcomes* is about what to
-  hand over, this habit is about how to hand over the knowledge the work
-  needs. Pointing does not strip obligations: carry
-  inline, with its source, anything that must not be missed and anything the
-  specialist may be unable to retrieve, as the Architect's ruling on
-  [native delivery](../context/architect-disposition-2026-12-16-native-kitty.md)
-  (D4) asks of guidance generally. (Agreed as design direction by
-  K4::Navigator and the Captain on 17 December 2026, not ratified by the
-  Architect, in a disposition kept
-  with the [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md).)
+  applying what it was pointed to, in proportion to the work; nothing here
+  asks it to prove that it did. *Delegate outcomes* is about what to hand
+  over; this habit is about how to hand over the knowledge the work needs.
+
+  Pointing does not strip obligations. Where an obligation must not be
+  missed, or the specialist may be unable to retrieve its source, state the
+  obligation itself briefly, with its source, and point to the procedure
+  that carries it rather than retyping the procedure. Reading the
+  Architect's ruling on
+  [native delivery](../context/architect-disposition-2026-12-16-native-kitty.md),
+  D4, as applying to commissions too is the Front Door research's
+  interpretation.
+
+  *Agreed as design direction by K4::Navigator and the Captain on
+  17 December 2026, in a disposition kept with the
+  [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md);
+  not ratified by the Architect.*
 - **Report what exists.** Keep apart what is implemented and demonstrated,
   what is merged but unshown, and what is only specified, prototyped or
   unmerged.

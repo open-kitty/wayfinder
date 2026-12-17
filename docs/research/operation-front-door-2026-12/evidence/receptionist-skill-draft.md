@@ -103,7 +103,8 @@ your aid, not a deliverable, and nobody should ask you for it as proof.
   location, Charter, Wayfinder and unvendored doctrine.
 - references/entering-vs-resuming.md
 - references/where-things-live.md: pointers, each with repository, revision
-  and what to do if it cannot be followed.
+  and what to do if it cannot be followed. It says where acquisition and
+  installation guidance is known to diverge.
 - references/harness-notes.md: where each harness looks for skills and
   instructions.
 ````

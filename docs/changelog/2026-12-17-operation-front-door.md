@@ -34,8 +34,11 @@ related:
   skill behind an always-loaded entry line, honest about absence and
   unavailability, qualified by behaviour), records the original SDD
   agent-augmented development framework as a predecessor with its
-  chronology, and puts eight decisions to the Captain, K4::Navigator and
-  the Architect.
+  chronology, and puts nine decisions to the Captain, K4::Navigator and
+  the Architect. It also records K4::Navigator's and the Captain's second
+  amendment, on recovering existing toolguides, and an inventory showing
+  that no toolguide yet covers acquiring or installing an ecosystem
+  instrument.
 
 ## Handbook
 
@@ -44,10 +47,6 @@ related:
   undertaking, not the operating manual. It points to the commissioning
   disposition K4::Navigator and the Captain gave on 17 December 2026, kept
   with the research.
-
-The research also records their second amendment, on recovering existing
-toolguides, and an inventory showing that no toolguide yet covers acquiring
-or installing an ecosystem instrument.
 
 ## Architecture
 

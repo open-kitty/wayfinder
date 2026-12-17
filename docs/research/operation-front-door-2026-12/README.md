@@ -25,6 +25,7 @@ related:
   - research/operation-front-door-2026-12/evidence/toolguide-inventory
   - handbook/delegating-to-specialists
   - research/operation-native-kitty-2026-12
+  - research/standing-orientation-2026-12
   - context/architect-disposition-2026-12-16-native-kitty
   - adr/0007-core-executes-work-and-consumes-established-governance
 ---
@@ -32,10 +33,12 @@ related:
 # Operation Front Door, December 2026
 
 *Research evidence, 17 December 2026. Evidence and advice, not architecture
-and not a decision. One coordinating session in Cloud Kitty and four research
-delegates it started; the delegates are separate from it but not independent
-of it. Nothing was installed, published or integrated, and no repository but
-this one was changed.*
+and not a decision. The work was done by one coordinating session in Cloud
+Kitty and the delegates it started: a research squad of four, an inventory
+delegate, and two rounds of architecture and adversarial review. The
+delegates are separate from the session but not independent of it. Nothing
+was installed, published or integrated, and no repository but this one was
+changed.*
 
 **The commission.** Operation Catception, Undertaking II, commissioned by
 the Cloud Kitty Root Dispatcher on behalf of the Captain, who keeps
@@ -47,34 +50,37 @@ ways of working) and reach operational readiness without every component
 installed or a Charter established. Orientation is the responsibility;
 readiness is the outcome, not a certification or a grant. The design
 objective was a lightweight, independently consumable native skill, the
-"Receptionist", preferably authored in Open Packs. A new service,
-orchestrator, bootstrap manager, mandatory Mission regime, scorecard or
-compatibility framework was not authorised, nor were changes to RC9 or a
-production skill. The commission is not recorded as a source record; it was
-relayed and is summarised here.
+"Receptionist", preferably authored in Open Packs. The commission did not
+authorise a new service, orchestrator, bootstrap manager, mandatory Mission
+regime, scorecard or compatibility framework, nor changes to RC9 or to a
+production skill. It is not recorded as a source record: it was relayed,
+and is summarised here.
 
 **Short answer.** The guarantee is worth keeping and the gap is real, but
 narrower than "write a skill". Most of the material an entering agent needs
 already exists with an authoritative home. What fails is **reach**: guidance
 exists and does not arrive. RC9 already ships an orientation skill that no
 session observed here has installed; its orientation block prints nothing
-where Cloud Kitty sessions start; its pack skills cannot reach a session
-outside a governed project. A Receptionist is a candidate worth a
-behavioural trial, not yet a justified addition: a thin,
-pointer-first skill authored as a plain native `SKILL.md`, **triggered by an
-always-loaded entry line rather than by its description**, honest about
-absence and unavailability, and qualified by behaviour against the existing
-standing orientation. Its entry line carries the same risk the evidence
-shows for the standing orientation, which was loaded and did not produce
-the behaviour; the trial includes an arm without the skill. On its own it
-fixes none of the reach defects, which
-belong to provisioning and Core. Its counterpart on the commissioner's side,
-agreed by K4::Navigator and the Captain, is to commission the undertaking,
-not the operating manual. And practical knowledge of the instruments
-belongs in toolguides, which the Receptionist points to and does not copy;
-none yet covers acquiring or installing an ecosystem instrument, which is
-the one consequential gap found there. The candidate is on the
-[design page](./design.md).
+where Cloud Kitty sessions start; and its pack skills cannot reach a session
+outside a governed project.
+
+A Receptionist is a candidate worth a behavioural trial, not yet a
+justified addition. The candidate is a thin, pointer-first skill authored as
+a plain native `SKILL.md`, **triggered by an always-loaded entry line rather
+than by its description**, honest about absence and unavailability, and
+qualified by behaviour against the existing standing orientation. Its entry
+line carries the same risk the evidence shows for the standing orientation,
+which was loaded and did not produce the behaviour. The trial includes an
+arm without the skill. On its own, the skill fixes none of the reach
+defects; they belong to provisioning and Core.
+
+Two further points complete the answer. The Receptionist's counterpart on
+the commissioner's side, agreed by K4::Navigator and the Captain, is to
+commission the undertaking, not the operating manual. And practical
+knowledge of the instruments belongs in toolguides, which the Receptionist
+points to and does not copy. None yet covers acquiring or installing an
+ecosystem instrument, the one consequential gap found there. The candidate
+is on the [design page](./design.md).
 
 ## 1. How to read this body of research
 
@@ -109,8 +115,9 @@ each loading its profile with `spec-kitty agent profile show` and
 (`researcher-robbie`, the original framework), a curator (`curator-carla`,
 existing material), an architect (`architect-alphonso`, architectural fit
 and delivery) and an opposed reviewer (`reviewer-renata`, the case against).
-Read-only; each delegate took between two and a half and four minutes. The coordinating
-session checked the consequential claims itself (section 6).
+The squad was read-only, and each delegate took between two and a half and
+four minutes. The coordinating session checked the consequential claims
+itself (section 6).
 
 ## 2. Findings
 
@@ -252,23 +259,38 @@ is that presence of orientation text does not produce the full behaviour:
 Undertaking I's session had the block and consulted none of the guidance it
 named.
 
+### A related record
+
+While this research was in review, a record of the standing orientation
+itself landed: [Standing orientation for cloud sessions](../standing-orientation-2026-12/README.md),
+by another session. It describes the environment arrangement this research
+treats as the incumbent: the released CLI, its hooks and a standing
+orientation loaded into every session, carrying how to start while a
+commission carries what the work is for. That is the baseline the
+Receptionist would have to beat ([design, section 7](./design.md#7-qualification)).
+The two records were written independently and were not reconciled
+here.
+
 ### Further consumer evidence, relayed after the first proposal
 
-At the Operator's request the Dispatcher relayed further
-observations from Undertaking I, kept as
-[evidence](./evidence/consumer-evidence-undertaking-i.md): three findings
-from a failed open-packs upgrade (the release index cannot satisfy an
-index-only install of 3.2.7 or RC9; open-packs' metadata and tool surfaces
-are inconsistent with its stamp; 3.2.7 stamped the project after its own
-upgrade exited with an error), and observations from a governed Op run on
-RC9 in doc-kitty (charter catalogue-miss warnings and the incomplete policy
-summary; an older model identifier in advisory routing; closing the Op
-committed its record unasked, left its evidence untracked and stored an
-evidence path that resolves only in the session's scratch space). A third
-observation, the Operator's: a fresh Lander session on the corrected
-environment did not use the existing landing skill, guidance or squad
-procedure until told to, and hand-rolled a landing script; its commission
-had retyped the rules inline and named nothing to load.
+At the Operator's request the Dispatcher relayed further observations from
+Undertaking I, kept as
+[evidence](./evidence/consumer-evidence-undertaking-i.md). The letters are
+the evidence page's, and the disposition table below uses them.
+
+- **A. A failed open-packs upgrade**, three findings: the release index
+  cannot satisfy an index-only install of 3.2.7 or RC9; open-packs'
+  metadata and tool surfaces are inconsistent with its stamp; and 3.2.7
+  stamped the project after its own upgrade exited with an error.
+- **B. A governed Op run on RC9 in doc-kitty:** charter catalogue-miss
+  warnings and the incomplete policy summary; an older model identifier in
+  advisory routing; and closing the Op committed its record unasked, left
+  its evidence untracked and stored an evidence path that resolves only in
+  the session's scratch space.
+- **C. The Operator's own observation:** a fresh Lander session on the
+  corrected environment did not use the existing landing skill, guidance or
+  squad procedure until told to, and hand-rolled a landing script. Its
+  commission had retyped the rules inline and named nothing to load.
 
 By the Operator's direction, the upgrade and distribution matters are
 **referred findings, not design scope**, and no compatibility mechanism is
@@ -354,8 +376,10 @@ instruments' owners, not authored here
 
 ### Architecture and independent review before landing
 
-As the commissioning disposition asked, two delegates reviewed the whole
-contribution after the disposition was taken up: an architecture review
+As the commissioning disposition asked, two delegates reviewed the
+contribution as it stood after the disposition was taken up and **before
+the toolguide amendment** (folded at `63fa17c`; they did not see design
+section 11, the inventory or question 9): an architecture review
 (`architect-alphonso`) and an independent review (`reviewer-renata`), each
 loading its own profile and the review guidance through the instrument.
 Both returned "land with changes" and found no structural objection. Their
@@ -376,21 +400,71 @@ findings and what was done with them:
 | A relayed claim unlabelled; a quotation without its location (independent) | Accepted | [Design, 8 and 9](./design.md#8-decisions-it-leaves) |
 | Proportionality: a long record for a thin skill (independent, for information) | No change: the record follows Wayfinder's research practice; the skill itself stays thin | — |
 
-The two reviewers are delegates of this session, same model family; their
-agreement is not independent corroboration.
+The two reviewers are delegates of this session, of the same model family;
+their agreement is not independent corroboration.
+
+### The combined review after the toolguide amendment
+
+After the toolguide work, as the second amendment asked, one combined
+round covered both amendments: an architectural assessment
+(`architect-alphonso`) and an adversarial review (`reviewer-renata`).
+"Independent" and "adversarial" are the amendments' words. In practice both
+were delegates briefed by this session with the objective, authority and
+sources. Each loaded its own profile and guidance through the instrument,
+worked read-only, and took about twenty minutes. Both returned "land with
+changes", found no structural objection, and found the earlier round's
+fixes sound but, in two places, incomplete.
+
+| Finding (reviewer) | Disposition | Where |
+|---|---|---|
+| The upgrade-floor page was named wrong at the wrong step; step 3, not step 1 (adversarial) | Accepted: corrected after checking the page | [Design, 11](./design.md#11-artefact-kinds-and-toolguides) |
+| "The correct route does not exist yet" overstated: the `pip`/`pipx` route with the index resolves, unproven end to end (adversarial) | Accepted: restated; the case for not authoring rests on scope and ownership | [Design, 11](./design.md#11-artefact-kinds-and-toolguides) and question 9 |
+| "Consolidate into a toolguide" would add an eleventh copy and fixed the home in advice (architectural) | Accepted: one authoritative source per instrument, others point to it; its home left to question 9 | [Design, 11](./design.md#11-artefact-kinds-and-toolguides) |
+| The handbook's must-not-miss exception was unbounded, and stated a reading of D4 as fact (adversarial) | Accepted: narrowed to stating the obligation briefly with its source and pointing to its procedure; the D4 reading marked as this research's interpretation | [Delegating to specialists](../../handbook/delegating-to-specialists.md); [design, 10](./design.md#10-commissioning-the-counterpart) |
+| "All but one toolguide concerns third-party tools" overstated (adversarial) | Accepted | [Design, 11](./design.md#11-artefact-kinds-and-toolguides) |
+| The kinds table attributed to Charter's glossary what is the amendment's wording (architectural) | Accepted | [Design, 11](./design.md#11-artefact-kinds-and-toolguides) |
+| The record implied the first review round covered the toolguide work (architectural) | Accepted: the first round is dated before it | Section above |
+| Counts stale: delegates, sources, decisions (both) | Accepted | This page; [research index](../README.md); changelog |
+| The skill draft did not say install guidance is known to diverge (architectural) | Accepted: one line in its references, not its body | [Skill draft](./evidence/receptionist-skill-draft.md) |
+| Section 10 restated the disposition's list a third time (architectural) | Accepted: it points instead | [Design, 10](./design.md#10-commissioning-the-counterpart) |
+| Reviews recorded as labels, and the editorial pass not recorded (both) | Accepted: described above; the editorial pass is recorded next | Below |
+
+### The editorial pass
+
+A writer delegate (`comms-cleo`, loading its profile and the writing pack's
+`plain-language` and `ai-writing-tells` styleguides itself) edited this
+page, the design, the source recovery, the practical-experience page, the
+changelog entry and the new handbook habit. It changed wording and
+structure only: no heading, quotation, source reference, status or
+description changed, and nothing under `evidence/` was touched. It fixed
+one broken anchor. It flagged four points; the coordinating session
+resolved them as follows. A sentence in design section 10 claimed one
+change where there was none: reworded to say the disposition changes
+nothing in the Receptionist itself. The two review rounds use different
+words for the same roles: kept, because the amendments do, and explained
+above. The source recovery's capability labels now match this page while
+the delegate's evidence keeps its own: kept, as evidence is verbatim.
+Anchors in the research folder are not checked by the repository's
+validation: checked once by the coordinating session before landing.
 
 ## 6. What the coordinating session checked itself
 
-Re-read or re-run after the delegates reported: the absence of `spk-start-here`
-from every Claude skill root here, and its text; the `packs/internal`
-"NOT shipped" statement; the project-only pack-skill rule and the
-charter-context preamble in RC9's source; the phrase-triggered block and its
-"ALWAYS run dispatch"; Wayfinder's "neither rigid inheritance nor
-last-writer-wins is presumed"; the four blob identities, the stale copies,
-the corrupted line, the old and new assembler paths and the immutable
-hierarchy in the original framework; session-start and `profiles list` in
-open-packs; the unresolvable `cloud-session-dispatch` selector. Everything
-else on the delegates' pages is their reading.
+Re-read or re-run after the delegates reported:
+
+- the absence of `spk-start-here` from every Claude skill root here, and
+  its text;
+- the `packs/internal` "NOT shipped" statement;
+- the project-only pack-skill rule and the charter-context preamble in
+  RC9's source;
+- the phrase-triggered block and its "ALWAYS run dispatch";
+- Wayfinder's "neither rigid inheritance nor last-writer-wins is presumed";
+- in the original framework: the four blob identities, the stale copies,
+  the corrupted line, the old and new assembler paths and the immutable
+  hierarchy;
+- session-start and `profiles list` in open-packs;
+- the unresolvable `cloud-session-dispatch` selector.
+
+Everything else on the delegates' pages is their reading.
 
 ## 7. Limits
 

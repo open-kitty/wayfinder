@@ -46,8 +46,9 @@ performer find, for itself:
 6. who may decide what, and which actions need someone else.
 
 It helps the performer establish each as *present*, *absent*,
-*unavailable* or *undetermined*, and notice what it did not check. Operational readiness is the outcome the
-performer may reach; the skill certifies nothing and grants nothing.
+*unavailable* or *undetermined*, and notice what it did not check.
+Operational readiness is the outcome the performer may reach; the skill
+certifies nothing and grants nothing.
 
 *Interpretation.* This is not a new logical responsibility. Orienting is
 something the performer does itself (*Performing work*: it decides "whether
@@ -55,7 +56,7 @@ a decision is its own to make"). Preparing the skill's native form is
 *Delivering guidance to the performer*, which decides nothing. Wayfinder
 records no responsibility for orientation on entering, and no distinction
 between entering and resuming; whether it should is
-[question 1 and 2](#8-decisions-it-leaves).
+[questions 1 and 2](#8-decisions-it-leaves).
 
 ## 2. Boundaries
 
@@ -119,14 +120,15 @@ before proxy; toolguides and product documentation for acquiring,
 installing and operating instruments; procedures and agent profiles in Open
 Packs; `cloud-session-dispatch` for coordinators; `spk-start-here` for
 operating the instrument where it is installed; each repository's
-`AGENTS.md` for its own rules. Every pointer carries its source
-and what to do when it cannot be followed. It carries no version numbers,
-installation paths or command syntax that another source owns, beyond the
-few probes its questions need (checking an instrument's presence and
-version, recognising a governed repository): those went
-stale in Undertaking I (`/root/.local/bin` against `/usr/local/bin`; RC9
-shadowed by an rc10 development build) and in the original framework (the
-`ops/scripts/` path).
+`AGENTS.md` for its own rules. Every pointer carries its source and what
+to do when it cannot be followed.
+
+It carries no version numbers, installation paths or command syntax that
+another source owns, beyond the few probes its questions need (checking an
+instrument's presence and version, recognising a governed repository).
+Such details went stale in Undertaking I (`/root/.local/bin` against
+`/usr/local/bin`; RC9 shadowed by an rc10 development build) and in the
+original framework (the `ops/scripts/` path).
 
 ### Absence and unavailability
 
@@ -190,9 +192,11 @@ Illustrative. Each is a situation observed or reported in this research.
 2. **A session asked to work in a repository RC9 refuses** (open-packs at
    3.2.5). Session-start reports "(healthy)"; every governed command refuses.
    The Receptionist reports the refusal by running one cheap command, not by
-   relaying the health string; says a governed Op is not available there
-   and that the documented upgrade needs PyPI and cannot be satisfied from the release index alone (relayed); and says the work proceeds
-   under the repository's own practice, to be said so. It does not upgrade.
+   relaying the health string. It says a governed Op is not available
+   there, and that the documented upgrade needs PyPI and cannot be satisfied
+   from the release index alone (relayed). It says the work proceeds under
+   the repository's own practice, and that the session should say so. It
+   does not upgrade.
 3. **A contributor with no instrument at all**, for example in another
    harness with a plain checkout of Wayfinder. The Receptionist says no
    instrument is present and that this is ordinary; points to the
@@ -296,8 +300,8 @@ For the Captain and K4::Navigator, and where marked, the Architect.
    provisioning: session-start is silent outside `.kittify`; it reports
    "(healthy)" for a project RC9 refuses; `profiles list` outside a
    repository fails with a traceback; the supported upgrade from 3.2.5
-   depends on PyPI (relayed); pack skills are project-only. No Receptionist fixes
-   these. Relayed later, and referred the same way by the Operator's
+   depends on PyPI (relayed); pack skills are project-only. No Receptionist
+   fixes these. Relayed later, and referred the same way by the Operator's
    direction ([evidence](./evidence/consumer-evidence-undertaking-i.md)):
    the release index cannot satisfy an index-only install of 3.2.7 or RC9;
    open-packs' metadata and tool surfaces are inconsistent with its stamp;
@@ -309,8 +313,9 @@ For the Captain and K4::Navigator, and where marked, the Architect.
 9. **Toolguides** ([section 11](#11-artefact-kinds-and-toolguides)). Who
    consolidates the scattered and divergent acquisition, installation and
    upgrade guidance into a toolguide per ecosystem instrument, and when,
-   given that the release-index route is not yet satisfiable? Referred with
-   it, for their owners: RC9's setup skill describes an obsolete version
+   given that the `uv` route with the release index is broken and the
+   `pip`/`pipx` route is unverified end to end? Referred with it, for their
+   owners: RC9's setup skill describes an obsolete version
    line; the foundation toolguides have drifted from RC9's vendored copies;
    the Open Packs site does not render toolguides; Charter's glossary has
    no entry for "skill".
@@ -331,14 +336,16 @@ For the Captain and K4::Navigator, and where marked, the Architect.
 commissioning disposition as an amendment to this commission, "agreed
 design direction" ([kept as evidence](./evidence/source-commissioning-disposition.md)).
 Its principle: **commission the undertaking, not the operating manual.** A
-commission communicates the objective and intended outcome, the relevant
-context and constraints, decision authority, applicable source references,
-and contextual decisions and authorised deviations. It instructs the
-performer to retrieve and consult the authoritative material itself, with
+commission names the undertaking and its authority and points to its
+sources. It instructs the performer to retrieve and consult the authoritative material itself, with
 references and directions to do so. It does not reproduce procedures,
 profiles, operational guidance or architectural descriptions in their
 place. The performer stays responsible for retrieving, understanding and
-applying that material through proportionate consultation.
+applying that material through proportionate consultation. (What a
+commission communicates is listed in the
+[disposition itself](./evidence/source-commissioning-disposition.md) and,
+as guidance, on
+[Delegating to specialists](../../handbook/delegating-to-specialists.md).)
 
 *Motivating evidence, not proof.* A Wayfinder Lander, commissioned with the
 rules typed inline and nothing named to load, did not use the existing
@@ -359,20 +366,23 @@ ends:
 
 The disposition sets the boundary: commissioning responsibilities are not
 transferred into the Receptionist, and there are no mandatory consultation
-receipts and no enforcement machinery. In the Receptionist this changes one
-thing only: its first question already asks what the brief names and leaves
-open, and a pointing commission gives it more to work with. Its fifth
-question asks for existing guidance for the task's kind
-([section 1](#1-responsibility)); a commission that names that guidance
-answers it directly.
+receipts and no enforcement machinery. The disposition changes nothing in
+the Receptionist itself. Its first question already asks what the brief
+names and leaves open. Its fifth, extended after evidence C, asks for
+existing guidance for the task's kind ([section 1](#1-responsibility)). A
+pointing commission gives both questions more to work with, and a
+commission that names the guidance answers the fifth directly.
 
 *Pointing does not strip obligations.* The principle forbids reproducing
 material *as a substitute for* its source. It is compatible with D4 of the
 [Native Kitty disposition](../../context/architect-disposition-2026-12-16-native-kitty.md):
 guidance may be a selection or a summary, and consequential obligations must
-not be silently omitted. A commission therefore still carries, inline and
-with its source, any obligation that must not be missed and anything the
-performer may be unable to retrieve (this research met one:
+not be silently omitted. *Interpretation:* D4 rules on native
+representations; reading it as applying to commissions is this research's.
+On that reading a commission
+still states, briefly and with its source, any obligation that must not be
+missed or whose source the performer may be unable to retrieve, and points
+to the procedure that carries it (this research met one:
 `cloud-session-dispatch` cannot be resolved by selector outside its pack).
 That is a selection that keeps its provenance, not a substitute.
 
@@ -401,8 +411,11 @@ Charter or the instruments to make them readable.
 
 ### The vocabulary
 
-Charter's own glossary defines the kinds (spec-kitty-charter at `8739ebf`,
-`docs/glossary/`). The Receptionist uses them as follows:
+Charter's glossary names the kinds (spec-kitty-charter at `8739ebf`,
+`docs/glossary/`; a toolguide there is "tool-specific operational guidance,
+syntax, and constraints"). The "Holds" column below is in the amendment's
+words, not the glossary's; the glossary has no entry for "skill". The
+Receptionist uses the kinds as follows:
 
 | Kind | Holds | For the Receptionist |
 |---|---|---|
@@ -424,10 +437,11 @@ Charter's maintainers, referred.
 
 *Observed, checked in part by the coordinating session.*
 
-- Open Packs holds 28 toolguides; RC9 vendors 18. All but one concern
-  third-party tools (git, gh, Sonar, Mermaid, language quality and supply
-  chain stacks). The one about an ecosystem instrument, `execution-lanes`
-  (Spec Kitty's lane workspaces), is not vendored in RC9.
+- Open Packs holds 28 toolguides; RC9 vendors 18. Most concern third-party
+  tools (git, gh, Sonar, Mermaid, language quality and supply chain
+  stacks). A few concern the ecosystem: `execution-lanes` (Spec Kitty's
+  lane workspaces, not vendored in RC9), the QA guides that run pack assets
+  through the instrument, and internal maintainer tooling.
 - **No toolguide covers acquiring, installing, upgrading or operating
   `spec-kitty`, the Charter service, Doc Kitty's toolkit, Open Packs or the
   release index.** The practical knowledge lives in product documentation
@@ -439,8 +453,10 @@ Charter's maintainers, referred.
   against `pip`, and on package names. Several are **wrong** as observed:
   the `uv` route with the release index cannot be satisfied for RC9 (the
   index lacks `spec-kitty-events` 11.x; the delegate reproduced the relayed
-  finding A.a for RC9); Core's upgrade-floor page installs 3.2.7 without the
-  index (checked: `pipx install --force spec-kitty-cli==3.2.7`); RC9's
+  finding A.a for RC9); step 3 of Core's upgrade-floor page reinstalls the
+  current release with no index (checked:
+  `pipx install --force --pip-args=--pre spec-kitty-cli`), which reaches
+  PyPI's line, not RC9; RC9's
   setup skill still describes "Spec Kitty 2.0.11+" and a bare
   `pipx install spec-kitty-cli` (checked).
 - Where it exists, it is often **unreachable** to an entering contributor:
@@ -463,21 +479,29 @@ install and upgrade it**, and the scattered sources disagree and are partly
 wrong. It is exactly what the Receptionist would point to on its second
 question, and exactly what Undertaking I's sessions stumbled over.
 
-*Advice.* Recover before authoring: consolidate the existing product
-documentation into one toolguide per instrument, starting with `spec-kitty`,
-owned by that instrument's maintainers and kept in Open Packs beside the
-other toolguides, readable as a plain file. It is **not authored here**,
-for three reasons: the correct route does not exist yet (the release index
-is incomplete, a referred finding), so a toolguide written now would record
-a broken route; authoring in Open Packs is outside this Wayfinder
-contribution; and its owners are the instruments' maintainers, not this
-research. Until it exists, the Receptionist points to the product
-documentation and says that it is known to diverge (D4: make incompleteness
-intelligible).
+*Advice.* Recover before authoring: name **one authoritative source per
+instrument** for acquiring, installing and upgrading it, starting with
+`spec-kitty`, and have the other places point to it rather than restate it
+(`canonical-source-discipline`). Whether that source is an Open Packs
+toolguide or the product's own documentation is part of
+[question 9](#8-decisions-it-leaves); either way it must be readable as a
+plain file. Consolidating without retiring the other copies would only add
+an eleventh.
+
+That source is **not authored here**. The main reason is scope and
+ownership: authoring in Open Packs or in a product's documentation is
+outside this Wayfinder contribution, and its owners are the instruments'
+maintainers, not this research. The route itself is also unsettled: the
+`uv` route with the release index is broken, and the `pip`/`pipx` route
+with the index as an extra source resolves RC9's dependencies but was not
+run end to end. This is a judgement within the commission's latitude, put
+openly as question 9, not a claim that authoring was forbidden. Until the
+source exists, the Receptionist points to the product documentation and
+says that it is known to diverge (D4: make incompleteness intelligible).
 
 ### Independent consumability
 
-Toolguides are YAML with a Markdown guide beside it, in a public
+Each toolguide is a YAML file with a Markdown guide beside it, in a public
 repository. The Receptionist reads them at their source, by repository and
 revision, as plain files; it does not resolve them through `charter
 context` or require an instrument to render them. Where Charter and the

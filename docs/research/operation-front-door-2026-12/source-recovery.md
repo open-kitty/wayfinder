@@ -34,13 +34,16 @@ is named. Links go to that revision.
 |---|---|
 | *Documented* | Written in the framework's guidance. |
 | *Implemented* | Present as a working file at the revision. |
-| *Observed usage* | Recorded in the repository as having been used. |
-| *Demonstrated effectiveness* | Shown to have the intended effect. |
+| *Observed in use* | Recorded in the repository as having been used. |
+| *Shown effective* | Shown to have the intended effect. |
+
+These are the four capability labels the
+[findings page](./README.md#1-how-to-read-this-body-of-research) uses.
 
 ## 1. What source document 1 said, and what checking found
 
-The handover of 17 December
-([kept as evidence](./evidence/source-front-door-handover.md)) named four
+The Front Door handover of 17 December, source document 1
+([kept as evidence](./evidence/source-front-door-handover.md)), named four
 files under `.github/agents/`. The researcher delegate checked each, and the
 coordinating session re-checked the version paths, the stale copies and the
 corrupted line itself.
@@ -71,10 +74,10 @@ it, read-only (it only reads files and prints them), and reported:
   promises for the "full governance pack". Any unknown mode silently runs as
   minimal. `--directives` fails (exit 127): its loader moved on 8 February
   2026.
-- *Observed usage.* About four logged sessions record choosing the
+- *Observed in use.* About four logged sessions record choosing the
   "small-footprint" path. None records running the assembler. No test or
   workflow runs it.
-- *Demonstrated effectiveness.* None. The only evaluation in the
+- *Shown effective.* None. The only evaluation in the
   repository is
   [`work/reports/analysis/preventing-bootstrap-shortcuts.md`](https://github.com/sddevelopment-be/quickstart_agent-augmented-development/blob/141d273c7e5aa7284b18753270b67c8b4a1f2bde/work/reports/analysis/preventing-bootstrap-shortcuts.md),
   which records a failure (an agent announced its context loaded without
@@ -109,15 +112,15 @@ Dates are commit dates or the dates given in the records named.
 
 ## 4. How it relates
 
-- **To the SDD framework.** Front Door is not a revival of it. The ideas it
-  shares with Front Door were written down there first: pointers instead of
+- **To the SDD framework.** Front Door is not a revival of it. The ideas
+  the two share were written down there first: pointers instead of
   pasted guidance, consultation in proportion to risk, entering kept apart
   from resuming, read-only discovery of what a repository offers. The
   mechanisms around them (an immutable precedence order, a mandatory
   full read with proof, mode aliases, a universal progress log, a
   two-position context switch and the assembler) drifted, partly broke and
   were never shown to work. What is carried forward, and why, is on the
-  [design page](./design.md#reused-and-not-reused).
+  [design page](./design.md#9-reused-and-not-reused).
 - **To Native Kitty.** Native Kitty found "diminished independent utility
   despite increasing integration breadth". Core's own orientation surfaces
   (the session-start block and the `spk-start-*` skills) are an instance:
@@ -135,8 +138,8 @@ Dates are commit dates or the dates given in the records named.
 
 - One repository read at one revision with its history. The framework's
   use outside that repository was not examined.
-- "Observed usage" rests on what the repository's own logs record.
+- "Observed in use" rests on what the repository's own logs record.
 - The assembler was run by a delegate in a research container, not by the
   coordinating session.
 - False Dawn was not read; it is known here only through the two source
-  documents.
+  documents (the Front Door and Custodian Lab handovers).
