@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-17 — Operation Open Channel: research on interoperability with external systems of work](./2026-12-17-operation-open-channel.md)
 - [2026-12-17 — Operation Loose Ends: the inherited tracker integration](./2026-12-17-operation-loose-ends.md)
 - [2026-12-16 — Saving Grace SG-6: ADR-0007 reconciled and accepted](./2026-12-16-saving-grace-sg6-reconciliation.md)
 - [2026-12-16 — Operation Bring Down the House: research record and proposed ADR-0007](./2026-12-16-operation-bring-down-the-house.md)
