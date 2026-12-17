@@ -135,6 +135,22 @@ Markdown. The `site/` project only renders it for GitHub Pages
 ([publication](docs/operations/repository-governance.md#publication)); to preview
 locally, run `npm run build` in `site/` after the install above.
 
+### Working with Spec Kitty
+
+The repository is initialised for Spec Kitty (`.kittify/`), so a contributor
+who uses it can open governed Ops and Missions here. It is optional: nothing
+in `docs/` depends on it, and the checks above do not use it
+([ways of working](docs/operations/ways-of-working.md#tools-coordination-and-traceability)).
+
+- Open an Op on a topic branch (`spec-kitty dispatch "<request>"`), commit
+  its record `kitty-ops/<id>.jsonl` with the work, and close it with the
+  real outcome.
+- The Spec Kitty files that are committed are the project configuration in
+  `.kittify/`, `.claude/CLAUDE.md` and `.gitattributes`. Generated agent
+  surfaces and runtime state are ignored (`.gitignore`). The session hooks
+  are not set at project level; install them in your own environment if you
+  want them, so that contributors without Spec Kitty get no failing hook.
+
 ## Who approves
 
 Approval belongs to the **Architect** role; the holder is listed in

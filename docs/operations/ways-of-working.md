@@ -2,7 +2,7 @@
 title: Ways of working
 description: How contributors work in Wayfinder - authority, proposing and merging, evidence, decisions, challenge, language, modelling, writing, traceability and attribution.
 doc_status: active
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 verified:
   by: human:stijn-dejongh
   at: 2026-12-05T11:18:43Z
@@ -39,7 +39,14 @@ related:
 > [charter interview](../context/architect-interview-2026-12-04-wayfinder-charter.md).
 > Since that revision, only this note and the section
 > [Operational choices settled at ratification](#operational-choices-settled-at-ratification)
-> have changed, both to record the decision. The ratification concerns these
+> have changed, both to record the decision, and two paragraphs of
+> [Tools, coordination and traceability](#tools-coordination-and-traceability)
+> were amended on the Architect's instruction of 17 December 2026, given in
+> the contributing session
+> ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/71)):
+> "ammend page. yes, set up wayfinder". The amendment is the one proposed on
+> the [standing orientation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md#reconciling-the-ways-of-working),
+> with a sentence on where Op records are kept. The ratification concerns these
 > practices. It is not the adoption or activation of any technical Charter
 > configuration.
 
@@ -278,9 +285,20 @@ decision beyond your delegated authority, raise it.
 **Wayfinder prescribes no execution harness or coordination mechanism.** Use
 Spec Kitty, another tool, or ordinary manual collaboration, as suits the work
 and the governance that applies to you. Wayfinder must stay usable by people
-who use no agentic tooling at all. Don't open Ops or Missions just because an
-agent is doing the work: use them when they serve a real coordination,
-governance or execution need.
+who use no agentic tooling at all. An environment may settle the choice for
+you: its operator may rule that sessions there work through particular
+instruments, as the operator of the `SpecKitty` cloud environment did in
+December 2026
+([record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md)).
+Where such a ruling applies, choose the unit of work before you start (a
+Mission, a governed Op, or work outside that governance, said as such) and
+follow the ruling. Where none applies, use an Op or a Mission when it serves
+a real coordination, governance or execution need, not merely because an
+agent is doing the work.
+
+The repository is set up for Spec Kitty, so those who use it can open Ops and
+Missions here. Op records are kept in `kitty-ops/` at the repository root,
+outside the knowledge base; they are operational traces, not knowledge.
 
 Keep three kinds of trace apart:
 
