@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -271,6 +271,29 @@ may be refused as inadmissible, illegal or unauthorised; that something
 was attempted is still a thing that occurred, and whether the record
 keeps it is part of the
 [referral](../../plans/open-decisions.md#decision-point-semantics-and-event-admissibility).
+
+**Decided**
+([disposition of Operation Event Horizon](../../context/architect-disposition-2026-12-17-event-horizon.md),
+17 December 2026, D-2 and D-3). The first two questions have different
+holders. "Events is responsible for the integrity of its records and
+associated contracts, including: form and identity; attribution and
+provenance; ordering and correlation; appropriate continuity guarantees.
+Events does not independently determine the legality of Mission-specific
+lifecycle transitions. Distinguish the admissibility of a record from the
+legitimacy of the operation it describes." And: "Operational
+coordination interprets the executable definition, determines legitimate
+progression and establishes fulfilment. Events records the resulting
+occurrences."
+
+A reader that knows the domain may still interpret the record:
+"Domain-aware projections may interpret historical records using the
+applicable recorded definition or authoritative operational results.
+They must not introduce a competing source of transition authority."
+The definition a record was made under stays apart from what applies
+later: "Preserve the distinction between historical execution
+definitions and subsequently applicable governance." What a progression
+fact must carry for that, and whether a refused request is kept, stay
+**Candidate** and open.
 
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who

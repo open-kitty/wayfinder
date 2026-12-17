@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -40,6 +40,7 @@ related:
   - context/architect-definition-2026-12-13-proportionate-review-and-corroboration
   - context/architect-confirmation-2026-12-13-option-a
   - context/architect-disposition-2026-12-16-native-kitty
+  - context/architect-disposition-2026-12-17-event-horizon
   - context/architect-direction-2026-12-16-open-door-reconciliation
   - context/architect-direction-2026-12-15-operation-open-door
   - context/architect-direction-2026-12-16-operation-native-kitty
@@ -196,6 +197,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Open Door: reconciliation direction](./architect-direction-2026-12-16-open-door-reconciliation.md), 2026-12-16 | The Architect | Typed to a dispatching agent session and relayed verbatim to the implementing session; copied from that relay; text unchanged, the dispatching session's notes left out; confirmed by the Architect on [pull request 61](https://github.com/open-kitty/wayfinder/pull/61#issuecomment-7782061409) |
 | [Operation Native Kitty commission](./architect-direction-2026-12-16-operation-native-kitty.md), 2026-12-16 | The Architect | Given to a dispatching agent session and relayed by it to the agent session that carried out the undertaking, which first kept it with the research as relayed; recorded as a source record on the Architect's ruling of the same day, relayed in the dispatching session's brief; text unchanged, title line a heading, the header's session, model and effort level left out |
 | [Architectural disposition of Operation Native Kitty](./architect-disposition-2026-12-16-native-kitty.md), 2026-12-16 | The Architect | Given in the Architect's own message to a dispatching agent session and relayed verbatim by it to the agent session that recorded it; text unchanged, title line and the lines naming each decision and section made headings |
+| [Research disposition of Operation Event Horizon](./architect-disposition-2026-12-17-event-horizon.md), 2026-12-17 | The Architect, by the operator's confirmation; the text signed by a navigator as relaying a ratification | Relayed by a dispatching agent session to the research session, which did not act on the relay; the operator confirmed the eight dispositions in the research session with the words "Confirm and proceed"; text unchanged apart from designations and headings |
 | [Operation Bring Down the House: experimental extension](./architect-direction-2026-12-16-bring-down-the-house-extension.md), 2026-12-16 | The operator, as relayed ("[the Architect]") | Given to a dispatching agent session and relayed by it to the agent session that recorded it; text unchanged, section titles made headings and one table re-ruled. Not confirmed in a public record |
 | [Operation Bring Down the House: architectural correction to D-1](./architect-correction-2026-12-16-bring-down-the-house-d1.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Not confirmed in a public record |
 | [Operation Bring Down the House: research closeout](./architect-closeout-2026-12-16-bring-down-the-house.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Names D-1, D-1a, D-3 and D-10 as agreed direction and instructs no acceptance |

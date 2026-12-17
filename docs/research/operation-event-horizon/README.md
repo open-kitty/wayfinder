@@ -21,6 +21,7 @@ related:
   - architecture/domain/decisions-and-operational-history
   - research/operation-bring-down-the-house
   - plans/open-decisions
+  - context/architect-disposition-2026-12-17-event-horizon
 ---
 
 # Operation Event Horizon, December 2026
@@ -30,6 +31,27 @@ architecture and not a decision. One research session; three source
 readers and two performing agents it started are not independent of it.
 Nothing was pushed to Core, Charter, Events or Open Packs. Every
 architectural proposal in this record is **Candidate**.*
+
+> [!NOTE]
+> **Disposition.** On 17 December 2026 a research disposition was
+> relayed to the research session and then confirmed there by the
+> operator ([record](../../context/architect-disposition-2026-12-17-event-horizon.md)).
+> It finds that the investigation "has corroborated the underlying
+> architectural concern whilst correcting our predicted failure
+> location", ratifies dispositions on the eight decisions put forward
+> (D-1 to D-8), and asks for no rerun: "The first architectural
+> obstruction has been sufficiently established to inform our decision."
+> On the behavioural part: "The strongest demonstrated
+> liability-production mechanism is the ongoing reconciliation of
+> competing semantic representations, rather than uncontrolled agent
+> remediation. The latter remains a research hypothesis." Where it
+> differs from this record's advice it prevails; in particular it
+> **rejects** deriving synchronised copies of the transition tables as
+> the direction. Configurable Mission step sequences, definition freezing
+> and hashing, and generic event integrity are to be kept "as engineering
+> capital". The findings below are kept as written, and the limits
+> stand. What is decided is on the architecture pages; everything else
+> proposed here stays Candidate.
 
 **Question.** Does the present allocation of transition authority across
 the ecosystem obstruct the intended architecture, in which Mission phases

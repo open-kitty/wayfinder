@@ -15,6 +15,7 @@ related:
   - architecture/candidate-realisations
   - architecture/logical-architecture
   - adr/0006-component-contracts-and-semantic-authority
+  - context/architect-disposition-2026-12-17-event-horizon
 ---
 
 # Arrangements, guarantees and alternatives
@@ -22,7 +23,32 @@ related:
 *Research advice, 17 December 2026. **Every proposal on this page is
 Candidate.** Nothing here is a decision, and nothing here was built. The
 diagrams are logical: they name who decides and who records, not
-processes or transports.*
+processes or transports. All three were rendered and inspected with
+Mermaid 11.17 on 17 December 2026.*
+
+> [!NOTE]
+> **Disposition, 17 December 2026**
+> ([record](../../context/architect-disposition-2026-12-17-event-horizon.md)).
+> This page is kept as written. Its "Candidate" labels were true when it
+> was written; the table says what was then decided.
+>
+> | Put forward in section 7 | Disposition |
+> |---|---|
+> | D-1 lifecycle as part of a Mission Type | **Accepted**: a Mission Type specifies or references its Work Package lifecycle definitions; Mission-level and Work Package progression need not share a machine |
+> | D-2 what admissibility may consult | **Decided**: Events answers for form and identity, attribution and provenance, ordering and correlation, and appropriate continuity; not for the legality of lifecycle transitions. This is the boundary of R-1, and it sets aside alternative D as a source of transition authority |
+> | D-3 who states terminality and standing | **Decided in principle**: operational coordination determines legitimate progression and fulfilment; Events records; domain-aware projections may interpret records "using the applicable recorded definition or authoritative operational results" without becoming a competing authority. Which of the two a projection uses is not fixed |
+> | D-4 a shared standing vocabulary | **Decided**: none is mandated. Completion, acceptance and cancellation "may remain meaningful" across definitions. The "shared standing" carried on a fact in section 3 and alternative C is therefore not required, and stays a Candidate |
+> | D-5 override | **Decided**: an authorised decision, with attribution, authority, scope, rationale and evidence. Its representation is open |
+> | D-6 derive the copies from the declared lifecycle | **Rejected as the direction.** The last paragraph of section 5 is not to be followed as written. Generated representations serving "a genuinely authoritative definition" are not precluded |
+> | D-7 guidance for interim work | **Accepted**: remediation may continue; no further lifecycle-specific rules or compensating machinery |
+> | D-8 Core's inconsistencies | **Referred** to Operation Saving Grace |
+>
+> Still Candidate: alternatives A to E as implementation paths, the
+> contents of a progression fact, the recording of refusals, and
+> refinements R-4, R-5, R-8 and R-9. R-1, R-2, R-3, R-6 and R-7 were
+> applied to their pages in the wording of the disposition, not in the
+> wording proposed here. No implementation, release or further research
+> is authorised.
 
 ## 1. The existing arrangement
 
@@ -54,7 +80,9 @@ flowchart TD
         JW["write service<br/>LaneMachine 'ported from core'"]
         JR["read service<br/>lane-aware fold"]
     end
-    AG["Agent"]
+    subgraph PERF["Performer"]
+        AG["Agent"]
+    end
 
     MT --> CHV
     LC --> CHV
