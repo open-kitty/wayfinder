@@ -34,6 +34,11 @@ related:
 - **[Operation Event Horizon: intended architecture, as relayed](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)**:
   the cover note, the document and seven further dispositions.
 
+- **[Operation Event Horizon: rulings on executable lifecycles, as relayed](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md)**:
+  D-1b agreed and five further rulings, relayed and confirmed the same
+  way; the D-1b text is quoted from an Open Packs comment the recording
+  session cannot read.
+
 ## Reconciled
 
 | Page | What changed |
@@ -46,6 +51,11 @@ related:
 | [Observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim) | Intended, incumbent and interim set side by side, each with its standing |
 | [Roadmap](../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution) | Section 8: the future undertaking, its qualification criterion, its dependencies and the freeze. The "who holds the legality" row of section 5 struck as decided |
 | [Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing) | Options B and C recorded; eight questions that stay open and matter to the design |
+| [Operational coordination](../architecture/domain/operational-coordination.md#transition-authority), [open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing) | D-1b: lifecycle definitions are executable, and operational coordination interprets them |
+| [Candidate realisations](../architecture/candidate-realisations.md#the-lifecycle-interpreter) | Terminal outcomes are declared per lifecycle, not inferred by a universal rule |
+| [Work Packages and execution](../architecture/domain/work-packages-and-execution.md#decomposition-and-execution-arrangement) | Decomposition is contextual |
+| [Roadmap](../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution), section 8 | What is deferred to the future undertaking |
+| [Operation Bring Down the House, extension](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/extension.md), the D-1b row | Its recommendation struck and marked superseded, as its D-2 row was; kept as written |
 | The [research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/README.md) | Notes only: which of its alternatives were adopted and which ruled out. Otherwise kept as written, with its limits: Charter and Java were not executed |
 
 ## Content that contradicts the allocation
@@ -59,6 +69,7 @@ in other repositories and are listed as observation.
 | [Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing), Option A | "The Events contract conforms to the coordinating software's rule", confirmed on 13 December as the approved direction for one rule | Kept as written and marked an interim alignment, not the direction |
 | [Candidate realisations](../architecture/candidate-realisations.md#event-derived-progression) | "the event record is the authoritative account of how a Mission progressed", which could be read as authority over progression | A clarifying sentence added |
 | [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md), Part A | "Core adapts to the intended Charter and Events contracts" | **Not changed.** ADR-0005 already qualifies it for the Events contract. A pointer note for transition legality needs the Architect's instruction, as the three earlier notes did |
+| [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md), "Not decided here" | Lists D-1b as open | **Not changed.** D-1b is now decided; a pointer note needs the Architect's instruction |
 | This research, [consequences](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/consequences.md) | Alternative D (the record evaluates the declared lifecycle); "shared standing" carried on a fact; deriving the copies from the declared lifecycle | Marked as ruled out or not adopted, in notes |
 | Events repository, write-service contract | "The service is authoritative: it owns the lane state machine, the guards and dependency gating" (as already quoted on the worklist) | Listed. Not Wayfinder's to change |
 | Charter repository, ADR-0050, decision 21 | A lifecycle whose states differ from the event package's lane enum "cannot be used by core without a change on that side" | Listed. An accurate description of the incumbent; it conflicts with the intent only if read as a rule |
@@ -79,6 +90,8 @@ addresses.
 
 ## Not done
 
+- Charter's own decision records (items L-1 to L-7, as relayed) are not
+  Wayfinder's to change and were withdrawn from this session's scope.
 - No decision record was written or amended. Whether this direction
   warrants one is the Architect's.
 - Informing the Saving Grace, Core, Charter and Events sessions is the

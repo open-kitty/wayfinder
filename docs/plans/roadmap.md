@@ -374,6 +374,17 @@ interrupt unrelated release or overhaul work."
 | **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service" |
 | **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)) |
 
+**Decided** ([rulings on executable lifecycles](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
+ruling 5, as relayed and confirmed): "Deferred to the definition-driven
+execution undertaking (Disposition 7): concrete progression facts,
+override representations, and continuity and projection contracts."
+Until then the allocation is preserved: Charter supplies lifecycle
+definitions; coordination interprets and executes the transitions;
+"Events records facts: integrity, attribution, ordering, continuity; not
+legality, guards or adjudication." And the definitions are executable
+(D-1b): what the undertaking retires is a machine that takes no
+definition, not a faithful interpreter of one.
+
 **Candidate**, this page's reading of what the undertaking would have to
 settle first: where record-level continuity ends and legality begins in
 today's reducers; the representation of a progression fact and of an

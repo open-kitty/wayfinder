@@ -99,6 +99,12 @@ definitions.
   state. This is the floor of the interpreter. The floor for work under any
   arrangement is the
   [shared work semantics](./domain/work-packages-and-execution.md#three-things-kept-apart).
+  **Decided** ([rulings on executable lifecycles](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
+  ruling 3, as relayed and confirmed): "favour declared terminal
+  outcomes, defined per lifecycle by its definition, over a universal
+  liveness rule." So terminality is a meaning the floor fixes and a fact
+  each definition declares; the interpreter does not infer endings by a
+  rule of its own.
 - **Boundary test.** A new Mission Type is introduced by configuration, and
   the interpreter is not modified.
 
