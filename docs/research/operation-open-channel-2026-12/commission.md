@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Open Channel: the commission as given"
-description: "The research commission of 17 December 2026 for interoperability with external systems of work, as relayed in condensed form by the dispatching session, with its working rules."
+description: "The research commission of 17 December 2026 on interoperability with external systems of work, as relayed in condensed form, with its working rules."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

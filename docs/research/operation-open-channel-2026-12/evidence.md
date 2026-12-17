@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Open Channel: evidence register"
-description: "What Events, Core and external systems of work realise today for outbound occurrences, intake, correspondence and disclosure, at pinned revisions, 17 December 2026. Evidence, not intended architecture."
+description: "What Events, Core and seven external systems realise for telling, intake, correspondence and disclosure, at pinned revisions. Evidence, not architecture."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

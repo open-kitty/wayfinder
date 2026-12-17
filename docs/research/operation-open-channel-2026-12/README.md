@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Open Channel, December 2026
-description: "How independently useful systems of work can collaborate with external trackers and request systems without becoming responsible for each other's operation, 17 December 2026. Evidence and candidates for a design session."
+description: "How systems of work can collaborate with external trackers without owning each other's operation, 17 December 2026. Evidence and candidates."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

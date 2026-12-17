@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Open Channel: findings"
-description: "How independently useful systems of work can collaborate with external trackers without becoming responsible for each other's operation: responsibilities, scenarios, realised capability, authority, alternatives and the questions for a design session. Evidence and candidates, 17 December 2026."
+description: "Responsibilities, scenarios, realised capability, authority, alternatives and questions on interoperability with external trackers. Evidence and candidates."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
