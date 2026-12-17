@@ -212,6 +212,7 @@ analysis is in sections 5 to 8.
 | S-9 | **External change after establishment.** The ticket's acceptance criteria are edited, its priority drops, or it is closed as "won't do" while the Mission runs. | R-4, R-5, R-8 |
 | S-10 | **Publication owed.** A regulated release must update its change-management ticket with evidence before the release counts as done. | R-7 |
 | S-11 | **Deliberate two-way synchronisation.** A team keeps planning in Jira and execution in Missions and wants both to show the same title, assignee and standing. | R-8 |
+| S-12 | **The tracker is the coordination arrangement.** An organisation plans and allocates in Jira or in a Beads graph, and performers take Work Packages from it. Contributed by Operation Loose Ends (section 13). | R-4, R-5; operational coordination realised by another tool |
 
 ## 5. Stream A: outbound communication
 
@@ -634,6 +635,30 @@ Each is for the Architect. The research's leaning is given as a
 | OC-Q8 | Should the Events contract carry correlation an external consumer needs (Mission id, actor) in the envelope, or is the payload enough? | Events' own decision under ADR-0006; raise it when Events integration is taken up |
 | OC-Q9 | Is the git-committed ledger an acknowledged distribution channel, with its placement consequences (public repositories disclose everything kept)? | Acknowledge it; state the consequence |
 | OC-Q10 | Is a separately deployable interoperability system a candidate realisation at all before a scenario needs S-11 at organisational scale? | Not now |
+
+## 13. Correspondence with Operation Loose Ends
+
+Operation Loose Ends, which handles the incumbent tracker package, reached
+its own scenarios and questions the same day
+([`scenarios-and-questions.md` in pull request 66, at `3a3a8d1`](https://github.com/open-kitty/wayfinder/blob/3a3a8d1cc50a9b82bcdf0d86b0a33174f41f158c/docs/research/operation-loose-ends-2026-12/scenarios-and-questions.md);
+relayed to this session by the dispatcher after these findings were
+drafted). **Both operations were started by the same dispatching session
+and are not independent corroboration of one another.**
+
+| Loose Ends | This page | Agreement or difference |
+|---|---|---|
+| S1 External issue reference | R-6; OC-Q4 | Agree: a reference needs no credentials, adapter or mapping store |
+| S2 Importing work | R-4, R-5; section 6 | Agree: the establishing act is the operator's, not the import's |
+| S3 Publishing progress | R-2, R-3; section 5 | Agree on "told, not kept" and that consent is the piece S3 needs. **Differs in shape:** S3 is drawn "per event", a push; section 5.3 proposes a pull by the consumer, so that the work never waits on the destination. A design session should choose |
+| S4 Bidirectional synchronisation | R-8; S-11; OC-Q6 | Agree: the hardest case, needing per-field ownership; possibly inherited from the hosted product rather than wanted |
+| "An external tracker as the coordination arrangement itself" | Not drawn before; added as S-12 | *Inference:* this is not interoperability but a realisation of operational coordination by another tool. Wayfinder's Undertaking is independent of its arrangement, so nothing in the model forbids it; what it asks of execution (taking Work Packages defined elsewhere) is Loose Ends' question 6 |
+| Not drawn | R-7, publication as owed work | This page's addition |
+| Questions 1 to 7 | OC-Q1 to OC-Q10 | Loose Ends' 1, 2, 4 and 5 correspond to OC-Q6, OC-Q4, OC-Q5 and OC-Q6; its 3 (who owns the adapter) to section 9; its 7 (the smallest first increment is the reference alone) agrees with section 6.4 |
+
+Loose Ends adds two facts this session did not establish: the origin seam
+has been vestigial since Core pull request 6206, and the egress consent
+gate is the one guarantee Core's tests actually assert (as relayed; see
+its inventory).
 
 ## 12. Limits
 
