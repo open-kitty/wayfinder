@@ -1,0 +1,45 @@
+---
+title: "Standing orientation for cloud sessions: research record"
+description: "A research record of the operator's standing orientation for the SpecKitty cloud environment after Operation False Dawn, with a proposed amendment to the ways of working. Nothing is approved."
+doc_status: draft
+updated: 2026-12-17T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [research, standing-orientation, cloud-environment, ways-of-working, false-dawn]
+related:
+  - operations/ways-of-working
+  - handbook/delegating-to-specialists
+---
+
+# 2026-12-17 — Standing orientation for cloud sessions: research record
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. The pages added are drafts, kept with the research evidence and
+> not published on the site.
+
+## Research added
+
+- **[Standing orientation for cloud sessions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md).**
+  What the operator's setup of the `SpecKitty` cloud environment does (the
+  released Spec Kitty CLI 4.0.0rc9 as the instrument, its session hooks,
+  and a standing orientation in every session), why it exists (Operation
+  False Dawn, as relayed), and how environment-level orientation differs
+  from the context a commission carries. It argues that neither carries
+  understanding, which survives a session only where it is written back,
+  for architecture in Wayfinder.
+- **[The commission as relayed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/commission.md).**
+  No source record of the operator's own words exists.
+
+## Proposed, not made
+
+- **An amendment to the
+  [ways of working](../operations/ways-of-working.md#tools-coordination-and-traceability)**,
+  on when to open an Op or a Mission. The page is ratified, so the
+  amendment is put to the Architect on the research record and the page is
+  not edited.
+
+## Not changed
+
+- No page changes status. No ADR is touched. Core is not written to; its
+  operational how-to is linked, not copied.
