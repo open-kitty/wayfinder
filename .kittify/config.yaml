@@ -1,0 +1,12 @@
+project:
+  uuid: e84418a1-3fbd-4416-a906-cc9a48097dc0
+  slug: wayfinder
+  node_id: b805cd5cee74
+  build_id: 78f0a311-4121-539b-907e-4377d83e0221
+vcs:
+  type: git
+agents:
+  available:
+  - claude
+  auto_commit: true
+  lint_on_edit: false

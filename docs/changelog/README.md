@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-17 — Ways of working amended; Wayfinder set up for Spec Kitty](./2026-12-17-ways-of-working-and-spec-kitty.md)
 - [2026-12-18 — Operation False Dawn: the investigation report](./2026-12-18-operation-false-dawn.md)
 - [2026-12-18 — Event Horizon rulings: a note that guards attach to transitions](./2026-12-18-event-horizon-guards-note.md)
 - [2026-12-17 — Operation Front Door: orientation research and a candidate Receptionist](./2026-12-17-operation-front-door.md)
