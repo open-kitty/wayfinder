@@ -26,7 +26,7 @@ related:
   trackers and request systems without becoming responsible for each
   other's operation. It distinguishes eight responsibilities, reads what
   Events and Core realise at pinned revisions and what seven external
-  systems document, sets out eleven scenarios and six alternatives, and
+  systems document, sets out twelve scenarios and six alternatives, and
   puts ten questions to the Architect. Its leanings are candidates, not
   direction.
 

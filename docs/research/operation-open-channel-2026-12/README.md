@@ -66,7 +66,7 @@ Operation Loose Ends handles that package.
 
 | Page | What it holds |
 |---|---|
-| [Findings](./findings.md) | Responsibilities, correspondence with Wayfinder, eleven scenarios, streams A to E, alternatives and trade-offs, gaps, and ten questions for the Architect |
+| [Findings](./findings.md) | Responsibilities, correspondence with Wayfinder, twelve scenarios, streams A to E, alternatives and trade-offs, gaps, ten questions for the Architect, and how it corresponds with Operation Loose Ends |
 | [Evidence register](./evidence.md) | What Events, Core and seven external systems realise, at pinned revisions and access dates, labelled realised, declared or absent |
 | [The commission](./commission.md) | The commission as the dispatcher relayed it, condensed |
 
