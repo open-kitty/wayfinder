@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Loose Ends: history of the tracker integration and remaining uncertainties"
-description: "What the inherited tracker integration was for, when its parts arrived and left, its relationship to the earlier agent programme, and what could not be established. Evidence, with inference marked."
+description: "What the tracker integration was for, its timeline, its link to an earlier agent programme, and what could not be established. Evidence."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
