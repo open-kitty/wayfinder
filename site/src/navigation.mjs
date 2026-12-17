@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('17 Dec · Event Horizon: intended architecture', 'context/architect-disposition-2026-12-17-event-horizon-intended-architecture'),
         page('17 Dec · Event Horizon: disposition', 'context/architect-disposition-2026-12-17-event-horizon'),
         page('16 Dec · ADR-0007 accepted', 'context/architect-acceptance-2026-12-16-adr-0007'),
         page("16 Dec · Saving Grace SG-6: the delegate's response", 'context/delegate-response-2026-12-16-saving-grace-sg6'),
@@ -354,6 +355,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-17 Event Horizon: intended architecture', 'changelog/2026-12-17-event-horizon-intended-architecture'),
     page('2026-12-17 Standing orientation', 'changelog/2026-12-17-standing-orientation'),
     page('2026-12-17 Operation Event Horizon', 'changelog/2026-12-17-operation-event-horizon'),
     page('2026-12-17 First Contact write rule', 'changelog/2026-12-17-first-contact-write-rule'),

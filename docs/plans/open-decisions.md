@@ -862,12 +862,37 @@ an alternative.) With it:
   the deficiencies in acquiring and interpreting definitions are referred
   to Operation Saving Grace (D-8).
 
-**Still open, and Candidate:** what a progression fact carries (the
-definition's identity and revision, shared concepts such as completion);
-who states terminality on it; how an override is represented; whether a
-refused request is recorded; the exact rejection-edge semantics left
-open on 13 December; and every implementation alternative in the
-[research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/consequences.md#5-evolutionary-alternatives).
+**Decided further** the same day
+([agreed design](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+as relayed and confirmed): options B and C of the research are adopted.
+"Remove Mission-specific transition adjudication from Events." The
+record's keeper "relinquishes responsibility for operational lifecycle
+legality, transition guards and adjudication"; state names are "open
+identifiers"; a progression fact carries "a reference to the executable
+definition"; and "State vocabulary belongs to the authored lifecycle
+definition", so no component owns a universal lane vocabulary. Ruled
+out: generated duplicate state machines, a runtime Charter lookup by
+Events, a permanent compatibility validator, a new service. The
+allocation is on
+[operational coordination](../architecture/domain/operational-coordination.md#transition-authority);
+the future undertaking and the freeze are on the
+[roadmap](./roadmap.md#8-a-future-undertaking-definition-driven-transition-execution).
+Option A below is therefore an interim alignment of the incumbent copies,
+not the direction.
+
+**Still open, and consequential for the design:**
+
+| Question | Why it matters | Standing |
+|---|---|---|
+| The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, item 5; not verified here |
+| Where record-level continuity ends and lifecycle legality begins | Today's reducers do both: they compare `from` with what is held, and they also apply review-rollback and approval rules by state name. The first is the record's; the second is not | Open. "continuity where justified by ledger semantics" is the test given |
+| The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | Open; Candidate proposals in the research |
+| Projection semantics for readers that do not know a lifecycle | No universal vocabulary is mandated, yet "completion, acceptance and cancellation may remain meaningful". How a reader learns them is unstated | Open |
+| Concurrency and delivery | Named as design work | Open |
+| When the incumbent machinery and the coordinating software's call to the event package's validator are retired, and how existing logs and readers are carried over | "Do not silently rewrite history" | Open; the future undertaking's |
+| Which proposed Events work is frozen, and where each underlying need belongs | Disposition 5 asks for a classification by need | Open; not Wayfinder's to do alone |
+| The exact rejection-edge semantics left open on 13 December | Now a property of one lifecycle definition, not of the record | Open, and re-homed |
+
 Nothing here authorises implementation, a release or Events integration.
 
 The entry as it stood before the disposition follows, kept for its
@@ -1057,7 +1082,7 @@ In order of consequence:
 | 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
 | 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
 | 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Four allocations to confirm; one of them concerns Events and bears on 5 |
-| 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now |
+| 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now. Admissibility against lifecycle legality was **decided** on 17 December 2026 ([who holds the legality](#who-holds-the-legality-of-a-change-of-standing)); decision-point semantics stay open |
 | 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
 | 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
 | 8 | [Creed composition and contextual inheritance](#creed-composition-and-contextual-inheritance) | Before a Creed is represented; not now |
