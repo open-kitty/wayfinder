@@ -23,16 +23,16 @@ equate commands run or records made with effectiveness.*
 **Ad hoc, under Wayfinder's own contribution practice.** The work is
 Mission-shaped (several sittings, a reviewable deliverable, a hand-over),
 and its home is Wayfinder, which has no `.kittify`. A governed Op or Mission
-there would mean creating `.kittify/` and `kitty-ops/` in Wayfinder, which
-the commission reserves to the Operator and which the Lab reports `dispatch`
-does as a side effect. The alternative, opening an Op in doc-kitty (the one
+there would mean creating `.kittify/` and `kitty-ops/` in Wayfinder. The
+commission reserves that to the Operator, and the Lab reports that
+`dispatch` does it as a side effect. The alternative, opening an Op in doc-kitty (the one
 RC9-ready checkout) for work that lands in Wayfinder, would have produced a
 record in the wrong repository. So no Op or Mission was opened. This was
 decided from the Lab's relayed observation and the commission's boundary;
 `dispatch` was not tried, even in a scratch clone.
 
 Later the same day the Operator's direction made Undertaking II's
-continuation conditional on a demonstrated governed Op journey; the
+continuation conditional on a demonstrated governed Op journey. The
 Dispatcher reports that a separate qualification session ran a full Op on
 RC9 in doc-kitty. That journey's observations are
 [evidence](./evidence/consumer-evidence-undertaking-i.md). It does not
@@ -78,7 +78,7 @@ delegates' profiles and charter context.
 
 - **The starting folder.** This session, like Undertaking I's, started in
   `/home/user`. There `session-start` printed nothing, and `profiles list`
-  and `charter context` fail. Every instrument call had to be made from
+  and `charter context` failed. Every instrument call had to be made from
   inside a repository.
 - **Borrowed governance.** The only Kitty-ready repository was doc-kitty,
   so every delegate's `charter context` returned doc-kitty's docs-site
@@ -119,13 +119,13 @@ delegates' profiles and charter context.
 
 Two amendments arrived after the first proposal. The first, the
 commissioning disposition, asked for an architecture review, an
-independent review and an editorial pass; the two reviews ran and were
-folded before the second amendment arrived. The second asked for one
-review and editorial pass covering both. The editorial pass, already
-started, was stopped before it changed anything, and one further combined
-review and the editorial pass were run after the toolguide work. So the
-first amendment's material was reviewed twice; that is said rather than
-hidden.
+independent review and an editorial pass. The two reviews ran, and their
+findings were folded in before the second amendment arrived. The second
+asked for one review and editorial pass covering both amendments. The
+editorial pass had already started; it was stopped before it changed
+anything. After the toolguide work, one further combined review and the
+editorial pass were run. So the first amendment's material was reviewed
+twice; that is said rather than hidden.
 
 The commissioning principle was applied to this session's own later
 briefs: each named the objective, authority and sources and told the
