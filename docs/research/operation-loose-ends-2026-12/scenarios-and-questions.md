@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Loose Ends: interoperability scenarios and open questions"
-description: "Representative future scenarios for working with external work-management systems, existing tools that could realise them, a correlation with the intended model, and questions for a later design session. Evidence and advice, not architecture."
+description: "Scenarios for working with external work-management systems, tools that could realise them, and questions for a design session. Advice."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

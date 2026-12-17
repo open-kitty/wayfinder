@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Loose Ends: consequences of retiring the tracker integration, and a bounded retirement proposal"
-description: "What retiring Core's tracker command group, module and dependency would mean for existing projects and their data, the recommended treatment of that data, and a bounded proposal (Option B) ready to execute if authorised. Advice, not a decision."
+description: "Consequences of retiring the tracker integration for projects and their data, and a bounded retirement proposal (Option B). Advice, not a decision."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

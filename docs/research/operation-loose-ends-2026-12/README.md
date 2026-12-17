@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Loose Ends, December 2026
-description: "What the inherited tracker integration was for, what it guarantees, what retiring it would mean, and the questions it leaves for interoperability with external work-management systems, 17 December 2026. Evidence and advice."
+description: "The inherited tracker integration: its purpose, guarantees, retirement consequences and interoperability questions, 17 December 2026. Evidence and advice."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context

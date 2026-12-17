@@ -1,6 +1,6 @@
 ---
 title: "Operation Loose Ends: the inherited tracker integration"
-description: "Research on Core's inherited tracker integration: what it was for, what it guarantees, what retiring it would mean, the questions it leaves for interoperability, and the provenance of the preserved package."
+description: "Research on Core's inherited tracker integration: purpose, guarantees, retirement consequences, interoperability questions and the preserved package."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Changelog

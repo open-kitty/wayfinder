@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Loose Ends: capability and guarantee inventory of the tracker integration"
-description: "What the inherited tracker integration does today and what it only intends: the Core command group, its persisted data, and the semantics recoverable from the spec-kitty-tracker 0.5.2 package. Evidence, with inference marked."
+description: "What the tracker integration does and only intends: Core's command group, its data, and the semantics of the 0.5.2 package. Evidence."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
