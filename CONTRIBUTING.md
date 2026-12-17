@@ -146,7 +146,11 @@ in `docs/` depends on it, and the checks above do not use it
   its record `kitty-ops/<id>.jsonl` with the work, and close it with the
   real outcome.
 - The Spec Kitty files that are committed are the project configuration in
-  `.kittify/`, `.claude/CLAUDE.md` and `.gitattributes`. Generated agent
+  `.kittify/`, `.claude/CLAUDE.md` and `.gitattributes`. `.claude/CLAUDE.md`
+  starts with an import of `AGENTS.md`: Claude Code reads `AGENTS.md` only
+  when no `CLAUDE.md` exists, so without the import the repository's own
+  agent guidance would stop reaching it. Keep the import above Spec Kitty's
+  marked block, which `init` rewrites. Generated agent
   surfaces and runtime state are ignored (`.gitignore`). The session hooks
   are not set at project level; install them in your own environment if you
   want them, so that contributors without Spec Kitty get no failing hook.

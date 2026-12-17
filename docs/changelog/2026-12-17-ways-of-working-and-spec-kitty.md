@@ -33,6 +33,9 @@ the two questions put to the Architect on the
   4.0.0rc9 (`spec-kitty init --ai claude`). Committed: `.kittify/` project
   configuration, `.claude/CLAUDE.md`, `.gitattributes`, the managed block in
   `.gitignore`, and this change's Op record in `kitty-ops/`.
+  `.claude/CLAUDE.md` imports `AGENTS.md` above Spec Kitty's block. Without
+  it, Claude Code stopped loading `AGENTS.md` once a `CLAUDE.md` existed,
+  as a resumed session showed; the import survives a re-run of `init`.
 - **[CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md#working-with-spec-kitty)**
   says how to use it, and that it is optional.
 
