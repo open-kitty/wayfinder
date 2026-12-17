@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: First Contact's write rule and pointer schema
-description: "The rule First Contact (Core PR #8257) applies to a write to Charter that gets no answer, with its negative test, and the pointer-schema drift between #8257 and Core PR #8317, 17 December 2026. Evidence for whoever first writes to Charter from Core."
+description: "The no-answer write rule from Core PR #8257 (First Contact), with its negative test, and the pointer-schema drift between #8257 and #8317. Evidence only, 17 December 2026."
 doc_status: draft
 updated: 2026-12-17T00:00:00Z
 type: Context
