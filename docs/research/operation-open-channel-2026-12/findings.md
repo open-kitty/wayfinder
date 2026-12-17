@@ -40,7 +40,8 @@ responsible for one another's internal operation?
    undertaking relates to that ticket), which is neither acquisition nor
    reconciliation, and *publication as work*, where updating an external
    record is itself something an undertaking owes (section 2).
-2. **Wayfinder already decides most of the semantics.** A notification
+2. **Wayfinder already states most of the semantics, partly as decided
+   direction and partly as candidates.** A notification
    confers no authority; a derived representation never competes with the
    authoritative one (INV-03); a tracker is a realisation of strategic
    coordination, not its model; Events is distinct from the transport
@@ -112,7 +113,7 @@ Role names follow
 scenarios of section 4.* Eight things recur. They are meanings, not
 components; one actor or tool may do several.
 
-| # | Responsibility | The question it answers | Who holds authority for it (Wayfinder) |
+| # | Responsibility | The question it answers | Holder of authority (Wayfinder where linked; otherwise inference) |
 |---|---|---|---|
 | R-1 | **Keeping occurrences** | What happened in this work, attributably? | The operational record keeps; the author owns the meaning ([logical architecture](../../architecture/logical-architecture.md#the-responsibilities)) |
 | R-2 | **Telling interested parties** | Who has been told what happened? | No authority; telling confers none ([five things about history](../../architecture/domain/decisions-and-operational-history.md#five-things-about-history)) |
@@ -167,17 +168,18 @@ Each is **Decided** unless marked.
 
 | What Wayfinder already says | Bears on | Where |
 |---|---|---|
-| A notification confers no decision authority and obliges no response | R-2, R-3 | [Kinds of exchange](../../architecture/domain/collaboration-catalogue.md#kinds-of-exchange) |
+| A notification confers no decision authority and obliges no response (**Candidate**) | R-2, R-3 | [Kinds of exchange](../../architecture/domain/collaboration-catalogue.md#kinds-of-exchange) |
 | Derived representations never become competing authorities; for each kind of information one representation is authoritative | R-3, R-8 | [INV-03](../../architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information) |
 | Told, kept, current state, reconstruction and present applicability are five things; a bus or a ledger establishes none of the others | R-1, R-2 | [Five things about history](../../architecture/domain/decisions-and-operational-history.md#five-things-about-history) |
 | Events "preserves evidence of what occurred"; it is distinct "from the event bus or transport mechanisms through which information is exchanged"; recording a decision is not holding authority over it | R-1, R-2 | [What keeping a record makes Events](../../architecture/domain/decisions-and-operational-history.md#a-decision-moment-during-a-mission) |
 | Awareness and presentation does not own "general distribution of events: no collaboration needed it" (**Candidate**) | R-2 | [The responsibilities](../../architecture/logical-architecture.md#the-responsibilities) |
 | Strategic coordination "exists wherever work is coordinated, whether it is kept in a tracker, a planning document or a conversation. Those are realisations of it" (**Candidate**) | R-4, R-5 | [Strategic coordination](../../architecture/domain/strategic-coordination.md#purpose-and-scope) |
-| An Undertaking is independent of its arrangement; considered is not established; establishing, allocating and taking on are distinct acts | R-5 | [Undertakings](../../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking) |
+| An Undertaking is independent of its arrangement | R-5 | [Undertakings](../../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking) |
+| Considered is not established; establishing, allocating and taking on are distinct acts (**Candidate**) | R-5 | [Strategic coordination](../../architecture/domain/strategic-coordination.md#boundaries); [Undertakings](../../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking) |
 | Nothing but authority confers authority; technical permission does not | R-5, R-7, R-8 | [Decision authority](../../architecture/domain/organisational-domain.md#decision-authority) |
 | Proportionate traceability; an information need is not a prescribed document | R-6 | [Proportionate traceability](../../architecture/domain/decisions-and-operational-history.md#proportionate-traceability) |
 | Owning an envelope or a delivery mechanism is not owning the meaning | R-1, R-3 | [Authority over meanings](../../architecture/logical-architecture.md#authority-over-meanings-and-contracts); [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md) |
-| Core interprets, executes and coordinates; absence of an external provider is ordinary; unavailability is never read as absence; no blanket gates | R-1, R-7 | [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md), sections 1 and 3 |
+| Core interprets, executes and coordinates; absence of a governance provider is ordinary; unavailability is never read as absence; no blanket gates | R-1, R-7 | [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md), sections 1 and 3 |
 | Independent utility and optional composition are success criteria | All | [Roadmap, section 1](../../plans/roadmap.md#1-established-direction) |
 | Events integration remains deferred; Core adapts to the Events contract only once it is sufficiently described | R-1, R-2 | Same; [ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md) |
 
@@ -512,9 +514,10 @@ already frames: "technical permission … do[es] not" confer authority.
 
 *Evidence.* Occurrences carry decisions, rationale, alternatives,
 reviewer verdicts and paths (E-3). Events declares `data_tier` and filters
-on nothing (E-6); its relay calls narrow delivery "enforced nowhere"
-(E-5). The read service redacts paths and emails and refuses secrets
-(E-6). Core strips PII from envelopes, and gates tracker egress by one
+on nothing (E-6); its relay says narrow delivery "would require
+service-side enforcement that does not exist" (E-5). The read service
+redacts paths and emails and refuses secrets (E-6). Core strips PII
+from envelopes, and gates tracker egress by one
 committed project key that is all or nothing (E-9).
 
 *Inference.* Three different decisions are tangled:
@@ -540,9 +543,11 @@ and the binding committed in the project (E-8).
 
 *Inference.* Credentials belong to whoever performs the external act: the
 contributor for intake, the adapter's operator for publication. The
-originating system never needs one. A project may say *which* systems it
-corresponds with (a committed, non-secret binding) without holding a way
-into them.
+originating system never needs one (**Candidate**; where technical
+permissions are allocated is
+[left to solution design](../../architecture/domain/organisational-domain.md#boundaries)).
+A project may say *which* systems it corresponds with (a committed,
+non-secret binding) without holding a way into them.
 
 ### 8.4 Governance
 
@@ -636,11 +641,28 @@ Each is for the Architect. The research's leaning is given as a
 | OC-Q9 | Is the git-committed ledger an acknowledged distribution channel, with its placement consequences (public repositories disclose everything kept)? | Acknowledge it; state the consequence |
 | OC-Q10 | Is a separately deployable interoperability system a candidate realisation at all before a scenario needs S-11 at organisational scale? | Not now |
 
+## 12. Limits
+
+- **Static reading.** Nothing was run in Core or Events; nothing was
+  connected to any external system. Claims about what is produced are
+  from code paths, not observed output.
+- **The tracker package was not read**, only Core's use of it; its
+  historical investigation is held by Operation Loose Ends and was not
+  consulted here.
+- **External capabilities are from vendor documentation** accessed on
+  17 December 2026, gathered by a sub-reader; documentation can overstate.
+- **Sub-readers were started and briefed by this session.** The claims the
+  findings lean on were re-checked at source by the session (E-1, E-3,
+  E-5, E-8, E-9); the rest are as reported.
+- **The scenarios are constructed**, not observed in use. No user of
+  Open Kitty was consulted about which matter.
+- **The commission was relayed in condensed form** ([commission](./commission.md)).
+
 ## 13. Correspondence with Operation Loose Ends
 
 Operation Loose Ends, which handles the incumbent tracker package, reached
 its own scenarios and questions the same day
-([`scenarios-and-questions.md` in pull request 66, at `3a3a8d1`](https://github.com/open-kitty/wayfinder/blob/3a3a8d1cc50a9b82bcdf0d86b0a33174f41f158c/docs/research/operation-loose-ends-2026-12/scenarios-and-questions.md);
+([scenarios and questions](../operation-loose-ends-2026-12/scenarios-and-questions.md);
 relayed to this session by the dispatcher after these findings were
 drafted). **Both operations were started by the same dispatching session
 and are not independent corroboration of one another.**
@@ -660,19 +682,8 @@ has been vestigial since Core pull request 6206, and the egress consent
 gate is the one guarantee Core's tests actually assert (as relayed; see
 its inventory).
 
-## 12. Limits
-
-- **Static reading.** Nothing was run in Core or Events; nothing was
-  connected to any external system. Claims about what is produced are
-  from code paths, not observed output.
-- **The tracker package was not read**, only Core's use of it; its
-  historical investigation is held by Operation Loose Ends and was not
-  consulted here.
-- **External capabilities are from vendor documentation** accessed on
-  17 December 2026, gathered by a sub-reader; documentation can overstate.
-- **Sub-readers were started and briefed by this session.** The claims the
-  findings lean on were re-checked at source by the session (E-1, E-3,
-  E-5, E-8, E-9); the rest are as reported.
-- **The scenarios are constructed**, not observed in use. No user of
-  Open Kitty was consulted about which matter.
-- **The commission was relayed in condensed form** ([commission](./commission.md)).
+Loose Ends in turn checked three inputs from this record against Core
+([retirement, "Inputs from Operation Open Channel, checked"](../operation-loose-ends-2026-12/retirement.md#inputs-from-operation-open-channel-checked)).
+It found the observation that Beads now stores its data in Dolt "not
+confirmed as a defect"; it located the hosted-era remnants and confirmed the
+hard-coded repository slug (G-6, G-7).

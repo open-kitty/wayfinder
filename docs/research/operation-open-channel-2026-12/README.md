@@ -39,7 +39,8 @@ Operation Loose Ends handles that package.
 - **Four distinctions hold, and two more are needed:** recording a
   correspondence with an external record, and publication that an
   undertaking itself owes.
-- **Wayfinder already decides most of the meaning**: notifications confer
+- **Wayfinder already states most of the meaning, partly as decided
+  direction and partly as candidates**: notifications confer
   no authority, derived representations never compete, told is not kept,
   Events is not a transport. What is missing is the allocation of
   outward-facing work, disclosure authority, and the dossier's unadopted

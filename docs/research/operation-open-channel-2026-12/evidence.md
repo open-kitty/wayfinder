@@ -21,7 +21,7 @@ run, changed or pushed in any repository named here.*
 
 | Source | Revision | Read by |
 |---|---|---|
-| `open-kitty/spec-kitty-events` (Events) | `fa612e6e617446ee171dd0c1844168a077b38158`, 2026-12-16; package 12.0.0, envelope 3.0.0 | A sub-reader started by the research session; the claims used in the findings were re-checked at source by the research session |
+| `open-kitty/spec-kitty-events` (Events) | `fa612e6e617446ee171dd0c1844168a077b38158`, 2026-12-16; package 12.0.0, envelope 3.0.0 | A sub-reader started by the research session; the claims in E-1, E-3, E-5, E-8 and E-9 that the findings lean on were re-checked at source by the research session; the rest are as reported |
 | `open-kitty/spec-kitty` (Core) | `7e5758778cf831b7a218c6a55375a527bf4a8a65`, 2026-12-17 | As above |
 | External systems | Public documentation, accessed 2026-12-17 | A sub-reader with web access; no sign-in, no credentialed call |
 
@@ -140,7 +140,8 @@ The diary row also carries additive `tracker_refs` and
   codec and a strict journal gate, no client, and no Python module imports
   a network library. For the relay: "acceptance is not delivery"; a
   dropped moment "is lost by design"; consumers deduplicate on
-  `(scope, message_id)`; narrow delivery is "enforced nowhere"
+  `(scope, message_id)`; narrow delivery "would require service-side
+  enforcement that does not exist"
   ([`coordination_message.py:55-84`](https://github.com/open-kitty/spec-kitty-events/blob/fa612e6e617446ee171dd0c1844168a077b38158/src/spec_kitty_events/coordination_message.py)).
 - **Absent.** Pub/sub, webhook emission, an outbox, a retry queue, a
   subscription or sink interface, a connector or plugin registry.
@@ -161,6 +162,9 @@ The diary row also carries additive `tracker_refs` and
   MissionStarted, MissionCompleted, MissionClosed or MissionOriginBound.
   Core records no Mission-level ending or external origin as an Events
   occurrence.
+- **Realised.** Core does produce MissionCreated, the Specify, Plan and
+  Tasks phase events and MissionReopened
+  ([`src/specify_cli/status/lifecycle_events.py:637-656,714-740,976-990`](https://github.com/open-kitty/spec-kitty/blob/7e5758778cf831b7a218c6a55375a527bf4a8a65/src/specify_cli/status/lifecycle_events.py)).
 - **Realised.** Core imports its lifecycle, decision and status types from
   Events rather than redeclaring them
   (`src/specify_cli/status/lifecycle_events.py:86-148`;
@@ -196,6 +200,12 @@ The diary row also carries additive `tracker_refs` and
   `service.py:60-66`). The connectors run the `bd` and `fp` executables
   (`factory.py:37-60`). A stale docstring still says the hosted providers
   "are handled by the SaaS control plane" (`factory.py:3-4`).
+- **Corroborated, not independently.** Operation Loose Ends, started by
+  the same dispatching session, found at the same Core commit the
+  reference to a missing `saas_client.py` (`tracker/local_service.py:73`)
+  and the SaaS flag `SPEC_KITTY_ENABLE_SAAS_SYNC` in agent material, a
+  skill's text
+  ([retirement](../operation-loose-ends-2026-12/retirement.md#inputs-from-operation-open-channel-checked)).
 - **Commands.** `spec-kitty tracker providers | bind | status | unbind |
   map add | map list | sync pull | sync push | sync run`
   (`cli/commands/tracker.py`).
@@ -206,7 +216,7 @@ The diary row also carries additive `tracker_refs` and
   `.split(field_owners)` (`local_service.py:381-392`, default
   `external_authoritative`, `config.py:142`); a `SyncEngine` with pull,
   push and checkpoints (`local_service.py:222-283,394`); conflicts are
-  *reported* with field, strategy and "manual review required"
+  *reported* with field, strategy and `manual_review_required`
   (`local_service.py:430-437`).
 - **What it does not connect.** No code turns Mission or Work Package
   state into a `CanonicalIssue`, or writes pulled issues into Work
