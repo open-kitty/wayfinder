@@ -25,3 +25,4 @@ records are immutable: supersede, never edit. New records start from the
 | [0005](./0005-problem-space-direction-and-authority-over-meanings.md) | ADR-0005: Problem-space direction and authority over meanings | Accepted | 2026-12-11 |
 | [0006](./0006-component-contracts-and-semantic-authority.md) | ADR-0006: Component contracts and semantic authority | Accepted | 2026-12-11 |
 | [0007](./0007-core-executes-work-and-consumes-established-governance.md) | ADR-0007: Core executes work and consumes established governance | Accepted | 2026-12-16 |
+| [0008](./0008-operational-coordination-decides-transitions-and-events-records-them.md) | ADR-0008: Operational coordination decides transitions; Events records them | Proposed | 2026-12-17 |

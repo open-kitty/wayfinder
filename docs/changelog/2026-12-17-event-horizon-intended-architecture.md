@@ -41,6 +41,16 @@ related:
   way; the D-1b text is quoted from an Open Packs comment the recording
   session cannot read.
 
+## Decision record proposed
+
+- **[ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)**,
+  *Proposed*, drafted on the Architect's instruction given in the
+  recording session ("draft an ADR for the B+C direction and D-1b"). It
+  gathers the direction of the three source records of 17 December into
+  one decision, says how ADR-0004 to ADR-0007 read with it, and lists
+  what it does not decide. It is not accepted and carries no approval
+  marker.
+
 ## Reconciled
 
 | Page | What changed |
@@ -94,8 +104,8 @@ addresses.
 
 - Charter's own decision records (items L-1 to L-7, as relayed) are not
   Wayfinder's to change and were withdrawn from this session's scope.
-- No decision record was written, and none had its decision text
-  amended. Whether this direction
+- No decision record was accepted, and none had its decision text
+  amended. ADR-0008 awaits the Architect. Whether this direction
   warrants one is the Architect's.
 - Informing the Saving Grace, Core, Charter and Events sessions is the
   dispatching session's.

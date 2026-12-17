@@ -304,6 +304,7 @@ export const sidebar = [
     page('ADR-0005 Direction and authority over meanings', 'adr/0005-problem-space-direction-and-authority-over-meanings'),
     page('ADR-0006 Component contracts and semantic authority', 'adr/0006-component-contracts-and-semantic-authority'),
     page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
+    page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
   ]),
 
   group('Plans', [
