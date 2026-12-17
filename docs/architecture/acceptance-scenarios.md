@@ -2,7 +2,7 @@
 title: Acceptance scenarios
 description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, and how they relate to the journeys.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [acceptance, scenarios, register]
@@ -42,6 +42,7 @@ obstacles observed in an implementation are
 | AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Adapting guidance to the performer; performing work; coordinating work | INV-06, INV-07; QA-04 |
 | AS-09 | Components remain independently buildable and operable without Wayfinder being available. | Every component | INV-10, INV-11; QA-03 |
 | AS-10 | An operator can ask for an explanation of a consequential decision and deliberate without authorising it; a tentative or accidental response does not authorise a broader action. | Not yet drawn up | QA-11; relates to INV-12 and authorisation integrity |
+| AS-11 | A pack introduces a Mission Type with its own Work Package states. The executor obtains the definition, applies it and establishes the transition; the record accepts the resulting fact without knowing that lifecycle or requiring a pre-existing software-development state; a reader may project the state by its own name. A disallowed transition is refused by coordination, and an override is an attributable, authorised decision. | Establishing what applies; coordinating work; operational record and awareness | INV-01, INV-02, INV-06; QA-01, QA-09 |
 
 The identifiers in the last column refer to
 [guarantees and invariants](./invariants.md) and
@@ -83,6 +84,22 @@ destructive action. Routine delegated work need not interrupt the operator.
 It is a design concern and an illustration, not an implementation
 prescription. Background:
 [the Airlock Problem](./assurance.md#the-airlock-problem).
+
+**AS-11.** **Decided** as an illustrative acceptance scenario
+([agreed design of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+as relayed and confirmed): "A pack introduces a publishing Mission Type
+with its own Work Package states, for example draft → editorial_review →
+published. The governed executor obtains the definition through Charter,
+applies it, and establishes the authorised transition. Events accepts the
+resulting fact without knowing the publishing lifecycle or requiring a
+pre-existing software-development lane. A consumer may project the
+resulting state as "published"." An ungoverned executor uses an
+explicitly supplied definition instead. The identifiers in the last
+column are this page's reading and are Candidate. A run of a similar
+case on released software, and where it stopped, is
+[evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/experiments.md)
+held apart. It sharpens AS-01 and answers part of what was asked of the
+boundary test: the record's keeper decides no transitions.
 
 ## Scenarios and journeys
 

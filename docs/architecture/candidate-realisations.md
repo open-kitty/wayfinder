@@ -137,6 +137,14 @@ invalid abstraction, not to a missing workaround.
   universal execution framework" is prescribed "without establishing its
   necessity" (D-6).
 
+**Decided** ([agreed design of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+as relayed and confirmed): the interpreting and executing of transitions
+is operational coordination's, "currently realised within Core/CLI". "If
+state-transition management is later extracted from Core, prefer a
+dedicated operational module. This is not a decision to create another
+service." The full allocation, and what is ruled out, is on
+[operational coordination](./domain/operational-coordination.md#transition-authority).
+
 That the interpreter is the mechanism stays a candidate realisation. What
 the research [observed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/README.md)
 of today's implementations against the boundary test is evidence, not
@@ -173,7 +181,11 @@ part of this design.
 ## Event-derived progression
 
 Within this design the event record is the authoritative account of how a
-Mission progressed. Readouts, projections and status documents are derived
+Mission progressed. It is authoritative as an account. That does not
+make its keeper the judge of what may happen next: "Acceptance of an
+event record is not an authorisation to change operational state"
+(**Decided**,
+[transition authority](./domain/operational-coordination.md#transition-authority)). Readouts, projections and status documents are derived
 and do not become competing stores of state. That is this design's answer
 to a general requirement: for each kind of operational information, one
 representation is authoritative ([INV-03](./invariants.md)).

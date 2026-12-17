@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -60,6 +60,23 @@ says how the intended capabilities relate to it. The assessment is also
 where existing supported guarantees were inventoried; which of them are
 supported is on the
 [worklist](../plans/open-decisions.md#which-existing-guarantees-are-supported).
+
+## Transition authority: incumbent and interim
+
+*Observation and a temporary arrangement. Neither is the intended
+architecture, which is on
+[operational coordination](./domain/operational-coordination.md#transition-authority).*
+
+| | What it is | Standing |
+|---|---|---|
+| **Intended** | Operational coordination interprets the definition and decides legitimacy; the record's keeper records | **Decided**, 17 December 2026 |
+| **Incumbent** | One software-development Work Package lifecycle, written down six times across four repositories and kept agreed by a pinned revision, a parity corpus and a test. The coordinating software decides from a hard-coded machine that takes no Mission Type, and takes its state vocabulary from the event package; the event package and its two services each hold a copy of the machine. A custom state name is refused by the coordinating software first, and one such row in a status log makes the Mission unreadable | *Observed* by [Operation Event Horizon](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/findings.md) at its pinned revisions and with its limits: Charter and Java were not executed. "Its current implementation of transition legality is a remnant of the former SaaS architecture and is intended for retirement" ([cover note](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md#1-cover-note)) |
+| **Interim** | The bounded correction of the incumbent transition machinery in the Events repository (its issue 331) proceeds. "The interim Events transition corrections are not evidence that Events owns transition legality in the intended architecture." "Do not extend its duplicated semantics into Java." Its duplication "ends when the operational responsibility is correctly realised" | **Decided** as an interim arrangement by the same record. The correction itself was not assessed by the research |
+
+Worth keeping from the incumbent, by the
+[research disposition](../context/architect-disposition-2026-12-17-event-horizon.md):
+"configurable Mission step sequences, definition freezing and hashing,
+and generic event integrity capabilities".
 
 ## Obstacles by scenario
 

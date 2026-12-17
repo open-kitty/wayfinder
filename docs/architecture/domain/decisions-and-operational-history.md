@@ -291,9 +291,26 @@ applicable recorded definition or authoritative operational results.
 They must not introduce a competing source of transition authority."
 The definition a record was made under stays apart from what applies
 later: "Preserve the distinction between historical execution
-definitions and subsequently applicable governance." What a progression
-fact must carry for that, and whether a refused request is kept, stay
-**Candidate** and open.
+definitions and subsequently applicable governance."
+
+The [agreed design of the same day](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)
+states both sides (**Decided**, as relayed and confirmed). The record's
+keeper "retains responsibility for record integrity, attribution,
+ordering and record-level continuity. It relinquishes responsibility for
+operational lifecycle legality, transition guards and adjudication."
+It "may protect the guarantees of its own record contract: record form,
+identity, attribution, provenance, ordering, correlation and continuity
+where justified by ledger semantics. It must not duplicate lifecycle
+guards or adjudicate business legality." A progression fact carries
+"a reference to the executable definition", and its state names are
+"open identifiers". "Do not silently rewrite history." The whole
+allocation is on
+[operational coordination](./operational-coordination.md#transition-authority).
+
+Still **Candidate** and open: where record-level continuity ends and
+lifecycle legality begins in a reducer that today does both; the exact
+representation of a progression fact; and whether a refused request is
+kept.
 
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who

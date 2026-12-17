@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-17 — Event Horizon: the intended architecture for transition authority](./2026-12-17-event-horizon-intended-architecture.md)
 - [2026-12-17 — Standing orientation for cloud sessions: research record](./2026-12-17-standing-orientation.md)
 - [2026-12-17 — Operation Event Horizon: transition authority, research and disposition](./2026-12-17-operation-event-horizon.md)
 - [2026-12-17 — First Contact's write rule and pointer schema](./2026-12-17-first-contact-write-rule.md)

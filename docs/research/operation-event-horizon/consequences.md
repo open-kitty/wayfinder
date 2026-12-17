@@ -16,6 +16,8 @@ related:
   - architecture/logical-architecture
   - adr/0006-component-contracts-and-semantic-authority
   - context/architect-disposition-2026-12-17-event-horizon
+  - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
+  - architecture/domain/operational-coordination
 ---
 
 # Arrangements, guarantees and alternatives
@@ -45,6 +47,18 @@ Line numbers and paths cited here are at the
 > | D-6 derive the copies from the declared lifecycle | **Rejected as the direction.** The last paragraph of section 5 is not to be followed as written. Generated representations serving "a genuinely authoritative definition" are not precluded |
 > | D-7 guidance for interim work | **Accepted**: remediation may continue; no further lifecycle-specific rules or compensating machinery |
 > | D-8 Core's inconsistencies | **Referred** to Operation Saving Grace |
+>
+> **Later the same day**, an agreed design was relayed and confirmed
+> ([record](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)):
+> **alternatives B and C of section 5 are adopted.** Mission-specific
+> transition adjudication is to be removed from Events; a progression
+> fact carries a reference to the executable definition; state names are
+> open identifiers. Alternative D is ruled out ("runtime Charter lookup
+> by Events for legality", "generated duplicate state machines"), as is a
+> new service. Alternative A describes the interim only. The "shared
+> standing" drawn on the fact in section 3 is not part of what was
+> adopted. A future undertaking for definition-driven execution is on the
+> [roadmap](../../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution).
 >
 > Still Candidate: alternatives A to E as implementation paths, the
 > contents of a progression fact, the recording of refusals, and

@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -22,6 +22,9 @@ related:
   - architecture/domain/collaboration-catalogue
   - architecture/candidate-realisations
   - context/glossary
+  - context/architect-disposition-2026-12-17-event-horizon
+  - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
+  - architecture/observed-implementation
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decisions 1 and 3, and section 3.1.
 sidebar:
@@ -115,6 +118,60 @@ mediated by events, are candidate mechanisms for these responsibilities.
 They suit some work and are required for none. They are described once, as
 [candidate realisations](../candidate-realisations.md), and that design
 serves part of this concern, not the whole of it.
+
+## Transition authority
+
+**Decided**
+([agreed design of 17 December 2026](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+as relayed and confirmed; with the
+[research disposition](../../context/architect-disposition-2026-12-17-event-horizon.md)
+of the same day). Where work is coordinated through a lifecycle, deciding
+whether a change of standing is legitimate is part of this concern.
+"A component responsible for recording what happened need not decide
+whether it should have happened."
+
+| Responsibility | Who | In the words of the decision |
+|---|---|---|
+| Author and supply lifecycle definitions | The author of the recipe; the Charter domain supplies | "Mission Types specify or reference reusable Work Package lifecycles. Charter supplies applicable definitions for governed operation; ungoverned operation uses explicitly supplied definitions." |
+| Interpret and execute transitions | Operational coordination | It "applies the executable definition and relevant conditions, evaluates the actor's authority and establishes the operational outcome." |
+| Record progression facts | The record's keeper | "Events records attributable outcomes and relevant context, including a reference to the executable definition. State names are open identifiers rather than a mandatory global lane enum." |
+| Interpret history | Readers of the record | "Consuming projections interpret recorded facts and, where needed, historical definition references. They do not adjudicate transitions afresh." |
+
+The flow is "Definition → operational coordination → progression fact →
+Events → consumers", and it is "a semantic flow, not a prescribed
+synchronous transport or deployment topology". Four things follow, all
+**Decided** by the same record:
+
+- **Coordination needs the whole definition.** "Operational coordination
+  must obtain a sufficiently complete executable definition." A Mission
+  Type supplied without the Work Package lifecycle it uses is not one.
+- **The state vocabulary is the definition's.** "State vocabulary belongs
+  to the authored lifecycle definition … Neither Charter, Core nor Events
+  owns a mandatory universal lane vocabulary."
+- **Recording is not authorising.** "Acceptance of an event record is not
+  an authorisation to change operational state." A disallowed transition
+  "is refused by operational coordination".
+- **The software that executes a transition does not hold the decision
+  right.** "The organisational decision rights remain with authorised
+  actors, not with the software that interprets and executes the
+  transition" ([decision authority](./organisational-domain.md#decision-authority)).
+
+**Ruled out** by the same record: a "required global lane taxonomy,
+generated duplicate state machines, runtime Charter lookup by Events for
+legality, or permanent compatibility validator"; a dependency from the
+record's keeper on Charter; and a new deployable service. "Events does
+not consult Charter to accept a progression fact, and Charter does not
+depend on Events."
+
+**Left to design** by it: "The precise event representation, projection
+semantics, concurrency and delivery arrangement remain design work."
+
+This section states the intended allocation. What existing software does
+instead, and the interim arrangement, are kept apart as
+[observation](../observed-implementation.md#transition-authority-incumbent-and-interim).
+That a state machine is the mechanism stays a
+[candidate realisation](../candidate-realisations.md); the allocation
+holds whatever interprets the definition.
 
 ## Collaboration
 

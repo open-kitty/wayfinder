@@ -22,6 +22,7 @@ related:
   - research/operation-bring-down-the-house
   - plans/open-decisions
   - context/architect-disposition-2026-12-17-event-horizon
+  - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
 ---
 
 # Operation Event Horizon, December 2026
@@ -52,6 +53,12 @@ architectural proposal in this record is **Candidate**.*
 > capital". The findings below are kept as written, and the limits
 > stand. What is decided is on the architecture pages; everything else
 > proposed here stays Candidate.
+>
+> Later the same day an [agreed design](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)
+> adopted alternatives B and C: operational coordination interprets and
+> executes transitions, and Events records them without adjudicating.
+> It is stated on
+> [operational coordination](../../architecture/domain/operational-coordination.md#transition-authority).
 
 **Question.** Does the present allocation of transition authority across
 the ecosystem obstruct the intended architecture, in which Mission phases

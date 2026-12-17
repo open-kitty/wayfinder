@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -272,7 +272,7 @@ journey from being built and walked.
 | Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | The domain-model discussion |
 | The semantic collaboration contracts (D-A), who owns workflow artefacts (D-M) | None named | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| Who holds the legality of a change of standing | None here; it is Events' and Core's | [Worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
+| ~~Who holds the legality of a change of standing~~ **Decided** on 17 December 2026: operational coordination, against the definition it interprets; the record's keeper records ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)). What follows from it is [section 8](#8-a-future-undertaking-definition-driven-transition-execution) | Section 8 | [Worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
 | Who owns the root checkout (*Triage:* Core issues 7909, 7919, 7974) | None here | Core |
 
 ## 6. Obsolete
@@ -348,6 +348,39 @@ Events stays separate.
 transferred, the mechanisms retired, the guarantees preserved, the
 operational and compatibility implications, and what remains. Progress is
 not measured by counts of pull requests or lines.
+
+## 8. A future undertaking: definition-driven transition execution
+
+**Decided**
+([agreed design of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+further disposition 7, as relayed and confirmed): "Record a separate
+future undertaking for definition-driven state-transition execution and
+retirement of the incumbent hard-coded machinery, sequenced with Saving
+Grace. Its qualification must demonstrate materially different
+lifecycles, not merely reproduce the existing nine-lane
+software-development state machine."
+
+It is recorded here and not commissioned. It is not a step of section 7,
+and it authorises no implementation, service, merge or release. "Do not
+interrupt unrelated release or overhaul work."
+
+| | |
+|---|---|
+| **What it is for** | Operational coordination decides Work Package transitions from the executable definition it was given, and the hard-coded machinery and its copies are retired ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)) |
+| **Qualification** | **Decided**: materially different lifecycles are demonstrated. Reproducing the nine-lane software-development machine from a definition is not enough. [AS-11](../architecture/acceptance-scenarios.md) is the illustrative case |
+| **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated |
+| **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2) |
+| **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)) |
+| **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service" |
+| **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)) |
+
+**Candidate**, this page's reading of what the undertaking would have to
+settle first: where record-level continuity ends and legality begins in
+today's reducers; the representation of a progression fact and of an
+override; how readers that compile against the closed state list are
+carried over; and when the coordinating software stops asking the event
+package's validator anything. They are on the
+[worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing).
 
 ## The six rulings
 
