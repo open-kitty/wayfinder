@@ -1,0 +1,15 @@
+schema_version: '1.0'
+id: field-note-item
+title: Field note item
+description: A field note is drafted, fact-checked and published. No code review, no merge.
+initial: drafted
+states:
+- {id: drafted, title: Drafted}
+- {id: fact_checked, title: Fact-checked}
+- {id: published, title: Published, terminal: true}
+- {id: withdrawn, title: Withdrawn, terminal: true}
+transitions:
+- {from: drafted, to: fact_checked, event: check}
+- {from: fact_checked, to: published, event: publish}
+- {from: fact_checked, to: drafted, event: return}
+- {from: [drafted, fact_checked], to: withdrawn, event: withdraw}
