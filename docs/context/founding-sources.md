@@ -46,6 +46,9 @@ related:
   - context/architect-direction-2026-12-16-bring-down-the-house-extension
   - context/architect-correction-2026-12-16-bring-down-the-house-d1
   - context/architect-closeout-2026-12-16-bring-down-the-house
+  - context/architect-direction-2026-12-16-saving-grace-sg6
+  - context/delegate-response-2026-12-16-saving-grace-sg6
+  - context/architect-acceptance-2026-12-16-adr-0007
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-rulings-2026-12-14-roadmap-and-integration
@@ -196,6 +199,9 @@ Approving a page or a decision record remains the separate act of
 | [Operation Bring Down the House: experimental extension](./architect-direction-2026-12-16-bring-down-the-house-extension.md), 2026-12-16 | The operator, as relayed ("[the Architect]") | Given to a dispatching agent session and relayed by it to the agent session that recorded it; text unchanged, section titles made headings and one table re-ruled. Not confirmed in a public record |
 | [Operation Bring Down the House: architectural correction to D-1](./architect-correction-2026-12-16-bring-down-the-house-d1.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Not confirmed in a public record |
 | [Operation Bring Down the House: research closeout](./architect-closeout-2026-12-16-bring-down-the-house.md), 2026-12-16 | The Architect | Typed directly into the agent session that recorded it; text unchanged. Names D-1, D-1a, D-3 and D-10 as agreed direction and instructs no acceptance |
+| [Operation Saving Grace SG-6: architectural reconciliation, as relayed](./architect-direction-2026-12-16-saving-grace-sg6.md), 2026-12-16 | The operator, as relayed ("[the Architect]") | Three messages from a dispatching agent session, copied unchanged; the operator confirmed the work, not the text, in the recording session. Not confirmed in a public record |
+| [Saving Grace SG-6: the delegate's architectural decision response](./delegate-response-2026-12-16-saving-grace-sg6.md), 2026-12-16 | [the Architect's delegate] | Pasted by the operator to a dispatching agent session and relayed by it, marked verbatim, to the agent session that recorded it; text unchanged, section titles made headings. A first-hand statement of [the Architect's delegate]'s architectural judgement by its own terms; not the Architect's approval |
+| [Architect's acceptance of ADR-0007](./architect-acceptance-2026-12-16-adr-0007.md), 2026-12-16 | The Architect | Given twice: reported by a dispatching agent session from its own session, and typed directly into the agent session that recorded it and entered the marker; both recorded, the second verbatim at first hand |
 | [Confirmation of Option A on review rejection](./architect-confirmation-2026-12-13-option-a.md), 2026-12-13 | The Architect | Typed directly into the conversation of the agent session landing Wayfinder pull requests; text unchanged |
 | [Proportionate review and corroboration](./architect-definition-2026-12-13-proportionate-review-and-corroboration.md), 2026-12-13 | The Architect | Given in a dispatching agent session's conversation and relayed to the agent session that recorded it; checked against that session's transcript by the curator session, which supplied the full message; text unchanged, the title line and a section after the definition made headings |
 | [Rulings on B2 and B3: tokens, authority and composition](./architect-rulings-2026-12-12-b2-b3.md), 2026-12-12 | The Architect | Given in a dispatching agent session's conversation; relayed in part to the curator session, which copied the full message from that session's transcript; text unchanged |
