@@ -228,8 +228,21 @@ bootstrap alone:
   **[Relayed, the page's author]** An earlier text of the orientation
   named that path; it was changed the same day, after verification in a
   fresh session.
-  **[Interpretation]** The fallback is doing the work the script means as
-  an exception; why the `uv` install fails is not examined here.
+  **[Observation]** The `uv` install fails for two reasons the script's
+  own comment now names: the session proxy answers its probe of the
+  release asset with 401, and RC9 needs `spec-kitty-events` below 12
+  (and a tracker 0.5) that the release index does not serve. uv takes a
+  package only from the first index that has it, so it does not fall
+  back to PyPI (reproduced on 17 December 2026 with
+  `spec-kitty-events>=11.5.0,<12`). The `pip` fallback is therefore the
+  route that works, not an exception.
+- **[Decision, the operator's, relayed by the dispatcher; recorded in the
+  setup script's comment]** **An accepted interim risk.** On 17 December
+  2026, at about 20:30 UTC, the operator ruled: "Yes, record it as an
+  accepted interim risk". RC9 is installed with `pip`, with PyPI as an
+  extra index, so its transitive dependencies may come from PyPI. That
+  exposes the install to dependency confusion. The risk is accepted for
+  the RC9 interim only.
 - **[Observation]** **An Op can open where the brief assumes it cannot.**
   In a scratch clone of Wayfinder, `spec-kitty dispatch` opened an Op
   without `.kittify/` and created `.kittify/events/` and `kitty-ops/`. The
