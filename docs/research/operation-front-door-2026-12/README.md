@@ -20,6 +20,10 @@ related:
   - research/operation-front-door-2026-12/evidence/source-custodian-lab-handover
   - research/operation-front-door-2026-12/evidence/receptionist-skill-draft
   - research/operation-front-door-2026-12/evidence/consumer-evidence-undertaking-i
+  - research/operation-front-door-2026-12/evidence/source-commissioning-disposition
+  - research/operation-front-door-2026-12/evidence/source-toolguide-amendment
+  - research/operation-front-door-2026-12/evidence/toolguide-inventory
+  - handbook/delegating-to-specialists
   - research/operation-native-kitty-2026-12
   - context/architect-disposition-2026-12-16-native-kitty
   - adr/0007-core-executes-work-and-consumes-established-governance
@@ -55,12 +59,21 @@ already exists with an authoritative home. What fails is **reach**: guidance
 exists and does not arrive. RC9 already ships an orientation skill that no
 session observed here has installed; its orientation block prints nothing
 where Cloud Kitty sessions start; its pack skills cannot reach a session
-outside a governed project. A Receptionist is justified as a thin,
+outside a governed project. A Receptionist is a candidate worth a
+behavioural trial, not yet a justified addition: a thin,
 pointer-first skill authored as a plain native `SKILL.md`, **triggered by an
 always-loaded entry line rather than by its description**, honest about
 absence and unavailability, and qualified by behaviour against the existing
-standing orientation. On its own it fixes none of the reach defects, which
-belong to provisioning and Core. The candidate is on the
+standing orientation. Its entry line carries the same risk the evidence
+shows for the standing orientation, which was loaded and did not produce
+the behaviour; the trial includes an arm without the skill. On its own it
+fixes none of the reach defects, which
+belong to provisioning and Core. Its counterpart on the commissioner's side,
+agreed by K4::Navigator and the Captain, is to commission the undertaking,
+not the operating manual. And practical knowledge of the instruments
+belongs in toolguides, which the Receptionist points to and does not copy;
+none yet covers acquiring or installing an ecosystem instrument, which is
+the one consequential gap found there. The candidate is on the
 [design page](./design.md).
 
 ## 1. How to read this body of research
@@ -71,7 +84,7 @@ belong to provisioning and Core. The candidate is on the
 | [Design](./design.md) | Responsibility and boundaries, trigger, structure, home and delivery, consumer journeys, qualification, decisions left, what is reused |
 | [Source recovery](./source-recovery.md) | The original SDD framework checked at a pinned revision, and the chronology from it through Native Kitty and False Dawn to Front Door |
 | [Practical experience](./catfooding.md) | What the ecosystem's own instruments did for this work, and where they got in the way |
-| Evidence | The four delegates' reports ([researcher](./evidence/squad-a-researcher.md), [curator](./evidence/squad-b-curator.md), [architect](./evidence/squad-c-architect.md), [opposed](./evidence/squad-d-opposed.md)); the two source documents ([Front Door handover](./evidence/source-front-door-handover.md), [Custodian Lab handover](./evidence/source-custodian-lab-handover.md)); an [illustrative skill draft](./evidence/receptionist-skill-draft.md); [further consumer evidence](./evidence/consumer-evidence-undertaking-i.md) relayed after the first proposal |
+| Evidence | The four delegates' reports ([researcher](./evidence/squad-a-researcher.md), [curator](./evidence/squad-b-curator.md), [architect](./evidence/squad-c-architect.md), [opposed](./evidence/squad-d-opposed.md)); the two source documents ([Front Door handover](./evidence/source-front-door-handover.md), [Custodian Lab handover](./evidence/source-custodian-lab-handover.md)); an [illustrative skill draft](./evidence/receptionist-skill-draft.md); [further consumer evidence](./evidence/consumer-evidence-undertaking-i.md) relayed after the first proposal; the [commissioning disposition](./evidence/source-commissioning-disposition.md) and the [toolguide amendment](./evidence/source-toolguide-amendment.md) of K4::Navigator and the Captain; the [toolguide inventory](./evidence/toolguide-inventory.md) |
 
 | Marked | Means |
 |---|---|
@@ -261,6 +274,22 @@ By the Operator's direction, the upgrade and distribution matters are
 **referred findings, not design scope**, and no compatibility mechanism is
 proposed. Where items bear on the design, their dispositions are below.
 
+### The commissioning disposition
+
+K4::Navigator and the Captain then amended the commission with a
+disposition, "commission the undertaking, not the operating manual"
+([kept as evidence](./evidence/source-commissioning-disposition.md)). It
+takes the Lander incident as further evidence of intellectual capital
+failing to reach the performer, without asserting that the principle would
+have prevented it. This research takes it up as the **commissioning
+counterpart** of the Receptionist: the same aim from the commissioner's
+end, kept a separate responsibility, with no consultation receipts and no
+enforcement ([design, section 10](./design.md#10-commissioning-the-counterpart)).
+The qualification approach now varies the commission as well
+([design, section 7](./design.md#7-qualification)), and the principle is
+added as Candidate guidance to
+[Delegating to specialists](../../handbook/delegating-to-specialists.md).
+
 ## 5. Disposition of the squad's findings
 
 Every finding has one disposition, per the procedure. *Accepted*: valid,
@@ -275,7 +304,7 @@ and this research changed accordingly. *Changed*: resolved another way.
 | Runtime sheet's pointer-first, risk-proportionate principle is the strongest reusable idea (researcher) | Accepted | [Design, 4](./design.md#4-structure) |
 | Logging conditional and universal at once; do not carry (researcher) | Accepted | [Design, 9](./design.md#9-reused-and-not-reused) |
 | Bill fuses discovery and provisioning; split (researcher, opposed) | Accepted | [Design, 2](./design.md#2-boundaries) |
-| Session-start silent outside `.kittify` (curator, opposed) | Accepted as a reach defect; referred, not fixed by the design | [Design, 8](./design.md#8-decisions-it-leaves) |
+| Session-start silent outside `.kittify` (curator, opposed) | Deferred: valid, a reach defect for Core; referred, not fixed by the design | [Design, 8](./design.md#8-decisions-it-leaves) |
 | "(healthy)" for a refused project (curator) | Accepted; the design checks by running a command; referred to Core | [Design, 6](./design.md#6-consumer-journeys) |
 | Unvendored doctrine unreachable by selector (curator) | Accepted; pointers by repository and revision | [Design, 4](./design.md#4-structure) |
 | The standing orientation is the precursor; absorb its pointers (curator, architect) | Changed: framed as a question for Cloud Kitty's setup, since shrinking it is provisioning | [Design, 3](./design.md#3-how-it-is-triggered) and question 5 |
@@ -294,7 +323,7 @@ and this research changed accordingly. *Changed*: resolved another way.
 | DIRECTIVE_053 against the standing orientation on read-only work (curator) | Deferred to the doctrine's owners | Question 6 |
 | "Orientation" overloaded; define it (opposed, architect) | Deferred: the Architect's call | Question 1 |
 | `onboard-external-agent-to-pack` is a false friend (curator) | Accepted | [Design, 9](./design.md#9-reused-and-not-reused) |
-| `packs/README.md` layout omits `skills/` (architect) | Deferred: an Open Packs documentation matter, outside this commission | — |
+| `packs/README.md` layout omits `skills/` (architect) | Deferred: an Open Packs documentation matter, outside this commission | Not tracked here: for open-packs' maintainers; noted in this table only |
 | #8331 and the Captain's ruling on doctrine placement not found in the repositories (curator, architect) | Accepted: both treated as relayed | [Design, 8](./design.md#8-decisions-it-leaves), question 3 |
 | Charter context answered with the host project's charter, not the undertaking's (all four) | Accepted | Gap 9; [practical experience](./catfooding.md) |
 | *Relayed:* the release index cannot satisfy an index-only install of 3.2.7 or RC9 (A.a) | Accepted as bearing on journey 2: an upgrade from 3.2.5 is not available to a GitHub-only consumer, and the Receptionist reports that rather than advising one. The remediation is referred | [Design, 6](./design.md#6-consumer-journeys) and question 8 |
@@ -304,7 +333,51 @@ and this research changed accordingly. *Changed*: resolved another way.
 | *Relayed:* closing an Op commits its record unasked, leaves evidence untracked, stores an unresolvable evidence path (B) | Accepted as a side effect the Receptionist names alongside `dispatch`'s; the defects are referred | [Design, 2](./design.md#2-boundaries) and question 8 |
 | *Relayed:* advisory routing names an older model identifier (B) | Deferred: referred to Core; not an orientation matter | Question 8 |
 | *Relayed:* a Lander with the standing orientation and a commission did not find the existing guidance for its task (C) | Accepted: the Receptionist's guidance question now asks for existing operational guidance for the task's kind before a performer builds its own | [Design, 1](./design.md#1-responsibility); [skill draft](./evidence/receptionist-skill-draft.md) |
-| *Relayed:* the commission retyped rules inline instead of pointing (C) | Deferred: a commissioning matter (coordination), outside the Receptionist. The relayed corrective is on the commissioning side: commissions name the skill, procedure or guidance to load, with its loading command, rather than restating rules. It bears on the entry line, which a brief may carry | [Design, 3](./design.md#3-how-it-is-triggered) |
+| *Relayed:* the commission retyped rules inline instead of pointing (C) | Changed: answered by the commissioning disposition of K4::Navigator and the Captain ("commission the undertaking, not the operating manual"), taken up as the commissioning counterpart of the Receptionist and as Candidate guidance for dispatchers; not a Receptionist responsibility | [Design, 10](./design.md#10-commissioning-the-counterpart); [Delegating to specialists](../../handbook/delegating-to-specialists.md) |
+
+### The toolguide amendment
+
+The Captain and K4::Navigator then asked that existing toolguides be
+recovered before anything new is authored, and that the design use the
+existing artefact vocabulary
+([kept as evidence](./evidence/source-toolguide-amendment.md)). A curator
+delegate inventoried toolguides, product documentation, native skills and
+historical material ([inventory](./evidence/toolguide-inventory.md)). In
+short: of 28 toolguides, none covers acquiring, installing or upgrading an
+ecosystem instrument; that knowledge sits in about ten places of product
+documentation and RC9's own hints, which disagree and are partly wrong as
+observed. The design now names what it points to by artefact kind, treats
+toolguides as plain files readable without Charter or an instrument, and
+records the consolidation of a toolguide per instrument as advice to the
+instruments' owners, not authored here
+([design, section 11](./design.md#11-artefact-kinds-and-toolguides)).
+
+### Architecture and independent review before landing
+
+As the commissioning disposition asked, two delegates reviewed the whole
+contribution after the disposition was taken up: an architecture review
+(`architect-alphonso`) and an independent review (`reviewer-renata`), each
+loading its own profile and the review guidance through the instrument.
+Both returned "land with changes" and found no structural objection. Their
+findings and what was done with them:
+
+| Finding (reviewer) | Disposition | Where |
+|---|---|---|
+| The new commissioning habit did not reconcile with D4: pointing must not strip obligations (architecture) | Accepted | [Design, 10](./design.md#10-commissioning-the-counterpart); [Delegating to specialists](../../handbook/delegating-to-specialists.md) |
+| The skill draft's mandated orientation note was a readiness declaration in another form (both) | Accepted: now an optional working aid, not a deliverable | [Skill draft](./evidence/receptionist-skill-draft.md); [design, 4](./design.md#4-structure) |
+| The skill draft carried Cloud Kitty facts as universal rules (both) | Accepted: replaced by pointers to the environment's and repository's own statements | [Skill draft](./evidence/receptionist-skill-draft.md) |
+| The skill draft paraphrased DIRECTIVE_053 a fourth time (architecture) | Accepted: now a pointer | [Skill draft](./evidence/receptionist-skill-draft.md) |
+| "No command syntax" overstated (architecture) | Accepted: qualified to the probes the questions need | [Design, 4](./design.md#4-structure) |
+| The absence/unavailability table extends D-3 by analogy (architecture) | Accepted: marked *Interpretation* | [Design, 4](./design.md#absence-and-unavailability) |
+| "Justified" overstated what the evidence supports; the entry line carries the risk the evidence shows (independent) | Accepted | Short answer |
+| The cheapest competitor, a pointing commission without the skill, was not clearly a cell of the trial (independent) | Accepted | [Design, 7](./design.md#7-qualification) |
+| Rows marked Accepted that were only referred; an untracked deferral (independent) | Accepted: relabelled | Section 5 |
+| The handbook note could be read as approval; overlap with "delegate outcomes" (independent) | Accepted: "not ratified by the Architect" added, and the difference stated | [Delegating to specialists](../../handbook/delegating-to-specialists.md) |
+| A relayed claim unlabelled; a quotation without its location (independent) | Accepted | [Design, 8 and 9](./design.md#8-decisions-it-leaves) |
+| Proportionality: a long record for a thin skill (independent, for information) | No change: the record follows Wayfinder's research practice; the skill itself stays thin | — |
+
+The two reviewers are delegates of this session, same model family; their
+agreement is not independent corroboration.
 
 ## 6. What the coordinating session checked itself
 

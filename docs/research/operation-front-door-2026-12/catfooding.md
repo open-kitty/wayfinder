@@ -115,6 +115,23 @@ delegates' profiles and charter context.
 |---|---|---|
 | `adversarial-squad-deployment` and its disposition contract; `agent profile show`; the profiles' boundaries and directives; Wayfinder's dispositions and ADRs; the Dispatcher's hold and relayed observations; Doc Kitty's validation and the site build, which caught a published page referring to unpublished research | The project policy in `charter context` (the host's, not this work's) | A governed Op or Mission in Wayfinder; `session-start` output; `cloud-session-dispatch` by selector; `spk-start-here` in any Claude skill root |
 
+## The amendments
+
+Two amendments arrived after the first proposal. The first, the
+commissioning disposition, asked for an architecture review, an
+independent review and an editorial pass; the two reviews ran and were
+folded before the second amendment arrived. The second asked for one
+review and editorial pass covering both. The editorial pass, already
+started, was stopped before it changed anything, and one further combined
+review and the editorial pass were run after the toolguide work. So the
+first amendment's material was reviewed twice; that is said rather than
+hidden.
+
+The commissioning principle was applied to this session's own later
+briefs: each named the objective, authority and sources and told the
+delegate to load its profile and guidance itself. Whether that changed the
+delegates' behaviour cannot be told from one round.
+
 ## What this does not show
 
 That the squad produced better findings than one careful session would

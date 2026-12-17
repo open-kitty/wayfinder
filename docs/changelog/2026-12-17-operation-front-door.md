@@ -8,6 +8,7 @@ kind: Changelog
 tags: [research, harness, orientation, front-door]
 related:
   - context/architect-disposition-2026-12-16-native-kitty
+  - handbook/delegating-to-specialists
 ---
 
 # 2026-12-17 — Operation Front Door: orientation research and a candidate Receptionist
@@ -35,6 +36,18 @@ related:
   agent-augmented development framework as a predecessor with its
   chronology, and puts eight decisions to the Captain, K4::Navigator and
   the Architect.
+
+## Handbook
+
+- **[Delegating to specialists](../handbook/delegating-to-specialists.md)**
+  gains a fourth Candidate habit for dispatchers: commission the
+  undertaking, not the operating manual. It points to the commissioning
+  disposition K4::Navigator and the Captain gave on 17 December 2026, kept
+  with the research.
+
+The research also records their second amendment, on recovering existing
+toolguides, and an inventory showing that no toolguide yet covers acquiring
+or installing an ecosystem instrument.
 
 ## Architecture
 
