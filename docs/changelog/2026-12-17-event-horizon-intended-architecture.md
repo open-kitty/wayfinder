@@ -27,7 +27,9 @@ related:
 > quotes the [agreed design of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
 > which reached the recording session by relay, as a transcription of a
 > PDF the operator holds, and was confirmed there by the operator. No
-> page is marked `active` and no decision record is accepted or changed.
+> page is marked `active` and no decision record is accepted. Two accepted
+> records each gained a pointer note, on the Architect's instruction
+> given in the recording session; their decision text is unchanged.
 
 ## Source record added
 
@@ -68,8 +70,8 @@ in other repositories and are listed as observation.
 | [Roadmap](../plans/roadmap.md), section 5 | The legality of a change of standing "is Events' and Core's" | Corrected in this change |
 | [Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing), Option A | "The Events contract conforms to the coordinating software's rule", confirmed on 13 December as the approved direction for one rule | Kept as written and marked an interim alignment, not the direction |
 | [Candidate realisations](../architecture/candidate-realisations.md#event-derived-progression) | "the event record is the authoritative account of how a Mission progressed", which could be read as authority over progression | A clarifying sentence added |
-| [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md), Part A | "Core adapts to the intended Charter and Events contracts" | **Not changed.** ADR-0005 already qualifies it for the Events contract. A pointer note for transition legality needs the Architect's instruction, as the three earlier notes did |
-| [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md), "Not decided here" | Lists D-1b as open | **Not changed.** D-1b is now decided; a pointer note needs the Architect's instruction |
+| [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md), Part A | "Core adapts to the intended Charter and Events contracts" | A pointer note added to its Status on the Architect's instruction of 17 December 2026. No decision text changed |
+| [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md), "Not decided here" | Lists D-1b as open | A pointer note added to its Status on the same instruction. No decision text changed |
 | This research, [consequences](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/consequences.md) | Alternative D (the record evaluates the declared lifecycle); "shared standing" carried on a fact; deriving the copies from the declared lifecycle | Marked as ruled out or not adopted, in notes |
 | Events repository, write-service contract | "The service is authoritative: it owns the lane state machine, the guards and dependency gating" (as already quoted on the worklist) | Listed. Not Wayfinder's to change |
 | Charter repository, ADR-0050, decision 21 | A lifecycle whose states differ from the event package's lane enum "cannot be used by core without a change on that side" | Listed. An accurate description of the incumbent; it conflicts with the intent only if read as a rule |
@@ -92,7 +94,8 @@ addresses.
 
 - Charter's own decision records (items L-1 to L-7, as relayed) are not
   Wayfinder's to change and were withdrawn from this session's scope.
-- No decision record was written or amended. Whether this direction
+- No decision record was written, and none had its decision text
+  amended. Whether this direction
   warrants one is the Architect's.
 - Informing the Saving Grace, Core, Charter and Events sessions is the
   dispatching session's.
