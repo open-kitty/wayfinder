@@ -13,7 +13,7 @@ related:
 # 2026-12-17 — Ways of working amended; Wayfinder set up for Spec Kitty
 
 On the Architect's instruction, given in the contributing session on
-17 December 2026 ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/PRNUM)),
+17 December 2026 ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/73)),
 in the Architect's words: "ammend page. yes, set up wayfinder". It answers
 the two questions put to the Architect on the
 [standing orientation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md#what-this-asks-of-the-architect).

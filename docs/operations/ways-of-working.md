@@ -43,7 +43,7 @@ related:
 > [Tools, coordination and traceability](#tools-coordination-and-traceability)
 > were amended on the Architect's instruction of 17 December 2026, given in
 > the contributing session
-> ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/71)):
+> ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/73)):
 > "ammend page. yes, set up wayfinder". The amendment is the one proposed on
 > the [standing orientation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md#reconciling-the-ways-of-working),
 > with a sentence on where Op records are kept. The ratification concerns these
