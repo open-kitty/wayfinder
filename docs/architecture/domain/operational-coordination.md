@@ -24,6 +24,7 @@ related:
   - context/glossary
   - context/architect-disposition-2026-12-17-event-horizon
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
+  - context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles
   - architecture/observed-implementation
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decisions 1 and 3, and section 3.1.
@@ -142,6 +143,15 @@ Events → consumers", and it is "a semantic flow, not a prescribed
 synchronous transport or deployment topology". Four things follow, all
 **Decided** by the same record:
 
+- **The lifecycle definition is executable.** **Decided**
+  ([rulings on executable lifecycles](../../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
+  D-1b, as relayed and confirmed): "Mission Types specify or reference
+  executable lifecycle definitions. Operational coordination interprets
+  them, including transitions, guards, actions and applicable
+  verification. Charter supplies the applicable definition in governed
+  operation. Ungoverned operation supplies a definition explicitly,
+  through the same executor boundary." The authored definition is what
+  runs. It is not a description of a machine that lives elsewhere.
 - **Coordination needs the whole definition.** "Operational coordination
   must obtain a sufficiently complete executable definition." A Mission
   Type supplied without the Work Package lifecycle it uses is not one.

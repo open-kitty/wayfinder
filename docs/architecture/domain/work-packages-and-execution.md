@@ -2,7 +2,7 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
@@ -508,6 +508,13 @@ what runs side by side, and where. Dividing the work does not settle the
 second (D-22). Sequence and parallel working are chosen for expected
 benefit, dependencies and interference (D-23): that work could run side by
 side is not a reason to run it so.
+
+**Decided** ([rulings on executable lifecycles](../../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
+ruling 4, as relayed and confirmed): "Work Package decomposition is
+contextual. Do not fix it universally." How an Undertaking is divided
+into Work Packages, and whether it is divided at all, belongs to the
+work and the arrangement chosen for it, not to a rule that holds for
+every Mission Type.
 
 - **Grouping is optional.** Related pieces of work may be grouped into a
   sequence, and sequences may run in parallel and converge. Such a grouping

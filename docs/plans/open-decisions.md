@@ -880,11 +880,24 @@ the future undertaking and the freeze are on the
 Option A below is therefore an interim alignment of the incumbent copies,
 not the direction.
 
+**D-1b is decided** ([rulings on executable lifecycles](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
+as relayed and confirmed). Operation Bring Down the House asked whether
+the Work Package lifecycle is Core's code or authored material Core
+executes, and ADR-0007 left it under "Not decided here". The answer:
+"**Executable.** Mission Types specify or reference executable lifecycle
+definitions. Operational coordination interprets them, including
+transitions, guards, actions and applicable verification." ADR-0007's
+text is unchanged; a pointer note on it is the Architect's to instruct.
+With it: terminal outcomes are declared per lifecycle (ruling 3), and
+Work Package decomposition is contextual (ruling 4). The representation
+questions in the table below are **deferred** to the future undertaking
+(ruling 5), not left for anyone to settle piecemeal.
+
 **Still open, and consequential for the design:**
 
 | Question | Why it matters | Standing |
 |---|---|---|
-| The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, item 5; not verified here |
+| The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, with Charter items L-1 to L-7 proposed for Charter's own records ([as relayed](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md#3-the-charter-items-as-relayed)); not verified here |
 | Where record-level continuity ends and lifecycle legality begins | Today's reducers do both: they compare `from` with what is held, and they also apply review-rollback and approval rules by state name. The first is the record's; the second is not | Open. "continuity where justified by ledger semantics" is the test given |
 | The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | Open; Candidate proposals in the research |
 | Projection semantics for readers that do not know a lifecycle | No universal vocabulary is mandated, yet "completion, acceptance and cancellation may remain meaningful". How a reader learns them is unstated | Open |
