@@ -72,6 +72,26 @@ distinct, and the record keeps them so:
 | [the Architect's delegate]'s statements | Endorsement of the direction; confirmation of D-1, D-1a, D-3 and D-10 in its own words; the two architectural principles of section 5 and their separation from implementation; the glossary treatment; the reading of ADR-0004 A4 as appropriate | The [response](../context/delegate-response-2026-12-16-saving-grace-sg6.md) |
 | The research session's interpretations | The evidence, the reading of ADR-0004 A4 as first proposed, the release conditions as a list, the consequences and risks | The research record; marked as evidence or proposal where they appear |
 
+> Note, 17 December 2026: D-1b, listed under
+> [Not decided here](#not-decided-here), has since been decided by the
+> [rulings of 17 December 2026](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md):
+> the Work Package lifecycle is executable authored material that
+> operational coordination interprets. It is not decided by this record,
+> and the list below is left as written. Sections 1 and 2 are read with
+> the [agreed design of the same day](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md),
+> which places the interpreting and executing of transitions with
+> operational coordination and their recording with Events. This note is
+> a pointer added on the Architect's instruction; the record's text is
+> unchanged.
+
+**Editorial corrections.** Recorded as the Architect's
+[rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
+section 1, require. No decision text changed.
+
+| Date | Correction | Where |
+|---|---|---|
+| 2026-12-17 | A pointer note added to Status: D-1b has since been decided elsewhere, and sections 1 and 2 are read with the agreed design of 17 December 2026. Both source records reached the recording session by relay and were confirmed there by the operator, as each states. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
+
 **History of this proposal.**
 
 | Date | Change | Source |

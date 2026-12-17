@@ -887,7 +887,8 @@ executes, and ADR-0007 left it under "Not decided here". The answer:
 "**Executable.** Mission Types specify or reference executable lifecycle
 definitions. Operational coordination interprets them, including
 transitions, guards, actions and applicable verification." ADR-0007's
-text is unchanged; a pointer note on it is the Architect's to instruct.
+text is unchanged; a pointer note was added to it on the Architect's
+instruction of 17 December 2026.
 With it: terminal outcomes are declared per lifecycle (ruling 3), and
 Work Package decomposition is contextual (ruling 4). The representation
 questions in the table below are **deferred** to the future undertaking
