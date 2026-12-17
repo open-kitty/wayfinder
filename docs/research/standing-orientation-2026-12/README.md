@@ -225,6 +225,9 @@ bootstrap alone:
   `uv` install fails at setup. The hooks found it through their fallback,
   and the orientation's text names "the released `spec-kitty` on PATH",
   not a path, so a session that follows the text finds the instrument.
+  **[Relayed, the page's author]** An earlier text of the orientation
+  named that path; it was changed the same day, after verification in a
+  fresh session.
   **[Interpretation]** The fallback is doing the work the script means as
   an exception; why the `uv` install fails is not examined here.
 - **[Observation]** **An Op can open where the brief assumes it cannot.**
