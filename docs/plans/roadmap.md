@@ -393,6 +393,9 @@ carried over; and when the coordinating software stops asking the event
 package's validator anything. They are on the
 [worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing).
 
+[ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
+(proposed, not accepted) gathers this direction into one decision record.
+
 ## The six rulings
 
 Ruled on 14 December 2026

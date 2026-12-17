@@ -140,8 +140,8 @@ whether it should have happened."
 
 The flow is "Definition → operational coordination → progression fact →
 Events → consumers", and it is "a semantic flow, not a prescribed
-synchronous transport or deployment topology". Four things follow, all
-**Decided** by the same record:
+synchronous transport or deployment topology". Five things follow, each
+**Decided** by the record it cites:
 
 - **The lifecycle definition is executable.** **Decided**
   ([rulings on executable lifecycles](../../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
@@ -182,6 +182,9 @@ instead, and the interim arrangement, are kept apart as
 That a state machine is the mechanism stays a
 [candidate realisation](../candidate-realisations.md); the allocation
 holds whatever interprets the definition.
+
+[ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
+(proposed, not accepted) gathers this direction into one decision record.
 
 ## Collaboration
 

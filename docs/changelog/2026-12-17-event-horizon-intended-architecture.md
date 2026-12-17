@@ -9,6 +9,10 @@ tags: [events, core, charter, lifecycle, architecture, plans, research]
 related:
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
   - context/architect-disposition-2026-12-17-event-horizon
+  - context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles
+  - adr/0008-operational-coordination-decides-transitions-and-events-records-them
+  - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
+  - adr/0007-core-executes-work-and-consumes-established-governance
   - architecture/domain/operational-coordination
   - architecture/domain/decisions-and-operational-history
   - architecture/domain/collaboration-catalogue
@@ -97,15 +101,49 @@ addresses.
 ## Indexes
 
 - The [Context hub](../context/README.md),
-  [source records](../context/founding-sources.md) and two lines in the
-  site navigation.
+  [source records](../context/founding-sources.md), a row in the
+  [ADR index](../adr/README.md) and four lines in the site navigation.
+
+## Review at landing
+
+A pre-merge review squad (procedure `adversarial-squad-deployment`;
+profiles `architect-alphonso`, `reviewer-renata` and, as the opposed
+lens, `curator-carla`) read this change on 17 December 2026. It approves
+nothing. The lander folded in:
+
+- ADR-0008, section 1 and the ADR-0007 row of section 9: the record now
+  records the decision of D-1b by the rulings of 17 December 2026,
+  rather than deciding it.
+- ADR-0008, section 9: "No accepted record's decision text changes";
+  the pointer notes on ADR-0004 and ADR-0007 are named.
+- ADR-0008, Status: section 9 added to the table of kinds of statement,
+  as the drafting session's reading with no standing of its own.
+- ADR-0004 and ADR-0007, the correction rows this change adds: the
+  note's wording is said to be drafted by the session preparing #71 and
+  to await the Architect's review in that pull request.
+- Operational coordination: "Five things follow", matching the five
+  bullets, each **Decided** by the record it cites.
+- Operational coordination, roadmap section 8 and observed
+  implementation: a one-line pointer to ADR-0008, proposed, not
+  accepted.
+- This entry: its related records, its indexes and its "Not done".
+
+Left to the Architect:
+
+- Whether the instructions recorded as "the Architect's" in ADR-0008's
+  Status and in the ADR-0004 and ADR-0007 notes were the operator's
+  confirmations, and whether the operator acts as Architect for them.
+- Whether to record those instructions publicly, as a comment on #71.
+- Whether the "Decided further" and "D-1b is decided" quotations on the
+  worklist should shrink to links (suggested; not applied).
+- Roadmap section 8 nearly duplicates ADR-0008 section 8 (not cut).
 
 ## Not done
 
 - Charter's own decision records (items L-1 to L-7, as relayed) are not
   Wayfinder's to change and were withdrawn from this session's scope.
 - No decision record was accepted, and none had its decision text
-  amended. ADR-0008 awaits the Architect. Whether this direction
-  warrants one is the Architect's.
+  amended. ADR-0008 awaits the Architect. Whether the draft is accepted
+  is the Architect's.
 - Informing the Saving Grace, Core, Charter and Events sessions is the
   dispatching session's.
