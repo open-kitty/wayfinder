@@ -843,8 +843,9 @@ Sources: the [roadmap](./roadmap.md); the
 interprets the executable definition, determines legitimate progression
 and establishes fulfilment. Events records the resulting occurrences"
 (D-3), and "Events does not independently determine the legality of
-Mission-specific lifecycle transitions" (D-2). This is the third
-alternative below. With it:
+Mission-specific lifecycle transitions" (D-2). (The recording session
+reads this as the third alternative below; the disposition does not name
+an alternative.) With it:
 
 - A Mission Type specifies or references its Work Package lifecycle
   definitions (D-1), and no universal state vocabulary is mandated (D-4).

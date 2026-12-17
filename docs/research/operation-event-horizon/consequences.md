@@ -26,6 +26,9 @@ diagrams are logical: they name who decides and who records, not
 processes or transports. All three were rendered and inspected with
 Mermaid 11.17 on 17 December 2026.*
 
+Line numbers and paths cited here are at the
+[revisions](./findings.md#revisions) on the findings page.
+
 > [!NOTE]
 > **Disposition, 17 December 2026**
 > ([record](../../context/architect-disposition-2026-12-17-event-horizon.md)).
@@ -159,9 +162,9 @@ Two differences from the sketch matter for a decision:
    to be refused.
 2. The loop that is documented runs through **maintainers keeping copies
    agreed**. At run time, two agent trials produced no workaround in code
-   or definitions. One of them, under delivery pressure, compensated in
-   the record: it translated the recipe's states into the incumbent's and
-   kept the true ones in prose
+   or definitions. One of them, in the trial with the editor's
+   expectation, compensated in the record: it translated the recipe's
+   states into the incumbent's and kept the true ones in prose
    ([agent behaviour](./experiments.md#agent-behaviour)).
 
 ## 3. The intended arrangement (Candidate)

@@ -62,7 +62,7 @@ related:
 | D-4: no universal lifecycle state vocabulary | [Candidate realisations](../architecture/candidate-realisations.md#the-lifecycle-interpreter) |
 | D-5: an override is an authorised decision | [Organisational domain](../architecture/domain/organisational-domain.md#decision-authority) |
 | D-6: generated copies of the transition tables rejected as the direction | [Candidate realisations](../architecture/candidate-realisations.md#the-lifecycle-interpreter) |
-| D-6 to D-8, and what stays open | [Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing), whose question is now decided |
+| D-6 to D-8, and what stays open | [Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing), whose holder is now decided |
 
 ## Still Candidate
 
@@ -86,3 +86,42 @@ this.
 - The released RC9 installation already present in the environment was
   used.
 - One status row was written by hand, and is marked.
+
+## Review at landing
+
+A pre-merge review squad (procedure `adversarial-squad-deployment`;
+profiles reviewer-renata, researcher-robbie, and architect-alphonso as
+the opposed lens) read the change on 17 December 2026. This section
+approves nothing. The lander folded in:
+
+- Named the two agent trials and their differences (sources, the
+  editor's sentence, a status log) instead of "delivery pressure", and
+  said that one run per arm cannot attribute the difference to it.
+- Called the payload offered to the Events wire model "an equivalent
+  payload", and dropped "forced or not": only the forced variant was
+  offered.
+- Relabelled the control after the hand-written row as a forced request
+  for another Work Package.
+- Marked the `service status` answer and the Step 1 schema output as
+  observed in session, not in the kept transcript.
+- Made the "written down five times" heading agree with "six", and
+  pointed the alternatives page to the revisions table.
+- Noted that the negative control N gets the same refusal as T1, and
+  that the pack Mission Type has three steps, the Core `mission.yaml` four.
+- Marked the "third alternative" reading in open decisions and the gloss
+  on D-1 in the invariants as the recording session's reading.
+- Added "Not confirmed in a public record" to the disposition's row in
+  the source records.
+
+Left to the Architect or the author:
+
+- The disposition says "No merge, production implementation, new release
+  or additional research undertaking is authorised". The change lands on
+  the operator's later instruction of 17 December 2026 in the landing
+  session ("Land them too"). Whether that supersedes it is the
+  Architect's to confirm.
+- Whether the operator's "Confirm and proceed" is the Architect's act, as
+  the disposition record and its source-records row attribute it.
+- The ADR-0001 §2 confirmation still outstanding on the pull request.
+- In open decisions: whether the earlier "Decided in part" block should
+  be labelled superseded, and the stale "lane machine, held twice" bullet.

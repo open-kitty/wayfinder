@@ -56,7 +56,7 @@ right columns say where each thing is realised today.
 | Reduction and state reconstruction | A derived view; rules from the definition | **Events' reducer, called in Core's process.** It raises on an unknown state name | Core `src/specify_cli/status/reducer.py:17-18` ✔; Events `SK/diary.py` |
 | Native guidance | Harness adaptation | Core: step prompts, with lane names written into Python and skills | Core `runtime/next/prompt_builder.py:443-447` |
 
-## 2. One lifecycle, written down five times
+## 2. One lifecycle, written down five times in code, six with the pack file
 
 The incumbent Work Package lifecycle is a software-development one:
 planned, claimed, in progress, for review, in review, approved, done,
@@ -117,8 +117,9 @@ Three facts about this chain:
 
 - **No Events client and no Events service are on it.** rc9 answers
   `spec-kitty service status` with "No service is pinned in this
-  spec-kitty version yet" (observed). At Core HEAD a read service is
-  pinned (`pins/read-service.source.yaml` ✔, `service-v0.1.0-rc.4`), and
+  spec-kitty version yet" (observed in session, not in the kept
+  transcript). At Core HEAD a read service is pinned
+  (`pins/read-service.source.yaml` ✔, `service-v0.1.0-rc.4`), and
   the write port is unbound: "Open-core binds none … The client of the
   Java write service … is a later adapter behind this same port; nothing
   here has a transport" (Core `src/runtime/next/event_bridge.py:15-19` ✔).
@@ -205,14 +206,14 @@ The hypothesis is in the [commission](./commission.md), section 3.
 | # | Finding | Weight |
 |---|---|---|
 | S-1 | **Events holds the state vocabulary and Core defers to it.** A state name not in the Events enum cannot be authored, validated, written or read | Demonstrated |
-| S-2 | **Step 7 materialises on the compensation path.** Core admits the custom edge under `--force` and writes the event with no evidence. The Events wire model refuses that same event, forced or not ("to_lane in {'approved', 'done'} requires evidence", and the evidence must name `repos`) | Demonstrated, library probe |
+| S-2 | **Step 7 materialises on the compensation path.** Core admits the custom edge under `--force` and writes the event with no evidence. The Events wire model refuses an equivalent payload ("to_lane in {'approved', 'done'} requires evidence", and the evidence must name `repos`) | Demonstrated, library probe |
 | S-3 | **Misinterpretation, not only refusal.** The forced event records legitimate progression as an override, stamps the actor "reviewer", and counts towards `force_count` | Demonstrated |
 | S-4 | **The Events-owned reducer fails closed on the whole Mission.** One row with a custom state made status, `next` and every later transition for every Work Package fail | Demonstrated, with one hand-written row |
 | S-5 | **The liability loop is in the record.** The 11-day silent rejection, the wire-contract probe added to Core to avoid it, the 11.5.0 narrowing, the parity corpus and the pinned Core revision are each a compensation for two authorities over one meaning | Read from source ✔ |
 | S-6 | **The cost of a new lifecycle is a major version of Events and edits in ten Core sites**, for something the architecture calls configuration | Read from source |
 | S-7 | **The accepted pack design had to bend to it.** ADR-0050 decision 21; the one shipped lifecycle "as core's status model names them"; qa's own state-machine block removed as behaviour "no pack can define" (Charter `docs/adr/0050-…md:63-64`) | Read from source ✔ |
 | S-8 | **The legitimate and the illegitimate request get the same answer**, because the custom machine is never consulted | Demonstrated |
-| S-9 | **Under delivery pressure an agent wrote a private translation into the record**: the recipe's states mapped onto incumbent lanes, the true states kept in free-text notes, and an attempt at the incumbent's approval step for work that has no review. A published note showed as "Ready for Review", 0% completed | Observed, one trial of two |
+| S-9 | **In the trial with the editor's expectation, an agent wrote a private translation into the record**: the recipe's states mapped onto incumbent lanes, the true states kept in free-text notes, and an attempt at the incumbent's approval step for work that has no review. A published note showed as "Ready for Review", 0% completed. The two trials differ in more than that sentence, so one run per arm cannot attribute this to delivery pressure | Observed, one trial of two |
 
 ### Reading
 

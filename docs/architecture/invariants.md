@@ -93,8 +93,8 @@ legitimate, and still has applicable expectations.
 **Decided**
 ([disposition of Operation Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md),
 17 December 2026, D-1): "A Mission Type specifies or references its
-applicable Work Package lifecycle definitions." A Mission Type offered
-without them is, to that extent, not the whole definition.
+applicable Work Package lifecycle definitions." *Reading:* a Mission
+Type offered without them is, to that extent, not the whole definition.
 
 This does not place every source of governance in Charter: who holds
 authority is the organisation's to establish. How expectations from several
