@@ -2,7 +2,7 @@
 title: Guarantees and invariants
 description: The invariants INV-01 to INV-13 as they bind the logical architecture, each marked Decided or Candidate, with the four practicable guarantees that qualify them.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [invariants, guarantees, register]
@@ -89,6 +89,12 @@ Where a Mission Type is used, the lifecycle definitions, transition
 requirements, guards and assets that apply come from that Mission Type,
 which Charter holds and offers. Work undertaken without a Mission Type is
 legitimate, and still has applicable expectations.
+
+**Decided**
+([disposition of Operation Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md),
+17 December 2026, D-1): "A Mission Type specifies or references its
+applicable Work Package lifecycle definitions." A Mission Type offered
+without them is, to that extent, not the whole definition.
 
 This does not place every source of governance in Charter: who holds
 authority is the organisation's to establish. How expectations from several

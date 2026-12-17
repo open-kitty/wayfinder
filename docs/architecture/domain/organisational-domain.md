@@ -2,7 +2,7 @@
 title: Organisational and accountability domain
 description: The supporting domain that makes it intelligible who answers, who decides and who acts, what a delegation covers and what an assurance claim establishes.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, assurance, intended-architecture]
@@ -167,6 +167,14 @@ Participants should be able to establish five things:
 
 These are guarantees of meaning between domains, not service-level promises.
 Two conditions hold across all five.
+
+**An override is an authorised decision.** **Decided**
+([disposition of Operation Event Horizon](../../context/architect-disposition-2026-12-17-event-horizon.md),
+17 December 2026, D-5): "An override represents an authorised decision.
+Its representation should preserve appropriate attribution, authority,
+scope, rationale and evidence. A Boolean force flag is not, in itself,
+evidence of authority." How an override is represented is left to
+solution design.
 
 **Uncertainty about authority stays distinguishable from its absence.** A
 participant who cannot tell who may decide is in a different position from

@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -111,6 +111,36 @@ definition with guards, not a writing-specific path through the interpreter.
 
 Friction met while fitting a kind of work to the interpreter may point to an
 invalid abstraction, not to a missing workaround.
+
+**Decided**
+([disposition of Operation Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md),
+17 December 2026, D-1 and D-4):
+
+- "A Mission Type specifies or references its applicable Work Package
+  lifecycle definitions. Lifecycle definitions may constitute
+  independently reusable intellectual material. Mission-level progression
+  and Work Package progression need not share an identical state
+  machine."
+- "No universal lifecycle state vocabulary is mandated. Shared
+  operational concepts such as completion, acceptance and cancellation
+  may remain meaningful across different lifecycle definitions. This does
+  not require identical state names, transitions, verification
+  requirements or progression sequences. The incumbent software
+  development lifecycle is one possible configuration, not a universal
+  domain invariant."
+- Keeping several copies of one transition table in step by generating
+  them is "Rejected as the intended architectural direction … Our
+  objective is to eliminate competing semantic authorities, not make
+  their coexistence easier to maintain." Generated executable
+  representations are not precluded "where they serve a genuinely
+  authoritative definition", and no "new service, shared library or
+  universal execution framework" is prescribed "without establishing its
+  necessity" (D-6).
+
+That the interpreter is the mechanism stays a candidate realisation. What
+the research [observed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/README.md)
+of today's implementations against the boundary test is evidence, not
+part of this design.
 
 ## Event-mediated execution
 

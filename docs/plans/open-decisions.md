@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -837,6 +837,40 @@ Sources: the [roadmap](./roadmap.md); the
 [direction check of 14 December](https://github.com/open-kitty/wayfinder/blob/main/docs/research/direction-check-2026-12-14.md).
 
 ### Who holds the legality of a change of standing
+
+**Decided** ([disposition of Operation Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md),
+17 December 2026). The holder is named: "Operational coordination
+interprets the executable definition, determines legitimate progression
+and establishes fulfilment. Events records the resulting occurrences"
+(D-3), and "Events does not independently determine the legality of
+Mission-specific lifecycle transitions" (D-2). This is the third
+alternative below. With it:
+
+- A Mission Type specifies or references its Work Package lifecycle
+  definitions (D-1), and no universal state vocabulary is mandated (D-4).
+- An override is an authorised decision; "A Boolean force flag is not, in
+  itself, evidence of authority" (D-5).
+- "One source for the transition table" by generating synchronised
+  copies is rejected as the direction (D-6).
+- Interim remediation of the incumbent machinery may continue; "Avoid
+  introducing additional lifecycle-specific rules or compensating
+  machinery that would further entrench the existing responsibility
+  allocation" (D-7). No release or Operation Saving Grace is interrupted.
+- Core's two meanings of Mission Type, its mislabelled first step, the
+  missing connection between Mission Types and lifecycle definitions, and
+  the deficiencies in acquiring and interpreting definitions are referred
+  to Operation Saving Grace (D-8).
+
+**Still open, and Candidate:** what a progression fact carries (the
+definition's identity and revision, shared concepts such as completion);
+who states terminality on it; how an override is represented; whether a
+refused request is recorded; the exact rejection-edge semantics left
+open on 13 December; and every implementation alternative in the
+[research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/consequences.md#5-evolutionary-alternatives).
+Nothing here authorises implementation, a release or Events integration.
+
+The entry as it stood before the disposition follows, kept for its
+reasoning.
 
 **Decided in part** ([the Architect's confirmation of 13 December
 2026](../context/architect-confirmation-2026-12-13-option-a.md)): "Option A remains the approved direction."

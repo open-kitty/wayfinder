@@ -2,7 +2,7 @@
 title: Collaboration view and catalogue
 description: Who collaborates with whom in coordinated work, the kinds of exchange, what a semantic contract states, and ten principal interactions with their contracts and exchanges.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, contracts, candidate, intended-architecture]
@@ -442,7 +442,7 @@ the contracts above are read within that boundary.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-04 | Change in where work stands | Operational coordination → operational awareness; strategic coordination | Fact | A Work Package, or the coordination of an Undertaking, moved or was refused a move, and the move was established as legitimate. |
+| X-04 | Change in where work stands | Operational coordination → operational awareness; strategic coordination | Fact | A Work Package, or the coordination of an Undertaking, moved or was refused a move, and the move was established as legitimate. Who establishes it is **Decided**: operational coordination, against the definition it interprets; whoever records the fact answers only for the record ([disposition of 17 December 2026](../../context/architect-disposition-2026-12-17-event-horizon.md), D-2 and D-3). What the fact carries stays Candidate. |
 | X-05 | Impediment | Operational coordination → operational awareness; whoever can remove it | Fact, told as a notification | Something prevents progress. |
 | X-26 | Readout | Operational awareness → people and programs; strategic coordination | Query: the answer, or a notification when unasked | "Where does this stand now?", answered in the asker's terms. A derived view. |
 | X-55 | Account of what happened | Whoever keeps the history → any participant | Query | "What happened to this work, and what was decided, by whom?" |
