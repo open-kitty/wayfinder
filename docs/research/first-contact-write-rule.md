@@ -24,15 +24,25 @@ Core PR #8257 ("First Contact") is a draft that showed Core can establish
 governance in a Charter service and consult it through a generated client. It
 will be closed as superseded once Saving Grace's governed integration lands
 (the Captain's approval, relayed by the dispatching session on 17 December
-2026):
+2026). Saving Grace's plan for that integration, as relayed and not settled
+direction in Wayfinder:
 
-- Charter's published Python client, `openkitty-charter-client`, replaces
-  #8257's locally generated client and its lock file.
+- Charter's published Python client, `openkitty-charter-client` (relayed; no
+  version pinned), replaces #8257's locally generated client and its lock
+  file.
 - The integration adopts an existing activation and consults it. It does not
   establish one and makes no write to Charter (Operation Bring Down the House,
   D-4).
-- The integration carries #8257's contract-version handshake, its refusal for
-  a mission type not in force (under a new code) and its complete rendering.
+- The integration carries #8257's contract-version handshake and its
+  complete rendering. A refusal for a mission type not in force is proposed
+  under a new code (relayed; see
+  [the pointer-schema drift](#pointer-schema-drift)).
+
+D-4 and D-5 remain open in Wayfinder
+([ADR-0007, Not decided here](../adr/0007-core-executes-work-and-consumes-established-governance.md#not-decided-here)),
+and the Bring Down the House extension marks departure 3, adopt rather than
+establish, **Qualified**
+([extension, section 4](./operation-bring-down-the-house/extension.md#4-the-governed-mission-journey)).
 
 What it does not carry, because it writes nothing, is #8257's rule for a write
 that gets no answer. That rule, and a schema drift found while comparing the
@@ -48,13 +58,14 @@ and are not repeated here.
 | Source | Revision | Use |
 |---|---|---|
 | Core PR #8257, branch `claude/fc-baseline-client` | [`416b40d7`](https://github.com/open-kitty/spec-kitty/commit/416b40d7fd429ff62f33f6c4b9ab004c09e12881) (adapter), [`fa02a481`](https://github.com/open-kitty/spec-kitty/commit/fa02a4816952f3fb82dd46eb0b5a32ebec02019b) (journey), [`155a5380`](https://github.com/open-kitty/spec-kitty/commit/155a538042f68d6bbf7bfdaf5690e5aa9c491d92) (presentation) | Read and run. These are the commits rebased onto Core `main` `38924dbe` on 17 December 2026; the earlier tip `81edbe85`, which Bring Down the House cites, carried the same changes |
-| Core PR #8317, branch `claude/sg3-governance-provider-state` | as of 17 December 2026 | Read: `src/specify_cli/core/governance_provider.py` |
+| Core PR #8317, branch `claude/sg3-governance-provider-state` | as of 17 December 2026 (head not pinned in this record) | Read: `src/specify_cli/core/governance_provider.py` |
 
 ## The write rule
 
 **Rule.** A write to Charter that gets no answer has an unknown outcome. It is
-never sent again blindly. It implements the operator ruling of 14 December 2026:
-a missing response does not show that a write did not happen.
+never sent again blindly. It implements the operator ruling of 14 December 2026
+(relayed; not recorded in a Wayfinder source record): a missing response does
+not show that a write did not happen.
 
 In #8257 (`src/specify_cli/charter_service/adapter.py`):
 
@@ -86,8 +97,8 @@ published client was not checked for its retry or timeout defaults. Saving
 Grace's session expects that the rule belongs in Core's thin seam around the
 client, not in the client's configuration (relayed, not verified).
 
-**For whoever first writes to Charter from Core:** keep the rule and the
-test's three assertions.
+**Recommendation, for whoever first writes to Charter from Core:** keep the
+rule and the test's three assertions.
 
 ## Pointer-schema drift
 
