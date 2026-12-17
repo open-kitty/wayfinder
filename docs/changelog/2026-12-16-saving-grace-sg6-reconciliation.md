@@ -30,8 +30,9 @@ related:
 ## Source record added
 
 - **[Operation Saving Grace SG-6, as relayed](../context/architect-direction-2026-12-16-saving-grace-sg6.md)**:
-  the commission for this reconciliation and [the Architect]'s statements of
-  D-1, D-1a, D-2, D-3 and D-10 as the dispatching session passed them on.
+  the commission for this reconciliation, the dispatcher's statement of
+  D-1, D-2, D-3 and D-10, and D-1a offered as [the Architect]'s words, as
+  the dispatching session passed them on.
   The page says which passages are the dispatcher's summary and which are
   offered as [the Architect]'s own words.
 
@@ -48,7 +49,7 @@ related:
   architectural direction and the reading of the accepted records; it
   does not establish that implementation is complete or that the release
   conditions are met:
-  - D-1a now carries [the Architect]'s wording: an ungoverned project supplies
+  - D-1a now carries [the Architect]'s wording, as relayed: an ungoverned project supplies
     executable definitions explicitly, duplicates are refused, and a
     governed project never falls back to local definitions. One executor
     serves both. The wording it replaces is kept under Alternatives.
@@ -57,7 +58,7 @@ related:
   - Four kinds of statement are separated: architectural direction,
     implementation decisions, experimental findings, and outstanding
     release conditions.
-  - Section 6 reads ADR-0004 A4 with the direction: on one product line,
+  - Section 7 reads ADR-0004 A4 with the direction: on one product line,
     the Legacy restriction on new service integration does not constrain
     the capability replacement. No accepted text is changed.
 
@@ -87,10 +88,8 @@ related:
 
 - The [extension](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/extension.md)
   now carries [the Architect]'s D-1a in its table of agreed direction and
-  records the replaced wording in its correction history.
-
-## Research record corrected
-
+  records the replaced wording, struck through, and in its correction
+  history.
 - The [extension](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/extension.md),
   section 10a, gains a fourth correction, from SG-2's reproduction of its
   test attribution: most of the failures it left unexplained are an
@@ -107,10 +106,26 @@ related:
   pages this change adds, as on earlier records; one source record's file
   name changed with it.
 
+## Landing
+
+- Rebased on `main` as two commits: the reconciliation, and the landing
+  folds. The merge commit and the five research commits already on `main`
+  are gone from the history.
+- The Architect confirmed the ADR-0007 marker on 17 December 2026 in a
+  [comment on pull request 63](https://github.com/open-kitty/wayfinder/pull/63#issuecomment-7797869900),
+  as ADR-0001 §2 asks; the acceptance record cites it.
+- Folded from the review: the replaced D-1a and D-2 wording in the
+  extension is kept struck through rather than overwritten; two rows rejoin
+  the correction table; a sentence split in the findings' notes is
+  restored; D-1a is attributed as relayed and the other statements to the
+  dispatcher; ADR-0004 A4 is read in section 7, not 6; a person's name in
+  the extension record is replaced by a neutral phrase.
+- Review at landing: every quote of the Architect and the delegate checked
+  against the three records; the acceptance's limits kept wherever it is
+  mentioned; frontmatter and link checks pass on all of `docs/`.
+
 ## Left for the Architect
 
-- Confirmation of the ADR-0007 marker in the pull request that introduces
-  it (ADR-0001 §2), since an agent session entered it.
 - Confirmation of the glossary wording.
 - The release decision and its six conditions, which the acceptance does
   not touch.

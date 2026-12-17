@@ -45,5 +45,7 @@ No other page's status was changed. The marker was entered by the agent
 session, so
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
 §2 still asks for the Architect's confirmation in the pull request that
-introduces it; a comment on pull request 63 asks for it. This page is a
+introduces it; a comment on pull request 63 asks for it. The Architect
+confirmed it there on 17 December 2026, in a
+[comment on pull request 63](https://github.com/open-kitty/wayfinder/pull/63#issuecomment-7797869900). This page is a
 source record and is not edited to track later decisions.

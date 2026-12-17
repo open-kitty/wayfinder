@@ -22,7 +22,7 @@ related:
 > running Operation Bring Down the House between the markers "EXTENSION
 > (operator, verbatim)" and "END EXTENSION". The session that prepared this
 > page copied it from that relay. The text is unchanged apart from
-> designations, replaced by neutral phrases in square brackets as on
+> designations and a person's name, replaced by neutral phrases in square brackets as on
 > earlier records. The dispatching
 > session's notes that followed it are not part of it and are not recorded
 > here.
@@ -152,7 +152,7 @@ Publish the findings through the ordinary Wayfinder contribution process. Reconc
 
 ### B. WTF debrief
 
-Produce a separate, candid engineering retrospective for [the Architect] and Kira.
+Produce a separate, candid engineering retrospective for [the Architect] and [a named colleague].
 
 Deliver both Markdown and PDF versions as unversioned session artefacts. Do not commit them to Wayfinder or another product repository.
 
