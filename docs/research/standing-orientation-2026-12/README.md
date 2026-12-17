@@ -244,12 +244,15 @@ bootstrap alone:
   extra index, so its transitive dependencies may come from PyPI. That
   exposes the install to dependency confusion. The risk is accepted for
   the RC9 interim only.
+  This is an operational acceptance in the operator role, not an
+  architectural decision under
+  [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 - **[Observation]** **An Op can open where the brief assumes it cannot.**
   In a scratch clone of Wayfinder, `spec-kitty dispatch` opened an Op
   without `.kittify/` and created `.kittify/events/` and `kitty-ops/`. The
   probe Op was closed as done and the clone discarded; nothing was pushed.
-  Whether a repository is "Spec Kitty-initialised" is therefore a matter of
-  choice, not of what the instrument permits.
+  **[Interpretation]** Whether a repository is "Spec Kitty-initialised" is
+  therefore a matter of choice, not of what the instrument permits.
 - **Not examined.** Whether user-level instruction files are reloaded
   after compaction in every surface; any session other than this one; the
   environment verification that the dispatcher reports is running in a

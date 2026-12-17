@@ -43,3 +43,34 @@ related:
 
 - No page changes status. No ADR is touched. Core is not written to; its
   operational how-to is linked, not copied.
+
+## Review at landing
+
+A pre-merge review squad (procedure adversarial-squad-deployment;
+profiles reviewer-renata, with doctrine-daphne as the opposed lens) read
+this change on 17 December 2026. It approves nothing.
+
+Folded in by the lander:
+
+- The operator's accepted interim risk on the research page now says it
+  is an operational acceptance in the operator role, not an architectural
+  decision under ADR-0001. The quoted ruling is unchanged.
+- The observation that an Op can open without `.kittify/` now carries its
+  closing sentence under an **[Interpretation]** label.
+
+Left to the Architect or author:
+
+- The proposed ways-of-working amendment restates `DIRECTIVE_053` and the
+  tactic `op-or-mission-selection`, whose home is Open Packs, and gives an
+  operator ruling force although the glossary says the operator position
+  confers no authority. A neutral alternative is "where governance
+  applicable to you (for example an activated Charter or environment
+  configuration) selects a mechanism, follow it", linking rather than
+  restating.
+- Whether Wayfinder should record operational risk acceptances at all.
+- The setup script is cited without a revision or hash.
+- The "[Relayed, the page's author]" label, and the source of the
+  [Decision] relay.
+
+The page's own line "nothing here was reviewed independently" describes
+the record as written and was left unchanged.
