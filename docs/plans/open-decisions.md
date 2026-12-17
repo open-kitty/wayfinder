@@ -909,6 +909,10 @@ questions in the table below are **deferred** to the future undertaking
 
 Nothing here authorises implementation, a release or Events integration.
 
+The direction is gathered in the proposed
+[ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md),
+which is not accepted.
+
 The entry as it stood before the disposition follows, kept for its
 reasoning.
 
