@@ -163,6 +163,17 @@ of command and about 3,100 of tests.
 4. The Clean Sweep and Saving Grace operations are editing Core; the
    pull request is coordinated with them through the dispatcher.
 
+### Inputs from Operation Open Channel, checked
+
+Three observations offered by Operation Open Channel through the
+dispatcher, each checked against source at [`7e57587`][core]:
+
+| Observation | Finding | Effect on the proposal |
+|---|---|---|
+| Beads now stores its data in Dolt; `issues.jsonl` is only an export | **Not confirmed as a defect.** The package's Beads connector shells out to the `bd` command (`--json list`, `show`, `create`, `update`, `dep add`, `comments add`) and reads no storage file (package `connectors/beads.py`). The gateway's flag list already includes the Dolt-era `--dolt-auto-commit` (`tracker/gateway.py:173`). What stays unverified is whether a current `bd` still emits the JSON shapes the connector validates strictly: no Core test runs a real `bd` ([inventory](./inventory.md#guarantees)) | None. It is one more unverified path, not a new reason |
+| Hosted-era text remains: the factory docstring, a reference to a missing `saas_client.py`, a SaaS flag in agent material | The factory docstring (`tracker/factory.py:1-5`) and the `saas_client.py` reference (`tracker/local_service.py:73`) are inside the module and go with it. The flag (`SPEC_KITTY_ENABLE_SAAS_SYNC`) appears in the `spec-kitty-mission-review` skill (`src/charter/offering/skills/spec-kitty-mission-review/SKILL.md:533-537`) about the retired sync scenario, not the tracker | Already in scope (module deletion); the skill text is outside it |
+| `issue_matrix.py` hard-codes the repository slug `spec-kitty/spec-kitty` | Confirmed (`src/specify_cli/tasks/issue_matrix.py:189`, `_CANONICAL_REPO_SLUG`, with `priivacy-ai/spec-kitty` as a legacy slug); the repository is now `open-kitty/spec-kitty`. Unrelated to the tracker | Recorded as a finding only; outside the proposal |
+
 ### What the proposal does not decide
 
 Whether a future capability exists, what shape it takes, and whether any
