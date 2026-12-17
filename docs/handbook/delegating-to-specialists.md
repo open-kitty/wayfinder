@@ -1,8 +1,8 @@
 ---
 title: Delegating to specialists
-description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and three working habits.
+description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and four working habits.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 type: Guide
 kind: Reference
 tags: [handbook, delegation, orchestration, coordination]
@@ -75,7 +75,7 @@ Three distinctions keep the arrangement honest:
   delegated to it
   ([decision authority](../architecture/domain/organisational-domain.md#decision-authority)).
 
-Three habits this page recommends to dispatchers (**Candidate** guidance)
+Four habits this page recommends to dispatchers (**Candidate** guidance)
 keep the arrangement productive rather than busy:
 
 - **Calibrate forecasts against what happens.** Check estimates against
@@ -85,6 +85,25 @@ keep the arrangement productive rather than busy:
 - **Delegate outcomes, not sequences.** Hand over the purpose, the relevant
   expectations and the authority; let the specialist settle ordinary
   engineering questions.
+- **Commission the undertaking, not the operating manual.** Say what the
+  objective and intended outcome are, the relevant context and constraints,
+  who decides what, the applicable sources, and the contextual decisions and
+  authorised deviations. Point to the procedures, profiles, operational
+  guidance and architectural descriptions that apply, say how to retrieve
+  them, and ask the specialist to consult them; do not retype them in their
+  place. A retyped rule drifts in the relay and goes stale where it was
+  copied. The specialist stays responsible for retrieving, understanding and
+  applying what it was pointed to, in proportion to the work. Nothing here
+  asks it to prove that it did. Where *delegate outcomes* is about what to
+  hand over, this habit is about how to hand over the knowledge the work
+  needs. Pointing does not strip obligations: carry
+  inline, with its source, anything that must not be missed and anything the
+  specialist may be unable to retrieve, as the Architect's ruling on
+  [native delivery](../context/architect-disposition-2026-12-16-native-kitty.md)
+  (D4) asks of guidance generally. (Agreed as design direction by
+  K4::Navigator and the Captain on 17 December 2026, not ratified by the
+  Architect, in a disposition kept
+  with the [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md).)
 - **Report what exists.** Keep apart what is implemented and demonstrated,
   what is merged but unshown, and what is only specified, prototyped or
   unmerged.
