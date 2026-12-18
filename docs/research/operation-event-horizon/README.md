@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Operation Event Horizon, December 2026
 description: "Does the allocation of transition authority obstruct configurable Mission Type lifecycles? A source reading and a consumer journey, 17 December 2026."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, events, core, charter, open-packs, lifecycle, transition-authority, event-horizon]
@@ -13,6 +13,7 @@ related:
   - research/operation-event-horizon/experiments
   - research/operation-event-horizon/consequences
   - research/operation-event-horizon/commission
+  - research/operation-event-horizon/established-patterns
   - research/operation-event-horizon/probes/agent-trials
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - adr/0006-component-contracts-and-semantic-authority
@@ -129,6 +130,7 @@ derived from its declaration instead of the reverse.
 | [Findings](./findings.md) | Revisions; the responsibility map, intended against realised; the six statements of one lifecycle; the actual call chains; what a new Mission Type would require; evidence against and for the hypothesis; limits |
 | [Experiments](./experiments.md) | The novel Mission Type; the journey step by step with controls; the first point of incompatibility; the compensation path; the one marked intervention; what was not run; the two agent trials |
 | [Arrangements, guarantees and alternatives](./consequences.md) | Three editable diagrams (existing, the hypothesis loop as observed, intended); how each integrity guarantee could be kept; five alternatives; nine proposed refinements to Wayfinder; eight decisions for the Architect; remaining uncertainties |
+| [Established patterns](./established-patterns.md) | Added 18 December 2026 on the operator's direction: Fowler's Event Sourcing, Domain Event, Audit Log and Retroactive Event against the open record-level questions; existing approaches recovered first; derived snapshots, assertions and reconciliation decisions; incorrect events against conflicting legitimate decisions. Candidate |
 | [The commission as given](./commission.md) | The commission, verbatim, and how the session departed from its setup |
 | [`probes/`](./probes/journey-results.txt) | [The journey script](./probes/journey.sh) and [its transcript](./probes/journey-results.txt); the Mission Type [as Core reads it](./probes/field-note.mission.yaml) and [as a pack](./probes/pack/field-notes/pack.yaml); [the agent briefs and reports](./probes/agent-trials.md) |
 
