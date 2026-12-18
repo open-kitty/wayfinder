@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation False Dawn: the investigation report"
-description: "The report of 17 December 2026 on operational fidelity in the Custodian Lab cloud environment, kept as written. Evidence."
+description: "The report of 17 December 2026 on operational fidelity in the cloud environment of the lab of [the Architect's delegate], kept as written. Evidence."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -17,9 +17,9 @@ related:
 # Operation False Dawn: the investigation report
 
 *Research evidence, kept as written. The report was written on 17 December
-2026 by an investigator session that the Custodian Lab dispatcher started,
-and was delivered to the Captain. It was not published at the time; the
-Captain asked for it to be contributed here on 18 December 2026. Below this
+2026 by an investigator session that the dispatcher of the lab of [the
+Architect's delegate] started, and was delivered to [the Architect]. It was
+not published at the time; [the Architect] asked for it to be contributed here on 18 December 2026. Below this
 note the text is the delivered report, except that its own first-level
 title, "Operation False Dawn: operational fidelity in the Custodian Lab
 environment", is replaced by this page's. The delivered file's SHA-256 is
@@ -27,8 +27,8 @@ environment", is replaced by this page's. The delivered file's SHA-256 is
 title as a first-level heading, a blank line, then the text below this note
 reproduce it. Its
 designations ("the Captain", "the dispatcher", session codes) are kept as
-written; section 0 explains them. The scratchpad path in section 14 was the
-investigator's and was not kept, and section 14's "not committed, pushed or
+written; section 0 explains them. The files at the scratchpad path in section 14
+were the investigator's and were not kept, and section 14's "not committed, pushed or
 published" was true when written. See the [hub](../README.md) for its
 limits and how it relates to other Wayfinder pages.*
 
