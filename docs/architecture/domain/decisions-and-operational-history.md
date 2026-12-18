@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -27,6 +27,8 @@ related:
   - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
   - context/untangled-kitty-acceptance-material-2026-12-11
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-direction-2026-12-18-event-horizon-reconciliation
+  - context/architect-direction-2026-12-18-event-horizon-established-patterns
 ---
 
 # Operational history, evidence and decisions
@@ -307,10 +309,15 @@ guards or adjudicate business legality." A progression fact carries
 allocation is on
 [operational coordination](./operational-coordination.md#transition-authority).
 
-Still **Candidate** and open: where record-level continuity ends and
-lifecycle legality begins in a reducer that today does both; the exact
-representation of a progression fact; and whether a refused request is
-kept.
+Where record-level continuity ends and lifecycle legality begins was
+left open here on 17 December. The
+[reconciliation direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md)
+draws the line in principle (**Decided**, as relayed and confirmed); it
+is set out under
+[legality and the consistency of the record](#legality-and-the-consistency-of-the-record).
+Still **Candidate** and open: how a reducer that today does both is
+divided; the exact representation of a progression fact; and whether a
+refused request is kept.
 
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who
@@ -415,6 +422,85 @@ History and current state come apart most plainly on
 a contribution is kept and the record of it is not. Making the current
 state intelligible is the concern of
 [operational awareness](./operational-awareness.md).
+
+## Legality and the consistency of the record
+
+**Decided**
+([reconciliation direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+as relayed and confirmed). In the direction's words, Events, the
+record's keeper here, is to "Record attributed facts, preserve record
+integrity and establish consistency of recorded state". It does not decide whether a move was permitted:
+"Events must not independently determine whether an operational
+transition is permitted."
+
+The direction's example, for the ordered history of one Work Package:
+
+| Recorded, in order | Consistent? | Whose question |
+|---|---|---|
+| A → B, then C → D | No, "unless an intervening transition establishes C" | The record's: "Detecting that inconsistency is a record-integrity responsibility" |
+| A → B, then B → D (illustrative, not in the direction) | Not inconsistent on this ground; duplicates or competing writes could still make it so | The record's |
+| Was A → B, or C → D, permitted? | Not a question about the history | [Operational coordination](./operational-coordination.md#transition-authority)'s: "Determining whether A → B or C → D is legally permitted is an operational coordination responsibility" |
+
+*Candidate*, this page's reading: the consistency check needs no
+lifecycle, since it compares the state a move starts from with the state
+the history established before it, whatever the states are called. It is
+close to the *event admissibility* of the table under
+[a decision moment during a Mission](#a-decision-moment-during-a-mission),
+with one difference: admissibility is asked "against the current
+authoritative state", at arrival, while consistency is a property of the
+history in its established order, so a predecessor that arrives late
+separates the two. *Domain legality* stays with coordination. Nothing in it needs Charter, and the direction does
+not want "a dependency between Events and Charter merely to validate
+transitions".
+
+**Established order and delivery order.** "Distinguish established
+event order from delivery order." The order in which facts were
+established is a property of the history. The order in which a copy of
+them reached someone is a property of how they were carried, and
+[distribution establishes no ordering of facts](../logical-architecture.md#authority-over-meanings-and-contracts).
+*Candidate:* consistency is judged against the established order, so a
+history is not inconsistent merely because its facts arrived out of
+order.
+
+**What the record must still be able to say.** "Missing predecessors,
+duplicate events, competing writes and historical recovery require
+appropriate record-level semantics." Which semantics is **open**
+([worklist](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)).
+*Candidate*, as questions each answer must face:
+
+- *A missing predecessor.* A move whose starting state no recorded move
+  established. Is it held, kept and flagged, or refused, and is a later
+  arrival of the predecessor told from a gap?
+- *A duplicate.* The same fact twice. How is it known to be the same
+  fact, and not a second, identical move?
+- *Competing writes.* Two moves from the same established state. Which
+  is established, on what record-level ground, and what becomes of the
+  other?
+- *Historical recovery.* Repairs and migration seeds written to bring an
+  old history into line. What standing does such an entry have, and who
+  made it?
+
+*Research, not direction:* four established patterns (Event Sourcing,
+Domain Event, Audit Log and Retroactive Event) are read against these
+questions, with the approaches that already exist, in the
+[Event Horizon research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/established-patterns.md),
+on the operator's
+[direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-established-patterns.md).
+The research keeps an incorrect entry, which a later entry corrects, apart from two
+conflicting decisions that were both legitimate when made, which a later
+decision resolves; both originals stay.
+
+*Candidate*, the line these answers keep: a rule that settles one of
+them by what a state *means*, such as that a review rejection outranks a
+forward move or that only an override may leave a terminal state, is
+lifecycle semantics and is not the record's. ADR-0008 names the same
+risk ("continuity grows back into legality").
+
+**Readable without Charter.** Charter's absence limits interpretation,
+not the record, and the definition work was carried out under is kept
+apart from the governance that applies now; both are stated, in the
+direction's words, under
+[an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter).
 
 ## Historical evidence and current applicability
 
@@ -526,6 +612,9 @@ For exchanges between domains, the same distinctions are applied on the
 - [Direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md),
   section 11 and diagram G of section 14: the decision-moment scenario
   and the distinctions to preserve.
+- [Reconciliation direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+  part 1 and part 2: legality and the consistency of the record, and
+  reading without Charter.
 
 - [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
   11 December 2026: Decision 2 and section 3.4, recorded in

@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -25,6 +25,7 @@ related:
   - context/architect-disposition-2026-12-17-event-horizon
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
   - context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles
+  - context/architect-direction-2026-12-18-event-horizon-reconciliation
   - architecture/observed-implementation
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decisions 1 and 3, and section 3.1.
@@ -175,6 +176,38 @@ depend on Events."
 
 **Left to design** by it: "The precise event representation, projection
 semantics, concurrency and delivery arrangement remain design work."
+
+**Decided** (clarified on 18 December 2026;
+[reconciliation direction](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+as relayed and confirmed). The allocation, restated with the readers of
+the record added:
+
+| Capability | Responsibility, in the words of the direction |
+|---|---|
+| Charter | "Establish and supply applicable governance and definitions." |
+| Operational coordination | "Execute undertakings and determine transition legality against the supplied executable definitions and applicable authority." |
+| Events | "Record attributed facts, preserve record integrity and establish consistency of recorded state." |
+| Consumers and projections | "Reconstruct, interpret and present recorded information for their respective purposes." |
+
+Two questions are asked of a change of standing, and they have different
+holders:
+
+- **Is it legal?** Whether a move is permitted is decided here, against
+  the definition and the authority that apply. "Events must not
+  independently determine whether an operational transition is
+  permitted."
+- **Is the history consistent?** Whether the recorded moves of one Work
+  Package follow on from each other is the record's own question, not
+  this concern's; see
+  [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record).
+
+**An action started from elsewhere comes here.** An interface, or any
+other consumer, that lets people initiate an operational action "invokes
+an appropriate operational coordination capability". It "does not
+independently establish transition legality", and neither does reading
+the record
+([an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
+Nothing is prescribed in between, there or here.
 
 This section states the intended allocation. What existing software does
 instead, and the interim arrangement, are kept apart as
