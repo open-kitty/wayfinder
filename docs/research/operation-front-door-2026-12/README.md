@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Operation Front Door, December 2026
 description: "How should agents entering the Open Kitty ecosystem orient themselves, and what would a native Receptionist skill be? Research, 17 December 2026. Evidence and advice."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, front-door, harness, orientation, open-packs, core, false-dawn]
@@ -19,6 +19,7 @@ related:
   - research/operation-front-door-2026-12/evidence/source-front-door-handover
   - research/operation-front-door-2026-12/evidence/source-custodian-lab-handover
   - research/operation-front-door-2026-12/evidence/receptionist-skill-draft
+  - research/operation-front-door-2026-12/evidence/trials-2026-12-18
   - research/operation-front-door-2026-12/evidence/consumer-evidence-undertaking-i
   - research/operation-front-door-2026-12/evidence/source-commissioning-disposition
   - research/operation-front-door-2026-12/evidence/source-toolguide-amendment
@@ -449,6 +450,34 @@ above. The source recovery's capability labels now match this page while
 the delegate's evidence keeps its own: kept, as evidence is verbatim.
 Anchors in the research folder are not checked by the repository's
 validation: checked once by the coordinating session before landing.
+
+### Realisation and qualification, 18 December 2026
+
+After #72 landed, [the Architect] and [the Architect's delegate] kept
+Front Door open for its remaining objectives: publishing independently
+consumable material, a candidate realisation and behavioural
+qualification. Two things followed, both drafts or evidence, not
+decisions.
+
+- **Published as a draft.** Three procedures in Open Packs' `foundation`
+  pack, in open-kitty/open-packs pull request 425:
+  `orient-on-entering-work`, `rehydrate-an-undertaking` and
+  `commission-by-reference`. They are recovered from the original
+  framework and this research, add no directive, scope themselves by
+  their entry conditions and ask for no record of being followed. Unit of
+  work: ad hoc under Open Packs' contribution practice, because RC9 refuses
+  that repository.
+- **Trials.** Five fresh sessions: inline against reference-directed
+  commissioning, a bare entry with and without the Receptionist, and one
+  rehydration ([record](./evidence/trials-2026-12-18.md)). On one small
+  task: the reference-directed commission served at least as well as
+  inline rules, with less friction; the Receptionist added orientation
+  habits at no visible cost but did not change the answer, so it reads as
+  an optional aid rather than a requirement; rehydration from records
+  worked and found that the nine decisions of design section 8 had not
+  reached the worklist. They are now
+  [referred there](../../plans/open-decisions.md#referred-by-operation-front-door-on-17-december-2026),
+  those that concern the reference.
 
 ## 6. What the coordinating session checked itself
 

@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -987,6 +987,71 @@ approved at once.
 practice.
 
 Sources: D-12, D-04.
+
+## Referred by Operation Front Door on 17 December 2026
+
+[Operation Front Door](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/README.md)
+put nine decisions in its
+[design, section 8](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/design.md#8-decisions-it-leaves),
+and its landing review two more; none had reached this worklist (found by
+a rehydration trial on 18 December 2026). The entries below are those that
+concern the reference; the rest are for the owners of Open Packs, Core and
+the cloud environment and stay on the design page. Nothing here holds up
+other work. Every **Recommendation** is the preparing session's and
+nothing more.
+
+| | Referral | A decision is wanted |
+|---|---|---|
+| 1 | [Orientation on entering work as a concept](#orientation-on-entering-work-as-a-concept) | Before a Receptionist or the orientation procedure is treated as more than candidate material |
+| 2 | [Entering and resuming](#entering-and-resuming) | With 1 |
+| 3 | [A native asset that is not a pack component](#a-native-asset-that-is-not-a-pack-component) | Before a Receptionist skill is published |
+| 4 | [The first walk of delivery into a native form](#the-first-walk-of-delivery-into-a-native-form) | When a Receptionist or another native asset is piloted |
+| 5 | [The home and standing of the commissioning practice](#the-home-and-standing-of-the-commissioning-practice) | When open-packs pull request 425 lands or is declined |
+
+### Orientation on entering work as a concept
+
+**Unclear:** whether orientation of a performer entering work is a concept
+the glossary should hold, distinct from a Creed's or a profile's
+"orientation", and whether a Receptionist is rightly read as an authored
+operational skill under D1 of the
+[Native Kitty disposition](../context/architect-disposition-2026-12-16-native-kitty.md)
+rather than a new logical responsibility. **Why it matters:** the word is
+already used in three senses. **Recommendation:** a glossary term, and the
+D1 reading.
+
+### Entering and resuming
+
+**Unclear:** whether the reference records entering work and resuming it
+as a distinction. The original framework kept them apart; the reference
+records only work-package resumption after an interruption. **Why it
+matters:** the two draw on different records and different guidance.
+**Recommendation:** record it, as a distinction of the performer's
+activity, not as two responsibilities.
+
+### A native asset that is not a pack component
+
+**Unclear:** whether an Open Packs entry may hold a harness-native asset
+(a plain `SKILL.md` and its references) that is not a Charter pack
+component. Today a pack skill reaches a harness only through Core, in a
+governed project. **Recommendation:** allow it, labelled as a native asset,
+so that a skill can be consumed without Core.
+
+### The first walk of delivery into a native form
+
+**Unclear:** whether a pilot of a native asset counts as the first walk of
+collaborations X-81 and X-82, which this worklist records as unexercised
+([below](#harness-adaptation-and-native-delivery)). **Recommendation:**
+count it only when an asset is actually delivered natively, not by an
+appended prompt as in the trials.
+
+### The home and standing of the commissioning practice
+
+**Unclear:** whether the agreement of 17 December 2026 on "commission the
+undertaking, not the operating manual" is [the Architect]'s approval, and
+whether its home is Wayfinder's handbook, where it stands as a Candidate
+habit, or the Open Packs procedure `commission-by-reference` proposed in
+open-packs pull request 425. **Recommendation:** the procedure as the
+canonical home once landed, with the handbook pointing to it.
 
 ## Referred by Operation Open Door on 16 December 2026
 
