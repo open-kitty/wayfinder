@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation False Dawn, December 2026
-description: "Were the released RC9 and the Mission approach used as the way of working in the Custodian Lab cloud environment, and if not, why? Investigation of 17 December 2026. Evidence and advice."
+description: "Were the released RC9 and Missions the way of working in the Custodian Lab cloud environment, and if not, why? Investigation of 17 December 2026. Evidence."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
