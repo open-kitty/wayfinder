@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-18 — Event Horizon rulings: a note that guards attach to transitions](./2026-12-18-event-horizon-guards-note.md)
 - [2026-12-17 — Operation Front Door: orientation research and a candidate Receptionist](./2026-12-17-operation-front-door.md)
 - [2026-12-17 — Event Horizon: the intended architecture for transition authority](./2026-12-17-event-horizon-intended-architecture.md)
 - [2026-12-17 — Standing orientation for cloud sessions: research record](./2026-12-17-standing-orientation.md)

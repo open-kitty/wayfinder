@@ -104,6 +104,29 @@ here decides them.
 > - L-6: a Charter read of the resolved lifecycles.
 > - L-7 is recorded only, with no amendment.
 
+> [!NOTE]
+> **Note, 18 December 2026.** L-2 above says "`add_guards` moves with
+> them", that is, with the steps' declared Work Package moves. A later
+> direction departs from it. On 18 December 2026 a dispatching session
+> relayed the operator's direction: "Intuitively: guards attach to
+> transitions, checking whether the transition is legal / desirable."
+> The recording session did not receive those words from the operator
+> directly; it showed them to the operator in its own session, asked
+> "Do you confirm that direction of 18 December as yours, so that I add
+> the dated note to the rulings record and open a PR for it?", and the
+> operator answered "yes".
+>
+> Charter records the consequence in its ADR-0089, "The Mission Type
+> references its Work Package lifecycle", decision 6: a Mission Type's
+> added guards attach to the transitions of the Work Package lifecycle it
+> references, not to step-declared moves. As read on 18 December 2026 in
+> [Charter pull request 798](https://github.com/open-kitty/spec-kitty-charter/pull/798)
+> at commit `ddd115ab9c1a`, that record is *Proposed* and awaits
+> acceptance. It is Charter's record; nothing here accepts it.
+>
+> The relayed text above is left as written. This note qualifies it and
+> decides nothing in Wayfinder.
+
 ## 4. Where it is stated in the reference
 
 | Ruling | Stated on |
