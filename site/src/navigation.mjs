@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('18 Dec · Native distribution: direction, as relayed', 'context/architect-direction-2026-12-18-native-distribution'),
         page('18 Dec · Living Blueprint: commission and confirmation', 'context/architect-commission-2026-12-18-living-blueprint'),
         page('17 Dec · Event Horizon: executable lifecycles', 'context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles'),
         page('17 Dec · Event Horizon: intended architecture', 'context/architect-disposition-2026-12-17-event-horizon-intended-architecture'),
@@ -308,6 +309,7 @@ export const sidebar = [
     page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
     page('ADR-0009 Discover the capability before its software realisation', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
+    page('ADR-0010 A qualified JVM journey on every OS; native optional (proposed)', 'adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional'),
   ]),
 
   group('Plans', [
