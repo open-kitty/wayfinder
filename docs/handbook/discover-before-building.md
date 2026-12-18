@@ -1,11 +1,11 @@
 ---
 title: Discover the capability before building it
-description: "The operational variant of the Agentic Reasoning Scaffold: realise a capability with an agent and existing tools, learn from real work, then decide what to build, if anything."
+description: "The operational variation of the Agentic Reasoning Scaffold: realise a capability with an agent and existing tools, learn from real work, then decide what to build, if anything."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Guide
 kind: Explanation
-tags: [handbook, pattern, agentic-learning-scaffold, evolution, capabilities, realisation, coordination]
+tags: [handbook, pattern, agentic-learning-scaffold, agentic-reasoning-scaffold, evolution, capabilities, realisation, coordination]
 audience:
   - profile: architect
     guidance_text: "The principle, the seven steps and the scope are the direction you gave with your delegate. The formulation, the heuristics and the examples are this page's. Check that the five distinctions hold."
@@ -82,25 +82,29 @@ already established:
   [recipe loop](../architecture/domain/undertakings-and-coordination.md#mission-types)
   for Mission Types.
 
-Relative to that material, the operational variation adds two things.
-The second comes from the original Agentic Reasoning Scaffold
-([below](#two-forms-and-where-the-pattern-comes-from)):
+Relative to that material, the pattern brings two things. Both come
+largely from the original Agentic Reasoning Scaffold
+([below](#two-forms-and-where-the-pattern-comes-from)), as relayed:
 
-- an **agent as the provisional realisation** of a capability, while the
-  capability is being understood;
+- an **agent as the provisional realisation**, while what it does is
+  being understood;
 - a view on **when** to commit to a durable realisation: after the
   operation is understood, not as a substitute for understanding it.
+
+The operational variation's own contribution is narrower. It applies that
+reasoning to operational capabilities such as coordination, and it allows
+a durable realisation that need not be deterministic software.
 
 Steps 4 to 6 below are UCap-18's reflecting and codifying, applied to how
 a capability is realised. They are not a separate loop.
 
 ## Two forms, and where the pattern comes from
 
-The pattern is not new to Open Kitty. It extends one that [the Architect]
-formulated earlier.
+The pattern is not new to Open Kitty. According to a relayed account, it
+extends one that [the Architect] formulated earlier.
 
-**The original: the Agentic Reasoning Scaffold.** [The Architect's
-delegate] reports recovering [the Architect]'s discussion of
+**The original: the Agentic Reasoning Scaffold.** As relayed, [the
+Architect's delegate] reports recovering [the Architect]'s discussion of
 24 February 2026. That discussion named the pattern the *Agentic
 Reasoning Scaffold* and its artefact `agentic-reasoning-scaffold.md`. As
 relayed, it describes:
@@ -128,17 +132,22 @@ software, or a combination are all legitimate. The example used on this
 page is the Root Dispatcher and the Landers in Cloud Kitty
 ([below](#examples)).
 
-**The names, and one discrepancy.** The commission calls the original the
-"Agentic Learning Scaffold" and describes it in one sentence: "an agent
-helps create an exploratory implementation". The relayed account above
-gives a different name and a different description. In that account the
-scaffold itself executes the logic and is retired once stable cases are
-routed away. That is closer to the operational variation than the
-commission's sentence suggests. This page treats the Agentic Reasoning
-Scaffold as the original, and "Agentic Learning Scaffold" as the
-commission's name for the pattern this page describes. Which name the
-pattern keeps is for [the Architect]
-([open questions](#open-questions)).
+**The names, and one discrepancy.** The commission and the relayed
+account describe the same original differently:
+
+- **The commission** names it the "Agentic Learning Scaffold", "in which
+  an agent helps create an exploratory implementation". It calls this
+  page's subject "its operational variation".
+- **The relayed account** names it the "Agentic Reasoning Scaffold" and
+  says the scaffold itself executes the logic, then is retired once
+  stable cases are routed away. That is closer to the operational
+  variation than the commission's sentence suggests.
+
+This page follows the relayed account for the original's name and
+content, because it is the more specific of the two and was recovered
+from the original discussion. That is this page's working choice. It is
+not a settled name. Which name the pattern and its variation keep is for
+[the Architect] ([open questions](#open-questions)).
 
 ## Context
 

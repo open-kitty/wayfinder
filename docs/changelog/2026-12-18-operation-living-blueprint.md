@@ -5,7 +5,7 @@ doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Changelog
 kind: Changelog
-tags: [handbook, pattern, adr, agentic-learning-scaffold, living-blueprint]
+tags: [handbook, pattern, adr, agentic-learning-scaffold, agentic-reasoning-scaffold, living-blueprint]
 related:
   - handbook/discover-before-building
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
@@ -23,9 +23,10 @@ related:
 ## Handbook
 
 - **[Discover the capability before building it](../handbook/discover-before-building.md)**,
-  a new page. It sets out the operational variant of the Agentic
-  Reasoning Scaffold, an earlier pattern of [the Architect]'s, which the
-  commission calls the Agentic Learning Scaffold, under the principle "Discover the operational
+  a new page. It sets out the operational variation of an earlier pattern
+  of [the Architect]'s. The commission names that pattern the Agentic
+  Learning Scaffold, and a relayed account the Agentic Reasoning Scaffold.
+  The page covers it under the principle "Discover the operational
   capability before committing to its software realisation". In the
   variation, an agent provisionally realises a capability with guidance
   and existing tools; what real work teaches is kept; and any durable or
@@ -52,7 +53,7 @@ related:
 ## Glossary
 
 - **Agentic Reasoning Scaffold** and **Agentic Learning Scaffold**, with
-  the operational variant, added to the candidate patterns.
+  the operational variation, added to the candidate patterns.
 
 ## Research added
 
