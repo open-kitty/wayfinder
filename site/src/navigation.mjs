@@ -148,6 +148,8 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('18 Dec · Event Horizon: supplementary references', 'context/architect-direction-2026-12-18-event-horizon-established-patterns'),
+        page('18 Dec · Event Horizon: reconciliation direction', 'context/architect-direction-2026-12-18-event-horizon-reconciliation'),
         page('18 Dec · Front Door: answers', 'context/architect-answers-2026-12-18-front-door'),
         page('18 Dec · Living Blueprint: commission and confirmation', 'context/architect-commission-2026-12-18-living-blueprint'),
         page('17 Dec · Event Horizon: executable lifecycles', 'context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles'),
@@ -361,6 +363,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-18 Event Horizon reconciliation', 'changelog/2026-12-18-event-horizon-reconciliation'),
     page('2026-12-18 Front Door: trials and referrals', 'changelog/2026-12-18-front-door-trials'),
     page('2026-12-18 Operation Living Blueprint', 'changelog/2026-12-18-operation-living-blueprint'),
     page('2026-12-17 Ways of working amended; Spec Kitty set-up', 'changelog/2026-12-17-ways-of-working-and-spec-kitty'),
