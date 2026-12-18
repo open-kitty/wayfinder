@@ -547,3 +547,20 @@ directly:**
 3. Governed 4.0.0: "Wait for Charter." 4.0.0 is not released until a
    Charter release lets a governed project run end to end. The Core
    Mission still delivers the governed seam against a contract double.
+
+### 9.7 Incumbent governance is re-authored, not salvaged (18 December, later)
+
+*Status: evidence and advice. The rulings quoted are the Captain's, given to the Mission session; they are not Accepted in the sense of ADR-0001 until the Architect records them.*
+
+**Ruling (Captain, round 4, verbatim excerpt).** "Why are we treating incumbent governance as runtime state requiring technical salvage rather than intellectual material that can be re-authored as native pack artefacts? Reusable material can be authored in Open Packs. Project-specific material can be authored in project-local packs. Charter can subsequently establish the appropriate governance. […] If the successor ecosystem cannot yet support this straightforward transition, identify the missing capability in the responsible domain rather than compensating for it inside Core."
+
+**Consequence in Core (Mission `core-consumes-only`).** The earlier refusal for authored governance (FR-008, `INCUMBENT_GOVERNANCE_PRESENT`) is retired. `upgrade` prints one informational notice listing which incumbent governance paths exist (existence only), says they are no longer consumed, and points to the re-authoring route. The files are unchanged; there is no gate and no acknowledgement state. Without a provider pointer, Core is an ordinary ungoverned consumer (ADR-0007 D-3).
+
+**Observation: the route exists.** Project authors sort and re-author the material. Open Packs carries authoring guides and validation. Charter registers `org` and `project` packs through `PUT /api/v1/packs/{id}` (spec-kitty-charter ADR-0065 D3) and holds activations (ADR-0020, ADR-0013). Core only reads the pointer and reports "no provider established". Charter #452 refused Core's *incumbent-format* project pack (no `pack.yaml`, singular folders, another graph format); re-authoring removes that cause, so #452 is not a gap for this route.
+
+**Gaps named in their owning domains** (routed through the dispatcher, 18 December):
+
+| Gap | Owner | Evidence |
+|---|---|---|
+| No Charter release reads current Open Packs | Charter | ADR-0007 release conditions, row 1: Not met |
+| Open Packs guides still name `spec-kitty charter pack validate` as the validity authority, a command this Mission removes; the repository's CI validator already uses Charter's schemas | Open Packs | `docs/guides/author-a-charter-pack.md` l.18 and l.195; `scripts/ci/validate-packs.sh` header |
