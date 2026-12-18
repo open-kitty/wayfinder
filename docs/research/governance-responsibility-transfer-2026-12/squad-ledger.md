@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Completing the responsibility transfer: squad ledger"
 description: "The five lenses cast for the retirement proposal, what each returned, and the disposition of every finding, 17 December 2026. Evidence, not a decision."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, core, charter, open-packs, governance, retirement, squad]
@@ -98,3 +98,22 @@ claims the session verified itself.
 - **Scout:** the D-3 typing in #8317 is clean. I-1 recording is sound. #8334 has no cache and no local fallback.
 - **Architect:** the D-1b reasoning rests on contract coupling, not product intent.
 - **Implementer:** "critical" and "swallowed" come from reading code, not running it.
+
+## Squads of 18 December 2026
+
+After the Captain's correction (proposal §9), two more squads ran:
+
+- **Correction squad.** `implementer-ivan` (demolition first),
+  `reviewer-renata` (opposed: each prerequisite must name its guarantee)
+  and `architect-alphonso` (vertical slices after the deletion). It
+  produced the verdict table in proposal §9.3.
+- **Installer squad.** `architect-alphonso`, `researcher-robbie` and
+  `reviewer-renata` (opposed). It validated the Captain's answer on
+  Mission Type provisioning (proposal §9.4).
+
+Every finding of both squads, and of the post-spec squad on the Mission's
+first specification, is dispositioned in the Mission's record:
+`kitty-specs/core-consumes-only-01MA3P9W/research/post-spec-squad.md` on
+Core branch `kitty/mission-core-consumes-only-01MA3P9W`. One finding was
+rejected after a first-hand check: the claim that Open Packs has no
+`documentation` Mission Type (it is in the `writing` pack).

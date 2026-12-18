@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Completing the governance responsibility transfer, December 2026
 description: "What Core keeps, what Charter and Open Packs have superseded, which guarantees are preserved and by whom, what goes entirely, and in what order, 17 December 2026. Evidence and advice, not a decision."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, core, charter, open-packs, governance, retirement, saving-grace]
@@ -46,6 +46,13 @@ The commission asked for six things:
 6. what sequence completes the transfer.
 
 It then asked for the next undertaking.
+
+## Revision of 18 December 2026
+
+The Captain and K4::Navigator rejected the first sequence, which deleted the
+incumbent machinery last. The proposal's [section 9](./proposal.md#9-revision-of-18-december-2026-deletion-first)
+records the correction, the Captain's answers and the revised,
+deletion-first sequence. The earlier sections are kept as history.
 
 ## Pages
 
