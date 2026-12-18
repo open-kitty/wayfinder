@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: A reconciliation event for diverging status records, December 2026
-description: "Is an explicit reconciliation event the right way to resolve two clones' conflicting status decisions? Evidence, the four distinctions of detection, resolution, recording and reconstruction, reconciliation beyond work packages, and design alternatives. Not a decision."
+description: "Should a reconciliation record resolve conflicting status decisions? Detection, resolution, recording and reconstruction kept apart; evidence and design alternatives."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
