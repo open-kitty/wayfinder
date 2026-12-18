@@ -77,10 +77,40 @@ found in either of these:
 it can reach (code search, default branches) and found nothing. It has
 asked [the Architect] where the original is, and that question is open.
 
-The pattern's original form is therefore taken only from the
-commission's sentence: "the original Agentic Learning Scaffold, in which
-an agent helps create an exploratory implementation". It is not
-reconstructed further.
+**[Relayed], later the same day.** [The Architect's delegate] reported
+recovering [the Architect]'s discussion of 24 February 2026, relayed in
+turn by the Root Dispatcher:
+
+> The original pattern was named Agentic Reasoning Scaffold, with a
+> Markdown artefact named "agentic-reasoning-scaffold.md".
+>
+> Its formulation concerned a temporary, instrumented reasoning layer
+> that executes ambiguous logic under Human-in-Charge oversight, captures
+> structured traces, extracts sufficiently understood behaviour into
+> deterministic implementations, progressively routes stable cases away
+> from the scaffold, and eventually retires it.
+>
+> The operational variant we are now developing extends that reasoning to
+> discovering and refining operational capabilities. Its durable
+> realisation need not be deterministic software: native guidance,
+> specialist agents, deterministic tools and combinations remain
+> legitimate alternatives.
+>
+> […] The historical discussion and filename have been recovered, but the
+> original artefact's repository or publication location remains
+> unverified.
+
+**[Verified]** Neither Wayfinder at `5e69723` nor the SDD framework at
+`141d273c7e` contains "reasoning scaffold" or "reasoning-scaffold". As
+the delegate asked, no broader search was made. The source is a question
+for [the Architect].
+
+**[Interpretation]** This account names and describes the original
+differently from the commission. The commission's sentence was "the
+original Agentic Learning Scaffold, in which an agent helps create an
+exploratory implementation". The pages treat the Agentic Reasoning
+Scaffold as the original and state the discrepancy. They do not settle
+it.
 
 ## 3. How the coordination was realised
 
@@ -239,6 +269,12 @@ Every finding was accepted. The principal ones:
 | Landings through the operator's account under a review bypass were not listed as a limit. | Opposed | Added to section 6, as a cost and a counterexample on the handbook page, and as an open question. |
 | The source record's title and file name implied an approval. | Editorial | Renamed to "commission, as relayed". The wording on approval is corrected throughout. |
 | Unglossed terms; status repeated in the glossary; consequences copied into the ADR. | Editorial | Cloud Kitty, the Root Dispatcher and the Landers are glossed at first use. Status is left to the ADR. The ADR's risks are replaced with a link. |
+
+**After the review: the lineage.** The relayed account of the Agentic
+Reasoning Scaffold arrived after the squad had reviewed the draft. The
+handbook page, ADR-0009, the glossary and section 2 were revised to state
+it, together with its discrepancy with the commission. One reviewer, in
+its own worktree, read that change.
 
 Not changed: the navigation label "(proposed)" follows the existing
 convention for ADR-0008. The editorial reviewer asked whether "The
