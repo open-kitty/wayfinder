@@ -8,7 +8,7 @@ kind: Explanation
 tags: [handbook, pattern, agentic-learning-scaffold, evolution, capabilities, realisation, coordination]
 audience:
   - profile: architect
-    guidance_text: "The principle and the scope are your direction with your delegate. The formulation, the two forms and the examples are this page's. Check that the five distinctions hold."
+    guidance_text: "The principle, the seven steps and the scope are the direction you gave with your delegate. The formulation, the heuristics and the examples are this page's. Check that the five distinctions hold."
   - profile: kitty-maintainer
     guidance_text: "Nothing here commissions software or retires any. Use it to ask whether a coordination need is understood well enough to build for."
   - profile: software-engineer
@@ -21,11 +21,12 @@ related:
   - handbook/delegating-to-specialists
   - handbook/failure-patterns
   - architecture/domain/capabilities-and-realisations
-  - architecture/logical-architecture
+  - architecture/domain/undertakings-and-coordination
   - plans/composition-experiment
+  - adr/0005-problem-space-direction-and-authority-over-meanings
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
-  - ref: context/architect-approval-2026-12-18-living-blueprint
-    note: The commission that asks for this page, and the record of its approval.
+  - ref: context/architect-commission-2026-12-18-living-blueprint
+    note: The commission that asks for this page, and how its approval would be recorded.
 sidebar:
   order: 9
 ---
@@ -42,91 +43,126 @@ sidebar:
 governance: it adds no directive, no check and no mandatory phase.*
 
 > [!NOTE]
-> **Standing.** The principle quoted above, the scope and the architectural
-> direction are from the commission of 18 December 2026
-> ([source record](../context/architect-approval-2026-12-18-living-blueprint.md)).
-> The decision to recommend the pattern is
+> **Standing.** The principle, the seven steps, the scope and the
+> architectural direction are quoted from the commission of 18 December
+> 2026 ([source record](../context/architect-commission-2026-12-18-living-blueprint.md)).
+> The decision to recommend the approach is
 > [ADR-0009](../adr/0009-discover-the-operational-capability-before-its-software-realisation.md),
-> and its status is stated there. Everything else on this page is
-> formulation by the session that wrote it: the names of the two forms, the
-> forces, the consequences, the distinctions and the examples. It stays
-> **Candidate** until the page itself is approved under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
-> The examples are evidence from one environment over about two days
+> and its status is stated there. That decision recommends the seven
+> steps. It does not approve this page. Everything else here was written
+> by the session that prepared the page: the forces, the consequences,
+> the heuristics, the distinctions and the examples. It stays
+> **Candidate**. The examples are evidence from one environment over about
+> two days
 > ([Operation Living Blueprint](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md)).
 
 ## The pattern
 
 A capability is first realised by an agent, using guidance and tools that
-already exist, on real work. What that work teaches is kept. Only when the
-operation is understood and repeatable is a more durable realisation chosen,
-and software is one option among several.
+already exist, on real work. What that work teaches is kept. Once the
+operation is understood and repeatable, and where it is justified, a more
+durable realisation may be chosen. Software is one option among several.
 
 "Learning" here means that operational knowledge accumulates and is kept:
 in guidance, procedures, collaboration contracts, toolguides and decision
 boundaries. It does not assume the model learns or remembers anything.
 What the next session knows is what was written down.
 
-The pattern applies the existing principle that
-[a capability need not mean new software](./evolutionary-assessment.md#a-capability-need-not-mean-new-software)
-to the question of *when* to decide. It says a decision to build should
-follow operational understanding, not stand in for it.
+**What this adds to what Wayfinder already has.** Much of the pattern is
+already established:
+
+- Responsibilities precede decisions about their technical realisation
+  ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md),
+  decision 1).
+- [A capability need not mean new software](./evolutionary-assessment.md#a-capability-need-not-mean-new-software).
+- Experience may be reflected on and codified "where useful", with "no
+  mandatory loop". This is UCap-18 on the
+  [capability view](../architecture/domain/capabilities-and-realisations.md#capabilities),
+  and the
+  [recipe loop](../architecture/domain/undertakings-and-coordination.md#mission-types)
+  for Mission Types.
+
+The pattern adds two things:
+
+- an **agent as the provisional realisation** of a capability, while the
+  capability is being understood;
+- a view on **when** to commit to a durable realisation: after the
+  operation is understood, not as a substitute for understanding it.
+
+Steps 4 to 6 below are UCap-18's reflecting and codifying, applied to how
+a capability is realised. They are not a separate loop.
 
 ## Two forms
 
-The commission names an original form and asks that the variation be
-told apart from it.
-
-| | The Agentic Learning Scaffold (original) | The operational variation |
-|---|---|---|
-| What the agent does | Helps people create an **exploratory implementation**: a prototype, a spike, a first version of software. | **Is itself the provisional realisation** of the capability. It carries out the responsibility using a harness, its tools and guidance. |
-| What is learned about | The problem and the shape of a solution | The operation: what it needs, who decides what, where it fails |
-| Where the scaffold is | Around the software being built | Around the agent doing the work: its skill, its brief, its toolguides |
-| What it may end as | Software, kept or discarded | Guidance, a specialist agent, deterministic tools, another arrangement, software, or a combination |
-| Example | — (no written example found) | The Root Dispatcher and the Landers, coordinating undertakings in Cloud Kitty |
-
-The original form is known here only from the commission's sentence. No
-earlier written statement of it was found in Wayfinder, in the `open-kitty`
-repositories or in the SDD framework Front Door recovered
+**The original Agentic Learning Scaffold** is known here only from one
+sentence of the commission: "the original Agentic Learning Scaffold, in
+which an agent helps create an exploratory implementation". No earlier
+written statement of it was found
 ([evidence, section 2](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#2-where-the-original-pattern-is-written)).
 This page does not reconstruct it further.
 
+**The operational variation** is the subject of this page. In it, "the
+agent itself provisionally realises the operational capability". The
+scaffold is not around software being built. It is around the agent doing
+the work: its skill, its brief and its toolguides. What is learned
+concerns the operation itself: what it needs, who decides what, and where
+it fails. The final realisation may be guidance, a specialist agent,
+deterministic tools, another arrangement, software, or a combination. The
+example used on this page is the Root Dispatcher and the Landers in Cloud
+Kitty ([below](#examples)).
+
 ## Context
 
-The architecture states **responsibilities and capabilities, not
-components**. "Domains are not components"; a capability "may be realised
-by a human practice, by configuration, by an existing tool or by software";
-"an operator coordinating by hand carries all of them without any
-software"
+The architecture states responsibilities and capabilities, not
+components. A capability "may be realised by a human practice, by
+configuration, by an existing tool or by software". Also: "an operator
+coordinating by hand carries all of them without any software"
 ([capability view](../architecture/domain/capabilities-and-realisations.md#how-to-read-the-view)).
 Agent harnesses can now do much of what a coordinating service would do.
 They can start and brief sessions, carry messages, read the state of a
 repository and ask a person for a decision.
 
+**Cloud Kitty** is one such environment: the operator's cloud environment
+for agent sessions. In it, one **Root Dispatcher** session commissions a
+session for each undertaking, and a persistent **Lander** session for
+each repository lands pull requests.
+
 The pattern matters most for the higher-level coordination capabilities.
-These include decomposing and delegating an Undertaking, coordinating
-concurrent work, monitoring progress and handing it over, managing
-dependencies and sequence, asking the operator for decisions, and
-coordinating review, integration and landing. They are mostly UCap-01,
-02, 05, 12 to 14, 16, 21 and 24 to 28. These are the capabilities most
-tempting to build an orchestrator for, and the ones least understood in
-practice.
+The commission names six:
+
+- decomposing and delegating an Undertaking;
+- coordinating concurrent work;
+- monitoring progress and handing work over;
+- managing dependencies and sequence;
+- asking the operator for decisions;
+- coordinating review, integration and landing.
+
+These are mostly UCap-01, 02, 04, 05, 07, 12 to 14, 16, 21 and 24 to 28
+on the
+[capability view](../architecture/domain/capabilities-and-realisations.md#capabilities).
+They are the capabilities most tempting to build an orchestrator for,
+and the ones least understood in practice.
 
 ## Problem
 
 A team can see that a responsibility exists before it knows what carrying
 it out involves. Building software at that point fixes a guess. The guess
-becomes an interface, a state model and a component with a lifetime of its
-own. Later learning then has to work against it. The ecosystem has already
-recorded what follows: competing semantic authorities, compensating
-machinery and diminished independent utility
-([Event Horizon disposition](../context/architect-disposition-2026-12-17-event-horizon.md),
-D-6 and D-7;
-[Native Kitty disposition](../context/architect-disposition-2026-12-16-native-kitty.md)).
+becomes an interface, a state model and a component with a lifetime of
+its own, and later learning has to work against it.
 
-Not building has its own failure. Work done by improvisation teaches
-nothing if nothing is kept, and an agent can bypass instruments that
-already exist ([counterexamples](#counterexamples)).
+The ecosystem has recorded costs of that kind. Event Horizon rejected
+generated copies of existing machinery because they "would automate its
+maintenance without addressing the underlying responsibility problem".
+It also asked not to "prescribe a new service, shared library or
+universal execution framework without establishing its necessity"
+([disposition](../context/architect-disposition-2026-12-17-event-horizon.md),
+D-6). Native Kitty found "diminished independent utility despite
+increasing integration breadth"
+([disposition](../context/architect-disposition-2026-12-16-native-kitty.md)).
+
+Not building can fail as well. Improvised work teaches nothing if nothing
+is kept, and an agent can bypass instruments that already exist
+([counterexamples](#counterexamples)).
 
 ## Forces
 
@@ -134,76 +170,87 @@ already exist ([counterexamples](#counterexamples)).
   asked to "observe actual boundary interactions before committing to
   automated integration"
   ([source record](../context/architect-direction-2026-12-01-coherence.md#3-practical-composition-and-integration)).
-- **Software commits early.** What a service fixes is costly to change,
-  and its cost is easy to mistake for its value
+- **Software commits early.** What a service fixes is costly to change.
+  The cost of building it is easy to mistake for its value
   ([sunk cost](./evolutionary-assessment.md#biases)).
 - **Agents are capable but not consistent.** The same guidance yields
-  different conduct in different sessions. A deterministic rule is cheaper
-  where no judgement is needed.
+  different conduct in different sessions. Where no judgement is needed,
+  a deterministic rule is cheaper.
 - **Authority does not move with capability.** An agent that can start
-  sessions, merge or post does not thereby hold the right to
+  sessions, merge or post does not thereby hold the right to do so
   ([delegating to specialists](./delegating-to-specialists.md);
   [ways of working](../operations/ways-of-working.md#authority-and-participation)).
-- **Guidance has a cost too.** Each new rule competes for attention with
-  the others, drifts when it is retyped, and can turn into ceremony.
+- **Guidance has a cost too.** Each new rule competes with the others for
+  attention. It drifts when it is retyped, and it can become ceremony.
 - **Independent utility.** A capability should be useful without
-  compulsory mediation. "The objection is to unnecessary compulsory
+  compulsory mediation: "The objection is to unnecessary compulsory
   mediation, not indirection itself"
   ([Native Kitty disposition](../context/architect-disposition-2026-12-16-native-kitty.md),
   D2).
 
 ## The approach
 
-Seven moves. They describe how understanding usually grows, and they are
-not phases. A capability can stop at any of them, move back, or skip one
-where the move adds nothing.
+The seven steps are the commission's, quoted in bold. They describe how
+understanding usually grows. They are not phases. A capability can stop
+at any step or go back to an earlier one, and a step that adds nothing
+can be skipped. The notes under each step are this page's.
 
-1. **Identify the capability.** State its purpose, the outcomes expected,
-   who holds authority over it and the constraints on it. Find the
-   capability row and the guarantees it must keep. Recover the guidance,
-   profiles and instruments that already exist before writing any.
-2. **Provide lightweight guidance.** Give an agent a skill, a brief or a
-   pointer to existing procedures. That should be enough for it to carry
-   out the capability with the tools available. Point to the guidance;
-   don't retype it
+1. **"Identify the capability, its purpose, expected outcomes, authority
+   and constraints."** Find the capability row and the guarantees it must
+   keep. Before writing any guidance, recover the guidance, profiles and
+   instruments that already exist (the candidate pattern *Capability
+   Archaeology*).
+2. **"Provide an agent with a lightweight skill or other appropriate
+   guidance, allowing it to perform the capability using available
+   tools."** Point to existing guidance; don't retype it
    ([commission the undertaking, not the operating manual](./delegating-to-specialists.md)).
-3. **Exercise it on actual work.** Use real undertakings, not a
-   demonstration. Outward actions stay with whoever holds the authority.
-4. **Capture what was consequential.** Record observations, difficulties,
-   interventions, failure modes and assumptions that turned out wrong.
-   Keep successes and failures together. Leave out what changes no later
-   decision.
-5. **Refine the arrangement.** Adjust the guidance, the tools and the
-   working arrangement in response. Decide for each failure whether it
-   calls for anything. Often it does not: a slip is a slip, and
-   guidance that already existed only needed to be applied.
-6. **Distil.** Write what proved useful into its proper home: procedures,
-   collaboration contracts, toolguides, decision boundaries, delegation
-   habits. Use the artefact kinds that already exist.
-7. **Extract where justified.** Move an operation into a more durable
-   realisation when the operation is understood, is repeatable and does not
-   need judgement. The new realisation must also preserve the capability's
-   guarantees better than the current one. Choose among the
+3. **"Exercise the capability through actual work."** Use real
+   undertakings, not a demonstration. Outward actions stay with whoever
+   holds the authority for them.
+4. **"Capture consequential observations, difficulties, interventions,
+   failure modes and incorrect assumptions."** Keep successes and
+   failures together. Leave out what changes no later decision.
+5. **"Refine the working arrangement, guidance and tools in response to
+   that experience."** Decide for each failure whether it calls for
+   anything. Often it does not. A slip is a slip, and guidance that
+   already existed may only have needed to be applied.
+6. **"Distil useful operational knowledge into procedures, collaboration
+   contracts, toolguides and decision boundaries."** Use the artefact
+   kinds that already exist.
+7. **"Where justified, extract sufficiently understood and repeatable
+   operations into deterministic software or establish another durable
+   realisation."** Choose among the
    [seven alternatives](./evolutionary-assessment.md#seven-alternatives).
-   Choosing is a decision for whoever holds that authority.
+   The choice is a decision for whoever holds that authority.
 
-Building software is not the expected end. The final realisation may stay
-an authored skill. It may become a specialist agent, deterministic tools,
-an infrastructure setting or an organisational arrangement. It may also
-combine several independently useful capabilities. Different operations
-within one capability can end in different places. Judgement can stay with
-an actor while a rule beside it becomes a check.
+"Building software is not a mandatory conclusion." The final realisation
+"may remain an authored skill, use a dedicated specialist agent, consist
+of deterministic tools, or combine several independently useful
+capabilities". Different operations within one capability can end in
+different places.
+
+**Heuristics for step 7.** These are this page's own (**Candidate**).
+They are aids to judgement, not conditions.
+
+- An operation that needs **no judgement** and keeps failing in agent
+  hands is a good candidate for a deterministic realisation, such as a
+  check or a repository setting.
+- An operation that **needs judgement** may still be worth a durable
+  realisation, such as a dedicated specialist agent. The judgement can
+  stay with an actor while a rule beside it becomes a check.
+- A proposal is better argued when it says what the new realisation would
+  preserve, or do better, than the present one.
 
 ```mermaid
 flowchart LR
-  I["Identify the capability"] --> G["Lightweight guidance"]
-  G --> X["Exercise on actual work"]
-  X --> C["Capture what was consequential"]
-  C --> R["Refine"]
+  I["1 Identify"] --> G["2 Lightweight guidance"]
+  G --> X["3 Exercise on actual work"]
+  X --> C["4 Capture"]
+  C --> R["5 Refine"]
   R --> X
-  R --> D["Distil into its proper home"]
-  D --> E{"Understood, repeatable,<br/>no judgement needed?"}
-  E -- "yes, and justified" --> V["A durable realisation:<br/>skill, agent, tool, setting or software"]
+  R --> D["6 Distil"]
+  D --> E{"7 Understood,<br/>repeatable, justified?"}
+  E -- "yes" --> V["A durable realisation:<br/>skill, specialist agent, tools,<br/>a setting, software, or several"]
   E -- "not yet" --> X
 ```
 
@@ -215,8 +262,8 @@ flowchart LR
 
 - The capability is in use while it is being understood. Undertakings are
   coordinated today, with no service.
-- Software, if any is built, is built for an operation that has been
-  observed, against guarantees that have been tested in practice.
+- If software is built, it is built for an operation that has been
+  observed, against guarantees tested in practice.
 - Knowledge outlives sessions and models, because it is kept in guidance
   and records, not in anyone's memory.
 - Each capability can be decided on its own. Decomposition may stay with
@@ -224,63 +271,76 @@ flowchart LR
 
 **What it costs.**
 
-- People carry load that software might carry. In Cloud Kitty the operator
-  is the single point of relay and consent.
+- People carry load that software might carry. In Cloud Kitty, the
+  operator is the single point of relay and of consent.
 - Conduct varies between sessions, and some slips recur until a rule
   takes them over.
-- Continuity depends on records. Where the records are thin, as they are
-  where only pull requests, issues and transcripts are kept, a session
-  whose context is compacted continues from summaries.
+- Continuity depends on records. Where only pull requests, issues and
+  transcripts are kept, a session whose context is compacted continues
+  from summaries.
+- Agents may act through a person's credentials. In Cloud Kitty, Landers
+  merge through the operator's account under the operator's ruleset
+  exception. The record then cannot tell the agent's act from the
+  operator's, and the required review is bypassed
+  ([evidence, section 6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#6-limits-that-remain)).
 - Distilling takes effort and judgement, and is easy to skip.
 
 ## Limitations
 
-- **It does not demonstrate event-mediated coordination.** The intended
-  architecture allows performers and others to collaborate through events
-  ([ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md),
-  Proposed). The arrangement observed relies on direct messages and the
-  operator. It neither shows that events are needed nor that they are not.
-- **It is not qualification.** A provisional realisation is exploration
-  evidence. It is not proof that a capability's guarantees hold
-  ([composition experiment](../plans/composition-experiment.md#purpose)).
-- **It cannot exceed the harness.** What the agent cannot reach, it cannot
-  coordinate. Here, sessions cannot reach the advisers or the lab.
-- **It does not say when to stop.** Step 7 names conditions, not a
-  threshold. Whether an operation is understood well enough is a judgement.
-- **The evidence is thin.** One environment, about two days, one
-  coordinating session reporting on itself.
+- **It does not demonstrate event-mediated coordination.**
+  Event-mediated execution is "a candidate interaction mechanism, not a
+  mandatory characteristic of collaboration"
+  ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)),
+  and the intended architecture permits it. The arrangement observed
+  relies on direct messages and the operator. It shows neither that
+  events are needed nor that they are not.
+- **It is not qualification.** A provisional realisation gives
+  exploration evidence. It does not prove that a capability's guarantees
+  hold ([composition experiment](../plans/composition-experiment.md#purpose)).
+- **It cannot exceed the harness.** An agent cannot coordinate what it
+  cannot reach. In Cloud Kitty, sessions cannot reach the Architect's
+  advisers or their lab.
+- **It does not say when to stop.** "Where justified" is a judgement.
+- **The evidence is thin.** It comes from one environment over about two
+  days, and the coordinating session reported most of it about itself.
 
 ## Examples
 
 | Example | What it shows | Standing |
 |---|---|---|
-| The Root Dispatcher and the Landers in Cloud Kitty ([evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md)) | Six coordination responsibilities carried out by agent sessions, harness tools, `gh api` and the operator, with no orchestration service. Landing queues were merged, a stale status claim was caught by checking its source, and handovers were relayed. | Observed in one environment; mostly relayed by the session that did it |
-| *Commission the undertaking, not the operating manual* ([delegating to specialists](./delegating-to-specialists.md)) | Steps 4 to 6. A Lander missed the landing guidance because its commission retyped the rules. The lesson was distilled into a delegation habit, with no tool and no check. | The habit is **Candidate**; the incident is relayed |
-| The Receptionist candidate ([Front Door](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/README.md)) | Steps 1 and 2. Recover what exists first, find that the gap is reach rather than content, then propose a thin skill and judge it by behaviour against an arm without it. | Candidate design; not trialled |
-| The composition experiment ([plan](../plans/composition-experiment.md)) | The same reasoning applied between components: coordinate "by any suitable means" and observe the crossings before automating. | Draft plan; the parent idea is the candidate pattern *Manual Composition Before Automation* (CG-PAT-004) |
+| The Root Dispatcher and the Landers in Cloud Kitty ([evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md)) | Steps 2 to 5. The six coordination responsibilities named in the commission are carried out in part by agent sessions, harness tools, `gh api` and the operator, with no orchestration service. Landing queues were merged, a stale status claim was caught by checking its source, and handovers were relayed. | Observed in one environment. Mostly relayed by the session that did the work. Sequencing is relayed, not observed. |
+| *Commission the undertaking, not the operating manual* ([delegating to specialists](./delegating-to-specialists.md)) | Steps 4 to 6. A Lander missed the landing guidance because its commission retyped the rules. The lesson became a delegation habit, with no tool and no check. | The habit is **Candidate**. The incident is relayed. |
+| The Receptionist candidate ([Front Door](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/README.md)) | Steps 1 and 2. Recover what exists first, and find that the gap is reach, not content. Then propose a thin skill, judged by behaviour against an arm without it. | Candidate design. Not trialled. |
+| The composition experiment ([plan](../plans/composition-experiment.md)) | The same reasoning applied between components: coordinate "by any suitable means", and observe the crossings before automating. | Draft plan. Its parent is the candidate pattern *Manual Composition Before Automation* (CG-PAT-004). |
 | `docs-build` and `main` ([evidence, section 7](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#7-candidates-for-a-durable-realisation)) | Step 7. A rule with no judgement in it failed once in agent hands, and a repository setting would realise it. | A candidate, not acted on |
 
 ## Counterexamples
 
-Cases where the pattern is misapplied, or where it is the wrong choice.
+These are cases where the pattern is misapplied, or is the wrong choice.
 
 - **Improvising past existing instruments.** "Using available tools" is
   not leave to ignore the ones meant for the job. False Dawn found that,
   left to choose, no session ran a Mission or a governed Op
   ([standing orientation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md)).
-  A Lander hand-rolled a landing script while landing guidance existed
+  A Lander hand-rolled a landing script although landing guidance
+  existed
   ([Front Door](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/README.md)).
   Step 1 is to recover what exists.
 - **Guidance for every slip.** Adding a rule after each failure produces
-  the accretion this pattern is meant to avoid. A typo, an ordering slip
+  the accretion this pattern is meant to avoid. A typo, an ordering slip,
   or a rule that was available and not applied usually needs nothing new.
 - **Staying provisional where a rule would do.** An operation that needs
-  no judgement and keeps failing in agent hands should not be kept there
-  for the sake of the pattern. Merging before required checks finish is
-  one.
+  no judgement and keeps failing in agent hands should not stay there for
+  the sake of the pattern. Merging before the checks a landing relies on
+  have finished is one such operation.
+- **Borrowed authority.** Suppose a provisional realisation works by
+  acting through a person's credentials and around a review requirement.
+  It has not shown that the capability can be carried out with its
+  authority intact. The minimum is to record where each instruction was
+  given. Some Cloud Kitty landings record it, and some do not.
 - **A provisional realisation that becomes an authority.** An agent's
-  working notes or a skill's copied rules must not become a second source
-  of meaning beside the one that owns it
+  working notes, or a skill's copied rules, must not become a second
+  source of meaning beside the one that owns it
   ([Event Horizon disposition](../context/architect-disposition-2026-12-17-event-horizon.md),
   D-6 and D-7).
 - **A skill that only routes.** "A native artefact whose only content is
@@ -291,62 +351,72 @@ Cases where the pattern is misapplied, or where it is the wrong choice.
   announce it is ready, without the work behind the claim, captures
   nothing
   ([Front Door source recovery](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/source-recovery.md)).
-- **Where a mistake cannot be undone.** Where a slip would be irreversible
-  or harmful, learning by doing is too expensive. Decide the rule first,
-  and use the pattern on what surrounds it.
+- **Where a mistake cannot be undone.** Where a slip would be
+  irreversible or harmful, learning by doing is too expensive. Decide the
+  rule first, and use the pattern on what surrounds it.
 
 ## Five distinctions to keep
 
 | Keep apart | From | In this pattern |
 |---|---|---|
 | **Observed behaviour** | Intended architecture | The Cloud Kitty arrangement is evidence. It is not the design of operational coordination, and it does not become one by working. |
-| **Useful operational practice** | Performative adherence | Capture what changes a later decision. A record that exists to show the steps were followed is the [proxy](../context/glossary.md#behaviour-and-governance), not the purpose. |
-| **Stable reasoning** | Decisions that need contextual judgement | The principle and the conditions of step 7 are stable. Whether a given operation is understood, repeatable and worth extracting is judged case by case, by whoever holds that authority. |
-| **Established responsibilities** | Their current implementation | The capability rows and responsibilities are the architecture's. A Root Dispatcher session, a Lander and the operator's relay are how they are carried out here, today. |
-| **Recommended practice** | Mandatory governance | This page recommends. It adds no directive, enforcement or lifecycle phase, and no undertaking is out of order for not following it. |
+| **Useful operational practice** | Performative adherence | Capture what changes a later decision. A record that exists only to show the steps were followed is the [proxy](../context/glossary.md#behaviour-and-governance), not the purpose. |
+| **Stable reasoning** | Decisions that need contextual judgement | The principle and the recommendation are stable. Whether a given operation is understood, repeatable and worth extracting is judged case by case, by whoever holds that authority. The heuristics for step 7 are aids to that judgement. |
+| **Established responsibilities** | Their current implementation | The capability rows are the architecture's intended statements (Candidate). A Root Dispatcher session, a Lander and the operator's relay are how they are carried out here, today. |
+| **Recommended practice** | Mandatory governance | This page recommends. It adds no directive, enforcement or lifecycle phase, and no Undertaking is out of order for not following it. |
 
 ## Not the same as its neighbours
 
 | Pattern | Its distinct point | Defined in |
 |---|---|---|
-| Manual Composition Before Automation (CG-PAT-004) | Compose *components* by hand before automating their integration. This pattern realises a *capability* by an agent before deciding its realisation. | [Research programme](../plans/research-programme.md), candidate |
+| Reflect and codify (UCap-18); the recipe loop | Turn experience into reusable recipes, where useful. This pattern applies the same reflection to *how a capability is realised*, and adds when to commit to a durable realisation. | [Capability view](../architecture/domain/capabilities-and-realisations.md#capabilities); [Mission Types](../architecture/domain/undertakings-and-coordination.md#mission-types) |
+| Capability Archaeology (CG-PAT-006) | Recover what existing realisations already do. This pattern's step 1 relies on it. | [Research programme](../plans/research-programme.md), candidate |
+| Manual Composition Before Automation (CG-PAT-004) | Compose *components* by hand before automating their integration. This pattern has an agent realise a *capability* before its realisation is decided. | [Research programme](../plans/research-programme.md), candidate |
 | Independent utility (CG-PAT-008) | A capability is useful without compulsory integration. This pattern keeps that open while the realisation is undecided. | [Glossary](../context/glossary.md#evolutionary-assessment), candidate |
-| Evolutionary assessment | Choosing among seven alternatives for an existing realisation. This pattern says when there is enough understanding to choose. | [Evolutionary assessment](./evolutionary-assessment.md) |
+| Evolutionary assessment | Choosing among seven alternatives for an existing realisation. This pattern bears on when there is enough understanding to choose. | [Evolutionary assessment](./evolutionary-assessment.md) |
 | Rewrite Death Spiral | Replacement that keeps the generating mechanism. A premature service is one way to start it. | [Glossary](../context/glossary.md#patterns-and-anti-patterns), candidate |
-| Extraction theatre | A part moved to its own home that still cannot stand alone. Step 7 extracts only an operation that is already understood. | [Failure patterns](./failure-patterns.md#erosion-while-structure-changes) |
+| Extraction theatre | A part moved to its own home that still cannot stand alone. Step 7 extracts an operation that is already understood. | [Failure patterns](./failure-patterns.md#erosion-while-structure-changes) |
 | Compensatory complexity | Machinery that offsets weaknesses elsewhere. Guidance added for every slip is its documentary form. | [Glossary](../context/glossary.md#complexity-and-assurance) |
 
 ## Open questions
 
 - Where is the original Agentic Learning Scaffold written down, and does
-  its own account match the one-sentence form used here? The question is
-  with [the Architect].
-- What would count as understood and repeatable enough for step 7? This
-  page names conditions, not a threshold.
+  its own account match the one sentence used here? The question is with
+  [the Architect].
+- What makes an operation "sufficiently understood and repeatable"? This
+  page offers heuristics, not a threshold.
+- Is it acceptable for a provisional realisation to act through the
+  operator's own account under a review bypass? If so, how does the
+  agent's act stay distinguishable in the record?
 - Does the evidence of operator load and thin records justify telling a
   named addressee (UCap-10) or durable coordination history (UCap-11)
-  beyond pull requests and transcripts? And would events serve, given that
-  event-mediated coordination is intended but not demonstrated?
-- Should repository settings that already realise a repeatable rule, such
-  as required checks, be the first realisation considered at step 7?
-- Where is operational knowledge from step 6 kept when it concerns the
-  ecosystem as a whole, not one repository? Today it is split between
-  Wayfinder's handbook, open-packs procedures and toolguides, and session
+  beyond pull requests and transcripts? Would events serve, given that
+  event mediation is a candidate and is not demonstrated?
+- Should a repository setting that already realises a repeatable rule,
+  such as a required check, be the first realisation considered at
+  step 7?
+- Where is step 6's knowledge kept when it concerns the ecosystem as a
+  whole and not one repository? Today it is split between Wayfinder's
+  handbook, open-packs procedures and toolguides, and session
   orientation.
 
 ## Sources
 
-- [Commission of 18 December 2026](../context/architect-approval-2026-12-18-living-blueprint.md),
-  for the principle, the direction, the seven moves and the scope.
+- [Commission of 18 December 2026](../context/architect-commission-2026-12-18-living-blueprint.md),
+  for the principle, the direction, the seven steps and the scope.
+- [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md),
+  decision 1.
 - [Operation Living Blueprint](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md),
   for the Cloud Kitty evidence and its labels.
-- [Capability view](../architecture/domain/capabilities-and-realisations.md)
+- [Capability view](../architecture/domain/capabilities-and-realisations.md),
+  [Mission Types](../architecture/domain/undertakings-and-coordination.md#mission-types)
   and [evolutionary assessment](./evolutionary-assessment.md), for
-  capabilities, realisations and the seven alternatives.
+  capabilities, realisations, reflecting and codifying, and the seven
+  alternatives.
 - [Direction of 1 December 2026](../context/architect-direction-2026-12-01-coherence.md),
   section 3, and the [composition experiment](../plans/composition-experiment.md).
 - Dispositions of [Native Kitty](../context/architect-disposition-2026-12-16-native-kitty.md)
-  (D2, D3) and [Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md)
+  (D2) and [Event Horizon](../context/architect-disposition-2026-12-17-event-horizon.md)
   (D-6, D-7).
 - [Delegating to specialists](./delegating-to-specialists.md), and
   Operation Front Door's

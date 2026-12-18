@@ -9,7 +9,7 @@ tags: [handbook, pattern, adr, agentic-learning-scaffold, living-blueprint]
 related:
   - handbook/discover-before-building
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
-  - context/architect-approval-2026-12-18-living-blueprint
+  - context/architect-commission-2026-12-18-living-blueprint
 ---
 
 # 2026-12-18 — Operation Living Blueprint: discover the capability before building it
@@ -29,23 +29,24 @@ related:
   variation, an agent provisionally realises a capability with guidance
   and existing tools; what real work teaches is kept; and any durable or
   software realisation is decided from that. The page covers context,
-  problem, forces, seven moves (not phases), consequences, limitations,
+  problem, forces, the seven steps (not phases), heuristics, consequences, limitations,
   examples, counterexamples, five distinctions and the neighbouring
   patterns. Recommended practice; Candidate.
 
 ## Decisions
 
 - **[ADR-0009](../adr/0009-discover-the-operational-capability-before-its-software-realisation.md)**,
-  Proposed. It records the decision to recommend the pattern: a domain
-  responsibility needs no dedicated component; native realisations are
-  accommodated without compulsory mediation by an orchestration service;
-  no directive, enforcement or mandatory phase.
+  Proposed. It records the decision to recommend the commission's seven
+  steps as architectural practice, grounded in ADR-0005: agent-performed
+  realisations of coordination responsibilities are accommodated without
+  compulsory mediation by an orchestration service; no directive,
+  enforcement or mandatory phase. It does not approve the handbook page.
 
 ## Context
 
-- **[Commission and approval of Operation Living Blueprint](../context/architect-approval-2026-12-18-living-blueprint.md)**,
-  a relayed source record. The approval it asks to record is entered only
-  on the operator's confirmation in the recording session.
+- **[Operation Living Blueprint: commission, as relayed](../context/architect-commission-2026-12-18-living-blueprint.md)**,
+  a relayed source record. The approval it asks to be recorded is entered
+  only on the operator's confirmation in the recording session.
 
 ## Glossary
 
@@ -58,5 +59,7 @@ related:
   kept with the research evidence and not published on the site. It
   records how the Root Dispatcher and Lander sessions carried out
   coordination in Cloud Kitty, with what worked, what failed, what each
-  failure became and what remains. Mostly relayed, with what GitHub records
-  checked. It does not show event-mediated coordination.
+  failure became and what remains, including that landings go through the
+  operator's account under a review bypass. Mostly relayed, with what
+  GitHub records checked. It does not show event-mediated coordination.
+  It also records the review squad's findings and their disposition.
