@@ -91,6 +91,61 @@ verbatim, with dispositions).
   - where a macOS binary is built;
   - how often it is checked.
 
+## The operator's answer (relayed, interim)
+
+- **Relayed decision.** The operator (the Captain) answered on 18 December
+  2026, at about 08:10 UTC, in the Custodian Lab dispatcher's session
+  (`session_01JuXv6cg26yznKQNC1qFdou`). It was relayed to this session by
+  the dispatcher and is not taken from a source record:
+
+  > "Option C for now, we can add it in once the ecosystem advances."
+
+- **The reading.** The dispatcher read this as option C of this page, and
+  told the operator that this was its reading:
+  - drop the macOS native release asset;
+  - macOS users run the jar on their own Java 25. That gives up P1, and
+    starts take about 4.3 s on the hardware measured here.
+  - native macOS is to be reconsidered later.
+- **Interim.** "For now" makes it an interim decision. It records no
+  trigger for revisiting beyond "once the ecosystem advances".
+- **Status.** This page records the operator's answer and approves nothing.
+  It does not mark the page or any decision approved
+  ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+  The release records that state the asset set (Charter ADR-0046 decisions
+  4 and 5, Events ADR-0003) belong to their repositories, and are not
+  changed here.
+
+**What it settles among the [constraint questions](#constraint-questions-for-the-operator):**
+
+- **Question 1 (the Mac guarantee): settled for now.** A Mac user may be
+  asked to install Java 25.
+- **Question 4 (the Events lock run natively on macOS): moot**, if the
+  decision covers the Events write service as well as Charter. The relayed
+  words do not name the services.
+  - **Interpretation:** with no macOS native write service, the macOS lock
+    runs through the JVM's FFM path. `lock-interop` already tests that path
+    on macOS.
+- **Question 6 (signing and notarisation): moot** while no macOS native
+  binary ships. Intel Macs are unchanged; they already run the jar.
+- **Question 5 (when to decide): answered in part.** The interim choice was
+  made now. When to revisit stays open.
+- **Questions 2 (what "costly" means) and 3 (may a release publish without
+  a target): open.** They return if native macOS is added back.
+
+**What it implies for Question 3 of #80**
+([at `6786fe1`](https://github.com/open-kitty/wayfinder/blob/6786fe10c48ec994717a3d5df29a4800b4afbd52/docs/research/release-build-margin-2026-12.md);
+not edited here). This is interpretation.
+
+- **What macOS users keep:** for now, the jar on a JVM, which is ADR-0046's
+  existing fallback. That is the first of #80's candidates.
+- **What Core's pin consumes:** with no `macos-arm64` asset, the jar. This
+  takes no Core code change ([above](#what-core-would-have-to-change-answers-80-question-3-second-part)).
+- **Who decides:** the operator has answered. Whether the guarantee needs
+  the Architect's approval as well remains #80's open point.
+- **#80's Question 1 for macOS:** by #80's own note, the release-margin
+  question becomes moot for macOS for as long as no macOS native build
+  runs. It still applies to the other targets.
+
 ## What native distribution is for
 
 Purposes, with the record that states each. Mechanisms are judged against
