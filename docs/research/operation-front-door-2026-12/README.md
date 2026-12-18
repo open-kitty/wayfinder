@@ -41,8 +41,11 @@ was installed, published or integrated, and no repository but this one was
 changed.*
 
 **The commission.** Operation Catception, Undertaking II, commissioned by
-the Cloud Kitty Root Dispatcher on behalf of the Captain, who keeps
-architectural and editorial authority over Front Door with K4::Navigator.
+the Cloud Kitty Root Dispatcher on behalf of [the Architect], who, as the
+commission relays, keeps architectural and editorial authority over Front
+Door with [the Architect's delegate]; whether approval can be delegated is
+open under ADR-0001
+([D-12](../../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001)).
 Its intent: agents entering the ecosystem should be able to orient
 themselves (their undertaking, the instruments available, the authoritative
 material, the applicable guidance, the decision boundaries and appropriate
@@ -75,12 +78,12 @@ arm without the skill. On its own, the skill fixes none of the reach
 defects; they belong to provisioning and Core.
 
 Two further points complete the answer. The Receptionist's counterpart on
-the commissioner's side, agreed by K4::Navigator and the Captain, is to
-commission the undertaking, not the operating manual. And practical
-knowledge of the instruments belongs in toolguides, which the Receptionist
-points to and does not copy. None yet covers acquiring or installing an
-ecosystem instrument, the one consequential gap found there. The candidate
-is on the [design page](./design.md).
+the commissioner's side, agreed by [the Architect] and [the Architect's
+delegate], is to commission the undertaking, not the operating manual. And
+practical knowledge of the instruments belongs in toolguides, which the
+Receptionist points to and does not copy. None yet covers acquiring or
+installing an ecosystem instrument, the one consequential gap found there.
+The candidate is on the [design page](./design.md).
 
 ## 1. How to read this body of research
 
@@ -90,14 +93,14 @@ is on the [design page](./design.md).
 | [Design](./design.md) | Responsibility and boundaries, trigger, structure, home and delivery, consumer journeys, qualification, decisions left, what is reused |
 | [Source recovery](./source-recovery.md) | The original SDD framework checked at a pinned revision, and the chronology from it through Native Kitty and False Dawn to Front Door |
 | [Practical experience](./catfooding.md) | What the ecosystem's own instruments did for this work, and where they got in the way |
-| Evidence | The four delegates' reports ([researcher](./evidence/squad-a-researcher.md), [curator](./evidence/squad-b-curator.md), [architect](./evidence/squad-c-architect.md), [opposed](./evidence/squad-d-opposed.md)); the two source documents ([Front Door handover](./evidence/source-front-door-handover.md), [Custodian Lab handover](./evidence/source-custodian-lab-handover.md)); an [illustrative skill draft](./evidence/receptionist-skill-draft.md); [further consumer evidence](./evidence/consumer-evidence-undertaking-i.md) relayed after the first proposal; the [commissioning disposition](./evidence/source-commissioning-disposition.md) and the [toolguide amendment](./evidence/source-toolguide-amendment.md) of K4::Navigator and the Captain; the [toolguide inventory](./evidence/toolguide-inventory.md) |
+| Evidence | The four delegates' reports ([researcher](./evidence/squad-a-researcher.md), [curator](./evidence/squad-b-curator.md), [architect](./evidence/squad-c-architect.md), [opposed](./evidence/squad-d-opposed.md)); the two source documents ([Front Door handover](./evidence/source-front-door-handover.md), [handover from the lab of [the Architect's delegate]](./evidence/source-custodian-lab-handover.md)); an [illustrative skill draft](./evidence/receptionist-skill-draft.md); [further consumer evidence](./evidence/consumer-evidence-undertaking-i.md) relayed after the first proposal; the [commissioning disposition](./evidence/source-commissioning-disposition.md) and the [toolguide amendment](./evidence/source-toolguide-amendment.md) of [the Architect] and [the Architect's delegate]; the [toolguide inventory](./evidence/toolguide-inventory.md) |
 
 | Marked | Means |
 |---|---|
 | *Observed* | Read or run at the revision given. *Observed (checked)* means the coordinating session re-read or re-ran it after a delegate reported it. |
 | *Relayed* | Reported by another session or person and not checked here. |
 | *Interpretation* | This research's reading. |
-| *Advice* | What it suggests. The Captain, K4::Navigator and, for the reference, the Architect decide. |
+| *Advice* | What it suggests. [The Architect] and [the Architect's delegate] decide; changes to the reference are the Architect's. |
 
 Capabilities are told apart as **documented**, **implemented**, **observed
 in use** and **shown effective**.
@@ -298,8 +301,8 @@ proposed. Where items bear on the design, their dispositions are below.
 
 ### The commissioning disposition
 
-K4::Navigator and the Captain then amended the commission with a
-disposition, "commission the undertaking, not the operating manual"
+[The Architect] and [the Architect's delegate] then amended the commission
+with a disposition, "commission the undertaking, not the operating manual"
 ([kept as evidence](./evidence/source-commissioning-disposition.md)). It
 takes the Lander incident as further evidence of intellectual capital
 failing to reach the performer, without asserting that the principle would
@@ -346,7 +349,7 @@ and this research changed accordingly. *Changed*: resolved another way.
 | "Orientation" overloaded; define it (opposed, architect) | Deferred: the Architect's call | Question 1 |
 | `onboard-external-agent-to-pack` is a false friend (curator) | Accepted | [Design, 9](./design.md#9-reused-and-not-reused) |
 | `packs/README.md` layout omits `skills/` (architect) | Deferred: an Open Packs documentation matter, outside this commission | Not tracked here: for open-packs' maintainers; noted in this table only |
-| #8331 and the Captain's ruling on doctrine placement not found in the repositories (curator, architect) | Accepted: both treated as relayed | [Design, 8](./design.md#8-decisions-it-leaves), question 3 |
+| #8331 and [the Architect]'s ruling on doctrine placement not found in the repositories (curator, architect) | Accepted: both treated as relayed | [Design, 8](./design.md#8-decisions-it-leaves), question 3 |
 | Charter context answered with the host project's charter, not the undertaking's (all four) | Accepted | Gap 9; [practical experience](./catfooding.md) |
 | *Relayed:* the release index cannot satisfy an index-only install of 3.2.7 or RC9 (A.a) | Accepted as bearing on journey 2: an upgrade from 3.2.5 is not available to a GitHub-only consumer, and the Receptionist reports that rather than advising one. The remediation is referred | [Design, 6](./design.md#6-consumer-journeys) and question 8 |
 | *Relayed:* open-packs' metadata and tool surfaces inconsistent with its stamp (A.b) | Deferred: referred to Core and to open-packs' maintainers; no design bearing beyond "check readiness by running a command" | Question 8 |
@@ -355,13 +358,13 @@ and this research changed accordingly. *Changed*: resolved another way.
 | *Relayed:* closing an Op commits its record unasked, leaves evidence untracked, stores an unresolvable evidence path (B) | Accepted as a side effect the Receptionist names alongside `dispatch`'s; the defects are referred | [Design, 2](./design.md#2-boundaries) and question 8 |
 | *Relayed:* advisory routing names an older model identifier (B) | Deferred: referred to Core; not an orientation matter | Question 8 |
 | *Relayed:* a Lander with the standing orientation and a commission did not find the existing guidance for its task (C) | Accepted: the Receptionist's guidance question now asks for existing operational guidance for the task's kind before a performer builds its own | [Design, 1](./design.md#1-responsibility); [skill draft](./evidence/receptionist-skill-draft.md) |
-| *Relayed:* the commission retyped rules inline instead of pointing (C) | Changed: answered by the commissioning disposition of K4::Navigator and the Captain ("commission the undertaking, not the operating manual"), taken up as the commissioning counterpart of the Receptionist and as Candidate guidance for dispatchers; not a Receptionist responsibility | [Design, 10](./design.md#10-commissioning-the-counterpart); [Delegating to specialists](../../handbook/delegating-to-specialists.md) |
+| *Relayed:* the commission retyped rules inline instead of pointing (C) | Changed: answered by the commissioning disposition of [the Architect] and [the Architect's delegate] ("commission the undertaking, not the operating manual"), taken up as the commissioning counterpart of the Receptionist and as Candidate guidance for dispatchers; not a Receptionist responsibility | [Design, 10](./design.md#10-commissioning-the-counterpart); [Delegating to specialists](../../handbook/delegating-to-specialists.md) |
 
 ### The toolguide amendment
 
-The Captain and K4::Navigator then asked that existing toolguides be
-recovered before anything new is authored, and that the design use the
-existing artefact vocabulary
+[The Architect] and [the Architect's delegate] then asked that existing
+toolguides be recovered before anything new is authored, and that the design
+use the existing artefact vocabulary
 ([kept as evidence](./evidence/source-toolguide-amendment.md)). A curator
 delegate inventoried toolguides, product documentation, native skills and
 historical material ([inventory](./evidence/toolguide-inventory.md)). In

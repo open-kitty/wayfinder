@@ -104,8 +104,8 @@ Dates are commit dates or the dates given in the records named.
 | 14 Feb 2026 | Last commit; the framework has been dormant since | `141d273` |
 | Jan–Apr 2026 | In Core, workflow commands became thin pointers to the command line, by decision | [Native Kitty](../operation-native-kitty-2026-12/README.md), section 4 |
 | 16 Dec 2026 | The Architect disposes of Native Kitty: D1 to D4 on skills, pointers, provisioning and completeness | [disposition](../../context/architect-disposition-2026-12-16-native-kitty.md) |
-| By 17 Dec 2026 | Operation False Dawn, in the Custodian Lab: the sessions examined did not use the released RC9 as their instrument | Reported in both source documents; False Dawn's own record was not read and is not in Wayfinder |
-| 17 Dec 2026 | The Captain directs the Lab to recover existing capabilities; the Captain and K4::Navigator take Front Door; the SDD framework is identified as a predecessor | [source document 1](./evidence/source-front-door-handover.md) |
+| By 17 Dec 2026 | Operation False Dawn, in the lab of [the Architect's delegate]: the sessions examined did not use the released RC9 as their instrument | Reported in both source documents; False Dawn's own record was not read and is not in Wayfinder |
+| 17 Dec 2026 | [The Architect] directs the Lab to recover existing capabilities; [the Architect] and [the Architect's delegate] take Front Door; the SDD framework is identified as a predecessor | [source document 1](./evidence/source-front-door-handover.md) |
 | 17 Dec 2026, about 18:50–19:45 UTC | The Lab's corrective environment work and fresh-session verification | [source document 2](./evidence/source-custodian-lab-handover.md) |
 | 17 Dec 2026 | Cloud Kitty Undertaking I: setup changes and a fresh qualification session | Relayed by the Dispatcher; summarised on the [findings page](./README.md#4-undertaking-i-and-the-dispatchers-observations) |
 | 17 Dec 2026, from about 20:00 UTC | Front Door commissioned to a Cloud Kitty session; held until Undertaking I's qualification completed; released by the Operator; this research | This body of research |
@@ -142,4 +142,5 @@ Dates are commit dates or the dates given in the records named.
 - The assembler was run by a delegate in a research container, not by the
   coordinating session.
 - False Dawn was not read; it is known here only through the two source
-  documents (the Front Door and Custodian Lab handovers).
+  documents (the Front Door handover and the handover from the lab of
+  [the Architect's delegate]).

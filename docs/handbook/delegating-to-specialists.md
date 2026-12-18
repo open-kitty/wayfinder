@@ -106,10 +106,12 @@ They keep the arrangement productive rather than busy:
   D4, as applying to commissions too is the Front Door research's
   interpretation.
 
-  *Agreed as design direction by K4::Navigator and the Captain on
-  17 December 2026, in a disposition kept with the
-  [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md);
-  not ratified by the Architect.*
+  *Agreed as design direction by [the Architect] and [the Architect's
+  delegate] on 17 December 2026, in a relayed disposition kept with the
+  [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md).
+  That agreement is not an approval recorded under
+  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+  so the habit remains **Candidate**.*
 - **Report what exists.** Keep apart what is implemented and demonstrated,
   what is merged but unshown, and what is only specified, prototyped or
   unmerged.
