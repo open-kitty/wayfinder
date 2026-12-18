@@ -7,8 +7,7 @@ type: Changelog
 kind: Changelog
 tags: [research, false-dawn, custodian-lab, commissioning]
 related:
-  - research/operation-false-dawn-2026-12
-  - research/standing-orientation-2026-12
+  - operations/ways-of-working
 ---
 
 # 2026-12-18 — Operation False Dawn: the investigation report
