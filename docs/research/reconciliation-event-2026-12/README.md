@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: A reconciliation event for diverging status records, December 2026
-description: "Is an explicit reconciliation event the right way to resolve two clones' conflicting status decisions? Evidence and advice, with what it means for Events #331. Not a decision."
+description: "Is an explicit reconciliation event the right way to resolve two clones' conflicting status decisions? Evidence, the four distinctions of detection, resolution, recording and reconstruction, reconciliation beyond work packages, and design alternatives. Not a decision."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -39,21 +39,39 @@ five alternatives:
 - (d) coordination refusing the second move;
 - (e) a deterministic rule in the fold.
 
-During the Op the operator decided that Events #331 waits for this report.
-Section 1 therefore gives the reading for #331 first.
+During the first Op the operator decided that Events #331 waits for
+this report. On reading it, the Captain directed that #331 proceeds on its
+own path and that the research continues (section 1).
+
+**Extended the same day.** A second Op (`researcher-robbie`, invocation
+`01MA44RH2X2Y2FYZY81FAGY9SM`) extended the page on that direction:
+- it separates detection, resolution, recording and deterministic
+  reconstruction (section 4);
+- it adds evidence on reconciliation beyond work-package transitions
+  (section 5);
+- it replaces the first version's advice with a plain list of design
+  alternatives (section 6).
+
+The first version's advice is kept in git history (`3a172ec`), not here.
 
 **How it was done, and how independent it is.**
 
 - **The Op.** One session ran it as a governed Op in Wayfinder
   (`researcher-robbie`, invocation `01MA441WB88GE2HBJ0BM1Q7H1Q`), with the
   released `spec-kitty` 4.0.0rc9.
-- **The squad.** Five profile-loaded subagents worked through distinct
-  lenses (`procedure:adversarial-squad-deployment`):
+- **The squad.** In the first round, five profile-loaded subagents
+  worked through distinct lenses (`procedure:adversarial-squad-deployment`):
   - in favour (`architect-alphonso`);
   - opposed (`reviewer-renata`);
   - Core coordination (`python-pedro`);
   - Events record integrity (`java-jenny`);
   - outside practice (`researcher-robbie`).
+
+  In the second round, three more lenses worked:
+  - evidence in Core beyond lanes (`python-pedro`);
+  - Wayfinder's intended domain (`analyst-annie`);
+  - an adversarial review of the page and of the four distinctions
+    (`reviewer-renata`).
 - **Independence.** They share this session's model and brief, so they
   are not independent of it or of each other. What is marked
   [Verified] this session checked itself.
@@ -74,121 +92,98 @@ architecture.
 | **H** | Hypothesis, not tested |
 | **P** | Proposal. Nothing here is decided |
 
-## 1. What this means for Events #331
+## 1. Events #331 and the interim direction
 
-**P. Merge with changes. Do not hold #331 for a different design.** The
-changes are to the documentation. The choice is the operator's.
+**The Captain's direction on #331.** Relayed by the Custodian Lab
+dispatcher, 18 December 2026, about 08:40 UTC. It is not recorded in a
+Wayfinder source record.
 
-**Why not hold.**
+- #331 proceeds to landing on its own path.
+- **Interim:** Core keeps forcing review rejections. This is an
+  implementation arrangement, not a ratification of the long-term
+  semantics of force.
+- The research continues independently. It is not to block Saving Grace
+  or the current release sequence.
+
+The first version of this page advised merging #331 with documentation
+changes. That advice is withdrawn; the direction settles the path. What
+the evidence shows about #331 stays below as observation, for #331's
+author and for Core to weigh. None of it is a condition on landing.
+
+**Under the interim arrangement the re-review's case does not arise.**
+
+- O [Verified]: with the rejection forced, the union of an approval and
+  a rejection from one `in_review` folds to `planned`
+  ([probe](./probes/fork_resolutions.py)).
+- I: what remains is that the approval is set aside without trace. That
+  is the fail-safe direction, but it is still a decision lost silently
+  (opposed lens, round 2).
+
+**What the replay shows.**
 
 - **O [Verified]. The divergence does not occur in the real history.**
   Core's 872 readable status logs (31,960 transition rows) were replayed
-  with #331's fold ([probe](./probes/replay_forks.py)). They hold no fork
-  in which two unforced rows leave the same `in_review` for different
-  lanes.
-  - #331's fold drops 20 real, unforced rows. The re-review also measured
-    20.
-  - All 20 are stale or duplicate restatements, for example
-    `genesis → planned` when the WP is already `planned`, or
-    `approved → done` when it is already `done`. None is an approval
-    against a rejection.
+  with #331's fold ([probe](./probes/replay_forks.py)).
+  - None has two unforced rows leaving the same `in_review` for
+    different lanes.
+  - The fold drops 20 real, unforced rows, all stale or duplicate
+    restatements: for example `genesis → planned` when already
+    `planned`, or `approved → done` when already `done`.
   - The opposed lens found the same with a different detector
-    [Delegate]: 32 near-forks, all of one same-actor pattern
-    (`in_progress → for_review`, then `in_progress → planned`), none from
-    `in_review`.
+    [Delegate].
   - H: a fork resolved by hand at merge time leaves no trace in the
-    logs, and the clones were shallow, so merge history was not
-    inspected.
-- **O [Verified]. The scenario can be repaired without force and
-  without a new record.** This is the re-review's scenario
-  ([probe](./probes/fork_resolutions.py)): base to `in_review`, then an
-  approval in one clone and an unforced rejection in the other.
-  - The union folds to `approved`.
-  - Appending an ordinary unforced `approved → planned` with a
-    `review_ref` gives `planned`. #331's Option A makes that edge valid
-    without force.
-  - A later rework claim then applies (`claimed`).
-  - So the recovery "re-issue the rejection from the reconciled state"
-    exists on #331 as it stands.
-  - I [Core lens]: the repair depends on the Events version. Core pins
-    `spec-kitty-events>=11.5.0,<12` (`pyproject.toml:80`, [Verified]).
-    On 11.5 the same union already folds to `planned` [Delegate], so
-    the re-issued row would be a self-transition, which Core's emit
-    path does not produce. An ordinary transition works as a repair
-    only once every clone reads with 13. COMPATIBILITY 13.0.0 says recovery
-    needs `force`. Either it does not, or the probe misses a guard that
-    Core's write path adds (not checked).
-- **I. The representation question is additive and independent of
-  #331.**
-  - Up to 12.0.0 the fold also settled this fork by a rule. It was a
-    lifecycle rule (#69), the kind ADR-0008 (proposed) moves out of
-    Events.
-  - #331 replaces it with an order rule: "of two exits from one lane,
-    the first folded holds".
-  - Neither rule is a recorded decision. Holding #331 would not bring
-    one closer.
+    logs, and the clones were shallow.
+- **O [Verified]. Core pins `spec-kitty-events>=11.5.0,<12`**
+  (`pyproject.toml:80` at `56cfbeab`). On 11.5 a unioned approve/reject
+  fork folds to `planned` whatever the timestamps or force [Delegate,
+  Core lens].
 
-**Changes proposed for #331.** Documentation only; they add no mechanism.
+**Observations offered to #331's documentation.** Not requested
+changes.
 
-1. In COMPATIBILITY 13.0.0, "Outcome to note", state the recovery that
-   needs no force: append the rejection again from `approved`, with its
-   `review_ref`. Or say why Core cannot use it.
-2. State that the Java folds drop the same row **without any log**.
-   - O [Verified]: neither `StatusReducer` nor `TransitionFold` has a
-     logger; both drop in `shouldApply`/`arbitrate`
-     (`service/event-log/.../reducer/StatusReducer.java` around L354,
-     `service/command-cli/.../authority/TransitionFold.java`, both at
-     `4d446ab6`).
-   - So the read service and the write fold drop a recorded decision
-     silently. COMPATIBILITY names only the Python WARNING.
+- **No logging in the Java folds.** Both Java folds drop a
+  discontinuous row without any log.
+  - O [Verified]: neither `StatusReducer` nor `TransitionFold` has a
+    logger at `4d446ab6`.
+  - COMPATIBILITY names only the Python WARNING.
+- **A repair that needs no force.** An unforced `approved → planned`
+  with a `review_ref` (Option A) re-applies a dropped rejection
+  ([probe](./probes/fork_resolutions.py), [Verified]).
+  - This works only once every clone reads with 13. On 11.5 the same
+    row would be a self-transition [Delegate, Core lens].
+  - Core's write path was not checked.
+- **The merge driver's limits.** COMPATIBILITY names the merge driver as
+  the safeguard. Its limits are in
+  [section 3](#the-merge-driver-surfaces-the-fork-but-records-no-resolution):
+  - only one merge path runs it;
+  - it is configured per clone;
+  - a refusal leaves only one side in the working file.
 
-3. Where COMPATIBILITY names Core's merge driver as the safeguard, name
-   its limits as well:
-   - it runs only on the merge-driver path;
-   - only in clones where it is configured;
-   - its refusal leaves only one side in the working file (below).
+**Observations on Core's merge paths.** For Core to weigh. They are
+independent of any reconciliation design.
 
-**Preconditions for Core adopting 13.0.0.** These are for Core, not for
-#331. **P.** Merging #331 in Events is safe on its own, because Core
-pins `<12`. The risk arrives when Core moves its pin, so that move is
-what these preconditions should gate.
-
-- **O [Verified]. Not every merge path runs the fork check.** At
-  `56cfbeab` only the merge driver
-  (`src/specify_cli/consolidation/drivers.py:246`) calls
-  `detect_concurrent_fork`.
+- **O [Verified]. Only the merge driver runs the fork check.** At
+  `56cfbeab`, `detect_concurrent_fork` is called only by the merge
+  driver (`src/specify_cli/consolidation/drivers.py:246`).
   - Auto-rebase resolves a `status.events.jsonl` conflict by a plain
-    union (`src/specify_cli/lanes/auto_rebase.py:365-395`,
-    `merge_event_log_texts`).
+    union (`src/specify_cli/lanes/auto_rebase.py:365-395`).
   - `consolidation/bookkeeping_projection.py` unions too.
-  - H: whether a lane rebase ever carries rows for the same WP on both
-    sides is not established. If it does, the re-review's case reaches
-    the log without the safeguard that COMPATIBILITY names.
-- **O [Verified]. The safeguard is clone-local.** Core's
-  `.gitattributes` maps `kitty-specs/**/status.events.jsonl` to
-  `merge=spec-kitty-event-log`. The driver itself lives in `.git/config`.
-  The docstring of `_restore_clone_merge_drivers`
-  (`src/specify_cli/cli/commands/init.py:614-621`) says it plainly: "a
-  teammate's fresh clone has the mapping and no drivers".
-  - H [pro lens; not checked]: GitHub's server-side merges do not run
-    custom merge drivers either.
-- **O [Verified]. When the driver does run and refuses, the obvious
-  commit loses the rejection.** See
-  [the merge driver](#the-merge-driver-surfaces-the-fork-but-records-no-resolution).
-- **I.** COMPATIBILITY names the merge driver as the safeguard, and the
-  driver's own docstring calls itself a "retire-able" backstop because
-  "the reducer orders a merged fork correctly"
-  (`event_log_merge.py:123-131`). On 13.0.0 the second premise no longer
-  holds for unforced rejections, so the driver becomes the only guard.
-- **P.** Route every status-log union through `detect_concurrent_fork`
-  before Core adopts 13.0.0, and make the refusal leave both sides
-  visible.
-- **P.** Decide, in Core, whether rejections stay forced. Section 3
-  argues they should not.
-
-**The operator's question on #331 finding 1.** Restated as a constraint
-question in [section 6](#6-constraint-questions-for-the-operator-and-the-architect),
-question 1.
+  - H: whether a lane rebase ever carries rows for the same work package
+    on both sides is not established.
+- **O [Verified]. The driver is clone-local.** `.gitattributes` carries
+  the mapping, but the driver itself lives in `.git/config`: "a
+  teammate's fresh clone has the mapping and no drivers"
+  (`src/specify_cli/cli/commands/init.py:614-621`).
+  - H [not checked]: GitHub's server-side merges do not run custom
+    merge drivers.
+- **I. The interim arrangement changes nothing on these paths.** They
+  matter when Core stops forcing rejections or moves its pin to 13.
+  The driver's docstring calls it a "retire-able" backstop because "the
+  reducer orders a merged fork correctly" (`event_log_merge.py:123-131`).
+  On 13 that premise fails for unforced rejections.
+- **The trigger for reopening.** Opposed lens, round 2, accepted here:
+  the scenario of #331's finding 1 becomes live only when one of those
+  two things happens.
 
 ## 2. The guarantee, before the mechanism
 
@@ -225,6 +220,30 @@ open.**
     whoever holds the disposition, and appended (G2).
   - **A report of what it replaced** (G1, G5).
 - **Convergence** (G3) is a property of the fold.
+- **Decided and candidate text bearing on the four distinctions.**
+  Found in round 2 [Verified]:
+  - **A hand resolution belongs to the operation.** "A resolution made
+    by hand because the operation's refusal named that remedy is inside
+    the operation"
+    ([arrangement statements](../../architecture/arrangement-statements.md),
+    Candidate detail under the decided duty to report what was
+    replaced). Core's fork refusal names exactly that remedy.
+  - **Recording has two authors.** "Replacement report, and the
+    divergence it opens": its author is "the reconciler"; it is
+    "decided by the disposition holder of the replaced content"; "the
+    reconciler states it; only that holder closes it". A disposition is
+    "Never edited; followed by a later decision"
+    ([information ownership](../../architecture/domain/information-ownership.md#who-is-the-authority-for-what)).
+  - **Only detection is deterministic.** For competing binding
+    expectations: "Surface unresolved conflicts for appropriate
+    judgement" (Decided). "*What is deterministic.* Finding that two
+    established binding items cannot both be met … Nothing else"
+    ([K-4](../../architecture/domain/guidance-collaborations.md#k-4-competing-expectations)).
+  - **Reconstruction is an arrangement's guarantee.** "Sufficiency to
+    reconstruct is a guarantee only of an arrangement that declares it"
+    ([open decisions](../../plans/open-decisions.md)).
+- **I. G3 is not like the others.** G3 is a property of an arrangement,
+  not of the domain. G1, G2, G4 and G5 follow from decided domain text.
 
 ## 3. Findings
 
@@ -251,9 +270,11 @@ open.**
   - genuine human overrides.
 
   The concern that keeping rejections forced would make force routine
-  is about a line already crossed. Keeping rejections forced protects
-  only the lane outcome, not G4 or G5. It makes force carry still less
-  meaning, against ADR-0008 §6.
+  is about a line already crossed. Keeping rejections forced is the
+  Captain's interim arrangement (section 1), not a ratification of what
+  force means. I: it protects the lane outcome, not G4 or G5, and it
+  leaves ADR-0008 §6's distinction between a flag and an authorised
+  decision for the deferred override work.
 
 ### Reconciliation is already practised, as free text
 
@@ -320,8 +341,8 @@ open.**
     create a fork, and Fossil only warns.
 - **I.** Wayfinder's rule 2 already lets an arrangement declare whether
   a second taker can be refused. With git clones that can only be
-  best-effort. A shared coordinator would make prevention real (see
-  section 5).
+  best-effort. A shared coordinator would make prevention real
+  (alternative D4 in section 6).
 
 ### The fold settles the fork by order, and only Python says so
 
@@ -408,161 +429,292 @@ that only grows, and they are removed before the fold.
   - O [Delegate]: some vendor pages could not be fetched; those claims
     rest on search snippets.
 
-## 4. The options against the guarantees
+## 4. The four distinctions
 
-I, from the findings above. ✓ protects, ◐ in part, ✗ does not. "Today"
-means #331 at `4d446ab6` with Core at `56cfbeab`.
+Following the Captain's direction, this section separates four things:
 
-| Option | G1 no decision lost | G2 history sole authority | G3 clones converge | G4 accountable | G5 explainable | Cost and note |
-|---|---|---|---|---|---|---|
-| Today: continuity, first folded holds (an (e) rule by clock) | ✗ Java silent; Python WARNING | ✓ | ✓ | ✗ | ◐ Python only | None. Settled by wall clock |
-| (a) force (Core keeps forcing rejections) | ◐ lane only | ✓ | ✓ | ✗ a flag, not authority (ADR-0008 §6) | ✗ | None. Force already covers 13% of rows; this widens it |
-| (b) merge driver + person | ◐ only where the driver runs; a refusal leaves only our side, so the obvious commit loses theirs | ◐ invites hand edits | ✓ once the merge is shared | ◐ the merger; not recorded | ✗ the resolution is in git, not the record | Exists. Gaps: auto-rebase path, fresh clones, server-side merges, the refusal's leftover file |
-| (c) seed or state assertion | ✗ | ✗ a seed yields to history | ✓ | ✗ | ✗ | Wrong polarity: a seed never takes the lane from a recorded event |
-| (d) coordination refuses the second move | ✓ where it applies | ✓ | ✓ | ✓ | ✓ | Machine-local only today. Real across clones only with a shared coordinator |
-| (e′) a semantic fold rule (rejection beats approval, as #69 did) | ◐ the approval loses silently | ✓ | ✓ | ✗ | ◐ | Puts lifecycle legality back in Events, against ADR-0008 and the freeze |
-| Re-issue the decision from the reconciled state (Option A edge; available on #331) | ◐ the original row is still dropped | ✓ | ✓ | ✓ the re-issuer | ◐ nothing links the row to the fork | None in Events. Needs Core tooling and conflict text |
-| Reconciliation record naming what it supersedes | ✓ for named rows | ✓ | ◐ conditions in section 3 | ✓ | ✓ | Major in Events, three folds, a capability-gated kind; Core command and gate |
-| Fold surfaces contested and dropped rows (no winner judgement) | ✓ | ✓ | ✓ | n/a | ✓ | `State` shape changes; major in Events; all three folds |
+1. **Detection** of divergent recorded progression.
+2. **Resolution** of the underlying operational disagreement.
+3. **Recording** of an authorised reconciliation.
+4. **Deterministic reconstruction** of the reconciled state.
 
-**I. What the table shows.**
+The first version of this page put options that answer different
+questions into one table. It then drew a design from that table in
+which resolution and recording were merged. That critique is accepted
+(opposed lens, round 2).
 
-- No single option protects all five guarantees.
-- The decided guarantee in section 2 needs three parts:
-  1. **Surfacing in the fold.** This is record integrity, Events' part.
-     It protects G1 and G5 even when nobody resolves.
-  2. **A resolution that is an attributed, appended decision naming what
-     it supersedes.** This protects G4, G5 and G2.
-  3. **Detection on every merge path, plus prevention where an
-     arrangement allows it.** This is coordination, Core's part.
-- The opposed lens's strongest point holds against a record on its own:
-  writers will skip it, so a default is still needed. Part 1 is that
-  default, and it needs no lifecycle knowledge.
+### Who does what, option by option
 
-## 5. Advice on the reconciliation event
+I, from section 3. "Silently discards a consequential decision" applies
+the direction's test: "Ensure that convergence does not come at the
+expense of silently discarding a consequential decision."
 
-**P1. Do not create a separate "reconciliation event" kind.** Treat
-reconciliation as one use of the override representation that ADR-0008
-defers ("override representations, and continuity and projection
-contracts", Not decided here).
+| Option | Detects | Resolves | Records | Reconstructs deterministically | Silently discards a consequential decision? |
+|---|---|---|---|---|---|
+| #331's fold as is (first folded holds) | The fold, as a Python WARNING. Java: nobody | Nobody. The clock decides | Nothing | Yes, by `(at, event_id)` order | Yes: the later decision, whichever it is |
+| (a) force: the interim arrangement for rejections | Nobody | The writer, in advance, by flag | A flag; free-text `reason` | Yes: a forced row is never dropped | Yes: the decision it overrides, without a trace in the row |
+| (b) merge driver plus a person | Core's merge driver, on its path in configured clones | A person, by hand ("keep the cancel/rejection") | A git merge commit; nothing in the record | Yes, from whatever was committed | Yes, if the person commits the leftover file (only our side) |
+| (c) seed or state assertion | Nobody | The writer | A seed row | Yes, but a seed yields to any recorded event | Not applicable: it cannot override |
+| (d) coordination refuses the second move | Coordination, at write time, if one place sees every write | Not needed: the second move does not happen | The refusal, where recorded | Yes | No, where it applies. Today one machine only |
+| (e′) a semantic rule in the fold (rejection beats approval, #69) | The fold | The fold, by lane meaning | Nothing | Yes | Yes: the approval |
+| A surfacing fold: reports contested and dropped rows, names no winner | The fold, structurally: same predecessor, different successors | Not the fold. Whoever holds the disposition | The fold's output, not the log | The state plus its contested set. Deterministic, but has no single lane while contested | No |
+| An attributed resolution record naming what it sets aside | Not by itself | Whoever holds the disposition, outside the ledger | An appended record | Yes, under the conditions in section 3 | No for the rows it names. Yes for rows it does not name, and between concurrent resolutions |
 
-- I. The in-favour and opposed lenses converge on this from opposite
-  sides:
-  - the in-favour lens maps the record one-to-one onto ADR-0008 §6:
-    attribution, authority, scope, rationale and evidence;
-  - the opposed lens observes that its only new part is the list of
-    rows it supersedes.
-- I [Core lens]: Core's lens reaches the same shape independently: a
-  state assertion with authority, exempt from continuity but distinct
-  from `migration:` provenance. It should not be a lane transition,
-  because a transition's `from_lane` depends on which fold the writer
-  ran.
-- I. A forced repair, a reconciliation and a deliberate restatement all
-  share that shape: an authorised decision that asserts a state and
-  names what it sets aside. One representation keeps one semantic
-  authority (ADR-0008 §7, "eliminate competing semantic authorities").
-- **P. What the representation would carry**, to be designed in the
-  deferred undertaking and not here:
-  - the actor and the authority they act under;
-  - the asserted state;
-  - `supersedes`, the event ids set aside, with a rule for rows that
-    descend from them;
-  - `basis`, the heads the actor saw, so a reconciliation made on a
-    stale view is itself detectable;
-  - rationale and an evidence reference.
+### Where reconstruction becomes selection
 
-**P2. Events owns supersession and surfacing, not the choice.**
+The direction's principle is: "The event ledger must not acquire
+responsibility for selecting the operationally correct outcome merely
+because it detects the conflict."
 
-- I. Honouring "this record supersedes those ids" and reporting
-  "these rows are contested or dropped" need no lane vocabulary and no
-  legality. They are record integrity, which the #331 retirement
-  inventory leaves with Events.
-- I. Deciding *which* side to keep, and *when* a reconciliation is
-  required, is legality, and it is coordination's (ADR-0008). That
-  includes the merge driver's "keep the rejection".
+- **I. Determinism is not neutrality.**
+  - "First folded holds" is a selection made by the clock.
+  - (e′) is a selection made by meaning.
+  - Ordering two concurrent resolutions by `(at, event_id)` is a
+    selection one level up.
+- **P. A test in two halves.** Opposed lens, round 2, adopted here as a
+  candidate test, not a decision:
+  - **Origination.** For every pair of concurrent, incompatible
+    recorded decisions, can the reconstructed state be attributed to a
+    recorded row whose author chose it? If only the fold's code chose
+    it, by clock, id, rank or lane, the fold selected.
+  - **Permutation.** Swap the ordering attributes of the contested rows:
+    `at`, `event_id`, and position in the file. If the derived state
+    changes and no recorded resolution names them, the fold selected.
+- **I. Which options pass.**
+  - **Pass:** a surfacing fold; an attributed resolution record whose
+    authority coordination checked when it was written.
+  - **Fail:** #331's fold as is, (a), (e′), and supersession honoured
+    without a check of authority.
+  - **Not applicable:** the merge driver's "keep the rejection" fails
+    the test, but it is coordination's rule, not the ledger's (ADR-0008).
+- **I. Supersession without a check of authority is force with targets.**
+  "A Boolean force flag is not, in itself, evidence of authority"
+  (ADR-0008 §6).
+  - If the fold checks authority, it adjudicates.
+  - The ledger stays neutral only if coordination validates authority
+    when the record is written, and the fold applies attributed claims
+    without judging them.
+- **I. "Incompatible" can be found without legality:** the same
+  predecessor with different successors.
+  - Whether a decision is *consequential* cannot be decided by the
+    ledger without legality.
+  - A structural proxy is "the row would change the derived state and is
+    not an exact restatement of it". It is acceptable only if it errs
+    towards surfacing too much; coordination then judges.
 
-**P3. Core's coordination emits it, on the instruction of whoever holds
-the disposition.**
+### Where the distinctions sit in the intended architecture
 
-- The merge driver and the fold only detect.
-- Candidate triggers are:
-  - a refused merge;
-  - a contested work package at read time;
-  - an accept gate that refuses while a work package is contested.
-- Core stops writing force for things that are not overrides: bootstrap,
-  starting a review, and rejections once 13.0.0 makes them valid.
+I, from the domain lens, round 2. Quotes [Verified].
 
-**P4. Ask whether the divergence should exist at all.**
+| Distinction | Who holds it | Where Wayfinder is silent |
+|---|---|---|
+| Detect | Events, by record integrity and continuity (ADR-0008 §3). Coordination at write and merge time. Whoever relies on a record, at the moment of relying ([history integrity](../../architecture/domain/guarantees.md#history-integrity)). K-4: only detection is deterministic | Who detects across clones where no arrangement names a witness |
+| Resolve | The disposition holder, never Events: "Do not allocate operational decision authority to Events merely because it records decisions" ([operational history](../../architecture/domain/decisions-and-operational-history.md)). Coordination establishes the operational outcome | Whether a provisional state chosen by the fold may stand while a resolution is pending |
+| Record | Two records with two authors: the reconciler's replacement report, which opens the divergence, and the holder's decision, which closes it ([information ownership](../../architecture/domain/information-ownership.md#who-is-the-authority-for-what)). The representation is deferred (ADR-0008, Not decided here) | Whether the report and the decision may be one record |
+| Reconstruct | Projections "interpret, not adjudicate" (ADR-0008 §5). Deterministic reconstruction is guaranteed only where an arrangement declares it | Which arrangement declares it for the record of progression across clones |
 
-- I. Two clones deciding one review without a pull between them is
-  "a second taker". Under rule 2 whether it can be refused is declared
-  by the arrangement, and under rule 4 a late effect must arrive as
-  conflict, never as progress.
-- I. With git clones the arrangement can only detect (b), not refuse.
-  With a shared coordinator, such as a hosted write service whose
-  `staleFromLane` check already exists, it could refuse (d). The record
-  shape would then be a rare repair tool.
-- I. That choice belongs to the arrangement and to the operator. It is
-  not Events'.
+**I. The two-author split bears on the first version of this page.** The
+first version proposed one record carrying actor, authority, asserted
+state and `supersedes`. That merges the reconciler's report with the
+holder's decision, a split Wayfinder already draws.
+- Concession: the replacement-report row is Candidate wording on top
+  of a decided duty.
 
-**Cost, if pursued.** I, from the Events and Core lenses.
+## 5. Reconciliation beyond work-package transitions
 
-- **Events:**
-  - a major release;
-  - a new kind gated by capability, never an extra field that old
-    readers ignore;
-  - Python `reduce`, `StatusReducer` and `TransitionFold`;
-  - the read service's row codec, goldens and conformance fixtures;
-  - canonical dedup for real rows.
-- **Core:**
-  - a reconcile command, run under the status lock after the union (the
-    merge driver cannot hold an actor or authority, and it re-runs once
-    per commit during a rebase);
-  - conflict text that points to it;
-  - the fork check on every union path;
-  - an accept gate that reads contested state;
-  - stopping routine force.
-- **Not affected:** Charter. The transition parity corpus is unaffected
-  if no legality is added.
+Evidence and candidates only. "Do not generalise the implementation
+prematurely."
 
-## 6. Constraint questions for the operator and the Architect
+### In Core and Events
 
-1. **#331 finding 1, an approval and a rejection forked from one review,
-   kept as two lines (operator).**
-   - **Guarantee:** a recorded rejection is not overridden silently by an
-     approval.
-   - **Owner:** under ADR-0008 (proposed), Core's coordination.
-   - **Scenario and consequence:** on 13.0.0 the work package reads
-     `approved`, and the accept gate passes, wherever the merge path did
-     not run the fork check.
-   - **Question:** is that acceptable until the override representation
-     exists, given that the real history shows no such fork? If so,
-     Core closes the gaps in its merge paths; Events only documents.
-     If not, the interim choice is between forced rejections, which
-     cost G4 and G5, and a surfacing fold, which costs a major release.
-2. **One representation or two (Architect).**
-   - **Question:** is reconciliation a use of the deferred override
-     representation of ADR-0008 §6, or a record kind of its own?
-   - **Consequence:** two kinds means two semantic authorities over
-     "an authorised decision that sets rows aside".
-3. **Surfacing as part of Events' record integrity (Architect, with
-   Events).**
-   - **Question:** should every fold report the rows it drops or finds
-     contested, in its reduced output and not only in a log?
-   - **Consequence:** a major release, and the Java folds stop being
-     silent. That is what makes G1 hold when nobody reconciles.
-4. **What force is for (operator, for Core).**
-   - **Question:** should Core stop forcing moves that are not
-     overrides?
-   - **Why it matters:** until it does, no record can tell an authorised
-     decision from a bootstrap, and §6 has nothing to attach to.
-5. **Whether the arrangement refuses a second taker (operator).**
-   - **Question:** is a shared coordinator, which could refuse the
-     second move, in view?
-   - **Consequence:** if so, reconciliation becomes a rare repair, and
-     its design can stay small.
+The same question already arises, and is answered differently, in each
+artefact.
 
-## 7. Run and not run
+| Context | What can conflict | How it is handled today | Consequential decision discarded silently? |
+|---|---|---|---|
+| Status log (`status.events.jsonl`) | Lane decisions | Refused on the driver path (a fork with a backward move or cancel); unioned on other paths | See section 3 |
+| Decision rows in event logs | Decision-point outcomes | Same event-log driver. `detect_concurrent_fork` skips rows with no lane edge (`status/event_log_merge.py:124-130`, [Verified]), so they are unioned unchecked. Core's decision fold then refuses any pair other than deferred→resolved with `FoldError` (`src/specify_cli/decisions/index_fold.py:221-276`, [Verified]) | No: refused at fold time, though not at merge time. Measured: 958 decisions, 0 conflicting resolutions [Delegate] |
+| Events decision-point fold | Two terminal resolutions of one decision point | "The first stands, the rest are surplus"; each surplus is reported as `unfoldable_terminal_combination` (`spec-kitty-events:src/spec_kitty_events/decisionpoint.py:160-208@4d446ab6`, [Verified]) | No: surfaced, though the fold still names a first. Core's fold refuses the same input that Events' fold accepts with an anomaly: two rules for one case |
+| Events `DecisionPointOverridden` | A later decision over a decision point | An existing record with rationale, alternatives, evidence and asserted authority (a human Mission owner); it names a decision point, not event ids [Delegate]. Core's `src/` never emits it ([Verified]) | Not applicable |
+| `decisions/index.json` | A decision's status | "A terminal status always beats an open one"; one legal reopen pair; otherwise refuse, under "never silently drop a side, never silently pick one" (`drivers.py:1336-1390`, [Verified]) | No, by its stated discipline |
+| Acceptance and issue matrices | Verdict fields and other fields | Verdict fields (`pass_fail`, `result`, `verdict`) refuse a genuine disagreement (#4880). Other fields keep our side (`drivers.py:843-895`, [Verified]). An earlier embed path left verdicts as literal conflict markers, still committed in `kitty-specs/doctrine-slug-canonicalization-01M31SP9/issue-matrix.json` ([Verified]); the Core lens reads them as a progression (in-mission, then fixed), not a disagreement | Not for verdicts. Yes for other fields, by design. The fail-closed rule cannot tell a progression from a disagreement |
+| `meta.json` | Mission metadata, including acceptance stamps, `merged_*`, `topology_decision`, `contracts_rationale`, `discarded_at` [Delegate] | "Genuine conflict: today's precedence (target-authoritative -> ours, else theirs)" (`drivers.py:403`, [Verified]). Only `acceptance_history` is kept as a union [Delegate] | Yes, by reading: the losing value is discarded unrecorded, and which side wins depends on who merges. Not reproduced in a scratch repository |
+| Review-cycle files | Review records | Both sides embedded behind markers; the merge exits 0 with a notice [Delegate]. None of 2,640 files holds markers [Delegate] | No |
+| Claims on a work package | Two concurrent `planned → claimed` | Same destination, so the fork check never reports it [Delegate]. Measured: 2 of 4,318 claims made by another actor while already claimed | Rare; not surfaced |
+| Events `merge.state_machine_merge` | Concurrent state events | Priority-based selection; `requires_manual_review` "Always False for MVP" (`spec-kitty-events:src/spec_kitty_events/merge.py:1-32@4d446ab6`, [Verified]). Exported publicly; Core's `src/` does not use it | Yes, by design: the ledger selects |
+
+- **O [Verified]. Core already distinguishes consequential fields.** Its
+  matrix drivers refuse on a verdict and converge on everything else.
+  The tooling that writes the field decides which fields count. The
+  ledger does not.
+- **O [Verified]. The name is taken in Core.** Core already uses
+  "reconciliation" for its tree-authoritative merge-outcome gate
+  (`src/specify_cli/consolidation/reconciliation.py`), and `agent status
+  reconcile` is a removed stub. A "reconciliation event" would collide
+  with both.
+- **I. Decision points already show the pattern outside lanes.** Events'
+  fold surfaces the losers and offers `DecisionPointOverridden` as an
+  authorised resolution; Core refuses the same input and never emits the
+  override. The concept exists twice, with two rules.
+- **I. Events already has one generalisation of conflict resolution,
+  and it selects.** That is precedent against generalising a mechanism
+  now.
+
+### In Wayfinder's intended domain
+
+Domain lens, round 2. Quotes [Verified] where marked.
+
+| Context | What Wayfinder already says | Would a reconciliation record add anything? |
+|---|---|---|
+| Dispositions of contributions | "Never edited; followed by a later decision"; replacement report by the reconciler, closed by the holder ([information ownership](../../architecture/domain/information-ownership.md#who-is-the-authority-for-what), [Verified]) | The concept is already stated. The representation is open |
+| Takeover and attempt standing | Ending is "Established once. A later report is evidence, not a second ending"; late effects "arrive as conflict" (rules 3–4, decided) | The takeover is a superseding decision made in advance. What remains is surfacing late effects |
+| Competing guidance (K-4) | Surface for judgement; only detection is deterministic ([Verified]) | No. The resolution is an authorised exception by whoever made the item binding |
+| Active Charter activation | Authoritative in one place; a local copy serves "discrepancy detection" and "does not constitute a competing source of authority" [Delegate] | No. One authority means no divergence to reconcile; a reconciliation record would compete with it |
+| Mission Type definitions | "Duplicate identifiers must produce an intelligible refusal rather than implicit precedence" (ADR-0007 §2) [Delegate] | No. The Architect chose refusal |
+| Approvals in Wayfinder | "The merge carries the act; the merge alone is not the act"; a superseded ADR names its successor (ADR-0001) [Delegate] | No. It is the same split as merge versus resolution, for whole documents |
+| Coordination refs in Events | "a lost compare-and-swap is a refusal, never a retry" (`spec-kitty-events:docs/adr/0007…`) [Delegate] | No. Where one ref exists, prevention is practised |
+
+- **I. A common concept, not a common mechanism.** In every context, a
+  later authorised decision by whoever holds the earlier one's
+  disposition sets that earlier decision aside, and the earlier one
+  stays true as history.
+  - Wayfinder already states it: "Never edited; followed by a later
+    decision".
+  - The contexts differ in four ways:
+    - who holds the resolution;
+    - what is set aside;
+    - whether detection is deterministic;
+    - whether divergence can arise at all.
+  - Only the record of progression combines appends local to each clone
+    with convergence by fold.
+- **I. The guarantee is shared.** Core's own wording, "never silently
+  drop a side, never silently pick one", is shared at the level of the
+  guarantee, and perhaps as a shared vocabulary for detection and
+  surfacing.
+- **I. A shared record kind or mechanism is not warranted by this
+  evidence.** That is consistent with
+  [ADR-0009](../../adr/0009-discover-the-operational-capability-before-its-software-realisation.md),
+  which is accepted: discover the capability first.
+
+## 6. Design alternatives for the Captain and the Architect
+
+A plain list for consideration before any implementation is
+commissioned. It is not ranked, and it recommends none. They are not
+exclusive: one alternative can be chosen per distinction. Each says
+what it would mean and what it leaves open.
+
+**Detection**
+
+- **D1. Merge time only.** Core's merge driver, as today.
+  - Leaves open: the other union paths, clones without the driver, and
+    server-side merges.
+- **D2. Every union path in Core.** All three union paths run the fork
+  check.
+  - Leaves open: rows that arrive without a merge.
+- **D3. In the fold, structurally.** Each fold reports rows that are
+  incompatible (same predecessor, different successors) or dropped, in
+  its output and not only in a log.
+  - Events' record integrity; no lane vocabulary.
+  - Changes the output shape (a major) in Python and both Java folds.
+- **D4. At write time.** Coordination refuses the second move.
+  - Real only where one place sees every write.
+
+**Resolution** (never the ledger's, under ADR-0008)
+
+- **R1. A person, prompted by the merge driver's text,** as today.
+- **R2. A person or coordinator,** prompted wherever the conflict was
+  detected (merge, read or accept gate).
+- **R3. A rule declared by coordination,** for example "keep the
+  rejection", applied by Core and recorded as Core's decision.
+- **R4. None needed,** where D4 prevents the divergence.
+
+**Recording**
+
+- **C1. Nothing beyond the git merge commit,** as today.
+- **C2. An ordinary transition re-issued from the reconciled state.**
+  - Available on 13 without force.
+  - Names nothing; depends on the fold version.
+- **C3. Force with a free-text reason,** as today for repairs and, in
+  the interim, for rejections.
+- **C4. A use of ADR-0008's deferred override representation** that
+  names what it sets aside.
+- **C5. Two records, following information ownership:** the
+  reconciler's replacement report opens the divergence, and the
+  holder's decision closes it.
+- **C6. A record kind of its own,** for reconciliation only.
+
+**Reconstruction**
+
+- **K1. Deterministic order** (first folded holds), as #331 does.
+- **K2. A semantic rule in the fold** (rejection beats approval), as up
+  to 12.0.0.
+- **K3. Deterministic state plus a surfaced contested set.** No single
+  winner while contested.
+- **K4. Applying attributed resolutions** whose authority coordination
+  validated, with a set of superseded rows that only grows.
+
+**Scope**
+
+- **S1. The record of progression only.**
+- **S2. A shared vocabulary for detection and surfacing** across Core's
+  artefacts and Events' folds; mechanisms stay local.
+- **S3. A shared reconciliation mechanism or record kind** across
+  contexts.
+
+**What the alternatives would cost.** I, from the Events and Core
+lenses. This is an observation of where change would fall, not a plan.
+
+- **D3 and K3** change the output shape of all three folds, which is a
+  major in Events.
+- **C4, C5 or C6 in the record** each need a new row kind gated by
+  capability. An extra field would break convergence across versions:
+  13.x readers ignore unknown fields, Python refuses an unknown kind, and
+  the Java read service skips one.
+  - They also need Python `reduce`, `StatusReducer`, `TransitionFold`,
+    the row codec, goldens and conformance fixtures.
+  - They need canonical dedup for real rows.
+- **D2, R2 and R3** are changes in Core alone.
+- **Nothing here affects Charter.** The transition parity corpus is
+  untouched if no legality is added.
+
+## 7. Constraint questions for the Captain and the Architect
+
+1. **Which consequential decisions may be set aside without trace
+   (Captain).**
+   - **Scenario:** the interim arrangement means a forced rejection
+     sets aside a concurrent approval without trace.
+   - **Guarantee:** the direction says convergence must not silently
+     discard a consequential decision.
+   - **Question:** is an approval consequential in that sense, and is
+     the fail-safe direction acceptable for the interim?
+2. **Whether a provisional, fold-chosen state may stand (Architect).**
+   - **Question:** while a divergence is unresolved, may consumers act
+     on a state the fold chose? Wayfinder is silent; "pending is not
+     approved" suggests not.
+   - **Consequence:** the answer decides between K1 or K2 and K3.
+3. **One record or two (Architect).**
+   - **Question:** may the reconciler's report and the holder's decision
+     be one record, or does information ownership's two-author split
+     hold for the record of progression?
+4. **Who validates authority (Architect).**
+   - **Question:** if a record sets rows aside, does coordination
+     validate its authority when it is written, so that the fold
+     applies it without judging?
+   - **Consequence:** otherwise the record is force with targets, or
+     the fold adjudicates.
+5. **Which arrangement declares convergence (Architect, with the
+   operator).**
+   - **Question:** G3 across clones is an arrangement's guarantee. Which
+     arrangement declares it for the record of progression, and does
+     it declare a witness that detects across clones?
+6. **When to reopen (Captain).**
+   - **Question:** is "Core stops forcing rejections, or moves its pin
+     to 13" the trigger for taking this up again?
+7. **Scope (Architect).**
+   - **Question:** S1, S2 or S3, with S3 held back by "Do not generalise
+     the implementation prematurely" and ADR-0009?
+
+## 8. Run and not run
 
 **Run by this session** [Verified]:
 
@@ -582,7 +734,21 @@ the disposition.**
   - the #331 PR text, both reviews, the retirement inventory and the
     author's reply.
 
+**Run in round 2 by this session** [Verified]:
+
+- reading the Core drivers for `meta.json`, the matrices and
+  `decisions/index.json`;
+- the decision fold's refusal;
+- the committed marker verdicts;
+- the absence of `DecisionPointOverridden` in Core;
+- Events' `state_machine_merge`;
+- the Wayfinder passages quoted in sections 2, 4 and 5.
+
 **Run by delegates, not re-run here:**
+
+- round 2: the measures of decisions, claims, review-cycle files and
+  `meta.json` histories, and the domain reading of Charter activation,
+  Mission Types and ADR-0001;
 
 - the merge-driver repro in a scratch git repository, and the fold
   runs on Events 11.5 and on #331;
@@ -605,27 +771,43 @@ the disposition.**
 The probes do not reproduce Core's write path. Whether `move-task` would
 accept the unforced re-issued rejection on 13.0.0 is not checked.
 
-## 8. How the squad's findings were dispositioned
+## 9. How the squad's findings were dispositioned
 
 Each lens's decisive findings, and what this page did with them.
 
 | Lens | Finding | Disposition |
 |---|---|---|
-| In favour | The record maps onto ADR-0008 §6, and a "contested" marker with a gate is the real hinge | Accepted in changed form: one override representation (P1) plus surfacing in the fold (P2, question 3) |
+| In favour | The record maps onto ADR-0008 §6, and a "contested" marker with a gate is the real hinge | Recast in round 2 as alternatives C4 and K3/D3 (section 6), no longer advice |
 | In favour | 309 "reconcil" rows show the practice already exists | Accepted, verified; its own concession kept (mostly desync repairs) |
 | In favour | GitHub's server-side merges bypass the driver | Kept as H, not checked |
 | Opposed | The case never occurs in real history | Accepted, verified by a separate detector. It shapes the verdict on #331 |
 | Opposed | Writers will skip the record, so a default rule is still needed | Accepted. Answered by surfacing, not by a winner rule |
-| Opposed | The record is force with a new name; fold it into the override work | Accepted (P1) |
+| Opposed | The record is force with a new name; fold it into the override work | Recast as alternative C4; round 2 adds that supersession without validated authority is force with targets |
 | Opposed | The auto-rebase union skips the fork check | Accepted, verified; reachability kept as H |
-| Opposed | Keep forcing rejections only as an interim measure | Changed: force is already routine (13%), so this page advises against it (question 4) |
+| Opposed | Keep forcing rejections only as an interim measure | Overtaken by the Captain's interim direction (section 1); the observation that force is already routine stays |
 | Core | A refusal leaves only our side in the file, so the obvious commit drops theirs | Accepted, verified in code; the repro is the delegate's |
 | Core | A repair written as a lane transition depends on the fold version | Accepted; it qualifies the re-issue option in section 1 |
-| Core | The home is a governed command, not the merge driver | Accepted (P3) |
+| Core | The home is a governed command, not the merge driver | Recast as resolution alternatives R2 and R3; no command is proposed |
 | Events | The Java folds drop rows silently | Accepted, verified; proposed for COMPATIBILITY |
 | Events | Real-row dedup depends on file order | Accepted, verified; minor, because Core's merge refuses conflicting payloads |
 | Events | A reconciliation converges only under conditions; the lane outcome equals force | Accepted as H and I; it bounds the claims for the record |
-| Events | A new kind needs a capability gate; an extra field breaks G3 across versions | Accepted (cost in section 5) |
+| Events | A new kind needs a capability gate; an extra field breaks G3 across versions | Accepted; the cost is in section 6 |
 | Outside | Mature systems pair a provisional winner, visible losers and a resolving write | Accepted as I |
 | Outside | The merge driver's text means a person edits rows out of the log | Changed: the text is ambiguous ("redo the other"); this page says it *invites* hand edits |
 | Outside | A semantic rule in the fold (Gerrit's veto) | Not adopted: it puts legality back in Events. Gerrit's own move to submit requirements is cited instead |
+| Round 2, opposed | The first version merged the distinctions and presumed an implementation | Accepted: sections 4 and 6 rewritten |
+| Round 2, opposed | Determinism is not neutrality; an origination and permutation test | Adopted as a candidate test (section 4) |
+| Round 2, opposed | Supersession honoured without checked authority is force with targets | Accepted (section 4; question 4) |
+| Round 2, opposed | Events' `state_machine_merge` is a generic selector, unused by Core | Accepted, verified (section 5) |
+| Round 2, opposed | The case becomes live only when Core stops forcing or moves its pin | Accepted as the reopening trigger (question 6) |
+| Round 2, domain | A hand resolution is inside the operation; recording has two authors | Accepted, verified (sections 2 and 4; question 3) |
+| Round 2, domain | K-4: only detection is deterministic | Accepted, verified |
+| Round 2, domain | G3 is an arrangement's guarantee | Accepted, verified (section 2; question 5) |
+| Round 2, domain | A common concept, not a common mechanism | Accepted as I (section 5) |
+| Round 2, Core | `meta.json` discards a losing decision unrecorded | Accepted by reading, verified at the line; not reproduced |
+| Round 2, Core | Decision rows are unioned unchecked; Core's fold refuses what Events' fold surfaces | Accepted, verified (section 5) |
+| Round 2, Core | Committed conflict markers in verdicts | Accepted, verified; read as a progression, not a disagreement |
+| Round 2, Core | The index cannot be rebuilt from the log (185 orphans); repair can drop decisions | Not carried: it concerns projection repair rather than concurrent decisions. Kept here for the record [Delegate] |
+| Round 2, Core | Op completions are paired heuristically | Not carried: low consequence, by reading only |
+| Round 2, Core | Charter activation has no merge driver | Not carried: Charter's single authority means no divergence to reconcile (domain lens); the merge path is H |
+| Round 2, Core | "Reconciliation" is already a name in Core | Accepted, verified (section 5) |
