@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation False Dawn, December 2026
-description: "Were the released RC9 and Missions the way of working in the Custodian Lab cloud environment, and if not, why? Investigation of 17 December 2026. Evidence."
+description: "Were the released RC9 and Missions the way of working in the cloud environment of the lab of [the Architect's delegate], and if not, why? Investigated 17 December 2026. Evidence."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -19,11 +19,11 @@ related:
 # Operation False Dawn, December 2026
 
 *Research evidence, 17 December 2026. Evidence and advice, not architecture
-and not a decision. Contributed on 18 December 2026 by the Custodian Lab
-dispatcher at the Captain's request, so that other pages can cite False
+and not a decision. Contributed on 18 December 2026 by the dispatcher of the lab of [the
+Architect's delegate] at [the Architect]'s request, so that other pages can cite False
 Dawn rather than relay it.*
 
-**Question.** In the Custodian Lab cloud environment, were the released
+**Question.** In the cloud environment of the lab of [the Architect's delegate], were the released
 Spec Kitty RC9 and the Mission approach being used as the way of working,
 was governance and architectural guidance consulted and did it shape the
 work, and if not, what kind of problem is that: tooling, guidance,
@@ -50,8 +50,9 @@ section 10; what it could not settle is section 13.
 
 ## What followed
 
-**[Observation]** The Captain approved a changed way of working for the
-`SpecKitty` cloud environment the same day: the released CLI as the
+**[Relayed]** [The Architect] approved a changed way of working for the
+`SpecKitty` cloud environment the same day (an environment's orientation,
+not a Wayfinder page): the released CLI as the
 instrument, choosing the unit of work first, research before substantial
 design, and Wayfinder as the architectural reference. That orientation is
 recorded in [Standing orientation for cloud sessions](../standing-orientation-2026-12/README.md),
@@ -60,6 +61,9 @@ this page answers that question. The dispatcher's corrective report after
 False Dawn is kept as
 [Front Door evidence](../operation-front-door-2026-12/evidence/source-custodian-lab-handover.md).
 
-**[Interpretation]** The report's recommendations 1 to 6 overlap what
-the standing orientation and the ways of working now say. Recommendations
-7 and 8 ask for the Captain's decisions and are not settled here.
+**[Interpretation]** Some of the report's recommendations 1 to 6 bear on
+what the standing orientation records and on the amendment to the ways
+of working proposed there; they are not mapped one by one here.
+Recommendations 7 and 8 ask for decisions and are not settled here;
+recommendation 7's two questions are architectural, and so are the
+Architect's.
