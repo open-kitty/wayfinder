@@ -112,7 +112,7 @@ Unanswered:
   line 251). No Charter ADR, charter text or development page states it, and
   neither does any Wayfinder record. The repository's history is grafted, so
   its origin could not be traced from the repository.
-- **Answer.** The operator (the Captain) answered on 18 December 2026, at about
+- **Answer.** The Operator answered on 18 December 2026, at about
   07:20 UTC, in the dispatcher's session. It is relayed to this session by the
   dispatcher, not recorded in a Wayfinder source record:
 
