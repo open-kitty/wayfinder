@@ -7,6 +7,11 @@ updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, events, core, status, continuity, override, reconciliation, concurrency]
+audience:
+  - profile: architect
+    guidance_text: Evidence and design alternatives for the override and continuity work ADR-0008 defers. Start with section 4, then sections 6 and 7. Nothing here is decided.
+  - profile: kitty-maintainer
+    guidance_text: Observations about Events #331 and Core's merge paths at pinned commits are in sections 1 and 3, offered for you to weigh; none is a condition on landing.
 related:
   - research
   - research/operation-event-horizon
@@ -20,8 +25,10 @@ related:
 
 # A reconciliation event for diverging status records, December 2026
 
-*Research evidence, 18 December 2026. Evidence and advice, not
-architecture and not a decision. The view is the record of progression
+*Research evidence, 18 December 2026. Evidence and design alternatives,
+not architecture and not a decision. Written for the Operator and the
+Architect, who decide, and for the maintainers of Events and Core, who
+weigh the observations. The view is the record of progression
 between operational coordination and Events, the allocation proposed in
 [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md).*
 
@@ -40,7 +47,7 @@ five alternatives:
 - (e) a deterministic rule in the fold.
 
 During the first Op the operator decided that Events #331 waits for
-this report. On reading it, the Captain directed that #331 proceeds on its
+this report. On reading it, the Operator directed that #331 proceeds on its
 own path and that the research continues (section 1).
 
 **Extended the same day.** A second Op (`researcher-robbie`, invocation
@@ -94,7 +101,7 @@ architecture.
 
 ## 1. Events #331 and the interim direction
 
-**The Captain's direction on #331.** Relayed by the Custodian Lab
+**The Operator's direction on #331.** Relayed by the Custodian Lab
 dispatcher, 18 December 2026, about 08:40 UTC. It is not recorded in a
 Wayfinder source record.
 
@@ -271,7 +278,7 @@ open.**
 
   The concern that keeping rejections forced would make force routine
   is about a line already crossed. Keeping rejections forced is the
-  Captain's interim arrangement (section 1), not a ratification of what
+  Operator's interim arrangement (section 1), not a ratification of what
   force means. I: it protects the lane outcome, not G4 or G5, and it
   leaves ADR-0008 §6's distinction between a flag and an authorised
   decision for the deferred override work.
@@ -431,7 +438,7 @@ that only grows, and they are removed before the fold.
 
 ## 4. The four distinctions
 
-Following the Captain's direction, this section separates four things:
+Following the Operator's direction, this section separates four things:
 
 1. **Detection** of divergent recorded progression.
 2. **Resolution** of the underlying operational disagreement.
@@ -596,7 +603,7 @@ Domain lens, round 2. Quotes [Verified] where marked.
   [ADR-0009](../../adr/0009-discover-the-operational-capability-before-its-software-realisation.md),
   which is accepted: discover the capability first.
 
-## 6. Design alternatives for the Captain and the Architect
+## 6. Design alternatives for the Operator and the Architect
 
 A plain list for consideration before any implementation is
 commissioned. It is not ranked, and it recommends none. They are not
@@ -677,10 +684,10 @@ lenses. This is an observation of where change would fall, not a plan.
 - **Nothing here affects Charter.** The transition parity corpus is
   untouched if no legality is added.
 
-## 7. Constraint questions for the Captain and the Architect
+## 7. Constraint questions for the Operator and the Architect
 
 1. **Which consequential decisions may be set aside without trace
-   (Captain).**
+   (Operator).**
    - **Scenario:** the interim arrangement means a forced rejection
      sets aside a concurrent approval without trace.
    - **Guarantee:** the direction says convergence must not silently
@@ -707,7 +714,7 @@ lenses. This is an observation of where change would fall, not a plan.
    - **Question:** G3 across clones is an arrangement's guarantee. Which
      arrangement declares it for the record of progression, and does
      it declare a witness that detects across clones?
-6. **When to reopen (Captain).**
+6. **When to reopen (Operator).**
    - **Question:** is "Core stops forcing rejections, or moves its pin
      to 13" the trigger for taking this up again?
 7. **Scope (Architect).**
@@ -784,7 +791,7 @@ Each lens's decisive findings, and what this page did with them.
 | Opposed | Writers will skip the record, so a default rule is still needed | Accepted. Answered by surfacing, not by a winner rule |
 | Opposed | The record is force with a new name; fold it into the override work | Recast as alternative C4; round 2 adds that supersession without validated authority is force with targets |
 | Opposed | The auto-rebase union skips the fork check | Accepted, verified; reachability kept as H |
-| Opposed | Keep forcing rejections only as an interim measure | Overtaken by the Captain's interim direction (section 1); the observation that force is already routine stays |
+| Opposed | Keep forcing rejections only as an interim measure | Overtaken by the Operator's interim direction (section 1); the observation that force is already routine stays |
 | Core | A refusal leaves only our side in the file, so the obvious commit drops theirs | Accepted, verified in code; the repro is the delegate's |
 | Core | A repair written as a lane transition depends on the fold version | Accepted; it qualifies the re-issue option in section 1 |
 | Core | The home is a governed command, not the merge driver | Recast as resolution alternatives R2 and R3; no command is proposed |
