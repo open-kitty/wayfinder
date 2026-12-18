@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -58,7 +58,7 @@ the authority for each operational fact is on
 | **Delivering guidance to the performer** | Prepares the answer on what applies, and authored material a performer may use, in the form this performer takes, in proportion to this attempt and the harness, never silently omitting a consequential obligation and naming what it could not express or left out ([harness adaptation](#harness-adaptation)). | Nothing. | Nothing; all it produces is derived, and says what it was derived from. | Deciding what applies. The performer-neutral answer exists without it. Starting, coordinating or recording work. Making what it prepares available in an environment, which is environment provisioning ([D3](#three-responsibilities-around-native-delivery)). |
 | **Providing places to work** | Provides a place to perform, isolated where that is wanted and not otherwise. | Nothing about the work. | That an environment exists, and for whom. | Anything that must outlive the environment. |
 | **Custody of contributions and results** | Holds what work produced, in the Target and Contribution roles. Applies conditional effects. Answers what is held and whether named content is present. Keeps holds. Carries out retirement. | To refuse an effect, a hold or a retirement, with the reason. | What each destination holds now; contribution identity; holds; that a retirement happened and where the content went. | Acceptance, incorporation and retirement decisions. Reconciliation. The meaning of coordination entries. |
-| **Operational record** | (Three-way reading; under the other, custody keeps these facts and this row states only what must be kept.) Keeps operational facts in the Coordination role: accepts an attributable entry, preserves it, checks it against the witnesses it holds, answers what was recorded and what is open. | Whether an entry is admissible. Nothing about work. | That a fact was recorded, by whom and when; the integrity of the record. | The meaning of a fact, which stays with its author. Progression: **Decided** ([disposition of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon.md), D-2), the record's keeper "does not independently determine the legality of Mission-specific lifecycle transitions". Dispatch. |
+| **Operational record** | (Three-way reading; under the other, custody keeps these facts and this row states only what must be kept.) Keeps operational facts in the Coordination role: accepts an attributable entry, preserves it, checks it against the witnesses it holds, answers what was recorded and what is open. | Whether an entry is admissible, and whether the recorded history is consistent: "A → B" followed by "C → D" "is inconsistent unless an intervening transition establishes C" (**Decided**, [direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), as relayed and confirmed). Nothing about work. | That a fact was recorded, by whom and when; the integrity and consistency of the record. | The meaning of a fact, which stays with its author. Progression: **Decided** ([disposition of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon.md), D-2), the record's keeper "does not independently determine the legality of Mission-specific lifecycle transitions"; whether a move was permitted is coordination's ([legality and the consistency of the record](./domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)). Dispatch. |
 | **Awareness and presentation** | Tells a named addressee what they need to know. Shows standing in the reader's terms, with source and age. Puts choices to people in a form they can judge. | Nothing. | Nothing; all of it is derived and says so. | Any state. General distribution of events: no collaboration needed it. |
 
 Notes on the table:
@@ -199,6 +199,98 @@ event. The exchanges, with their semantic contracts, are in the
 [collaboration view](./domain/collaboration-catalogue.md#principal-interactions);
 three are drawn in full as
 [worked collaborations](./domain/information-ownership.md#worked-collaborations).
+
+### An interface built on the record and Charter
+
+**Decided**
+([direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+part 2, as relayed and confirmed): "A community-built UI may
+independently consume Charter and the event ledger." *Candidate*, this
+page's reading of it against the table: such an interface is a realisation of *Awareness and
+presentation*, assembled by whoever builds it: it reads the *Operational
+record* and asks *Establishing what applies*, each directly, and puts
+the two together for its own readers. An interface is one kind of
+consumer of the record. Its builder composes it from existing
+capabilities, as in product composition among the
+[three responsibilities around native delivery](#three-responsibilities-around-native-delivery);
+it is not a new responsibility. "Consumers may independently consult
+multiple capabilities" was already **Decided**
+([domain hub](./domain/README.md#what-each-concern-answers-for-and-what-it-does-not)).
+
+```mermaid
+flowchart LR
+    APP["Establishing what applies<br/>(Charter)"]
+    REC["Operational record"]
+    COO["Coordinating work<br/>decides legality"]
+    UI["A community-built interface<br/>Awareness and presentation,<br/>composed by its builder"]
+    PPL["Its users"]
+
+    REC -- "recorded facts, in established order,<br/>each naming its definition" --> UI
+    APP -- "definitions, descriptions of states,<br/>the active Charter, what applies" --> UI
+    UI -- "progress, history and context,<br/>in the reader's terms" --> PPL
+    PPL -. "an operational action, if offered" .-> UI
+    UI -. "a request to act" .-> COO
+    APP -- "the definition and what applies" --> COO
+    COO -. "the resulting fact" .-> REC
+
+    classDef charter fill:#c18a32,color:#fff,stroke:#986c26
+    classDef operational fill:#16877d,color:#fff,stroke:#12665f
+    class APP charter
+    class COO operational
+```
+
+*An interface reads the record and Charter directly and writes neither.
+Where it offers an action, the request goes to coordination, which
+consults what applies, decides, and has the outcome recorded. Nothing
+stands compulsorily between the interface and what it reads. No backend,
+gateway, transport, call direction or component is shown; the dashed
+edges are used only where the interface offers actions.*
+
+What the interface can give its users, in the direction's words, and
+where each comes from:
+
+| "This allows it to provide" | Read from |
+|---|---|
+| "Undertaking and work-package progress" | The record |
+| "Recorded state and historical progression" | The record; reconstructed by the interface ([five things about history](./domain/decisions-and-operational-history.md#five-things-about-history)) |
+| "Meaningful lifecycle and state descriptions" | Charter, for the definition the fact names |
+| "Applicable guidance and governance" | Charter ([asking what applies](./domain/collaboration-catalogue.md#2-asking-what-applies)) |
+| "Visibility into the active Charter" | Charter |
+| "Historical context associated with recorded execution" | Both: the fact names its definition, and Charter says what that reference named ([X-76](./domain/collaboration-catalogue.md#2-asking-what-applies)) |
+
+Four things hold for it, each in the direction's words or following
+from it:
+
+- **Two definitions, kept apart.** "Distinguish the definition under
+  which an undertaking was executed from governance currently applicable
+  to its ongoing execution." The first is named by the recorded fact;
+  the second is what Charter answers now. *Candidate:* an interface
+  makes clear which of the two it is showing.
+- **It decides no transition.** "Where the UI allows users to initiate
+  operational actions, it invokes an appropriate operational
+  coordination capability. The UI does not independently establish
+  transition legality." Reading the record confers no authority over
+  progression
+  ([performing is not deciding](#separations-the-boundaries-protect)).
+- **Charter's absence limits meaning, not the record.** "The absence or
+  unavailability of Charter may limit contextual interpretation. It does
+  not intrinsically invalidate otherwise readable event records."
+  *Candidate:* without it, an interface can still show what was
+  recorded, by whom and when, and says what it cannot interpret rather
+  than leaving a reader to guess.
+- **Nothing is prescribed between them.** "Do not prescribe a dedicated
+  UI backend, API gateway, orchestration service or compulsory mediation
+  through Core." An interface's builder may still choose one for their
+  own reasons; it is then theirs, and derived
+  ([INV-04](./invariants.md#inv-04-presentation-holds-no-authoritative-state)).
+
+The exchanges are those of interaction 7, with the queries of
+interaction 2, in the
+[collaboration view](./domain/collaboration-catalogue.md#7-making-work-intelligible-and-asking-for-attention).
+*Evidence, not direction:* the Events repository's read service is
+described there as one "whose intended consumers are user- and
+community-built UIs"
+([observed implementation](./observed-implementation.md#transition-authority-incumbent-and-interim)).
 
 ## Separations the boundaries protect
 

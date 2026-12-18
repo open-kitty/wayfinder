@@ -2,7 +2,7 @@
 title: Information ownership and worked collaborations
 description: "Who is the authority for each operational fact, who may change it and where it lives, with three worked collaborations as sequence diagrams."
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, information-ownership, authority, collaboration, sequence-diagrams, intended-architecture]
@@ -181,6 +181,9 @@ work context becomes the concern that outlives coordination arrangements
 and execution environments. Whether the keeper of facts needs to judge
 whether an entry is admissible, and which reading places that judgement
 more naturally, is among what the first implementation should test.
+Narrowed since: the keeper establishes the consistency of the recorded
+history and does not judge legality
+([legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)).
 
 ## Worked collaborations
 

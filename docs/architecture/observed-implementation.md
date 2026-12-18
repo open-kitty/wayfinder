@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -14,6 +14,7 @@ related:
   - ref: context/architect-response-2026-11-29-strategic-design
     note: Section 4 rules that implementation descriptions belong outside Wayfinder.
   - adr/0003-wayfinder-scope-authority-and-views
+  - context/architect-direction-2026-12-18-event-horizon-reconciliation
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
     title: Consolidated writeup of the architecture recovery investigation
@@ -71,7 +72,46 @@ architecture, which is on
 |---|---|---|
 | **Intended** | Operational coordination interprets the definition and decides legitimacy; the record's keeper records | **Decided**, 17 December 2026 |
 | **Incumbent** | One software-development Work Package lifecycle, written down six times across four repositories and kept agreed by a pinned revision, a parity corpus and a test. The coordinating software decides from a hard-coded machine that takes no Mission Type, and takes its state vocabulary from the event package; the event package and its two services each hold a copy of the machine. A custom state name is refused by the coordinating software first, and one such row in a status log makes the Mission unreadable | *Observed* by [Operation Event Horizon](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/findings.md) at its pinned revisions and with its limits: Charter and Java were not executed. "Its current implementation of transition legality is a remnant of the former SaaS architecture and is intended for retirement" ([cover note](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md#1-cover-note)) |
-| **Interim** | The bounded correction of the incumbent transition machinery in the Events repository (its issue 331) proceeds. "The interim Events transition corrections are not evidence that Events owns transition legality in the intended architecture." "Do not extend its duplicated semantics into Java." Its duplication "ends when the operational responsibility is correctly realised" | **Decided** as an interim arrangement by the same record. The correction itself was not assessed by the research |
+| **Interim** | The bounded correction of the incumbent transition machinery in the Events repository (its pull request 331) proceeds. "The interim Events transition corrections are not evidence that Events owns transition legality in the intended architecture." "Do not extend its duplicated semantics into Java." Its duplication "ends when the operational responsibility is correctly realised" | **Decided** as an interim arrangement by the same record. The correction itself was not assessed by the research |
+| **Interim, reshaped on 18 December 2026** | The correction, [pull request 331](https://github.com/open-kitty/spec-kitty-events/pull/331) of the Events repository, is reshaped "around the removal of the rollback exemption rather than introducing additional lifecycle-specific rules". Its D3 (the fold adjudicates terminal-lane admissibility) and D4 (the fold's rollback predicate reads `force` for `for_review → planned`) "are withdrawn"; "Option A remains an interim reduction of legality checking"; "both Java folds are to receive the equivalent removal". "Historical forced repairs and migration seeds remain provisionally supported. The affected replay case requires investigation of its intended guarantee" | **Decided** as the interim implementation direction ([direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), part 3, as relayed and confirmed), "not as the completed realisation of Event Horizon" |
+
+A *fold* is the code that reduces a status history to a current state;
+the *rollback exemption* is the exemption of review rollbacks from the
+check that a move continues the state the history last established.
+*This page's reading, not a decision:* removing the exemption subjects
+rollbacks to the record's consistency check like any other move, with
+forced repairs and migration seeds still excepted for now; that check
+is the record's own concern
+([legality and the consistency of the record](./domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record));
+D3 and D4 were rules about what states mean. Giving the Java folds the
+same removal takes duplicated semantics out of Java rather than
+extending them into it, and is read as consistent with "Do not extend
+its duplicated semantics into Java".
+
+*Reported evidence, not verified here.* The Custodian Lab's latest
+findings, as the direction of 18 December 2026 relays them: "Both Java
+folds and the Python implementation contain overlapping transition
+semantics." "Removing the rollback exemption, while retaining
+forced-repair and migration-seed handling, changed none of 4,268 work
+packages across 874 Core logs." "One of eleven package replay tests
+changed, involving three work packages in a migration-seed authority
+case." "Fully strict continuity changed 50 work packages and requires
+additional design decisions." The pull request, read on 18 December 2026
+at head `603bc08f`, reports a replay of the same 874 logs and 4,268 Work
+Packages for its earlier fold, and says that "Up to 12.0.0, rollbacks
+were exempt from continuity whatever their `force`"; the four findings
+above are not in it as read. Their method and pins are the Lab's.
+
+*Divergence, observed and not legitimised.* The same pull request
+describes three folds of one status history: the Python package's, the
+Events read service's and the Events write service's, the last two in
+Java. On some logs they reduce one Work Package to different states, and
+"Nothing in CI flags the divergence". The read service is the one "whose
+intended consumers are user- and community-built UIs". That several
+readers each carry transition rules, and disagree, is the duplication
+the intended architecture retires; it is not a model for an interface
+that reads the record
+([an interface built on the record and Charter](./logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 
 Worth keeping from the incumbent, by the
 [research disposition](../context/architect-disposition-2026-12-17-event-horizon.md):

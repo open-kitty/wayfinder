@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -370,7 +370,7 @@ interrupt unrelated release or overhaul work."
 | **Qualification** | **Decided**: materially different lifecycles are demonstrated. Reproducing the nine-lane software-development machine from a definition is not enough. [AS-11](../architecture/acceptance-scenarios.md) is the illustrative case |
 | **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated |
 | **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2) |
-| **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)) |
+| **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)). On 18 December 2026 it was reshaped around removing the rollback exemption, with the same removal in both Java folds, "not as the completed realisation of Event Horizon" |
 | **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service" |
 | **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)) |
 
@@ -386,8 +386,11 @@ legality, guards or adjudication." And the definitions are executable
 definition, not a faithful interpreter of one.
 
 **Candidate**, this page's reading of what the undertaking would have to
-settle first: where record-level continuity ends and legality begins in
-today's reducers; the representation of a progression fact and of an
+settle first: how today's reducers are divided between record-level
+continuity and legality, the line itself being drawn in principle by the
+[direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md);
+the record-level semantics for missing predecessors, duplicates,
+competing writes and historical recovery; the representation of a progression fact and of an
 override; how readers that compile against the closed state list are
 carried over; and when the coordinating software stops asking the event
 package's validator anything. They are on the

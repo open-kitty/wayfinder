@@ -2,7 +2,7 @@
 title: "ADR-0008: Operational coordination decides transitions; Events records them"
 description: "Proposed - lifecycle definitions are executable; operational coordination interprets them and decides transitions; Events records without adjudicating."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: ADR
 kind: ADR
 tags: [lifecycle, transition-authority, events, core, charter, open-packs, mission-type, authority]
@@ -13,6 +13,8 @@ related:
     note: D-1b agreed, declared terminal outcomes, contextual decomposition, what is deferred. Relayed; confirmed by the operator in the recording session.
   - ref: context/architect-disposition-2026-12-17-event-horizon
     note: The research disposition, D-1 to D-8. Relayed; confirmed by the operator in the recording session.
+  - ref: context/architect-direction-2026-12-18-event-horizon-reconciliation
+    note: A later direction, noted under Status; record consistency apart from legality, community-built interfaces, the reshaped interim correction.
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - adr/0006-component-contracts-and-semantic-authority
@@ -66,6 +68,33 @@ does:
 | How the accepted records read | Decision, section 9 | The drafting session's reading, as that section says. No standing of its own |
 | Experimental findings | Evidence | What was observed, at stated revisions, with stated limits. Evidence, never intended architecture |
 | Deferred and undecided | Not decided here | Not decided by this record |
+
+> [!NOTE]
+> **Note, 18 December 2026.** A later direction, the
+> [reconciliation direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md)
+> (as relayed and confirmed), bears on this record. The text below is
+> left as drafted; this note decides nothing and accepts nothing.
+>
+> - It restates section 3: Events is to "establish consistency of
+>   recorded state", and "must not independently determine whether an
+>   operational transition is permitted". It draws the line between
+>   record-level continuity and legality. This answers in
+>   principle the item "Where record-level continuity ends and lifecycle
+>   legality begins" under *Not decided here*, and bears on the risk
+>   "Continuity grows back into legality". What the record does about
+>   missing predecessors, duplicates, competing writes and recovery stays
+>   open
+>   ([operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)).
+> - It adds that a community-built interface "may independently consume
+>   Charter and the event ledger", and that where it offers actions it
+>   "invokes an appropriate operational coordination capability"
+>   ([logical architecture](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)).
+> - It reshapes the interim correction of section 8 (Events pull request
+>   331) around removing the rollback exemption
+>   ([observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
+>
+> Whether the record is revised to carry this before acceptance is the
+> Architect's to say.
 
 ## Context
 

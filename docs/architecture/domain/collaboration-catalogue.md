@@ -2,7 +2,7 @@
 title: Collaboration view and catalogue
 description: Who collaborates with whom in coordinated work, the kinds of exchange, what a semantic contract states, and ten principal interactions with their contracts and exchanges.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, contracts, candidate, intended-architecture]
@@ -26,6 +26,8 @@ related:
     note: Decision 2 separates semantic collaboration contracts from technical interface and transport contracts.
   - ref: context/architect-answers-2026-12-12-first-assembly
     note: The direction on silence, takeover and exclusivity and on reporting what a reconciliation replaced, marked Decided in interactions 4, 5 and 10.
+  - ref: context/architect-direction-2026-12-18-event-horizon-reconciliation
+    note: Record consistency apart from legality, and interfaces that read the record and Charter directly; interaction 7 and X-04.
 sidebar:
   order: 10
 ---
@@ -427,7 +429,13 @@ the contracts above are read within that boundary.
 - **Purpose.** Lets people see what is happening and where they are needed,
   in their own terms.
 - **Responsible.** Operational awareness. It decides nothing and weighs
-  nothing.
+  nothing. Whoever keeps the record answers for its integrity and
+  consistency, not for the legality of what it records (**Decided**,
+  [direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+  as relayed and confirmed). A community-built interface "may
+  independently consume Charter and the event ledger" (**Decided**, same
+  direction); *Candidate:* it then plays the part of awareness
+  ([an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 - **Meaning.** Everything going out is derived from what happened and is
   never a competing authority for it. An answer about the present must not
   claim continuing validity or availability it cannot support
@@ -439,10 +447,20 @@ the contracts above are read within that boundary.
   should be able to tell that an answer is stale or partial. What the
   history may be relied on for is
   [on the worklist](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
+  **Decided** (same direction): Charter's absence "may limit contextual
+  interpretation" and does not invalidate "otherwise readable event
+  records", and the definition work was carried out
+  under is kept apart from governance that applies now
+  ([an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
+  *Candidate:* an action offered to a reader reaches coordination as one
+  of the existing commands, such as a referral for a decision (X-10), an
+  authorised intervention (X-34) or a decision to accept (X-53), however
+  it is carried; reading decides nothing, and the interface establishes
+  no legality by sending it.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-04 | Change in where work stands | Operational coordination → operational awareness; strategic coordination | Fact | A Work Package, or the coordination of an Undertaking, moved or was refused a move, and the move was established as legitimate. Who establishes it is **Decided**: operational coordination, against the definition it interprets; whoever records the fact answers only for the record ([disposition of 17 December 2026](../../context/architect-disposition-2026-12-17-event-horizon.md), D-2 and D-3). **Decided** ([agreed design](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)): the fact carries "attributable outcomes and relevant context, including a reference to the executable definition", and its state names are "open identifiers rather than a mandatory global lane enum". Its exact representation "remain[s] design work". |
+| X-04 | Change in where work stands | Operational coordination → operational awareness; strategic coordination | Fact | A Work Package, or the coordination of an Undertaking, moved or was refused a move, and the move was established as legitimate. Who establishes it is **Decided**: operational coordination, against the definition it interprets; whoever records the fact answers only for the record ([disposition of 17 December 2026](../../context/architect-disposition-2026-12-17-event-horizon.md), D-2 and D-3). **Decided** ([agreed design](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md)): the fact carries "attributable outcomes and relevant context, including a reference to the executable definition", and its state names are "open identifiers rather than a mandatory global lane enum". Its exact representation "remain[s] design work". **Decided** ([direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), as relayed and confirmed): a history in which "A → B" is followed by "C → D" "is inconsistent unless an intervening transition establishes C", and detecting that is the record's, not whether a move was permitted; when and how it is checked is subject to the record-level semantics still open ([legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)). |
 | X-05 | Impediment | Operational coordination → operational awareness; whoever can remove it | Fact, told as a notification | Something prevents progress. |
 | X-26 | Readout | Operational awareness → people and programs; strategic coordination | Query: the answer, or a notification when unasked | "Where does this stand now?", answered in the asker's terms. A derived view. |
 | X-55 | Account of what happened | Whoever keeps the history → any participant | Query | "What happened to this work, and what was decided, by whom?" |
@@ -643,6 +661,8 @@ the contracts above are read within that boundary.
   for the Charter exchanges X-36 to X-50.
 - [Commission of 16 December 2026](../../context/architect-direction-2026-12-16-operation-native-kitty.md) and the
   [disposition of the same day](../../context/architect-disposition-2026-12-16-native-kitty.md), D2 to D4, for X-81 and X-82.
+- [Reconciliation direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+  parts 1 and 2, for interaction 7 and X-04.
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
   for the invariants and journeys the contracts draw on.
 - How this page was reconciled, the pages folded into it and
