@@ -1,5 +1,5 @@
 ---
-title: Commission and approval of Operation Living Blueprint
+title: "Operation Living Blueprint: commission, as relayed"
 description: "The commission of 2026-12-18 by the Architect and the Architect's delegate: formalise the Agentic Learning Scaffold and its operational variation as recommended practice. Relayed."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
@@ -15,7 +15,7 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
-# Commission and approval of Operation Living Blueprint
+# Operation Living Blueprint: commission, as relayed
 
 > [!NOTE]
 > **Source record, relayed.** "Operation Living Blueprint", dated 18
@@ -43,7 +43,8 @@ related:
 > answered. Until it records an answer, nothing is approved.
 >
 > This page ratifies no page and accepts no decision record. It is not
-> edited to track later decisions.
+> edited to track later decisions. The one planned edit is entering the
+> operator's answer under [Confirmation](#confirmation).
 
 ## The commission
 
