@@ -21,8 +21,11 @@ related:
 and was delivered to the Captain. It was not published at the time; the
 Captain asked for it to be contributed here on 18 December 2026. Below this
 note the text is the delivered report, except that its own first-level
-title is replaced by this page's (the delivered file's SHA-256 is
-`7c38fe00c73ca605cfa0df24a0e86bcca6c7e02cbb551f126f458b6c113b8b3d`). Its
+title, "Operation False Dawn: operational fidelity in the Custodian Lab
+environment", is replaced by this page's. The delivered file's SHA-256 is
+`7c38fe00c73ca605cfa0df24a0e86bcca6c7e02cbb551f126f458b6c113b8b3d`: that
+title as a first-level heading, a blank line, then the text below this note
+reproduce it. Its
 designations ("the Captain", "the dispatcher", session codes) are kept as
 written; section 0 explains them. The scratchpad path in section 14 was the
 investigator's and was not kept, and section 14's "not committed, pushed or
