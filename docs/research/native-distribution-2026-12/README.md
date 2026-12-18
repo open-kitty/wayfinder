@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Native distribution of the Java services, and the macOS build
-description: "What dropping an explicit macOS native build and check would gain and lose, and whether GraalVM native-image is still the right way to distribute the Charter and Events services. Evidence, measurements and constraint questions; no decision."
+description: "Dropping the macOS native build and whether GraalVM native-image still fits the Charter and Events services: evidence, measurements and the Operator's relayed answers."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -18,13 +18,13 @@ related:
 
 *Research evidence, 18 December 2026. Architectural view: deployment
 (physical) view of the services Core launches. Evidence and advice for a
-decision that is the operator's; it decides nothing. Every statement is
+decision that is the Operator's; it decides nothing. Every statement is
 labelled **observation**, **interpretation**, **hypothesis** or
 **proposal**. Commissioned by the Custodian Lab dispatcher; one research
 session and four subagents it started, so not independent corroboration
 ([limits](#limits-and-independence)).*
 
-**The question, as asked.** The operator (the Captain), 18 December 2026,
+**The question, as asked.** The Operator, 18 December 2026,
 about 07:25 UTC, relayed by the dispatcher: *"Well, first I'd like to know
 the trade-off of dropping explicit macOS support. We moved to Java to
 ensure cross-compatibility across operating systems. Graal VM was selected
@@ -91,15 +91,15 @@ verbatim, with dispositions).
   - where a macOS binary is built;
   - how often it is checked.
 
-## The operator's answer (relayed)
+## The Operator's answer (relayed)
 
-**First answer, relayed by the dispatcher.** The operator (the Captain)
+**First answer, relayed by the dispatcher.** The Operator
 answered on 18 December 2026, at about 08:10 UTC, in the Custodian Lab
 dispatcher's session (`session_01JuXv6cg26yznKQNC1qFdou`):
 
 > "Option C for now, we can add it in once the ecosystem advances."
 
-**The clarification.** The operator gave it directly to the Events session
+**The clarification.** The Operator gave it directly to the Events session
 working on Events #353, at about 08:19–08:20 UTC. That session relayed it
 verbatim to the dispatcher, and the dispatcher relayed it here. It is not
 taken from a source record.
@@ -114,13 +114,50 @@ taken from a source record.
 > No fixed release milestone or arbitrary cost threshold is required. Record the decision and its rationale rather than introducing another decision framework.
 > Qualify the supported JAR journey and proceed.
 
+**The revised direction for Charter.** The Operator revised the direction
+for Charter in the dispatcher's session at about 09:10 UTC, 18 December
+2026. The dispatcher relayed it here; it is not taken from a source record.
+The elisions are the dispatcher's.
+
+> "Retire the GraalVM native-image build and associated native release machinery across all platforms, rather than merely excluding macOS. The JVM distribution is sufficient for our current intended consumer journeys. Qualify those journeys and document the Java prerequisite. … Retain the native distribution research in Wayfinder as architectural knowledge. We may revisit native compilation when demonstrated consumer needs or deployment constraints justify the investment. Do not introduce alternative packaging machinery using jlink, AOT caches, bundled runtimes or compatibility layers. … The objective is a useful, reliable, releasable Charter service. Native compilation is not an objective in itself."
+
+> "Preserve the research, retire the machinery."
+
+**Scope.** Which direction governs which service:
+
+- **This revision applies to Charter.** For the Charter service it goes
+  beyond option C, to option E without jlink: the jar on a user-supplied
+  Java on every platform. It also rules out options D and F, and the
+  jlink and AOT-cache forms measured on this page.
+- **The Events services are governed by the option C clarification
+  above:** the macOS native asset is dropped, and the other native targets
+  are kept. That holds unless the Operator extends this revision to them.
+
+**Consequences for Charter (interpretation).**
+
+- **For users.** On every host, the Charter service starts as the jar and
+  needs Java 25. The measured first answer is 4.1–4.6 s at 300–345 MB, on
+  linux-x64.
+- **For P1, P2 and P5.** For Charter they are given up on every OS. P3
+  and P4 hold, because a jar is one pinned file. P2 is still met under
+  NFR-001's 5 s, but with a margin of under 1 s on the hardware measured.
+- **For the release-margin record.** Questions 1 and 2 of #80 lose their
+  Charter native subject. Question 2's cache rule still applies to the jar
+  build.
+- **For Core.** No code change is needed: a pin with only a `jvm` asset
+  selects the jar on every host (`service_hosts.py:52–58`). The companion
+  wheel's platform wheels would carry no Charter binary.
+- **For the records.** Charter's own records are its repository's to
+  amend, and are not changed here: ADR-0046 decisions 4 and 5, ADR-0060,
+  and the ADR-0079 timeout decision.
+
 **A correction to the first version of this section.** It read "for now"
 as an *interim* decision. The dispatcher has said that this was its
 misreading. The clarification describes a standing position for the
 present transition, with stated conditions for revisiting and no
 milestone.
 
-**Status.** This page records the operator's answer and approves nothing
+**Status.** This page records the Operator's answer and approves nothing
 ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 The records that fix each release's asset set belong to their
 repositories and are not changed here: Charter ADR-0046 decisions 4, 5 and
@@ -132,7 +169,8 @@ This is interpretation, against the quoted text:
 - **Question 1 (the Mac guarantee): answered.** For the present
   transition, a native macOS executable is not a release requirement. A
   Mac user may run the jar on a supported Java. This applies to both
-  Charter and Events.
+  Charter and Events. For Charter, the revised direction goes further: no
+  native build on any platform.
 - **Question 2 (what "costly" means): answered in substance.** "No fixed
   ... arbitrary cost threshold is required."
   - Native distribution is revisited when demand, deployment constraints,
@@ -176,7 +214,7 @@ not edited here). This is interpretation.
   supported platform with a different distribution format.
 - **What Core's pin consumes:** with no `macos-arm64` asset, the jar. This
   takes no Core code change ([above](#what-core-would-have-to-change-answers-80-question-3-second-part)).
-- **Who decides:** the operator has answered. Whether the guarantee needs
+- **Who decides:** the Operator has answered. Whether the guarantee needs
   the Architect's approval as well remains #80's open point.
 - **#80's Question 1 for macOS:** by #80's own note, the release-margin
   question becomes moot for macOS for as long as no macOS native build is
@@ -225,7 +263,7 @@ commands. P1, and the unstated P5, carry the case for native.
   ([Events ADR-0003 at `7193f17`](https://github.com/open-kitty/spec-kitty-events/blob/7193f17b5679bf9b225f8bd3f107d992d215cf5f/docs/adr/0003-gradle-build-and-service-release-line.md)).
   - A pull request builds native on linux-x64 only. Every push to `main`
     under the service paths, every manual run and every release builds all
-    four targets. The workflow says "macOS slots are scarce" (Captain's
+    four targets. The workflow says "macOS slots are scarce" (the Operator's
     ruling of 2026-12-17, #341;
     [`service.yml`](https://github.com/open-kitty/spec-kitty-events/blob/7193f17b5679bf9b225f8bd3f107d992d215cf5f/.github/workflows/service.yml),
     lines 124–143).
@@ -456,7 +494,7 @@ Notes on the table:
   JDK here had none (JEP 493 linking from the run-time image), so this
   depends on the vendor's build.
 - **Hypothesis.** Events ADR-0003 rejected jlink only by citing "native
-  first". If the operator's constraint is now macOS capacity, a weighed
+  first". If the Operator's constraint is now macOS capacity, a weighed
   comparison of jlink against native would be new information, not a
   repeat.
 
@@ -474,7 +512,7 @@ Notes on the table:
   is room to decide the guarantee (P1 for Macs) first, and the mechanism
   when Core first pins the write or Charter service.
 
-## Constraint questions for the operator
+## Constraint questions for the Operator
 
 These are framed as constraints, not patches. Ownership is suggested, not
 decided.
@@ -492,7 +530,7 @@ decided.
      capacity, and F (a larger runner, at a price) or B (fewer runs) are
      the levers.
    - If capacity must stay at zero, D or C.
-   - *Owner:* the operator.
+   - *Owner:* the Operator.
 3. **May a release publish without one target?** This is G, against
    Charter ADR-0046 decisions 4 and 7 and Events ADR-0003. It trades a
    blocked release for a release in which Macs fall back to the jar.
@@ -500,7 +538,7 @@ decided.
    must its FFM lock be run natively on macOS before release, as
    `NativeSmokeTest` does today? And should the interop test against
    Python's `flock` also run on the native binary?
-   - *Owner:* the Events maintainers, under the operator.
+   - *Owner:* the Events maintainers, under the Operator.
 5. **When.** Decide now, or when Core first pins a service that the CLI
    launches?
 6. **Signing (raised by the consumer lens).** If macOS native stays, is
@@ -510,7 +548,7 @@ decided.
      every release.
    - Signing would add a further macOS-only step.
 
-## Proposals (for the operator to accept, change or reject)
+## Proposals (for the Operator to accept, change or reject)
 
 These are proposals, not decisions.
 
@@ -565,7 +603,7 @@ The four lenses, their findings and the disposition of each are in
   - Charter #800, #801 and #802 and the 18 December ADR-0079 amendment are
     cited through Wayfinder #80 at `6786fe1`, not read first-hand;
   - CI run histories, organisation plan and billing were not read.
-- **Relayed sources.** The operator's words are relayed by the dispatcher,
+- **Relayed sources.** The Operator's words are relayed by the dispatcher,
   not taken from a source record. Decision B is relayed through Parallax.
 - **No CI or release workflow was run** on any repository, and nothing was
   changed in Charter, Events or Core.
