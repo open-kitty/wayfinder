@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Completing the responsibility transfer: a retirement proposal"
 description: "What Core keeps, what Charter and Open Packs have superseded, which guarantees are preserved and by whom, what goes entirely, what obstructs it and in what order, at Core 5bac870 on 17 December 2026. Evidence and advice, not a decision."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, core, charter, open-packs, governance, retirement, saving-grace, mission-type, lifecycle]
@@ -33,6 +33,14 @@ related:
 > rest on the earlier records cited. The squad that contributed was started
 > by this session and is not independent of it
 > ([ledger](./squad-ledger.md)).
+
+> [!IMPORTANT]
+> **Revised on 18 December 2026.** The Captain and K4::Navigator rejected
+> the sequence in sections 5 to 7 below ("The intended 4.0.0 includes the
+> retirement of superseded governance machinery"). Section 9 records the
+> correction, the Captain's answers that followed and the revised,
+> deletion-first sequence. Sections 1 to 8 are kept as written, as
+> history. Section 9 is still evidence and advice.
 
 Pinned revisions: Core `main` at
 [`5bac870`](https://github.com/open-kitty/spec-kitty/tree/5bac870383203d67ca63daaa811595bdd4132e9f)
@@ -358,3 +366,166 @@ Alongside it, not in it:
   blocking guarantees (G-3, G-4, G-5) are blocked on Charter and Open
   Packs, not Core. Core can make its side honest (phase A) but cannot
   finish the transfer alone.
+
+## 9. Revision of 18 December 2026: deletion first
+
+### 9.1 The correction
+
+The dispatching session relayed an architectural correction from the
+Captain and K4::Navigator on 18 December 2026. This page did not receive
+it from the operator directly. Its operative sentences, as relayed:
+
+> "The Captain explicitly rejects R-8 option (b): retaining the incumbent
+> governance implementation in stable 4.0.0 and deferring demolition to a
+> subsequent 4.x release. The intended 4.0.0 includes the retirement of
+> superseded governance machinery."
+>
+> "Released RC9 is the operational instrument, independent of the product
+> under development … The development checkout need not remain a
+> continuously usable substitute for that instrument throughout
+> architectural replacement. Do not introduce compensatory infrastructure
+> merely to maintain the incumbent implementation's operational viability
+> during its retirement."
+>
+> "Prefer actual responsibility removal and replacement over prolonged
+> coexistence."
+
+On the same day the Captain answered four questions in the research
+session directly, quoted verbatim in §9.4. Nothing here marks either the
+correction or the answers as Accepted in Wayfinder's sense. That act
+remains the Architect's (ADR-0001).
+
+### 9.2 How the sequence was re-examined
+
+This page's author wrote the A→E sequence, so it did not re-assess that
+sequence alone. A fresh squad was cast whose lenses were not anchored on
+§5:
+
+- **`implementer-ivan`, demolition first.** It deleted `src/charter` and
+  its ring in a scratch copy of Core at `5b7008c`, took an import census
+  and probed start-up.
+- **`reviewer-renata`, opposed.** It defended each §5 prerequisite. A
+  prerequisite that could not name the consumer guarantee it protects
+  fell.
+- **`architect-alphonso`.** It designed vertical slices qualified after
+  the deletion.
+
+A second, lighter squad then validated the Captain's answer on Mission
+Type provisioning: `architect-alphonso`, `researcher-robbie` and
+`reviewer-renata` (opposed). The dispositions are in the Mission's
+record, `kitty-specs/core-consumes-only-01MA3P9W/research/post-spec-squad.md`
+on Core branch `kitty/mission-core-consumes-only-01MA3P9W`.
+
+### 9.3 What fell, what was kept, and why
+
+**[O]** **#8316 closed the gap that justified preparing first.** Its
+reader loads Open Packs' authored Mission Types unchanged:
+foundation `software-dev`, `research` and `plan`; writing
+`documentation`; and `qa`, at `4e4b2c2`. The extension's "critical path
+… nobody has written it" no longer holds.
+
+**[O]** **The coordination core already imports without `charter`.** On
+the cut copy that covers status, consolidation, mission creation, the
+definition reader, the provider states and the migration ledger and
+registry. What fails is about 24 import sites on the start-up path and
+about 90 files in all, most of them answering "none".
+
+**[I]** **No prerequisite of §5 has to land before the deletion.** Each
+one either ships in the same change, follows as a slice, or falls:
+
+| Item of §2.3, §3 and §5 | Guarantee it protects | Verdict |
+|---|---|---|
+| G-1 migrations | Every supported project can upgrade, and what ran stays auditable | **Kept, changed form.** The tombstone falls: the migration ledger already reports a removed migration's records as retired (`upgrade/ledger.py::retired_records`), as when the 3.2.7 floor was set. The Captain asked for one consolidated 3.2.7 → current migration in place of the seven that import `charter` (§9.4), so the floor stays at 3.2.7 |
+| G-2 incumbent governance without a pointer | A team's authored governance is never dropped silently | **Kept, in the deletion.** It must key on *authored* material: every `init` seeds `activation.yaml`, which therefore marks nothing (observed). The Captain chose refusal with a cleanup and re-initialisation recommendation |
+| G-3 project packs, G-6 the record of what applied, G-11 interview | Real guarantees, but they belong to Charter and Open Packs | **After the deletion, elsewhere.** Deleting the code removes no user files |
+| G-4 organisation floors | Moot for Core: with no local deselection there is nothing to refuse | **Falls** for Core |
+| G-5 commands named in instructions | A performer can run the command an instruction names | **Kept for what Core ships**, plus a thin guidance command (BDtH D-8). The other 84 Open Packs files are Open Packs' to sequence |
+| G-7 review gate binding | A bound gate still runs | **Kept, in the deletion.** The only binding is `in_progress->for_review → spec-kitty-pre-review` (observed). It is lifecycle material, and under R-1 it stays with Core's one configured lifecycle, not with a governance graph |
+| G-8 Op trail | Dispatched work leaves a record | **Kept, in the deletion.** `dispatch --help` fails today with `charter` blocked (observed) |
+| G-9 ungoverned Missions | An ungoverned project can run a Mission | **Kept, in the deletion**, by explicit supply |
+| G-10 maintainers' practices | None for consumers | **Falls** (#8331 landed) |
+| G-12 loud failures | Integrity faults are never treated as "no answer" | Scope conflict goes with the engine; configuration integrity is already kept by #8317 |
+| Leaks: `dispatch`, `charter context`, supplied shadowing built-in | — | **Moot.** No local engine and one source |
+| A1 utilities, X-1 build hook, X-8 gates, X-9 | The build and the start-up | **In the deletion change.** Repository-root resolution and encoding recovery have already moved to `kernel` (`87e2ae84`, `8f0c79d0`) |
+| A4 tombstone | — | **Falls** (see G-1) |
+| *New:* in-flight Missions across the upgrade | Work in progress is never stranded silently | **Kept, in the deletion.** The Captain's answer is quoted in §9.4 |
+
+### 9.4 The Captain's answers of 18 December
+
+Given verbatim to the research session.
+
+1. **Migrations:** "See if we can write a single, consolidated 3.2.7 to
+   current migration, note there is no 4.0 yet. Unless we commit to
+   4.0.0rc9 -> 4.0.0 as the next sequence and update the project version
+   accordingly." [O] Seven migrations import `charter`, at target versions
+   3.2.6rc1 to 4.0.0rc8. All of them transform incumbent governance
+   state. Core's version is `4.0.0rc10`.
+2. **In-flight Missions:** "Warn the operator, do not proceed until they
+   have decided. Either: wait until in progress work is completed, then
+   upgrade. OR: upgrade and see if the in-flight work can be salvaged."
+3. **Authored incumbent governance:** "Refuse, point out the error,
+   recommend a cleanup + re-initialization."
+4. **Where software-dev comes from:** "install and register the
+   foundation + software packs after starting the charter service … the
+   charter service needs to ship with an installer that loads the latest
+   foundation pack by default, rather than make the cli responsible for
+   that."
+
+**The squad's validation of answer 4** (evidence and advice): the
+reasoning holds, with qualifications.
+
+- **[O] The allocation is already Decided.** Wayfinder's intended
+  product composition
+  ([candidate realisations](../../architecture/candidate-realisations.md#the-intended-product-composition),
+  Decided, closeout of 14 December) gives "product composition, service
+  provisioning and initiation of offering registration" to the Spec Kitty
+  aggregator, and says "Only the foundational pack is registered by
+  default." The installer is therefore the aggregator's, product
+  composition. It may ship with Charter's release ("a new repository … is
+  not inherently required"), but it is not behaviour of the Charter
+  service. That keeps a bare service neutral (D-10; Charter ADR-0086).
+- **[O] Nothing does this today.** Charter ships no pack installer and no
+  seeding; packs are placed by hand (BDtH extension §8). No Mission Type
+  is in force on a fresh activation (Charter ADR-0053 d10).
+  `software-dev` lives in the foundation pack (Charter ADR-0048 d13), so
+  "foundation + software" is one pack.
+- **[P] Registering is not establishing.** An initial Charter is adopted
+  explicitly, for instance through a preset (the closeout, Q8).
+- **[P] "Latest" should mean latest at install.** It should be recorded
+  in Charter's lockfile, and a later move should be reported as a
+  governance change, never applied silently (Charter ADR-0085; D-3).
+- **[I] The ungoverned path is unaffected and still needs explicit
+  supply.** An operator-named copy into the project, with no bundled
+  default and no fetching, is consumption, not offering (D-1a).
+
+### 9.5 Revised sequence
+
+| Step | Content | Qualified by | Must for 4.0.0 |
+|---|---|---|---|
+| **1. The cut** | **Delete** `src/charter` and its ring, the built-in pack pin and the build hook. **Move** the remaining utilities. **Edit** the gates and the package list in the same change. **Add**: the consolidated migration retiring the seven; refusal of authored incumbent governance; the upgrade stop for in-flight Missions; the configured review-gate binding; `dispatch` without the engine | A wheel builds and installs. Nothing references the deleted package. Projects at 3.2.7, rc8 and rc9 upgrade. The coordination suites pass with only tests of deleted code removed | Yes |
+| **2. Ungoverned Mission** | Explicit supply of a definition at `init` or later; the recorded definition is the only input | The full journey on Open Packs `software-dev`, with no pack bundled | Yes |
+| **3. Native delivery** | Core-owned command shells; step guidance from the recorded definition; a thin guidance command | Every configured harness gets working commands with no pack present | Yes |
+| **4. Definitions executed as written** | Refuse fields the executor does not act on, a declared lifecycle among them; read capabilities from the definition | Every current Open Packs type loads; a lifecycle-declaring one is refused | Yes |
+| **5. Governed seam** | The provider states, R-3, the thin guidance command answering from the provider, all against a contract double; #8334 untouched | A double covering the three situations | The seam, yes. End to end against Charter: when a Charter release exists |
+| **Elsewhere** | The aggregator's installer that registers the foundation pack; the project-pack route; the interview's successor; Open Packs dropping the `charter` step | — | Not Core's |
+| **Separate** | Lifecycle transfer (R-1) | — | No |
+
+[I] Steps 1 to 4 can be one Mission (`core-consumes-only-01MA3P9W`, now
+re-specified deletion-first), decomposed into work packages at its plan.
+The first work package is the cut.
+
+### 9.6 Decisions still for the Captain
+
+1. **Version sequence.** Keep `4.0.0rc10` → … → 4.0.0, or commit now to
+   "rc9 → 4.0.0" and set the project version to 4.0.0 pre-releases?
+   Recommendation: keep the rc line until the cut and steps 2 to 4 pass,
+   then cut 4.0.0. The consolidated migration's `target_version` follows
+   whichever is chosen.
+2. **Placement of the installer.** Accept that the default foundation
+   registration is the aggregator's (product composition, possibly shipped
+   with Charter's release), not the Charter service's?
+   Recommendation: yes; it is already Decided in Wayfinder.
+3. **Governed 4.0.0 without a Charter release.** Qualify the governed
+   seam against a contract double, and say so in the release notes?
+   Recommendation: yes; ADR-0007's release conditions still apply to
+   claims of governed support.
