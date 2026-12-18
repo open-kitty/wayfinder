@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Release build margin and the cold-cache rule
-description: "Two open questions and one observation from Charter's native build timing out on its service-v0.1.0-rc.5 tag (Charter PR #800, 18 December 2026): what margin a release build must hold against its timeout, whether 'Gradle cache off' states the guarantee or a proxy for it, and an unrecorded runner constraint. Questions, not decisions."
+description: "Open questions from Charter's rc.5 native build timeout (PR #800): a release build's timeout margin, whether cache-off is a proxy, and an unsourced runner rule. No decisions."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
