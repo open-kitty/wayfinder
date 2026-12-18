@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]

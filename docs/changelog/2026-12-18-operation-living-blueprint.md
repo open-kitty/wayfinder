@@ -71,3 +71,39 @@ related:
   operator's account under a review bypass. Mostly relayed, with what
   GitHub records checked. It does not show event-mediated coordination.
   It also records the review squad's findings and their disposition.
+
+## Review at landing
+
+A review squad from the landing session (procedure
+adversarial-squad-deployment; reviewer-renata, with architect-alphonso as
+the opposed lens on authority) read the change on 18 December 2026. The
+Architect confirmed ADR-0009's acceptance as theirs in the landing session
+on 18 December 2026; the landing comment on the pull request records it,
+with the preparing session in which the earlier answers were given. This
+section approves nothing.
+
+Folded in:
+
+- The handbook page's related note no longer says how its approval
+  "would be" recorded.
+- The research page no longer describes a "(proposed)" navigation label
+  that the ADR-0009 entry does not carry.
+- The `updated` dates of the founding sources and the handbook hub,
+  which this change edits, are brought to 18 December 2026.
+
+Questions for the Architect:
+
+- ADR-0009's Decision says the provisional realisations "are not
+  'native' in the harness-adaptation sense of UCap-29", where the
+  commission asked to "accommodate these native realisations". Is that
+  reading of the commission's word intended?
+- ADR-0009's related note still says "how its approval would be
+  recorded"; the record is accepted, so the lander left it.
+- The glossary row for the Agentic Reasoning Scaffold sits under
+  "Patterns and anti-patterns", whose introduction says none is
+  established, while ADR-0009 now records the pattern as accepted
+  practice. Move, label, or reword the introduction?
+- Does a confirmation recorded in a pull request's own change satisfy
+  ADR-0001 §2's "in the pull request that introduces them" in general,
+  or only here?
+

@@ -26,7 +26,7 @@ related:
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
   - ref: context/architect-commission-2026-12-18-living-blueprint
-    note: The commission that asks for this page, and how its approval would be recorded.
+    note: The commission that asks for this page, and the Architect's answers on it.
 sidebar:
   order: 9
 ---
