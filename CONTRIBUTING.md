@@ -154,6 +154,9 @@ in `docs/` depends on it, and the checks above do not use it
   surfaces and runtime state are ignored (`.gitignore`). The session hooks
   are not set at project level; install them in your own environment if you
   want them, so that contributors without Spec Kitty get no failing hook.
+- If you use Claude Code without Spec Kitty, the orientation in
+  `.claude/CLAUDE.md`'s Spec Kitty block ("run `spec-kitty dispatch`")
+  does not apply to you; `AGENTS.md`, which it imports, does.
 
 ## Who approves
 
