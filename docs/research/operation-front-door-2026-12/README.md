@@ -478,6 +478,13 @@ decisions.
   reached the worklist. They are now
   [referred there](../../plans/open-decisions.md#referred-by-operation-front-door-on-17-december-2026),
   those that concern the reference.
+- **Answers of 18 December 2026.** The Architect answered five follow-up
+  questions ([source record](../../context/architect-answers-2026-12-18-front-door.md)):
+  the commissioning principle reflects the Architect's intended direction,
+  with its rationale in Wayfinder and its operational guidance in Open
+  Packs; one further bounded trial of orientation for a fresh contributor
+  without a knowledgeable commissioner, concluding without a Receptionist
+  if the standing orientation and existing material suffice.
 
 ## 6. What the coordinating session checked itself
 

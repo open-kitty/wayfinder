@@ -1006,7 +1006,7 @@ nothing more.
 | 2 | [Entering and resuming](#entering-and-resuming) | With 1 |
 | 3 | [A native asset that is not a pack component](#a-native-asset-that-is-not-a-pack-component) | Before a Receptionist skill is published |
 | 4 | [The first walk of delivery into a native form](#the-first-walk-of-delivery-into-a-native-form) | When a Receptionist or another native asset is piloted |
-| 5 | [The home and standing of the commissioning practice](#the-home-and-standing-of-the-commissioning-practice) | When open-packs pull request 425 lands or is declined |
+| 5 | [The home and standing of the commissioning practice](#the-home-and-standing-of-the-commissioning-practice) | Decided on 18 December 2026; the form of the Open Packs guidance is left to its review |
 
 ### Orientation on entering work as a concept
 
@@ -1046,12 +1046,15 @@ appended prompt as in the trials.
 
 ### The home and standing of the commissioning practice
 
-**Unclear:** whether the agreement of 17 December 2026 on "commission the
-undertaking, not the operating manual" is [the Architect]'s approval, and
-whether its home is Wayfinder's handbook, where it stands as a Candidate
-habit, or the Open Packs procedure `commission-by-reference` proposed in
-open-packs pull request 425. **Recommendation:** the procedure as the
-canonical home once landed, with the handbook pointing to it.
+**Decided** ([answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#3-wayfinder-79)):
+the principle "commission the undertaking, not the operating manual",
+agreed on 17 December 2026, "reflects the Architect's intended direction";
+its architectural rationale belongs in Wayfinder, on
+[Delegating to specialists](../handbook/delegating-to-specialists.md), and
+its reusable operational guidance in Open Packs. **Left open:** whether
+the procedure `commission-by-reference` proposed in open-packs pull
+request 425 is the right form of that guidance, which is for Open Packs'
+review.
 
 ## Referred by Operation Open Door on 16 December 2026
 

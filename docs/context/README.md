@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-18 | [Operation Front Door: answers of 18 December 2026](./architect-answers-2026-12-18-front-door.md) | Answers to five questions from the Front Door session: referrals to Charter and Doc Kitty passed to their owners; open-packs #425 rebased only after consulting its reviewer; the commissioning principle of 17 December reflects the Architect's intended direction, its rationale in Wayfinder and its operational guidance in Open Packs; one further bounded trial of orientation without a knowledgeable commissioner, concluding without a Receptionist if the standing orientation and existing material suffice; Wayfinder keeps its existing contribution arrangements |
 | 2026-12-18 | [Operation Living Blueprint: commission, as relayed, and confirmation](./architect-commission-2026-12-18-living-blueprint.md) | Relayed commission of [the Architect] with [the Architect's delegate]: formalise the operational variation of the Agentic Reasoning Scaffold (which the commission calls the Agentic Learning Scaffold) as recommended practice, under the principle "Discover the operational capability before committing to its software realisation"; no service, implementation, directive or mandatory phase. Then the Architect's first-hand answer: approval of using the pattern, the name (Agentic Reasoning Scaffold or agentic proxy), and six directions from [the Architect's delegate] passed on with it |
 | 2026-12-17 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md) | D-1b agreed, relayed and confirmed by the operator: lifecycle definitions are executable and operational coordination interprets them; declared terminal outcomes per lifecycle; Work Package decomposition is contextual; progression facts, override representations and continuity and projection contracts deferred to the future undertaking; historical records qualified, not rewritten. Charter items L-1 to L-7 listed as relayed |
 | 2026-12-17 | [Operation Event Horizon: intended architecture, as relayed](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md) | Options B and C adopted, relayed from a PDF the operator holds and confirmed by the operator: operational coordination interprets and executes transitions and evaluates authority; Charter supplies definitions; Events records progression facts with a reference to the definition and open state names, and relinquishes lifecycle legality, guards and adjudication; no global lane taxonomy, generated duplicate machines, Charter lookup by Events or new service; seven further dispositions, among them a freeze on extending Events' lifecycle semantics and a future undertaking for definition-driven execution |
