@@ -27,14 +27,19 @@ Drafted on 18 December 2026 by the agent session preparing Operation
 Living Blueprint, under the commission recorded on the
 [source record](../context/architect-commission-2026-12-18-living-blueprint.md).
 The commission asks that [the Architect]'s approval of the pattern, as
-recommended architectural practice, be recorded. It reached the drafting
-session by relay, so the approval is not entered here until the Architect
-confirms it to this session, as the source record describes. Acceptance
-is the Architect's act under
+recommended architectural practice, be recorded. On 18 December 2026 the
+Architect answered first-hand in the drafting session: "yes,
+architectural approval of using the pattern". With that answer came
+direction from [the Architect's delegate] to reconcile the lineage and
+the criteria for a durable realisation, "then return ADR-0009 for final
+confirmation" ([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)). This record has been
+reconciled accordingly, and it stays Proposed until that final
+confirmation. Acceptance is the Architect's act under
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2.
 
 Sentences in quotation marks are from the commission unless another
-source is named. The arrangement, the consequences, the risks and the
+source is named. Those from the Architect's answer and the delegate's
+direction are on the same source record, under Confirmation. The arrangement, the consequences, the risks and the
 alternatives are the drafting session's.
 
 ## Context
@@ -61,11 +66,15 @@ As relayed, that pattern is "a temporary, instrumented reasoning layer that exec
 ambiguous logic under Human-in-Charge oversight, captures structured
 traces, extracts sufficiently understood behaviour into deterministic
 implementations, progressively routes stable cases away from the
-scaffold, and eventually retires it". The account is relayed, and where
-the artefact is kept is unverified. The commission names the original the
-"Agentic Learning Scaffold" and describes it differently; the
+scaffold, and eventually retires it". The account is relayed. Where the artefact
+is kept is unverified, and [the Architect] judged that not worth
+pursuing. The commission names the original the "Agentic Learning
+Scaffold" and describes it differently; the
 [handbook page](../handbook/discover-before-building.md#two-forms-and-where-the-pattern-comes-from)
-sets out the discrepancy. This decision concerns the operational variation.
+sets out the difference. The Architect has since named the pattern:
+"agentic proxy or agentic reasoning scaffold. The name itself is less
+important than the pattern itself". This record uses *Agentic Reasoning
+Scaffold*. This decision concerns the operational variation.
 It carries the same reasoning from ambiguous logic to operational
 capabilities, and its durable realisation need not be deterministic
 software.
@@ -100,6 +109,15 @@ capability before committing to its software realisation."
 
 With it:
 
+- **Step 7 is a contextual architectural decision**, "not a mandatory
+  transition to software or a numerical maturity threshold". It
+  considers "understanding of the responsibility, recurring behaviour
+  versus contextual judgement, observed variations and failures, required
+  guarantees, expected benefits and lifecycle costs". "Retaining the
+  agentic realisation is legitimate. Understanding permits automation; it
+  does not oblige it." ([The Architect's delegate], direction 2, passed
+  on by the Architect with the approval.)
+
 - "Building software is not a mandatory conclusion." The final
   realisation "may remain an authored skill, use a dedicated specialist
   agent, consist of deterministic tools, or combine several independently
@@ -115,8 +133,9 @@ With it:
   application, service or software component." These realisations are carried out by agents
   through existing harness capabilities. They are not "native" in the
   harness-adaptation sense of UCap-29.
-- **Recommended, not mandatory.** This decision adds no directive, no
-  enforcement mechanism and no mandatory lifecycle phase. It does not
+- **Recommended practice, not a mandatory development lifecycle.** This
+  decision adds no directive, no enforcement mechanism and no mandatory
+  lifecycle phase. It does not
   presume that every operational failure warrants additional guidance.
   It commissions no service and no implementation.
 
@@ -132,9 +151,9 @@ own **Candidate** standing.
 
 - A coordination capability can be in use before its realisation is
   decided. The experience of using it then informs that decision.
-- A proposal to build an orchestrator is better argued when it says which
-  operations are understood and repeatable, and what the new realisation
-  would do better than the present one.
+- A proposal to build an orchestrator is better argued when it addresses
+  the considerations of step 7, including the lifecycle costs, and what
+  the new realisation would do better than the present one.
 - Operational knowledge is kept in the artefact kinds that already exist,
   not in a new subsystem.
 

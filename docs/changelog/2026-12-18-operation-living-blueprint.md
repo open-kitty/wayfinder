@@ -46,14 +46,20 @@ related:
 
 ## Context
 
-- **[Operation Living Blueprint: commission, as relayed](../context/architect-commission-2026-12-18-living-blueprint.md)**,
-  a relayed source record. The approval it asks to be recorded is entered
-  only on the operator's confirmation in the recording session.
+- **[Operation Living Blueprint: commission, as relayed, and confirmation](../context/architect-commission-2026-12-18-living-blueprint.md)**,
+  a source record: the relayed commission, and the Architect's first-hand
+  answer approving use of the pattern, with six directions from [the
+  Architect's delegate]. The directions are applied across the pages:
+  the lineage is kept, step 7 is a contextual decision, the landing
+  arrangement and the relay burden are recorded as directed, and the
+  closing line is kept as an epigraph. ADR-0009 stays Proposed until the
+  Architect's final confirmation.
 
 ## Glossary
 
-- **Agentic Reasoning Scaffold** and **Agentic Learning Scaffold**, with
-  the operational variation, added to the candidate patterns.
+- **Agentic Reasoning Scaffold** (also *agentic proxy*), with the
+  commission's name for it and the operational variation, added to the
+  candidate patterns.
 
 ## Research added
 

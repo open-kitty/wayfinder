@@ -1,6 +1,6 @@
 ---
-title: "Operation Living Blueprint: commission, as relayed"
-description: "The commission of 2026-12-18 by the Architect and the Architect's delegate: formalise the Agentic Learning Scaffold and its operational variation as recommended practice. Relayed."
+title: "Operation Living Blueprint: commission, as relayed, and confirmation"
+description: "The relayed commission of 2026-12-18 on the Agentic Reasoning Scaffold's operational variation, and the Architect's first-hand approval and direction."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -15,7 +15,7 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
-# Operation Living Blueprint: commission, as relayed
+# Operation Living Blueprint: commission, as relayed, and confirmation
 
 > [!NOTE]
 > **Source record, relayed.** "Operation Living Blueprint", dated 18
@@ -43,8 +43,12 @@ related:
 > answered. Until it records an answer, nothing is approved.
 >
 > This page ratifies no page and accepts no decision record. It is not
-> edited to track later decisions. The one planned edit is entering the
-> operator's answer under [Confirmation](#confirmation).
+> edited to track later decisions. The one planned edit, entering the
+> operator's answer under [Confirmation](#confirmation), has been made.
+>
+> **The closing line.** "The Compass and the Crowbar" is kept as an
+> attributed epigraph, a historical acknowledgement of [the Architect's
+> delegate]. It is not normative terminology (direction 5 below).
 
 ## The commission
 
@@ -162,7 +166,52 @@ related:
 
 ## Confirmation
 
-*Pending.* The recording session will ask the operator, in its own
-session: "Do you confirm, as the Architect, that you approve the pattern
-as recommended architectural practice, so that I mark ADR-0009 Accepted?"
-The answer will be recorded here verbatim, with where it was given.
+**The question.** The recording session asked the operator, in its own
+session, on 18 December 2026: "Do you, as the Architect, approve the
+pattern as recommended architectural practice, so that I mark ADR-0009
+Accepted?" With it, it asked where `agentic-reasoning-scaffold.md` is
+kept and which name the pattern should keep.
+
+**The answer.** The operator, `stijn-dejongh`, the Architect per
+CODEOWNERS, typed this in the recording session, unchanged:
+
+> Wherever it is not super relevant. Just mention it. And the name to use
+> would be agentic proxy or agentic reasoning scaffold. The name itself is
+> less important than the pattern itself. And yes, architectural approval
+> of using the pattern.
+
+**How it is read.** These readings are the recording session's own:
+
+- "Wherever it is not super relevant. Just mention it." answers where the
+  original artefact is kept. Its location need not be established. The
+  pages mention that it is unverified.
+- The pattern is named the *Agentic Reasoning Scaffold*. *Agentic proxy*
+  is an accepted alternative name. The name matters less than the
+  pattern.
+- "yes, architectural approval of using the pattern" is the approval the
+  commission asked to record.
+
+**Direction passed on with the answer.** In the same message, the
+operator passed on direction from [the Architect's delegate]. It is
+copied unchanged except for the designation in its heading:
+
+> By [the Architect's delegate]:
+>
+> 1. Preserve the Agentic Reasoning Scaffold lineage. The original artefact's location remains unverified; do not commission further archaeology.
+>
+> 2. Step 7 is a contextual architectural decision, not a mandatory transition to software or a numerical maturity threshold. Consider understanding of the responsibility, recurring behaviour versus contextual judgement, observed variations and failures, required guarantees, expected benefits and lifecycle costs. Retaining the agentic realisation is legitimate. Understanding permits automation; it does not oblige it.
+>
+> 3. Retain the current landing arrangement provisionally. Distinguish the Operator's authorisation, the Lander's execution and the authenticated GitHub identity in the operational record. Do not misrepresent agent execution as personal Operator execution. No new identity infrastructure is commissioned.
+>
+> 4. Record the observed relay burden as evidence relevant to UCap-10/11. Investigate actual coordination needs through the existing provisional realisation before selecting notification or persistence mechanisms. Distinguish delivery from decisions requiring Operator judgement. No implementation authorised.
+>
+> 5. Keep "The Compass and the Crowbar" as an attributed epigraph or historical acknowledgement, not normative terminology.
+>
+> 6. Reconcile the original pattern's lineage and the durable-realisation criteria, then return ADR-0009 for final confirmation. Recommended practice, not a mandatory development lifecycle.
+>
+> Retain the docs-build and shared-working-copy incidents as operational findings. Distinguish working-copy isolation from review independence. Do not expand Living Blueprint into an unrelated remediation undertaking.
+
+**How it was applied.** Following direction 6, ADR-0009 was reconciled
+and returned to the operator for final confirmation before its Accepted
+marker is entered. The handbook page stays a draft. Its approval is a
+separate act under ADR-0001, which this answer does not perform.
