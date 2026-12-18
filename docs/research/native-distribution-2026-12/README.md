@@ -91,60 +91,96 @@ verbatim, with dispositions).
   - where a macOS binary is built;
   - how often it is checked.
 
-## The operator's answer (relayed, interim)
+## The operator's answer (relayed)
 
-- **Relayed decision.** The operator (the Captain) answered on 18 December
-  2026, at about 08:10 UTC, in the Custodian Lab dispatcher's session
-  (`session_01JuXv6cg26yznKQNC1qFdou`). It was relayed to this session by
-  the dispatcher and is not taken from a source record:
+**First answer, relayed by the dispatcher.** The operator (the Captain)
+answered on 18 December 2026, at about 08:10 UTC, in the Custodian Lab
+dispatcher's session (`session_01JuXv6cg26yznKQNC1qFdou`):
 
-  > "Option C for now, we can add it in once the ecosystem advances."
+> "Option C for now, we can add it in once the ecosystem advances."
 
-- **The reading.** The dispatcher read this as option C of this page, and
-  told the operator that this was its reading:
-  - drop the macOS native release asset;
-  - macOS users run the jar on their own Java 25. That gives up P1, and
-    starts take about 4.3 s on the hardware measured here.
-  - native macOS is to be reconsidered later.
-- **Interim.** "For now" makes it an interim decision. It records no
-  trigger for revisiting beyond "once the ecosystem advances".
-- **Status.** This page records the operator's answer and approves nothing.
-  It does not mark the page or any decision approved
-  ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
-  The release records that state the asset set (Charter ADR-0046 decisions
-  4 and 5, Events ADR-0003) belong to their repositories, and are not
-  changed here.
+**The clarification.** The operator gave it directly to the Events session
+working on Events #353, at about 08:19–08:20 UTC. That session relayed it
+verbatim to the dispatcher, and the dispatcher relayed it here. It is not
+taken from a source record.
 
-**What it settles among the [constraint questions](#constraint-questions-for-the-operator):**
+> Clarifying Option C:
+> For the present architectural transition, native macOS GraalVM distribution is not a release requirement. This should apply to both Charter and Events services wherever a supported Java/JAR installation provides the required functionality.
+> A release may proceed without a native macOS executable when the documented alternative consumer journey has been adequately qualified.
+> Do not confuse the absence of a particular distribution format with the absence of platform support.
+> We are currently replacing substantial parts of the ecosystem's implementation. Our priorities are correct domain allocation, functional capabilities, integration and consumer usability.
+> Do not invest additional engineering effort in native macOS runners, native signing, notarisation or native-build timeout optimisation solely to maintain distribution symmetry.
+> Preserve useful existing material where proportionate. Revisit native distribution when actual consumer demand, deployment constraints, operational costs or ecosystem maturity justify the investment.
+> No fixed release milestone or arbitrary cost threshold is required. Record the decision and its rationale rather than introducing another decision framework.
+> Qualify the supported JAR journey and proceed.
 
-- **Question 1 (the Mac guarantee): settled for now.** A Mac user may be
-  asked to install Java 25.
-- **Question 4 (the Events lock run natively on macOS): moot**, if the
-  decision covers the Events write service as well as Charter. The relayed
-  words do not name the services.
-  - **Interpretation:** with no macOS native write service, the macOS lock
-    runs through the JVM's FFM path. `lock-interop` already tests that path
-    on macOS.
-- **Question 6 (signing and notarisation): moot** while no macOS native
-  binary ships. Intel Macs are unchanged; they already run the jar.
-- **Question 5 (when to decide): answered in part.** The interim choice was
-  made now. When to revisit stays open.
-- **Questions 2 (what "costly" means) and 3 (may a release publish without
-  a target): open.** They return if native macOS is added back.
+**A correction to the first version of this section.** It read "for now"
+as an *interim* decision. The dispatcher has said that this was its
+misreading. The clarification describes a standing position for the
+present transition, with stated conditions for revisiting and no
+milestone.
+
+**Status.** This page records the operator's answer and approves nothing
+([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+The records that fix each release's asset set belong to their
+repositories and are not changed here: Charter ADR-0046 decisions 4, 5 and
+7, and Events ADR-0003.
+
+**What it answers among the [constraint questions](#constraint-questions-for-the-operator).**
+This is interpretation, against the quoted text:
+
+- **Question 1 (the Mac guarantee): answered.** For the present
+  transition, a native macOS executable is not a release requirement. A
+  Mac user may run the jar on a supported Java. This applies to both
+  Charter and Events.
+- **Question 2 (what "costly" means): answered in substance.** "No fixed
+  ... arbitrary cost threshold is required."
+  - Native distribution is revisited when demand, deployment constraints,
+    operational costs or maturity justify it.
+  - No further effort goes into native macOS runners or native-build
+    timeout optimisation solely for distribution symmetry.
+- **Question 3 (may a release publish without a target): answered, yes.**
+  The condition is that "the documented alternative consumer journey has
+  been adequately qualified".
+- **Question 4 (the Events lock run natively on macOS): moot.** The
+  decision covers the Events services, so no macOS native write service
+  ships. On macOS the lock runs through the JVM's FFM path, which
+  `lock-interop` already tests on macOS (interpretation).
+- **Question 5 (when to revisit): answered.** Native distribution is
+  revisited on actual consumer demand, deployment constraints, operational
+  costs or ecosystem maturity, with no fixed milestone.
+- **Question 6 (signing and notarisation): moot.** No further effort goes
+  into "native signing, notarisation" for distribution symmetry. Intel
+  Macs are unchanged; they already run the jar.
+
+**What it leaves to do (interpretation).** This lists the work the text
+names; none of it is done here.
+
+- **"Qualify the supported JAR journey".** Each repository qualifies the
+  jar on macOS, so that a release can proceed without the native asset.
+- **Consumer evidence that bears on that qualification.** It is on this
+  page:
+  - a measured jar start of 4.1–4.6 s against NFR-001's 5 s, on linux-x64;
+  - Core's `SERVICE_UNSUPPORTED_PLATFORM` remedy, the only guidance a Mac
+    user without Java 25 receives;
+  - the consumer lens's findings on keg-only Homebrew JDKs and on
+    `JAVA_HOME` ([squad reports](./squad-reports.md#a-macos-operator-installing-spec-kitty)).
+- **None of this has been run on a Mac.**
 
 **What it implies for Question 3 of #80**
 ([at `6786fe1`](https://github.com/open-kitty/wayfinder/blob/6786fe10c48ec994717a3d5df29a4800b4afbd52/docs/research/release-build-margin-2026-12.md);
 not edited here). This is interpretation.
 
-- **What macOS users keep:** for now, the jar on a JVM, which is ADR-0046's
-  existing fallback. That is the first of #80's candidates.
+- **What macOS users keep:** the jar on a supported Java, which is
+  ADR-0046's existing fallback and the first of #80's candidates. It is a
+  supported platform with a different distribution format.
 - **What Core's pin consumes:** with no `macos-arm64` asset, the jar. This
   takes no Core code change ([above](#what-core-would-have-to-change-answers-80-question-3-second-part)).
 - **Who decides:** the operator has answered. Whether the guarantee needs
   the Architect's approval as well remains #80's open point.
 - **#80's Question 1 for macOS:** by #80's own note, the release-margin
-  question becomes moot for macOS for as long as no macOS native build
-  runs. It still applies to the other targets.
+  question becomes moot for macOS for as long as no macOS native build is
+  a release requirement. It still applies to the other targets.
 
 ## What native distribution is for
 
