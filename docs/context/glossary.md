@@ -2,7 +2,7 @@
 title: Glossary
 description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -159,7 +159,8 @@ The distinctions are **Decided**; the wording of each line is this page's.
 | **Human in Charge** | The principle that humans hold authority over objectives, governance, delegation and architectural decisions. It is authority, not an approval step in every piece of work. |
 | **Airlock Problem** | The person in charge is asked to consent without an intelligible choice, or assents by accident, so that a recorded approval proves no informed judgement. *Candidate.* See [architectural assurance](../architecture/assurance.md). |
 | **Dispatcher** | A coordinating actor: it maintains the objective, relevant context, allocation decisions, dependencies, progression and synthesis. An actor, not a session. |
-| **Operator** | Whoever drives the agent sessions and gives the instructions they work on. A position, not an accountability role; it confers no authority. |
+| **Operator** | Whoever drives the agent sessions and gives the instructions they work on. A position, not an accountability role; it confers no architectural authority. An operator directs in the manner of **Auftragstaktik**: it states intent and the bounds of an environment (for example, which instruments its sessions use) and leaves the conduct of the work to those sessions. Such a ruling governs how work is done in that environment, not what Wayfinder intends. |
+| **Auftragstaktik (mission command)** | Directing by intent: whoever directs says what is to be achieved, why, and within which bounds, and leaves how to those who carry it out, who use their judgement within that intent. The manner in which dispatchers and operators are meant to direct work. *Candidate.* |
 
 ## Behavioural influence
 

@@ -2,10 +2,10 @@
 title: Ways of working
 description: How contributors work in Wayfinder - authority, proposing and merging, evidence, decisions, challenge, language, modelling, writing, traceability and attribution.
 doc_status: active
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-05T11:18:43Z
+  at: 2026-12-18T06:49:04Z
 type: Operations
 kind: Reference
 tags: [ways-of-working, contributing, governance]
@@ -43,8 +43,12 @@ related:
 > [Tools, coordination and traceability](#tools-coordination-and-traceability)
 > were amended on the Architect's instruction of 17 December 2026, given in
 > the contributing session
-> ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/73)):
-> "ammend page. yes, set up wayfinder". The amendment is the one proposed on
+> ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/73#issuecomment-7822524008)):
+> "ammend page. yes, set up wayfinder". The Architect confirmed that
+> instruction as theirs in the session landing the pull request on
+> 18 December 2026, kept the amended wording, and had the `verified` stamp
+> refreshed to that date; the operator's standing is described in the
+> [glossary](../context/glossary.md#responsibility-and-authority). The amendment is the one proposed on
 > the [standing orientation record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-orientation-2026-12/README.md#reconciling-the-ways-of-working),
 > with a sentence on where Op records are kept. The ratification concerns these
 > practices. It is not the adoption or activation of any technical Charter

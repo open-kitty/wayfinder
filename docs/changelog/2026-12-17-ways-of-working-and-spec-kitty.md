@@ -28,7 +28,8 @@ the two questions put to the Architect on the
   guidance stands. A new paragraph says the repository is set up for Spec
   Kitty and that Op records are kept in `kitty-ops/`, outside the knowledge
   base. The page stays `active`; its ratification note records the
-  amendment and the instruction. Its `verified` stamp is unchanged.
+  amendment and the instruction. Its `verified` stamp was refreshed at
+  landing (see below).
 - **The repository is initialised for Spec Kitty** with the released CLI,
   4.0.0rc9 (`spec-kitty init --ai claude`). Committed: `.kittify/` project
   configuration, `.claude/CLAUDE.md`, `.gitattributes`, the managed block in
@@ -50,3 +51,50 @@ the two questions put to the Architect on the
 - **No Charter is generated or activated** (`spec-kitty charter`). The
   ratification of the ways of working "is not the adoption or activation of
   any technical Charter configuration", and that is unchanged.
+
+## Review at landing
+
+A review squad from the landing session (procedure
+adversarial-squad-deployment; reviewer-renata, architect-alphonso on
+authority, and doctrine-daphne as the opposed lens) read the change on
+18 December 2026. Two lenses held it: the amended text kept the
+5 December `verified` stamp, the wording gives an operator's ruling force
+while the glossary said the operator position confers no authority, and
+the instruction did not show that the review point left on the
+[standing orientation's changelog](./2026-12-17-standing-orientation.md)
+had been weighed. The Architect answered in the landing session on
+18 December 2026, and the answers are folded in:
+
+- **The instruction is the Architect's**, confirmed in that session; the
+  ratification note says so and links the
+  [instruction comment](https://github.com/open-kitty/wayfinder/pull/73#issuecomment-7822524008).
+- **The `verified` stamp is refreshed** to the landing date, on the
+  Architect's instruction in that session.
+- **The amended wording stands.** The tension is resolved in the
+  [glossary](../context/glossary.md#responsibility-and-authority): the
+  Operator entry now says the position confers no *architectural*
+  authority and directs in the manner of Auftragstaktik, setting intent
+  and an environment's bounds; a new entry defines Auftragstaktik
+  (mission command), *Candidate*.
+- **"Set up Wayfinder" covers** the paragraph on `kitty-ops/` and the
+  committed `.claude/CLAUDE.md`. CONTRIBUTING now tells Claude Code users
+  without Spec Kitty that the Spec Kitty block's orientation does not
+  apply to them.
+- **No separate source record** of the instruction is wanted; the pull
+  request record suffices.
+- The branch was rebased onto `main` without its merge commit, both index
+  entries kept and authorship unchanged.
+
+Left as found, for the record:
+
+- The import of `AGENTS.md` into `.claude/CLAUDE.md` (commit "Import
+  AGENTS.md from .claude/CLAUDE.md") was made after the Op closed, so the
+  Op record does not cover it.
+- `.kittify/metadata.yaml`, `migration-ledger.jsonl` and
+  `canonical-events.jsonl` are written by the tool and carry the
+  initialising machine's platform and timestamps; they will change when
+  Spec Kitty is upgraded.
+- The amendment restates the choice of unit of work, whose doctrinal home
+  is Open Packs (`DIRECTIVE_053`, `tactic:op-or-mission-selection`),
+  rather than linking it.
+
