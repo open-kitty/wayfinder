@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Native distribution: measurements"
-description: "Method, raw runs and caveats for the Charter service's start time, memory and size as a native executable, a jar, a jar with a JDK 25 AOT cache and a jlink runtime, and for native-image cross-target builds, on linux-x64."
+description: "Method, raw runs and caveats: the Charter service's start, memory and size as native, jar, JDK 25 AOT cache and jlink on linux-x64, and a native-image cross-target test."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context

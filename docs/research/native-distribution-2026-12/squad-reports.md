@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Native distribution: squad reports and dispositions"
-description: "The four lenses of the adversarial squad (keep native everywhere; drop native or macOS; a macOS operator; CI cost) verbatim, and the disposition of each finding after first-hand checks."
+description: "The four squad lenses (keep native, drop it, a macOS operator, CI cost) verbatim, and the disposition of each finding after first-hand checks."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
