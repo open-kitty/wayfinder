@@ -28,7 +28,8 @@ related:
 > - **How they reached this page.** The dispatcher relayed each text to
 >   the research session that prepared this page. Sections 3 and 4 came
 >   in its messages of about 08:10 and 08:25. Sections 1, 2 and 5 to 9
->   came in one message of about 11:03 headed "the exact texts". That
+>   came in one message of about 11:03 headed "the exact texts", and
+>   section 10 in one of about 11:30. That
 >   session did not read the conversations and copied the texts from the
 >   relays.
 > - **Times.** They are the dispatcher's, approximate, in UTC.
@@ -51,7 +52,8 @@ related:
 >   (pull request 81);
 > - the proposed ADR-0010;
 > - the components' own records: Charter ADR-0090 (Charter #805) and
->   Events ADR-0009 (Events #353).
+>   Events ADR-0009 (Events #353); and, by section 10, Core's
+>   ADR 2026-10-22-1.
 
 ## 1. The macOS runner (about 07:20)
 
@@ -219,3 +221,12 @@ question form.]
   - one dated `docs/context` source record of his words;
   - cited by pull requests 81 and 85;
   - with Charter ADR-0090 and Events ADR-0009 recording the mechanics.
+
+## 10. Core (about 11:15)
+
+[An addition to section 9, on which records cite the Wayfinder page.
+Relayed with the dispatcher's reading that Core ADR 2026-10-22-1 D-5
+("native first") will be amended to cite it, alongside Charter ADR-0090
+and Events ADR-0009.]
+
+> "Core cites it too"
