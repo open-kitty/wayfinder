@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Standing orientation for cloud sessions, December 2026
 description: "The SpecKitty cloud environment's standing orientation after Operation False Dawn: what it does, why, and how it differs from a commission's context. Evidence."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, standing-orientation, cloud-environment, continuity, delegation, false-dawn, spec-kitty]
@@ -63,8 +63,8 @@ understanding?
 ## The arrangement
 
 The operational steps are in Core's how-to,
-[Set up a Claude Code cloud environment for Spec Kitty](https://github.com/open-kitty/spec-kitty/blob/b0c15dec4455741babc6108849b04ab5b52da317/docs/development/how-to/cloud-environment-setup.md)
-(at `b0c15de`, 17 December 2026), which another session maintains. This
+[Set up a Claude Code cloud environment for Spec Kitty](https://github.com/open-kitty/spec-kitty/blob/ecbc78dfd1f444e25449748990ed7257903a392c/docs/development/how-to/cloud-environment-setup.md)
+(at `ecbc78d`, 18 December 2026, after Core #8335), which another session maintains. This
 page does not repeat them. It records what the arrangement is for.
 
 **[Observation]** The environment's setup script, read with the
