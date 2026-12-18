@@ -129,8 +129,9 @@ generalise beyond the words, and they are marked where they occur:
    - how its JVM journey is qualified;
    - how its release machinery changes.
 
-   Charter and Events are expected to cite this record from their own
-   ADRs.
+   Charter (ADR-0090), Events (ADR-0009) and Core (ADR 2026-10-22-1,
+   whose D-5 says "native first") are expected to cite this record from
+   their own decisions: "Core cites it too".
 
 ## Consequences
 
@@ -203,9 +204,10 @@ that must be trained on each target OS.
    only?
 3. **Supported OSes.** Should "every OS the ecosystem supports" be named
    here, or left to each component?
-4. **Core ADR 2026-10-22-1 D-5 ("native first").** Not part of the
-   operator's answer. The dispatcher is asking about it separately. This
-   record does not touch Core.
+4. **Core ADR 2026-10-22-1 D-5 ("native first").** The operator has said
+   "Core cites it too". As relayed, D-5 will be amended in Core to cite
+   this record. This record does not change Core. Until that amendment
+   lands, the risk of a stale "native first" stands.
 
 ## References
 
