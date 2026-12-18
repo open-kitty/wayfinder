@@ -116,8 +116,9 @@ relayed, it describes:
 > retires it.
 
 This account is relayed twice, from the delegate through the Root
-Dispatcher. Where the artefact is kept has **not been verified**
-([evidence, section 2](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#2-where-the-original-pattern-is-written)).
+Dispatcher. Where the artefact is kept is unverified. [The Architect]
+judged that not important enough to pursue
+([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)).
 
 **The operational variation** is the subject of this page. It carries the
 same reasoning from ambiguous logic to operational capabilities. In it,
@@ -143,11 +144,12 @@ account describe the same original differently:
   stable cases are routed away. That is closer to the operational
   variation than the commission's sentence suggests.
 
-This page follows the relayed account for the original's name and
-content, because it is the more specific of the two and was recovered
-from the original discussion. That is this page's working choice. It is
-not a settled name. Which name the pattern and its variation keep is for
-[the Architect] ([open questions](#open-questions)).
+This page follows the relayed account. [The Architect] has since named
+the pattern: "the name to use would be agentic proxy or agentic reasoning
+scaffold. The name itself is less important than the pattern itself"
+([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)). This page uses *Agentic Reasoning
+Scaffold*, and *agentic proxy* is an accepted alternative.
+"Agentic Learning Scaffold" stays only where the commission is quoted.
 
 ## Context
 
@@ -257,9 +259,11 @@ can be skipped. The notes under each step are this page's.
    kinds that already exist.
 7. **"Where justified, extract sufficiently understood and repeatable
    operations into deterministic software or establish another durable
-   realisation."** Choose among the
+   realisation."** This is a contextual architectural decision. It is not
+   a mandatory transition to software, and it has no numerical maturity
+   threshold. Choose among the
    [seven alternatives](./evolutionary-assessment.md#seven-alternatives).
-   The choice is a decision for whoever holds that authority.
+   The choice belongs to whoever holds that authority.
 
 "Building software is not a mandatory conclusion." The final realisation
 "may remain an authored skill, use a dedicated specialist agent, consist
@@ -267,17 +271,27 @@ of deterministic tools, or combine several independently useful
 capabilities". Different operations within one capability can end in
 different places.
 
-**Heuristics for step 7.** These are this page's own (**Candidate**).
-They are aids to judgement, not conditions.
+**What to consider at step 7.** [The Architect's delegate] gave these
+considerations with the approval
+([direction 2](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)):
 
-- An operation that needs **no judgement** and keeps failing in agent
-  hands is a good candidate for a deterministic realisation, such as a
-  check or a repository setting.
-- An operation that **needs judgement** may still be worth a durable
-  realisation, such as a dedicated specialist agent. The judgement can
-  stay with an actor while a rule beside it becomes a check.
-- A proposal is better argued when it says what the new realisation would
-  preserve, or do better, than the present one.
+- how well the responsibility is understood;
+- recurring behaviour, as against contextual judgement;
+- the variations and failures observed;
+- the guarantees required;
+- the expected benefits;
+- the lifecycle costs.
+
+"Retaining the agentic realisation is legitimate. Understanding permits
+automation; it does not oblige it."
+
+Two illustrations are this page's own (**Candidate**):
+
+- An operation that needs no judgement and keeps failing in agent hands
+  is a good candidate for a check or a repository setting.
+- An operation that needs judgement may still be worth a durable
+  realisation, such as a dedicated specialist agent. Or it may stay as it
+  is.
 
 ```mermaid
 flowchart LR
@@ -287,9 +301,9 @@ flowchart LR
   C --> R["5 Refine"]
   R --> X
   R --> D["6 Distil"]
-  D --> E{"7 Understood,<br/>repeatable, justified?"}
-  E -- "yes" --> V["A durable realisation:<br/>skill, specialist agent, tools,<br/>a setting, software, or several"]
-  E -- "not yet" --> X
+  D --> E{"7 A contextual decision"}
+  E -- "extract" --> V["A durable realisation:<br/>skill, specialist agent, tools,<br/>a setting, software, or several"]
+  E -- "retain or keep learning" --> X
 ```
 
 *A reading aid, not a lifecycle. Nothing here is a gate.*
@@ -317,10 +331,14 @@ flowchart LR
   transcripts are kept, a session whose context is compacted continues
   from summaries.
 - Agents may act through a person's credentials. In Cloud Kitty, Landers
-  merge through the operator's account under the operator's ruleset
-  exception. The record then cannot tell the agent's act from the
-  operator's, and the required review is bypassed
-  ([evidence, section 6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#6-limits-that-remain)).
+  merge through the operator's account, under the operator's ruleset
+  exception. GitHub's identity alone does not tell the agent's act from
+  the operator's. That arrangement is retained provisionally. The
+  operational record should keep three things apart: the operator's
+  authorisation, the Lander's execution and the authenticated GitHub
+  identity. It should not present agent execution as the operator's own
+  ([direction 3](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation);
+  [evidence, section 6](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md#6-limits-that-remain)).
 - Distilling takes effort and judgement, and is easy to skip.
 
 ## Limitations
@@ -371,11 +389,12 @@ These are cases where the pattern is misapplied, or is the wrong choice.
   no judgement and keeps failing in agent hands should not stay there for
   the sake of the pattern. Merging before the checks a landing relies on
   have finished is one such operation.
-- **Borrowed authority.** Suppose a provisional realisation works by
-  acting through a person's credentials and around a review requirement.
-  It has not shown that the capability can be carried out with its
-  authority intact. The minimum is to record where each instruction was
-  given. Some Cloud Kitty landings record it, and some do not.
+- **Execution presented as authorisation.** A provisional realisation
+  that acts through a person's credentials must not let the record read
+  as if the person acted. Keep the authorisation, the execution and the
+  authenticated identity apart in the operational record. Some Cloud
+  Kitty landings record where the instruction was given, and some do
+  not.
 - **A provisional realisation that becomes an authority.** An agent's
   working notes, or a skill's copied rules, must not become a second
   source of meaning beside the one that owns it
@@ -399,7 +418,7 @@ These are cases where the pattern is misapplied, or is the wrong choice.
 |---|---|---|
 | **Observed behaviour** | Intended architecture | The Cloud Kitty arrangement is evidence. It is not the design of operational coordination, and it does not become one by working. |
 | **Useful operational practice** | Performative adherence | Capture what changes a later decision. A record that exists only to show the steps were followed is the [proxy](../context/glossary.md#behaviour-and-governance), not the purpose. |
-| **Stable reasoning** | Decisions that need contextual judgement | The principle and the recommendation are stable. Whether a given operation is understood, repeatable and worth extracting is judged case by case, by whoever holds that authority. The heuristics for step 7 are aids to that judgement. |
+| **Stable reasoning** | Decisions that need contextual judgement | The principle and the recommendation are stable. Step 7 is a contextual architectural decision with no threshold. Whether a given operation is understood and worth extracting is judged case by case, by whoever holds that authority, and retaining the agentic realisation is a legitimate outcome. |
 | **Established responsibilities** | Their current implementation | The capability rows are the architecture's intended statements (Candidate). A Root Dispatcher session, a Lander and the operator's relay are how they are carried out here, today. |
 | **Recommended practice** | Mandatory governance | This page recommends. It adds no directive, enforcement or lifecycle phase, and no Undertaking is out of order for not following it. |
 
@@ -413,26 +432,22 @@ These are cases where the pattern is misapplied, or is the wrong choice.
 | Independent utility (CG-PAT-008) | A capability is useful without compulsory integration. This pattern keeps that open while the realisation is undecided. | [Glossary](../context/glossary.md#evolutionary-assessment), candidate |
 | Evolutionary assessment | Choosing among seven alternatives for an existing realisation. This pattern bears on when there is enough understanding to choose. | [Evolutionary assessment](./evolutionary-assessment.md) |
 | Rewrite Death Spiral | Replacement that keeps the generating mechanism. A premature service is one way to start it. | [Glossary](../context/glossary.md#patterns-and-anti-patterns), candidate |
-| Extraction theatre | A part moved to its own home that still cannot stand alone. Step 7 extracts an operation that is already understood. | [Failure patterns](./failure-patterns.md#erosion-while-structure-changes) |
+| Extraction theatre | A part moved to its own home that still cannot stand alone. Step 7 extracts only an operation that is already understood, and only when that is judged worthwhile. | [Failure patterns](./failure-patterns.md#erosion-while-structure-changes) |
 | Compensatory complexity | Machinery that offsets weaknesses elsewhere. Guidance added for every slip is its documentary form. | [Glossary](../context/glossary.md#complexity-and-assurance) |
 
 ## Open questions
 
-- Where is `agentic-reasoning-scaffold.md` kept, so that the original can
-  be cited at a pinned revision? Does the relayed account match it? The
-  question is with [the Architect].
-- Which name should the pattern keep: "Agentic Learning Scaffold" (the
-  commission's), "Agentic Reasoning Scaffold" with an operational
-  variant, or another?
-- What makes an operation "sufficiently understood and repeatable"? This
-  page offers heuristics, not a threshold.
-- Is it acceptable for a provisional realisation to act through the
-  operator's own account under a review bypass? If so, how does the
-  agent's act stay distinguishable in the record?
-- Does the evidence of operator load and thin records justify telling a
-  named addressee (UCap-10) or durable coordination history (UCap-11)
-  beyond pull requests and transcripts? Would events serve, given that
-  event mediation is a candidate and is not demonstrated?
+- Is the relayed account of the original faithful to
+  `agentic-reasoning-scaffold.md`? Its location is unverified, and [the
+  Architect] does not ask for it to be pursued.
+- What do the coordination needs behind the relay burden actually
+  require? The burden is evidence for telling a named addressee (UCap-10)
+  and durable coordination history (UCap-11). [The Architect's delegate]
+  asks that the needs be investigated through the existing provisional
+  realisation before any notification or persistence mechanism is chosen,
+  keeping delivery apart from decisions that need the operator's
+  judgement ([direction 4](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)). Whether events would serve
+  is part of that question.
 - Should a repository setting that already realises a repeatable rule,
   such as a required check, be the first realisation considered at
   step 7?

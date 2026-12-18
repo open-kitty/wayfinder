@@ -102,15 +102,18 @@ turn by the Root Dispatcher:
 
 **[Verified]** Neither Wayfinder at `5e69723` nor the SDD framework at
 `141d273c7e` contains "reasoning scaffold" or "reasoning-scaffold". As
-the delegate asked, no broader search was made. The source is a question
-for [the Architect].
+the delegate asked, no broader search was made. Asked where it is,
+[the Architect] answered "Wherever it is not super relevant. Just mention
+it." It is therefore mentioned as unverified and not pursued
+([confirmation](../../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)).
 
 **[Interpretation]** This account names and describes the original
 differently from the commission. The commission's sentence was "the
 original Agentic Learning Scaffold, in which an agent helps create an
 exploratory implementation". The pages treat the Agentic Reasoning
-Scaffold as the original and state the discrepancy. They do not settle
-it.
+Scaffold as the original and state the difference. [The Architect] has
+since named the pattern "agentic proxy or agentic reasoning scaffold",
+adding that "the name itself is less important than the pattern itself".
 
 ## 3. How the coordination was realised
 
@@ -183,6 +186,7 @@ mind.
 | Front Door ran its review squad before its qualification step (a reported deviation). It opened its pull request ready rather than as a draft, and it was later converted. | **[Relayed]**. **[Verified]** only that pull request 72 has a `ready_for_review` event at 04:21 on 18 December. | Reported as a deviation. Nothing new. |
 | Catception's upgrade of open-packs failed on drift in the tool surface. It was stopped and not forced, and its three findings were kept separate. | **[Relayed]** | Stopping was the right outcome. Nothing new. |
 | A typo in a commission needed a follow-up correction. | **[Relayed]** | Nothing. An ordinary slip. |
+| In this undertaking, a read-only reviewer checked out an earlier commit in the drafting session's shared working copy. The drafting session's next commit landed off the branch, and the first push carried only the earlier commit. The branch was fast-forwarded and pushed again. | **[Verified]**: the remote branch held `cb04d73` while the next commit, `d941c0c`, sat on a detached HEAD; draft pull request 78 then showed both commits. **[Self-attested]**: the cause. | An operational finding, kept as one. Later reviewers ran in their own worktree. Working-copy isolation keeps one delegate's working state from disturbing another's. It is not review independence, which is relational to the work and its evidence, and a reviewer in its own worktree is no more independent for that. |
 
 ## 6. Limits that remain
 
@@ -196,7 +200,8 @@ mind.
   session. **[Self-attested]** for this session: its commission says so,
   and it asked before its own push.
 - **[Verified]** Landings go through the operator's account, under a
-  bypass of the required review. GitHub shows `stijn-dejongh` as having
+  bypass of the required review. [The Architect] retains this
+  arrangement provisionally (see below). GitHub shows `stijn-dejongh` as having
   merged every pull request in section 4. Each landing comment says "with
   no second reviewer". The ruleset requires one approving review, and its
   single-user bypass is in `pull_request` mode. As a result, GitHub's
@@ -205,14 +210,31 @@ mind.
   71 and 72. It is not recorded on 64, 66 to 68 and 70. Whether those
   instructions were given elsewhere is **not established** here.
 
-**[Interpretation]** Each of these limits is a reason to keep observing.
-None of them alone is yet a reason to build. The first two bear on
-UCap-10 (telling a named addressee) and UCap-11 (durable history). The
-capability view reads UCap-10 as "Missing as distribution. The need is
-not evidenced." This record is a little evidence of that need, from one
-environment. The last limit bears on UCap-04 and UCap-27 (who may decide,
-and what an assurance claim means). The landings are therefore not shown
-to realise those capabilities with their authority intact.
+**The direction given on these limits** came with [the Architect]'s
+approval, from [the Architect's delegate]
+([confirmation](../../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)).
+
+- **Relay burden (direction 4).** It is recorded as evidence relevant to
+  UCap-10 (telling a named addressee) and UCap-11 (durable history). The
+  capability view reads UCap-10 as "Missing as distribution. The need is
+  not evidenced." This record is a little evidence of that need, from one
+  environment. The actual coordination needs are to be investigated
+  through the existing provisional realisation before any notification or
+  persistence mechanism is chosen. Delivery is to be kept apart from
+  decisions that need the operator's judgement. No implementation is
+  authorised.
+- **Landing (direction 3).** The arrangement is retained provisionally.
+  The operational record is to keep three things apart: the operator's
+  authorisation, the Lander's execution and the authenticated GitHub
+  identity. Agent execution is not to be presented as the operator's own.
+  No new identity infrastructure is commissioned. Until the record keeps
+  them apart, the landings are not shown to realise UCap-04 and UCap-27
+  (who may decide, and what an assurance claim means) with their
+  authority visible. Changing the landing comments is Lander practice and
+  outside this undertaking.
+
+**[Interpretation]** The remaining limits are reasons to keep observing.
+None of them, alone, is yet a reason to build.
 
 ## 7. Candidates for a durable realisation
 
@@ -226,7 +248,7 @@ Choosing one is a decision for [the Architect]
 | Do not merge before the checks a landing relies on have finished | A rule with no judgement in it. It failed once, and was fixed once. | Infrastructure: add `docs-build` to the required checks of `main_protected`. That is a repository setting, not new software. |
 | A claim before landing | Repeated on every landing seen, in varying words | Already a two-step practice with existing tools |
 | Checking a relayed status against its source | Repeated, and it caught a stale claim | A query (UCap-12). Today it is done by hand with `gh api`. |
-| Telling the agent's act from the operator's in the record | The present arrangement cannot | Open. A separate identity for the agent would be a realisation of its own and needs a decision about authority first. |
+| Keeping authorisation, execution and authenticated identity apart in the record | The GitHub identity alone does not show them apart | Directed: done in the operational record, by the landing comments. No new identity infrastructure is commissioned. |
 | Decomposition, sequencing and independence judgements | Varied, and they depend on context | None. They are judgement and stay with an actor. |
 
 ## 8. Limits of this record
@@ -282,8 +304,23 @@ pattern's contributions come largely from the original. The attribution
 and the date are now marked as relayed. "Human-in-Charge" is kept, and
 `reasoning-scaffold` tags are added.
 
+**After the Architect's answer.** [The Architect] approved using the
+pattern, named it, and passed on six directions from [the Architect's
+delegate] ([confirmation](../../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)). They were applied across the
+pages, with these results:
+
+- The lineage is kept, and the artefact's location is mentioned as
+  unverified.
+- Step 7 is stated as a contextual architectural decision, with the
+  delegate's considerations in place of this page's earlier heuristics.
+- The landing arrangement and the relay burden are recorded as directed.
+- "The Compass and the Crowbar" is kept as an attributed epigraph, not as
+  terminology.
+- The docs-build and shared-working-copy incidents are kept as
+  operational findings.
+
+ADR-0009 was returned for final confirmation (direction 6). Nothing here
+became a remediation undertaking.
+
 Not changed: the navigation label "(proposed)" follows the existing
-convention for ADR-0008. The editorial reviewer asked whether "The
-Compass and the Crowbar", the commission's closing line, identifies an
-adviser. It is kept as part of the text. Whether it should be replaced
-is for [the Architect].
+convention for ADR-0008.
