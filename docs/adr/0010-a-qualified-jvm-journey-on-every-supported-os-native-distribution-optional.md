@@ -208,6 +208,19 @@ that must be trained on each target OS.
    "Core cites it too". As relayed, D-5 will be amended in Core to cite
    this record. This record does not change Core. Until that amendment
    lands, the risk of a stale "native first" stands.
+5. **Is macOS's JVM journey release-gating?** Decision 1 asks for "a
+   qualified JVM journey on every supported OS". The two components
+   disagree on what that means for a release:
+   - **Charter.** On the operator's answer of about 15:00 ("Keep macOS,
+     not gating"; source record, section 11), Charter runs its macOS jar
+     journey and reports it, but does not gate the release on it. Linux
+     x64, Linux arm64 and Windows gate.
+   - **Events.** As relayed by the dispatcher, Events #353 makes its macOS
+     jar journey gating. This drafting session has not read #353.
+
+   Two readings follow. Either a supported OS needs a gating journey, or a
+   journey that runs and is reported is enough. This record does not
+   choose between them.
 
 ## References
 
