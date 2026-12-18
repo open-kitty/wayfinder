@@ -1,0 +1,80 @@
+---
+title: "Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim"
+description: "Directions of 18 December recorded: legality apart from record consistency, interfaces reading Charter and the record, Events PR 331, and research on event patterns."
+doc_status: draft
+updated: 2026-12-18T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [source-record, events, lifecycle, record-consistency, presentation, event-horizon]
+related:
+  - context/architect-direction-2026-12-18-event-horizon-reconciliation
+  - context/architect-direction-2026-12-18-event-horizon-established-patterns
+  - adr/0008-operational-coordination-decides-transitions-and-events-records-them
+---
+
+# 2026-12-18 — Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing.
+
+## Source record added
+
+- **[Operation Event Horizon: reconciliation direction, as relayed](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md)**:
+  the commission of 18 December 2026, relayed by a dispatching session,
+  with how it was confirmed and what the recording session checked at
+  source.
+
+- **[Operation Event Horizon: supplementary architectural references](../context/architect-direction-2026-12-18-event-horizon-established-patterns.md)**:
+  the operator's direction of the same day, typed into the recording
+  session, asking for research on four established event patterns.
+
+## Research added
+
+- **[Established patterns for history, correction and reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/established-patterns.md)**,
+  in the Event Horizon research record: Fowler's Event Sourcing, Domain
+  Event, Audit Log and Retroactive Event, with their applicability and
+  limits. It recovers the existing approaches in Wayfinder and the Events
+  package first. It distinguishes derived snapshots, authoritative
+  assertions and attributed reconciliation decisions, and incorrect events
+  from conflicting decisions that were both legitimate. Candidate
+  throughout.
+
+## Reference pages extended
+
+- **[Operational coordination](../architecture/domain/operational-coordination.md#transition-authority)**:
+  the allocation restated with consumers and projections; legality and
+  record consistency as two questions with two holders; an action
+  started from an interface comes to coordination.
+- **[Operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)**:
+  a new section on legality and the consistency of the record, with the
+  direction's example, established order apart from delivery order, the
+  record-level questions left open, reading without Charter, and a
+  pointer to the established-patterns research.
+- **[Logical architecture](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)**:
+  the operational record's row names consistency; a new section, with a
+  diagram, on an interface built on the record and Charter.
+- **[Collaboration view](../architecture/domain/collaboration-catalogue.md#7-making-work-intelligible-and-asking-for-attention)**:
+  interaction 7's contract extended; X-04 qualified. No exchange is
+  added: an action started from an interface is one of the existing
+  commands to coordination.
+- **[Observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)**:
+  the interim correction as reshaped, the Custodian Lab's findings as
+  reported evidence, and the divergence between three folds, marked as
+  observation and not intended architecture.
+- **[Information ownership](../architecture/domain/information-ownership.md#who-keeps-coordination-records)**:
+  a pointer that the question of admissibility is narrowed.
+- **[Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)**
+  and the **[roadmap](../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution)**:
+  the continuity line decided in principle; record-level semantics added
+  as open; projection semantics narrowed.
+
+## Unchanged
+
+- [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
+  stays *Proposed*. A dated note under its Status points to the
+  direction; its decision text is as drafted.
+- No accepted ADR, ratified page or earlier source record changes. The
+  note of 18 December on the rulings record, which read Charter's
+  ADR-0089 as *Proposed*, is left as written; the new record says it is
+  now *Accepted*.

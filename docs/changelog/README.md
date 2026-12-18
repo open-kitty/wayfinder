@@ -13,11 +13,12 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-18 — Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim](./2026-12-18-event-horizon-reconciliation.md)
 - [2026-12-18 — Operation Front Door: trials, and the decisions referred to the worklist](./2026-12-18-front-door-trials.md)
 - [2026-12-18 — Operation Living Blueprint: discover the capability before building it](./2026-12-18-operation-living-blueprint.md)
-- [2026-12-17 — Ways of working amended; Wayfinder set up for Spec Kitty](./2026-12-17-ways-of-working-and-spec-kitty.md)
 - [2026-12-18 — Operation False Dawn: the investigation report](./2026-12-18-operation-false-dawn.md)
 - [2026-12-18 — Event Horizon rulings: a note that guards attach to transitions](./2026-12-18-event-horizon-guards-note.md)
+- [2026-12-17 — Ways of working amended; Wayfinder set up for Spec Kitty](./2026-12-17-ways-of-working-and-spec-kitty.md)
 - [2026-12-17 — Operation Front Door: orientation research and a candidate Receptionist](./2026-12-17-operation-front-door.md)
 - [2026-12-17 — Event Horizon: the intended architecture for transition authority](./2026-12-17-event-horizon-intended-architecture.md)
 - [2026-12-17 — Standing orientation for cloud sessions: research record](./2026-12-17-standing-orientation.md)
