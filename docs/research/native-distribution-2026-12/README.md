@@ -93,6 +93,27 @@ verbatim, with dispositions).
 
 ## The Operator's answer (relayed)
 
+> [!NOTE]
+> **Where these words and their consequence are recorded.**
+>
+> - **The words.** The Operator's texts of 18 December 2026 on
+>   distribution are kept verbatim, with times, in the source record
+>   [Native distribution of the Java services: direction, as relayed](https://github.com/open-kitty/wayfinder/blob/7526efb/docs/context/architect-direction-2026-12-18-native-distribution.md)
+>   (pull request 86, draft). That record is the citation for every
+>   quotation below. This page quotes from it and is not its home.
+> - **The ecosystem-level guarantee.** It is proposed, not decided, as
+>   [ADR-0010: A qualified JVM journey on every supported OS; native distribution optional](https://github.com/open-kitty/wayfinder/blob/7526efb/docs/adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)
+>   (pull request 86).
+> - **What the record adds.** It holds the Operator's later words, not
+>   repeated here:
+>   - Core "no longer installs, launches or manages Charter"; it consumes
+>     an available endpoint;
+>   - NFR-001's 5 s startup requirement is to be revisited;
+>   - the jar-only Charter release is cut as rc.6.
+>
+>   The first of these weakens this page's start-time purpose (P2) for
+>   Charter. It assumed a CLI-launched daemon (interpretation).
+
 **First answer, relayed by the dispatcher.** The Operator
 answered on 18 December 2026, at about 08:10 UTC, in the Custodian Lab
 dispatcher's session (`session_01JuXv6cg26yznKQNC1qFdou`):
