@@ -529,3 +529,21 @@ The first work package is the cut.
    seam against a contract double, and say so in the release notes?
    Recommendation: yes; ADR-0007's release conditions still apply to
    claims of governed support.
+
+**Answers given by the Captain on 18 December, to the research session
+directly:**
+
+1. Version: "Commit to rc9 → 4.0.0." The next release is 4.0.0, and the
+   consolidated migration targets it.
+2. Installer: "I am leaning on charter loads foundation pack by default,
+   as an empty service is rather useless, no?" [I] The research
+   session's reply: an empty service is useful only to a deployer who
+   registers its own packs. The Decided composition already registers the
+   foundational pack by default; it places the act with the aggregator.
+   Either placement keeps Core out of it. If the service itself seeds the
+   pack, the Decided allocation in
+   [candidate realisations](../../architecture/candidate-realisations.md#the-intended-product-composition)
+   needs the Architect's amendment. That is outside this research.
+3. Governed 4.0.0: "Wait for Charter." 4.0.0 is not released until a
+   Charter release lets a governed project run end to end. The Core
+   Mission still delivers the governed seam against a contract double.
