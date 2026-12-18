@@ -20,16 +20,18 @@ related:
 > **Source record.** These are the words of the operator ("[the
 > Architect]" in the relays), given on 18 December 2026.
 >
-> - **How they were given.** All but one were given in the conversation of
+> - **How they were given.** All but two were given in the conversation of
 >   the Custodian Lab dispatcher (session
 >   `session_01JuXv6cg26yznKQNC1qFdou`). The clarification of option C
 >   (section 4) was given to the agent session working on Events #353,
->   which relayed it verbatim to the dispatcher.
+>   which relayed it verbatim to the dispatcher. Section 11 was given in
+>   the Charter agent session.
 > - **How they reached this page.** The dispatcher relayed each text to
 >   the research session that prepared this page. Sections 3 and 4 came
 >   in its messages of about 08:10 and 08:25. Sections 1, 2 and 5 to 9
->   came in one message of about 11:03 headed "the exact texts", and
->   section 10 in one of about 11:30. That
+>   came in one message of about 11:03 headed "the exact texts",
+>   section 10 in one of about 11:30, and section 11 in one of about
+>   15:07. That
 >   session did not read the conversations and copied the texts from the
 >   relays.
 > - **Times.** They are the dispatcher's, approximate, in UTC.
@@ -230,3 +232,31 @@ Relayed with the dispatcher's reading that Core ADR 2026-10-22-1 D-5
 and Events ADR-0009.]
 
 > "Core cites it too"
+
+## 11. Qualifying Charter's JVM journey (about 15:00)
+
+[Given directly in the Charter agent session
+(`session_01JuXv6drjZGfCTxs6a8rerL`), and relayed by the dispatcher to
+the recording session. Answers 1 and 2 are options he selected from
+questions that session wrote; answer 3 is his own words in the chat. The
+lines in brackets are the dispatcher's account of each question.]
+
+1. [Which Java vendor to name, when CI qualifies only Temurin 25.]
+
+   > "Name Temurin as qualified"
+
+2. [Whether the journey on the four platforms runs on pull requests.]
+
+   > "Keep it off PRs"
+
+3. [Whether a release requires all four platforms.]
+
+   > "we just decided to skip the Mac one as it is too troublesome"
+
+   Then, asked which macOS piece he meant:
+
+   > "Keep macOS, not gating"
+
+   The dispatcher's account of the result: Charter's macOS jar journey
+   runs and is reported, but does not gate the release. Linux x64,
+   Linux arm64 and Windows gate it.
