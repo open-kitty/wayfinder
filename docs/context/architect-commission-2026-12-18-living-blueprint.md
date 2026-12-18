@@ -44,7 +44,7 @@ related:
 >
 > This page ratifies no page and accepts no decision record. It is not
 > edited to track later decisions. The one planned edit, entering the
-> operator's answer under [Confirmation](#confirmation), has been made.
+> operator's answers under [Confirmation](#confirmation), has been made.
 >
 > **The closing line.** "The Compass and the Crowbar" is kept as an
 > attributed epigraph, a historical acknowledgement of [the Architect's
@@ -211,7 +211,16 @@ copied unchanged except for the designation in its heading:
 >
 > Retain the docs-build and shared-working-copy incidents as operational findings. Distinguish working-copy isolation from review independence. Do not expand Living Blueprint into an unrelated remediation undertaking.
 
-**How it was applied.** Following direction 6, ADR-0009 was reconciled
-and returned to the operator for final confirmation before its Accepted
-marker is entered. The handbook page stays a draft. Its approval is a
+**Final confirmation.** Following direction 6, ADR-0009 was reconciled
+and returned to the operator. The recording session asked: "Shall I push
+the three commits to PR #78 and mark ADR-0009 Accepted?" The operator
+answered in the recording session, unchanged:
+
+> yes, push and accept ADR-0009
+
+**How it was applied.** ADR-0009's Status reads Accepted, dated
+2026-12-18 and naming the Architect, and its frontmatter carries the
+`verified` stamp. The marker was entered by the agent session, so
+ADR-0001 §2 still asks for the Architect's confirmation in pull request
+78. The handbook page stays a draft. Its approval is a
 separate act under ADR-0001, which this answer does not perform.
