@@ -307,7 +307,7 @@ export const sidebar = [
     page('ADR-0006 Component contracts and semantic authority', 'adr/0006-component-contracts-and-semantic-authority'),
     page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
-    page('ADR-0009 Discover the capability before its software realisation (proposed)', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
+    page('ADR-0009 Discover the capability before its software realisation', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
   ]),
 
   group('Plans', [

@@ -319,7 +319,7 @@ pages, with these results:
 - The docs-build and shared-working-copy incidents are kept as
   operational findings.
 
-ADR-0009 was returned for final confirmation (direction 6). Nothing here
+ADR-0009 was returned for final confirmation (direction 6), and the Architect accepted it: "yes, push and accept ADR-0009". Nothing here
 became a remediation undertaking.
 
 Not changed: the navigation label "(proposed)" follows the existing

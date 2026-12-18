@@ -1,6 +1,6 @@
 ---
 title: "Operation Living Blueprint: discover the capability before building it"
-description: "A handbook pattern, a proposed ADR-0009, the commission as a relayed source record and the Cloud Kitty coordination evidence. Nothing approved yet."
+description: "A handbook pattern, ADR-0009 (accepted), the commission and the Architect's confirmation as a source record, and the Cloud Kitty coordination evidence."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Changelog
@@ -38,7 +38,7 @@ related:
 ## Decisions
 
 - **[ADR-0009](../adr/0009-discover-the-operational-capability-before-its-software-realisation.md)**,
-  Proposed. It records the decision to recommend the commission's seven
+  Accepted by the Architect on 18 December 2026. It records the decision to recommend the commission's seven
   steps as architectural practice, grounded in ADR-0005: agent-performed
   realisations of coordination responsibilities are accommodated without
   compulsory mediation by an orchestration service; no directive,
@@ -52,8 +52,8 @@ related:
   Architect's delegate]. The directions are applied across the pages:
   the lineage is kept, step 7 is a contextual decision, the landing
   arrangement and the relay burden are recorded as directed, and the
-  closing line is kept as an epigraph. ADR-0009 stays Proposed until the
-  Architect's final confirmation.
+  closing line is kept as an epigraph. The Architect then gave the final
+  confirmation, and ADR-0009 is Accepted.
 
 ## Glossary
 

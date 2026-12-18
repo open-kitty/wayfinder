@@ -1,8 +1,11 @@
 ---
 title: "ADR-0009: Discover the operational capability before its software realisation"
-description: "Proposed - Open Kitty recommends realising a capability first with an agent, guidance and existing tools, and deciding any durable or software realisation from that experience."
-doc_status: draft
+description: "Accepted - Open Kitty recommends realising a capability first with an agent, guidance and existing tools, and deciding any durable or software realisation from that experience."
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-18T06:14:00Z
 type: ADR
 kind: ADR
 tags: [pattern, agentic-learning-scaffold, agentic-reasoning-scaffold, capabilities, realisation, coordination, evolution, recommended-practice]
@@ -21,21 +24,27 @@ related:
 
 ## Status
 
-Proposed.
+Accepted on 2026-12-18 by the Architect, `@stijn-dejongh`
+(`human:stijn-dejongh`), holder of the role per
+[`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS).
 
 Drafted on 18 December 2026 by the agent session preparing Operation
-Living Blueprint, under the commission recorded on the
+Living Blueprint, under the commission on the
 [source record](../context/architect-commission-2026-12-18-living-blueprint.md).
-The commission asks that [the Architect]'s approval of the pattern, as
-recommended architectural practice, be recorded. On 18 December 2026 the
-Architect answered first-hand in the drafting session: "yes,
-architectural approval of using the pattern". With that answer came
-direction from [the Architect's delegate] to reconcile the lineage and
-the criteria for a durable realisation, "then return ADR-0009 for final
-confirmation" ([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)). This record has been
-reconciled accordingly, and it stays Proposed until that final
-confirmation. Acceptance is the Architect's act under
-[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2.
+The commission reached that session by relay, so the session did not act
+on it as approval. The Architect then answered in that session, in two
+steps. First: "yes, architectural approval of using the pattern". With
+that answer came direction from [the Architect's delegate] to reconcile
+the lineage and the criteria for a durable realisation, "then return
+ADR-0009 for final confirmation". After the reconciliation the session
+asked: "Shall I push the three commits to PR #78 and mark ADR-0009
+Accepted?" The Architect answered, unchanged: "yes, push and accept
+ADR-0009" ([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)).
+The agent session entered the marker on that instruction.
+[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
+still asks the Architect to confirm the marker in the pull request that
+introduces it,
+[open-kitty/wayfinder#78](https://github.com/open-kitty/wayfinder/pull/78).
 
 Sentences in quotation marks are from the commission unless another
 source is named. Those from the Architect's answer and the delegate's
