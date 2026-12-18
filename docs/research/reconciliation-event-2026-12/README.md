@@ -126,6 +126,19 @@ author and for Core to weigh. None of it is a condition on landing.
   is the fail-safe direction, but it is still a decision lost silently
   (opposed lens, round 2).
 
+**The interim risk is accepted.** This is the Operator's answer of about
+11:05 UTC, relayed by the dispatcher and to be confirmed in a source
+record.
+- **What is accepted:** the risk that a concurrent approval is set aside
+  without trace under forced rejections, for the interim.
+- **The reasons given:**
+  - no real Core log contains the case;
+  - Core's merge driver flags it where it runs.
+- **What stays open:** the design question, for when Core moves to
+  Events 13. No new work is commissioned.
+- **I.** The second reason holds on the driver's path only. Section 1
+  lists the paths where the driver does not run.
+
 **What the replay shows.**
 
 - **O [Verified]. The divergence does not occur in the real history.**
@@ -694,6 +707,9 @@ lenses. This is an observation of where change would fall, not a plan.
      discard a consequential decision.
    - **Question:** is an approval consequential in that sense, and is
      the fail-safe direction acceptable for the interim?
+   - **Answered for the interim** (about 11:05 UTC, relayed): the risk is
+     accepted; see section 1. Whether an approval is consequential stays
+     open for the move to Events 13.
 2. **Whether a provisional, fold-chosen state may stand (Architect).**
    - **Question:** while a divergence is unresolved, may consumers act
      on a state the fold chose? Wayfinder is silent; "pending is not
