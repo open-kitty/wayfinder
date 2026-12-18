@@ -18,7 +18,7 @@ related:
 
 *Research evidence, 18 December 2026. Architectural view: deployment
 (physical) view of the services Core launches. Evidence and advice for a
-decision that is the Operator's; it decides nothing. Every statement is
+decision that is [the Architect]'s; it decides nothing. Every statement is
 labelled **observation**, **interpretation**, **hypothesis** or
 **proposal**. Commissioned by the Custodian Lab dispatcher; one research
 session and four subagents it started, so not independent corroboration
@@ -235,8 +235,9 @@ not edited here). This is interpretation.
   supported platform with a different distribution format.
 - **What Core's pin consumes:** with no `macos-arm64` asset, the jar. This
   takes no Core code change ([above](#what-core-would-have-to-change-answers-80-question-3-second-part)).
-- **Who decides:** the Operator has answered. Whether the guarantee needs
-  the Architect's approval as well remains #80's open point.
+- **Who decides:** the guarantee is [the Architect]'s to decide, and his
+  answer is recorded above, as relayed. No approval is recorded under
+  ADR-0001. Whether one is needed remains #80's open point.
 - **#80's Question 1 for macOS:** by #80's own note, the release-margin
   question becomes moot for macOS for as long as no macOS native build is
   a release requirement. It still applies to the other targets.
