@@ -23,8 +23,9 @@ related:
 ## Handbook
 
 - **[Discover the capability before building it](../handbook/discover-before-building.md)**,
-  a new page. It sets out the Agentic Learning Scaffold and its
-  operational variation, under the principle "Discover the operational
+  a new page. It sets out the operational variant of the Agentic
+  Reasoning Scaffold, an earlier pattern of [the Architect]'s, which the
+  commission calls the Agentic Learning Scaffold, under the principle "Discover the operational
   capability before committing to its software realisation". In the
   variation, an agent provisionally realises a capability with guidance
   and existing tools; what real work teaches is kept; and any durable or
@@ -50,8 +51,8 @@ related:
 
 ## Glossary
 
-- **Agentic Learning Scaffold**, with its operational variation, added to
-  the candidate patterns.
+- **Agentic Reasoning Scaffold** and **Agentic Learning Scaffold**, with
+  the operational variant, added to the candidate patterns.
 
 ## Research added
 

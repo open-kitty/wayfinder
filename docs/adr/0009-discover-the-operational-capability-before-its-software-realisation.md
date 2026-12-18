@@ -53,8 +53,25 @@ practice and codifying it "where useful", with "no mandatory loop". The
 is the same idea for Mission Types: "no recipe-authoring lifecycle or
 learning service is implied".
 
-These say what may realise a capability, and that experience may be
-codified. They do not say *when* to commit to a durable realisation, or
+**Lineage.** The pattern is not new to Open Kitty. It extends the
+*Agentic Reasoning Scaffold*, which [the Architect] formulated in a
+discussion of 24 February 2026, with an artefact named
+`agentic-reasoning-scaffold.md`. As [the Architect's delegate] relays it,
+that pattern is "a temporary, instrumented reasoning layer that executes
+ambiguous logic under Human-in-Charge oversight, captures structured
+traces, extracts sufficiently understood behaviour into deterministic
+implementations, progressively routes stable cases away from the
+scaffold, and eventually retires it". The account is relayed, and where
+the artefact is kept is unverified. The commission calls the original the
+"Agentic Learning Scaffold" and describes it differently; the
+[handbook page](../handbook/discover-before-building.md#two-forms-and-where-the-pattern-comes-from)
+sets out the discrepancy. This decision concerns the operational variant.
+It carries the same reasoning from ambiguous logic to operational
+capabilities, and its durable realisation need not be deterministic
+software.
+
+The existing Wayfinder material says what may realise a capability, and
+that experience may be codified. They do not say *when* to commit to a durable realisation, or
 that an agent may itself be the provisional realisation while that is
 learned.
 
@@ -68,8 +85,9 @@ does not demonstrate event-mediated coordination
 
 ## Decision
 
-**Open Kitty recommends the following evolutionary approach as
-architectural practice**, under the principle "Discover the operational
+**Open Kitty recommends the following evolutionary approach, the
+operational variant of the Agentic Reasoning Scaffold, as architectural
+practice**, under the principle "Discover the operational
 capability before committing to its software realisation."
 
 > 1. Identify the capability, its purpose, expected outcomes, authority and constraints.
