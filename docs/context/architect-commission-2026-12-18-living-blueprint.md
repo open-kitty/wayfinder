@@ -220,7 +220,13 @@ answered in the recording session, unchanged:
 
 **How it was applied.** ADR-0009's Status reads Accepted, dated
 2026-12-18 and naming the Architect, and its frontmatter carries the
-`verified` stamp. The marker was entered by the agent session, so
-ADR-0001 §2 still asks for the Architect's confirmation in pull request
-78. The handbook page stays a draft. Its approval is a
+`verified` stamp. The marker was entered by the agent session. ADR-0001 §2
+asks for the Architect's confirmation in the pull request that introduces
+it. The session offered to update pull request 78's description and to
+ask for that confirmation in a comment. The operator answered, unchanged:
+
+> yes. no need to comment. I confirm
+
+The confirmation is recorded here and in ADR-0009's Status, not as a
+comment on the pull request. The handbook page stays a draft. Its approval is a
 separate act under ADR-0001, which this answer does not perform.

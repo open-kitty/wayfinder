@@ -41,10 +41,15 @@ asked: "Shall I push the three commits to PR #78 and mark ADR-0009
 Accepted?" The Architect answered, unchanged: "yes, push and accept
 ADR-0009" ([confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)).
 The agent session entered the marker on that instruction.
+
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
-still asks the Architect to confirm the marker in the pull request that
+asks the Architect to confirm such a marker in the pull request that
 introduces it,
 [open-kitty/wayfinder#78](https://github.com/open-kitty/wayfinder/pull/78).
+The session offered to ask for that confirmation by a comment on the
+pull request. The Architect answered in the session, unchanged: "yes. no
+need to comment. I confirm". The confirmation is therefore recorded here,
+in the change pull request 78 carries, and not as a comment on it.
 
 Sentences in quotation marks are from the commission unless another
 source is named. Those from the Architect's answer and the delegate's
