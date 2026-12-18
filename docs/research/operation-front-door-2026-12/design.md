@@ -19,8 +19,8 @@ related:
 
 *Research, 17 December 2026. A candidate design and advice, not
 architecture and not a decision. Nothing here is built, published or
-integrated. The Captain and K4::Navigator hold the design and its
-qualification; the Architect holds any change to the reference. The
+integrated. [The Architect] and [the Architect's delegate] hold the design
+and its qualification; any change to the reference is the Architect's. The
 evidence is on the [findings page](./README.md).*
 
 The view is **harness adaptation**: how authored material reaches a
@@ -273,7 +273,8 @@ verify by behaviour in a fresh session.
 
 ## 8. Decisions it leaves
 
-For the Captain and K4::Navigator, and where marked, the Architect.
+For [the Architect] and [the Architect's delegate]; those marked concern
+the reference.
 
 1. **The Architect.** Is orientation on entering work a concept the glossary
    should hold, distinct from a Creed's or a profile's "orientation", and is
@@ -332,8 +333,8 @@ For the Captain and K4::Navigator, and where marked, the Architect.
 
 ## 10. Commissioning, the counterpart
 
-*Source.* On 17 December 2026 K4::Navigator and the Captain gave a
-commissioning disposition as an amendment to this commission, "agreed
+*Source.* On 17 December 2026 [the Architect] and [the Architect's delegate]
+gave a commissioning disposition as an amendment to this commission, "agreed
 design direction" ([kept as evidence](./evidence/source-commissioning-disposition.md)).
 Its principle: **commission the undertaking, not the operating manual.** A
 commission names the undertaking and its authority and points to its
@@ -401,8 +402,9 @@ the principle warns against, in a small way.
 
 ## 11. Artefact kinds and toolguides
 
-*Source.* A second amendment by the Captain and K4::Navigator, 17 December
-2026 ([kept as evidence](./evidence/source-toolguide-amendment.md)): recover
+*Source.* A second amendment by [the Architect] and [the Architect's
+delegate], 17 December 2026
+([kept as evidence](./evidence/source-toolguide-amendment.md)): recover
 existing toolguides before authoring any; use the existing artefact
 vocabulary; the Receptionist helps contributors discover and consult
 toolguides, including those on acquiring, installing and operating
