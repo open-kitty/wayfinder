@@ -1,0 +1,62 @@
+---
+title: "Operation Living Blueprint: discover the capability before building it"
+description: "A handbook pattern, a proposed ADR-0009, the commission as a relayed source record and the Cloud Kitty coordination evidence. Nothing approved yet."
+doc_status: draft
+updated: 2026-12-18T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [handbook, pattern, adr, agentic-learning-scaffold, living-blueprint]
+related:
+  - handbook/discover-before-building
+  - adr/0009-discover-the-operational-capability-before-its-software-realisation
+  - context/architect-approval-2026-12-18-living-blueprint
+---
+
+# 2026-12-18 — Operation Living Blueprint: discover the capability before building it
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. The work was commissioned by [the Architect], with [the
+> Architect's delegate] as liaison, and relayed by the Cloud Kitty Root
+> Dispatcher.
+
+## Handbook
+
+- **[Discover the capability before building it](../handbook/discover-before-building.md)**,
+  a new page. It sets out the Agentic Learning Scaffold and its
+  operational variation, under the principle "Discover the operational
+  capability before committing to its software realisation". In the
+  variation, an agent provisionally realises a capability with guidance
+  and existing tools; what real work teaches is kept; and any durable or
+  software realisation is decided from that. The page covers context,
+  problem, forces, seven moves (not phases), consequences, limitations,
+  examples, counterexamples, five distinctions and the neighbouring
+  patterns. Recommended practice; Candidate.
+
+## Decisions
+
+- **[ADR-0009](../adr/0009-discover-the-operational-capability-before-its-software-realisation.md)**,
+  Proposed. It records the decision to recommend the pattern: a domain
+  responsibility needs no dedicated component; native realisations are
+  accommodated without compulsory mediation by an orchestration service;
+  no directive, enforcement or mandatory phase.
+
+## Context
+
+- **[Commission and approval of Operation Living Blueprint](../context/architect-approval-2026-12-18-living-blueprint.md)**,
+  a relayed source record. The approval it asks to record is entered only
+  on the operator's confirmation in the recording session.
+
+## Glossary
+
+- **Agentic Learning Scaffold**, with its operational variation, added to
+  the candidate patterns.
+
+## Research added
+
+- **[Operation Living Blueprint](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-living-blueprint-2026-12/README.md)**,
+  kept with the research evidence and not published on the site. It
+  records how the Root Dispatcher and Lander sessions carried out
+  coordination in Cloud Kitty, with what worked, what failed, what each
+  failure became and what remains. Mostly relayed, with what GitHub records
+  checked. It does not show event-mediated coordination.

@@ -48,6 +48,10 @@ something designed does not become decided by being published.
 8. [Delegating to specialists](./delegating-to-specialists.md) — a
    dispatcher and specialists: what the arrangement buys, what it costs,
    and three distinctions that keep it honest.
+9. [Discover the capability before building it](./discover-before-building.md)
+   — the Agentic Learning Scaffold and its operational variation: realise a
+   capability with an agent, guidance and existing tools, learn from real
+   work, then decide what to build, if anything.
 
 ## Why orientation matters
 

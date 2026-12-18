@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('18 Dec · Living Blueprint: commission, as relayed', 'context/architect-approval-2026-12-18-living-blueprint'),
         page('17 Dec · Event Horizon: executable lifecycles', 'context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles'),
         page('17 Dec · Event Horizon: intended architecture', 'context/architect-disposition-2026-12-17-event-horizon-intended-architecture'),
         page('17 Dec · Event Horizon: disposition', 'context/architect-disposition-2026-12-17-event-horizon'),
@@ -235,6 +236,7 @@ export const sidebar = [
     page('Design sessions', 'handbook/design-sessions'),
     page('Bounded context canvas template', 'handbook/bounded-context-canvas-template'),
     page('Delegating to specialists', 'handbook/delegating-to-specialists'),
+    page('Discover the capability before building it', 'handbook/discover-before-building'),
   ]),
 
   // One current direction, in reading order: the problem space first, then
@@ -305,6 +307,7 @@ export const sidebar = [
     page('ADR-0006 Component contracts and semantic authority', 'adr/0006-component-contracts-and-semantic-authority'),
     page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
+    page('ADR-0009 Discover the capability before its software realisation (proposed)', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
   ]),
 
   group('Plans', [
@@ -357,6 +360,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-18 Operation Living Blueprint', 'changelog/2026-12-18-operation-living-blueprint'),
     page('2026-12-17 Ways of working amended; Spec Kitty set-up', 'changelog/2026-12-17-ways-of-working-and-spec-kitty'),
     page('2026-12-18 Operation False Dawn', 'changelog/2026-12-18-operation-false-dawn'),
     page('2026-12-18 Event Horizon: guards note', 'changelog/2026-12-18-event-horizon-guards-note'),
