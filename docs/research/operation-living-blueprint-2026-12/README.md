@@ -6,7 +6,7 @@ doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
 kind: Reference
-tags: [research, living-blueprint, coordination, dispatcher, lander, agentic-learning-scaffold]
+tags: [research, living-blueprint, coordination, dispatcher, lander, agentic-learning-scaffold, agentic-reasoning-scaffold]
 related:
   - research
   - handbook/discover-before-building
@@ -273,8 +273,14 @@ Every finding was accepted. The principal ones:
 **After the review: the lineage.** The relayed account of the Agentic
 Reasoning Scaffold arrived after the squad had reviewed the draft. The
 handbook page, ADR-0009, the glossary and section 2 were revised to state
-it, together with its discrepancy with the commission. One reviewer, in
-its own worktree, read that change.
+it, together with its discrepancy with the commission. One reviewer
+(`reviewer-renata`), in its own worktree, reviewed that change at
+`681d554` and returned approve with changes. Its findings were folded in.
+The commission names the original "Agentic Learning Scaffold", not the
+variation; the draft had moved that name and now does not. Both of the
+pattern's contributions come largely from the original. The attribution
+and the date are now marked as relayed. "Human-in-Charge" is kept, and
+`reasoning-scaffold` tags are added.
 
 Not changed: the navigation label "(proposed)" follows the existing
 convention for ADR-0008. The editorial reviewer asked whether "The
