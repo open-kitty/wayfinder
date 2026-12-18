@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('18 Dec · Reconciliation research: direction', 'context/architect-direction-2026-12-18-reconciliation-research'),
         page('18 Dec · Event Horizon: supplementary references', 'context/architect-direction-2026-12-18-event-horizon-established-patterns'),
         page('18 Dec · Event Horizon: reconciliation direction', 'context/architect-direction-2026-12-18-event-horizon-reconciliation'),
         page('18 Dec · Front Door: answers', 'context/architect-answers-2026-12-18-front-door'),
