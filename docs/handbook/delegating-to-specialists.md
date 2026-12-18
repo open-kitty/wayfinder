@@ -2,7 +2,7 @@
 title: Delegating to specialists
 description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and four working habits.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-18T00:00:00Z
 type: Guide
 kind: Reference
 tags: [handbook, delegation, orchestration, coordination]
@@ -85,33 +85,35 @@ They keep the arrangement productive rather than busy:
 - **Delegate outcomes, not sequences.** Hand over the purpose, the relevant
   expectations and the authority; let the specialist settle ordinary
   engineering questions.
-- **Commission the undertaking, not the operating manual.** Say what the
-  objective and intended outcome are, the relevant context and constraints,
-  who decides what, the applicable sources, and the contextual decisions and
-  authorised deviations. Point to the procedures, profiles, operational
-  guidance and architectural descriptions that apply, say how to retrieve
-  them, and ask the specialist to consult them. Do not retype them in their
-  place: a retyped rule drifts in the relay and goes stale where it was
-  copied. The specialist stays responsible for retrieving, understanding and
-  applying what it was pointed to, in proportion to the work; nothing here
-  asks it to prove that it did. *Delegate outcomes* is about what to hand
-  over; this habit is about how to hand over the knowledge the work needs.
+- **Commission the undertaking, not the operating manual.** A commission
+  conveys what the work is for and who decides, and points the specialist
+  to the authoritative material instead of retyping it. A retyped rule
+  drifts in the relay and goes stale where it was copied, and a commission
+  that substitutes for its sources keeps the specialist from finding
+  guidance it was never told about. Pointing leaves the specialist
+  responsible for retrieving, understanding and applying that material, in
+  proportion to the work; nothing here asks it to prove that it did.
+  *Delegate outcomes* is about what to hand over; this habit is about how
+  to hand over the knowledge the work needs.
 
   Pointing does not strip obligations. Where an obligation must not be
-  missed, or the specialist may be unable to retrieve its source, state the
-  obligation itself briefly, with its source, and point to the procedure
-  that carries it rather than retyping the procedure. Reading the
-  Architect's ruling on
+  missed, or the specialist may be unable to retrieve its source, the
+  commission states the obligation itself briefly, with its source.
+  Reading the Architect's ruling on
   [native delivery](../context/architect-disposition-2026-12-16-native-kitty.md),
   D4, as applying to commissions too is the Front Door research's
   interpretation.
 
-  *Agreed as design direction by [the Architect] and [the Architect's
-  delegate] on 17 December 2026, in a relayed disposition kept with the
-  [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md).
-  That agreement is not an approval recorded under
-  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-  so the habit remains **Candidate**.*
+  How to write such a commission is reusable operational guidance, and its
+  home is Open Packs: the procedure `commission-by-reference`, proposed in
+  open-kitty/open-packs pull request 425. This page keeps the rationale.
+
+  *The principle reflects the Architect's intended direction
+  ([answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#3-wayfinder-79)),
+  as first agreed on 17 December 2026 in a relayed disposition kept with
+  the [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/source-commissioning-disposition.md).
+  The page's standing is unchanged: no approval is recorded under
+  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).*
 - **Report what exists.** Keep apart what is implemented and demonstrated,
   what is merged but unshown, and what is only specified, prototyped or
   unmerged.
