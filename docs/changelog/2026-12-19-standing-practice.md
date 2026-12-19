@@ -22,14 +22,15 @@ related:
   the Operator's runbook of 19 December 2026, given to the Root Dispatcher
   of Cloud Kitty and relayed to the Custodian Lab, kept byte for byte with
   its sha256, with the Operator's request to preserve and reconcile it. A
-  relayed source record; it grants no clearance.
+  relayed source record, the runbook since confirmed by the Operator in
+  the dispatcher's session; it grants no clearance by itself.
 - **[Research on standing practice](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-practice-2026-12/README.md)**,
   kept with the research evidence and not published on the site: the
   runbook and the four distinctions mapped onto Open Packs, Core, Charter
   and Wayfinder, the conflicts found, proposed homes and eight questions for
-  the Architect. It records, as relayed, the Operator's answer to one of
-  them (Q7, "Foundation pack"), and places the proposed clearance step
-  accordingly.
+  the Architect. It records, as relayed, the Operator's answers to two of
+  them: Q1, confirming the runbook first-hand ("yes"), and Q7,
+  "Foundation pack", and places the proposed clearance step accordingly.
 
 ## Changed
 

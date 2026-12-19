@@ -37,8 +37,8 @@ work has its authoritative home, and how a session reaches it.*
 **Labels.** **[Observation]** was read or run by this session at the place
 cited. **[Relayed]** is someone else's account, named. **[Interpretation]**,
 **[Hypothesis]** and **[Proposal]** are this session's.
-**[Decision, relayed]** marks the one answer of the Operator received
-after the first draft, as the dispatcher relayed it
+**[Decision, relayed]** marks the two answers of the Operator received
+after the first draft (Q1 and Q7), each as the dispatcher relayed it
 ([section 8](#8-questions-for-the-architect)); nothing else here is a
 decision.
 
@@ -81,17 +81,21 @@ what is missing, and where should each rule have its one home?
   discretion, consultation and separately authorised actions, pointing to
   the existing homes rather than restating them; make three small
   amendments to `mission-wrap-up-sequence`; close the reach gap; and have
-  the environments' orientations point, not rule. The runbook is relayed
-  and unconfirmed, so the first question is whether the Architect confirms
-  it before anything goes to Open Packs' owners. Nothing has been changed
+  the environments' orientations point, not rule. Nothing has been changed
   outside Wayfinder.
+- **[Decision, the Operator's, relayed]** The Operator confirmed the
+  runbook first-hand (Q1): asked in the dispatcher's session at about
+  10:10 UTC whether he confirmed it, he replied "yes". The confirmation
+  was given there, not in this session, and reached it by relay. The
+  runbook's text is unchanged; its source record now records it as
+  confirmed. It documents the Operator's practice and grants no clearance
+  by itself.
 - **[Decision, the Operator's, relayed]** Asked whether the practice is
   the Spec Kitty organisation's own or the ecosystem's (Q7), the Operator
   answered "Foundation pack": the built-in pack shipped to every consumer,
   not the internal pack. P1 now places the clearance step there; how that
   bears on `semi-auto-delivery`, which sits in the internal pack today, is
-  left open as [Q8](#8-questions-for-the-architect). The runbook itself
-  remains unconfirmed (Q1).
+  left open as [Q8](#8-questions-for-the-architect).
 
 **Key.** *MWS* is Open Packs' `mission-wrap-up-sequence`, *SAD* its
 `semi-auto-delivery`. *RC9* is the released Spec Kitty CLI 4.0.0rc9 used as
@@ -431,9 +435,12 @@ no rule.
 ### P5. Interim home
 
 Until P1 merges, the [source record](../../context/architect-direction-2026-12-19-implementing-sessions.md)
-is the only written home of sections 1 and 2, and it is relayed and
-unconfirmed ([Q1](#8-questions-for-the-architect)). A commission could cite
-it, as information; it grants nothing ([C10](#c10-relayed-clearance-has-no-operational-home)).
+is the only written home of sections 1 and 2. It is relayed, and the
+Operator has confirmed the runbook as his practice
+([Q1](#8-questions-for-the-architect)). A commission could cite it as the
+Operator's confirmed practice; it still grants no clearance by itself, and
+a session obtains its clearance from the Operator as its environment
+requires ([C10](#c10-relayed-clearance-has-no-operational-home)).
 
 ## 6. What orientations should point to
 
@@ -453,8 +460,8 @@ most three pointers to the existing "Choose the unit first" and
    because the released instrument does not serve the current text
    ([C1](#c1-the-instrument-serves-an-older-close-out)).
 2. **What a clearance covers and what stays separate:** the foundation
-   step proposed in P1, once confirmed and merged; until then, the source record (P5),
-   pointed to as relayed and unconfirmed.
+   step proposed in P1, once merged; until then, the source record (P5),
+   pointed to as the Operator's confirmed practice, relayed.
 3. **Landing:** `landing-contributor-prs` and the repository's own landing
    guide; landing is outside an implementing session's clearance.
 
@@ -480,8 +487,8 @@ boundaries".
 
 - **does** point to where authorisation and its limits are stated (SAD's
   step once it exists, the repository's governance, the source record while
-  it is the only text), with each source's standing: a relayed,
-  unconfirmed record is reported as such; and it reports each matter as
+  it is the only text), with each source's standing (relayed or
+  first-hand, confirmed or not) reported as it is; and it reports each matter as
   present, absent or not established;
 - **does** keep "not established" apart from "no one may", as the
   organisational domain asks;
@@ -500,6 +507,12 @@ Constraint questions, not patches.
 - **Q1. Confirmation.** The runbook reached Wayfinder by relay. Does the
   Architect confirm it, first-hand, as the standing practice to place,
   before any of P1 to P3 goes to Open Packs' or Core's owners?
+  **[Decision, the Operator's, relayed]** Answered at about 10:10 UTC on
+  19 December 2026. In the dispatcher's session the dispatcher asked "Do
+  you confirm the relayed implementer runbook first-hand?" and the
+  Operator replied "yes". The dispatcher relayed the exchange to this
+  session; the answer was not given here. Recorded in the
+  [source record](../../context/architect-direction-2026-12-19-implementing-sessions.md#confirmation).
 - **Q2. Home of the clearance.** Should the scope of one Mission clearance
   live in Open Packs' runner-side standing orders (P1), as recommended, or
   in each commission only, as the opposed delegate argued, with no

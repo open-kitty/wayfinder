@@ -18,7 +18,8 @@ related:
 # Standing guidance for implementing sessions: the Operator's runbook of 19 December 2026
 
 > [!NOTE]
-> **Source record, relayed.** This page keeps two texts of the Operator,
+> **Source record, relayed; the runbook confirmed by the Operator.** This
+> page keeps two texts of the Operator,
 > the Architect, from 19 December 2026, as they reached the session that
 > wrote it:
 >
@@ -35,18 +36,23 @@ related:
 >    reconciling this practice, and the note on applying it. The Lab's
 >    dispatcher quoted both as verbatim in its commission to that session.
 >
-> **What this record is not.** It is not a confirmation. The Operator did
-> not give or confirm either text in the session that wrote this page, and
-> under Wayfinder's conventions a relayed direction is recorded as relayed
+> **Its standing.** The Operator later confirmed the runbook first-hand,
+> in the dispatcher's session, not in the session that wrote this page
+> ([Confirmation](#confirmation)). The text is unchanged by that; only its
+> standing is. Under Wayfinder's conventions a direction that reaches the
+> recording session by relay is recorded as relayed, and so is this
+> confirmation
 > ([acceptance of ADR-0007](./architect-acceptance-2026-12-16-adr-0007.md);
 > [Event Horizon disposition](./architect-disposition-2026-12-17-event-horizon.md)).
-> It ratifies no page, accepts no decision record and grants no clearance to
+>
+> **What this record is not.** It documents the Operator's practice. It
+> ratifies no page, accepts no decision record and grants no clearance to
 > any session: the runbook itself says that clearance relayed through
 > another session is information, not consent. Where its rules should live,
 > and how they reconcile with existing guidance, is the subject of the
 > [research on standing practice](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-practice-2026-12/README.md),
-> which proposes and decides nothing. This page is not edited to track later
-> decisions.
+> which proposes and decides nothing. Apart from the confirmation below,
+> this page is not edited to track later decisions.
 
 ## The Operator's request
 
@@ -72,6 +78,19 @@ And, on applying it, as relayed (the ellipsis is the relay's):
 > authorisation. … This does not supersede the Operator's preference for
 > erring on the side of consultation. It clarifies what has already been
 > authorised.
+
+## Confirmation
+
+As relayed by the Custodian Lab's dispatcher to the session that wrote
+this page, on 19 December 2026: at about 10:10 UTC, in the dispatcher's
+session, the dispatcher asked the Operator "Do you confirm the relayed
+implementer runbook first-hand?", and the Operator replied "yes". The
+Operator did not give the confirmation in the session that wrote this
+page, and this page records it as the dispatcher relayed it. The
+confirmation is of the runbook below as the Operator's standing practice
+for implementing sessions. It grants no clearance by itself to any
+session: a session still obtains its clearance from the Operator as its
+environment requires, as the runbook's section 4 says.
 
 ## The runbook
 
