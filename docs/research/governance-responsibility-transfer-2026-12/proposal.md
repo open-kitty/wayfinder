@@ -569,4 +569,4 @@ directly:**
 
 | Gap | Owner | Evidence |
 |---|---|---|
-| Step prompts read incumbent governance directly: the software-dev `analyze` prompt tells the agent to load `.kittify/charter/charter.md` and to treat charter conflicts as CRITICAL. After the cut, governance reaches a step only through Core's step-scoped provider consultation | Open Packs | `packs/built-in/missions/mission-steps/software-dev/analyze/prompt.md` (l.22, l.73) |
+| Step prompts read incumbent governance directly: the software-dev `analyze` prompt tells the agent to load `.kittify/charter/charter.md` and to treat charter conflicts as CRITICAL. After the cut, `.kittify/charter/` is an inert incumbent representation. Core's step-scoped delivery, direct Charter consultation and native guidance are complementary routes; none is exclusive (Operator qualification, 19 December, recorded on open-packs#164) | Open Packs | `packs/built-in/missions/mission-steps/software-dev/analyze/prompt.md` (l.22, l.73) |
