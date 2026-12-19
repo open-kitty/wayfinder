@@ -7,7 +7,7 @@ type: Context
 kind: Reference
 tags: [rulings, source-record, charter, provisioning, registration, foundation-pack]
 authors:
-  - The Architect
+  - The Operator
 related:
   - context/founding-sources
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
@@ -22,15 +22,17 @@ related:
 > "the Captain", in the Custodian Lab dispatcher's session
 > (`session_01JuXv6cg26yznKQNC1qFdou`) at about 08:05 UTC on 18 December
 > 2026, and relayed verbatim by that dispatcher to the agent session that
-> recorded it, first in its commission of 19 December and then with the
-> provenance stated here. The recording session has not seen the
+> recorded it, first in its commission of 19 December, without the last
+> sentence, and then in full with the provenance stated here. The recording session has not seen the
 > dispatcher's session. Recovered and recorded on the Architect's
 > instruction of 19 December 2026
 > ([answers](./architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md),
 > D10: "Recover and preserve the original 18 December installer-placement
 > ruling as a source record, together with its subsequent
 > qualifications. Do not retrospectively rewrite the historical
-> reasoning").
+> reasoning"). The Architect's instruction names it "the original
+> 18 December installer-placement ruling"; this page does not decide
+> whether the Operator gave it as Architect.
 >
 > **Standing.** The ruling is quoted unchanged. Its later qualifications
 > are quoted after it, each from its own record; they do not alter its

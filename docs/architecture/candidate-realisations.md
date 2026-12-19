@@ -16,6 +16,7 @@ related:
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
 sidebar:
   order: 8
 ---

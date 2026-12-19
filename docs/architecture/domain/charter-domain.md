@@ -35,6 +35,7 @@ related:
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-direction-2026-12-15-operation-open-door
   - context/architect-direction-2026-12-16-open-door-reconciliation
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
 sidebar:
   order: 5
 ---

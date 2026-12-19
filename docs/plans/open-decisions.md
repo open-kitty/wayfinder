@@ -298,8 +298,8 @@ requires.
 
 Questions that the records of these days leave open and that had not
 reached this worklist (found by the review of 19 December 2026; see
-[sources](#sources)). Each is for the Architect. None is resolved here,
-and none holds up Operation Saving Grace or the current release
+[sources](#sources)). Each is for the Architect, and none is resolved
+here except where an entry records a later decision; none holds up Operation Saving Grace or the current release
 sequence. Each entry records what is decided and then what is not.
 
 ### Provisioning the foundation pack, and product composition

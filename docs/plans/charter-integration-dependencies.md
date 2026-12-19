@@ -22,6 +22,7 @@ related:
     note: The direction of 2026-12-12 on Charter's deterministic boundary and independent deployment.
   - plans/open-decisions
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
 ---
 
 # Dependencies for Charter stability and initial integration
@@ -361,7 +362,7 @@ only if that step's obligations cannot hold without it. The
 | A named baseline | Local, identified artefacts suffice for development. A published, reproducible offering baseline is needed for product qualification, under the Architect's release authority | Decided (Q7); Ruled (R-4, in direction) |
 | | "Resolve consequential changes before making the relevant compatibility commitment": Charter issues 127, 130, 133 and 724; the commitment that Charter's ADR-0022 defers (issue 128) | Ruled (R-4); Triage |
 | Making material available | Authorised registration of immutable released offerings, without reclassifying them as organisation-owned. To be raised against Charter's ADR-0065, decision 3. No second provisioning path | Decided (Q5) |
-| | Only the foundational pack is registered by default; registering it establishes nothing. "The standard Charter installation journey should acquire and register the foundation pack by default", and "the installer or provisioning mechanism may ship alongside Charter"; registering does not activate either ([answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), B5) ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)) | Decided (Q8; 19 December) |
+| | Only the foundational pack is registered by default; registering it establishes nothing. "The standard Charter installation journey should acquire and register the foundation pack by default" ([answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), B5), and "the installer or provisioning mechanism may ship alongside Charter" (the disposition, section 2); registering does not activate either ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)) | Decided (Q8; 19 December) |
 | Establishing a project's governance | A coherent, prepared arrangement that an authorised adopter deliberately adopts. What a starter arrangement contains is an open design question and does not hold up adapter, registration or consumer work | Decided (Q8) |
 | | Who owns project-specific material and who provisions it: "Specific ownership decisions remain open for the domain-model discussion" (Charter issue 452) | Ruled (R-5, in principle) |
 | Consulting it | The force of each item reaching the answer; enforcement is served on every effective read | Check |
