@@ -21,8 +21,8 @@ related:
 
 Proposed.
 
-Drafted on 18 December 2026 by an agent session of the Custodian Lab.
-The dispatcher relayed the operator's answer that the ecosystem-level
+Drafted on 18 December 2026 by an agent session of the lab of [the Architect's delegate].
+The operator answered directly, at about 11:05, that the ecosystem-level
 statement belongs in Wayfinder first, "then charter + events with
 reference to the wayfinder decision/design page". That answer asks for a
 draft. It is not an acceptance, and this record carries no approval
@@ -50,10 +50,10 @@ generalise beyond the words, and they are marked where they occur:
 ## Context
 
 - **The services.** Charter's service and Events' read and write services
-  are Java services. Core pins their releases, checks every asset against
-  a digest, and launches the services that users run. Java is fixed for
-  them, in the operator's words: "We will lock in that tech choice for the
-  time being."
+  are Java services. Core pins their releases and checks every asset
+  against a digest; at `09c76ee` it launches no native build of them.
+  Java is fixed for them, in the operator's words: "We will lock in that
+  tech choice for the time being."
 - **"Native first."** Native distribution entered as a component
   decision:
   - Core ADR 2026-10-22-1 D-5;
@@ -63,7 +63,7 @@ generalise beyond the words, and they are marked where they occur:
     fallback".
 
   No Wayfinder record states the guarantee distribution must give.
-- **What the research found** ([Native distribution of the Java services](https://github.com/open-kitty/wayfinder/pull/81),
+- **What the research found** ([Native distribution of the Java services](https://github.com/open-kitty/wayfinder/blob/main/docs/research/native-distribution-2026-12/README.md),
   draft; evidence, not authority):
   - Native-image cannot build for another OS. Each native target needs a
     runner of its own.
@@ -80,10 +80,10 @@ generalise beyond the words, and they are marked where they occur:
   or Events. "Do not confuse the absence of a particular distribution
   format with the absence of platform support." For Charter, the native
   build and its release machinery are retired "across all platforms".
-  Charter's own ADR-0090 records: "JVM distribution across the four
-  supported platforms is agreed", and "Avoid platform-specific
-  distribution machinery unless actual platform requirements necessitate
-  it."
+  The operator, on Charter's ADR-0090 (source record, section 8): "JVM
+  distribution across the four supported platforms is agreed", and
+  "Avoid platform-specific distribution machinery unless actual platform
+  requirements necessitate it."
 - **Who starts the service.** For Charter: "Core no longer installs,
   launches or manages Charter. It consumes an available service
   endpoint." The research's start-time argument for native assumed a
@@ -113,8 +113,8 @@ generalise beyond the words, and they are marked where they occur:
 3. **No alternative packaging machinery** stands in for native
    compilation: no "jlink, AOT caches, bundled runtimes or compatibility
    layers". More generally, "avoid platform-specific distribution
-   machinery unless actual platform requirements necessitate it"
-   (Charter ADR-0090).
+   machinery unless actual platform requirements necessitate it" (the
+   operator, on Charter's ADR-0090; source record, section 8).
    - *Generalisation:* the operator gave this rule in the Charter
      direction. This record proposes it for every Java service of the
      ecosystem.
@@ -182,9 +182,10 @@ with no user yet depending on it.
 
 ### Leave the matter to each component
 
-Rejected by the operator's answer: "Wayfinder, then charter + events with
-reference to the wayfinder decision/design page". Without one record, each
-component would restate the guarantee, and the restatements would drift.
+Not proposed, on the operator's answer: "Wayfinder, then charter +
+events with reference to the wayfinder decision/design page". Without one
+record, each component would restate the guarantee, and the restatements
+would drift.
 
 ### A bundled runtime (jlink, with or without an AOT cache) in place of native
 
@@ -225,8 +226,8 @@ that must be trained on each target OS.
 ## References
 
 - [Source record: the operator's native-distribution decisions of 18 December 2026](../context/architect-direction-2026-12-18-native-distribution.md)
-- [Native distribution of the Java services, and the macOS build](https://github.com/open-kitty/wayfinder/pull/81),
-  research (draft pull request 81)
+- [Native distribution of the Java services, and the macOS build](https://github.com/open-kitty/wayfinder/blob/main/docs/research/native-distribution-2026-12/README.md),
+  research
 - [Release build margin and the cold-cache rule](https://github.com/open-kitty/wayfinder/pull/80),
   research (draft pull request 80)
 - Evidence from other repositories, not intended architecture:
@@ -234,5 +235,8 @@ that must be trained on each target OS.
     [`1c208ed`](https://github.com/open-kitty/spec-kitty-charter/tree/1c208edbab7efbe3bfae4f0cf88ae122b4347569/docs/adr);
   - Events ADR-0003 at
     [`7193f17`](https://github.com/open-kitty/spec-kitty-events/blob/7193f17b5679bf9b225f8bd3f107d992d215cf5f/docs/adr/0003-gradle-build-and-service-release-line.md);
-  - Core ADR 2026-10-29-1, and `src/kernel/service_hosts.py`, at
+  - Core ADR 2026-10-22-1 (D-5),
+    `docs/adr/4.x/2026-10-22-1-the-java-write-service-is-the-canonical-event-writer.md`
+    (revision not pinned);
+  - Core `src/kernel/service_hosts.py` at
     [`09c76ee`](https://github.com/open-kitty/spec-kitty/tree/09c76ee62fd73a47fa2deb025557d4dc146c1af2).
