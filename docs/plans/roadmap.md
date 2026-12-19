@@ -154,7 +154,7 @@ Each is **Decided**, by the record named.
 | Governance resolution | Its own Python charter, 77,521 lines; 574 import lines from it in 132 files | The service, with a contract that changed 22 times in the window, 11 of them breaking |
 | Where governance reaches a consumer | Not through the module once named as the seam. `charter.offering.api` has no importer in the command line; agents get their governance through the activation package and direct scans of the pack tree (*Parallax*; *Closeout*, §3 and §14). The charter package still imports nothing above it | A generated Python client, checked against the built service |
 | How guidance reaches a harness | A provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four, and is actively maintained. What it writes mostly directs the agent back to the command line: six of fourteen consumer commands are shims, and the instruction block says to run `spec-kitty dispatch` and not to answer directly (*Observed* on 16 December, [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md), a static reading) | It serves prompts and fragments and renders nothing. It has a skills read interface with nothing built in to serve (*Observed*, same source) |
-| Release | A re-scoped gate (Core pull request 8039): nothing that needs Charter or Events integration gates 4.0.0. Ratified on 14 December | No service release since rc.3 |
+| Release | A re-scoped gate (Core pull request 8039): nothing that needs Charter or Events integration gates 4.0.0. Ratified on 14 December. *Since 19 December 2026* (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 to A3): 4.0.0 is the Core CLI release; "Successful Charter integration is a release gate for Core 4.0.0"; Events service integration does not gate it | No service release since rc.3 |
 | Rule on staging | "No new compatibility shims; callers migrate in one change" (Core pull request 8086) | No compatibility between candidates while unwired |
 
 **Responsibilities transferred from Core to Charter in the window: none.**
@@ -352,7 +352,8 @@ section 2). The aggregating product is the spec-kitty repository's
 product-level role, not the Core command line's, and gives back to the
 product nothing being removed from Core. Charter is installable and
 useful without Core, and its standard installation journey "should
-provision the foundation pack by default"; the product composes that arrangement rather than
+acquire and register the foundation pack by default"
+([answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), B5); the product composes that arrangement rather than
 reproducing it. Provisioning a service is not operating it, and "No
 compulsory central runtime orchestrator is implied." The reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition).

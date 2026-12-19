@@ -404,15 +404,19 @@ emerge when justified by consumer needs." Which product parts there are,
 and who provisions the foundation pack, are on
 [candidate realisations](./candidate-realisations.md#the-intended-product-composition).
 
-**Two wordings of product composition.** *Observation.* The disposition
-of 16 December 2026 (D3, [below](#three-responsibilities-around-native-delivery))
+**Native Kitty's D3 is refined, not superseded** (**Decided**,
+[answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), C7). The disposition of 16 December
 words product composition as "convenient acquisition, configuration and
-use of capabilities together"; that of 19 December words it as
-"selecting and combining capabilities into useful product offerings" and
-places "acquiring, installing and configuring" under provisioning. This
-page records both and does not reconcile them; which reading stands, and
-whether D3's environment provisioning is a case of provisioning, are
-[for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition).
+use of capabilities together"
+([below](#three-responsibilities-around-native-delivery)); that of
+19 December as "selecting and combining capabilities into useful product
+offerings", with "acquiring, installing and configuring" under
+provisioning. Both stand; the later one is the finer distinction.
+"Environment provisioning is a form of provisioning whose scope may
+extend beyond the ecosystem itself." And: "Do not conflate
+repository-level product responsibilities with runtime domain
+responsibilities." The durable record proposed for these decisions is
+[ADR-0011](../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md).
 
 ## Harness adaptation
 
@@ -790,7 +794,8 @@ boundary of all operational coordination.
   views.
 - Composition, provisioning, operation and consumption: the
   [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
-  sections 2 and 3.
+  sections 2 and 3.; the [answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), C7; and the proposed
+  [ADR-0011](../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md).
 - Harness adaptation: the
   [commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md), the Architect's
   [disposition of the same day](../context/architect-disposition-2026-12-16-native-kitty.md), D1 to D4, and the evidence of

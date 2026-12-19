@@ -148,12 +148,14 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('19 Dec · Provisioning and product composition: answers', 'context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers'),
         page('19 Dec · Provisioning and product composition: disposition', 'context/architect-disposition-2026-12-19-provisioning-and-product-composition'),
         page('19 Dec · Clear Bearings: commission, as relayed', 'context/architect-commission-2026-12-19-clear-bearings'),
         page('19 Dec · jlink and Events macOS gating: direction, as relayed', 'context/architect-direction-2026-12-19-jlink-and-events-gating'),
         page('19 Dec · Implementing sessions: runbook, as relayed', 'context/architect-direction-2026-12-19-implementing-sessions'),
         page('19 Dec · Senses of "skill": answers', 'context/architect-answers-2026-12-19-senses-of-skill'),
         page('18 Dec · Landing confirmation: ruling', 'context/architect-ruling-2026-12-18-landing-confirmation'),
+        page('18 Dec · Installer placement: ruling', 'context/architect-ruling-2026-12-18-installer-placement'),
         page('18 Dec · Native distribution: direction, as relayed', 'context/architect-direction-2026-12-18-native-distribution'),
         page('18 Dec · Reconciliation research: direction', 'context/architect-direction-2026-12-18-reconciliation-research'),
         page('18 Dec · Event Horizon: supplementary references', 'context/architect-direction-2026-12-18-event-horizon-established-patterns'),
@@ -320,6 +322,7 @@ export const sidebar = [
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
     page('ADR-0009 Discover the capability before its software realisation', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
     page('ADR-0010 A qualified JVM journey on every OS; native optional', 'adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional'),
+    page('ADR-0011 Product composition, provisioning and Core 4.0.0', 'adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary'),
   ]),
 
   group('Plans', [

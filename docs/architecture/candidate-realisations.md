@@ -365,52 +365,57 @@ engineering: "Reuse existing machinery where useful. A new repository,
 package or distribution architecture is not inherently required."
 
 **Since 19 December 2026** (**Decided**,
-[disposition](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
-section 2). The table above is read with these, which the disposition
-states and the source record of 14 December cannot be edited to show:
+[disposition](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md), section 2, and the
+[answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md); proposed for a durable record in
+[ADR-0011](../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md)).
+The table above is read with these, which the source record of
+14 December cannot be edited to show:
 
 - **The aggregator is the spec-kitty repository's second role**:
-  "aggregating the independently useful Open Kitty capabilities and
-  distributing a composed product offering to end users", "a
-  product-level responsibility, not an intrinsic responsibility of the
-  Core execution engine". The Core CLI row is the repository's first
-  role. Neither row gives the composed product what is being removed
-  from Core.
-- **Charter's own installation is to provision the foundation pack.** "Charter
-  shall be independently installable and useful without Core. Its
-  standard installation journey should provision the foundation pack by
-  default, while allowing alternative offerings and installations without
-  that default. The installer or provisioning mechanism may ship
-  alongside Charter." Charter registers; "Registering an offering does not
-  establish or activate its governance." *Interpretation:* "only the
-  foundational pack is registered by default" now describes the default
-  of Charter's standard journey, not of the composed product. The
-  disposition says the journey provisions; that it also registers rests
-  on the relayed installer ruling below and is
-  [for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)
-  to confirm.
-- **The composed product uses that journey.** "Composition should use the
-  supported interfaces and provisioning capabilities of the participating
-  systems rather than reproduce their internal responsibilities."
-  *Interpretation:* the aggregator's "initiation of offering
-  registration" (14 December) is refined, not withdrawn. A composed
-  product may start Charter's provisioning arrangement; it does not
-  register in Charter's place and has no second path to do so (Q5). The
-  Charter installer ruling of 18 December, as relayed with the
-  disposition, reads the same way: "Charter should provide an
-  independently useful installation arrangement that provisions and
-  registers the foundation pack. Product aggregation may compose this
-  arrangement but must not be required for independent Charter
-  utility."
-  Whether this reading holds is
-  [for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition).
+  "Composing and distributing the integrated Spec Kitty product
+  offering" (C7), "a product-level responsibility, not an intrinsic
+  responsibility of the Core execution engine". The Core CLI row is the
+  repository's first role. Neither row gives the composed product what
+  is being removed from Core.
+- **Charter's own installation acquires and registers the foundation
+  pack.** "Charter shall be independently installable and useful without
+  Core." "The standard Charter installation journey should acquire and
+  register the foundation pack by default." "Charter must remain capable
+  of operating with alternative offerings or an initially empty
+  catalogue" (B5). So "only the foundational pack is registered by
+  default" is the default of Charter's standard journey. "Registration is
+  distinct from governance establishment and activation" (B5). The
+  [installer-placement ruling of 18 December](../context/architect-ruling-2026-12-18-installer-placement.md) said the same, and is
+  recorded with these qualifications.
+- **Product composition may start registration, and is not the only
+  way.** "Product composition may initiate offering registration through
+  Charter's supported capabilities. It is not the exclusive means of
+  doing so" (B5). The aggregator's "initiation of offering registration"
+  (14 December) is thus refined, not withdrawn. "Composition should use
+  the supported interfaces and provisioning capabilities of the
+  participating systems rather than reproduce their internal
+  responsibilities"; there is no second provisioning path (Q5).
+- **First-start provisioning may be configured.** "The standard
+  distribution may configure foundation-pack registration on first
+  startup, provided this does not become an intrinsic requirement of the
+  Charter service. Do not silently overwrite an established catalogue,
+  impose compulsory offerings or introduce uncontrolled upgrades of
+  registered content." "The precise implementation remains a
+  solution-design decision" (B6).
 - **What composition consists of is open**: "installation scripts,
   distribution manifests, documentation and agent-assisted guidance" at
-  first; "a dedicated application or installer may emerge when justified
-  by consumer needs". "No compulsory central runtime orchestrator is
-  implied." How the composed offering acquires and distributes released
-  service artefacts is Core issue 8363's question, under investigation,
-  and is not answered here.
+  first, and "A dedicated application or installer may emerge when
+  justified by consumer needs". "No compulsory central runtime
+  orchestrator is implied." A declarative record of component releases
+  qualified together "is desirable for composed product offerings", and
+  "not a mandatory artefact for every Core CLI release, nor a new
+  prerequisite for 4.0.0" (C8).
+- **Service artefacts.** "Do not acquire, pin or bundle service
+  artefacts without an established consumer need" (A3); "Do not
+  categorically prohibit distribution of JARs, native executables or
+  other service artefacts" (E). How Core 4.0.0 meets its release
+  boundary on distribution is Core issue 8363's question, and is not
+  answered here.
 
 The four responsibilities and the five distinctions the disposition asks
 for are on the
@@ -518,9 +523,10 @@ and are not on the
 ## Sources
 
 - [Disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
-  section 2: the spec-kitty repository's two roles, Charter's own
-  provisioning of the foundation pack, and the realisation of composition
-  left open.
+  section 2, and the [answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), B5, B6, C7, C8, A3
+  and E: the spec-kitty repository's two roles, Charter's own
+  provisioning and registration of the foundation pack, and the
+  realisation of composition left open.
 - [Dispatch of 14 December 2026, "Charter's conceptual centre"](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
   section 3: the intended product composition and "equivalent offerings,
   not identical implementations".

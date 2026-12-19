@@ -15,6 +15,8 @@ related:
   - architecture/candidate-realisations
   - plans/open-decisions
   - plans/roadmap
+  - context/architect-ruling-2026-12-18-installer-placement
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
 ---
 
 # Architectural disposition: provisioning and product composition
@@ -145,21 +147,12 @@ Preserve the distinction between architectural direction, product decisions and 
 The objective remains independently useful capabilities whose composition provides additional utility.
 <!-- disposition: end -->
 
-## A related ruling of 18 December, as relayed
+## Related records
 
-The same brief quoted a ruling it names "the Charter installer ruling of
-18 Dec". The dispatcher later stated its provenance: the Operator (then
-called "the Captain") gave it first-hand in the dispatcher's session,
-`session_01JuXv6cg26yznKQNC1qFdou`, at about 08:05 UTC on 18 December
-2026. The recording session has not seen that session. The ruling is
-quoted as relayed and is not part of the disposition above. Whether it
-should have a source record of its own is for the Architect.
-
-> "Installer placement: Charter should provide an independently useful
-> installation arrangement that provisions and registers the foundation
-> pack. Product aggregation may compose this arrangement but must not be
-> required for independent Charter utility. Registration does not imply
-> establishment. Route the architectural amendment to K4."
-
-The dispatcher reads the last sentence as routing: the referral went to
-K4 through the Operator.
+- The brief that relayed this disposition also quoted "the Charter
+  installer ruling of 18 Dec". It is recorded on its own, with its
+  provenance and later qualifications:
+  [installer placement, the ruling of 18 December 2026](./architect-ruling-2026-12-18-installer-placement.md).
+- The Architect answered the questions that the reconciliation of this
+  disposition raised later the same day:
+  [the Architect's answers](./architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md).
