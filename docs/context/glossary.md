@@ -2,7 +2,7 @@
 title: Glossary
 description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -597,6 +597,7 @@ A page says which sense it means when that matters.
 | operation | (a) An act performed on work, results or records, as in "supported operations". (b) A Governed Operation, an arrangement. (c) A named undertaking of this repository. (d) "Op", the existing tool's term. |
 | outcome | (a) How an attempt ended. (b) An intended outcome, the Objective. (c) In the candidate realisation, a correlated report of an execution. |
 | reconciliation | (a) Settling state after partial success or concurrent change. (b) Reconciling documents or definitions, as in this repository's own records. |
+| skill | Three meanings, which one piece of material may combine; they are told apart by meaning, not by separate artefacts ([D1](./architect-disposition-2026-12-16-native-kitty.md)): (a) content, an [operational skill](#execution) a performer uses while doing a kind of task; (b) a governed record, Charter's `skill` artefact kind, an invocable entry point held in a pack (Charter's term; its meaning is asked in [spec-kitty-charter#807](https://github.com/open-kitty/spec-kitty-charter/issues/807)); (c) a [native form](#execution), a skill as a harness loads and invokes it, today a `SKILL.md` package. Who produced a skill (a pack, a product, a generator, a vendor) is provenance, not a sense; Core's names for these are its own. An actor's ability is [competence](#kinds-of-knowledge-and-normative-character), not a skill. *Candidate* ([research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/senses-of-skill-2026-12/README.md)). |
 | state | (a) Where work stands. (b) A state declared in a lifecycle definition, in the candidate realisation. |
 
 ## Sources
