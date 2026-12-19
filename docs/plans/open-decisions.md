@@ -1044,6 +1044,19 @@ so that a skill can be consumed without Core. **Lapsed** on 19 December
 2026 with the Receptionist; the question may return with another native
 asset.
 
+### The senses of "skill"
+
+**Unclear:** which concepts the word "skill" names, and what Charter's
+`skill` kind is for. The
+[research of 19 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/senses-of-skill-2026-12/README.md)
+asks three questions. S1: are content, governed record and native form the
+distinctions, with provenance and competence outside them? S2: is Charter's
+`skill` kind an invocation kind whose content falls under D1, or does Core's
+"no substance of its own" stand? S3: may a Charter contract bind a form to
+`cli:spec-kitty`? **Recommendation:** yes to S1 and to the first reading
+of S2; a skill may carry its own substance or point to it, but should not
+restate it. S3 is put to Charter as a question.
+
 ### The first walk of delivery into a native form
 
 **Unclear:** whether a pilot of a native asset counts as the first walk of
