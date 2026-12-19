@@ -20,9 +20,21 @@ related:
   - research/operation-front-door-2026-12/design
   - architecture/logical-architecture
   - plans/open-decisions
+  - context/architect-answers-2026-12-19-senses-of-skill
 ---
 
 # The senses of "skill", December 2026
+
+> [!NOTE]
+> **Answered.** On 19 December 2026 the Architect answered S1 to S3
+> ([answers](../../context/architect-answers-2026-12-19-senses-of-skill.md)).
+> S1 is accepted with a clarification: the three are "semantic concerns
+> that may coexist in the same authored artefact". S2 is answered with the
+> first reading: the kind "is an invocable entry point" and may carry
+> substance, refer to material, or both. S3: Charter's general contract
+> "must not be restricted to Spec Kitty's command line". Where the answers
+> differ from this page's advice, they prevail. The findings below are
+> kept as written.
 
 *Research evidence, 19 December 2026. Evidence and advice, not
 architecture and not a decision. One coordinating session in Cloud Kitty

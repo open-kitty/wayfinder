@@ -1040,16 +1040,20 @@ so that a skill can be consumed without Core.
 
 ### The senses of "skill"
 
-**Unclear:** which concepts the word "skill" names, and what Charter's
-`skill` kind is for. The
-[research of 19 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/senses-of-skill-2026-12/README.md)
-asks three questions. S1: are content, governed record and native form the
-distinctions, with provenance and competence outside them? S2: is Charter's
-`skill` kind an invocation kind whose content falls under D1, or does Core's
-"no substance of its own" stand? S3: may a Charter contract bind a form to
-`cli:spec-kitty`? **Recommendation:** yes to S1 and to the first reading
-of S2; a skill may carry its own substance or point to it, but should not
-restate it. S3 is put to Charter as a question.
+**Decided** ([answers of 19 December 2026](../context/architect-answers-2026-12-19-senses-of-skill.md)).
+S1: content, governed record and native form are semantic concerns that
+may coexist in one authored artefact; provenance is orthogonal and
+competence is outside the classification. S2: Charter's `skill` kind is an
+invocable entry point that may carry substance, refer to material, or both;
+Core's unconditional "no substance of its own" rule does not reflect D1.
+S3: Charter's general contract must not be restricted to Spec Kitty's
+command line; describing an invocation is not executing it. **Residue for
+solution design:** the Charter reconciliation of
+[spec-kitty-charter#807](https://github.com/open-kitty/spec-kitty-charter/issues/807),
+including the rationale for the incumbent `builtin:`/`cli:spec-kitty`
+restriction, and a referral to Core on its rule. The
+[research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/senses-of-skill-2026-12/README.md)
+holds the evidence.
 
 ### The first walk of delivery into a native form
 
