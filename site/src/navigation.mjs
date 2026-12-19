@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('19 Dec · Implementing sessions: runbook, as relayed', 'context/architect-direction-2026-12-19-implementing-sessions'),
         page('19 Dec · Senses of "skill": answers', 'context/architect-answers-2026-12-19-senses-of-skill'),
         page('18 Dec · Native distribution: direction, as relayed', 'context/architect-direction-2026-12-18-native-distribution'),
         page('18 Dec · Reconciliation research: direction', 'context/architect-direction-2026-12-18-reconciliation-research'),
@@ -367,6 +368,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-19 Standing practice research', 'changelog/2026-12-19-standing-practice'),
     page('2026-12-19 The senses of skill', 'changelog/2026-12-19-senses-of-skill'),
     page('2026-12-19 Native distribution direction', 'changelog/2026-12-19-native-distribution-direction'),
     page('2026-12-19 Reconciliation event research', 'changelog/2026-12-19-reconciliation-event-research'),
