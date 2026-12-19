@@ -1,8 +1,11 @@
 ---
 title: "ADR-0010: A qualified JVM journey on every supported OS; native distribution optional"
-description: "Proposed - each Java service offers a qualified JVM journey on every supported OS; native compilation is optional and owner-decided; no alternative packaging machinery."
-doc_status: draft
-updated: 2026-12-18T00:00:00Z
+description: "Accepted - each Java service offers a qualified JVM journey on every supported OS; native compilation is optional and owner-decided; no alternative packaging machinery."
+doc_status: active
+updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-19T06:31:42Z
 type: ADR
 kind: ADR
 tags: [distribution, native-build, graalvm, jvm, charter, events, core, macos, release, consumer-journey]
@@ -19,14 +22,23 @@ related:
 
 ## Status
 
-Proposed.
+Accepted on 2026-12-19 by the Architect, `@stijn-dejongh`
+(`human:stijn-dejongh`), holder of the role per
+[`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS).
+The session landing
+[open-kitty/wayfinder#86](https://github.com/open-kitty/wayfinder/pull/86)
+asked whether the record should land with its Proposed status wording.
+The Architect answered in that session, unchanged: "accept it. this reply
+counts as ratification". The landing session entered the marker on that
+instruction; under the Architect's ruling of 18 December 2026, the
+lander's recorded confirmation is sufficient for ADR-0001 §2.
 
 Drafted on 18 December 2026 by an agent session of the lab of [the Architect's delegate].
 The operator answered directly, at about 11:05, that the ecosystem-level
 statement belongs in Wayfinder first, "then charter + events with
-reference to the wayfinder decision/design page". That answer asks for a
-draft. It is not an acceptance, and this record carries no approval
-marker. Acceptance is the Architect's act under
+reference to the wayfinder decision/design page". That answer asked for a
+draft. It was not an acceptance; the acceptance above is the Architect's
+act under
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2.
 
 **Where the words come from.** Every sentence in quotation marks is the
@@ -35,7 +47,8 @@ operator's, from the
 That record holds them as relayed and is not confirmed in a public record.
 Under the [glossary](../context/glossary.md#responsibility-and-authority),
 the operator's position confers no architectural authority. The direction
-is therefore the input to this proposal, not its approval.
+is therefore the input to this record, not its approval; the approval
+is the Architect's acceptance above.
 
 **What the draft adds.** The operator's words direct two components:
 option C for both services, then the retirement of native for Charter.
