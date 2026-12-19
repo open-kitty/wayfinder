@@ -21,7 +21,7 @@ related:
 > Architect]" in the relays), given on 18 December 2026.
 >
 > - **How they were given.** All but two were given in the conversation of
->   the Custodian Lab dispatcher (session
+>   the dispatcher of the lab of [the Architect's delegate] (session
 >   `session_01JuXv6cg26yznKQNC1qFdou`). The clarification of option C
 >   (section 4) was given to the agent session working on Events #353,
 >   which relayed it verbatim to the dispatcher. Section 11 was given in
@@ -50,12 +50,16 @@ related:
 >
 > **Cited by:**
 > - the research record
->   [Native distribution of the Java services, and the macOS build](https://github.com/open-kitty/wayfinder/pull/81)
->   (pull request 81);
+>   [Native distribution of the Java services, and the macOS build](https://github.com/open-kitty/wayfinder/blob/main/docs/research/native-distribution-2026-12/README.md);
 > - the proposed ADR-0010;
 > - the components' own records: Charter ADR-0090 (Charter #805) and
 >   Events ADR-0009 (Events #353); and, by section 10, Core's
 >   ADR 2026-10-22-1.
+
+*Correction at landing, 19 December 2026:* section 9 was not part of the
+relayed message of about 11:03. The operator typed it directly into the
+recording session at about 11:05, in a structured question form, and
+confirmed this in the session landing pull request 86.
 
 ## 1. The macOS runner (about 07:20)
 
@@ -220,7 +224,7 @@ question form.]
   charter + events with reference to the wayfinder decision/design page".
 - **Where the operator's words live:** "Source record plus ADRs
   (Recommended)". The option described was:
-  - one dated `docs/context` source record of his words;
+  - one dated `docs/context` source record of their words;
   - cited by pull requests 81 and 85;
   - with Charter ADR-0090 and Events ADR-0009 recording the mechanics.
 
@@ -237,8 +241,8 @@ and Events ADR-0009.]
 
 [Given directly in the Charter agent session
 (`session_01JuXv6drjZGfCTxs6a8rerL`), and relayed by the dispatcher to
-the recording session. Answers 1 and 2 are options he selected from
-questions that session wrote; answer 3 is his own words in the chat. The
+the recording session. Answers 1 and 2 are options they selected from
+questions that session wrote; answer 3 is their own words in the chat. The
 lines in brackets are the dispatcher's account of each question.]
 
 1. [Which Java vendor to name, when CI qualifies only Temurin 25.]
@@ -253,7 +257,7 @@ lines in brackets are the dispatcher's account of each question.]
 
    > "we just decided to skip the Mac one as it is too troublesome"
 
-   Then, asked which macOS piece he meant:
+   Then, asked which macOS piece they meant:
 
    > "Keep macOS, not gating"
 
