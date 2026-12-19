@@ -28,3 +28,4 @@ records are immutable: supersede, never edit. New records start from the
 | [0008](./0008-operational-coordination-decides-transitions-and-events-records-them.md) | ADR-0008: Operational coordination decides transitions; Events records them | Proposed | 2026-12-19 |
 | [0009](./0009-discover-the-operational-capability-before-its-software-realisation.md) | ADR-0009: Discover the operational capability before its software realisation | Accepted | 2026-12-18 |
 | [0010](./0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) | ADR-0010: A qualified JVM journey on every supported OS; native distribution optional | Accepted | 2026-12-19 |
+| [0011](./0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md) | ADR-0011: Product composition, provisioning and the Core 4.0.0 boundary | Proposed | 2026-12-19 |

@@ -13,7 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
-- [2026-12-19 — Provisioning and product composition: the disposition recorded and the reference reconciled](./2026-12-19-provisioning-and-product-composition.md)
+- [2026-12-19 — Provisioning and product composition: dispositions recorded, reference reconciled, ADR-0011 proposed](./2026-12-19-provisioning-and-product-composition.md)
 - [2026-12-19 — The landing-confirmation ruling of 18 December recorded](./2026-12-19-landing-confirmation-ruling.md)
 - [2026-12-19 — Operation Clear Bearings: the open decisions reconciled](./2026-12-19-clear-bearings-register-reconciliation.md)
 - [2026-12-19 — The senses of "skill": research, the Architect's answers and a decided worklist entry](./2026-12-19-senses-of-skill.md)
