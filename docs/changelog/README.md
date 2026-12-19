@@ -15,6 +15,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 
 - [2026-12-19 — The landing-confirmation ruling of 18 December recorded](./2026-12-19-landing-confirmation-ruling.md)
 - [2026-12-19 — Operation Clear Bearings: the open decisions reconciled](./2026-12-19-clear-bearings-register-reconciliation.md)
+- [2026-12-19 — Standing practice for implementing sessions: the runbook recorded, and research on where it lives](./2026-12-19-standing-practice.md)
 - [2026-12-19 — The senses of "skill": research, the Architect's answers and a decided worklist entry](./2026-12-19-senses-of-skill.md)
 - [2026-12-19 — Native distribution: the operator's direction recorded, and ADR-0010 accepted](./2026-12-19-native-distribution-direction.md)
 - [2026-12-19 — A reconciliation event for diverging status records: research](./2026-12-19-reconciliation-event-research.md)
