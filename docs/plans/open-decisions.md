@@ -289,8 +289,9 @@ sequence. Each entry records what is decided and then what is not.
 
 **Decided:** the product composition
 ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),
-Q6): the aggregator has "product composition, service provisioning and
-initiation of offering registration", and "Only the foundational pack is
+Q6, confirming the dispatch of 14 December): the aggregator has "product
+composition, service provisioning and initiation of offering
+registration" (the dispatch's words), and "Only the foundational pack is
 registered by default"
 ([candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition)).
 Registering the foundational pack establishes nothing; a first Charter
@@ -372,7 +373,8 @@ answer and Core skips the file; neither is the standard (*Parallax*, as
 the [roadmap](./roadmap.md#3-obligations-of-an-integration) reports).
 The roadmap lists "where the policy for unreadable governance is held"
 as undecided and points here; this worklist held no entry. One related
-case is settled: incumbent governance left in a project is re-authored
+case is settled, as confirmed at the landing of pull request 74:
+incumbent governance left in a project is re-authored
 as pack material, not salvaged or refused (the Architect's ruling of
 18 December 2026, [research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#97-incumbent-governance-is-re-authored-not-salvaged-18-december-later),
 section 9.7, which retires the earlier answer "Refuse, point out the
@@ -460,8 +462,11 @@ Where each stands:
   is part of 4.0; R-8, what 4.0.0 contains. The Architect's answer of 18
   December 2026, "Wait for Charter", keeps 4.0.0 until a governed project
   can run end to end (research record, section 9.6).
-- **The components'.** D-5, how the client reaches Core's distribution
-  (Operation Saving Grace's, by ADR-0007 section 6); D-7 and R-4, how old
+- **D-5 is Operation Saving Grace's**, by ADR-0007 section 6: how the
+  client reaches Core's distribution.
+- **Proposed as the components', for the Architect to confirm.** ADR-0007
+  lists these under "Not decided here", and no record of the Architect
+  assigns them; the assignments are this register's reading. D-7 and R-4, how old
   migrations retire (Core's; the Architect asked "See if we can write a
   single, consolidated 3.2.7 to current migration"); D-8, pack
   instructions that name `spec-kitty charter …` (Open Packs' wording);
@@ -1299,14 +1304,18 @@ The last point is the practice of recent landings (ADR-0009, ADR-0010).
 [ADR-0010](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)'s
 Status rests on it: "under the Architect's ruling of 18 December 2026,
 the lander's recorded confirmation is sufficient for ADR-0001 §2". No
-source record of that ruling has been found in this repository. The
-nearest record, direction 3 of the
-[Living Blueprint record](../context/architect-commission-2026-12-18-living-blueprint.md),
-is the delegate's and says something else: "Retain the current landing
+source record of that ruling is in this repository. Two candidate
+sources are known: the Architect's answer of 18 December 2026 in the
+session preparing ADR-0009, "yes. no need to comment. I confirm"
+([Living Blueprint record, confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)),
+which applied to that pull request; and the Operator's words of 18
+December 2026, relayed by the Root Dispatcher to the landing session,
+"The lander's recorded confirmation is sufficient." Direction 3 of the
+same Living Blueprint record is the delegate's and says something else: "Retain the current landing
 arrangement provisionally. Distinguish the Operator's authorisation, the
 Lander's execution and the authenticated GitHub identity in the
-operational record." The Architect is asked for the ruling's words, or
-for the ruling, so that it can be recorded. ADR-0010's acceptance rests
+operational record." The Architect is asked whether either was meant as a standing ruling, so
+that it can be recorded. ADR-0010's acceptance rests
 on the Architect's own quoted words, "accept it. this reply counts as
 ratification"; this question does not put that acceptance in doubt.
 

@@ -78,7 +78,7 @@ something a component depends on. The
 Usability is determined by the scenario or "can this be used to achieve my
 goal/describe how to do it?"" (interview, answer 3). The five parts of the
 route, and who owns each, are in the
-[roadmap before its reconciliation of 14 December](https://github.com/open-kitty/wayfinder/blob/0f5bf19cb2dba95d075cbb58490bec5041624452/docs/plans/roadmap.md#now-charter-usable-on-its-own); the [current roadmap](./roadmap.md#the-earlier-order-of-work) says what changed. What bears on them:
+[roadmap](./roadmap.md#now-charter-usable-on-its-own). What bears on them:
 
 | Subject | What is known | Label |
 |---|---|---|
