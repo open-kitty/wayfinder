@@ -148,12 +148,18 @@ The objective remains independently useful capabilities whose composition provid
 ## A related ruling of 18 December, as relayed
 
 The same brief quoted a ruling it names "the Charter installer ruling of
-18 Dec". The recording session has not seen its first-hand source; it is
-quoted as relayed, for the reader's convenience, and is not part of the
-disposition above.
+18 Dec". The dispatcher later stated its provenance: the Operator (then
+called "the Captain") gave it first-hand in the dispatcher's session,
+`session_01JuXv6cg26yznKQNC1qFdou`, at about 08:05 UTC on 18 December
+2026. The recording session has not seen that session. The ruling is
+quoted as relayed and is not part of the disposition above. Whether it
+should have a source record of its own is for the Architect.
 
 > "Installer placement: Charter should provide an independently useful
 > installation arrangement that provisions and registers the foundation
 > pack. Product aggregation may compose this arrangement but must not be
 > required for independent Charter utility. Registration does not imply
-> establishment."
+> establishment. Route the architectural amendment to K4."
+
+The dispatcher reads the last sentence as routing: the referral went to
+K4 through the Operator.
