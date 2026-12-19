@@ -2,7 +2,7 @@
 title: Architectural approach and evolutionary assessment
 description: Seven distinctions from problem to deployment, capabilities that need no new software, seven evolutionary alternatives, bias-aware assessment, and how the position changed.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-method, evolutionary-assessment, capabilities, realisation, biases, candidate]
@@ -285,7 +285,7 @@ extraction sequence" be preserved. The sources hold two different sequences:
 | What it orders | Which capability boundaries to extract from Core | Which logical prerequisites precede which in successor delivery |
 | Order | Charter service, then Events bus and ledger, then the state machine and remaining boundaries | Wayfinder and invariants, assurance and CLI remediation, Charter, pre-release, Events, reassess Core |
 | Target implied | "CLI plus modulith packager/distribution" | A redesigned successor; Core reassessed last |
-| Where it is in the repository | Nowhere until this page | [Inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks), section 10; the [roadmap](../plans/roadmap.md#how-this-relates-to-the-earlier-provisional-sequence) says what it later moved |
+| Where it is in the repository | Nowhere until this page | [Inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks), section 10; the [roadmap](../plans/roadmap.md#the-earlier-order-of-work) says what it later moved |
 
 **Proposed reconciliation, for the Architect's review.** Both are kept as
 historical reasoning and as possible evolutionary strategies, not as a target
@@ -333,7 +333,11 @@ and counterexamples are on the
   and how that relates to the views of
   [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md).
 - Whether "CLI plus modulith packager/distribution" remains a candidate target
-  at all, or only a historical framing.
+  at all, or only a historical framing. *Since answered:* the product
+  composition of 14 December 2026 is Core CLI, Charter, Open Packs and an
+  aggregator, with no new repository or package inherently required
+  ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),
+  Q6).
 
 ## Traceability
 

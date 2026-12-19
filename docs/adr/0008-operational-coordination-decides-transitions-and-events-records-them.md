@@ -2,7 +2,7 @@
 title: "ADR-0008: Operational coordination decides transitions; Events records them"
 description: "Proposed - lifecycle definitions are executable; operational coordination interprets them and decides transitions; Events records without adjudicating."
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: ADR
 kind: ADR
 tags: [lifecycle, transition-authority, events, core, charter, open-packs, mission-type, authority]
@@ -101,6 +101,32 @@ does:
 >
 > Whether the record is revised to carry this before acceptance is the
 > Architect's to say.
+
+> [!NOTE]
+> **Note, 19 December 2026.** A second direction of 18 December 2026
+> bears on this record: the
+> [reconciliation research direction](../context/architect-direction-2026-12-18-reconciliation-research.md)
+> (as relayed, and confirmed by the Architect). The text below is left as
+> drafted; this note decides nothing and accepts nothing, and the record
+> stays Proposed.
+>
+> - It keeps Core's forcing of rejections as "an interim implementation
+>   arrangement, not a ratification of the long-term semantics of force".
+>   That bears on the override representation, which this record leaves
+>   to design (*Not decided here*).
+> - It keeps resolution out of the record: "The event ledger must not
+>   acquire responsibility for selecting the operationally correct
+>   outcome merely because it detects the conflict." That agrees with
+>   section 3.
+> - Its selected answer accepts an interim risk (a forced rejection can
+>   set aside a concurrent approval without trace) and keeps the design
+>   question "open for when Core moves to Events 13". The questions are
+>   on the
+>   [worklist](../plans/open-decisions.md#reconciling-diverging-records-of-progression).
+> - Its second selected answer was "Source record plus ADRs". Pull
+>   request 85 recorded the source record and changed no ADR; this note
+>   points to it from this record. Whether the record is revised to carry
+>   the direction before acceptance remains the Architect's to say.
 
 ## Context
 

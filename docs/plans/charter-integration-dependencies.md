@@ -2,7 +2,7 @@
 title: Dependencies for Charter stability and initial integration
 description: A concise account of what bears on a stable, independently usable Charter and on a first integration, by kind of evidence, with what obstructs and what is deferred.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, integration, dependencies, strategic-direction]
@@ -78,7 +78,7 @@ something a component depends on. The
 Usability is determined by the scenario or "can this be used to achieve my
 goal/describe how to do it?"" (interview, answer 3). The five parts of the
 route, and who owns each, are in the
-[roadmap](./roadmap.md#now-charter-usable-on-its-own). What bears on them:
+[roadmap before its reconciliation of 14 December](https://github.com/open-kitty/wayfinder/blob/0f5bf19cb2dba95d075cbb58490bec5041624452/docs/plans/roadmap.md#now-charter-usable-on-its-own); the [current roadmap](./roadmap.md#the-earlier-order-of-work) says what changed. What bears on them:
 
 | Subject | What is known | Label |
 |---|---|---|
@@ -284,7 +284,7 @@ These bear on the direction's conditions. None is a precondition.
 
 | Question | State | Where |
 |---|---|---|
-| What is the first increment? | **Decided** at closeout on 14 December: establishing project governance in Charter, consulting it and delivering the guidance to operational consumers ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). It supersedes the offering-read-first increment (R-3). The first dedicated non-software consumer stays open. | [Closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3); [D-14](./open-decisions.md#left-to-solution-design) |
+| What is the first increment? | **Decided** at closeout on 14 December: establishing project governance in Charter, consulting it and delivering the guidance to operational consumers ([section 6](#6-reconciled-with-the-roadmap-of-14-december)). It supersedes the offering-read-first increment (R-3). The first dedicated non-software consumer stays open. | [Closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#3-q3--supersession-of-r-3); [D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's |
 | What is the semantic collaboration contract with Charter, and where does force come from? | Open for further design (D-A, D-C). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Does the tool that consumes a workflow artefact own or publish it? | Not to be assumed (direction of 12 December). Ownership and portability are open (D-M). | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/open-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
@@ -333,7 +333,7 @@ Each subject is listed once. None is a precondition for the work above.
 | The undertaking for the manual experiment | [Composition experiment](./composition-experiment.md) | Commissioned by the Architect on 2026-12-01: an article, "When Local Success Produces Systemic Failure" |
 | The four First Light decisions in section 3 | Charter | First Light proposes deciding after use; per-person operation appears overtaken by the endorsement of independent deployment (Candidate reading, not directed), and update semantics decided in Charter's ADR-0085 |
 | Charter issue 685 (stricter reference checks) | Charter | The dispatcher lists it as awaiting the Architect; First Light lists it as safe to defer ("let usage decide") |
-| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#left-to-solution-design)); since 12 December split into the initial integration responsibility and the first non-software consumer ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)); since 14 December ruled for the initial integration: the Core command line ([roadmap](./roadmap.md#the-six-rulings)) |
+| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's); since 12 December split into the initial integration responsibility and the first non-software consumer ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)); since 14 December ruled for the initial integration: the Core command line ([roadmap](./roadmap.md#the-six-rulings)) |
 | What the rulings of 14 December leave open | The Architect | Exact baseline selection and publication; the specific ownership decisions of R-5; the outstanding domain proposals ([roadmap](./roadmap.md#5-undecided)) |
 | D-A, D-C and D-M, left open on 12 December | Wayfinder | Open for further design ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)) |
 | Charter's delivery gates O1, O2 and O4 | Charter | Unruled; the O2 fallback date has passed (Assessment). Overtaken in part: "No particular release number is inherently required" (Ruled, R-4) |
