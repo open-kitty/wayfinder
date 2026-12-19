@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -15,6 +15,7 @@ related:
   - architecture/domain/guidance-collaborations
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition
 sidebar:
   order: 8
 ---
@@ -363,6 +364,51 @@ The aggregator's first technical realisation is delegated to
 engineering: "Reuse existing machinery where useful. A new repository,
 package or distribution architecture is not inherently required."
 
+**Since 19 December 2026** (**Decided**,
+[disposition](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
+section 2). The table above is read with these, which the disposition
+states and the source record of 14 December cannot be edited to show:
+
+- **The aggregator is the spec-kitty repository's second role**:
+  "aggregating the independently useful Open Kitty capabilities and
+  distributing a composed product offering to end users", "a
+  product-level responsibility, not an intrinsic responsibility of the
+  Core execution engine". The Core CLI row is the repository's first
+  role. Neither row gives the composed product what is being removed
+  from Core.
+- **Charter's own installation provisions the foundation pack.** "Charter
+  shall be independently installable and useful without Core. Its
+  standard installation journey should provision the foundation pack by
+  default, while allowing alternative offerings and installations without
+  that default. The installer or provisioning mechanism may ship
+  alongside Charter." Charter registers; "Registering an offering does not
+  establish or activate its governance." So "only the foundational pack
+  is registered by default" is the default of Charter's standard
+  journey, not of the composed product.
+- **The composed product uses that journey.** "Composition should use the
+  supported interfaces and provisioning capabilities of the participating
+  systems rather than reproduce their internal responsibilities."
+  *Interpretation:* the aggregator's "initiation of offering
+  registration" (14 December) is refined, not withdrawn. A composed
+  product may start Charter's provisioning arrangement; it does not
+  register in Charter's place and has no second path to do so (Q5). The
+  Charter installer ruling of 18 December, as relayed with the
+  disposition, reads the same way: "Product aggregation may compose this
+  arrangement but must not be required for independent Charter utility."
+  Whether this reading holds is
+  [for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition).
+- **What composition consists of is open**: "installation scripts,
+  distribution manifests, documentation and agent-assisted guidance" at
+  first; "a dedicated application or installer may emerge when justified
+  by consumer needs". "No compulsory central runtime orchestrator is
+  implied." How the composed offering acquires and distributes released
+  service artefacts is Core issue 8363's question, under investigation,
+  and is not answered here.
+
+The four responsibilities and the five distinctions the disposition asks
+for are on the
+[logical architecture](./logical-architecture.md#composition-provisioning-operation-and-consumption).
+
 ### What carries the responsibilities today
 
 | Responsibility | Carried today by | Reading |
@@ -375,7 +421,7 @@ package or distribution architecture is not inherently required."
 | **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally. The code reads only its arguments; the register and pack store enter through two ports (*relayed*). Keyed by Mission Type and action (*read*). A proposed revision answers the same walk for any combination of Mission Type, action, profile and environment, none required, and keeps the keyed read as an entry point to it (evidence: spec-kitty-charter `docs/adr/0088-a-charter-is-consulted-without-a-mission.md` at `b04bc71`, *Proposed*) | **Retain** the mechanism. **Adapt** what the question may state, so that no Mission Type is needed ([Operation Open Door](../context/architect-direction-2026-12-15-operation-open-door.md), **Decided**), and what the answer says of each item. **Introduce**: a way to resolve without the register |
 | **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen |
 | **R8 Using what applies** | Generated clients, Core, a person reading. A Java client generated from the published contract (*read*); Core does not consume the service (*relayed*) | Per consumer, in the research page |
-| *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service. In Core, a provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four; six of fourteen consumer commands are shims to the command line, and projected agent profiles carry a name, a description, roles, purpose and focus only (*relayed*: a research agent's static reading of `open-kitty/spec-kitty` at `341cb19158` on 16 December 2026, partly re-read by the session that reported it: [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)) | **Retain** the separation from the neutral answer, and the mechanism that knows each harness. Shims and pointers are legitimate (D2). **Adapt** where mediation is compulsory without need: what is delivered should be usable without the coordinating command line where a contributor can consume the capability directly, in proportion, and say what it left out (D4) ([harness adaptation](./logical-architecture.md#harness-adaptation)). Preparing, provisioning and composing may share this implementation (D3). The bounds are **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md)); the assessment is a reading, not a decision |
+| *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service. In Core, a provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four; six of fourteen consumer commands are shims to the command line, and projected agent profiles carry a name, a description, roles, purpose and focus only (*relayed*: a research agent's static reading of `open-kitty/spec-kitty` at `341cb19158` on 16 December 2026, partly re-read by the session that reported it: [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)) | **Retain** the separation from the neutral answer, and the mechanism that knows each harness. Shims and pointers are legitimate (D2). **Adapt** where mediation is compulsory without need: what is delivered should be usable without the coordinating command line where a contributor can consume the capability directly, in proportion, and say what it left out (D4) ([harness adaptation](./logical-architecture.md#harness-adaptation)). Preparing, provisioning and composing may share an implementation (D3); product composition is not thereby Core's, and is not a responsibility of the Core execution engine ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)). The bounds are **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md)); the assessment is a reading, not a decision |
 
 ### What is a consumer's own
 
@@ -464,6 +510,10 @@ and are not on the
 
 ## Sources
 
+- [Disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
+  section 2: the spec-kitty repository's two roles, Charter's own
+  provisioning of the foundation pack, and the realisation of composition
+  left open.
 - [Dispatch of 14 December 2026, "Charter's conceptual centre"](../context/architect-direction-2026-12-14-cartographers-compass.md#supplement-3-charters-conceptual-centre),
   section 3: the intended product composition and "equivalent offerings,
   not identical implementations".
