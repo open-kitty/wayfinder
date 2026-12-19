@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-19 | [Operation Clear Bearings: commission, as relayed](./architect-commission-2026-12-19-clear-bearings.md) | The Operator's commission to restore the coherence and navigability of the reference: tell apart what is open, answered, superseded, deferred, referred or poorly documented; preserve the Event Horizon reconciliation questions and their reopening condition, Core's adoption of Events 13; Core-managed or composition-managed Charter startup "deferred, not prohibited"; no new taxonomy, services, rules or research programmes. Commissions work; decides nothing |
 | 2026-12-19 | [The senses of "skill": answers of 19 December 2026](./architect-answers-2026-12-19-senses-of-skill.md) | Answers to S1 to S3: content, governed record and native form are semantic concerns that may coexist in one artefact, with provenance orthogonal and competence outside; Charter's skill kind is an invocable entry point that may carry substance, refer to material, or both; Charter's general contract is not restricted to Spec Kitty's command line |
 | 2026-12-18 | [Native distribution of the Java services: direction, as relayed](./architect-direction-2026-12-18-native-distribution.md) | The operator's words, relayed verbatim with times: macOS native not a release requirement for Charter or Events once the JVM journey is qualified; native retired for Charter on all platforms, with no jlink, AOT cache or bundled runtime ("Preserve the research, retire the machinery"); NFR-001 to be revisited; Charter cut as rc.6; ADR-0090 confirmations; where the decision is recorded. Input to the proposed ADR-0010, not its acceptance |
 | 2026-12-18 | [Reconciliation research: direction and answers, as relayed, and confirmation](./architect-direction-2026-12-18-reconciliation-research.md) | The question that started the reconciliation-event research, and the direction that followed. #331 proceeds to landing subject to its qualification and review; Core keeps forcing rejections as an interim implementation arrangement, not a ratification of the semantics of force; detection, resolution, recording and deterministic reconstruction kept apart; the event ledger does not select the operationally correct outcome because it detects a conflict; utility beyond work-package transitions investigated without premature generalisation; convergence must not silently discard a consequential decision; alternatives returned before implementation. Two answers selected later: the interim risk accepted, and source record plus ADRs |

@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
@@ -270,7 +270,10 @@ deployment is endorsed. The deployer should determine the service
 lifecycle. Core-managed startup may remain a supported deployment
 arrangement, but must not be an architectural prerequisite." And: "Do not
 assume that the tool consuming an intellectual artefact must own or publish
-that artefact."
+that artefact." *Since:* the operator directed on 18 December 2026 that
+"Core no longer installs, launches or manages Charter"; how that sits with
+this direction is on the worklist, under
+[who starts the Charter service](../../plans/open-decisions.md#who-starts-the-charter-service).
 
 What this leaves open, including the semantic collaboration contracts and
 where normative force comes from, is on the

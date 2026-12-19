@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -43,6 +43,7 @@ related:
   - context/architect-disposition-2026-12-17-event-horizon
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
   - context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles
+  - context/architect-commission-2026-12-19-clear-bearings
   - context/architect-answers-2026-12-19-senses-of-skill
   - context/architect-direction-2026-12-18-native-distribution
   - context/architect-direction-2026-12-18-event-horizon-reconciliation
@@ -209,6 +210,7 @@ Approving a page or a decision record remains the separate act of
 | [Research disposition of Operation Event Horizon](./architect-disposition-2026-12-17-event-horizon.md), 2026-12-17 | The Architect, by the operator's confirmation; the text signed by a navigator as relaying a ratification | Relayed by a dispatching agent session to the research session, which did not act on the relay; the operator confirmed the eight dispositions in the research session with the words "Confirm and proceed"; text unchanged apart from designations and headings. Not confirmed in a public record |
 | [Operation Event Horizon: intended architecture, as relayed](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md), 2026-12-17 | The Architect, by the operator's confirmation; the relayed text names a commissioning authority and a navigator as its authors | Two messages relayed by a dispatching agent session, the first a transcription of a two-page PDF the operator holds, which the recording session has not seen; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations and headings |
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
+| [Operation Clear Bearings: commission, as relayed](./architect-commission-2026-12-19-clear-bearings.md), 2026-12-19 | The Operator | Relayed verbatim by the Cloud Kitty Root Dispatcher in the brief of the curator session that recorded it; that session did not receive it first-hand; text unchanged, title line and section titles made headings. Not confirmed in a public record |
 | [The senses of "skill": answers of 19 December 2026](./architect-answers-2026-12-19-senses-of-skill.md), 2026-12-19 | The Architect | Given by the Operator, as Architect, to the Root Dispatcher of Operation Cloud Kitty and relayed verbatim to the agent session preparing pull request 88; text unchanged apart from headings. Confirmed as the Architect's in the session landing pull request 88, on 19 December 2026 |
 | [Operation Event Horizon: reconciliation direction, as relayed](./architect-direction-2026-12-18-event-horizon-reconciliation.md), 2026-12-18 | The Architect, by the operator's confirmation; the relayed text names a commissioning authority and a navigator as its authors | One message relayed by a dispatching agent session; the session did not act on the relay; the operator confirmed in the recording session with the word "Confirmed."; text unchanged apart from designations, headings and one table re-ruled |
 | [Operation Event Horizon: supplementary architectural references](./architect-direction-2026-12-18-event-horizon-established-patterns.md), 2026-12-18 | The Architect | Typed directly by the operator into the recording session; text unchanged, title line and bullet list kept as typed. Asks for research; nothing in the reference is marked Decided on its strength |
