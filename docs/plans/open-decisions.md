@@ -996,8 +996,10 @@ put nine decisions in its
 and its landing review two more; none had reached this worklist (found by
 a rehydration trial on 18 December 2026). The entries below are those that
 concern the reference; the rest are for the owners of Open Packs, Core and
-the cloud environment and stay on the design page. Nothing here holds up
-other work. Every **Recommendation** is the preparing session's and
+the cloud environment and stay on the design page. Referrals 1, 3 and 4
+assume a Receptionist; they may lapse if the further trial the
+[answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#4-receptionist-qualification)
+ask for concludes without one. Nothing here holds up other work. Every **Recommendation** is the preparing session's and
 nothing more.
 
 | | Referral | A decision is wanted |
@@ -1049,9 +1051,10 @@ appended prompt as in the trials.
 **Decided** ([answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#3-wayfinder-79)):
 the principle "commission the undertaking, not the operating manual",
 agreed on 17 December 2026, "reflects the Architect's intended direction";
-its architectural rationale belongs in Wayfinder, on
-[Delegating to specialists](../handbook/delegating-to-specialists.md), and
-its reusable operational guidance in Open Packs. **Left open:** whether
+its architectural rationale belongs in Wayfinder, and its reusable
+operational guidance in Open Packs. The rationale is kept on
+[Delegating to specialists](../handbook/delegating-to-specialists.md), by
+the recording session's placement. **Left open:** whether
 the procedure `commission-by-reference` proposed in open-packs pull
 request 425 is the right form of that guidance, which is for Open Packs'
 review.

@@ -473,7 +473,8 @@ decisions.
   task: the reference-directed commission served at least as well as
   inline rules, with less friction; the Receptionist added orientation
   habits at no visible cost but did not change the answer, so it reads as
-  an optional aid rather than a requirement; rehydration from records
+  an optional aid rather than a requirement, pending the further trial in
+  the Architect's answer 4; rehydration from records
   worked and found that the nine decisions of design section 8 had not
   reached the worklist. They are now
   [referred there](../../plans/open-decisions.md#referred-by-operation-front-door-on-17-december-2026),
