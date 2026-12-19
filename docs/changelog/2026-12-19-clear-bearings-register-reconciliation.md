@@ -63,13 +63,40 @@ worklist now reach the entry that holds the first non-software consumer.
 
 ## Corrected
 
-- Links to roadmap sections that were renumbered on 14 December now point
-  to the roadmap as it stood before then (two research pages and the
-  integration dependencies) or to its current section (the evolutionary
-  assessment).
+- A link to a roadmap section that was renumbered on 14 December now
+  points to its current section (the evolutionary assessment). Three
+  others (two research pages and the integration dependencies) are left
+  as they were: the only revision that holds their anchors is on research
+  branches, not on `main`.
 - **[ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)**,
   still Proposed: a note points to the reconciliation research direction
   of 18 December 2026. No decision text changed.
 - **[Charter domain](../architecture/domain/charter-domain.md)** and the
   **[evolutionary assessment](../handbook/evolutionary-assessment.md)**:
   short notes say what has since been directed or answered.
+
+## Review at landing
+
+A review squad from the landing session (procedure
+adversarial-squad-deployment; reviewer-renata, with architect-alphonso as
+the opposed lens on authority) read the change on 19 December 2026. The
+Operator confirmed in the landing session that the source record of the
+commission reproduces it accurately. This section approves nothing.
+
+Folded in:
+
+- D-7, D-8, D-9, D-11, R-2, R-4 and R-7 are no longer listed as decided
+  to be the components': they are proposed as the components', for the
+  Architect to confirm, since ADR-0007 leaves them undecided and no record
+  assigns them. D-5 stays Operation Saving Grace's, by ADR-0007.
+- The product-composition words are cited to the dispatch of 14 December,
+  which Q6 confirms; the re-authoring case is cited as confirmed at the
+  landing of pull request 74.
+- The note on ADR-0008 says the Architect's selection of "Source record
+  plus ADRs" is carried out in part and the revision is pending.
+- The question on the ruling that ADR-0010 cites names its two candidate
+  sources. The Architect has since confirmed in the landing session that
+  the ruling is theirs; its record follows separately.
+- On the Architect's choice, links pinned to a roadmap revision that
+  exists only on research branches were reverted.
+
