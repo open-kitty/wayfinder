@@ -150,6 +150,7 @@ export const sidebar = [
       group("Architect's direction", [
         page('19 Dec · Clear Bearings: commission, as relayed', 'context/architect-commission-2026-12-19-clear-bearings'),
         page('19 Dec · Senses of "skill": answers', 'context/architect-answers-2026-12-19-senses-of-skill'),
+        page('18 Dec · Landing confirmation: ruling', 'context/architect-ruling-2026-12-18-landing-confirmation'),
         page('18 Dec · Native distribution: direction, as relayed', 'context/architect-direction-2026-12-18-native-distribution'),
         page('18 Dec · Reconciliation research: direction', 'context/architect-direction-2026-12-18-reconciliation-research'),
         page('18 Dec · Event Horizon: supplementary references', 'context/architect-direction-2026-12-18-event-horizon-established-patterns'),
@@ -368,6 +369,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-19 Landing confirmation ruling recorded', 'changelog/2026-12-19-landing-confirmation-ruling'),
     page('2026-12-19 Clear Bearings: open decisions', 'changelog/2026-12-19-clear-bearings-register-reconciliation'),
     page('2026-12-19 The senses of skill', 'changelog/2026-12-19-senses-of-skill'),
     page('2026-12-19 Native distribution direction', 'changelog/2026-12-19-native-distribution-direction'),
