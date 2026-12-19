@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -997,18 +997,20 @@ put nine decisions in its
 and its landing review two more; none had reached this worklist (found by
 a rehydration trial on 18 December 2026). The entries below are those that
 concern the reference; the rest are for the owners of Open Packs, Core and
-the cloud environment and stay on the design page. Referrals 1, 3 and 4
-assume a Receptionist; they may lapse if the further trial the
+the cloud environment and stay on the design page. The further trial the
 [answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#4-receptionist-qualification)
-ask for concludes without one. Nothing here holds up other work. Every **Recommendation** is the preparing session's and
+asked for concluded on 19 December 2026 without a Receptionist
+([trial](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/evidence/trial-e-2026-12-19.md)),
+so referrals 3 and 4 have lapsed and referral 1 is narrowed to the
+concept. Nothing here holds up other work. Every **Recommendation** is the preparing session's and
 nothing more.
 
 | | Referral | A decision is wanted |
 |---|---|---|
-| 1 | [Orientation on entering work as a concept](#orientation-on-entering-work-as-a-concept) | Before a Receptionist or the orientation procedure is treated as more than candidate material |
+| 1 | [Orientation on entering work as a concept](#orientation-on-entering-work-as-a-concept) | Before the orientation procedure is treated as more than candidate material; the Receptionist part has lapsed |
 | 2 | [Entering and resuming](#entering-and-resuming) | With 1 |
-| 3 | [A native asset that is not a pack component](#a-native-asset-that-is-not-a-pack-component) | Before a Receptionist skill is published |
-| 4 | [The first walk of delivery into a native form](#the-first-walk-of-delivery-into-a-native-form) | When a Receptionist or another native asset is piloted |
+| 3 | [A native asset that is not a pack component](#a-native-asset-that-is-not-a-pack-component) | Lapsed on 19 December 2026: no Receptionist skill is to be published |
+| 4 | [The first walk of delivery into a native form](#the-first-walk-of-delivery-into-a-native-form) | Lapsed on 19 December 2026 for Front Door; the collaborations stay unexercised |
 | 5 | [The home and standing of the commissioning practice](#the-home-and-standing-of-the-commissioning-practice) | Decided on 18 December 2026; the form of the Open Packs guidance is left to its review |
 
 ### Orientation on entering work as a concept
@@ -1020,7 +1022,8 @@ operational skill under D1 of the
 [Native Kitty disposition](../context/architect-disposition-2026-12-16-native-kitty.md)
 rather than a new logical responsibility. **Why it matters:** the word is
 already used in three senses. **Recommendation:** a glossary term, and the
-D1 reading.
+D1 reading. **Since:** the Receptionist part lapsed on 19 December 2026;
+the concept question stands with the orientation procedure.
 
 ### Entering and resuming
 
@@ -1037,7 +1040,9 @@ activity, not as two responsibilities.
 (a plain `SKILL.md` and its references) that is not a Charter pack
 component. Today a pack skill reaches a harness only through Core, in a
 governed project. **Recommendation:** allow it, labelled as a native asset,
-so that a skill can be consumed without Core.
+so that a skill can be consumed without Core. **Lapsed** on 19 December
+2026 with the Receptionist; the question may return with another native
+asset.
 
 ### The first walk of delivery into a native form
 
@@ -1045,7 +1050,8 @@ so that a skill can be consumed without Core.
 collaborations X-81 and X-82, which this worklist records as unexercised
 ([below](#harness-adaptation-and-native-delivery)). **Recommendation:**
 count it only when an asset is actually delivered natively, not by an
-appended prompt as in the trials.
+appended prompt as in the trials. **Lapsed** for Front Door on 19 December
+2026; X-81 and X-82 stay unexercised.
 
 ### The home and standing of the commissioning practice
 

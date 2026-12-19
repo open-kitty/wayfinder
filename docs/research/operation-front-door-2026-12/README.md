@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Operation Front Door, December 2026
 description: "How should agents entering the Open Kitty ecosystem orient themselves, and what would a native Receptionist skill be? Research, 17 December 2026. Evidence and advice."
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, front-door, harness, orientation, open-packs, core, false-dawn]
@@ -20,6 +20,7 @@ related:
   - research/operation-front-door-2026-12/evidence/source-custodian-lab-handover
   - research/operation-front-door-2026-12/evidence/receptionist-skill-draft
   - research/operation-front-door-2026-12/evidence/trials-2026-12-18
+  - research/operation-front-door-2026-12/evidence/trial-e-2026-12-19
   - research/operation-front-door-2026-12/evidence/consumer-evidence-undertaking-i
   - research/operation-front-door-2026-12/evidence/source-commissioning-disposition
   - research/operation-front-door-2026-12/evidence/source-toolguide-amendment
@@ -486,6 +487,18 @@ decisions.
   Packs; one further bounded trial of orientation for a fresh contributor
   without a knowledgeable commissioner, concluding without a Receptionist
   if the standing orientation and existing material suffice.
+- **Concluded, 19 December 2026.** The further trial
+  ([record](./evidence/trial-e-2026-12-19.md)) gave a fresh contributor an
+  objective (draft an install-and-upgrade toolguide for `spec-kitty`)
+  with no commissioner and no pointers. With the standing orientation
+  only, it found Core's current installation documentation, checked it
+  first-hand, kept within the repository's practice, named what it could
+  not do and asked the one decision that was not its own. No need for a
+  Receptionist was demonstrated, and on the operator's confirmation in the
+  recording session the investigation concludes **without introducing a
+  Receptionist skill**. The design's Receptionist sections stand as
+  research, not as a proposal; the procedures in open-packs pull
+  request 425 and the commissioning principle are unaffected.
 
 ## 6. What the coordinating session checked itself
 

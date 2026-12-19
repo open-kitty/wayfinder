@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-19 — Operation Front Door: concluded without a Receptionist](./2026-12-19-front-door-conclusion.md)
 - [2026-12-18 — Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim](./2026-12-18-event-horizon-reconciliation.md)
 - [2026-12-18 — Operation Front Door: trials, and the decisions referred to the worklist](./2026-12-18-front-door-trials.md)
 - [2026-12-18 — Operation Living Blueprint: discover the capability before building it](./2026-12-18-operation-living-blueprint.md)

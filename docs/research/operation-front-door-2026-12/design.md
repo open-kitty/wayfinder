@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Operation Front Door: the Receptionist, a candidate design"
 description: "The Receptionist's responsibility and boundaries, a candidate skill structure and delivery, consumer journeys, qualification and open decisions. Candidate design; nothing ratified."
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, front-door, harness, orientation, design]
@@ -16,6 +16,19 @@ related:
 ---
 
 # Operation Front Door: the Receptionist, a candidate design
+
+> [!NOTE]
+> **Concluded without a Receptionist, 19 December 2026.** A further
+> orientation trial found that the standing orientation and the existing
+> material sufficed for a fresh contributor without a knowledgeable
+> commissioner, and the investigation concluded without introducing a
+> Receptionist skill
+> ([overview](./README.md#realisation-and-qualification-18-december-2026);
+> [trial](./evidence/trial-e-2026-12-19.md)). The Receptionist sections
+> below are kept as written, as research. What stands is the
+> commissioning counterpart (section 10), the use of existing artefact
+> kinds (section 11), and the orientation, rehydration and commissioning
+> procedures proposed in Open Packs.
 
 *Research, 17 December 2026. A candidate design and advice, not
 architecture and not a decision. Nothing here is built, published or
