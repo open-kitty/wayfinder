@@ -564,3 +564,9 @@ directly:**
 |---|---|---|
 | No Charter release reads current Open Packs | Charter | ADR-0007 release conditions, row 1: Not met |
 | Open Packs guides still name `spec-kitty charter pack validate` as the validity authority, a command this Mission removes; the repository's CI validator already uses Charter's schemas | Open Packs | `docs/guides/author-a-charter-pack.md` l.18 and l.195; `scripts/ci/validate-packs.sh` header |
+
+**Third gap (routed 19 December, Operator round 6).**
+
+| Gap | Owner | Evidence |
+|---|---|---|
+| Step prompts read incumbent governance directly: the software-dev `analyze` prompt tells the agent to load `.kittify/charter/charter.md` and to treat charter conflicts as CRITICAL. After the cut, governance reaches a step only through Core's step-scoped provider consultation | Open Packs | `packs/built-in/missions/mission-steps/software-dev/analyze/prompt.md` (l.22, l.73) |
