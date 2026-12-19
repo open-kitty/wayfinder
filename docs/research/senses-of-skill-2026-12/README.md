@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: The senses of "skill", December 2026
-description: "Which different concepts go by the word 'skill' across Wayfinder, Charter, Core and Open Packs, and which are one concept seen from different sides. Research, 19 December 2026. Evidence and advice."
+description: "Which concepts go by the word 'skill' across Wayfinder, Charter, Core and Open Packs, and which are one concept seen from different sides. Research, 19 December 2026. Evidence."
 doc_status: draft
 updated: 2026-12-19T00:00:00Z
 type: Context

@@ -1051,7 +1051,8 @@ S1: content, governed record and native form are semantic concerns that
 may coexist in one authored artefact; provenance is orthogonal and
 competence is outside the classification. S2: Charter's `skill` kind is an
 invocable entry point that may carry substance, refer to material, or both;
-Core's unconditional "no substance of its own" rule does not reflect D1.
+Core's unconditional "no substance of its own" rule "does not reflect the
+ratified Native Kitty direction" (D1).
 S3: Charter's general contract must not be restricted to Spec Kitty's
 command line; describing an invocation is not executing it. **Residue for
 solution design:** the Charter reconciliation of
