@@ -1,6 +1,6 @@
 ---
 title: "Architectural disposition: provisioning and product composition"
-description: "The Architect's disposition of 2026-12-19: product composition, provisioning, service operation and capability consumption distinguished; Charter independently installable, its standard installation provisioning the foundation pack by default; the spec-kitty repository's two roles; Wayfinder to be reconciled; Core #8363 to be resolved."
+description: "The Architect's disposition of 2026-12-19: composition, provisioning, operation and consumption; Charter installable alone; spec-kitty's two roles."
 doc_status: draft
 updated: 2026-12-19T00:00:00Z
 type: Context
