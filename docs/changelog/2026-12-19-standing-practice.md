@@ -26,8 +26,10 @@ related:
 - **[Research on standing practice](https://github.com/open-kitty/wayfinder/blob/main/docs/research/standing-practice-2026-12/README.md)**,
   kept with the research evidence and not published on the site: the
   runbook and the four distinctions mapped onto Open Packs, Core, Charter
-  and Wayfinder, the conflicts found, proposed homes and seven questions for
-  the Architect.
+  and Wayfinder, the conflicts found, proposed homes and eight questions for
+  the Architect. It records, as relayed, the Operator's answer to one of
+  them (Q7, "Foundation pack"), and places the proposed clearance step
+  accordingly.
 
 ## Changed
 
