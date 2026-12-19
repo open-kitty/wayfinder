@@ -33,13 +33,16 @@ architectural disposition in Wayfinder. Reuse, amend or qualify existing
 ADRs where appropriate rather than introducing unnecessary parallel
 records."
 
-**Where the words come from.** Every sentence in quotation marks is the
-Architect's. Those marked (P) are from the
+**Where the words come from.** Every quotation marked (P) or with a
+section number is the Architect's. Those marked (P) are from the
 [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md);
 those marked with a section number (A1 to E) are from the
 [answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md).
 Both were relayed and are not confirmed in a public record. The
-directions are the input to this record, not its acceptance.
+directions are the input to this record, not its acceptance. Other
+quotations name their source: the glossary, the closeout decisions,
+ADR-0007 (whose section 5 principles are the Architect's delegate's
+words) and the installer-placement ruling, given by the Operator.
 
 **Why a qualifying record, and why this one.** *Proposal.*
 
@@ -103,7 +106,7 @@ capability consumption as logical responsibilities" (C7):
 | Capability consumption | "discovering and using available capabilities" |
 
 "These distinctions do not imply separate deployable applications" (P).
-Native Kitty's D3 "is refined, not superseded". "Environment provisioning
+Native Kitty's D3 "is refined, not superseded" (C7). "Environment provisioning
 is a form of provisioning whose scope may extend beyond the ecosystem
 itself" (C7).
 
@@ -196,11 +199,11 @@ No accepted record's text changes.
 
 | Record | Provision | Read with this record |
 |---|---|---|
-| ADR-0007, section 4 | "stable 4.0.0" as the intended embodiment of the replacement | 4.0.0 is the Core CLI release (decision 5). The composed distribution's releases are separate |
+| ADR-0007, section 4 | "stable 4.0.0" as the intended embodiment of the replacement | 4.0.0 is the Core CLI release (decision 5). A composed distribution "may acquire its own release identity", not necessarily synchronised with it (A1) |
 | ADR-0007, section 5 | "A convenient product distribution is not an architectural ownership boundary" | Unchanged. Decisions 2 and 3 say who owns that distribution and what it may not take on |
-| ADR-0007, I-2 | Retire the built-in pack from Core's distribution; "a convenient product distribution" may provision compatible packs alongside Core | Unchanged. The default foundation pack is Charter's installation journey's to acquire and register (decision 4); a composed product may start that, not replace it |
+| ADR-0007, I-2 | Retire the built-in pack from Core's distribution; "a convenient product distribution" may provision compatible packs alongside Core | Unchanged. The default foundation pack is Charter's installation journey's to acquire and register (decision 4); a composed product may initiate registration through Charter's supported capabilities (B5). *Interpretation:* it does not replace that journey |
 | ADR-0007, Release conditions | Outstanding, the release decision the Architect's | Decision 5 settles what 4.0.0 names and that Charter integration gates it. The conditions table is not restated; whether each is met is still for qualification |
-| ADR-0010, decision 3 | No "jlink, AOT caches, bundled runtimes or compatibility layers" | Unchanged. Distributing a component's released artefacts is not packaging machinery (decision 6) |
+| ADR-0010, decision 3 | No "jlink, AOT caches, bundled runtimes or compatibility layers" | Unchanged. *Interpretation:* distributing a component's released artefacts, which E does not prohibit, is not the packaging machinery decision 3 rules out (decision 6) |
 | [Closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition), Q6 | The aggregator's "initiation of offering registration" | Refined, not withdrawn: it may initiate, and it is not the only means (B5) |
 
 ## Consequences

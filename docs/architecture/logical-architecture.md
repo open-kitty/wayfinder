@@ -17,6 +17,7 @@ related:
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
 sidebar:
   order: 3
 ---
@@ -794,7 +795,7 @@ boundary of all operational coordination.
   views.
 - Composition, provisioning, operation and consumption: the
   [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
-  sections 2 and 3.; the [answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), C7; and the proposed
+  sections 2 and 3; the [answers of the same day](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), C7; and the proposed
   [ADR-0011](../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md).
 - Harness adaptation: the
   [commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md), the Architect's
