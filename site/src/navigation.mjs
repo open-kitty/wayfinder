@@ -322,7 +322,7 @@ export const sidebar = [
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
     page('ADR-0009 Discover the capability before its software realisation', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
     page('ADR-0010 A qualified JVM journey on every OS; native optional', 'adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional'),
-    page('ADR-0011 Product composition, provisioning and Core 4.0.0', 'adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary'),
+    page('ADR-0011 Product composition, provisioning and Core 4.0.0 (proposed)', 'adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary'),
   ]),
 
   group('Plans', [
