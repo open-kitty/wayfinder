@@ -29,11 +29,18 @@ sidebar:
 The consequential architectural decisions that are still open. This is the
 one worklist: another page that lists an open question links here rather
 than keeping its own. Each entry says what has to be decided, the credible
-alternatives and what depends on it, and leads with its standing:
-**Decided** (with what it leaves), *Candidate*, open, **Deferred** (with
-the condition for taking it up again), referred to another owner, or
-**Lapsed**. Matters a component decides in its own records are named
-where they arise and are not tracked here. A line beginning **Recommendation**
+alternatives and what depends on it. Where part of a matter is settled,
+the entry says what is **Decided** first and then what is not.
+Matters a component decides in its own records are named where they
+arise and are not tracked here.
+
+Where to look: open questions for the Architect are under
+[raised by the records of 16 to 19 December 2026](#raised-by-the-records-of-16-to-19-december-2026),
+[Candidate answer recorded](#candidate-answer-recorded),
+[can wait for solution design](#can-wait-for-solution-design) and the
+three sections of referrals; questions set aside until a condition is
+met are under [deferred](#deferred-until-a-stated-condition); decided
+matters with a residue open the page, and settled ones close it. A line beginning **Recommendation**
 is a recommendation and nothing more: approval belongs to the Architect
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
@@ -125,8 +132,9 @@ interprets the executable definition, determines legitimate progression
 and establishes fulfilment. Events records the resulting occurrences"
 (D-3), and "Events does not independently determine the legality of
 Mission-specific lifecycle transitions" (D-2). (The recording session
-reads this as the third alternative below; the disposition does not name
-an alternative.) With it:
+read this as the third alternative of the earlier entry, kept at the
+pinned revision named at the end of this entry; the disposition does not
+name an alternative.) With it:
 
 - A Mission Type specifies or references its Work Package lifecycle
   definitions (D-1), and no universal state vocabulary is mandated (D-4).
@@ -192,9 +200,13 @@ obligation before it.
 | Which proposed Events work is frozen, and where each underlying need belongs | Disposition 5 asks for a classification by need | Open; not Wayfinder's to do alone. For Events pull request 331 the direction of 18 December 2026 gives the interim shape: the rollback exemption removed, D3 and D4 withdrawn, the same removal in both Java folds ([observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)) |
 | The exact rejection-edge semantics left open on 13 December | Now a property of one lifecycle definition, not of the record | Open, and re-homed |
 | How diverging records of progression are reconciled | A forced rejection can today set aside a concurrent approval without trace | **Deferred** until Core adopts Events 13; see [reconciling diverging records of progression](#reconciling-diverging-records-of-progression) |
-| Whether state-transition management is ever extracted from Core | The disposition keeps it within operational coordination, "currently realised within Core/CLI" | **Deferred**, with no condition stated. If it is taken up, "a dedicated operational module is the preferred direction", and "This is not a commission to introduce another deployable service" ([agreed design](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md), as relayed and confirmed). Not an obligation |
 
 Nothing here authorises implementation, a release or Events integration.
+Extracting state-transition management from Core is not a question
+waiting: the agreed design says only that "Should we subsequently decide
+to extract state-transition management from Core, a dedicated
+operational module is the preferred direction. This is not a commission
+to introduce another deployable service."
 
 The direction is gathered in the proposed
 [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md),
@@ -243,14 +255,35 @@ the procedure `commission-by-reference` proposed in open-packs pull
 request 425 is the right form of that guidance, which is for Open Packs'
 review.
 
+### Who starts the Charter service
+
+**Decided** on 12 December 2026
+([direction](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
+part 3, section 2): "The deployer should determine the service
+lifecycle. Core-managed startup may remain a supported deployment
+arrangement, but must not be an architectural prerequisite."
+
+**Since.** The operator's direction of 18 December 2026 reads: "Core no
+longer installs, launches or manages Charter. It consumes an available
+service endpoint"
+([source record](../context/architect-direction-2026-12-18-native-distribution.md)).
+It directs Core's realisation. The Operator's commission of 19 December
+2026 reads the matter so: "The possibility of Core-managed or
+composition-managed Charter startup is deferred, not prohibited"
+([commission](../context/architect-commission-2026-12-19-clear-bearings.md));
+the commission decides no architectural question.
+
+**Left for the Architect.** Whether the words of 18 December qualify
+"may remain a supported deployment arrangement", or only describe what
+Core does now.
+
 ## Raised by the records of 16 to 19 December 2026
 
 Questions that the records of these days leave open and that had not
 reached this worklist (found by the review of 19 December 2026; see
 [sources](#sources)). Each is for the Architect. None is resolved here,
 and none holds up Operation Saving Grace or the current release
-sequence. Where an earlier record already answers part of a question,
-the entry says so and holds only the rest.
+sequence. Each entry records what is decided and then what is not.
 
 ### Provisioning the foundation pack, and product composition
 
@@ -268,7 +301,7 @@ alongside Core"
 ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md),
 I-2).
 
-**Unclear.** Asked whether the default registration is the
+**What is unclear.** Asked whether the default registration is the
 aggregator's, the Architect answered on 18 December 2026: "I am leaning
 on charter loads foundation pack by default, as an empty service is
 rather useless, no?" An earlier answer of the same day reads "the
@@ -280,12 +313,14 @@ pull request 74). Both keep Core out of it. They can be read as an
 installer shipped with Charter's release, which is product composition
 and fits Q6, or as the service seeding its own catalogue, which Q6
 would need amending to allow. "Leaning" is not read here as a ruling.
-With it, two questions the same records leave:
+Q6 is the closeout decision on product composition, quoted above. Two
+questions follow from either reading:
 
 - who offers the prepared arrangement a first Charter adopts (ADR-0007's
   undecided D-4; the research recommends Open Packs, as a preset, with
   Core adopting and not establishing);
-- what a starter Charter contains (Q8; the
+- what a starter Charter contains (Q8: a first Charter is established by
+  adopting a prepared arrangement; the
   [roadmap](./roadmap.md#5-undecided) lists it).
 
 **Why it matters.** The same act could be placed in two components, and
@@ -305,7 +340,7 @@ are not subject to that restriction"
 ([clarification of 12 December 2026](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
 sections 1 and 2).
 
-**Unclear.** Who owns the capability once Core's implementation, about
+**What is unclear.** Who owns the capability once Core's implementation, about
 8,900 lines, is removed. Charter does not do it today (as observed by
 the research). ADR-0007 leaves it undecided (D-6). The research's
 alternatives: Charter; Open Packs, as a procedure that drives Charter's
@@ -315,8 +350,8 @@ the outcome, not Core's synthesizer"
 R-6). The revised sequence lists "the interview's successor" as not
 Core's, without an owner (section 9.5).
 
-**Why it matters.** A capability the Architect has ruled wanted has no
-owner, and the removal of Core's implementation does not wait for one.
+**Why it matters.** No owner is named for a capability the Architect
+wants kept.
 
 Sources: ADR-0007, Not decided here; the
 [Bring Down the House findings](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/findings.md),
@@ -331,7 +366,7 @@ misrepresent incomplete information as complete"
 section 13). An unavailable provider is never silently read as an absent
 one (ADR-0007, section 3).
 
-**Unclear.** What an answer says when part of what applies cannot be
+**What is unclear.** What an answer says when part of what applies cannot be
 read, and whose policy that is. Today the service refuses the whole
 answer and Core skips the file; neither is the standard (*Parallax*, as
 the [roadmap](./roadmap.md#3-obligations-of-an-integration) reports).
@@ -359,17 +394,21 @@ operator and not proceed until they decide
 ([research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#94-the-architects-answers-of-18-december),
 answer 2).
 
-**Unclear.** ADR-0007 records I-1 as an implementation decision:
-"Another realisation could preserve the same guarantee." The guarantee
-is not named. Is keeping the consumed definition a guarantee of the
-architecture, and does it cover the Work Package lifecycle a Mission
-Type references? This entry also holds the question "whether work in
-flight keeps the recipe revision it started with" from
-[recipes and binding governance](#recipes-and-binding-governance-in-charter).
+**What is unclear.** I-1 serves a principle ADR-0007 states in its
+section 5: "The identity, revision and provenance of the executable
+definition consumed by an undertaking must remain distinguishable from
+subsequently applicable governance." Two things are left. Does
+"distinguishable" also mean that running work is interpreted against the
+definition it started with? And does the principle cover a Work Package
+lifecycle that a Mission Type references? This entry also absorbs the
+question of whether work in flight keeps the recipe revision it started
+with (see
+[recipes and binding governance](#recipes-and-binding-governance-in-charter)).
 
-**Why it matters.** Without a stated guarantee, a change of definition
-under running work is a realisation choice, and the guarantee
-[INV-02](../architecture/invariants.md#inv-02-charter-determines-what-applies) needs is not fixed.
+**Why it matters.** Until the first is answered, whether a definition
+can change under running work is a realisation choice; the wording of
+[INV-02](../architecture/invariants.md#inv-02-charter-determines-what-applies)
+depends on it.
 
 ### What a qualified JVM journey promises
 
@@ -378,49 +417,59 @@ under running work is a realisation choice, and the guarantee
 Accepted: every Java service offers a qualified JVM journey on every
 supported OS; native compilation is optional.
 
-**Open, from its open questions.** Q1, what makes a journey "adequately
-qualified". Q5, whether a supported OS needs a release-gating journey or
-one that runs and is reported; Charter does not gate on macOS, and
-Events #353 is relayed as gating (not verified here). Q2, whether
-decision 3 (no alternative packaging) is meant for every Java service or
-for Charter only. Q3 is left to each component by decision 1, and Q4 is
-Core's amendment of its own D-5; neither is registered here.
-
-**With it: runtime guarantees.** The operator asked that Charter's
-NFR-001, a 5 s startup requirement, be revisited: "Distinguish cold
-startup, operational readiness and request-response latency"
+**What is unclear.** Three of ADR-0010's open questions reach beyond one
+component: Q1, what makes a journey "adequately qualified"; Q5, read
+with it, whether a supported OS needs a release-gating journey or one
+that runs and is reported (Charter and Events are reported to differ);
+and Q2, whether decision 3 binds every Java service or Charter only.
+They are held in the ADR and not restated here. Q3 and Q4 are the
+components'. Related: what a service promises at start and in operation
+is not stated at ecosystem level; the operator has asked that Charter's
+startup requirement be revisited, distinguishing "cold startup,
+operational readiness and request-response latency"
 ([source record](../context/architect-direction-2026-12-18-native-distribution.md)).
-On the hardware measured, the jar starts with under 1 s to spare. No
-ecosystem-level statement of what a service promises at start or in
-operation exists.
 
 **Why it matters.** Until "qualified" is defined, each component judges
-its own qualification, and two already differ.
+its own qualification.
 
 ### ADR-0007's undecided list and the governance-transfer questions
 
 [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#not-decided-here)
-lists D-1b, D-3a, D-4 to D-9 and D-11 as not decided by it. The
+lists D-1b, D-3a, D-4 to D-9 and D-11 as not decided by it; the
 governance-transfer research put R-1 to R-8
 ([research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#6-decisions-reserved-for-the-architect)).
-Most are realisation or release matters that a component or the release
-decision owns. They are listed so that none is lost; only the first
-three rows raise an architectural question.
+Where each stands:
 
-| Item | Question | Where it stands |
-|---|---|---|
-| D-4 | Who offers a prepared arrangement | Open; under [provisioning the foundation pack](#provisioning-the-foundation-pack-and-product-composition) |
-| D-6, R-6 | Establishment by interview | Open; under [establishment by interview](#establishment-by-interview-and-synthesis) |
-| D-1b, R-1 | Is the lifecycle authored material; is its transfer part of 4.0? | D-1b **decided** on 17 December 2026 ([above](#who-holds-the-legality-of-a-change-of-standing)). The transfer is the future undertaking on the [roadmap](./roadmap.md#8-a-future-undertaking-definition-driven-transition-execution); whether 4.0.0 includes it is part of the release decision, which ADR-0007 reserves to the Architect |
-| D-3a, R-3 | Is continue-or-refuse stated per project or per operation? | The behaviour is **decided**: it "depends on the applicable obligation and on the operation" (ADR-0007, section 3). The form of the statement is realisation, which ADR-0007 section 6 leaves to Operation Saving Grace; that reading is this page's |
-| R-5 | A governed project offline | Answered by ADR-0007, section 3: unavailability is reported, with no shadow resolver |
-| D-5 | How the client reaches Core's distribution | Operation Saving Grace's, by ADR-0007, section 6 |
-| D-7, R-4 | How old migrations retire | Core's. The Architect's answer 1 of 18 December 2026 asks for one consolidated migration |
-| D-8 | Pack instructions naming `spec-kitty charter …` | Open Packs' wording and Core's command line |
-| D-9, R-7 | Profiles when no provider is established | Core's release content |
-| D-11 | Charter's contract version | Charter's own decision |
-| R-2 | Where an ungoverned project's Mission Type comes from | Governed by ADR-0007, section 2; the mechanism is Core's |
-| R-8 | What 4.0.0 contains | The release decision |
+- **Open for the Architect.** D-3a (R-3): is "continue or refuse when
+  the provider cannot be asked" stated per project or per operation, and
+  who owns the key that states it? The behaviour is decided, in that it
+  "depends on the applicable obligation and on the operation"
+  (ADR-0007, section 3); the form is not. The research recommends
+  refusing only hand-offs that need the provider now, and a per-operation
+  statement as the target, with the key owned by the pointer schema's
+  owner, not Core. D-4 and D-6 (R-6) are held under
+  [provisioning the foundation pack](#provisioning-the-foundation-pack-and-product-composition)
+  and [establishment by interview](#establishment-by-interview-and-synthesis).
+- **Decided or answered.** D-1b, on 17 December 2026
+  ([above](#who-holds-the-legality-of-a-change-of-standing)). R-5, a
+  governed project offline, by ADR-0007 section 3: unavailability is
+  reported, with no shadow resolver.
+- **The release decision**, which ADR-0007 reserves to the Architect:
+  R-1, whether the lifecycle transfer (the future undertaking on the
+  [roadmap](./roadmap.md#8-a-future-undertaking-definition-driven-transition-execution))
+  is part of 4.0; R-8, what 4.0.0 contains. The Architect's answer of 18
+  December 2026, "Wait for Charter", keeps 4.0.0 until a governed project
+  can run end to end (research record, section 9.6).
+- **The components'.** D-5, how the client reaches Core's distribution
+  (Operation Saving Grace's, by ADR-0007 section 6); D-7 and R-4, how old
+  migrations retire (Core's; the Architect asked "See if we can write a
+  single, consolidated 3.2.7 to current migration"); D-8, pack
+  instructions that name `spec-kitty charter …` (Open Packs' wording);
+  D-9 and R-7, profiles when no provider is established (Core's, unless
+  profiles are supplied explicitly, which would extend D-1a to a second
+  kind); D-11, Charter's contract version (Charter's); R-2, where an
+  ungoverned project's Mission Type comes from (Core's, within ADR-0007
+  section 2).
 
 ## Deferred until a stated condition
 
@@ -430,7 +479,10 @@ not an obligation in the meantime.
 
 ### Reconciling diverging records of progression
 
-**Deferred** until Core adopts Events 13. The Architect selected, on 18
+**Deferred** until Core adopts Events 13, the 13.x release line of
+`spec-kitty-events` (the research found Core pinned to
+`spec-kitty-events>=11.5.0,<12`). The
+Architect selected, on 18
 December 2026, "Accept the interim risk (Recommended)": "Record the risk
 as accepted for the interim in #85, and keep the design question open
 for when Core moves to Events 13. No new work." The Architect confirmed
@@ -447,8 +499,10 @@ driver's path.
 [research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/reconciliation-event-2026-12/README.md#7-constraint-questions-for-the-architect),
 section 7, with its design alternatives in section 6:
 
-1. Is an approval a consequential decision that convergence may not
-   discard?
+1. Is an approval a consequential decision in the sense of the
+   direction's "Ensure that convergence does not come at the expense of
+   silently discarding a consequential decision"? The rule stands; only
+   its reach is open.
 2. May consumers act on a state the fold chose while a divergence is
    unresolved?
 3. Is the reconciler's report and the holder's decision one record or
@@ -468,28 +522,6 @@ behaviour is "an interim implementation arrangement, not a ratification
 of the long-term semantics of force", and "The event ledger must not
 acquire responsibility for selecting the operationally correct outcome
 merely because it detects the conflict."
-
-### Who starts the Charter service
-
-**Decided** on 12 December 2026
-([direction](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
-part 3, section 2): "The deployer should determine the service
-lifecycle. Core-managed startup may remain a supported deployment
-arrangement, but must not be an architectural prerequisite."
-
-**Since.** The operator's direction of 18 December 2026 reads: "Core no
-longer installs, launches or manages Charter. It consumes an available
-service endpoint"
-([source record](../context/architect-direction-2026-12-18-native-distribution.md)).
-It directs Core's current realisation; under the glossary the
-operator's position confers no architectural authority by itself, and
-it does not revise the direction above. The Operator's commission of 19
-December 2026 reads the matter so: "The possibility of Core-managed or
-composition-managed Charter startup is deferred, not prohibited"
-([commission](../context/architect-commission-2026-12-19-clear-bearings.md)).
-
-**Deferred**, then, with no condition stated: neither Core nor the
-product composition starts Charter today, and neither is ruled out.
 
 ## Candidate answer recorded
 
@@ -772,7 +804,7 @@ worklist is complete, not because anything waits on them today.
 | D-H | Which is the centre as the components evolve: the service, the answer on what applies, or the catalogue as something people read? | Nothing; the pages are written so as not to depend on the answer. |
 | D-I | Is "live by default, or an explicit hold" an acceptable reading of revision uptake, and is a hold that cannot be kept told and never dropped? | Yes to both, as Candidate. |
 | D-K | Should the intended contract be free of any one consumer's mechanisms? | Yes. Bounded removal of some is already authorised in Charter. |
-| D-L | For work a consumer already governs, does authority move once, by responsibility, or by kind? | Nothing. This is the direction's "initial integration responsibility and transitional activation arrangement". *Largely overtaken, for the Architect to confirm:* the first increment is ruled (closeout Q3); "each project must have an unambiguous authoritative governance provider" (Q4); ADR-0007 allocates by responsibility and states what Core does with and without an established provider (sections 1 and 3). |
+| D-L | For work a consumer already governs, does authority move once, by responsibility, or by kind? | Nothing. This is the direction's "initial integration responsibility and transitional activation arrangement". *Largely overtaken, for the Architect to confirm:* the first increment is ruled (closeout Q3); "each project must have an unambiguous authoritative governance provider" (Q4); ADR-0007 says the transition of authority "becomes explicit, project by project" (section 7) and states what Core does with and without an established provider (section 3). |
 
 **Decided since, on applicable environments**
 ([rulings of 12 December 2026](../context/architect-rulings-2026-12-12-applicable-environment-semantics.md),
@@ -1154,10 +1186,11 @@ interprets, and Events records what occurred
 ([who holds the legality](#who-holds-the-legality-of-a-change-of-standing);
 gathered in the proposed
 [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)).
-What remains for Events' contract is record-level: continuity, the
+What the Events contract must say is now record-level: continuity, the
 representation of progression, override and refusal, and projection
-semantics. Those are rows of that entry's table, not a separate
-question.
+semantics, which are rows of that entry's table. Where it is described,
+by whom, and what makes it sufficiently described stay with this
+entry.
 
 Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
 
@@ -1245,7 +1278,7 @@ Sources: the [roadmap](./roadmap.md); the
 
 ### Approval in Wayfinder beyond ADR-0001
 
-**Decision required.** Four points
+**Decision required.** Five points
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
 leaves open:
 
@@ -1273,7 +1306,9 @@ is the delegate's and says something else: "Retain the current landing
 arrangement provisionally. Distinguish the Operator's authorisation, the
 Lander's execution and the authenticated GitHub identity in the
 operational record." The Architect is asked for the ruling's words, or
-for the ruling, so that it can be recorded.
+for the ruling, so that it can be recorded. ADR-0010's acceptance rests
+on the Architect's own quoted words, "accept it. this reply counts as
+ratification"; this question does not put that acceptance in doubt.
 
 **Why it matters.** Every page of the reference is a draft. When the
 Architect begins to approve, the unit of approval decides how much can be
@@ -1305,8 +1340,8 @@ nothing more.
 |---|---|---|
 | 1 | [Orientation on entering work as a concept](#orientation-on-entering-work-as-a-concept) | Before the orientation procedure is treated as more than candidate material; the Receptionist part has lapsed |
 | 2 | [Entering and resuming](#entering-and-resuming) | With 1 |
-| 3 | [A native asset that is not a pack component](#a-native-asset-that-is-not-a-pack-component) | Lapsed on 19 December 2026: no Receptionist skill is to be published |
-| 4 | [The first walk of delivery into a native form](#the-first-walk-of-delivery-into-a-native-form) | Lapsed on 19 December 2026 for Front Door; the collaborations stay unexercised |
+| 3 | A native asset that is not a pack component ([as put](https://github.com/open-kitty/wayfinder/blob/ee2beb5d8a7db42dfc4526f06f3bcbb338e1973e/docs/plans/open-decisions.md#a-native-asset-that-is-not-a-pack-component)) | **Lapsed** on 19 December 2026: no Receptionist skill is to be published. It may return with another native asset |
+| 4 | The first walk of delivery into a native form ([as put](https://github.com/open-kitty/wayfinder/blob/ee2beb5d8a7db42dfc4526f06f3bcbb338e1973e/docs/plans/open-decisions.md#the-first-walk-of-delivery-into-a-native-form)) | **Lapsed** on 19 December 2026 for Front Door; X-81 and X-82 stay unexercised ([below](#what-the-design-does-not-yet-answer)) |
 | 5 | [The home and standing of the commissioning practice](#the-home-and-standing-of-the-commissioning-practice) | Decided on 18 December 2026; the form of the Open Packs guidance is left to its review |
 
 ### Orientation on entering work as a concept
@@ -1329,25 +1364,6 @@ records only work-package resumption after an interruption. **Why it
 matters:** the two draw on different records and different guidance.
 **Recommendation:** record it, as a distinction of the performer's
 activity, not as two responsibilities.
-
-### A native asset that is not a pack component
-
-**Unclear:** whether an Open Packs entry may hold a harness-native asset
-(a plain `SKILL.md` and its references) that is not a Charter pack
-component. Today a pack skill reaches a harness only through Core, in a
-governed project. **Recommendation:** allow it, labelled as a native asset,
-so that a skill can be consumed without Core. **Lapsed** on 19 December
-2026 with the Receptionist; the question may return with another native
-asset.
-
-### The first walk of delivery into a native form
-
-**Unclear:** whether a pilot of a native asset counts as the first walk of
-collaborations X-81 and X-82, which this worklist records as unexercised
-([below](#harness-adaptation-and-native-delivery)). **Recommendation:**
-count it only when an asset is actually delivered natively, not by an
-appended prompt as in the trials. **Lapsed** for Front Door on 19 December
-2026; X-81 and X-82 stay unexercised.
 
 ## Referred by Operation Open Door on 16 December 2026
 
@@ -2221,21 +2237,12 @@ Besides those:
   mechanisms"; "No implementation authorised"
   ([Living Blueprint record](../context/architect-commission-2026-12-18-living-blueprint.md)).
   The evidence is on [discover before building](../handbook/discover-before-building.md).
-  The needs are not yet stated; until they are, a mechanism that ships
-  first would settle them by default.
-- **Security and trust are described in parts.** Decided: plain scoped
-  bearer tokens, a documented trust boundary, no claim of isolation that
-  is not implemented, and publication authority kept apart from
-  composition authority (rulings B2-1 to B2-3, under
-  [Charter matters left open on 12 December 2026](#charter-matters-left-open-on-12-december-2026));
-  identity under [what an assurance claim establishes](#what-an-assurance-claim-establishes);
-  the Operator's authorisation, the Lander's execution and the
-  authenticated identity kept apart in the operational record, with no
-  new identity infrastructure (the delegate's direction 3, above). Not
-  described: trust in independently published offerings, and secrets in
-  native delivery. Whether these are within Wayfinder's scope
-  ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)) is not
-  stated.
+  The needs are not yet stated.
+- **Compatibility across the pack format, Charter's interface and
+  Core.** Each owns its own contract version (D-11 is Charter's), but who
+  declares which releases work together is not stated. ADR-0007's first
+  release condition is unmet: no Charter release reads current Open
+  Packs.
 - **Unexercised:** Objectives above Undertakings; nested Undertakings and
   delegated fulfilment; publication and preservation as dispositions;
   reflection into recipes; storage other than version control. Nobody is
