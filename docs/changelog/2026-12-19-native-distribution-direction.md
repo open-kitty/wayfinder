@@ -1,6 +1,6 @@
 ---
-title: "Native distribution: the operator's direction recorded, and ADR-0010 proposed"
-description: "A source record of the operator's native-distribution direction of 18 December 2026, and ADR-0010 proposed on it. It approves nothing."
+title: "Native distribution: the operator's direction recorded, and ADR-0010 accepted"
+description: "A source record of the operator's native-distribution direction of 18 December 2026, and ADR-0010, accepted by the Architect at landing."
 doc_status: draft
 updated: 2026-12-19T00:00:00Z
 type: Changelog
@@ -11,11 +11,12 @@ related:
   - adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional
 ---
 
-# 2026-12-19 — Native distribution: the operator's direction recorded, and ADR-0010 proposed
+# 2026-12-19 — Native distribution: the operator's direction recorded, and ADR-0010 accepted
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every page touched is a draft.
+> nothing itself. ADR-0010 is accepted by the Architect, as its Status
+> records; every other page touched is a draft.
 
 ## Source record added
 
@@ -28,14 +29,15 @@ related:
   Indexed in the [founding sources](../context/founding-sources.md) and the
   [context hub](../context/README.md).
 
-## Decision record proposed
+## Decision record accepted
 
 - **[ADR-0010: A qualified JVM journey on every supported OS; native distribution optional](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)**,
-  Proposed. Each Java service offers a qualified JVM journey on every
+  Accepted. Each Java service offers a qualified JVM journey on every
   supported OS; native compilation is optional and the owning component
-  decides it; no alternative packaging machinery. It approves nothing:
-  acceptance is the Architect's act under ADR-0001. It puts five open
-  questions to the Architect.
+  decides it; no alternative packaging machinery. Drafted as Proposed; the
+  Architect accepted it on 19 December 2026 in the session landing pull
+  request 86, in these words: "accept it. this reply counts as
+  ratification". The record puts five open questions to the Architect.
 
 ## Repository
 

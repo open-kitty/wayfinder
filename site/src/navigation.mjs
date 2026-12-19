@@ -313,7 +313,7 @@ export const sidebar = [
     page('ADR-0007 Core executes work and consumes governance', 'adr/0007-core-executes-work-and-consumes-established-governance'),
     page('ADR-0008 Coordination decides transitions; Events records (proposed)', 'adr/0008-operational-coordination-decides-transitions-and-events-records-them'),
     page('ADR-0009 Discover the capability before its software realisation', 'adr/0009-discover-the-operational-capability-before-its-software-realisation'),
-    page('ADR-0010 A qualified JVM journey on every OS; native optional (proposed)', 'adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional'),
+    page('ADR-0010 A qualified JVM journey on every OS; native optional', 'adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional'),
   ]),
 
   group('Plans', [
