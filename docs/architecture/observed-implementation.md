@@ -103,6 +103,22 @@ and 4,268 Work Packages for its earlier fold, and says that "Up to
 the four findings above are not in it as read. Their method and pins are
 the lab's.
 
+*Since merged; checked at source on 19 December 2026.* Pull request 331
+was merged on 18 December 2026, as `298158e4` on the Events `main`. The
+Events compatibility notes on `main`, read at `aa456cae`, now record:
+that Core keeps forcing rejections for now, as an interim arrangement
+([line 146](https://github.com/open-kitty/spec-kitty-events/blob/aa456cae875405855e3443edafc97f8f4d172d99/COMPATIBILITY.md#L146)); that recovery needs no `force`
+([line 94](https://github.com/open-kitty/spec-kitty-events/blob/aa456cae875405855e3443edafc97f8f4d172d99/COMPATIBILITY.md#L94)); that only Core's merge-driver path checks for
+forks, while the stale-lane auto-rebase (`lanes/auto_rebase.py:386`) and
+the bookkeeping projection (`consolidation/bookkeeping_projection.py`)
+merge logs without that check ([lines 103-107](https://github.com/open-kitty/spec-kitty-events/blob/aa456cae875405855e3443edafc97f8f4d172d99/COMPATIBILITY.md#L103-L107)); and that
+both Java folds drop a row that does not continue the lane with no log
+([lines 218-219](https://github.com/open-kitty/spec-kitty-events/blob/aa456cae875405855e3443edafc97f8f4d172d99/COMPATIBILITY.md#L218-L219)). A replay against Core `09c76ee6` with
+none of 4,268 Work Packages differing is *reported* in the pull request's
+[review 6406797738](https://github.com/open-kitty/spec-kitty-events/pull/331#pullrequestreview-6406797738);
+the landing session did not read that review verbatim. The four findings
+quoted above remain as relayed.
+
 *Divergence, as the pull request reports it (read at head `603bc08f`,
 not verified); not legitimised.* The same pull request describes three
 folds of one status history: the Python package's, the Events read
