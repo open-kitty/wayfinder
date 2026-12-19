@@ -1,5 +1,5 @@
 ---
-title: "Provisioning and product composition: the disposition recorded and the reference reconciled"
+title: "Provisioning and product composition: dispositions recorded, reference reconciled, ADR-0011 proposed"
 description: "The disposition of 19 December 2026 recorded, and living pages reconciled: four responsibilities, five distinctions, foundation-pack provisioning, questions."
 doc_status: draft
 updated: 2026-12-19T00:00:00Z
@@ -12,6 +12,9 @@ related:
   - architecture/candidate-realisations
   - plans/open-decisions
   - context/glossary
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
+  - context/architect-ruling-2026-12-18-installer-placement
+  - adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary
 ---
 
 # 2026-12-19 — Provisioning and product composition: the disposition recorded and the reference reconciled
@@ -58,5 +61,24 @@ related:
   kept; the Core entry says what it is not; four words with more than one
   sense (aggregator, offering, provisioning, Spec Kitty).
 
-No accepted ADR and no dated source record was edited. No ADR is proposed;
-whether one is wanted is a question for the Architect.
+## The Architect's answers folded in
+
+- **[The Architect's answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md)**,
+  the second disposition of 19 December 2026, relayed by the Custodian
+  Lab dispatcher; byte for byte, its SHA-256 on the page.
+- **[Installer placement: the ruling of 18 December 2026](../context/architect-ruling-2026-12-18-installer-placement.md)**,
+  recovered as its own source record with its later qualifications (D10);
+  the first disposition's page now points to it.
+- **[ADR-0011](../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md)**,
+  Proposed: the durable record D9 asks for. It qualifies ADR-0007 and
+  supersedes nothing.
+- The pages above now state what the answers decide: Charter's standard
+  journey acquires and registers the foundation pack (B5); composition may
+  initiate registration, not exclusively (B5); configured first-start
+  provisioning (B6); D3 refined, environment provisioning a form of
+  provisioning (C7); 4.0.0 the Core CLI release, gated by Charter
+  integration and not by Events (A1 to A3), also on the
+  [roadmap](../plans/roadmap.md) and the release decision in
+  [open decisions](../plans/open-decisions.md).
+
+No accepted ADR and no dated source record was edited.
