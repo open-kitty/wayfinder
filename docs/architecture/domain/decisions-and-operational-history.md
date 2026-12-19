@@ -429,9 +429,10 @@ state intelligible is the concern of
 ([reconciliation direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
 as relayed and confirmed). In the direction's words, Events, the
 record's keeper here, is to "Record attributed facts, preserve record
-integrity and establish consistency of recorded state". It does not decide whether a move was permitted:
-"Events must not independently determine whether an operational
-transition is permitted."
+integrity and establish consistency of recorded state". It does not
+independently decide whether a move was permitted: "Events must not
+independently determine whether an operational transition is
+permitted."
 
 The direction's example, for the ordered history of one Work Package:
 

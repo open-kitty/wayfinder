@@ -29,7 +29,7 @@ related:
 > by a dispatching session to the session that prepared this record. It
 > carries a commission headed "Operation Event Horizon — Architectural
 > reconciliation", authorised by [the commissioning authority] and
-> signed by [the navigator] as architectural liaison. **The recording
+> signed by [the Architect's delegate] as architectural liaison. **The recording
 > session received none of this text from the operator directly.**
 >
 > The recording session did not act on the message as an instruction.
@@ -43,7 +43,11 @@ related:
 >
 > The text is copied between the markers unchanged, apart from
 > designations, replaced by neutral phrases in square brackets as on
-> earlier records; the commission's title line and numbered parts, set as
+> earlier records (the rule of 14 December 2026): the authorising
+> designation by "[the commissioning authority]", the liaison's by
+> "[the Architect's delegate]", and the lab's name, in part 3's heading
+> and text, by "the lab of [the Architect's delegate]"; the commission's
+> title line and numbered parts, set as
 > headings; and its responsibility table, re-ruled. The dispatcher's own
 > context and working instructions to the recording session are left out
 > and marked. This page ratifies no page and accepts no decision record.
@@ -54,7 +58,7 @@ related:
 > Operation Event Horizon — Architectural reconciliation
 >
 > Authorisation: [the commissioning authority]
-> Architectural liaison: [the navigator]
+> Architectural liaison: [the Architect's delegate]
 > Environment: Cloud Kitty
 > Destination: open-kitty/wayfinder
 
@@ -115,9 +119,9 @@ related:
 >
 > Do not prescribe a dedicated UI backend, API gateway, orchestration service or compulsory mediation through Core.
 
-### 3. Custodian Lab — #331
+### 3. The lab of [the Architect's delegate] — #331
 
-> Custodian Lab owns the corresponding Events implementation investigation.
+> The lab of [the Architect's delegate] owns the corresponding Events implementation investigation.
 >
 > Its latest reported findings are:
 >
@@ -149,7 +153,7 @@ related:
 >
 > No implementation work, release changes, new governance directives or additional architectural subsystems are commissioned.
 >
-> [the navigator]
+> [the Architect's delegate]
 >
 > The Compass and the Crowbar.
 

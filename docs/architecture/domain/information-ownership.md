@@ -182,8 +182,11 @@ and execution environments. Whether the keeper of facts needs to judge
 whether an entry is admissible, and which reading places that judgement
 more naturally, is among what the first implementation should test.
 Narrowed since: the keeper establishes the consistency of the recorded
-history and does not judge legality
-([legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)).
+history and does not independently determine whether a move is
+permitted (**Decided**,
+[direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+as relayed and confirmed;
+[legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)).
 
 ## Worked collaborations
 

@@ -201,13 +201,14 @@ holders:
   this concern's; see
   [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record).
 
-**An action started from elsewhere comes here.** An interface, or any
-other consumer, that lets people initiate an operational action "invokes
-an appropriate operational coordination capability". It "does not
-independently establish transition legality", and neither does reading
-the record
+**An action started from elsewhere comes here.** An interface that lets
+people initiate an operational action "invokes an appropriate
+operational coordination capability". It "does not independently
+establish transition legality"
 ([an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
-Nothing is prescribed in between, there or here.
+The same for any other consumer, and that reading the record
+establishes no legality either, are **Candidate**. Nothing is prescribed
+in between, there or here.
 
 This section states the intended allocation. What existing software does
 instead, and the interim arrangement, are kept apart as

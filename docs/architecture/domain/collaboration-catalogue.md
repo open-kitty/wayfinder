@@ -430,7 +430,8 @@ the contracts above are read within that boundary.
   in their own terms.
 - **Responsible.** Operational awareness. It decides nothing and weighs
   nothing. Whoever keeps the record answers for its integrity and
-  consistency, not for the legality of what it records (**Decided**,
+  consistency, and does not independently determine the legality of
+  what it records (**Decided**,
   [direction of 18 December 2026](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
   as relayed and confirmed). A community-built interface "may
   independently consume Charter and the event ledger" (**Decided**, same
@@ -447,16 +448,16 @@ the contracts above are read within that boundary.
   should be able to tell that an answer is stale or partial. What the
   history may be relied on for is
   [on the worklist](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
-  **Decided** (same direction): Charter's absence "may limit contextual
-  interpretation" and does not invalidate "otherwise readable event
-  records", and the definition work was carried out
-  under is kept apart from governance that applies now
+  **Decided** (same direction): "The absence or unavailability of
+  Charter may limit contextual interpretation. It does not intrinsically
+  invalidate otherwise readable event records." The definition work was
+  carried out under is kept apart from governance that applies now
   ([an interface built on the record and Charter](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
-  *Candidate:* an action offered to a reader reaches coordination as one
-  of the existing commands, such as a referral for a decision (X-10), an
-  authorised intervention (X-34) or a decision to accept (X-53), however
-  it is carried; reading decides nothing, and the interface establishes
-  no legality by sending it.
+  *Candidate:* an action offered to a reader reaches coordination, or
+  passes through it, as one of the existing commands, such as a
+  referral for a decision (X-10), an authorised intervention (X-34) or a
+  decision to accept (X-53), however it is carried; reading decides
+  nothing, and the interface establishes no legality by sending it.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
