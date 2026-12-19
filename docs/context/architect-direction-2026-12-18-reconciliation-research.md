@@ -19,20 +19,29 @@ related:
 > **Source record, relayed and confirmed.**
 >
 > **How it reached this page.** The texts below were given by the
-> Architect on 18 December 2026 in [the dispatching session] of the
-> Custodian Lab. That session relayed them to the session that prepared
-> this page, which did not receive them first-hand. The times are the
-> dispatching session's, approximate and in UTC. The texts are copied
-> unchanged from that relay, including the spelling of the first. The
-> 11:05 answers were selected in a structured question form, not typed,
-> and are recorded as selected options.
+> Architect on 18 December 2026 in the dispatching session of the
+> lab of [the Architect's delegate]. That session relayed them to the
+> session that prepared this page, which did not receive them first-hand.
+> The times are the dispatching session's, approximate and in UTC. The
+> texts are copied unchanged from that relay, including the spelling of
+> the first.
+>
+> **The 11:05 answers were drafted options.** They were not typed. The
+> dispatching session drafted the options in a structured question form
+> and marked one in each question "(Recommended)"; the Architect selected
+> those two: "Accept the interim risk (Recommended)" and "Source record
+> plus ADRs (Recommended)". They are recorded below as selected options.
 >
 > **In what capacity.** The dispatching session read the 08:40 direction
 > and the 11:05 answers as directions about work. The recording session
 > asked. The Architect answered first-hand, in the recording session at
 > about 15:03 UTC on 18 December 2026, that they were given as the
 > Architect. Asked in the same exchange, the Architect confirmed the
-> content as relayed.
+> content as relayed. The words of both answers were not kept.
+>
+> **Confirmed at landing.** In the session landing pull request 85, on
+> 19 December 2026, the Architect confirmed that the 11:05 selections
+> stand as the Architect's own.
 >
 > **What this page is not.** It ratifies nothing, changes no status and
 > is not edited to track later decisions. The research it governs is
@@ -82,3 +91,6 @@ Do not block Saving Grace or the current release sequence on this research.
 **Question:** "Where should your words be recorded?"
 
 **Selected option:** "Source record plus ADRs (Recommended)".
+
+*Not part of the selection.* "Source record plus ADRs" was selected, but
+pull request 85 records this page and changes no ADR.
