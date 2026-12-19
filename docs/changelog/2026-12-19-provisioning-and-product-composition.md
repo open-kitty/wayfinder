@@ -1,6 +1,6 @@
 ---
 title: "Provisioning and product composition: the disposition recorded and the reference reconciled"
-description: "A source record of the Architect's disposition of 19 December 2026, and the living pages reconciled with it: four responsibilities, five distinctions, Charter's own provisioning of the foundation pack, and questions for the Architect."
+description: "The disposition of 19 December 2026 recorded, and living pages reconciled: four responsibilities, five distinctions, foundation-pack provisioning, questions."
 doc_status: draft
 updated: 2026-12-19T00:00:00Z
 type: Changelog
