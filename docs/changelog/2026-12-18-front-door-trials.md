@@ -40,7 +40,11 @@ related:
   the habit "commission the undertaking, not the operating manual" now
   records that the principle reflects the Architect's intended direction,
   keeps its rationale, and points to Open Packs for the operational
-  guidance. The page's standing is unchanged.
+  guidance. The how-to that the habit carried before (what a commission
+  states, pointing to the procedure that carries an obligation) moves to
+  the proposed procedure `commission-by-reference`, still under review in
+  open-kitty/open-packs pull request 425. The page's standing is
+  unchanged.
 
 ## Plans
 
@@ -51,3 +55,30 @@ related:
   the commissioning practice; the last is decided in the answers of
   18 December 2026. A rehydration trial found that none of Front Door's
   decisions had reached the worklist.
+
+## Review at landing
+
+A review squad from the landing session (procedure
+adversarial-squad-deployment; reviewer-renata, with architect-alphonso as
+the opposed lens on authority) read the change on 19 December 2026. This
+section approves nothing. The Architect answered its questions in the
+landing session on 19 December 2026:
+
+- **The answers of 18 December are the Architect's**, typed directly into
+  the preparing session; the source records' entry now says the Architect
+  confirmed this in the landing session.
+- **The Op record is not landed.** The Architect's answer 5 asks not to
+  initialise Spec Kitty metadata merely to show that it can be used; the
+  change's governed Op record was removed at landing.
+- **The handbook habit lands trimmed to its rationale**, although the
+  procedure it now points to is still proposed.
+
+Folded in:
+
+- The handbook note again says the habit remains **Candidate**.
+- In the worklist, the page that keeps the rationale is named as the
+  recording session's placement, outside the decided text.
+- The research overview says the Receptionist reads as an optional aid
+  pending the further trial in answer 4, and the worklist notes that
+  referrals 1, 3 and 4 may lapse under it.
+
