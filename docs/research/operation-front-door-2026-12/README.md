@@ -500,6 +500,21 @@ decisions.
   research, not as a proposal; the procedures in open-packs pull
   request 425 and the commissioning principle are unaffected.
 
+  **Rationale.** The guarantee Front Door served is that a contributor can
+  orient itself. Across both trial rounds the existing arrangements served
+  it: the standing orientation, commissioning by reference, the
+  procedures and the discoverable product and pack documentation.
+  Introducing no further mechanism is therefore a successful outcome of
+  the investigation, not a deferral, in the operator's words "a
+  legitimate successful outcome". The limits stand: one session per arm,
+  the same model family throughout, product documentation as the
+  authority in the last trial, and whether a fresh contributor finds
+  Wayfinder unprompted untested.
+
+  **Not part of Front Door.** Qualifying a fresh dispatcher (a
+  coordinating session that commissions others) is a separate follow-up
+  experiment. Front Door does not stay open for it.
+
 ## 6. What the coordinating session checked itself
 
 Re-read or re-run after the delegates reported:
