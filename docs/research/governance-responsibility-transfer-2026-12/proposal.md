@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Completing the responsibility transfer: a retirement proposal"
-description: "What Core keeps, what Charter and Open Packs have superseded, which guarantees are preserved and by whom, what goes entirely, what obstructs it and in what order, at Core 5bac870 on 17 December 2026. Evidence and advice, not a decision."
+description: "At Core 5bac870, 17 December 2026: what Core keeps, what is superseded, which guarantees are kept and by whom, what goes, what obstructs it and in what order. Evidence and advice."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -26,7 +26,7 @@ related:
 > **Evidence and advice, not a decision.** View: logical architecture, the
 > allocation of responsibilities between Core, Charter and Open Packs. It
 > applies [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md)
-> (Accepted) and does not re-argue it. [ADR-0008](https://github.com/open-kitty/wayfinder/pull/71)
+> (Accepted) and does not re-argue it. [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
 > is cited as **Proposed**. Every statement is labelled: **[O]** observation
 > at a pinned revision, **[I]** interpretation, **[H]** hypothesis, **[P]**
 > proposal. Nothing here was run against a Charter service; Charter claims
@@ -35,10 +35,10 @@ related:
 > ([ledger](./squad-ledger.md)).
 
 > [!IMPORTANT]
-> **Revised on 18 December 2026.** The Captain and K4::Navigator rejected
-> the sequence in sections 5 to 7 below ("The intended 4.0.0 includes the
+> **Revised on 18 December 2026.** [The Architect] and [the Architect's
+> delegate] rejected the sequence in sections 5 to 7 below ("The intended 4.0.0 includes the
 > retirement of superseded governance machinery"). Section 9 records the
-> correction, the Captain's answers that followed and the revised,
+> correction, [the Architect]'s answers that followed and the revised,
 > deletion-first sequence. Sections 1 to 8 are kept as written, as
 > history. Section 9 is still evidence and advice.
 
@@ -318,11 +318,11 @@ unchanged except at the leaks. Phase E is safe only after G-1 and G-2.
 Without them, demolition either breaks every upgrade or turns every
 incumbent-governed project ungoverned without a word.
 
-## 6. Decisions reserved for the Captain or the Architect
+## 6. Decisions reserved for [the Architect]
 
 | | Question | Options | Recommendation |
 |---|---|---|---|
-| **R-1** | Is the lifecycle's transfer part of 4.0? | (a) No. 4.0 runs the incumbent lifecycle as Core's single configured lifecycle, named as such, and Open Packs marks its lifecycle file as a description of that configuration until Core reads it. (b) Yes, in 4.0. (c) Core reads the authored file now, for the incumbent states only | **(a)**. ADR-0008 is Proposed, the contract representation is undecided, and Event Horizon D-7 freezes new lifecycle machinery. (c) builds a reader for one configuration, which D-6 warns against |
+| **R-1** | Is the lifecycle's transfer part of 4.0? | (a) No. 4.0 runs the incumbent lifecycle as Core's single configured lifecycle, named as such, and Open Packs marks its lifecycle file as a description of that configuration until Core reads it. (b) Yes, in 4.0. (c) Core reads the authored file now, for the incumbent states only | **(a)**. ADR-0008 is Proposed, the contract representation is undecided, and Event Horizon D-7 freezes new lifecycle machinery. (c) builds a reader for one configuration, which D-6 warns against. *Since, 19 December 2026:* main records D-1b as **Decided** ("**Executable.** Mission Types specify or reference executable lifecycle definitions …"; [open decisions](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)), and [ADR-0009](../../adr/0009-discover-the-operational-capability-before-its-software-realisation.md) is Accepted. R-1's framing is kept as written |
 | **R-2** | Where does an ungoverned project's Mission Type come from once the built-in pack is retired (I-2), and what happens to a duplicate meanwhile? | (a) The project carries it: `init` or an explicit command copies a chosen definition into `.kittify/mission-types/`, and Core reads only there. (b) Core also reads a co-installed pack as explicit supply. (c) Precedence during the transition | **(a)**, with the duplicate refused while the incumbent source still exists. It leaves Core one source, so no precedence can exist. (b) reintroduces two sources; (c) is what D-1a excludes |
 | **R-3** | D-3a: is "continue or refuse when the provider cannot be asked" stated per project or per operation, and who owns the key? | (a) Per project in the pointer, as today. (b) Per operation, declared by the provider's answer and recorded, with a project default. (c) Refuse only hand-offs that need a provider input (create), report elsewhere | **(c) now, (b) as the target.** The pointer key belongs to the pointer schema's owner, not Core |
 | **R-4** | How shipped migrations retire | (a) An import-free tombstone keeping id, partition and `content_hash`. (b) A version floor: upgrade through an older release first. (c) Both: tombstone for ledger-era migrations, floor below the ledger | **(c)**. It keeps the audit DIRECTIVE_044 asks for, and needs no second release for most projects |
@@ -342,7 +342,7 @@ incumbent-governed project ungoverned without a word.
 - [P] Its specification should start from the guarantees in §2.3, not
   from the incumbent's tests. The tests protecting the retired mechanisms
   should be retired with them, not kept green.
-- [P] Before it is specified, the Captain's answers to R-2, R-3 and R-4.
+- [P] Before it is specified, [the Architect]'s answers to R-2, R-3 and R-4.
   A1, A2, A5, A6 and A7 do not wait for them.
 
 Alongside it, not in it:
@@ -371,9 +371,10 @@ Alongside it, not in it:
 
 ### 9.1 The correction
 
-The dispatching session relayed an architectural correction from the
-Captain and K4::Navigator on 18 December 2026. This page did not receive
-it from the operator directly. Its operative sentences, as relayed:
+The dispatching session relayed an architectural correction from
+[the Architect] and [the Architect's delegate] on 18 December 2026. This
+page did not receive it from [the Architect] directly. Its operative
+sentences, as relayed:
 
 > "The Captain explicitly rejects R-8 option (b): retaining the incumbent
 > governance implementation in stable 4.0.0 and deferring demolition to a
@@ -390,7 +391,10 @@ it from the operator directly. Its operative sentences, as relayed:
 > "Prefer actual responsibility removal and replacement over prolonged
 > coexistence."
 
-On the same day the Captain answered four questions in the research
+*Confirmed by [the Architect] as theirs in the session landing pull
+request 74, 19 December 2026.*
+
+On the same day [the Architect] answered four questions in the research
 session directly, quoted verbatim in §9.4. Nothing here marks either the
 correction or the answers as Accepted in Wayfinder's sense. That act
 remains the Architect's (ADR-0001).
@@ -410,11 +414,12 @@ sequence alone. A fresh squad was cast whose lenses were not anchored on
 - **`architect-alphonso`.** It designed vertical slices qualified after
   the deletion.
 
-A second, lighter squad then validated the Captain's answer on Mission
+A second, lighter squad then validated [the Architect]'s answer on Mission
 Type provisioning: `architect-alphonso`, `researcher-robbie` and
 `reviewer-renata` (opposed). The dispositions are in the Mission's
 record, `kitty-specs/core-consumes-only-01MA3P9W/research/post-spec-squad.md`
-on Core branch `kitty/mission-core-consumes-only-01MA3P9W`.
+on Core branch `kitty/mission-core-consumes-only-01MA3P9W` (as observed;
+revision not pinned).
 
 ### 9.3 What fell, what was kept, and why
 
@@ -435,8 +440,8 @@ one either ships in the same change, follows as a slice, or falls:
 
 | Item of §2.3, §3 and §5 | Guarantee it protects | Verdict |
 |---|---|---|
-| G-1 migrations | Every supported project can upgrade, and what ran stays auditable | **Kept, changed form.** The tombstone falls: the migration ledger already reports a removed migration's records as retired (`upgrade/ledger.py::retired_records`), as when the 3.2.7 floor was set. The Captain asked for one consolidated 3.2.7 → current migration in place of the seven that import `charter` (§9.4), so the floor stays at 3.2.7 |
-| G-2 incumbent governance without a pointer | A team's authored governance is never dropped silently | **Kept, in the deletion.** It must key on *authored* material: every `init` seeds `activation.yaml`, which therefore marks nothing (observed). The Captain chose refusal with a cleanup and re-initialisation recommendation |
+| G-1 migrations | Every supported project can upgrade, and what ran stays auditable | **Kept, changed form.** The tombstone falls: the migration ledger already reports a removed migration's records as retired (`upgrade/ledger.py::retired_records`), as when the 3.2.7 floor was set. [The Architect] asked for one consolidated 3.2.7 → current migration in place of the seven that import `charter` (§9.4), so the floor stays at 3.2.7 |
+| G-2 incumbent governance without a pointer | A team's authored governance is never dropped silently | **Kept, in the deletion.** It must key on *authored* material: every `init` seeds `activation.yaml`, which therefore marks nothing (observed). [The Architect] chose refusal with a cleanup and re-initialisation recommendation |
 | G-3 project packs, G-6 the record of what applied, G-11 interview | Real guarantees, but they belong to Charter and Open Packs | **After the deletion, elsewhere.** Deleting the code removes no user files |
 | G-4 organisation floors | Moot for Core: with no local deselection there is nothing to refuse | **Falls** for Core |
 | G-5 commands named in instructions | A performer can run the command an instruction names | **Kept for what Core ships**, plus a thin guidance command (BDtH D-8). The other 84 Open Packs files are Open Packs' to sequence |
@@ -448,11 +453,14 @@ one either ships in the same change, follows as a slice, or falls:
 | Leaks: `dispatch`, `charter context`, supplied shadowing built-in | — | **Moot.** No local engine and one source |
 | A1 utilities, X-1 build hook, X-8 gates, X-9 | The build and the start-up | **In the deletion change.** Repository-root resolution and encoding recovery have already moved to `kernel` (`87e2ae84`, `8f0c79d0`) |
 | A4 tombstone | — | **Falls** (see G-1) |
-| *New:* in-flight Missions across the upgrade | Work in progress is never stranded silently | **Kept, in the deletion.** The Captain's answer is quoted in §9.4 |
+| *New:* in-flight Missions across the upgrade | Work in progress is never stranded silently | **Kept, in the deletion.** [The Architect]'s answer is quoted in §9.4 |
 
-### 9.4 The Captain's answers of 18 December
+### 9.4 [The Architect]'s answers of 18 December
 
 Given verbatim to the research session.
+
+*Confirmed by [the Architect] as theirs in the session landing pull
+request 74, 19 December 2026.*
 
 1. **Migrations:** "See if we can write a single, consolidated 3.2.7 to
    current migration, note there is no 4.0 yet. Unless we commit to
@@ -483,7 +491,8 @@ reasoning holds, with qualifications.
   default." The installer is therefore the aggregator's, product
   composition. It may ship with Charter's release ("a new repository … is
   not inherently required"), but it is not behaviour of the Charter
-  service. That keeps a bare service neutral (D-10; Charter ADR-0086).
+  service. That keeps a bare service neutral (D-10; Charter ADR-0086)
+  (as observed; revision not pinned).
 - **[O] Nothing does this today.** Charter ships no pack installer and no
   seeding; packs are placed by hand (BDtH extension §8). No Mission Type
   is in force on a fresh activation (Charter ADR-0053 d10).
@@ -514,7 +523,7 @@ reasoning holds, with qualifications.
 re-specified deletion-first), decomposed into work packages at its plan.
 The first work package is the cut.
 
-### 9.6 Decisions still for the Captain
+### 9.6 Decisions still for [the Architect]
 
 1. **Version sequence.** Keep `4.0.0rc10` → … → 4.0.0, or commit now to
    "rc9 → 4.0.0" and set the project version to 4.0.0 pre-releases?
@@ -530,11 +539,14 @@ The first work package is the cut.
    Recommendation: yes; ADR-0007's release conditions still apply to
    claims of governed support.
 
-**Answers given by the Captain on 18 December, to the research session
-directly:**
+**Answers given by [the Architect] on 18 December, to the research
+session directly:**
 
-1. Version: "Commit to rc9 → 4.0.0." The next release is 4.0.0, and the
-   consolidated migration targets it.
+*Confirmed by [the Architect] as theirs in the session landing pull
+request 74, 19 December 2026.*
+
+1. Version: "Commit to rc9 → 4.0.0." Per [the Architect]'s answer, the
+   next release is 4.0.0, and the consolidated migration targets it.
 2. Installer: "I am leaning on charter loads foundation pack by default,
    as an empty service is rather useless, no?" [I] The research
    session's reply: an empty service is useful only to a deployer who
@@ -544,29 +556,32 @@ directly:**
    pack, the Decided allocation in
    [candidate realisations](../../architecture/candidate-realisations.md#the-intended-product-composition)
    needs the Architect's amendment. That is outside this research.
-3. Governed 4.0.0: "Wait for Charter." 4.0.0 is not released until a
-   Charter release lets a governed project run end to end. The Core
-   Mission still delivers the governed seam against a contract double.
+3. Governed 4.0.0: "Wait for Charter." Per [the Architect]'s answer,
+   4.0.0 is not released until a Charter release lets a governed project
+   run end to end. The Core Mission still delivers the governed seam
+   against a contract double.
 
 ### 9.7 Incumbent governance is re-authored, not salvaged (18 December, later)
 
-*Status: evidence and advice. The rulings quoted are the Captain's, given to the Mission session; they are not Accepted in the sense of ADR-0001 until the Architect records them.*
+*Status: evidence and advice. The rulings quoted are [the Architect]'s, given to the Mission session; they are not Accepted in the sense of ADR-0001 until the Architect records them.*
 
-**Ruling (Captain, round 4, verbatim excerpt).** "Why are we treating incumbent governance as runtime state requiring technical salvage rather than intellectual material that can be re-authored as native pack artefacts? Reusable material can be authored in Open Packs. Project-specific material can be authored in project-local packs. Charter can subsequently establish the appropriate governance. […] If the successor ecosystem cannot yet support this straightforward transition, identify the missing capability in the responsible domain rather than compensating for it inside Core."
+*Confirmed by [the Architect] as theirs in the session landing pull request 74, 19 December 2026.*
 
-**Consequence in Core (Mission `core-consumes-only`).** The earlier refusal for authored governance (FR-008, `INCUMBENT_GOVERNANCE_PRESENT`) is retired. `upgrade` prints one informational notice listing which incumbent governance paths exist (existence only), says they are no longer consumed, and points to the re-authoring route. The files are unchanged; there is no gate and no acknowledgement state. Without a provider pointer, Core is an ordinary ungoverned consumer (ADR-0007 D-3).
+**Ruling ([the Architect], round 4, verbatim excerpt).** "Why are we treating incumbent governance as runtime state requiring technical salvage rather than intellectual material that can be re-authored as native pack artefacts? Reusable material can be authored in Open Packs. Project-specific material can be authored in project-local packs. Charter can subsequently establish the appropriate governance. […] If the successor ecosystem cannot yet support this straightforward transition, identify the missing capability in the responsible domain rather than compensating for it inside Core."
 
-**Observation: the route exists.** Project authors sort and re-author the material. Open Packs carries authoring guides and validation. Charter registers `org` and `project` packs through `PUT /api/v1/packs/{id}` (spec-kitty-charter ADR-0065 D3) and holds activations (ADR-0020, ADR-0013). Core only reads the pointer and reports "no provider established". Charter #452 refused Core's *incumbent-format* project pack (no `pack.yaml`, singular folders, another graph format); re-authoring removes that cause, so #452 is not a gap for this route.
+**Consequence in Core (Mission `core-consumes-only`, as observed; revision not pinned).** The earlier refusal for authored governance (FR-008, `INCUMBENT_GOVERNANCE_PRESENT`) is retired. `upgrade` prints one informational notice listing which incumbent governance paths exist (existence only), says they are no longer consumed, and points to the re-authoring route. The files are unchanged; there is no gate and no acknowledgement state. Without a provider pointer, Core is an ordinary ungoverned consumer (ADR-0007 D-3).
+
+**Observation: the route exists.** Project authors sort and re-author the material. Open Packs carries authoring guides and validation. Charter registers `org` and `project` packs through `PUT /api/v1/packs/{id}` (spec-kitty-charter ADR-0065 D3) and holds activations (ADR-0020, ADR-0013) (as observed; revision not pinned). Core only reads the pointer and reports "no provider established". Charter #452 refused Core's *incumbent-format* project pack (no `pack.yaml`, singular folders, another graph format); re-authoring removes that cause, so #452 is not a gap for this route.
 
 **Gaps named in their owning domains** (routed through the dispatcher, 18 December):
 
 | Gap | Owner | Evidence |
 |---|---|---|
 | No Charter release reads current Open Packs | Charter | ADR-0007 release conditions, row 1: Not met |
-| Open Packs guides still name `spec-kitty charter pack validate` as the validity authority, a command this Mission removes; the repository's CI validator already uses Charter's schemas | Open Packs | `docs/guides/author-a-charter-pack.md` l.18 and l.195; `scripts/ci/validate-packs.sh` header |
+| Open Packs guides still name `spec-kitty charter pack validate` as the validity authority, a command this Mission removes; the repository's CI validator already uses Charter's schemas | Open Packs | `docs/guides/author-a-charter-pack.md` l.18 and l.195; `scripts/ci/validate-packs.sh` header (as observed; revision not pinned) |
 
-**Third gap (routed 19 December, Operator round 6).**
+**Third gap (routed 19 December, [the Architect], round 6).**
 
 | Gap | Owner | Evidence |
 |---|---|---|
-| Step prompts read incumbent governance directly: the software-dev `analyze` prompt tells the agent to load `.kittify/charter/charter.md` and to treat charter conflicts as CRITICAL. After the cut, `.kittify/charter/` is an inert incumbent representation. Core's step-scoped delivery, direct Charter consultation and native guidance are complementary routes; none is exclusive (Operator qualification, 19 December, recorded on open-packs#164) | Open Packs | `packs/built-in/missions/mission-steps/software-dev/analyze/prompt.md` (l.22, l.73) |
+| Step prompts read incumbent governance directly: the software-dev `analyze` prompt tells the agent to load `.kittify/charter/charter.md` and to treat charter conflicts as CRITICAL. After the cut, `.kittify/charter/` is an inert incumbent representation. Core's step-scoped delivery, direct Charter consultation and native guidance are complementary routes; none is exclusive ([the Architect]'s qualification, 19 December, recorded on open-packs#164) | Open Packs | `packs/built-in/missions/mission-steps/software-dev/analyze/prompt.md` (l.22, l.73) (as observed; revision not pinned) |

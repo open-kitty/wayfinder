@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Completing the governance responsibility transfer, December 2026
-description: "What Core keeps, what Charter and Open Packs have superseded, which guarantees are preserved and by whom, what goes entirely, and in what order, 17 December 2026. Evidence and advice, not a decision."
+description: "What Core keeps, what Charter and Open Packs superseded, which guarantees are preserved and by whom, what goes entirely and in what order, 17 December 2026. Evidence and advice."
 doc_status: draft
 updated: 2026-12-18T00:00:00Z
 type: Context
@@ -20,10 +20,10 @@ related:
 # Completing the governance responsibility transfer, December 2026
 
 *Research evidence, 17 December 2026. **Evidence and advice, not a
-decision.** View: logical architecture. It was commissioned by the Custodian
-Lab dispatcher on the Captain's instruction, as relayed to the research
-session, and done as one governed Op (Spec Kitty 4.0.0rc9, profile
-`architect-alphonso`), read-only. Nothing was pushed to Core, Charter or
+decision.** View: logical architecture. It was commissioned by the
+dispatcher of the lab of [the Architect's delegate] on [the Architect]'s
+instruction, as relayed to the research session, and done as one
+governed Op (Spec Kitty 4.0.0rc9, profile `architect-alphonso`), read-only. Nothing was pushed to Core, Charter or
 Open Packs.*
 
 ## The question
@@ -49,16 +49,17 @@ It then asked for the next undertaking.
 
 ## Revision of 18 December 2026
 
-The Captain and K4::Navigator rejected the first sequence, which deleted the
-incumbent machinery last. The proposal's [section 9](./proposal.md#9-revision-of-18-december-2026-deletion-first)
-records the correction, the Captain's answers and the revised,
+[The Architect] and [the Architect's delegate] rejected the first
+sequence, which deleted the incumbent machinery last. The proposal's
+[section 9](./proposal.md#9-revision-of-18-december-2026-deletion-first)
+records the correction, [the Architect]'s answers and the revised,
 deletion-first sequence. The earlier sections are kept as history.
 
 ## Pages
 
 | Page | What it holds |
 |---|---|
-| [Proposal](./proposal.md) | The responsibility map, the twelve guarantees to preserve, the obstructions, the points adjudicated, a phased sequence, eight decisions put to the Captain or Architect, and the recommended next undertaking |
+| [Proposal](./proposal.md) | The responsibility map, the twelve guarantees to preserve, the obstructions, the points adjudicated, a phased sequence, eight decisions put to [the Architect], and the recommended next undertaking |
 | [Squad ledger](./squad-ledger.md) | The five lenses cast, including an opposed one, and the disposition of each of 38 findings |
 
 ## Extends, does not repeat

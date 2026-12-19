@@ -57,7 +57,7 @@ claims the session verified itself.
 | 10 | Project-local material has no route into Charter | Opposed, researcher | Adopted (existing release condition 4). G-3 |
 | 11 | Org required floors: guarantee to preserve, enforcement unshown | Opposed | Adopted as Unknown. G-4 |
 | 12 | Pack instructions name `spec-kitty charter …`; `pack asset path` resolves executable assets | Opposed | Adopted; the count of 84 was reproduced first-hand. G-5 |
-| 13 | A reviewable record of what was in force | Opposed | Adopted as a proposal; offline loss put to the Captain. G-6, R-5 |
+| 13 | A reviewable record of what was in force | Opposed | Adopted as a proposal; offline loss put to [the Architect]. G-6, R-5 |
 | 14 | Gate bindings through the DRG | Opposed | Adopted as Unknown. G-7 |
 | 15 | The Op trail must survive with no provider | Opposed, architect | Adopted. G-8, A7 |
 | 16 | "40 KB" overstates; 8,741 characters after first load | Opposed | Adopted, corrected wording. §4.4 |
@@ -81,7 +81,7 @@ claims the session verified itself.
 | 34 | Glossary pipeline stays as an executor check | Architect, opposed | Adopted. §2.1 |
 | 35 | Retrospective policy is an obligation, so its source is the provider | Architect | Adopted in substance; not given its own row |
 | 36 | Interview and synthesis: preserve the outcome | Opposed | Adopted. G-11, R-6 |
-| 37 | Agent-profile projection with no provider | Opposed | Put to the Captain. R-7 |
+| 37 | Agent-profile projection with no provider | Opposed | Put to [the Architect]. R-7 |
 | 38 | `spk-*` skills may belong in Open Packs' internal tier | Scout | Recorded as hypothesis; §4.10 classifies the skills by function instead, not per file |
 
 ## Concessions recorded by the lenses
@@ -101,19 +101,19 @@ claims the session verified itself.
 
 ## Squads of 18 December 2026
 
-After the Captain's correction (proposal §9), two more squads ran:
+After [the Architect]'s correction (proposal §9), two more squads ran:
 
 - **Correction squad.** `implementer-ivan` (demolition first),
   `reviewer-renata` (opposed: each prerequisite must name its guarantee)
   and `architect-alphonso` (vertical slices after the deletion). It
   produced the verdict table in proposal §9.3.
 - **Installer squad.** `architect-alphonso`, `researcher-robbie` and
-  `reviewer-renata` (opposed). It validated the Captain's answer on
+  `reviewer-renata` (opposed). It validated [the Architect]'s answer on
   Mission Type provisioning (proposal §9.4).
 
 Every finding of both squads, and of the post-spec squad on the Mission's
 first specification, is dispositioned in the Mission's record:
 `kitty-specs/core-consumes-only-01MA3P9W/research/post-spec-squad.md` on
-Core branch `kitty/mission-core-consumes-only-01MA3P9W`. One finding was
-rejected after a first-hand check: the claim that Open Packs has no
-`documentation` Mission Type (it is in the `writing` pack).
+Core branch `kitty/mission-core-consumes-only-01MA3P9W` (as observed;
+revision not pinned). One finding was rejected after a first-hand check:
+the claim that Open Packs has no `documentation` Mission Type (it is in the `writing` pack).
