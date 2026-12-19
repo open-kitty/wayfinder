@@ -188,7 +188,9 @@ component would restate the guarantee, and the restatements would drift.
 
 ### A bundled runtime (jlink, with or without an AOT cache) in place of native
 
-Excluded by the operator for Charter (decision 3). The research measured
+Excluded by the operator for Charter (decision 3), and on 19 December for
+distribution generally: "Do not reopen this distribution alternative"
+(source record, section 12). The research measured
 it: no Java to install and a start of about 2 s. It also found the cost:
 a directory-tree asset that Core cannot pin as one file, and an AOT cache
 that must be trained on each target OS.
@@ -221,6 +223,16 @@ that must be trained on each target OS.
    Two readings follow. Either a supported OS needs a gating journey, or a
    journey that runs and is reported is enough. This record does not
    choose between them.
+
+   **Since then (19 December, about 07:00; source record, section 12).**
+   - For Events, the operator has asked to "reconsider the necessity and
+     frequency of release gating against actual platform-specific risks".
+   - At the same time he asked to "retain qualification of the supported
+     JVM consumer journey, including meaningful ledger locking, replay and
+     shutdown behaviour".
+   - As relayed, the Events session is preparing that analysis.
+
+   The question stays open here.
 
 ## References
 

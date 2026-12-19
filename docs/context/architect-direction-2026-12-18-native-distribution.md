@@ -30,11 +30,12 @@ related:
 >   the research session that prepared this page. Sections 3 and 4 came
 >   in its messages of about 08:10 and 08:25. Sections 1, 2 and 5 to 9
 >   came in one message of about 11:03 headed "the exact texts",
->   section 10 in one of about 11:30, and section 11 in one of about
->   15:07. That
+>   section 10 in one of about 11:30, section 11 in one of about
+>   15:07, and section 12 in one of 19 December at about 06:54. That
 >   session did not read the conversations and copied the texts from the
 >   relays.
-> - **Times.** They are the dispatcher's, approximate, in UTC.
+> - **Times.** They are the dispatcher's, approximate, in UTC. Section 12
+>   was given on 19 December; the rest on 18 December.
 > - **What was changed.** Each quotation is unchanged. Headings and the
 >   bracketed context lines are the recording session's, taken from the
 >   relays. Where a quotation names "Saving Grace" or "SG-3", those are
@@ -260,3 +261,22 @@ lines in brackets are the dispatcher's account of each question.]
    The dispatcher's account of the result: Charter's macOS jar journey
    runs and is reported, but does not gate the release. Linux x64,
    Linux arm64 and Windows gate it.
+
+## 12. jlink, and gating the Events macOS journey (19 December 2026, about 07:00)
+
+[Given in the dispatcher's session on 19 December 2026, a day after this
+record's other sections, and relayed by the dispatcher. The first ruling
+is item 3 of a list; the dispatcher did not relay the other items.]
+
+> "3. jlink: Do not reopen this distribution alternative. The JVM
+> distribution direction is sufficient for our current objectives.
+> Revisit only when actual consumer needs justify additional packaging
+> machinery."
+
+On the Events macOS journey:
+
+> "Retain qualification of the supported JVM consumer journey, including
+> meaningful ledger locking, replay and shutdown behaviour. Reconsider the
+> necessity and frequency of release gating against actual
+> platform-specific risks. Do not reintroduce native distribution
+> requirements or arbitrary performance thresholds."
