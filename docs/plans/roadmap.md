@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -131,7 +131,7 @@ Each is **Decided**, by the record named.
   discretionary contributions may continue without becoming mandatory
   release prerequisites" (same rulings, R-1).
 - **The initial consumer is the Core command line** (same rulings,
-  R-3). This answers [D-14](./open-decisions.md#left-to-solution-design)
+  R-3). This answers [D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's,
   for the initial integration; the first dedicated non-software consumer
   stays open. R-3 went on, "beginning with a coherent authoritative
   offering-read capability"; that beginning is superseded (*Closeout*,
@@ -262,15 +262,17 @@ None of these is a condition of integration. Each stands on its merits.
 ## 5. Undecided
 
 Semantic questions that an integration will meet. None stops the first
-journey from being built and walked.
+journey from being built and walked. The
+[worklist](./open-decisions.md) is where each is tracked; this table
+says which step needs it.
 
 | Question | Needed by | Where it is held |
 |---|---|---|
-| **Who owns project-specific intellectual material, and who provisions it?** **Accepted in principle** (R-5): "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open for the domain-model discussion." *Dispatch:* Core may scaffold project assets without owning their meaning or adoption; Charter must be able to consume properly authored project material; do not assume Charter owns project-pack generation because of Charter issue 452 | The establishment and activation increment, where Charter issue 452 is now placed | The domain-model discussion |
-| **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification | The activation increment | [Evolutionary Bridge reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
+| **Who owns project-specific intellectual material, and who provisions it?** **Accepted in principle** (R-5): "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open for the domain-model discussion." *Dispatch:* Core may scaffold project assets without owning their meaning or adoption; Charter must be able to consume properly authored project material; do not assume Charter owns project-pack generation because of Charter issue 452 | The establishment and activation increment, where Charter issue 452 is now placed | The domain-model discussion, of which no record exists yet; held on the [worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open). Narrowed by [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md) for Mission Type definitions |
+| **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification | The activation increment | [Worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open); evidence in the [Evolutionary Bridge reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
 | Principle and Paradigm; relationship semantics; normative force; Values; Creeds; establishment and collaboration contracts. **Accepted in direction** (R-6): "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." *Dispatch:* do not ratify D.1 option 1; V-A, V-C and I-A are separate decisions; guidance about a lifecycle is distinct from owning its execution. Axiom is no longer a separate Charter concept (the direction of 14 December, as relayed; no source record in this repository) | None. No representation of Principle, Creed or values now proposed is needed by any step below (*Parallax*) | The Open Book package (Charter pull request 762); Charter issue 16, re-scoped to the Values and Creeds undertaking with issue 725 as its umbrella and its decisions taken separately; [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | The domain-model discussion |
+| Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026); the policy for unreadable governance under [governance that is incomplete or cannot be read](./open-decisions.md#governance-that-is-incomplete-or-cannot-be-read) |
+| The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | [Worklist](./open-decisions.md#provisioning-the-foundation-pack-and-product-composition) |
 | The semantic collaboration contracts (D-A), who owns workflow artefacts (D-M) | None named | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | ~~Who holds the legality of a change of standing~~ **Decided** on 17 December 2026: operational coordination, against the definition it interprets; the record's keeper records ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)). What follows from it is [section 8](#8-a-future-undertaking-definition-driven-transition-execution) | Section 8 | [Worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
 | Who owns the root checkout (*Triage:* Core issues 7909, 7919, 7974) | None here | Core |

@@ -128,7 +128,7 @@ Asked who the first standalone user is, the Architect answered (answer 3):
 > this be used to achieve my goal/describe how to do it?"
 
 The test is a scenario, not a list of features. The five parts of the route
-are in the [roadmap](../../plans/roadmap.md#now-charter-usable-on-its-own).
+are in the [roadmap as it stood then](https://github.com/open-kitty/wayfinder/blob/0f5bf19cb2dba95d075cbb58490bec5041624452/docs/plans/roadmap.md#now-charter-usable-on-its-own).
 
 ## Authority and local copies
 

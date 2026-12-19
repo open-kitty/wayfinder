@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -323,7 +323,7 @@ integrated product are four separate decisions. Preparation is
 commissioned. Adoption "remains an explicit subsequent Architect
 decision", and there is one product line, with no long-lived successor
 branch. The first dedicated non-software consumer stays open
-([D-14](./open-decisions.md#left-to-solution-design)).
+([D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's).
 
 What is known about each condition is set out under
 [dependencies for Charter stability and initial integration](./charter-integration-dependencies.md);
