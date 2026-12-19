@@ -346,6 +346,17 @@ independently. The aggregating product acquires the components,
 provisions the service and initiates the registration of offerings.
 Events stays separate.
 
+*Since 19 December 2026* (**Decided**,
+[disposition](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
+section 2). The aggregating product is the spec-kitty repository's
+product-level role, not the Core command line's, and gives back to the
+product nothing being removed from Core. Charter is installable and
+useful without Core, and its own installation provisions the foundation
+pack by default; the product composes that arrangement rather than
+reproducing it. Provisioning a service is not operating it, and "No
+compulsory central runtime orchestrator is implied." The reading is on
+[candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition).
+
 **What each increment records** (*Dispatch*): the responsibilities
 transferred, the mechanisms retired, the guarantees preserved, the
 operational and compatibility implications, and what remains. Progress is
