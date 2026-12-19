@@ -36,8 +36,8 @@ between operational coordination and Events, the allocation proposed in
 **The question.** The Architect asked on 18 December 2026: "Can we dispatch a
 research squad to investigate the option of a reconsiliation n event?"
 (as given; [source record](../../context/architect-direction-2026-12-18-reconciliation-research.md)). The
-Custodian Lab dispatcher commissioned this Op to answer it. A
-*reconciliation event* here means an appended record that resolves a
+dispatcher of the lab of [the Architect's delegate] commissioned this Op
+to answer it. A *reconciliation event* here means an appended record that resolves a
 divergence between clones. It states the reconciled state, the authority
 behind it and the conflicting rows it supersedes. The Op compared it with
 five alternatives:
@@ -92,6 +92,10 @@ architecture.
 
 - **Events:** `open-kitty/spec-kitty-events`, PR #331 head `4d446ab6`
   (base `7193f17b`).
+  - *Since merged, 19 December 2026:* #331 merged on 18 December 2026
+    as `298158e4`
+    ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
+    Whether `4d446ab6` is the content that merged was not checked.
 - **Core:** `open-kitty/spec-kitty` at `56cfbeab`.
 - **Wayfinder:** `main` at `5037b3b`.
 
@@ -123,6 +127,11 @@ changes. That advice is withdrawn; the direction settles the path. What
 the evidence shows about #331 stays below as observation, for #331's
 author and for Core to weigh. None of it is a condition on landing.
 
+*Since merged, 19 December 2026.* #331 merged on 18 December 2026 as
+`298158e4`. Events' COMPATIBILITY notes on `main`, read at `aa456cae`,
+now record the interim forcing arrangement (line 146); see
+[observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim).
+
 **Under the interim arrangement the re-review's case does not arise.**
 
 - O [Verified]: with the rejection forced, the union of an approval and
@@ -132,12 +141,14 @@ author and for Core to weigh. None of it is a condition on landing.
   is the fail-safe direction, but it is still a decision lost silently
   (opposed lens, round 2).
 
-**The interim risk is accepted.** The Architect selected this answer at
-about 11:05 UTC
+**The interim risk is accepted.** It is accepted by the Architect's
+selection, at about 11:05 UTC, of an option the dispatching session
+drafted and marked "(Recommended)"; the Architect confirmed on 19
+December 2026 that the selection stands
 ([source record](../../context/architect-direction-2026-12-18-reconciliation-research.md)).
 - **What is accepted:** the risk that a concurrent approval is set aside
   without trace under forced rejections, for the interim.
-- **The reasons given:**
+- **The reasons given,** in the drafted option the Architect selected:
   - no real Core log contains the case;
   - Core's merge driver flags it where it runs.
 - **What stays open:** the design question, for when Core moves to
@@ -155,6 +166,12 @@ about 11:05 UTC
   - The fold drops 20 real, unforced rows, all stale or duplicate
     restatements: for example `genesis → planned` when already
     `planned`, or `approved → done` when already `done`.
+  - *Note, 19 December 2026:* the probe's `dropped_real_unforced`
+    counter counts every dropped row; "real, unforced" rests on manual
+    inspection of the printed rows beyond the counter. The 872 logs
+    include test fixtures (`fixture_logs` counts them within the 872). Main's
+    figure, from other replays, is 874
+    ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
   - The opposed lens found the same with a different detector
     [Delegate].
   - H: a fork resolved by hand at merge time leaves no trace in the
@@ -171,19 +188,29 @@ changes.
   discontinuous row without any log.
   - O [Verified]: neither `StatusReducer` nor `TransitionFold` has a
     logger at `4d446ab6`.
-  - COMPATIBILITY names only the Python WARNING.
+  - COMPATIBILITY names only the Python WARNING (as read at `4d446ab6`,
+    before the merge).
+  - *Since merged, 19 December 2026:* COMPATIBILITY at `aa456cae`
+    records the Java folds' silent drop (lines 218-219)
+    ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
 - **A repair that needs no force.** An unforced `approved → planned`
   with a `review_ref` (Option A) re-applies a dropped rejection
   ([probe](./probes/fork_resolutions.py), [Verified]).
   - This works only once every clone reads with 13. On 11.5 the same
     row would be a self-transition [Delegate, Core lens].
   - Core's write path was not checked.
+  - *Since merged, 19 December 2026:* COMPATIBILITY at `aa456cae`
+    records recovery without force (line 94)
+    ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
 - **The merge driver's limits.** COMPATIBILITY names the merge driver as
   the safeguard. Its limits are in
   [section 3](#the-merge-driver-surfaces-the-fork-but-records-no-resolution):
   - only one merge path runs it;
   - it is configured per clone;
   - a refusal leaves only one side in the working file.
+  - *Since merged, 19 December 2026:* COMPATIBILITY at `aa456cae`
+    records the merge driver's limits (lines 103-107)
+    ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
 
 **Observations on Core's merge paths.** For Core to weigh. They are
 independent of any reconciliation design.
@@ -488,6 +515,13 @@ expense of silently discarding a consequential decision."
 
 ### Where reconstruction becomes selection
 
+*Since recorded on `main`:* the general division between the record's
+keeper and the responsible domain is in
+[legality and the consistency of the record](../../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record),
+on the [Event Horizon reconciliation direction](../../context/architect-direction-2026-12-18-event-horizon-reconciliation.md),
+and in [established patterns](../operation-event-horizon/established-patterns.md#eventual-consistency-without-resolution-policy-in-the-record);
+this section defers to them and keeps to the case in hand.
+
 The direction's principle is: "The event ledger must not acquire
 responsibility for selecting the operationally correct outcome merely
 because it detects the conflict."
@@ -545,11 +579,20 @@ state and `supersedes`. That merges the reconciler's report with the
 holder's decision, a split Wayfinder already draws.
 - Concession: the replacement-report row is Candidate wording on top
   of a decided duty.
+- The general distinction between an assertion and an attributed
+  reconciliation decision is drawn in
+  [established patterns](../operation-event-horizon/established-patterns.md#three-kinds-of-statement-about-state).
 
 ## 5. Reconciliation beyond work-package transitions
 
 Evidence and candidates only. "Do not generalise the implementation
 prematurely."
+
+*Since recorded on `main`:* the general taxonomy beyond Work Package
+transitions is in
+[established patterns](../operation-event-horizon/established-patterns.md#beyond-work-package-transitions)
+and [legality and the consistency of the record](../../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record);
+this section defers to them and keeps its evidence from Core and Events.
 
 ### In Core and Events
 
@@ -667,6 +710,8 @@ what it would mean and what it leaves open.
 - **C5. Two records, following information ownership:** the
   reconciler's replacement report opens the divergence, and the
   holder's decision closes it.
+  - Compare the attributed reconciliation decision in
+    [established patterns](../operation-event-horizon/established-patterns.md#three-kinds-of-statement-about-state).
 - **C6. A record kind of its own,** for reconciliation only.
 
 **Reconstruction**
@@ -714,7 +759,9 @@ lenses. This is an observation of where change would fall, not a plan.
    - **Question:** is an approval consequential in that sense, and is
      the fail-safe direction acceptable for the interim?
    - **Answered for the interim** (about 11:05 UTC, relayed): the risk is
-     accepted; see section 1. Whether an approval is consequential stays
+     accepted, by the Architect's selection of a drafted option
+     ([source record](../../context/architect-direction-2026-12-18-reconciliation-research.md));
+     see section 1. Whether an approval is consequential stays
      open for the move to Events 13.
 2. **Whether a provisional, fold-chosen state may stand (Architect).**
    - **Question:** while a divergence is unresolved, may consumers act
@@ -816,7 +863,7 @@ Each lens's decisive findings, and what this page did with them.
 | Core | A refusal leaves only our side in the file, so the obvious commit drops theirs | Accepted, verified in code; the repro is the delegate's |
 | Core | A repair written as a lane transition depends on the fold version | Accepted; it qualifies the re-issue option in section 1 |
 | Core | The home is a governed command, not the merge driver | Recast as resolution alternatives R2 and R3; no command is proposed |
-| Events | The Java folds drop rows silently | Accepted, verified; proposed for COMPATIBILITY |
+| Events | The Java folds drop rows silently | Accepted, verified; proposed for COMPATIBILITY. *Since merged, 19 December 2026:* recorded there at `aa456cae` ([observed implementation](../../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)) |
 | Events | Real-row dedup depends on file order | Accepted, verified; minor, because Core's merge refuses conflicting payloads |
 | Events | A reconciliation converges only under conditions; the lane outcome equals force | Accepted as H and I; it bounds the claims for the record |
 | Events | A new kind needs a capability gate; an extra field breaks G3 across versions | Accepted; the cost is in section 6 |

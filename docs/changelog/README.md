@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-19 — A reconciliation event for diverging status records: research](./2026-12-19-reconciliation-event-research.md)
 - [2026-12-19 — Native distribution of the Java services, and the macOS build: research](./2026-12-19-native-distribution-research.md)
 - [2026-12-19 — Release build margin and the cold-cache rule: research added](./2026-12-19-release-build-margin.md)
 - [2026-12-17 — Completing the governance responsibility transfer: research record](./2026-12-17-governance-responsibility-transfer.md)
