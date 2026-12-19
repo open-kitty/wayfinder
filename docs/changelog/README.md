@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-19 — The senses of "skill": research, the Architect's answers and a decided worklist entry](./2026-12-19-senses-of-skill.md)
 - [2026-12-19 — Native distribution: the operator's direction recorded, and ADR-0010 accepted](./2026-12-19-native-distribution-direction.md)
 - [2026-12-19 — A reconciliation event for diverging status records: research](./2026-12-19-reconciliation-event-research.md)
 - [2026-12-19 — Native distribution of the Java services, and the macOS build: research](./2026-12-19-native-distribution-research.md)
