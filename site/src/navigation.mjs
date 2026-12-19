@@ -149,6 +149,7 @@ export const sidebar = [
       // once the list spans two years.
       group("Architect's direction", [
         page('19 Dec · Clear Bearings: commission, as relayed', 'context/architect-commission-2026-12-19-clear-bearings'),
+        page('19 Dec · jlink and Events macOS gating: direction, as relayed', 'context/architect-direction-2026-12-19-jlink-and-events-gating'),
         page('19 Dec · Senses of "skill": answers', 'context/architect-answers-2026-12-19-senses-of-skill'),
         page('18 Dec · Landing confirmation: ruling', 'context/architect-ruling-2026-12-18-landing-confirmation'),
         page('18 Dec · Native distribution: direction, as relayed', 'context/architect-direction-2026-12-18-native-distribution'),
