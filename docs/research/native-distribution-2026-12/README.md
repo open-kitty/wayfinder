@@ -20,8 +20,9 @@ related:
 (physical) view of the services Core launches. Evidence and advice for a
 decision that is [the Architect]'s; it decides nothing. Every statement is
 labelled **observation**, **interpretation**, **hypothesis** or
-**proposal**. Commissioned by the Custodian Lab dispatcher; one research
-session and four subagents it started, so not independent corroboration
+**proposal**. Commissioned by the dispatcher of the lab of [the
+Architect's delegate]; one research session and four subagents it
+started, so not independent corroboration
 ([limits](#limits-and-independence)).*
 
 **The question, as asked.** The Operator, 18 December 2026,
@@ -71,11 +72,12 @@ verbatim, with dispositions).
   of Charter's NFR-001. The jar with a JDK 25 AOT cache took about
   **1.9 s at about 360 MB**.
 - **Observation (measured here).** native-image peaked at **7.13 GB RSS**
-  building the Charter service. That is more than all the memory of the
-  7 GB macOS runner that builds it, and the cost policy rules out a larger
-  runner. **Interpretation:** the macOS release fragility comes from the
-  runner, not from GraalVM. The same build took 4 min 54 s of native-image
-  time here, with 15 GB.
+  building the Charter service, under an 8g native-image heap. That is
+  more than all the memory of the 7 GB macOS runner that builds it, and
+  the cost policy rules out a larger runner. The macOS leg runs with a 4g
+  heap, which was not measured. **Hypothesis:** the macOS release
+  fragility comes from the runner, not from GraalVM. The same build took
+  4 min 54 s of native-image time here, with 15 GB.
 - **Observation (tested here).** native-image 25.0.2 could not build for
   another OS or architecture from linux-x64: all three `--target` builds
   of a Hello World failed. A macOS native binary needs macOS hardware.
@@ -98,11 +100,11 @@ verbatim, with dispositions).
 >
 > - **The words.** The Operator's texts of 18 December 2026 on
 >   distribution are kept verbatim, with times, in the source record
->   [Native distribution of the Java services: direction, as relayed](https://github.com/open-kitty/wayfinder/blob/7526efb/docs/context/architect-direction-2026-12-18-native-distribution.md)
+>   [Native distribution of the Java services: direction, as relayed](https://github.com/open-kitty/wayfinder/blob/main/docs/context/architect-direction-2026-12-18-native-distribution.md)
 >   (pull request 86, draft). That record is the citation for every
 >   quotation below. This page quotes from it and is not its home.
 > - **The ecosystem-level guarantee.** It is proposed, not decided, as
->   [ADR-0010: A qualified JVM journey on every supported OS; native distribution optional](https://github.com/open-kitty/wayfinder/blob/7526efb/docs/adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)
+>   [ADR-0010: A qualified JVM journey on every supported OS; native distribution optional](https://github.com/open-kitty/wayfinder/blob/main/docs/adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)
 >   (pull request 86).
 > - **What the record adds.** It holds the Operator's later words, not
 >   repeated here:
@@ -115,8 +117,9 @@ verbatim, with dispositions).
 >   Charter. It assumed a CLI-launched daemon (interpretation).
 
 **First answer, relayed by the dispatcher.** The Operator
-answered on 18 December 2026, at about 08:10 UTC, in the Custodian Lab
-dispatcher's session (`session_01JuXv6cg26yznKQNC1qFdou`):
+answered on 18 December 2026, at about 08:10 UTC, in the session of the
+dispatcher of the lab of [the Architect's delegate]
+(`session_01JuXv6cg26yznKQNC1qFdou`):
 
 > "Option C for now, we can add it in once the ecosystem advances."
 
@@ -235,9 +238,10 @@ not edited here). This is interpretation.
   supported platform with a different distribution format.
 - **What Core's pin consumes:** with no `macos-arm64` asset, the jar. This
   takes no Core code change ([above](#what-core-would-have-to-change-answers-80-question-3-second-part)).
-- **Who decides:** the guarantee is [the Architect]'s to decide, and his
-  answer is recorded above, as relayed. No approval is recorded under
-  ADR-0001. Whether one is needed remains #80's open point.
+- **Who decides:** the guarantee is [the Architect]'s to decide, and the
+  Operator's answer is recorded above, as relayed. No approval is
+  recorded under ADR-0001. Whether one is needed remains #80's open
+  point.
 - **#80's Question 1 for macOS:** by #80's own note, the release-margin
   question becomes moot for macOS for as long as no macOS native build is
   a release requirement. It still applies to the other targets.
@@ -446,7 +450,7 @@ Proposal-free comparison; ✔ met, ✘ not met, ◐ partly.
 |---|---|---|---|---|---|---|---|---|
 | **A. Today**: native ×4; macOS nightly (Charter) or per main push (Events), and per release | ✔ | ✔ ~0.2 s | ✔ | ✔ | ✔ | High | **Yes** (rc.5) | None |
 | **B. macOS native at release only** (and on demand) | ✔ | ✔ | ✔ | ✔ | ✔ at release | Low | Yes, and the only macOS run is the tag's | None |
-| **C. Drop macOS native**: Linux and Windows native, Mac runs the jar | ✘ needs Java 25 | ✘ ~4 s | ✘ | ✔ (jar) | n/a (not shipped) | None | No | None in code; docs and remedies |
+| **C. Drop macOS native**: Linux and Windows native, Mac runs the jar | ✘ needs Java 25 | ✘ ~4 s (linux-x64) | ✘ | ✔ (jar) | n/a (not shipped) | None | No | None in code; docs and remedies |
 | **D. Linux and Windows native, Mac gets a jlink image (+AOT cache)** | ✔ | ◐ ~2 s | ✘ | ✘ archive | n/a, but the JVM path differs | A short macOS training run, or none | No | Yes: an archive asset kind, a tree digest, ADR amendments |
 | **E. No native anywhere** (jlink per OS, or the jar) | ✔ jlink / ✘ jar | ◐ / ✘ | ✘ | ✘ / ✔ | n/a | Low | No | Yes for jlink |
 | **F. Keep A or B on a better macOS runner** (larger hosted, self-hosted Apple Silicon, third party) | ✔ | ✔ | ✔ | ✔ | ✔ | Moves to paid or owned capacity | **Hypothesis:** much less, by removing the swap | None |
