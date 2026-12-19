@@ -25,39 +25,41 @@ related:
 
 ## Plans
 
-- **[Open decisions](../plans/open-decisions.md)**:
-  - Six entries are added under *Raised by the records of 16 to 19
-    December 2026*: provisioning the foundation pack, and product
-    composition; establishment by interview and synthesis; governance that
-    is incomplete or cannot be read; whether work in flight keeps its
-    definition; what a qualified JVM journey promises; and a table that
-    says where each of ADR-0007's undecided items and the
-    governance-transfer questions R-1 to R-8 stands.
-  - A section *Deferred until a stated condition* holds the
-    reconciliation questions, deferred until Core adopts Events 13, and
-    who starts the Charter service.
-  - The entries on the legality of a change of standing, the senses of
-    "skill" and the commissioning practice move to the decided section.
-    The legality entry's text from before the disposition is kept at a
-    pinned revision; its table gains Charter ADR-0089's standing, the
-    reconciliation questions and the deferred extraction from Core.
-  - *Approval in Wayfinder beyond ADR-0001* gains a fifth point: whether a
-    confirmation given to the landing session meets ADR-0001 §2. The
-    ruling ADR-0010 cites for it has no source record here, and the
-    Architect is asked for it.
-  - Narrowed or refreshed: ownership on the line between Core and Charter
-    (by ADR-0007), who describes the Events contract, the COBOL scenario
-    (now described), D-L (largely overtaken, for the Architect to
-    confirm), and Values and Creeds in *Left to solution design*. The
-    question of work in flight keeping its recipe revision is merged into
-    the new entry. Two gaps are noted under *What the design does not yet
-    answer*: coordination needs behind the relay burden, and security and
-    trust.
-- **[Roadmap](../plans/roadmap.md)**, section 5: each row points to its
-  worklist entry.
-- **Pointers to the earlier register's D-14** on the roadmap, the
-  strategic direction, the integration dependencies and the worklist now
-  reach the entry that holds the first non-software consumer.
+**[Open decisions](../plans/open-decisions.md):**
+
+- **Added**, under *Raised by the records of 16 to 19 December 2026*:
+  five entries (provisioning the foundation pack, and product
+  composition; establishment by interview and synthesis; governance that
+  is incomplete or cannot be read; whether work in flight keeps its
+  definition; what a qualified JVM journey promises) and a short list
+  saying where each of ADR-0007's undecided items and the
+  governance-transfer questions R-1 to R-8 stands. D-3a is among the
+  open ones.
+- **Added**, under *Deferred until a stated condition*: the
+  reconciliation questions, deferred until Core adopts Events 13.
+- **Added**, as a fifth point under *Approval in Wayfinder beyond
+  ADR-0001*: whether a confirmation given to the landing session meets
+  ADR-0001 §2. The ruling ADR-0010 cites for it has no source record
+  here; the Architect is asked for it.
+- **Moved** to the decided section: the legality of a change of standing
+  (its earlier text kept at a pinned revision), the senses of "skill",
+  the commissioning practice, and a new entry on who starts the Charter
+  service, with one question left for the Architect.
+- **Retired** to their table rows: Front Door referrals 3 and 4, which
+  lapsed on 19 December 2026; their text is kept at a pinned revision.
+- **Narrowed**: ownership on the line between Core and Charter (by
+  ADR-0007), who describes the Events contract, D-L (largely overtaken,
+  for the Architect to confirm), Values and Creeds in *Left to solution
+  design*. The COBOL scenario is marked as described. The question of
+  work in flight keeping its recipe revision is merged into the new entry.
+- **Noted** under *What the design does not yet answer*: coordination
+  needs behind the relay burden, and who declares which releases of the
+  pack format, Charter and Core work together.
+
+**[Roadmap](../plans/roadmap.md)**, section 5: each row points to its
+worklist entry. **Pointers to the earlier register's D-14** on the
+roadmap, the strategic direction, the integration dependencies and the
+worklist now reach the entry that holds the first non-software consumer.
 
 ## Corrected
 

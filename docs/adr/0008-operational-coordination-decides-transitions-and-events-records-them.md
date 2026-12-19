@@ -125,7 +125,7 @@ does:
 >   [worklist](../plans/open-decisions.md#reconciling-diverging-records-of-progression).
 > - Its second selected answer was "Source record plus ADRs". Pull
 >   request 85 recorded the source record and changed no ADR; this note
->   points to it from this record. Whether the record is revised to carry
+>   points to the source record from this record. Whether the record is revised to carry
 >   the direction before acceptance remains the Architect's to say.
 
 ## Context
