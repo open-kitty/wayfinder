@@ -30,6 +30,16 @@ distinct lenses (component distribution, Core journey trace, and an opposed
 lens arguing that 4.0.0 needs no new journey). It is not independent
 corroboration ([limits](#limits)).*
 
+> **Answered.** The Architect answered the four returned decisions on
+> 19 December 2026, at about 20:20 UTC. The answers are quoted in
+> [The Architect's answers](#the-architects-answers-19-december-2026) and
+> govern wherever this record's proposals differ. Two proposals were
+> corrected by them:
+> - the "dormant pin" guard;
+> - option D's rejection.
+>
+> Both are marked where they appear.
+
 ## The question
 
 Core issue [open-kitty/spec-kitty#8363](https://github.com/open-kitty/spec-kitty/issues/8363)
@@ -233,7 +243,7 @@ provisioning service, and service-specific implementation knowledge in Core.
 | **A. A documented, composed journey with consumer-facing release evidence** | Core's install guide gains a "Spec Kitty with Charter" journey. It installs `spec-kitty-cli[charter]` from the index, follows Charter's own release or install guide for the service (Java 25, jar, packs), and points Core at the service. The release checks what a consumer gets: the CLI and the `charter` extra install from the index, and the CLI runs with no service. | **Proposal**, for 4.0.0. It uses only existing mechanisms: the index, the owners' releases, and the pointer and env of #8334. It adds no machinery. |
 | **B. A composition manifest** | Each Spec Kitty release states which component releases were qualified together (Charter service tag, contract and client version, Open Packs release, Events release), as data in the release notes or a release asset. | **Hypothesis**: useful for reproducible provisioning, which the 14 December Q6 closeout asks for ("Preserve independent releases, reproducible provisioning"). It is a product-composition artefact, not Core execution knowledge. It needs a ruling on where it lives. |
 | **C. A composed install script** | A script that runs each owner's installer in turn. | **Interpretation**: premature. There is no owner installer to compose yet. Charter M1 comes first. |
-| **D. Core or the index distributes jars or natives** | Listing service binaries on the release index, or a Core command that installs Charter or Events. | **Interpretation**: rejected. It recreates the companion under another name and puts service specifics back into Core. The index should stay a Python package index, listing owners' Python distributions. |
+| **D. Core or the index distributes jars or natives** | Listing service binaries on the release index, or a Core command that installs Charter or Events. | **Interpretation** (as first written): rejected, because it would recreate the companion under another name. **Corrected by answer E**: "Do not categorically prohibit distribution of JARs, native executables or other service artefacts." Read now as *not needed for 4.0.0; not prohibited*. Any such distribution waits for an established consumer need (answer A3). |
 
 ## Decisions for the Architect
 
@@ -246,8 +256,11 @@ These are consequential and are returned rather than decided here.
    governed project end to end.
 2. **Write-service distribution.** Is it successor work coupled to #6195,
    as #8363's own question 4 asks?
-   - **Proposal.** A guard: no launchable service is pinned in a release
-     unless a production path starts it.
+   - **Proposal** (as first written). A guard: no launchable service is
+     pinned in a release unless a production path starts it. **Corrected
+     by answer A3**, which says not to make Core's launching a
+     precondition. Restated: no acquiring, pinning or bundling of service
+     artefacts without an established consumer need.
    - **Interpretation.** Without that guard, vendoring the released
      `command-cli` before #6195 binds it would repeat #8363 exactly:
      artefacts consistent with the pins that give the consumer nothing.
@@ -261,7 +274,69 @@ These are consequential and are returned rather than decided here.
    disposition already gives that role to the repository, not to the Core
    execution capability.
 
+## The Architect's answers (19 December 2026)
+
+**Decision.** The Architect gave these answers in a second disposition on
+19 December 2026, at about 20:20 UTC, in the Custodian Lab dispatcher's
+session. They are quoted verbatim as the dispatcher relayed them (record
+sha256 `6a14f6cb…9f2df8`); the conversation itself was not read.
+
+- **A1, the release identity.** "4.0.0 refers to the Core CLI release. A
+  composed Spec Kitty product distribution may acquire its own release
+  identity as the ecosystem evolves. These releases need not be
+  synchronised."
+- **A2, the 4.0.0 guarantee.** "Ratified. Core 4.0.0 must demonstrate:
+  Standalone undertaking execution without requiring an active external
+  service. Governed undertaking execution against an actual released
+  Charter service. A documented and qualified consumer journey for
+  connecting Core to Charter. Successful Charter integration is a release
+  gate for Core 4.0.0. Automated Charter installation, service lifecycle
+  management and integrated ecosystem provisioning are not release
+  prerequisites."
+- **A3, Events.** "Integration with the independently deployed Events
+  services is successor work and does not gate 4.0.0. The existing use of
+  the Events library may remain. The successor release version is not
+  predetermined. Establish it according to the actual scope and
+  compatibility implications of the work. Do not acquire, pin or bundle
+  service artefacts without an established consumer need. Do not introduce
+  a requirement that Core itself must launch a service before that service
+  may be distributed or included in a composed product offering."
+- **B4, the Charter installer.** "A documented and qualified manual Charter
+  installation journey is sufficient for 4.0.0. An installer is desirable
+  but is not a release gate."
+- **C8, the composition manifest.** "A declarative record of component
+  releases qualified together is desirable for composed product offerings.
+  It is not a mandatory artefact for every Core CLI release, nor a new
+  prerequisite for 4.0.0. Prefer simple documentation or declarative data
+  initially. Establish any further machinery through demonstrated consumer
+  needs."
+- **E, what proceeds.** "Proceed with: Qualification of the documented
+  "[charter]" consumer journey. Removal of stale service-distribution and
+  command documentation. Referral of outdated Events documentation to its
+  owners. Do not categorically prohibit distribution of JARs, native
+  executables or other service artefacts. Retiring the companion wheel
+  removes an unnecessary coupling; it does not prohibit independently
+  distributed components or convenient composed distributions. Resolve
+  #8363 against the agreed 4.0.0 release boundary. Do not broaden its scope
+  into delivering the eventual integrated ecosystem installer."
+
+**Interpretation: the resolved 4.0.0 boundary for #8363.**
+
+- **Gates 4.0.0:**
+  - standalone execution with no active service;
+  - governed execution against a *released* Charter service;
+  - a documented, qualified consumer journey (`[charter]` extra, pointer,
+    environment variables) with a manual Charter installation.
+- **Proceeds without gating, under E:** the removal of stale Core
+  service-distribution and command documentation, and the referral of the
+  Events README drift.
+- **Not 4.0.0:** Events service integration, any installer, service
+  lifecycle management, a composition manifest, and pinning or bundling
+  without a consumer need.
+
 ## Proposed closure of #8363 (proposals)
+
+*Written before the answers above; where they differ, the answers govern.*
 
 None of these introduces a mechanism.
 
@@ -278,8 +353,10 @@ None of these introduces a mechanism.
   - State the negative guarantee in the install guide.
   - Extend the existing exact-install release check to install
     `spec-kitty-cli[charter]==X`.
-  - Add the "no dormant launchable pin" guard to the existing pin checks or
-    the release checklist.
+  - ~~Add the "no dormant launchable pin" guard to the existing pin checks
+    or the release checklist.~~ Corrected by answer A3: no acquiring,
+    pinning or bundling without an established consumer need; launching is
+    not a precondition.
 - **Core, through PR #8334.** The `charter` extra that ADR 2026-12-15-1
   Amendment 2026-12-17 (b), `build_simple_index.py` and
   `RELEASE_CHECKLIST.md` already name. Until #8334 lands, those references
