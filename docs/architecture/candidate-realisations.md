@@ -376,15 +376,19 @@ states and the source record of 14 December cannot be edited to show:
   Core execution engine". The Core CLI row is the repository's first
   role. Neither row gives the composed product what is being removed
   from Core.
-- **Charter's own installation provisions the foundation pack.** "Charter
+- **Charter's own installation is to provision the foundation pack.** "Charter
   shall be independently installable and useful without Core. Its
   standard installation journey should provision the foundation pack by
   default, while allowing alternative offerings and installations without
   that default. The installer or provisioning mechanism may ship
   alongside Charter." Charter registers; "Registering an offering does not
-  establish or activate its governance." So "only the foundational pack
-  is registered by default" is the default of Charter's standard
-  journey, not of the composed product.
+  establish or activate its governance." *Interpretation:* "only the
+  foundational pack is registered by default" now describes the default
+  of Charter's standard journey, not of the composed product. The
+  disposition says the journey provisions; that it also registers rests
+  on the relayed installer ruling below and is
+  [for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)
+  to confirm.
 - **The composed product uses that journey.** "Composition should use the
   supported interfaces and provisioning capabilities of the participating
   systems rather than reproduce their internal responsibilities."
@@ -393,8 +397,11 @@ states and the source record of 14 December cannot be edited to show:
   product may start Charter's provisioning arrangement; it does not
   register in Charter's place and has no second path to do so (Q5). The
   Charter installer ruling of 18 December, as relayed with the
-  disposition, reads the same way: "Product aggregation may compose this
-  arrangement but must not be required for independent Charter utility."
+  disposition, reads the same way: "Charter should provide an
+  independently useful installation arrangement that provisions and
+  registers the foundation pack. Product aggregation may compose this
+  arrangement but must not be required for independent Charter
+  utility."
   Whether this reading holds is
   [for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition).
 - **What composition consists of is open**: "installation scripts,

@@ -367,8 +367,8 @@ page's.
   responsibility, not an intrinsic responsibility of the Core execution
   engine." That the repository owns product composition "must not be
   interpreted as restoring the responsibilities currently being removed
-  from Core"
-  ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
+  from Core" (disposition, section 3; those removals:
+  [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
 - **The Core CLI is not the integrated Spec Kitty product distribution.**
   The Core CLI coordinates, executes and consumes governance
   ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),

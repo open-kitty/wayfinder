@@ -314,11 +314,11 @@ I-2).
 
 **Decided** on 19 December 2026
 ([disposition](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
-section 2): "Charter shall be independently installable and useful
-without Core. Its standard installation journey should provision the
-foundation pack by default, while allowing alternative offerings and
-installations without that default. The installer or provisioning
-mechanism may ship alongside Charter." Charter "remains responsible for
+section 2): Charter is independently installable, and its standard
+installation journey "should provision the foundation pack by default"
+(quoted in full on
+[candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition)).
+Charter "remains responsible for
 accepting, validating, registering and establishing governance".
 "Registering an offering does not establish or activate its governance."
 Product composition is the spec-kitty repository's product-level role,
@@ -339,10 +339,12 @@ that" ([research record](https://github.com/open-kitty/wayfinder/blob/main/docs/
 sections 9.4 and 9.6; confirmed as the Architect's at the landing of
 pull request 74). This entry read them two ways: an installer shipped
 with Charter's release, counted as product composition under Q6, or the
-service seeding its own catalogue. The disposition settles the placement
-in Charter's own installation arrangement, and that arrangement is
-Charter's provisioning, not product composition. The research's
-recommendation that the installer is "the aggregator's" is overtaken.
+service seeding its own catalogue. The disposition places the default
+provisioning in Charter's own installation journey. *Interpretation:*
+that arrangement is Charter's provisioning, not product composition, and
+the research's recommendation that the installer is "the aggregator's"
+is overtaken; that the journey also registers rests on the relayed
+installer ruling.
 
 **What is still for the Architect.**
 
@@ -369,9 +371,9 @@ recommendation that the installer is "the aggregator's" is overtaken.
   adopting a prepared arrangement; the
   [roadmap](./roadmap.md#5-undecided) lists it).
 
-**Why it matters.** The default registration now has an owner, Charter,
-and a bare service stays neutral only if seeding stays in the
-installation journey. The composed product depends on Charter's
+**Why it matters.** The default provisioning now has an owner, Charter's
+installation journey, and a bare service stays neutral only if seeding
+stays in that journey. The composed product depends on Charter's
 arrangement and does not replace it.
 
 Sources: the disposition of 19 December 2026; the research record above,
@@ -1271,7 +1273,7 @@ supersedes or qualifies, and the undertakings it affects. The
 | Q3 | The first increment is "establishing project governance in Charter, consulting it from Charter and delivering the resulting guidance to actual operational consumers". Offering registration, retrieval and client preparation support it. Replacing the backing of the offering interface "does not constitute meaningful responsibility transfer". | **Supersedes R-3**, the offering-read-first increment | First Contact; the roadmap's first stage |
 | Q4 | A temporary transition arrangement is legitimate; a fresh-project journey may come first; "each project must have an unambiguous authoritative governance provider"; no indefinite parallel implementations. Deliberate choices are preserved, accidental defaults need not be. | Any reading of the compatibility obligation as reproducing historical behaviour | First Contact; existing projects |
 | Q5 | "Registration, intellectual ownership, normative standing and mutability are distinct concerns." Authorised registration of immutable released offerings must be possible without reclassifying them as organisation-owned. No second provisioning path. | A restriction in the Charter service (its ADR-0065, decision 3), to be raised there | Charter; Open Packs |
-| Q6 | The product composition: Core CLI, Charter, Open Packs and an aggregator that "does not own the constituent domains". A new repository or package "is not inherently required". Read with the [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md): the aggregator is the spec-kitty repository's product-level role, not Core's, and Charter's own installation provisions the foundation pack. | Confirms the dispatch of the same day | The product; [realisations](../architecture/candidate-realisations.md#the-intended-product-composition) |
+| Q6 | The product composition: Core CLI, Charter, Open Packs and an aggregator that "does not own the constituent domains". A new repository or package "is not inherently required". Read with the [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md): the aggregator is the spec-kitty repository's product-level role, not Core's, and Charter's standard installation journey "should provision the foundation pack by default". | Confirms the dispatch of the same day | The product; [realisations](../architecture/candidate-realisations.md#the-intended-product-composition) |
 | Q7 | Local, identified artefacts suffice for development; a published, reproducible offering baseline is needed for product qualification; publication stays under the Architect's release authority. | Narrows R-4's open baseline question | Open Packs; qualification |
 | Q8 | A first Charter is established by adopting "a coherent, prepared Charter arrangement". Registering the foundational pack establishes nothing. The experimental arrangement is "not the ratified product default". | Core's historical implicit adoption, which is not to be reproduced "merely for compatibility" | First Contact; [Charter domain](../architecture/domain/charter-domain.md#from-intellectual-material-to-practice) |
 
