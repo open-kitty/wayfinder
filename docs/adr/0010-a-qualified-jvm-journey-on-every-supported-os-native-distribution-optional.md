@@ -30,7 +30,8 @@ The session landing
 asked whether the record should land with its Proposed status wording.
 The Architect answered in that session, unchanged: "accept it. this reply
 counts as ratification". The landing session entered the marker on that
-instruction; under the Architect's ruling of 18 December 2026, the
+instruction; under the
+[Architect's ruling of 18 December 2026](../context/architect-ruling-2026-12-18-landing-confirmation.md), the
 lander's recorded confirmation is sufficient for ADR-0001 §2.
 
 Drafted on 18 December 2026 by an agent session of the lab of [the Architect's delegate].

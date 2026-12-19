@@ -1285,7 +1285,7 @@ Sources: the [roadmap](./roadmap.md); the
 
 **Decision required.** Five points
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-leaves open:
+leaves open; the last is since decided:
 
 - whether one entry of a register page can be approved while others stay
   candidates, and how that is marked;
@@ -1298,26 +1298,16 @@ leaves open:
 - whether a confirmation given to the session that lands a pull request,
   and recorded by it, meets §2's requirement that the markers be
   "authored or explicitly confirmed by the Architect in the pull request
-  that introduces them".
+  that introduces them". **Decided** on 19 December 2026: "The lander's
+  recorded confirmation is sufficient", a standing ruling
+  ([ruling of 18 December 2026](../context/architect-ruling-2026-12-18-landing-confirmation.md)).
 
 The last point is the practice of recent landings (ADR-0009, ADR-0010).
-[ADR-0010](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)'s
-Status rests on it: "under the Architect's ruling of 18 December 2026,
-the lander's recorded confirmation is sufficient for ADR-0001 §2". No
-source record of that ruling is in this repository. Two candidate
-sources are known: the Architect's answer of 18 December 2026 in the
-session preparing ADR-0009, "yes. no need to comment. I confirm"
-([Living Blueprint record, confirmation](../context/architect-commission-2026-12-18-living-blueprint.md#confirmation)),
-which applied to that pull request; and the Operator's words of 18
-December 2026, relayed by the Root Dispatcher to the landing session,
-"The lander's recorded confirmation is sufficient." Direction 3 of the
-same Living Blueprint record is the delegate's and says something else: "Retain the current landing
-arrangement provisionally. Distinguish the Operator's authorisation, the
-Lander's execution and the authenticated GitHub identity in the
-operational record." The Architect is asked whether either was meant as a standing ruling, so
-that it can be recorded. ADR-0010's acceptance rests
-on the Architect's own quoted words, "accept it. this reply counts as
-ratification"; this question does not put that acceptance in doubt.
+Operation Clear Bearings found that ADR-0010's Status cited "the
+Architect's ruling of 18 December 2026" without a source record. The
+Architect confirmed on 19 December 2026, in the landing session, that the
+ruling is theirs and standing; it is now recorded
+([ruling of 18 December 2026](../context/architect-ruling-2026-12-18-landing-confirmation.md)).
 
 **Why it matters.** Every page of the reference is a draft. When the
 Architect begins to approve, the unit of approval decides how much can be
