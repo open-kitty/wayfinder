@@ -36,8 +36,11 @@ work has its authoritative home, and how a session reaches it.*
 
 **Labels.** **[Observation]** was read or run by this session at the place
 cited. **[Relayed]** is someone else's account, named. **[Interpretation]**,
-**[Hypothesis]** and **[Proposal]** are this session's. Nothing here is a
-**[Decision]**.
+**[Hypothesis]** and **[Proposal]** are this session's.
+**[Decision, relayed]** marks the one answer of the Operator received
+after the first draft, as the dispatcher relayed it
+([section 8](#8-questions-for-the-architect)); nothing else here is a
+decision.
 
 **Question.** The Operator gave the Root Dispatcher of Cloud Kitty a
 standing runbook for sessions that implement a Mission, and asked that it,
@@ -70,10 +73,11 @@ what is missing, and where should each rule have its one home?
   one through it. The runbook agrees with Open Packs' current text.
   **[Interpretation]** So the decisive gap is **reach**, not text: a
   session following the instrument does not receive the current practice,
-  and any new home in the internal pack would share that fate until the
-  reach is fixed.
-- **[Proposal]** No new directive. Amend the runner-side standing orders,
-  Open Packs' `semi-auto-delivery`, with one step on authorisation,
+  and any new home in Open Packs, internal or foundation, would share that
+  fate until a release vendors it.
+- **[Proposal]** No new directive. Amend the runner-side standing orders
+  (`semi-auto-delivery` today) with one step, placed in Open Packs'
+  foundation pack as the Operator has since answered, on authorisation,
   discretion, consultation and separately authorised actions, pointing to
   the existing homes rather than restating them; make three small
   amendments to `mission-wrap-up-sequence`; close the reach gap; and have
@@ -81,6 +85,13 @@ what is missing, and where should each rule have its one home?
   and unconfirmed, so the first question is whether the Architect confirms
   it before anything goes to Open Packs' owners. Nothing has been changed
   outside Wayfinder.
+- **[Decision, the Operator's, relayed]** Asked whether the practice is
+  the Spec Kitty organisation's own or the ecosystem's (Q7), the Operator
+  answered "Foundation pack": the built-in pack shipped to every consumer,
+  not the internal pack. P1 now places the clearance step there; how that
+  bears on `semi-auto-delivery`, which sits in the internal pack today, is
+  left open as [Q8](#8-questions-for-the-architect). The runbook itself
+  remains unconfirmed (Q1).
 
 **Key.** *MWS* is Open Packs' `mission-wrap-up-sequence`, *SAD* its
 `semi-auto-delivery`. *RC9* is the released Spec Kitty CLI 4.0.0rc9 used as
@@ -333,9 +344,14 @@ own facts, and an orientation keeps pointers.
 
 ### P1. Authorisation in the runner-side standing orders
 
-Amend Open Packs' `semi-auto-delivery`, which already holds "autonomous
-inside the agreed scope, pausing to escalate", with one step, for its
-owners to word. In substance:
+Add one step to the runner-side standing orders, for their owners to word,
+**in Open Packs' foundation pack**, as the Operator's relayed answer to Q7
+places the practice ([section 8](#8-questions-for-the-architect)). Today
+those standing orders are `semi-auto-delivery`, which already holds
+"autonomous inside the agreed scope, pausing to escalate", but which sits
+in `packs/internal/`. Which foundation artefact carries the step (a moved
+or split `semi-auto-delivery`, or an existing foundation procedure) is
+not settled here ([Q8](#8-questions-for-the-architect)). In substance:
 
 - **Authorisation.** A Mission run starts on one clearance from the
   Operator, obtained as the environment requires (in the acting session
@@ -362,18 +378,21 @@ that consent is the harness's, not doctrine's; the step therefore states
 what one clearance covers and defers to the environment on how it is
 given, rather than claiming to grant or lift a safeguard.
 
-**[Interpretation]** Two limits. SAD is in the internal pack, which Core no
-longer loads and which RC9 does not serve ([C1](#c1-the-instrument-serves-an-older-close-out)),
-so this home reaches readers only through P3 or by path. And the runbook is
-meant for "any engineering environment", while the internal pack is the
-Spec Kitty organisation's own; if the rule is the ecosystem's, a foundation
-procedure may be the better home ([Q7](#8-questions-for-the-architect)).
+**[Interpretation]** The first draft noted two limits of SAD as the home:
+it is in the internal pack, which Core no longer loads and RC9 does not
+serve, and the internal pack is the Spec Kitty organisation's own while
+the runbook is meant for "any engineering environment". The Operator's
+answer to Q7 removes the second. The first, reach, remains in another form:
+the foundation pack reaches every consumer only through a release that
+vendors it, and RC9 vendors an older foundation
+([C1](#c1-the-instrument-serves-an-older-close-out); P3).
 
 **[Proposal]** Two pointers on the commissioning side, not restatements:
 `cloud-session-dispatch`'s "Settle conventions" step says the brief states
 the clearance's scope and where it was given; `commission-by-reference`
-(pull request 425) already asks for what the performer "may decide" and
-"must ask for", and needs only to name SAD's step as the source.
+(pull request 425, itself proposed for the foundation pack) already asks
+for what the performer "may decide" and "must ask for", and needs only to
+name the new step as the source.
 
 ### P2. Three amendments to `mission-wrap-up-sequence`
 
@@ -433,8 +452,8 @@ most three pointers to the existing "Choose the unit first" and
    close-out by `mission-wrap-up-sequence`, both read in `packs/internal/procedures/`
    because the released instrument does not serve the current text
    ([C1](#c1-the-instrument-serves-an-older-close-out)).
-2. **What a clearance covers and what stays separate:** SAD's new step
-   (P1), once confirmed and merged; until then, the source record (P5),
+2. **What a clearance covers and what stays separate:** the foundation
+   step proposed in P1, once confirmed and merged; until then, the source record (P5),
    pointed to as relayed and unconfirmed.
 3. **Landing:** `landing-contributor-prs` and the repository's own landing
    guide; landing is outside an implementing session's clearance.
@@ -499,8 +518,28 @@ Constraint questions, not patches.
   cover a governed Op that changes content and closes through
   `mission-wrap-up-sequence` (an Op enters it at its compaction step)?
 - **Q7. Pack layer.** Is this practice the Spec Kitty organisation's own
-  (internal pack, as P1 proposes) or the ecosystem's (a foundation
+  (internal pack, as P1 first proposed) or the ecosystem's (a foundation
   procedure, reachable wherever Open Packs' foundation is loaded)?
+  **[Decision, the Operator's, relayed]** Answered at about 07:30 UTC on
+  19 December 2026: "Foundation pack". The Operator gave the answer to the
+  dispatcher of the Custodian Lab, which relayed it to this session as the
+  practice belonging "in the foundation pack (built-in, shipped to every
+  consumer), not the internal pack", quoting the answer verbatim as
+  "Foundation pack". It was not given in this session. P1 is adjusted to
+  it.
+- **Q8. Placement consequences.** With the practice in the foundation
+  pack, and `semi-auto-delivery` in the internal pack today: does
+  `semi-auto-delivery` move to the foundation whole, or split, its
+  ecosystem-neutral conduct (orientation, grounding, pause-and-escalate,
+  the clearance step) going to the foundation and its Spec Kitty specifics
+  (the RC9 install route, the internal directives it binds) staying
+  internal; or does the step go into an existing or proposed foundation
+  procedure instead? Do `mission-wrap-up-sequence` and
+  `cloud-session-dispatch`, also internal and bound to it, follow? And
+  does the foundation version reach Core, which no longer loads the
+  internal pack, only once a release vendors it (P3)? **[Interpretation]**
+  These are Open Packs' owners' to settle, within the Operator's answer;
+  this page does not settle them.
 
 ## 9. How this was done, and its limits
 
