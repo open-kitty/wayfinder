@@ -43,8 +43,8 @@ is not a distribution of results, and nothing was run on macOS.*
 | Jar | `./gradlew --no-daemon :deployable:bootJar -x test` (Temurin 25) | 9 min 46 s, including a first dependency download; `deployable-0.1.0-SNAPSHOT.jar`, 32,453,487 bytes |
 | Native | `./gradlew --no-daemon -Pcharter.nativeImageHeap=8g "-Dorg.gradle.jvmargs=-Xmx2g -XX:MaxMetaspaceSize=768m" :deployable:nativeCompile -Pcharter.native=true`, with `JAVA_HOME` and `GRAALVM_HOME` set to the GraalVM | 9 min 25 s for the task; native-image "Finished generating 'spec-kitty-charter-service' in 4m 54s"; **Peak RSS 7.13 GB**, CPU load 3.57; GC 35.7 s (12.1%). Binary: 136,382,728 bytes; dynamically linked to `libz` and `libc` |
 | Extracted jar | `java -Djarmode=tools -jar <jar> extract --destination ext` | The Spring Boot layout for CDS and AOT caches |
-| AOT cache (JDK 25, JEP 483/514/515) | A training run: `java -XX:AOTCacheOutput=app.aot -Dspring.context.exit=onRefresh -jar ext/deployable-0.1.0-SNAPSHOT.jar ...` | 9.3 s; `app.aot`, 79,962,112 bytes; one class skipped ("Unlinked class not supported by AOTClassLinking") |
-| jlink runtime | `jdeps --print-module-deps` gave `java.base,java.compiler,java.desktop,java.instrument,java.naming,java.net.http,java.prefs,java.scripting,java.security.jgss,java.sql,jdk.jfr,jdk.management,jdk.unsupported`, plus `jdk.crypto.ec`; `jlink --strip-debug --no-header-files --no-man-pages --compress zip-6` | 65 MB on disk; 41.2 MB `.tgz` alone; 70.1 MB `.tgz` with the jar and `lib/`; 89.3 MB with a cache trained on this runtime (77,950,976 bytes) |
+| AOT cache (JDK 25, JEP 483/514/515) | A training run: `java -XX:AOTCacheOutput=app.aot -Dspring.context.exit=onRefresh -jar ext/deployable-0.1.0-SNAPSHOT.jar ...` (command not recorded in full) | 9.3 s; `app.aot`, 79,962,112 bytes; one class skipped ("Unlinked class not supported by AOTClassLinking") |
+| jlink runtime | `jdeps --print-module-deps` gave `java.base,java.compiler,java.desktop,java.instrument,java.naming,java.net.http,java.prefs,java.scripting,java.security.jgss,java.sql,jdk.jfr,jdk.management,jdk.unsupported`, plus `jdk.crypto.ec`; `jlink --strip-debug --no-header-files --no-man-pages --compress zip-6` | 65 MB on disk; 41.2 MB `.tgz` alone; 70.1 MB `.tgz` with the jar and `lib/`; 89.3 MB with a cache trained on this runtime (77,950,976 bytes; training command not recorded) |
 | Native, compressed | Python `zipfile` deflate (as a wheel would hold it); `gzip -9` | 52,909,495 bytes; 52,718,196 bytes |
 
 **jmods.** The Temurin 25.0.5 JDK here has no `jmods/` directory, and
@@ -110,6 +110,8 @@ The final series ran back to back after both builds had finished.
 | jlink runtime + jar | `rt/bin/java -jar ext/...jar` | 3213, 3312, 3838, 3425, 4007 | 330, 333, 327, 322, 328 |
 | jlink + AOT cache | `rt/bin/java -XX:AOTCache=rt.aot -jar ext/...jar` | 1860, 2055, 2071, 2653, 2201 | 358, 360, 359, 357, 359 |
 
+The `ext/...jar` paths are abbreviated (command not recorded in full).
+
 ### Earlier runs, also uncontended (before the native build)
 
 | Arrangement | First `200` (ms) | RSS (MB) |
@@ -117,6 +119,8 @@ The final series ran back to back after both builds had finished.
 | Jar | 4547, 4320, 4169, 3833, 4754 | 349, 354, 294, 337, 333 |
 | Extracted jar | 3544, 3546, 3842, 3485, 4024 | 293, 284, 288, 298, 293 |
 | Extracted jar + AOT cache | 1924, 1704, 2021, 1914, 2106 | 354, 355, 360, 366, 359 |
+
+The commands for these runs were not recorded.
 
 A jlink series of 4551–4988 ms ran **while the native build was running**.
 It is contended, and it is not used.
