@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-19T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -16,6 +16,7 @@ related:
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-answers-2026-12-12-first-assembly
+  - context/architect-disposition-2026-12-19-provisioning-and-product-composition
 sidebar:
   order: 3
 ---
@@ -336,6 +337,83 @@ community-built UIs"
   governance, not by hiding controls. A visible representation never limits
   what the system can do.
 
+## Composition, provisioning, operation and consumption
+
+**Decided** ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
+section 2). Four logical responsibilities are distinguished:
+
+| Responsibility | In the disposition's words |
+|---|---|
+| **Product composition** | "selecting and combining capabilities into useful product offerings" |
+| **Provisioning** | "acquiring, installing and configuring those capabilities" |
+| **Service operation** | "providing the capabilities owned by an individual system" |
+| **Capability consumption** | "discovering and using available capabilities" |
+
+"These distinctions do not imply separate deployable applications." Nor
+do they add rows to the [table of responsibilities](#the-responsibilities)
+above, which describes what the ecosystem does for work; these four
+describe how its capabilities reach the people and systems that use them
+(this page's reading, *Candidate*).
+
+Five pairs the reference keeps apart, as the disposition asks (section 3).
+Each line states what is **Decided** and where; the wording is this
+page's.
+
+- **The spec-kitty repository is not the Core execution capability.** The
+  repository has "two distinct roles": "developing and distributing the
+  Core undertaking-execution capability", and "aggregating the
+  independently useful Open Kitty capabilities and distributing a composed
+  product offering to end users". "The second role is a product-level
+  responsibility, not an intrinsic responsibility of the Core execution
+  engine." That the repository owns product composition "must not be
+  interpreted as restoring the responsibilities currently being removed
+  from Core"
+  ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
+- **The Core CLI is not the integrated Spec Kitty product distribution.**
+  The Core CLI coordinates, executes and consumes governance
+  ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),
+  Q6). The composed distribution "should provide a convenient consumer
+  journey for acquiring, configuring and using cooperating ecosystem
+  capabilities". "A convenient product distribution is not an
+  architectural ownership boundary" (ADR-0007, section 5).
+- **An independently distributed component is not a composed offering.**
+  "Individual components must remain independently installable,
+  deployable and consumable." "Composition should use the supported
+  interfaces and provisioning capabilities of the participating systems
+  rather than reproduce their internal responsibilities." Charter "shall
+  be independently installable and useful without Core".
+- **Provisioning is not runtime operation.** Acquiring, installing and
+  configuring a capability is one thing; a system providing the
+  capabilities it owns is another. "No compulsory central runtime
+  orchestrator is implied." Who starts a service is a separate question,
+  on the worklist under
+  [who starts the Charter service](../plans/open-decisions.md#who-starts-the-charter-service).
+- **Registering an offering is not establishing or activating
+  governance.** "Registering an offering does not establish or activate
+  its governance." Charter "remains responsible for accepting,
+  validating, registering and establishing governance"; Open Packs "for
+  authoring and distributing reusable intellectual material". This was
+  already **Decided** for registration and establishment
+  ([provision is not establishment](./domain/charter-domain.md#from-intellectual-material-to-practice));
+  the disposition adds activation.
+
+**How product composition is realised is open.** "It may initially
+consist of installation scripts, distribution manifests, documentation
+and agent-assisted guidance. A dedicated application or installer may
+emerge when justified by consumer needs." Which product parts there are,
+and who provisions the foundation pack, are on
+[candidate realisations](./candidate-realisations.md#the-intended-product-composition).
+
+**Two wordings of product composition.** *Observation.* The disposition
+of 16 December 2026 (D3, [below](#three-responsibilities-around-native-delivery))
+words product composition as "convenient acquisition, configuration and
+use of capabilities together"; that of 19 December words it as
+"selecting and combining capabilities into useful product offerings" and
+places "acquiring, installing and configuring" under provisioning. This
+page records both and does not reconcile them; which reading stands, and
+whether D3's environment provisioning is a case of provisioning, are
+[for the Architect](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition).
+
 ## Harness adaptation
 
 *View: logical architecture.*
@@ -400,6 +478,10 @@ composition is the role the
 [closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)
 give the aggregating product, which "provides convenient product
 composition and provisioning" and "does not own the constituent domains".
+That product is the spec-kitty repository's product-level role, not the
+Core execution capability, and it composes the participating systems'
+own provisioning
+([composition, provisioning, operation and consumption](#composition-provisioning-operation-and-consumption)).
 
 ### Useful without a Mission
 
@@ -706,6 +788,9 @@ boundary of all operational coordination.
   who adapts, and the principle.
 - [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md): the three
   views.
+- Composition, provisioning, operation and consumption: the
+  [disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md),
+  sections 2 and 3.
 - Harness adaptation: the
   [commission of 16 December 2026](../context/architect-direction-2026-12-16-operation-native-kitty.md), the Architect's
   [disposition of the same day](../context/architect-disposition-2026-12-16-native-kitty.md), D1 to D4, and the evidence of

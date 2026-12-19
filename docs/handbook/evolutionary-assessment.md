@@ -337,7 +337,9 @@ and counterexamples are on the
   composition of 14 December 2026 is Core CLI, Charter, Open Packs and an
   aggregator, with no new repository or package inherently required
   ([closeout decisions](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#6-q6--product-composition),
-  Q6).
+  Q6). The aggregator is the spec-kitty repository's product-level role,
+  not the Core CLI's, and each component stays independently installable
+  ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)).
 
 ## Traceability
 
