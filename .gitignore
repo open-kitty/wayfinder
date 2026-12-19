@@ -234,3 +234,5 @@ kitty-specs/*/.kittify/dossiers/
 .claude/skills/spec-kitty/
 .claude/skills/spk-*/
 # <<< Spec Kitty agent files <<<
+# Spec Kitty Op evidence: refers to session-local paths; not kept in the repository
+.kittify/evidence/
