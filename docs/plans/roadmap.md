@@ -351,8 +351,8 @@ Events stays separate.
 section 2). The aggregating product is the spec-kitty repository's
 product-level role, not the Core command line's, and gives back to the
 product nothing being removed from Core. Charter is installable and
-useful without Core, and its own installation provisions the foundation
-pack by default; the product composes that arrangement rather than
+useful without Core, and its standard installation journey "should
+provision the foundation pack by default"; the product composes that arrangement rather than
 reproducing it. Provisioning a service is not operating it, and "No
 compulsory central runtime orchestrator is implied." The reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition).
