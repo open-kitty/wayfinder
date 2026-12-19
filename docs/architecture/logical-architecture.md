@@ -239,10 +239,10 @@ flowchart LR
     class COO operational
 ```
 
-*An interface reads the record and Charter directly and writes neither.
-Where it offers an action, the request goes to coordination, which
-consults what applies, decides, and has the outcome recorded. Nothing
-stands compulsorily between the interface and what it reads. No backend,
+*An interface reads the record and Charter directly (**Candidate**: and
+writes neither). Where it offers an action, the request goes to
+coordination, which consults what applies, decides, and has the outcome
+recorded. Nothing stands compulsorily between the interface and what it reads. No backend,
 gateway, transport, call direction or component is shown; the dashed
 edges are used only where the interface offers actions.*
 
@@ -258,19 +258,19 @@ where each comes from:
 | "Visibility into the active Charter" | Charter |
 | "Historical context associated with recorded execution" | Both: the fact names its definition, and Charter says what that reference named ([X-76](./domain/collaboration-catalogue.md#2-asking-what-applies)) |
 
-Four things hold for it, each in the direction's words or following
-from it:
+Four things hold for it, each in the direction's words; what this page
+adds to them is marked *Candidate*:
 
 - **Two definitions, kept apart.** "Distinguish the definition under
   which an undertaking was executed from governance currently applicable
-  to its ongoing execution." The first is named by the recorded fact;
-  the second is what Charter answers now. *Candidate:* an interface
+  to its ongoing execution." *Candidate:* the first is named by the
+  recorded fact; the second is what Charter answers now; an interface
   makes clear which of the two it is showing.
 - **It decides no transition.** "Where the UI allows users to initiate
   operational actions, it invokes an appropriate operational
   coordination capability. The UI does not independently establish
-  transition legality." Reading the record confers no authority over
-  progression
+  transition legality." *Candidate:* reading the record confers no
+  authority over progression
   ([performing is not deciding](#separations-the-boundaries-protect)).
 - **Charter's absence limits meaning, not the record.** "The absence or
   unavailability of Charter may limit contextual interpretation. It does
@@ -280,8 +280,8 @@ from it:
   than leaving a reader to guess.
 - **Nothing is prescribed between them.** "Do not prescribe a dedicated
   UI backend, API gateway, orchestration service or compulsory mediation
-  through Core." An interface's builder may still choose one for their
-  own reasons; it is then theirs, and derived
+  through Core." *Candidate:* an interface's builder may still choose one
+  for their own reasons; it is then theirs, and derived
   ([INV-04](./invariants.md#inv-04-presentation-holds-no-authoritative-state)).
 
 The exchanges are those of interaction 7, with the queries of

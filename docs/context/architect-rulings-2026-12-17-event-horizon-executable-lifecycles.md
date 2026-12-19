@@ -12,6 +12,7 @@ related:
   - context/founding-sources
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
   - context/architect-disposition-2026-12-17-event-horizon
+  - context/architect-direction-2026-12-18-event-horizon-reconciliation
   - adr/0007-core-executes-work-and-consumes-established-governance
   - architecture/domain/operational-coordination
   - architecture/candidate-realisations

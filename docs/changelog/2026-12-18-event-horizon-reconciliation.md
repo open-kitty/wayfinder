@@ -59,9 +59,9 @@ related:
   added: an action started from an interface is one of the existing
   commands to coordination.
 - **[Observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)**:
-  the interim correction as reshaped, the Custodian Lab's findings as
-  reported evidence, and the divergence between three folds, marked as
-  observation and not intended architecture.
+  the interim correction as reshaped, the findings of the lab of [the
+  Architect's delegate] as reported evidence, and the divergence between
+  three folds, marked as observation and not intended architecture.
 - **[Information ownership](../architecture/domain/information-ownership.md#who-keeps-coordination-records)**:
   a pointer that the question of admissibility is narrowed.
 - **[Open decisions](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)**
@@ -74,7 +74,55 @@ related:
 - [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
   stays *Proposed*. A dated note under its Status points to the
   direction; its decision text is as drafted.
-- No accepted ADR, ratified page or earlier source record changes. The
-  note of 18 December on the rulings record, which read Charter's
-  ADR-0089 as *Proposed*, is left as written; the new record says it is
-  now *Accepted*.
+- No accepted ADR, ratified page or earlier source record changes,
+  apart from one `related:` link added at landing to the rulings record
+  of 17 December, pointing to the new record. Its note, which read
+  Charter's ADR-0089 as *Proposed*, is left as written; the new record
+  says it is now *Accepted*.
+
+## Landing
+
+- Designations replaced as on earlier records (the rule of 14 December
+  2026), in this change's own records and prose: "[the navigator]" reads
+  "[the Architect's delegate]", and "Custodian Lab" "the lab of [the
+  Architect's delegate]", including in the relayed text of the new
+  record, whose provenance note says so. Older records on `main` are
+  unchanged.
+
+## Review at landing
+
+A review squad from the landing session (procedure
+adversarial-squad-deployment; reviewer-renata, researcher-robbie, and
+architect-alphonso as the opposed lens) read the change on 19 December
+2026. The Architect confirmed the reconciliation direction as theirs in
+the landing session, and kept the two Op records. This approves nothing.
+
+Folded in:
+
+- ADR-0008's note no longer says the direction restates section 3: it
+  says the direction goes further, and that it gives both Java folds
+  the equivalent removal against section 8.
+- "Independently" restored where the direction says "must not
+  independently determine"; Charter's absence quoted in full, with
+  "intrinsically".
+- Unmarked readings marked *Candidate* or this page's reading, or cut
+  back to the direction's words, on six pages.
+- An action offered by an interface reaches coordination, or passes
+  through it, matching X-10.
+- The D3 and D4 glosses marked as the recording session's
+  identification; the three-fold divergence marked as the pull
+  request's report, not verified.
+- The research no longer says pull request 331 removes the exemption;
+  a Fowler quote's capital marked.
+- The rulings record of 17 December links the new record.
+
+Questions for the Architect:
+
+- The direction allocates to "Events"; the change maps it to the
+  *Operational record* row, which holds under one of two readings. Is
+  that the intended identity?
+- What does the ADR index's Date column mean for a *Proposed* record?
+  ADR-0008's date was moved to 18 December.
+- Is ADR-0008 revised to carry the direction before acceptance?
+- Older Event Horizon records on `main` still read "[the navigator]".
+  Are they brought into line?

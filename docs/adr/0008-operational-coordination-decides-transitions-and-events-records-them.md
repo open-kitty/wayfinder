@@ -75,10 +75,12 @@ does:
 > (as relayed and confirmed), bears on this record. The text below is
 > left as drafted; this note decides nothing and accepts nothing.
 >
-> - It restates section 3: Events is to "establish consistency of
->   recorded state", and "must not independently determine whether an
->   operational transition is permitted". It draws the line between
->   record-level continuity and legality. This answers in
+> - It goes further than section 3. Section 3 lets Events protect
+>   "continuity where justified by ledger semantics"; the direction makes
+>   it Events' responsibility to "establish consistency of recorded
+>   state". It keeps that Events "must not independently determine
+>   whether an operational transition is permitted". It draws the line
+>   between record-level continuity and legality. This answers in
 >   principle the item "Where record-level continuity ends and lifecycle
 >   legality begins" under *Not decided here*, and bears on the risk
 >   "Continuity grows back into legality". What the record does about
@@ -90,8 +92,11 @@ does:
 >   "invokes an appropriate operational coordination capability"
 >   ([logical architecture](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 > - It reshapes the interim correction of section 8 (Events pull request
->   331) around removing the rollback exemption
->   ([observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)).
+>   331) around removing the rollback exemption, and says that "both Java
+>   folds are to receive the equivalent removal", where section 8 says
+>   "Do not extend its duplicated semantics into Java". The
+>   [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)
+>   page reconciles the two as its own reading.
 >
 > Whether the record is revised to carry this before acceptance is the
 > Architect's to say.
