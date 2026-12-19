@@ -89,6 +89,16 @@ related:
   record, whose provenance note says so. Older records on `main` are
   unchanged.
 
+- **Pull request 331 has since merged.** The landing session checked at
+  source on 19 December 2026 that it merged on 18 December 2026 as
+  `298158e4` on the Events `main`, and that the Events compatibility notes
+  there record the interim forcing arrangement, recovery without force,
+  the merge-driver limits and the Java folds' silent drop. Observed
+  implementation and the source record say so, with pinned links. The
+  replay reproduction in the pull request's review is cited as reported;
+  the lab's four relayed findings stay as relayed. Charter ADR-0089 is
+  cited with its file path at `1c208edb`, where it reads *Accepted*.
+
 ## Review at landing
 
 A review squad from the landing session (procedure
@@ -106,7 +116,7 @@ Folded in:
   independently determine"; Charter's absence quoted in full, with
   "intrinsically".
 - Unmarked readings marked *Candidate* or this page's reading, or cut
-  back to the direction's words, on six pages.
+  back to the direction's words, on five pages.
 - An action offered by an interface reaches coordination, or passes
   through it, matching X-10.
 - The D3 and D4 glosses marked as the recording session's

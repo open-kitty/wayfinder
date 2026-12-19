@@ -70,7 +70,8 @@ does:
 | Deferred and undecided | Not decided here | Not decided by this record |
 
 > [!NOTE]
-> **Note, 18 December 2026.** A later direction, the
+> **Note, 18 December 2026; wording corrected at landing, 19 December
+> 2026.** A later direction, the
 > [reconciliation direction of 18 December 2026](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md)
 > (as relayed and confirmed), bears on this record. The text below is
 > left as drafted; this note decides nothing and accepts nothing.

@@ -180,10 +180,14 @@ text above.
   they are recorded as reported. The
   [intended-architecture record of 17 December](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md#3-seven-further-dispositions)
   calls "#331" "an issue of the Events repository"; that note is left as
-  written.
+  written. *Since then:* the pull request was merged on 18 December 2026,
+  as `298158e4` on the Events `main` (checked at source by the session
+  landing Wayfinder pull request 84, on 19 December 2026; see
+  [Observed implementation](../architecture/observed-implementation.md)).
 - **Charter's ADR-0089**, "The mission type references its work-package
   lifecycle", is *Accepted*, decided on 18 December 2026, at
-  `open-kitty/spec-kitty-charter` `main` `1c208edb`. Its decision 6 says
+  `open-kitty/spec-kitty-charter` `main` `1c208edb`
+  ([`docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md`](https://github.com/open-kitty/spec-kitty-charter/blob/1c208edb/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)). Its decision 6 says
   guards attach to transitions. The
   [rulings record of 17 December](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md#3-the-charter-items-as-relayed)
   read it as *Proposed* at an earlier commit; that note is left as
