@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-20 — ADR-0007 release conditions 1 and 4: research added](./2026-12-20-release-conditions-1-and-4.md)
 - [2026-12-20 — Operation Canary: producing an assurance signal is not using it; research and the Operator's disposition](./2026-12-20-operation-canary.md)
 - [2026-12-20 — Operation Forward Bearings: research recorded, and the dispositions of 20 December](./2026-12-20-operation-forward-bearings.md)
 - [2026-12-20 — Roadmap corrections after the RC9 debrief: the 4.0.0 gate and Charter's service releases](./2026-12-20-roadmap-corrective-rc9.md)
