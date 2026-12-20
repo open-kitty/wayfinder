@@ -74,15 +74,15 @@ What this page does with it:
   reference as the current standing of all four systems" and say "No
   officially supported integration is established". P4.1 is consistent
   with this: it names the relationships and establishes none.
-- **Sequence.** This page cites the Clockwork source record by path,
-  and the record is in pull request 109. It is meant to land after 109.
+- **Sequence.** Pull request 109, which carries the Clockwork source
+  record, landed first, and this page links to that record.
 
 ## Sources and their standing
 
 - **The Operator's answers to Clockwork** are recorded verbatim by the
   Clockwork session in a source record of their own,
-  `docs/context/architect-answers-2026-12-20-clockwork.md`, which lands
-  in that session's follow-up pull request. This page does not repeat
+  [Operation Clockwork: the Operator's answers, as relayed](../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research).
+  This page does not repeat
   them in full. It cites them as "answer 2" to "answer 5", the numbering
   of that record. Their standing, as that record states it: relayed by
   the dispatcher, not received first-hand, "Not confirmed in a public
@@ -466,8 +466,8 @@ its brief was written by this session, which chose what it was shown.
 ## Limits
 
 - The Operator's answers reached this session through the dispatcher.
-  This session did not see them first-hand. Their source record was not
-  yet on `main` when this page was written; it is in pull request 109.
+  This session did not see them first-hand. The page was first written
+  before their source record was on `main`, and was then linked to it.
 - Only the passages named in Clockwork's section 8 and in the assignment
   were reconciled. A wider search for "further Undertaking", "status
   contract" and "integration" in research records was not made; those
