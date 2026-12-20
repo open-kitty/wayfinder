@@ -44,8 +44,10 @@ separate from the session and not independent of it
 > commission", and the original commission has now been recovered
 > ([as relayed](./original-commission.md)). It also asks for an
 > implementation archaeology of Core and the Orchestrator, which is
-> not in this record and follows in a later contribution
+> not in this record
 > ([section 11](#11-answers-received-after-the-record-was-written)).
+> That part has since been done and is on
+> [its own page](./implementation-archaeology.md).
 
 | Page | Holds |
 |---|---|
@@ -55,6 +57,8 @@ separate from the session and not independent of it
 | [Debrief](./debrief.md) | A short reading for the Operator and [the navigator] |
 | [Candidate relationships](./candidate-relationships.md) | Added after the Operator's answers: one candidate relationship per system, with alternatives, dissent and uncertainty. The Architect has since accepted architectural reference as the current standing of all four systems ([20 December](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)) |
 | [The original commission, as relayed](./original-commission.md) | Added once it was recovered: the commission of 20 December, which this record covers only in part |
+| [Implementation archaeology](./implementation-archaeology.md) | The second part of the commission: whether Core and the Orchestrator are a suitable foundation, with a comparison, a candidate model, alternatives, findings for Operation Keystone and questions for the Architect |
+| [Core and the Orchestrator as they are](./execution-traces.md) | The evidence for the second part: Core at three pinned states, four execution traces, the lifecycle representations, the Orchestrator |
 
 **Labels.** Each claim says what it rests on.
 
@@ -994,7 +998,8 @@ commission's section 4 in part (scale-independent semantics, in
 concept only) and the external assessment that the commission assigns
 to [the navigator]. It does not cover sections 2 and 3 (Core and the
 Orchestrator), the traces, or the exchange with Operation Keystone
-beyond section 7 here. Those follow in a later contribution.
+beyond section 7 here. Those were done afterwards and are on
+[the archaeology page](./implementation-archaeology.md).
 
 **A first check for duplication.** The Operator asked: "Determine
 whether these are already being investigated by another session before
