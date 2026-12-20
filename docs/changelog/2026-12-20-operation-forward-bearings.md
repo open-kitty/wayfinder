@@ -1,6 +1,6 @@
 ---
 title: "Operation Forward Bearings: research recorded, and the dispositions of 20 December"
-description: "The consolidated Forward Bearings recommendation and Charter addendum kept as research, with the returns cited by commit; the dispositions of 20 December recorded as a source record."
+description: "Forward Bearings kept as research, with the returns cited by commit; the dispositions of 20 December recorded as a source record."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Changelog
