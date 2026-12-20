@@ -28,8 +28,8 @@ Custodian Lab dispatcher relayed it: "Recover the exact wording, rationale
 and current standing of ADR-0007 conditions 1 and 4. Reconcile the
 discrepancy between Wayfinder and Charter #804. Do not infer an additional
 release commitment from an outdated or ambiguous decision record." The
-disposition reached this session by relay. Its full text is not yet
-recorded in Wayfinder.
+disposition reached this session by relay; it is recorded as a
+[source record](../context/architect-disposition-2026-12-20-forward-bearings.md).
 
 Two returns of Operation Forward Bearings raised the matter:
 
@@ -219,7 +219,10 @@ contract.**
 
 **P1. A2 states the 4.0.0 gate. The six conditions are not release
 commitments.** They stay in ADR-0007 as written: a research checklist that
-evidence may be read against. That needs no change to ADR-0007, and
+evidence may be read against. The same disposition also makes a confirmed
+defect that silently loses user work in a supported 4.0.0 consumer
+journey a consequential release defect; P1 concerns the six conditions
+only. That needs no change to ADR-0007, and
 ADR-0011 section 7 already reads so.
 
 **P2. Condition 1.** The same disposition, section 3, as relayed: "A
