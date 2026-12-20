@@ -21,6 +21,7 @@ related:
   - architecture/domain/charter-domain
   - architecture/domain/contextual-governance
   - context/architect-commission-2026-12-20-keystone-clockwork
+  - context/architect-handover-2026-12-20-keystone-clockwork
   - architecture/domain/operational-coordination
 ---
 
@@ -807,13 +808,11 @@ commission text was given to each delegate in full.
 > `01MAAKJX7PWA7DMDH1NE9BSA1Y` (architect-alphonso). The Operator's
 > [commission](../../context/architect-commission-2026-12-20-keystone-clockwork.md),
 > as relayed, extends this squad to D5 to D9 of the Operator and K4
-> handover `keystone-clockwork-handover-2026-12-20.md`. The Custodian
-> Lab's session records that handover as a source record of its own.
-> Until it lands, it is cited at `open-kitty/wayfinder@7cfc076`
-> (branch `claude/adoring-davinci-90czab`),
-> `handover/keystone-clockwork-handover-2026-12-20.md`, SHA-256
-> `6704215e…d3ad`. The recording session checked the file against that
-> hash. Part I is kept as written; section 18 says what Part II changes
+> handover, recorded on its own by the Custodian Lab's session as
+> [Operation Keystone × Clockwork: the Operator's dispositions and design handover](../../context/architect-handover-2026-12-20-keystone-clockwork.md)
+> (SHA-256 `6704215e…d3ad`; the recording session of this research
+> checked the staged file it was made from against that hash).
+> Part I is kept as written; section 18 says what Part II changes
 > in it. The labels are Part I's.
 
 **Pinned revisions, Part II.**
@@ -1149,7 +1148,7 @@ approval marker on the Architect's instruction):
 | ADR-0007, release condition 4 | Recorded as met by ordinary registration once qualified (Q16) |
 | [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md) (Proposed) | Extended for D8, or D8 recorded apart: the Architect's choice; its standing is KD11, open (Q17) |
 | [Roadmap](../../plans/roadmap.md) §8 | Scope widened to undertaking execution; "engineering capital" read as guarantees; "with Saving Grace" read as after it; no longer called "R-1" where that collides with the roadmap's R-1 (Q12) |
-| [Open decisions](../../plans/open-decisions.md): "ADR-0007's undecided list", "Statement-level normative force", "The vocabulary of intellectual relationships", "Establishment by interview and synthesis", "Recipes and binding governance in Charter" | Notes for D7, D6, D5 (identity settled, vocabulary still open), D9 and guards respectively, once the handover's source record lands |
+| [Open decisions](../../plans/open-decisions.md): "ADR-0007's undecided list", "Statement-level normative force", "The vocabulary of intellectual relationships", "Establishment by interview and synthesis", "Recipes and binding governance in Charter" | Notes for D7, D6, D5 (identity settled, vocabulary still open), D9 and guards respectively, citing the handover's source record |
 | [Operational coordination](../../architecture/domain/operational-coordination.md), [candidate realisations](../../architecture/candidate-realisations.md) | Say that the state machine is agreed for Core's realisation, and stays a candidate for coordination generally |
 | [Knowledge establishment and guidance](../../architecture/domain/knowledge-establishment-and-guidance.md), "Five normative concerns" | Add communicative purpose (D6) |
 | [Glossary](../../context/glossary.md) | An entry for "undertaking definition"; "lane" disambiguated; "fulfilment" against D8's "completion" |
@@ -1218,7 +1217,7 @@ from the lenses so that nothing overlaps.
 
 | | Undertaking | Owner | Entry condition | Scope, and what it is not |
 |---|---|---|---|---|
-| U0 | Wayfinder reconciliation | Wayfinder (an Op) | Architect review of this contribution; the handover's source record landed | Section 15's Wayfinder rows and Part I's section 4. No new concepts |
+| U0 | Wayfinder reconciliation | Wayfinder (an Op) | Architect review of this contribution | Section 15's Wayfinder rows and Part I's section 4. No new concepts |
 | U1 | Journey-derived definition semantics | Wayfinder research (a Mission) | Q9 answered; Saving Grace's result available for its last step | Minimum semantics from contrasting journeys (software delivery, research, retirement, migration, documentation). Absorbs Clockwork's Q1, Charter ADR-0089's Q2 to Q4, ADR-0008's undecided list, the §5 audit and the ADR-0092 test. Reads Core only as recorded evidence. Not a workflow language |
 | U2 | Executable definition reads and content | Charter (a Mission) and Open Packs | U1 reviewed; shares the breaking 0.x minor of Part I's phases 2 and 3 where possible | Mission-level transitions, actions as capability requests, terminal outcomes, ADR-0089's fields; the `Charter-Worktree` and force wording; relationship identity (D5); Open Packs authors research with its loop and one contrasting type. No guard execution in Charter |
 | U3 | Assessment of Core's surviving capability | Core, with Clockwork | **Saving Grace complete**; U1 available | Retain, adapt, replace or retire, against U1's semantics. Not started before Saving Grace |

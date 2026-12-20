@@ -385,7 +385,6 @@ export const sidebar = [
   group('Changelog', [
     overview('changelog'),
     page('2026-12-20 Keystone D1 to D9', 'changelog/2026-12-20-keystone-d1-d4'),
-    page('2026-12-20 Keystone D1 to D4', 'changelog/2026-12-20-keystone-d1-d4'),
     page('2026-12-20 Keystone × Clockwork handover', 'changelog/2026-12-20-keystone-clockwork-handover'),
     page('2026-12-20 Operation Clockwork: archaeology debrief', 'changelog/2026-12-20-operation-clockwork-archaeology-debrief'),
     page('2026-12-20 Clockwork reconciliation applied', 'changelog/2026-12-20-clockwork-reconciliation-applied'),

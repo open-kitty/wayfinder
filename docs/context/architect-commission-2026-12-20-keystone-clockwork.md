@@ -11,6 +11,7 @@ authors:
 related:
   - context/founding-sources
   - context/architect-disposition-2026-12-20-keystone-d1-d4
+  - context/architect-handover-2026-12-20-keystone-clockwork
   - adr/0007-core-executes-work-and-consumes-established-governance
   - plans/roadmap
 ---
@@ -34,17 +35,15 @@ related:
 >
 > **The handover it names.** The commission attaches
 > `keystone-clockwork-handover-2026-12-20.md` ("From: Operator and
-> K4::Navigator"), which holds the dispositions D1 to D9. The Custodian
-> Lab's Wayfinder session is recording it as a source record of its own,
-> as the dispatcher relays; this record does not copy it. Until that
-> record lands, the authoritative copy is staged on
-> `open-kitty/wayfinder` branch `claude/adoring-davinci-90czab` at
-> `7cfc076`, path `handover/keystone-clockwork-handover-2026-12-20.md`,
-> SHA-256
-> `6704215ecdd06f7ae5b9b5c1d1310dca20a10aaabd387ed1629f1580a461d3ad`.
-> The recording session checked that file against that hash, and against
-> the dispatcher's relayed copy (identical once the relay's indentation
-> and `&gt;` escaping are reversed).
+> K4::Navigator"), which holds the dispositions D1 to D9. It is recorded
+> on its own, by the Custodian Lab's Wayfinder session, as
+> [Operation Keystone × Clockwork: the Operator's dispositions and design handover](./architect-handover-2026-12-20-keystone-clockwork.md);
+> this record does not copy it. The recording session checked the staged
+> file that record was made from (`7cfc076`,
+> `handover/keystone-clockwork-handover-2026-12-20.md`) against SHA-256
+> `6704215ecdd06f7ae5b9b5c1d1310dca20a10aaabd387ed1629f1580a461d3ad`,
+> and against the dispatcher's relayed copy (identical once the relay's
+> indentation and `&gt;` escaping are reversed).
 >
 > **Standing.** A commission: it extends the Keystone architecture squad
 > and asks for a reconciled contribution "for architectural review". It
