@@ -112,6 +112,8 @@ one lightweight record, or in the head of the person who asked.
 - **Keep ending and fulfilment apart.** That an arrangement reached its last
   step does not establish that the Undertaking fulfilled its Objective, and
   the outcome of a delegated pursuit does not by itself fulfil the Work Package it served.
+  *Candidate*, accepted in principle by the Architect on 20 December 2026
+  ([rulings](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 2](../../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed).
 
 **Mechanisms.** A state machine that interprets a lifecycle, and execution
 mediated by events, are candidate mechanisms for these responsibilities.
