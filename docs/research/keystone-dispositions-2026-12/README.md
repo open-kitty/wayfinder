@@ -910,6 +910,16 @@ None of this is a 4.0.0 gate. Core's surviving machinery was not assessed
 - `GraphRules` has no cardinality rule (Keystone K9, confirmed).
 - Open Packs' curation dropped 39 reverse and 17 same-direction edges to
   satisfy it, and its `test_graph_edge_identity.py` copies it.
+- A live case from the same day (**Verified**). Landing Open Packs #425,
+  the lander left out two proposed `suggests` edges:
+  `rehydrate-an-undertaking` → `orient-on-entering-work`, and
+  `orient-on-entering-work` → `tactic:op-or-mission-selection`. The reverse
+  edges already exist, and
+  `test_no_new_pair_has_edges_in_both_directions` refuses the pair.
+  The commit records: "ADR-0027 keeps one edge per pair"
+  (`open-packs@050cbc6d`, item B; relayed by the Root Dispatcher from the
+  Open Packs lander). If D5 is adopted, that test and ADR-0027's rule are
+  the mechanism in conflict, and the two edges are candidates to restore.
 
 **What stays, by meaning:**
 - tension symmetry;
