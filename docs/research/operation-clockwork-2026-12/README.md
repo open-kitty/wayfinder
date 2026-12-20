@@ -38,6 +38,14 @@ separate from the session and not independent of it
 > depend on the reading. Sections 4, 6 and 8 do, and would need redoing
 > if the question was another one
 > ([section 2](#2-the-question-as-researched)).
+>
+> **Added later on 20 December.** The Operator has since answered that
+> the reading "is aligned, but it represents only part of the original
+> commission", and the original commission has now been recovered
+> ([as relayed](./original-commission.md)). It also asks for an
+> implementation archaeology of Core and the Orchestrator, which is
+> not in this record and follows in a later contribution
+> ([section 11](#11-answers-received-after-the-record-was-written)).
 
 | Page | Holds |
 |---|---|
@@ -45,6 +53,8 @@ separate from the session and not independent of it
 | [The commission as relayed](./commission.md) | The dispatcher's commission and the Operator's addendum in summary, unchanged |
 | [Four external systems](./external-systems.md) | Kestra, Garrison, Muster and Studio at pinned revisions, with options under three relationships |
 | [Debrief](./debrief.md) | A short reading for the Operator and [the navigator] |
+| [Candidate relationships](./candidate-relationships.md) | Added after the Operator's answers: one candidate relationship per system, with alternatives, dissent and uncertainty |
+| [The original commission, as relayed](./original-commission.md) | Added once it was recovered: the commission of 20 December, which this record covers only in part |
 
 **Labels.** Each claim says what it rests on.
 
@@ -915,3 +925,148 @@ list where the sources led".
   Keystone note; the Events repository.
 - **Recency.** Everything here was written within days of the records
   it relies on, several of which are themselves drafts.
+
+## 11. Answers received after the record was written
+
+*Added on 20 December 2026, after sections 1 to 10 had been written,
+reviewed and proposed. Those sections are kept as written, apart from
+the note added to the warning at the head and the two rows added to
+the table of pages.*
+
+The Operator answered the record's questions and the four scoping
+points on 20 December, in the dispatcher's session. The dispatcher
+relayed both texts, described as verbatim, and they are kept as a
+[source record](../../context/architect-answers-2026-12-20-clockwork.md).
+Every quotation of the Operator in this section is from that record
+and is **[Relayed]**. The record's standing is stated on it: the texts
+name no role, it ratifies no page, and it is "Not confirmed in a
+public record". Nothing in this section treats an answer as a decision
+of the reference.
+
+### The scoping points
+
+| Asked of the dispatcher | The Operator's answer | What it means here |
+|---|---|---|
+| Is time- and event-triggered activation a subject in its own right? | "Scheduling and triggered activation are relevant insofar as they illuminate responsibility allocation and the assessment of existing capabilities. Do not expand these into separate design undertakings." | As the record treated it. Nothing changes. |
+| Options only, or a recommended relationship per system? | "Recommend candidate relationships for each external system, preserving alternatives, dissent and uncertainty." | The record gave options only. Candidates are now on [their own page](./candidate-relationships.md). |
+| Is the Cloud Kitty arrangement in scope as evidence? | "Cloud Kitty's current arrangement is observational evidence, not a prescribed architecture." | As the record used it. |
+| Is "ADR-0009 (Agentic Reasoning Scaffold)" Wayfinder's ADR-0009? | "ADR-0009 is the relevant architectural reference." | As the record read it. |
+
+The Operator added: "Preserve the qualification concerning the
+unavailable original commission. No external product adoption,
+integration or implementation is authorised."
+
+### The five questions
+
+| Question | The Operator's answer | What it means here **[Interpretation]** |
+|---|---|---|
+| **Q1.** Is this the question that was meant? | "The conceptual and comparative reading is aligned, but it represents only part of the original commission." | The reading stands for what it covers. What it does not cover is below. |
+| **Q2.** Delegated fulfilment | "Delegation of an activity does not intrinsically establish a new undertaking. A separately established undertaking has its own identity, objective and applicable authority. Preserve the possibility of recursive composition without imposing it universally." | It excludes the reading that delegating always yields a further Undertaking, and is closest to the second reading in [section 4.2](#42-recursion-what-the-reference-holds-and-what-kestra-adds). It is not the same as either: it speaks of an *activity*, it names what a separately established undertaking has of its own, and it asks that recursive composition stay possible without being imposed. Whether it is direction for the worklist item is not this record's to say. |
+| **Q3.** A status contract for outside readers | "Independent status consumers are intended. Preserve the open lifecycle vocabulary and the responsibilities established by Event Horizon. A presentation contract must not reintroduce incumbent lifecycle semantics as universal constraints." | Such consumers are intended, and a contract for them keeps state names open. Where such a contract lives today was not established: the one an outside interface pinned in October is not on Core's main. |
+| **Q4.** What a consumer may rely on; what "supported" would mean | "Distinguish architectural reference, independent contractual interoperability and officially supported integrations. No external integration commitment is made by this research." | Three relationships to tell apart, with names only. [The candidates page](./candidate-relationships.md) uses them in place of the addendum's and states its own reading of each. |
+| **Q5.** Two matters of language | "Reconcile terminology and ambiguous decision references through existing material." | Not done in this record. "Operation" and "R-1" remain raised. |
+
+**Who takes the reference changes.** **[Relayed]** The dispatcher
+reports that the Operator has assigned the reconciliation of the
+reference for answers 2 to 5 to the Wayfinder reconciliation session,
+as proposed amendments for the Architect's review. This record changes
+no page of the reference.
+
+The Operator also wrote: "The qualified findings about Kestra,
+Garrison, Muster and Studio should be retained. In particular, Muster's
+static Spec Kitty adapter and its broader behavioural research
+capabilities should be considered separately." The findings stand as
+written, and the candidates page takes Muster's two parts separately.
+And: "No new implementation, compatibility mechanism or release
+prerequisite is authorised."
+
+### What the record does not cover
+
+The Operator's message says the debrief "does not demonstrate
+completion of the requested implementation archaeology", and lists
+six things. **None of them is in this record.**
+
+**The original commission has since been recovered.** **[Relayed]**
+The dispatcher relayed it as verbatim, and it is kept
+[as relayed](./original-commission.md), with the Operator's instruction
+that the archaeology proceed. Against it, this record covers the
+commission's section 4 in part (scale-independent semantics, in
+concept only) and the external assessment that the commission assigns
+to [the navigator]. It does not cover sections 2 and 3 (Core and the
+Orchestrator), the traces, or the exchange with Operation Keystone
+beyond section 7 here. Those follow in a later contribution.
+
+**A first check for duplication.** The Operator asked: "Determine
+whether these are already being investigated by another session before
+commissioning additional work. Do not duplicate existing
+investigations." The check below was of **finished documents and
+pushed branches only**. No live session was asked what it is doing;
+that is the dispatcher's to establish. Saving Grace in particular is
+in flight and unmerged, and its branches moved while this was written.
+
+Two delegates read existing investigation records, one in Core's
+repository and one in Wayfinder, Charter and Open Packs. They analysed
+no source. The coordinating session confirmed that each file or branch
+marked **[Verified]** exists at the commit given, and checked the two
+Event Horizon quotations. What the documents *say*, and each verdict,
+is **[Delegate]**. The check is not the archaeology and settles none
+of the six.
+
+| Asked for | Covered by existing documents? | Where **[Delegate]** unless marked | What the delegates found missing |
+|---|---|---|---|
+| Core's actual Mission Type interpretation and progression machinery | Partly | `open-kitty/spec-kitty` `main` at `0a610f50`: `docs/reports/architecture-recovery-assessment/2026-11-28/mechanisms/M2.md` and `M6.md` (exist: **[Verified]**; dated 28 November, before RC9). Wayfinder: [Event Horizon findings](../operation-event-horizon/findings.md), "a generic step-graph interpreter over the loaded definition, with guard tables for the four built-in types only" (**[Verified]**; Core `23278d89`, 17 December). | A trace at current `main` and on the Saving Grace branch. |
+| Hard-coded lifecycle, lane, action and Mission Type semantics | Partly | Event Horizon findings: "from one hard-coded machine of 11 state classes with no Mission Type input" (**[Verified]**). Core: `M3.md` in the same folder; the Forward Bearings return, branch `ops/forward-bearings-core` at `dfec8ae3`, `kitty-ops/research/01MA96TGHGQ11Q5DGT9D61MCE0/forward-bearings-core.md` (exists: **[Verified]**); the Saving Grace specification. Keystone, finding K13 (`open-kitty/spec-kitty-charter`, branch `op/keystone-charter-coherence` at `64f2002da`, `docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md`; **[Verified]**). | An inventory after the cut that tells what is kept on purpose from what is left over. |
+| RC9, current `main` and the Saving Grace implementation | Touched | Pieces only: the Forward Bearings return (RC9 against the Saving Grace lane, for six code sites); Event Horizon (lifecycle only); Keystone (`main` and pull-request heads). | No document compares the three. |
+| The Orchestrator's actual capabilities and implementation | Partly inside Core; touched for the repository | Core's `M6.md`; branch `research/unshackled-kitty` at `0c5f0de8`; Wayfinder's [Hidden Treasure](../hidden-treasure/README.md). For `open-kitty/spec-kitty-orchestrator` at `55df93b1`: only its `README.md` (exists: **[Verified]**). | Any reading of the Orchestrator's code. |
+| Which reusable execution capabilities survive governance retirement | Partly; the best covered | The Forward Bearings return; the Saving Grace specification; Wayfinder's [governance responsibility transfer](../governance-responsibility-transfer-2026-12/README.md) and [Forward Bearings](../operation-forward-bearings-2026-12/README.md) records. | A list at the level of modules. |
+| Reconciliation of those findings with Keystone | Not done | Keystone's own findings on Core (K11, K12, K13; the note cited above), which it says it read and did not run. | The reconciliation itself. Section 7 reconciles Keystone's decisions with this record only. |
+
+Saving Grace is Core's Mission `core-consumes-only-01MA3P9W`. Its
+planning branch `kitty/mission-core-consumes-only-01MA3P9W` held the
+specification, plan and research under
+`kitty-specs/core-consumes-only-01MA3P9W/` at `fce2d8fe` when read.
+**[Verified]** that the branch and the three files existed at that
+commit. It had not landed.
+
+Most of these records read Core at revisions between 5 and 22 days
+old, across a period in which Core changed heavily. Several are relayed
+or were made by delegates of one session.
+
+### Review of this addition
+
+A delegate (`reviewer-renata` profile, with an opposed brief) read
+this section, the source record, the candidates page and the index
+entries before they were proposed. It was commissioned and briefed by
+the coordinating session and worked from that session's copy of the
+relayed texts. In its words, that makes it "a second reading, not
+independent corroboration". Its report is a working file and is not
+committed; quotations of both reviews on the candidates page are from
+their reports.
+
+**Confirmed.** The two texts on the source record differ from the
+relayed copy only by the two changes the record declares, and both
+hashes match. Every quotation of the Operator is verbatim. Sections 1
+to 10 are unchanged apart from what the note above declares. No
+reference page is touched.
+
+**Changed in response.**
+
+| The draft said | The reviewer found | Now |
+|---|---|---|
+| Muster's adapter "already is" independent contractual interoperability; Studio likewise. | Each asserts a contract of ours that has not been decided or was not found. | Both are "architectural reference, for now", with interoperability as the alternative and what it would need. |
+| A definition of interoperability that had us keep and announce a contract; "the work it implies is ours". | Obligations built into a term the Operator only named, close to the compatibility mechanism he excluded. | The reading is thinned, and the page commissions nothing. |
+| Kestra's alternative filed under interoperability. | It is an environment's choice of instrument, and the conditions from the evidence page had been dropped. | Named as that, as not a relationship of the ecosystem's, with the conditions restored. |
+| Two details about Muster's behavioural research that were not on the evidence page. | The page claims to add no new evidence. | Removed. |
+| No counter-view per system; some alternatives dropped as "none proposed". | The Operator asked that alternatives and dissent be preserved. | A counter-view column, and each alternative kept with why it is set aside. |
+| "Of the two readings in section 4.2, this is the second." | Too exact: the answer differs from both. | Reworded. |
+| The duplication check described without its limit. | Only finished documents were checked; no live session was asked. | Said so. |
+| Coverage cells that described documents marked only as verified to exist. | The labels were not honest about who read what. | Relabelled, with paths and commits added. |
+
+**Kept, against the reviewer's view.** The source record keeps a file
+name beginning `architect-` and is listed with the Architect's
+direction, although the texts name no role. The reviewer held that
+this inflates its standing. Earlier records of the Operator's texts
+are named and listed the same way, and a second convention for one
+record would mislead more than it clarifies. The record's own note,
+its row in the source records and its row in the Context hub each say
+that the texts name no role.

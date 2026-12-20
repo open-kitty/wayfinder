@@ -19,6 +19,15 @@ related:
 limits. Evidence and candidate readings. Nothing here is decided, and
 nothing was installed, run or integrated.*
 
+> [!NOTE]
+> **Added later on 20 December.** The Operator has answered the
+> questions below: the reading is aligned but covers only part of the
+> original commission, which has since been recovered. The answers,
+> what the record does not cover, and a candidate relationship per
+> system are in
+> [the record](./README.md#11-answers-received-after-the-record-was-written).
+> The debrief below is kept as written.
+
 ## Read this first
 
 **The original commission for Operation Clockwork was unavailable.** It

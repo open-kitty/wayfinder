@@ -13,6 +13,12 @@ related:
 
 # Operation Clockwork: the commission as relayed
 
+> [!NOTE]
+> **Added later on 20 December 2026.** The original commission has
+> since been recovered and is kept on
+> [its own page](./original-commission.md). This page is kept as
+> written: it is the commission the first record was written to.
+
 Given on 20 December 2026 by the Custodian Lab dispatcher
 (`session_01E5wJU8baCXrqRPo7NdkXTY`) to the research session that wrote
 [the record](./README.md). This page keeps the commission **as relayed**.
