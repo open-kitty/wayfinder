@@ -20,3 +20,15 @@ Pending: spec-kitty #8334, held by the dispatcher for a new head (Charter client
 For the Operator to delete: `backup/provisioning-and-product-composition-2026-12-19-hold` (wayfinder).
 
 Note: `spec-kitty dispatch` in this worktree reported no charter activations and routed to generic-agent.
+
+## Governance notes (added at close)
+
+- Wayfinder has no activated charter (a known repo state), so `spec-kitty dispatch`
+  routed this Op to generic-agent without governance context.
+- The landing-contributor-prs procedure (open-packs @ 89c55035) was not read: open-packs
+  was not attached. The lander worked from its commission.
+- Op 01MA7Z6N7JKF48HEVCZPHYC8AH (#95's records) was closed by the dispatcher, not here.
+- spec-kitty #8334 is left to a fresh Op opened in spec-kitty.
+
+Landings covered: wayfinder #89, #90, #95; spec-kitty-charter #814, #812, #811;
+spec-kitty-events #362; spec-kitty #8370.
