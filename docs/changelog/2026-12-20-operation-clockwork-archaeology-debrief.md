@@ -32,8 +32,9 @@ related:
   reviews and the limits.
 
 It adds no finding and changes neither page it reads. Where it and the
-assessment differ, the assessment holds. Nobody but its author has read
-it.
+assessment differ, the assessment holds. It was read once, at landing,
+by a delegate of the landing session, whose findings on fidelity to the
+two pages are applied.
 
 ## Research added to
 

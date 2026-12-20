@@ -24,9 +24,11 @@ decided, and nothing is proposed for building.*
 
 ## The question
 
-The original commission asks whether the existing Core and Orchestrator
-implementations "provide a suitable foundation for definition-driven
-undertaking execution and higher-level operational coordination".
+The [original commission](./original-commission.md) asks whether the existing Core and
+Orchestrator implementations "provide a suitable foundation for
+definition-driven undertaking execution and higher-level operational
+coordination". That commission was recovered on 20 December 2026, after
+the first record was written, and is kept as the dispatcher relayed it.
 
 It was read from source at pinned commits:
 
@@ -57,13 +59,13 @@ session's interpretation of what was observed.
    select and a project could override. One lifecycle gate bound to its
    move by pack data. A run template frozen and hashed per Mission.
 3. **The Saving Grace lane removes most of those layers**, together
-   with the governance package they lived in, and calls its
+   with the governance engine they lived in or leaned on, and calls its
    replacements interim. At the pin it runs steps as a strict sequence
    and binds the gate by a constant. In return, a definition recorded
    in the Mission becomes the only source, with a content digest.
 4. **So the Architect's suspicion of hard-coding is borne out for
-   lifecycle semantics at every state, and in part for Mission Type
-   behaviour.** The direction of travel is mixed: towards the
+   lifecycle semantics, and in part for Mission Type behaviour at every
+   state.** The direction of travel is mixed: towards the
    definition for where a definition comes from, away from it on the
    lane for what a step does and how steps depend on one another.
 5. **Core is a software-development tool with a general sequencer in
@@ -79,10 +81,12 @@ session's interpretation of what was observed.
    Core's programmatic interface. It is not a foundation for
    coordination at other scales and does not claim to be.
 8. **Higher-level coordination has no software foundation today.**
-   Core carries a feature implementation well and a one-line correction
-   simply. From a research undertaking onwards, what carries the work
-   is an actor with guidance. Whether that should change was not
-   tested.
+   The assessment's own reading, marked there as interpretation: the
+   existing software carries a feature implementation well, and it
+   carries the smallest scenario simply, where someone asks an agent to
+   "correct stale statements on one page", as a governed Op. From a
+   research undertaking onwards, what carries the work is an actor with
+   guidance. Whether that should change was not tested.
 
 ## What was reproduced, and what became of it
 
@@ -148,12 +152,13 @@ disagreement:
 1. **What a step's name implies.** Keystone has step ids imply work
    packages, lanes and the commit gate. In the code, lanes are not
    implied by step ids.
-2. **The name "R-1"** carries two senses, one in Wayfinder's roadmap
-   and one in Saving Grace's register. The Architect's later
-   [answer on Q5](../../context/architect-answer-2026-12-20-clockwork-q5.md)
-   accepts the rule "name the register", and the reference has since
-   been [amended to follow it](../../changelog/2026-12-20-clockwork-reconciliation-applied.md).
-   The assessment predates both and cites neither.
+2. **The name "R-1"** carries two senses. In the Wayfinder roadmap's
+   rulings of 14 December, R-1 ratifies Core #8039's re-scoped release
+   gate. In Saving Grace's register, R-1 is "no lifecycle transfer in
+   4.0". The Architect's later [answer on Q5](../../context/architect-answer-2026-12-20-clockwork-q5.md) accepts the
+   proposal known as P5.2, whose rule is "name the register", and the
+   reference has since been [amended to follow it](../../changelog/2026-12-20-clockwork-reconciliation-applied.md). The
+   assessment predates both and cites neither.
 
 ## Held, by the Operator's disposition
 
@@ -177,15 +182,18 @@ between neither of its two readings of the evidence:
   assessment was rewritten.
 - **A verifier** (also a delegate) found 47 of 48 quotations exact. Of
   about 150 citations sampled on the evidence page, seven missed and
-  one was partial; all are corrected.
+  one was partial, about 95 per cent. The four misses of substance are
+  corrected. In the assessment's words, "The uncorrected remainder of
+  that page has the same expected error rate."
 - **The landing review** (a delegate of the landing session, with no
   part in the work) checked 18 citations at the pinned commits and
   found them sound. Its two findings are applied.
 - **Dissent that stands:** the reviewer holds that the commission's
   premises were used as yardsticks without being tested, that
   "reusable" was read from coupling and not from any attempt at reuse,
-  and that the Keystone section still leans on Charter's concepts from
-  Core's side.
+  and that the Keystone section framed Charter's concepts by Core's
+  incumbent implementation. The section was changed; the assessment
+  says the reviewer "may still find" that it leans that way.
 
 ## Limits
 
@@ -199,8 +207,10 @@ between neither of its two readings of the evidence:
   were made between two Ops. The assessment discloses this. This
   debrief was first written as a file for the Operator, outside an Op,
   and was added here under one at the Operator's request.
-- **Not reviewed.** Nobody but its author has read this debrief. It
-  adds no finding: where it and the assessment differ, the assessment
-  holds.
+- **Read once, at landing.** A delegate of the landing session, with
+  no part in the work, traced this debrief's claims to the assessment
+  and the evidence page. Its four findings on fidelity to those pages
+  and three on wording are applied. The debrief adds no finding: where
+  it and the assessment differ, the assessment holds.
 - **Not read:** Core pull requests #8333, #8334 and #8373, and the
   published Orchestrator package 0.1.2.
