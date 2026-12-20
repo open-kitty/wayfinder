@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('20 Dec · Keystone × Clockwork: handover', 'context/architect-handover-2026-12-20-keystone-clockwork'),
         page('20 Dec · G-11 dispositions, as relayed', 'context/architect-disposition-2026-12-20-g11'),
         page('20 Dec · Clockwork Q5: answer', 'context/architect-answer-2026-12-20-clockwork-q5'),
         page('20 Dec · Outstanding decisions: rulings', 'context/architect-rulings-2026-12-20-outstanding-decisions'),
@@ -381,6 +382,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-20 Keystone × Clockwork handover', 'changelog/2026-12-20-keystone-clockwork-handover'),
     page('2026-12-20 Operation Clockwork: archaeology debrief', 'changelog/2026-12-20-operation-clockwork-archaeology-debrief'),
     page('2026-12-20 Clockwork reconciliation applied', 'changelog/2026-12-20-clockwork-reconciliation-applied'),
     page('2026-12-20 Clockwork reconciliation: proposals', 'changelog/2026-12-20-clockwork-reconciliation'),
