@@ -56,6 +56,13 @@ capabilities are required, with the released RC9 as evidence and not as
 a list to restore; its observations for Core's maintainers are sorted
 by how far each is demonstrated; and two of them were tried with the
 released RC9 in a scratch project, which the evidence page records.
+One is filed, at the Operator's instruction, as
+[open-kitty/spec-kitty#8382](https://github.com/open-kitty/spec-kitty/issues/8382).
+
+The pages state the Orchestrator's standing as the Operator gave it on
+20 December, as relayed: "It is not a 4.x commitment yet." What they
+find about the Orchestrator is held as findings against it, and is not
+a defect in a supported 4.0.0 journey.
 
 ## Research added to
 
