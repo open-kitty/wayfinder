@@ -21,6 +21,36 @@ related:
 integrates or supports any external product, commissions any work, or
 is a 4.0.0 matter.*
 
+## The Architect's ruling of 20 December 2026
+
+After this page was written, the Architect ruled on it
+([rulings of 20 December](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)):
+
+> Accept architectural reference as the current standing of all four
+> systems.
+> Preserve their different prospective uses, particularly Muster's
+> behavioural research capabilities separately from its existing Spec
+> Kitty adapter, and Studio's potential as an independent presentation
+> consumer.
+> No officially supported integration is established.
+
+What follows for this page, as the landing session reads it:
+
+- **Standing.** Architectural reference is now the **current standing**
+  of Kestra, Garrison, Muster (both parts) and Studio, not only a
+  candidate. The candidates table below is kept as written, with its
+  alternatives, counter-views and uncertainty: they describe the
+  prospective uses the ruling asks to preserve.
+- **Prospective uses kept apart.** Muster's behavioural research and its
+  static Spec Kitty adapter stay two rows. Studio's row keeps its
+  reading as a possible independent presentation consumer. The "for now"
+  on those rows marks a prospective use, not a second standing.
+- **No officially supported integration** is established for any of the
+  four. Nothing is adopted, integrated or commissioned by the ruling.
+- The ruling does not settle this page's readings of the three
+  relationships, which stay the page's
+  ([Dissent and limits](#dissent-and-limits)).
+
 ## Why this page exists
 
 The record laid out options per system and recommended none, because

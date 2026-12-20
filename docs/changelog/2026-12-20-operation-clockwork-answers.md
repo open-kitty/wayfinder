@@ -62,3 +62,15 @@ on presentation contracts, on external systems and on terminology bear
 on reference pages. The dispatcher reports that the Operator has
 assigned that reconciliation to the Wayfinder reconciliation session,
 as proposed amendments for the Architect's review.
+
+## Ruling at landing
+
+On 20 December 2026 the Architect accepted architectural reference as
+the current standing of all four systems, asked for their different
+prospective uses to be preserved, and established no officially
+supported integration
+([rulings of 20 December](../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)).
+The [candidate relationships](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/candidate-relationships.md)
+page states the ruling at its head and keeps its candidates as written.
+The landing session added that section and rebased the pull request onto
+`main`; it reviewed the addition alone. This section approves nothing.
