@@ -54,3 +54,8 @@ six Open Kitty repositories one wording, after the landed text of
 open-kitty/open-packs pull request 437. The Architect's approval recorded
 above was given for the earlier wording; this rewording is proposed for the
 same approval and claims none.
+
+At landing, on 20 December 2026, the Architect approved this wording in
+the landing session. Reviewed by that session alone, in proportion to the
+change: the link and pin are unchanged from the wording approved earlier.
+This approves nothing beyond the wording of the pointer.
