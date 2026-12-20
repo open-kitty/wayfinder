@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Forward Bearings
-description: "Research across six repositories on the most consequential next steps after 19 December 2026: the returns, the consolidated recommendation and Charter addendum as written, their dissent and limits, and how the dispositions of 20 December answered them."
+description: "Six repositories' returns on the next steps after 19 December 2026: the consolidated recommendation, dissent and limits, and where the dispositions answered."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context

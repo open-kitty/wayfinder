@@ -1,6 +1,6 @@
 ---
 title: "Forward Bearings: operational and architectural dispositions, as relayed"
-description: "The dispositions of 2026-12-20 headed 'Authority: Operator / Architect': Core #8334 and #8373, the Forward Bearings record, release commitments, interview-assisted establishment, RC9 findings, Charter mutation testing, review independence."
+description: 'Dispositions of 2026-12-20 headed "Authority: Operator / Architect": Core 4.0.0 qualification, release commitments, the interview, RC9 findings, review independence.'
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context
