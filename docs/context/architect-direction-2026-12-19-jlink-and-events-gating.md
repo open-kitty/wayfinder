@@ -19,8 +19,13 @@ related:
 
 > [!NOTE]
 > **Source record.** Two rulings by the operator ("[the Architect]" in the
-> relay), given on 19 December 2026 at about 07:00 UTC.
+> relay), given on 19 December 2026.
 >
+> - **Times.** They are the dispatcher's, approximate, and not
+>   reconciled. The relay dates the rulings to about 07:00 UTC, but
+>   relays them in a message of about 06:54 UTC, and this page was first
+>   committed at 06:57 UTC. The rulings must precede their relay, so at
+>   least one of these times is wrong or not in UTC.
 > - **How they were given.** In the conversation of the Custodian Lab
 >   dispatcher (session `session_01JuXv6cg26yznKQNC1qFdou`).
 > - **How they reached this page.** The dispatcher relayed both rulings to
@@ -43,8 +48,10 @@ related:
 >   without gating ("Keep macOS, not gating";
 >   [the record of 18 December](./architect-direction-2026-12-18-native-distribution.md),
 >   section 11). Events #353, as relayed, made its macOS journey gating.
-> - **The second ruling** asks Events to reconsider that gating against
->   actual platform-specific risks.
+> - **The second ruling**, as relayed, asks Events to reconsider that
+>   gating against actual platform-specific risks. Its quoted text does
+>   not name Events or macOS; tying it to the Events macOS journey is the
+>   relay's.
 > - **Pending.** As relayed, the Events session is preparing that
 >   analysis. Neither ADR-0010 nor the record of 18 December is changed
 >   by this page.
