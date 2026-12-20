@@ -149,6 +149,7 @@ export const sidebar = [
       // once the list spans two years.
       group("Architect's direction", [
         page('20 Dec · Outstanding decisions: rulings', 'context/architect-rulings-2026-12-20-outstanding-decisions'),
+        page('20 Dec · Clockwork: answers, as relayed', 'context/architect-answers-2026-12-20-clockwork'),
         page('20 Dec · Canary: disposition, as relayed', 'context/architect-direction-2026-12-20-canary-mutation-signal'),
         page('20 Dec · Forward Bearings: dispositions, as relayed', 'context/architect-disposition-2026-12-20-forward-bearings'),
         page('19 Dec · Provisioning and product composition: answers', 'context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers'),
@@ -379,6 +380,7 @@ export const sidebar = [
   group('Changelog', [
     overview('changelog'),
     page('2026-12-20 Rulings on outstanding decisions recorded', 'changelog/2026-12-20-rulings-on-outstanding-decisions'),
+    page('2026-12-20 Operation Clockwork: answers', 'changelog/2026-12-20-operation-clockwork-answers'),
     page('2026-12-20 Two release statements pointed at A2', 'changelog/2026-12-20-release-descriptions-pointed-at-a2'),
     page('2026-12-20 Operation Clockwork', 'changelog/2026-12-20-operation-clockwork'),
     page('2026-12-20 Front Door reach', 'changelog/2026-12-20-front-door-reach'),
