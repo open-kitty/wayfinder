@@ -36,5 +36,6 @@ Architect's review."
   - **Q5, terminology**: the glossary's "Operation", and naming the
     register wherever "R-1" is cited.
 
-No reference page is changed. The proposals wait for the Architect's
-review, and each would be applied separately once ruled on.
+No reference page is changed. The Architect has since accepted Q2 to Q4
+in principle and Q5 with corrections (the record's *Since* section); each
+proposal is still applied separately, in a later change.

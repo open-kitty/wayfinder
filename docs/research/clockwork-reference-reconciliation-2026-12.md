@@ -438,7 +438,7 @@ the exact change proposed for each.
 | Roadmap, the table of rulings (line 432) | "\| R-1 \| **Accepted** …" | 14 December | Unchanged: the table is introduced as the rulings of 14 December |
 | Roadmap, after the table of rulings (line 439) | "The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6 here and in the source record, because D1 to D10 already name rulings of 12 December." | 14 December | Add after it: "The governance-transfer research uses R-1 to R-8 for other questions; see [open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)." |
 | Integration dependencies, the legend (line 63) | "rulings of 14 December 2026 on six recommendations, R-1 to R-6" | 14 December | Unchanged: names the register |
-| Integration dependencies, the row "Core's release line" (line 384) | "Ruled (R-1); Check" | 14 December | Unchanged: the legend above names the register |
+| Integration dependencies, the row "Core's release line" (line 384) | "Ruled (R-1); overtaken, Decided (A1, A2)" | 14 December | Unchanged: the legend above names the register |
 | Open decisions, *ADR-0007's undecided list* (line 493) | "the governance-transfer research put R-1 to R-8" | Governance transfer | Unchanged: names the register |
 | Open decisions, the same section, *The release decision* (line 512) | "R-1, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" | Governance transfer | "R-1 of the governance-transfer research, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" |
 | Open decisions, the same paragraph (line 522) | "R-1 is not answered by these." | Governance transfer | "That R-1 is not answered by these." |
