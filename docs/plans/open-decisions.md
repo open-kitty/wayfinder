@@ -229,6 +229,64 @@ Sources: the
 [reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md),
 sections A and F, with its limits; Core issue 8177.
 
+### Establishment by interview and synthesis
+
+**Decided** ([G-11 dispositions of 20 December 2026](../context/architect-disposition-2026-12-20-g11.md),
+as relayed; Q1 to Q5). The quoted words are the dispositions'.
+
+- **Purpose (Q1).** "Enable people and teams to discover, develop,
+  challenge, articulate and establish their intended ways of working in
+  an informed manner", using existing intellectual material and authoring
+  more "without requiring expertise in the underlying governance
+  representation". "An interview is an instrument, not a domain
+  concept." The capability "is not restricted to inexperienced teams or
+  initial establishment".
+- **Responsibilities (Q2).** R-6 is split into four: authoring reusable
+  intellectual material ("Open Packs and other authors"); facilitating
+  elicitation, discussion and interpretation ("any suitable human, agent
+  or application"); authorising adoption ("the contextually appropriate
+  governance authority"); and supporting establishment, deterministic
+  resolution and distribution of established governance ("Charter").
+  "No exclusive ownership of elicitation is assigned to Core or another
+  component."
+- **Retention (Q3).** Charter retains established governance and what is
+  needed to understand and resolve it; rationale and authored material
+  stay in their natural homes. Complete conversations, exhaustive answer
+  or provenance ledgers, duplicated decisions and additional bookkeeping
+  are not mandated. The distinction between supplied information,
+  interpretation, recommendation and authorised adoption is kept, and
+  material intended for adoption is not silently discarded.
+- **Authority (Q4).** "Authority is contextual." No universal approval
+  ritual, comprehension assessment or organisational authority model in
+  Charter.
+- **Journeys and 4.0.0 (Q5).** The instruments are "potentially
+  complementary", not alternatives. "G-11 introduces no additional 4.0.0
+  release gate."
+
+Earlier, and still standing: the interview keeps "the intelligent,
+adaptive character of the original interview design" and is not reduced
+"to a fixed questionnaire"
+([clarification of 12 December 2026](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
+sections 1 and 2); the incumbent implementation may be retired, and its
+successor is "an intellectual authoring and decision-support capability"
+([Forward Bearings](../context/architect-disposition-2026-12-20-forward-bearings.md),
+section 4).
+
+**Deferred, not open.** Where a facilitating instrument is placed: "Determine
+placement when a relevant consumer need arises" (Q6). A future
+Organisational domain for propagating responsibilities and decision
+authority: "a deferred architectural consideration" (Q4).
+
+**Residue outside Wayfinder.** Charter ADR-0020 and ADR-0014 D-4 are
+referred to Charter's owners (Q6). Issue 40 is not ratified by this
+entry (Q7); the
+[research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/establishment-by-interview-2026-12/README.md),
+section 9, sorts its propositions for separate assessment.
+
+Sources: the records above; ADR-0007, Not decided here; the
+[Bring Down the House findings](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/findings.md),
+D-6; the governance-responsibility-transfer research, R-6.
+
 ### The senses of "skill"
 
 **Decided** ([answers of 19 December 2026](../context/architect-answers-2026-12-19-senses-of-skill.md)).
@@ -384,32 +442,6 @@ Sources: the records above; the research record, sections 6, 9.4 and
 [Bring Down the House extension](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/extension.md),
 D-4.
 
-### Establishment by interview and synthesis
-
-**Decided:** the interview keeps "the intelligent, adaptive character of
-the original interview design" and is not reduced "to a fixed
-questionnaire"; "Charter itself does not require an LLM. Its consumers
-are not subject to that restriction"
-([clarification of 12 December 2026](../context/architect-clarification-2026-12-12-ai-assisted-establishment.md),
-sections 1 and 2).
-
-**What is unclear.** Who owns the capability once Core's implementation, about
-8,900 lines, is removed. Charter does not do it today (as observed by
-the research). ADR-0007 leaves it undecided (D-6). The research's
-alternatives: Charter; Open Packs, as a procedure that drives Charter's
-interface; or retirement. It recommends the second, "The guarantee is
-the outcome, not Core's synthesizer"
-([research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#6-decisions-reserved-for-the-architect),
-R-6). The revised sequence lists "the interview's successor" as not
-Core's, without an owner (section 9.5).
-
-**Why it matters.** No owner is named for a capability the Architect
-wants kept.
-
-Sources: ADR-0007, Not decided here; the
-[Bring Down the House findings](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/findings.md),
-D-6.
-
 ### Governance that is incomplete or cannot be read
 
 **Decided:** a consumer delivers the complete context or marks it
@@ -501,9 +533,10 @@ Where each stands:
   (ADR-0007, section 3); the form is not. The research recommends
   refusing only hand-offs that need the provider now, and a per-operation
   statement as the target, with the key owned by the pointer schema's
-  owner, not Core. D-4 and D-6 (R-6) are held under
-  [provisioning the foundation pack](#provisioning-the-foundation-pack-and-product-composition)
-  and [establishment by interview](#establishment-by-interview-and-synthesis).
+  owner, not Core. D-4 is held under
+  [provisioning the foundation pack](#provisioning-the-foundation-pack-and-product-composition);
+  D-6 (R-6) is answered under
+  [establishment by interview](#establishment-by-interview-and-synthesis).
 - **Decided or answered.** D-1b, on 17 December 2026
   ([above](#who-holds-the-legality-of-a-change-of-standing)). R-5, a
   governed project offline, by ADR-0007 section 3: unavailability is

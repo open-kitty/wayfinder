@@ -2,7 +2,7 @@
 title: Knowledge, establishment and guidance
 description: "The problem around ways of working - knowledge and offerings, establishment, applicability, authority and judgement, with responsibilities, capabilities and ownership."
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, knowledge, establishment, applicability, suitability, environmental-forces, intended-architecture]
@@ -862,6 +862,16 @@ design material started from a form over the catalogue. "The precise
 interview mechanism, question representation and establishment workflow
 remain undecided." The collaboration is drawn under
 [K-2](./guidance-collaborations.md#with-an-interview).
+
+**Since, Decided** ([G-11 dispositions of 20 December 2026](../../context/architect-disposition-2026-12-20-g11.md),
+as relayed). The interview is one instrument among several, "not a
+domain concept" (Q1). Charter "retains established governance and the
+information necessary to understand and resolve it"; complete
+conversations and exhaustive answer or provenance ledgers are not
+mandated, while the distinction between supplied information,
+interpretation, recommendation and authorised adoption is kept (Q3).
+"Authority is contextual", and no universal approval ritual or
+organisational authority model is introduced into Charter (Q4).
 
 ## Conditional obligations, and adoption
 

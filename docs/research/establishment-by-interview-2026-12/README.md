@@ -1,9 +1,9 @@
 ---
 okf_version: "0.2"
 title: Establishing governance with a team, December 2026
-description: "The capabilities involved in helping a team establish its ways of working (G-11), lessons from Core defects, and an agent probe. Research, 19 December 2026. Not a decision."
+description: "The capabilities involved in helping a team establish its ways of working (G-11), lessons from Core defects, an agent probe, and the dispositions of 20 December."
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, establishment, interview, synthesis, charter, open-packs, agentic-reasoning-scaffold, g-11]
@@ -27,6 +27,16 @@ related:
 *Research, 19 December 2026. Evidence and advice. It decides nothing and
 allocates nothing. The question it serves is
 [Wayfinder issue 92](https://github.com/open-kitty/wayfinder/issues/92).*
+
+> [!NOTE]
+> **Answered, 20 December 2026.** The Architect's
+> [G-11 dispositions](../../context/architect-disposition-2026-12-20-g11.md)
+> (as relayed) answer the seven questions of section 7. Sections 1 to 8
+> are kept as written; [section 9](#9-the-dispositions-of-20-december-2026)
+> says which of their findings and recommendations the dispositions
+> confirm, qualify or set aside, and
+> [section 10](#10-issue-40-sorted-for-separate-assessment) sorts issue 40
+> for separate assessment.
 
 ## 1. Commission, unit of work and method
 
@@ -404,3 +414,113 @@ domains. Before any allocation is made, settle question 4 with a trial:
   lines for the incumbent interview and synthesis code, and the proposal
   about 12,200. The difference was not traced.
 - Cost of an agent realisation: no evidence either way.
+
+## 9. The dispositions of 20 December 2026
+
+*Added 20 December 2026. The answers are the Architect's
+[G-11 dispositions](../../context/architect-disposition-2026-12-20-g11.md),
+as relayed; this section only maps them onto the research. The register
+entry
+[establishment by interview and synthesis](../../plans/open-decisions.md#establishment-by-interview-and-synthesis)
+carries what is decided.*
+
+**The seven questions of section 7.**
+
+| Question | Disposition | Effect on this research |
+|---|---|---|
+| 1. Restate G-11 | Q1: accepted, in a mechanism-neutral form: "Enable people and teams to discover, develop, challenge, articulate and establish their intended ways of working in an informed manner." "An interview is an instrument, not a domain concept." | Member D's wording is superseded by the Architect's. The capability "is not restricted to inexperienced teams or initial establishment", so the research's framing around teams *without* pack expertise (sections 2 and 6) is one case, not the scope |
+| 2. Split R-6 | Q2: split into four, not three: authoring; facilitating elicitation, discussion and interpretation; authorising adoption; Charter's support for establishment, resolution and distribution | Confirms the direction of allocation A, with "Open Packs and other authors" for authoring and no exclusive owner of elicitation |
+| 3. Answers and reasons | Q3: Charter retains established governance and what is needed to understand and resolve it; other material stays in its natural home. No complete conversations, exhaustive ledgers, duplicated decisions or added bookkeeping | Sets aside the research's "no keeper" gap (section 4) and its "what to preserve" list (section 6) as requirements. Kept: the distinction between supplied information, interpretation, recommendation and adoption, and not silently discarding material intended for adoption, which is the transferable lesson of #4909 and #4617 (section 3) |
+| 4. Informed confirmation | Q4: the facilitating instrument makes proposals, consequences, alternatives and trade-offs intelligible. "Authority is contextual." No universal approval ritual, comprehension assessment or organisational authority model in Charter; an Organisational domain is deferred | Answers the opposed lens's authority concern (section 6) by placing intelligibility with the instrument. The trial recommended in section 7, which included asking the team whether it understood, is not commissioned and is not taken up |
+| 5. Reaching a team; 4.0.0 | Q5: aggregation, native skills, direct Charter use, potential MCP interfaces, starter packs and direct authoring are complementary instruments. "G-11 introduces no additional 4.0.0 release gate" | Allocations A, B and C (section 7) are not alternatives to choose between; B and C are instruments that may or may not be introduced when consumer need appears |
+| 6. Charter ADR-0020 and ADR-0014 | Q6: referred to Charter's owners | Referral text is with the Root Dispatcher for routing; Charter's records are not changed from Wayfinder |
+| 7. Issue 40 | Q7: not ratified wholesale; propositions to be sorted as settled, superseded, still relevant or no longer useful | [Section 10](#10-issue-40-sorted-for-separate-assessment) |
+
+**Other findings, against the dispositions [Interpretation].**
+
+- **Section 2's grouping** (a producing activity, an act of authority,
+  deterministic support) is consistent with Q2's four responsibilities;
+  Q2 separates authoring reusable material from facilitating, where the
+  research grouped them as one activity.
+- **The three transferable properties** of section 3 (reported equals
+  established; nothing supplied silently lost; no success claimed on a
+  partial state) are not contradicted. The second is now bounded by Q3:
+  it concerns material intended for adoption, not a ledger of every
+  answer.
+- **The instrument gaps** of section 4 other than the answer keeper
+  (fit evaluation, "none" and "decline", two pack shapes, no released
+  service) are unaffected. Fit evaluation belongs with the facilitating
+  instrument under Q4, not with Charter. None is commissioned here.
+- **Section 6 on the scaffold** stands as evidence. "No new interview
+  implementation is commissioned" (Q6), and Q5 puts the immediate
+  priority on "restoring operational utility and retiring incumbent
+  architectural liabilities".
+
+## 10. Issue 40, sorted for separate assessment
+
+*Added 20 December 2026, as Q7 asks. This does not ratify issue 40 and
+decides nothing: "The Architect and K4 will address the remaining
+substantive questions separately." One delegate (architect-alphonso
+profile) did the sorting. The coordinating session re-checked the
+citations for Q8–Q9 of the closeout, the compass's lines on approval
+workflows and revision history, the Clear Deck disposition on the ten
+responsibilities, and N3. Only Decided, Accepted or Architect source
+records count as settling. Candidate text settles nothing.*
+
+**Records cited.**
+
+- **Compass:** the [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md).
+- **Closeout:** the [closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md).
+- **Afternoon rulings:** the [rulings of 12 December 2026](../../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md).
+- **G-11:** the [dispositions of 20 December 2026](../../context/architect-disposition-2026-12-20-g11.md), as relayed.
+
+| Proposition | Standing | Grounds |
+|---|---|---|
+| X-37: consequences of a proposed selection, inspectable, not in force | Settled | Closeout Q9 (selected is not established). Compass §9 (Ratified) |
+| X-38: approaches that pertain, with their authors' accounts, unranked | Settled | Closeout Q10 (no centralised judgement). Compass: not "an intelligent governance decision engine" |
+| X-39: tensions in the authors' words | Settled | Afternoon rulings, V-B and V-D. Compass |
+| X-40: reassessment notice to those affected | **Still relevant** | Question 1 below |
+| X-42: what pertains to stated circumstances | Settled | Compass §5 (the assistant proposes; Charter represents and resolves) |
+| R1: authoring | Settled | ADR-0007, responsibility 1. G-11 Q2 |
+| R2: representing and offering | Settled | Compass §9. [Candidate realisations](../../architecture/candidate-realisations.md), product composition (Decided) |
+| R3: discovering and assessing | Superseded as a separate responsibility; its substance is settled | Taken into G-11 Q2, "facilitating elicitation, discussion and interpretation" |
+| R4: selecting and composing | Settled: selection carries no force. **Still relevant**: relationships a composer adds | Closeout Q9. Question 4 below |
+| R5: adopting, and its rename | Settled in substance; the rename is consistent with G-11 Q2 "authorising adoption" (no record rules on the name). "The organisational domain locates that" is superseded by G-11 Q4's deferral. The decider and basis are **still relevant** | Closeout Q8 and Q9. Question 2 below |
+| R6: resolving what pertains, deterministically | Settled | Compass §9. Closeout Q12. ADR-0007 |
+| R7: keeping history intelligible | **Still relevant** | Question 3 below |
+| R8: using what applies during work | Settled | ADR-0007, responsibilities 4 and 5 |
+| The R1–R8 mapping to the ten responsibilities | No longer useful | "Neither the original seven nor the revised ten constitute a required decomposition" ([Clear Deck disposition](../../context/architect-disposition-2026-12-11-clear-deck.md)). Later lenses replace it: ADR-0007, the logical architecture and G-11 Q2 |
+| K-1: reading the offering | Settled | Closeout. Compass |
+| K-2: select, see consequences, adopt, record; with an interview | Settled in its core; **superseded in part** | The organisational-domain locator (G-11 Q4), a request-for-decision step (no universal approval ritual: G-11 Q4; approval workflows are not Charter's: Compass) and the interview drawn as a domain participant (G-11 Q1) |
+| K-3: asking what applies | Settled | Compass. Closeout Q13. ADR-0007 §3 |
+| K-4: competing binding expectations | Settled for surfacing them; routing is not Charter's | Compass. G-11 Q4 |
+| K-5: what applies changes during work | Settled in part (afternoon rulings, N3); notifying is question 1 | — |
+| K-6: reading an old decision | **Still relevant**, with R7 | Question 3 below |
+| K-7: coordinator and performer use what applies | Settled | ADR-0007. Native Kitty disposition, D4 |
+
+**The substantive questions that remain**, brought forward for the
+Architect and K4.
+
+1. **Notices (X-40, K-5).** Must Charter notify those affected when
+   something they rely on changes? Or is it enough that every answer
+   carries a revision reference, so a change is seen the next time
+   someone asks? Notifying would need Charter to know who selected what.
+2. **Recording an adoption (K-2, R5).** Without a universal approval
+   ritual or an authority model, what, if anything, must Charter keep
+   about who adopted and on what basis? N1 of the afternoon rulings asks
+   for "reviewable and attributable governance changes".
+3. **History (R7, K-6).** Charter "retains responsibility for … revision
+   history" (Compass), and G-11 Q3 rules out exhaustive ledgers. How much
+   must be kept for an old reference to be read, or honestly reported as
+   unknowable? N3 asks for "retention guarantees" to be investigated.
+4. **Relationships a composer adds (R4, X-80).** Do they become part of
+   the established governance Charter keeps, or does only the adopter's
+   qualification enter Charter?
+
+**Limits.**
+
+- The delegate read the records of 16 to 19 December by search and
+  relevant sections, not in full.
+- Whether the afternoon rulings of 12 December came before or after
+  issue 40 was opened was not established.
+- The rename's standing is an interpretation.
