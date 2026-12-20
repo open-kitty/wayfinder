@@ -87,5 +87,11 @@ An editorial review by a separate read-only session (reviewer profile) on
 and anchors, the tag dates and the scope. Its fixes are folded in: Charter's
 ADR-0090 cited by path and commit, the dependencies row labelled with that
 page's own labels, ADR-0007 section 4 cited as intended direction, and the
-statements outside the commissioned list named above. This section approves
-nothing.
+statements outside the commissioned list named above.
+
+At landing, on 20 December 2026, the landing session checked every
+quotation from the Architect's answers of 19 December 2026 (A1 to A3) and
+from ADR-0007 section 4 against its source, and each answer's attribution;
+all hold. The Operator confirmed the landing in that session. Nothing was
+changed, and the statements named under "Not changed" are untouched. This
+section approves nothing.
