@@ -79,7 +79,7 @@ refining, and one needs a decision taken before Charter acts on it.**
   prerequisites.
 - **D2 (activation and consultation)** matches the five standings,
   Charter's boundary and the consultation Charter already serves (Charter
-  ADR-0088). Accept it with one risk named. With no levels and no
+  ADR-0088). **Recommendation:** accept it with one risk named. With no levels and no
   organisational model in Charter, "a project cannot silently relax an
   organisational obligation" holds inside an activation. Between an
   organisation and a project it is carried by whoever may compose the
@@ -91,7 +91,8 @@ refining, and one needs a decision taken before Charter acts on it.**
     built-in");
   - the preset must-have floor, which only tightens across levels.
 
-  Retire the level only after those two carriers are replaced. Otherwise
+  **Recommendation:** retire the level only after those two carriers are
+  replaced. Otherwise
   a project can silently drop an organisation's must-have items
   (**Verified**). Everything else that reads the level either guarantees
   nothing or duplicates a guarantee already carried elsewhere.
@@ -485,7 +486,7 @@ remediation in section 10.
 | 3 | Different guidance for documentation and implementation work under one activation | Coherent in the contract | Coherent | D2. Depends on Open Packs authoring conditions against `activity`; no facet-discovery read |
 | 4 | Discover a pack, inspect its metadata, retrieve an artefact | Strained: no `GET /packs`, a built-in pack has no metadata read, two pack identities | Coherent | D3 and D4 (contract F5, F6) |
 | 5 | Retrieve effective governance from an independent consumer without Core | Strained: six kinds fail in generated clients; a mission type's standing only by paging; which activation to consult lives in Core's workspace pointer | Coherent for reading; finding the activation stays with KD7 | D4; KD7 open |
-| 6 | Replace a read-only published offering by authorised provisioning without implicitly adopting its revision | Impossible | Depends on Q4 | Conflicts with **Decided** "Governance is live" (Charter ADR-0085: an update "applies at once, unless the active charter pins a version", **Verified**), and pins are not yet honoured (Keystone K16) |
+| 6 | Replace a read-only published offering by authorised provisioning without implicitly adopting its revision | Impossible | Depends on Q4 | Conflicts with **Decided** "Governance is live" ([interview of 1 December](../../context/architect-interview-2026-12-01.md), Q5; realised in Charter ADR-0085: an update "applies at once, unless the active charter pins a version", **Verified**), and pins are not yet honoured (Keystone K16) |
 | 7 | Consume a newly published Charter contract without compensatory domain machinery in Core | Strained: Core pages, calls both consultation reads and avoids the generic read | Coherent | D1 with the interim rule (section 3.1); D4's remediation retires each compensation |
 
 Journey 6 is the one consequential conflict. "Availability is not
@@ -518,14 +519,15 @@ prerequisite):
   - then the removal of the level gates;
   - then the helper writes retired, or writability keyed on provenance
     (Q2).
-- **PR #818: merged, kept, and decided with this research.** It is a
+- **PR #818: merged, kept, and to be decided with this research.** It is a
   correct fix on the carrier D3 retires, and it puts the level deeper into
   the write seam (`MutabilityCheck`). This page first recommended that it
   not land as written. It had already merged, on 20 December at
   `0ee331c3` (**Verified**), before that recommendation reached the
   Custodian Lab. The Operator's ruling, relayed by the Root Dispatcher from
   the Lab's dispatcher: keep #818 and decide it together with this
-  research. If the Architect accepts the direction, a follow-up retires
+  research. The Operator confirmed this ruling as his in the landing
+  session of #117 on 20 December. If the Architect accepts the direction, a follow-up retires
   the per-artifact helper writes and #818's level check (Q2). #818's
   scenarios (24 of 102 red before the fix) stay as acceptance evidence,
   re-targeted at the chosen carrier. #818 is the Lab's.
@@ -682,7 +684,8 @@ commissions none.
 **Phase 1: the 4.0.0 qualification, unchanged.**
 - Core pins rc.6 by digest, and Saving Grace proceeds.
 - The foundation pack enters by the documented manual journey that the
-  relayed disposition of 20 December accepts.
+  [Forward Bearings disposition](../../context/architect-disposition-2026-12-20-forward-bearings.md)
+  of 20 December accepts.
 - Charter answers defects only.
 - Core's existing routings are recorded as interim adaptations under Q5.
 
@@ -807,8 +810,8 @@ commission text was given to each delegate in full.
 > **Added later on 20 December 2026**, under Spec Kitty Op
 > `01MAAKJX7PWA7DMDH1NE9BSA1Y` (architect-alphonso). The Operator's
 > [commission](../../context/architect-commission-2026-12-20-keystone-clockwork.md),
-> as relayed, extends this squad to D5 to D9 of the Operator and K4
-> handover, recorded on its own by the Custodian Lab's session as
+> as relayed, extends this squad to D5 to D9 of the Operator and
+> [the Architect's delegate] handover, recorded on its own by the Custodian Lab's session as
 > [Operation Keystone × Clockwork: the Operator's dispositions and design handover](../../context/architect-handover-2026-12-20-keystone-clockwork.md)
 > (SHA-256 `6704215e…d3ad`; the recording session of this research
 > checked the staged file it was made from against that hash).
@@ -1288,11 +1291,11 @@ step needs Saving Grace's result.
 
 | Lens | Report | Dispositions |
 |---|---|---|
-| Domain (architect-alphonso) | [round2-domain.md](./evidence/round2-domain.md) | F1 to F3 became Q9 to Q11. F4 became Q17. F5 became Q12. F6 and F12 accepted (§14.3). F8 and F9 accepted (§14.2, §18). F10 became Q16. F14 to F16 accepted into U0. The rest accepted |
-| Contract (paula-patterns) | [round2-contract.md](./evidence/round2-contract.md) | C1 accepted (§14.3). C2 and C4 accepted and referred to Core and Charter (**Verified**). C6's gaps G1 to G4 accepted into U2 (**Verified**). C9 and C10 accepted (§14.2). C11 and C12 accepted (§14.5). Its questions 2 and 4 folded into U1 |
-| Charter model (java-jenny) | [round2-provisioning.md](./evidence/round2-provisioning.md) | D5 findings accepted (§14.1, the upsert **Verified**). Q-D5a to Q-D5d became Q14. Q-D5e joined Part I's Q2. Q-D9 became Q16. Its follow-ups F-1 to F-3 merged into section 17 |
-| Opposed (reviewer-renata) | [round2-opposed.md](./evidence/round2-opposed.md) | F1 changed and became Q14. F3 accepted (§14.2). F5 became Q15. F6 accepted as a named risk. F7 became Q11 (**Verified**). F9 accepted (§14.4). F10 accepted as a named risk. F11 and F12 accepted (§14.6). Its follow-up (c) folded into the governed journey |
-| Execution (planner-priti) | [round2-execution.md](./evidence/round2-execution.md) | §A and §B accepted (§14.4; the schema gaps **Verified**). Q-E1 and Q-E3 became Q12. Q-E2 became Q9. Q-E4 became Q10. Q-E5 became Q13. §C and §D accepted. §E and §F accepted (§14.6). U0 to U6 merged into section 17 |
+| Domain (architect-alphonso) | [round2-domain.md](./evidence/round2-domain.md) | F1 to F3 became Q9 to Q11. F4 became Q17. F5 became Q12. F6 and F12 adopted (§14.3). F8 and F9 adopted (§14.2, §18). F10 became Q16. F14 to F16 adopted into U0. The rest adopted |
+| Contract (paula-patterns) | [round2-contract.md](./evidence/round2-contract.md) | C1 adopted (§14.3). C2 and C4 adopted and referred to Core and Charter (**Verified**). C6's gaps G1 to G4 adopted into U2 (**Verified**). C9 and C10 adopted (§14.2). C11 and C12 adopted (§14.5). Its questions 2 and 4 folded into U1 |
+| Charter model (java-jenny) | [round2-provisioning.md](./evidence/round2-provisioning.md) | D5 findings adopted (§14.1, the upsert **Verified**). Q-D5a to Q-D5d became Q14. Q-D5e joined Part I's Q2. Q-D9 became Q16. Its follow-ups F-1 to F-3 merged into section 17 |
+| Opposed (reviewer-renata) | [round2-opposed.md](./evidence/round2-opposed.md) | F1 changed and became Q14. F3 adopted (§14.2). F5 became Q15. F6 adopted as a named risk. F7 became Q11 (**Verified**). F9 adopted (§14.4). F10 adopted as a named risk. F11 and F12 adopted (§14.6). Its follow-up (c) folded into the governed journey |
+| Execution (planner-priti) | [round2-execution.md](./evidence/round2-execution.md) | §A and §B adopted (§14.4; the schema gaps **Verified**). Q-E1 and Q-E3 became Q12. Q-E2 became Q9. Q-E4 became Q10. Q-E5 became Q13. §C and §D adopted. §E and §F adopted (§14.6). U0 to U6 merged into section 17 |
 
 **Divergences.**
 - On D7, the contract lens accepted it and the opposed lens refined it.
