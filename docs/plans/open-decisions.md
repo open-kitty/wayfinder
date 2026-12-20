@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -40,6 +40,7 @@ arise and are not tracked here.
 
 Where to look: open questions for the Architect are under
 [raised by the records of 16 to 19 December 2026](#raised-by-the-records-of-16-to-19-december-2026),
+[raised on 20 December 2026](#raised-on-20-december-2026),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -532,6 +533,54 @@ Where each stands:
   kind); D-11, Charter's contract version (Charter's); R-2, where an
   ungoverned project's Mission Type comes from (Core's, within ADR-0007
   section 2).
+
+## Raised on 20 December 2026
+
+A question raised when Charter reconciled its former Core issues
+(Operation Forward Bearings, on the Operator and Architect's disposition
+of 20 December 2026). It is for the Architect and holds up no current
+release work.
+
+### Whether, and how, pack-supplied executable code is trusted
+
+**Decided elsewhere, as evidence.** Charter's ADR-0054 (Accepted
+2026-11-02; amended by ADR-0077 and ADR-0089) makes a guard an artefact
+*implemented by* an executable pack asset or by a closed built-in id,
+which its consumer runs, failing closed (evidence:
+`open-kitty/spec-kitty-charter`
+[`docs/adr/0054-guards-are-enforced-checks-implemented-by-executable-assets.md`](https://github.com/open-kitty/spec-kitty-charter/blob/1f9e74bc19f8f055636c1c1843b3740360677490/docs/adr/0054-guards-are-enforced-checks-implemented-by-executable-assets.md)
+at `1f9e74bc19`). Running code that arrives in a pack is a safety boundary
+that no Wayfinder record addresses yet.
+
+**What is unclear.**
+
+- Who decides that a pack's executable assets may run: the adopter at
+  establishment, the project, the organisation, or the operator at run
+  time?
+- Is that trust given per pack, per release (digest) or per asset?
+- What sandbox is the minimum: no shell, an allowlisted runtime, a
+  read-only repository, no network?
+- What happens when trust is absent: refuse, warn and skip, or run under
+  a stricter sandbox?
+- Is a warning on registration or establishment Charter's to give
+  (`open-kitty/spec-kitty` issue 2536, relayed in
+  `open-kitty/spec-kitty-charter` issue 815)?
+
+**Why it matters now, although nothing gates Core 4.0.0 on it.** Core
+4.0.0 keeps one built-in pre-review gate, fail-open (Operation Saving
+Grace, FR-016). A guard runner, and the later definition-driven
+lifecycle undertaking (R-1, under
+[ADR-0007's undecided list](#adr-0007s-undecided-list-and-the-governance-transfer-questions)),
+would execute pack code. Deciding trust before anyone builds a runner
+avoids building one against an unstated safety model.
+
+**Related.** Charter's side of the question is
+`open-kitty/spec-kitty-charter` issue 157 ("Trust policy for executable
+pack assets, and SBOMs", open). The former Charter issue 340 (a guard
+runner in Core) is folded into a deferred Core issue that waits on R-1
+and on this entry. Raised by the Custodian Lab's Operation Forward
+Bearings, on the Operator and Architect's disposition of 20 December
+2026, §7; this entry records a question and no decision.
 
 ## Deferred until a stated condition
 
