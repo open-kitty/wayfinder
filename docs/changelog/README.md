@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-20 — Clockwork Q5: the Architect's answer recorded](./2026-12-20-clockwork-q5-answer.md)
 - [2026-12-20 — The Architect's rulings on outstanding decisions recorded; the index page's decision-record count corrected](./2026-12-20-rulings-on-outstanding-decisions.md)
 - [2026-12-20 — Operation Clockwork: the Operator's answers recorded, and candidate relationships](./2026-12-20-operation-clockwork-answers.md)
 - [2026-12-20 — Two release statements pointed at the answers of 19 December](./2026-12-20-release-descriptions-pointed-at-a2.md)
