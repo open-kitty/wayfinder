@@ -21,14 +21,18 @@ nothing was installed, run or integrated.*
 
 ## Read this first
 
-**The original commission for Operation Clockwork was not found.** It
-is in none of the places searched in Wayfinder, Open Packs or Charter.
-The research answers the dispatcher's working reading of the question,
-and that reading had not been confirmed when this was written. The
+**The original commission for Operation Clockwork was unavailable.** It
+was given in Cloud Kitty, the dispatcher does not hold it, and it was
+not found where searched in Wayfinder, Open Packs or Charter. The
+research answers the dispatcher's working reading of the question, and
+that reading had not been confirmed when this was written. The
 evidence on the four systems does not depend on it. The reading of the
 domain does.
 
-## What was asked
+## The question as researched (a working reading)
+
+This is the dispatcher's working reading, not the original commission,
+which may have asked for more or for something else.
 
 How the intended domain describes and executes undertakings at
 different scales, composed recursively where appropriate, through
