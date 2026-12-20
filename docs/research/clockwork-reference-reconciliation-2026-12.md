@@ -177,17 +177,19 @@ Proposed:
 [Invariant](../architecture/invariants.md#inv-08-delegated-fulfilment-uses-the-same-work-semantics-at-every-level).
 It stays **Candidate**.
 
-Current, in the preface:
+Current, the last two sentences of the preface:
 
-> Whether the delegated pursuit is itself an Undertaking, and how far
-> nesting is part of the architecture, is left to solution design.
+> The general wording below is not in a source record. Whether the
+> delegated pursuit is itself an Undertaking, and how far nesting is part
+> of the architecture, is left to solution design.
 
-Proposed, in the preface:
+Proposed, in their place:
 
-> That delegation does not by itself establish an Undertaking rests on
-> *[the Architect's ruling]*. Who may establish one for a delegated
-> pursuit, and how far nesting is part of the architecture, is left to
-> solution design.
+> The general wording below is not in a source record, except its
+> sentences on delegation and establishment, which rest on
+> *[the Architect's ruling]*. Who may establish an Undertaking for a
+> delegated pursuit, and how far nesting is part of the architecture, is
+> left to solution design.
 
 Proposed, added after the invariant's second sentence:
 
@@ -266,12 +268,12 @@ The reference does not mention it.
 first, marked *Candidate*:
 
 > *Candidate.* Independent status consumers are intended
-> (*[the Architect's ruling]*). Where status is offered to them in a
-> published shape, a presentation contract, that contract belongs to
-> *Awareness and presentation*. Like any contract under
-> [QA-04](../architecture/quality-attributes.md#qa-04-interoperability), it
-> has a semantic part, which says what a consumer may rely on, and a
-> technical carrier. Its semantic part says that it is derived from the
+> (*[the Architect's ruling]*). Offering status to them in a published
+> shape, a presentation contract, is a realisation of *Awareness and
+> presentation*. The technical contract is owned by the component that
+> publishes it
+> ([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md#1-a-component-owns-its-technical-contract-a-domain-responsibility-owns-the-meaning)).
+> What a consumer may rely on is that the contract is derived from the
 > *Operational record* and from the authored lifecycle definition, and
 > is not a second authority on status. Its state names, transitions and
 > lifecycle rules are those of the authored definition: it carries none
@@ -282,8 +284,8 @@ first, marked *Candidate*:
 ### P3.2 Collaboration catalogue
 
 [Section 7](../architecture/domain/collaboration-catalogue.md#7-making-work-intelligible-and-asking-for-attention),
-*Meaning*. Add one sentence after "Everything going out is derived from
-what happened and is never a competing authority for it.":
+*Meaning*. Add one sentence after "(**Decided**).", which closes the
+second sentence, so that it does not fall under that mark:
 
 > A presentation contract offered to independent status consumers is
 > such a derived view (*Candidate*,
@@ -326,23 +328,27 @@ exclusive.
 not absence of capability*, marked *Candidate*:
 
 > **An external system can stand in more than one relationship to the
-> ecosystem.** It can be an *architectural reference*: read for what it
-> shows about a problem. It can *interoperate by independent contract*:
-> it relies on a contract one of us publishes, and each side keeps to
-> the contract on its own. It can be an *officially supported
-> integration*: a named commitment that a journey with it works and will
-> keep working. These are not exclusive: one system can be all three.
-> Only the third is a commitment to support the external system. Being
-> used as a realisation is a separate matter again. *Candidate*
+> ecosystem.** Three are distinguished: *architectural reference*, read
+> for what it shows about a problem; *independent contractual
+> interoperability*, working with the ecosystem through a contract,
+> whichever side publishes it; and *officially supported integration*.
+> They are not exclusive of one another. Being used as a realisation is
+> a separate matter again. *Candidate*
 > (*[the Architect's ruling]*).
+
+What an officially supported integration commits the ecosystem to is
+not defined here: the answer names it, and nothing on record defines it.
+The [rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md) on pull request 109 say "No
+officially supported integration is established", and accept
+architectural reference as the current standing of all four systems.
 
 ### P4.2 QA-04
 
 [Quality attribute](../architecture/quality-attributes.md#qa-04-interoperability).
 Add, after its second sentence:
 
-> Interoperating with an outside system by contract is not supporting
-> it: support is a separate commitment
+> Interoperating with an outside system by contract is not an
+> officially supported integration
 > ([domain hub](../architecture/domain/README.md#domains-are-not-components)).
 
 ### What this leaves alone
@@ -368,8 +374,10 @@ The [glossary](../context/glossary.md) entry, current:
 > research. Unrelated to Governed Operation.
 
 The word is now used for named undertakings elsewhere in the ecosystem.
-The reference's own pages name Operation Saving Grace, Core's (in the
-roadmap, the open decisions, ADR-0004 and ADR-0007). The entry reads as if
+The reference's own pages name Operation Saving Grace (in the roadmap,
+the open decisions, ADR-0004 and ADR-0007) without saying whose it is,
+and other undertakings, such as Operation Forward Bearings, span several
+repositories. The entry reads as if
 Wayfinder were the only user. That is an actual inconsistency with how
 the reference uses the word, so a glossary change is warranted. The entry's research link also names the
 repository's former owner, `spec-kitty/wayfinder`, where the repository
@@ -380,9 +388,10 @@ is now `open-kitty/wayfinder`.
 > **Operation** (as in Operation Rosetta) | The name of an undertaking.
 > This repository's research and documentation undertakings are named
 > this way, and their records are under
-> [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md);
-> other repositories name theirs the same way, as Core does with
-> Operation Saving Grace. Unrelated to Governed Operation.
+> [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md).
+> Undertakings elsewhere in the ecosystem, in one repository or across
+> several, are named the same way, as with Operation Saving Grace.
+> Unrelated to Governed Operation.
 
 The research link stays absolute, as in the current entry, because the
 site does not publish research pages.
@@ -412,24 +421,25 @@ references.
 register uses, it names the register, as the open decisions already do
 ("the governance-transfer research put R-1 to R-8"). The table lists
 every bare "R-1" in the reference's plans, architecture, decision
-records, handbook and operations pages at `5aa9cf7`, with the exact
-change proposed for each.
+records, handbook and operations pages at `0bad081`, with its line there and
+the exact change proposed for each.
 
 | Where | Current text | Means | Proposed |
 |---|---|---|---|
-| Roadmap, section 1, the bullet on distinct undertakings | "(same rulings, R-1)" | 14 December | Unchanged: "same rulings" names the register |
-| Roadmap, *Freeze obligations, not opportunities* | "(*Dispatch*; **accepted** with R-1)" | 14 December | "(*Dispatch*; **accepted** with R-1 of 14 December)" |
-| Roadmap, the table of rulings | "\| R-1 \| **Accepted** …" | 14 December | Unchanged: the table is introduced as the rulings of 14 December |
-| Roadmap, after the table of rulings | "The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6 here and in the source record, because D1 to D10 already name rulings of 12 December." | 14 December | Add after it: "The governance-transfer research uses R-1 to R-8 for other questions; see [open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)." |
-| Integration dependencies, the legend | "rulings of 14 December 2026 on six recommendations, R-1 to R-6" | 14 December | Unchanged: names the register |
-| Integration dependencies, the row "Core's release line" | "Ruled (R-1); Check" | 14 December | Unchanged: the legend above names the register |
-| Open decisions, *ADR-0007's undecided list* | "the governance-transfer research put R-1 to R-8" | Governance transfer | Unchanged: names the register |
-| Open decisions, the same section, *The release decision* | "R-1, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" | Governance transfer | "R-1 of the governance-transfer research, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" |
-| Open decisions, the same paragraph | "R-1 is not answered by these." | Governance transfer | "That R-1 is not answered by these." |
-| Open decisions, *Whether, and how, pack-supplied executable code is trusted* | "the later definition-driven lifecycle undertaking (R-1, under ADR-0007's undecided list)" | Governance transfer | "(R-1 of the governance-transfer research, under ADR-0007's undecided list)" |
-| Open decisions, the same entry, *Related* | "a deferred Core issue that waits on R-1 and on this entry" | Governance transfer | "a deferred Core issue that waits on the governance-transfer research's R-1 and on this entry" |
+| Roadmap, section 1, the bullet on distinct undertakings (line 137) | "(same rulings, R-1)" | 14 December | Unchanged: "same rulings" names the register |
+| Roadmap, *Freeze obligations, not opportunities* (line 251) | "(*Dispatch*; **accepted** with R-1)" | 14 December | "(*Dispatch*; **accepted** with R-1 of 14 December)" |
+| Roadmap, the table of rulings (line 432) | "\| R-1 \| **Accepted** …" | 14 December | Unchanged: the table is introduced as the rulings of 14 December |
+| Roadmap, after the table of rulings (line 439) | "The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6 here and in the source record, because D1 to D10 already name rulings of 12 December." | 14 December | Add after it: "The governance-transfer research uses R-1 to R-8 for other questions; see [open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)." |
+| Integration dependencies, the legend (line 63) | "rulings of 14 December 2026 on six recommendations, R-1 to R-6" | 14 December | Unchanged: names the register |
+| Integration dependencies, the row "Core's release line" (line 384) | "Ruled (R-1); Check" | 14 December | Unchanged: the legend above names the register |
+| Open decisions, *ADR-0007's undecided list* (line 493) | "the governance-transfer research put R-1 to R-8" | Governance transfer | Unchanged: names the register |
+| Open decisions, the same section, *The release decision* (line 512) | "R-1, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" | Governance transfer | "R-1 of the governance-transfer research, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" |
+| Open decisions, the same paragraph (line 522) | "R-1 is not answered by these." | Governance transfer | "That R-1 is not answered by these." |
+| Open decisions, *Whether, and how, pack-supplied executable code is trusted* (line 572) | "the later definition-driven lifecycle undertaking (R-1, under ADR-0007's undecided list)" | Governance transfer | "(R-1 of the governance-transfer research, under ADR-0007's undecided list)" |
+| Open decisions, the same entry, *Related* (line 580) | "a deferred Core issue that waits on R-1 and on this entry" | Governance transfer | "a deferred Core issue that waits on the governance-transfer research's R-1 and on this entry" |
 
-The rulings of 12 December 2026 use R-1 for release scope. No page of
+The last two rows are the references added by pull request 106. The
+rulings of 12 December 2026 use R-1 for release scope. No page of
 the reference cites that R-1 bare, so nothing changes for it. Source
 records, changelog entries and research pages stay as written.
 
@@ -462,6 +472,24 @@ against each answer. It found two must-fixes (P4.1's definitions
 contradicted "not mutually exclusive"; an ADR was misattributed) and
 several should-fixes, all folded in. It shares this session's model and
 its brief was written by this session, which chose what it was shown.
+
+A second review came from the Wayfinder landing session, which checked
+the page against the accepted direction and the
+[rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md),
+and was relayed by the Operator. Its points were folded in:
+
+- P3.1 now leaves the technical contract to the publishing component, as
+  ADR-0006 requires.
+- P2.3 rewrites the whole INV-08 preface.
+- P3.2 places its sentence after the **Decided** mark.
+- P4.1 no longer defines interoperability one way only, or defines
+  support without a source.
+- P5.1 no longer says whose Saving Grace is, and covers undertakings
+  that span several repositories.
+
+Its point that P5.2 missed two references added by pull request 106 was
+checked against `main`. They are the last two rows of the table, which
+already listed them, and each row now gives its line.
 
 ## Limits
 
