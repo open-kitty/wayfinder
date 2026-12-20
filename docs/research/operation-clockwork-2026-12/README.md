@@ -242,8 +242,9 @@ session do not by themselves establish that a review is
 non-independent", and ask to "Assess the actual relationship of the
 reviewer to the work, its framing, evidence and conclusions"
 **[Relayed]** (the
-[dispositions](https://github.com/open-kitty/wayfinder/blob/f84231d74b54442792da0bb864f70b67682d724c/docs/context/architect-disposition-2026-12-20-forward-bearings.md),
-section 9, on an unmerged branch). On that basis:
+[dispositions](../../context/architect-disposition-2026-12-20-forward-bearings.md),
+section 9; read on a branch that was unmerged at the time and landed on
+`main` later that day). On that basis:
 
 - **Framing.** Every delegate was briefed by the coordinating session.
   The researchers' briefs carried the addendum's descriptions, so each
@@ -681,9 +682,9 @@ Bearings consolidated record uses "the lifecycle transfer (R-1)" as
 Keystone does. The label appears to come from another register. Which
 one was not established.
 
-**The dispositions of 20 December 2026** **[Relayed]** (on the unmerged
-branch `research/operation-forward-bearings`; "Not confirmed in a
-public record"). Four of them bound what Clockwork may conclude, and
+**The dispositions of 20 December 2026** **[Relayed]** (read on the
+branch `research/operation-forward-bearings`, unmerged at the time and
+landed on `main` later that day; "Not confirmed in a public record"). Four of them bound what Clockwork may conclude, and
 the record stays inside them:
 
 - "No large new implementation programme is required." "The present
@@ -872,11 +873,12 @@ list where the sources led".
   [the external-systems page](./external-systems.md#what-was-not-established).
 - **The addendum was received as a summary**, relayed. The Operator's
   own wording was not seen.
-- **Relayed and unmerged inputs.** The dispositions of 20 December are
-  on an unmerged branch and are "Not confirmed in a public record". The
-  Forward Bearings record is on the same branch. Keystone is on an unmerged branch
-  of Charter and marks itself "Research for discussion, not a
-  decision."
+- **Relayed and unmerged inputs.** The dispositions of 20 December and
+  the Forward Bearings record were read on a branch that was unmerged
+  at the time. It landed on `main` later that day, after this record
+  was written; the dispositions remain "Not confirmed in a public
+  record". Keystone is on an unmerged branch of Charter and marks
+  itself "Research for discussion, not a decision."
 - **Wayfinder was read at one commit**, `cda6c10`, and by one
   inventory, which missed at least one Decided passage. Others may have
   been missed.
