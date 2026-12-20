@@ -22,8 +22,11 @@ related:
 *Research evidence, 20 December 2026. Evidence about existing software,
 with candidate readings. Not architecture and not a decision. Core and
 the Orchestrator were read from source at pinned commits; nothing from
-the examined checkouts was installed, imported or run. No repository but
-this one was changed. This is the second part of
+the examined checkouts was installed, imported or run. After the page
+was written, two observations were tried with the released RC9 in a
+scratch project
+([section 13](#13-dispositions-received-after-the-page-was-written)). No
+repository but this one was changed. This is the second part of
 [Operation Clockwork](./README.md): the part of the
 [original commission](./original-commission.md) that the first record
 did not cover.*
@@ -44,6 +47,7 @@ architectural direction."
 | **[Verified]** | Observed, and also re-read by the coordinating session at the pinned commit. |
 | **[Interpretation]** | A reading of what was observed. The coordinating session's unless a delegate is named. |
 | **[Hypothesis]** | Plausible and not established. Nothing was run. |
+| **[Reproduced]** | Run by the coordinating session with the released RC9 in a scratch project, outside every examined repository. [Section 13](#13-dispositions-received-after-the-page-was-written). |
 | **[Candidate design]** | Something that could be, offered for the Architect to judge. Not a proposal to build. |
 | **[Direction]** | A statement of Wayfinder's, with the standing Wayfinder gives it: Decided, Candidate, open, or an accepted or proposed ADR. |
 | **[Relayed]** | Received by message from the dispatcher. |
@@ -99,11 +103,16 @@ below.
   doing without is one short, unmeasured observation, whose own record
   includes a failure that a deterministic check would have prevented.
 - **Two readings of the same evidence are both defensible**, and
-  [section 8](#8-alternatives-for-existing-machinery) names them. One
-  matters before Saving Grace lands and is put to the Architect as
-  [question Q1](#10-questions-reserved-for-the-architect).
+  [section 8](#8-alternatives-for-existing-machinery) names them. This
+  page does not choose. What follows from them is put to the Architect
+  as [question Q1](#10-questions-reserved-for-the-architect): which
+  definition-driven capabilities are required. What RC9 had is evidence
+  for that question. It is not a list of things to bring back.
 
-Nothing here is a 4.0.0 matter, and nothing is proposed for building.
+Nothing is proposed for building. Whether anything here is a 4.0.0
+matter is the Operator's to say: one defect was reproduced with the
+released RC9 after the page was written, and was sent on
+([section 13](#13-dispositions-received-after-the-page-was-written)).
 
 ## 1. The commission and the unit of work
 
@@ -734,10 +743,16 @@ difference matters for what comes after Saving Grace.
   data, workflows with declared terminals, edge gates bound by
   declaration to registered handlers, frozen and hashed run templates.
   It lacked a declared lane set and edges. On this reading the lane
-  removes scaffolding that the future undertaking will want back.
+  removes parts that a future undertaking could have built from.
 
-This page does not choose. The second reading is the one with a clock
-on it, since Saving Grace has not landed.
+This page does not choose. That RC9 had a part does not show that the
+part is required: that is
+[question Q1](#10-questions-reserved-for-the-architect). By the
+Operator's disposition of 20 December
+([section 13](#13-dispositions-received-after-the-page-was-written)),
+discrepancies and candidate limitations are held until the research has
+landed and can be assessed against Keystone and the intended domain
+allocation.
 
 ## 9. Findings for Operation Keystone
 
@@ -811,20 +826,37 @@ evidence for decisions that are already open, and is listed as that.
 
 **New.**
 
-- **Q1. The definition-driven layers that Saving Grace removes.** RC9
-  bound a lifecycle gate by declaration, ran steps from contracts,
-  let a Mission select a workflow and let steps depend on one another.
-  The lane removes these with the governance package and marks its
-  replacements interim. Is their return intended, through definitions
-  that Charter supplies, or are they let go? This is the one question
-  here with a clock on it. It is not a reason to hold Saving Grace, and
-  it is put through the dispatcher and not to Saving Grace's session.
+- **Q1. Which definition-driven capabilities do we require?** The
+  table below lists six things a definition could decide. For each it
+  gives what RC9 did and what the Saving Grace lane does at the pin, as
+  evidence. It is not a list of things to restore: that RC9 had a
+  layer does not show that the layer is needed, and one row was never
+  built at any state. The question for each row is whether the intended
+  domain needs a definition to decide it, and if so who supplies the
+  definition. It is brought to the Architect with the rest of the
+  Clockwork findings, by the Operator's disposition
+  ([section 13](#13-dispositions-received-after-the-page-was-written)).
+  It is not a reason to hold Saving Grace, and it is put through the
+  dispatcher and not to Saving Grace's session.
 - **Q2. The Orchestrator repository.** Keep it as a driver for one
   Mission, keep it as a reference, or retire it? If it is kept, its
   policy declaration and its review verdict are the two things to look
   at first.
 - **Q3. One record for the small end and the large end.** Should an Op
   and a Mission's work be recorded by the same means?
+
+**Evidence for Q1.** **[Observed]** in the two evidence columns, from
+[section 3](#3-core-as-it-is). The first column is this page's wording
+of a capability, **[Interpretation]**, and asserts no requirement.
+
+| A definition could decide | Released RC9 | Saving Grace lane at the pin |
+|---|---|---|
+| What a step does | Step contracts, as data | The step's name |
+| The order of steps, beyond a sequence | An authored graph with dependencies | A strict sequence |
+| Which workflow a Mission follows | A Mission selects a workflow; a project can override it; initial and terminal actions are declared | No workflow mechanism |
+| Which check runs on which lifecycle move | One gate bound to its edge by pack data, through a registry of named handlers | The same gate, bound by a constant |
+| Which definition a run in flight uses | A run template frozen and hashed per Mission | A definition recorded in the Mission as the only source; its digest is recorded and not checked against drift |
+| The lifecycle's states and moves | Fixed in code | Fixed in code |
 
 **Evidence for decisions already open.**
 
@@ -836,23 +868,64 @@ evidence for decisions that are already open, and is listed as that.
 | [Who answers for an Undertaking and who accepts a result](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result) | Section 4: a program can assert a review verdict through Core's interface on an agent's exit code, under one actor for implementer and reviewer |
 | [Who holds the legality of a change of standing](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing) | Sections 3.3 and 5: the Events table decides whether a backward move is recorded as forced |
 
-**Observations for Core's maintainers.** Read from code at the pins and
-not run. They are given to the dispatcher for the Operator to route,
-and are not sent to the Saving Grace session. Three concern code that
-is the same at rc9 and that Saving Grace does not touch.
+**Observations for Core's maintainers.** Sorted on 20 December as the
+Operator asked
+([section 13](#13-dispositions-received-after-the-page-was-written)).
+The first group was sent to the dispatcher for the Operator to judge.
+The other two are held here. None was sent to the Saving Grace session.
 
-- **[Hypothesis]** The path `planned` to `blocked` to `in_progress`
-  may reach implementation without the claim and dependency checks. A
-  delegate read it as an unintended bypass and did not check the tests.
-- The doctor's advice for a stale claim names a move that the state
-  machine does not allow without force.
-- The Orchestrator's closing message, its README's configuration file
-  and its policy declaration, as in section 4.
-- On the lane only: the contract ledger's `2.0.0` entry is rewritten
-  where a new entry could have been added, so two breaking changes
-  would share one version; and a test in the specification edits the
-  project's copy of a definition, where the "next" loop re-reads the
-  Mission's own.
+*Demonstrated, and of consequence in a journey Core documents.*
+
+- **[Reproduced]** **A dependency check can be walked around without a
+  recorded override.** With the released RC9, a work package whose
+  dependency is still `planned` is refused the moves to `claimed` and
+  to `in_progress`. Moved to `blocked` and then to `in_progress`, it is
+  accepted, with no force recorded, and both validators pass. It stops
+  at the next gate: the move to `for_review` is refused for want of a
+  recorded claim. So no work reaches review without a recorded force.
+  The same cause strands a work package that was blocked while still
+  `planned`, which is a legitimate case. The transcript is on
+  [the evidence page](./execution-traces.md#reproduction-with-the-released-rc9).
+  **[Interpretation]** A real gap in the record, and bounded. Whether
+  it matters for 4.0.0 is the Operator's to say.
+- **[Verified]**, not run. **The Orchestrator declares no dangerous
+  flags to Core and launches tools with the flags Core bans.** Its own
+  tests assert the flags are on the command line. Core checks only what
+  is declared ([section 4](#4-the-orchestrator-as-it-is)). This belongs
+  in this group only if the Orchestrator is part of a supported
+  journey. **[Observed]** RC9's documentation calls the external
+  orchestrator "the supported automation model", names
+  `spec-kitty-orchestrator`, and ships a quickstart tutorial marked
+  active; its security position calls it optional. Whether that is a
+  4.0.0 commitment is not this page's to say. Only the pinned source,
+  version 0.1.3, was read; the latest published package is 0.1.2.
+
+*Plausible and not reproduced.*
+
+- **[Hypothesis]** Accepting or consolidating a Mission that the
+  Orchestrator drove would be refused as reviewed by its own
+  implementer. Not attempted: it needs an Orchestrator run, and
+  installing it is outside the commission.
+- **[Hypothesis]** The lane's removal of the governance package may
+  stop the Orchestrator's verbs in a project where no Charter supplies
+  a Mission Type. Not established.
+
+*Drift and discrepancies.*
+
+- **[Reproduced]** The doctor's advice for a stale claim is to move it
+  back to `planned`. RC9 refuses that move: `planned` is not reachable
+  from `claimed`. The refusal was reproduced; the advice was read in
+  code.
+- The Orchestrator's closing message names a command that does not
+  exist, and its README names a configuration file that the code does
+  not read, as in [section 4](#4-the-orchestrator-as-it-is).
+- Core's page on Mission Type resolution claims more than the code
+  does, as in [section 3.2](#32-how-a-mission-type-is-loaded-interpreted-and-bound).
+- On the lane only, which is in flight: the contract ledger's `2.0.0`
+  entry is rewritten where a new entry could have been added, so two
+  breaking changes would share one version; and a test in the
+  specification edits the project's copy of a definition, where the
+  "next" loop re-reads the Mission's own.
 
 ## 11. Dissent and what the review changed
 
@@ -990,9 +1063,10 @@ led. Neither is an outside review.
 
 ## 12. Limits
 
-- **Nothing was run.** Every statement about behaviour is a reading of
-  source. Statements marked **[Hypothesis]** in particular were not
-  tested.
+- **Almost nothing was run.** Every statement about behaviour is a
+  reading of source, except the two marked **[Reproduced]**, which were
+  tried once with the released RC9 in a scratch project after the page
+  was written. Statements marked **[Hypothesis]** were not tested.
 - **Three commits, no history.** Core was read at three pinned commits
   from a shallow clone. How it came to be so was not read.
 - **Saving Grace was moving and about a third done.** The lane is
@@ -1023,3 +1097,57 @@ led. Neither is an outside review.
   a repository.
 - **The Keystone exchange is one-way.** Keystone's side has not seen
   section 9.
+
+## 13. Dispositions received after the page was written
+
+**[Relayed]** On 20 December 2026 the dispatcher relayed the Operator's
+dispositions on this page. There is no first-hand record of them in
+this repository. In the Operator's words, as relayed:
+
+> Hold architectural discrepancies and candidate limitations until the
+> research lands and we can assess them coherently against Keystone and
+> the intended domain allocation.
+>
+> Escalate demonstrated, consequential defects affecting supported
+> consumer journeys promptly. Do not defer genuine integrity issues
+> merely because their discovery occurred during architectural
+> research.
+>
+> Bring Q1 to the Architect together with the Clockwork findings.
+> Assess which definition-driven capabilities we actually require,
+> rather than assuming that RC9's implementation or its feature set
+> must be restored.
+
+**What changed in the page.** **[Self-attested]**
+
+- [Q1](#10-questions-reserved-for-the-architect) now asks which
+  definition-driven capabilities are required, with a table of evidence
+  per capability. It no longer asks whether RC9's layers return.
+- The short answer and the two readings of
+  [section 8](#8-alternatives-for-existing-machinery) no longer say
+  that one reading has a clock on it, or that anything will be wanted
+  back. The reviewer's dissent in
+  [section 11](#11-dissent-and-what-the-review-changed) is quoted as it
+  was written.
+- The observations for Core's maintainers are sorted into three groups.
+  The first group went to the dispatcher. The findings for Keystone in
+  [section 9](#9-findings-for-operation-keystone) and the comparison of
+  [section 5](#5-responsibility-and-capability-comparison) are held,
+  not routed.
+
+**What was run.** **[Self-attested]** The dispatcher allowed a cheap
+reproduction "with RC9 in a scratch project; nothing in production
+repositories". One was made, in the session's scratch directory, in a
+new git repository with one Mission and two work packages. It used the
+installed Spec Kitty CLI 4.0.0rc9 and nothing from the examined
+checkouts. No finding beyond the two marked **[Reproduced]** rests on
+it. The Orchestrator was not installed or run.
+
+**The unit of work.** **[Self-attested]** The reproduction and the
+message to the dispatcher were made before the Op for this revision was
+opened, after the page's own Op had closed. That part is disclosed here
+as work outside an Op. The edits to this page and to the evidence page
+were made under an Op of their own.
+
+**Review.** These additions were not reviewed by anyone but their
+author.

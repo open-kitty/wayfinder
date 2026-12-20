@@ -1230,10 +1230,90 @@ the report found the claim true at that state.
 | `built-in.source.yaml` is tracked and ships in the wheel | `lane:packs/README.md` | | | does not hold: file deleted | lane tree |
 | "never against a manifest looked up by mission-type name" | `lane:src/runtime/next/runtime_bridge_io.py::gather_artifact_presence` comment | | | true for manifests; `evaluate_guards_strict` still prefers a chain chosen by type name (line 891) | — |
 
+## Reproduction with the released RC9
+
+Added on 20 December 2026, after the page was compiled, by the
+coordinating session. **[Reproduced]** means: run once with the
+installed Spec Kitty CLI 4.0.0rc9, in a new git repository in the
+session's scratch directory. Nothing from the examined checkouts was
+run, and no examined repository was touched.
+
+**Setup.** `spec-kitty init`, then a software-dev Mission with two work
+packages, WP02 declaring `dependencies: [WP01]`. After
+`agent mission finalize-tasks`, both were `planned`.
+
+**Control, in a copy of the project.**
+
+| Command | Result |
+|---|---|
+| `agent tasks move-task WP02 --to in_progress` | refused, `invalid_transition`: "Transition planned -> claimed blocked: unsatisfied dependencies (force with reason to override)" |
+| `agent tasks move-task WP02 --to claimed` | refused, the same message |
+
+**The path through `blocked`.** No `--force` on any command.
+
+| Step | Command | Result |
+|---|---|---|
+| 1 | `agent tasks move-task WP02 --to blocked --note probe` | success: `planned` to `blocked` |
+| 2 | `agent tasks move-task WP02 --to in_progress` | success: `blocked` to `in_progress`. The event records `force: False`, reason "move-task: blocked -> in_progress". In `status.json`, WP01 is `planned`, WP02 is `in_progress`, `force_count` 0 |
+| 3 | `agent tasks validate-workflow WP02` | `"valid": true`, no errors, no warnings |
+| 4 | `agent status validate` | "Result: PASS" |
+| 5 | After a commit and `mark-status T002 --status done`: `agent tasks move-task WP02 --to for_review` | refused: "no implementation commit since claim in the repository root checkout beyond <no recorded claim base>. Commit the work first, or pass --force" |
+
+**Read against the source at rc9 `5876f31f`.**
+
+- `src/specify_cli/status/wp_state.py` l.644-656: `BlockedState`
+  allows `in_progress` and `canceled`, and defines no guard.
+- `tests/specify_cli/status/test_wp_state.py` l.700-722: the
+  dependency guard is tested on two "entry edges" only, `planned` to
+  `claimed` and `claimed` to `in_progress`, as FR-012 of the
+  fsm-write-path-integrity Mission.
+- The same test file lists `blocked` to `in_progress` as a legal move
+  (l.657), and `tests/specify_cli/cli/commands/agent/test_tasks_transition_core.py`
+  l.631 names `--to in_progress` as the way to resume from `blocked`.
+  So the move is intended. No test was found that applies the
+  dependency or claim checks to it.
+
+**The doctor's advice, in the control copy.**
+
+| Command | Result |
+|---|---|
+| `agent tasks move-task WP01 --to claimed` | success |
+| `agent tasks move-task WP01 --to planned --note "release claim"` | refused: "'planned' is not reachable from 'claimed'. Legal targets from 'claimed': --to blocked, --to canceled, --to in_progress." |
+
+`src/specify_cli/status/doctor.py::check_stale_claims` advises
+releasing a stale claim by moving it back to `planned` (read in code,
+l.257; the doctor was not run).
+
+**The Orchestrator's declared policy, re-read.** **[Verified]**, not
+run. Orchestrator `55df93b1`:
+
+- `src/spec_kitty_orchestrator/cli/main.py` l.37-46 declares
+  `dangerous_flags=[]` and `network_mode="none"`.
+- `agents/claude.py` l.26 passes `--dangerously-skip-permissions`;
+  `agents/codex.py` l.26 `--full-auto`; `--yolo` in `gemini.py` l.31,
+  `qwen.py` l.25, `kilocode.py` l.25, `copilot.py` l.43 and `letta.py`
+  l.28.
+- `tests/test_agent_invokers.py` l.35, l.43 and l.123 assert those
+  flags are in the command line.
+- Core rc9 `src/specify_cli/orchestrator_api/envelope.py` l.327-334:
+  `BANNED_FLAGS` holds `--full-auto`, `--yolo`,
+  `--dangerously-bypass-approvals-and-sandbox` and
+  `--dangerously-skip-permissions`. Line 461 rejects one only when the
+  caller declares it.
+- Core rc9 `docs/guides/how-to/collaboration/run-external-orchestrator.md`
+  l.19: "This is the supported automation model". It names
+  `spec-kitty-orchestrator`.
+  `docs/guides/tutorials/orchestrator-quickstart.md` is marked
+  `doc_status: active`. `SECURITY-POSITION.md` l.9 says autonomous
+  orchestration "is optional".
+- The package index lists 0.1.2 as the latest published version. The
+  pin is 0.1.3. Version 0.1.2 was not read.
+
 ## What was not established
 
-- **Nothing was run.** Every behaviour on this page is read from code:
-  refusals, exit codes, traces and compatibility. No tests were run.
+- **Almost nothing was run.** Every behaviour on this page is read from
+  code, except the section above: refusals, exit codes, traces and
+  compatibility. No tests were run.
 - **Events 12.x.** main pins `spec-kitty-events>=12.0.0,<13`; no 12.x
   source was available. Every Events-side statement (L6, L7, the wire
   force rule) holds for rc9 and the lane only.
