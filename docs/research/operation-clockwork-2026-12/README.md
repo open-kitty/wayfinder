@@ -59,6 +59,7 @@ separate from the session and not independent of it
 | [The original commission, as relayed](./original-commission.md) | Added once it was recovered: the commission of 20 December, which this record covers only in part |
 | [Implementation archaeology](./implementation-archaeology.md) | The second part of the commission: whether Core and the Orchestrator are a suitable foundation, with a comparison, a candidate model, alternatives, findings for Operation Keystone and questions for the Architect |
 | [Core and the Orchestrator as they are](./execution-traces.md) | The evidence for the second part: Core at three pinned states, four execution traces, the lifecycle representations, the Orchestrator |
+| [Debrief of the implementation archaeology](./archaeology-debrief.md) | A short reading of the second part for the Operator and [the navigator] |
 
 **Labels.** Each claim says what it rests on.
 
