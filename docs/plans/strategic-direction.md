@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -126,6 +126,10 @@ The [direction of 12 December](../context/architect-direction-2026-12-12-sense-m
   [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026).
 - **Release planning unchanged.** "No change to the 4.0/5.0 release
   planning is authorised." See [the Legacy release](#the-legacy-release).
+  **Superseded** by [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10),
+  section 4 (16 December 2026), and on 19 December 2026: 4.0.0 is the Core CLI release,
+  Charter integration gates it, and "The successor release version is not
+  predetermined" (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 to A3).
 
 The Architect has also named the
 [Sense-making meta model](../context/sense-making-meta-model.md) as a
@@ -370,6 +374,15 @@ the successor. The Architect has confirmed the first: Legacy qualification
 stays separate, and release decisions remain the Architect's.
 
 ### The Legacy release
+
+> [!NOTE]
+> **Superseded in part, kept as history.** The 4.0/5.0 assumption below
+> was overtaken by [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10), section 4 (one evolving product line,
+> RC9 its baseline; accepted on 16 December 2026), and by the Architect's
+> [answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md): "4.0.0 refers to the Core CLI
+> release" (A1); "Successful Charter integration is a release gate for
+> Core 4.0.0" (A2); "The successor release version is not predetermined"
+> (A3). The text below is unchanged.
 
 The release planning assumption is a stabilised Core 4.0 after Legacy
 qualification, and a later 5.0 with Charter integration. The Architect
