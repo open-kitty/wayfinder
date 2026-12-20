@@ -1309,6 +1309,17 @@ run. Orchestrator `55df93b1`:
 - The package index lists 0.1.2 as the latest published version. The
   pin is 0.1.3. Version 0.1.2 was not read.
 
+**What became of the two.** **[Relayed]** by the dispatcher on 20
+December 2026.
+
+- The path through `blocked` is filed, at the Operator's instruction,
+  as [open-kitty/spec-kitty#8382](https://github.com/open-kitty/spec-kitty/issues/8382).
+  This session did not file or read the issue.
+- Of the Orchestrator the Operator said: "It is not a 4.x commitment
+  yet." The declared policy is held as an integrity finding against the
+  Orchestrator, and Core's documentation above as a discrepancy with
+  that standing. Nothing is filed for either.
+
 ## What was not established
 
 - **Almost nothing was run.** Every behaviour on this page is read from

@@ -109,9 +109,10 @@ below.
   definition-driven capabilities are required. What RC9 had is evidence
   for that question. It is not a list of things to bring back.
 
-Nothing is proposed for building. Whether anything here is a 4.0.0
-matter is the Operator's to say: one defect was reproduced with the
-released RC9 after the page was written, and was sent on
+Nothing is proposed for building. One defect was reproduced with the
+released RC9 after the page was written and, as the dispatcher relays
+it, is filed at the Operator's instruction as
+[open-kitty/spec-kitty#8382](https://github.com/open-kitty/spec-kitty/issues/8382)
 ([section 13](#13-dispositions-received-after-the-page-was-written)).
 
 ## 1. The commission and the unit of work
@@ -841,7 +842,9 @@ evidence for decisions that are already open, and is listed as that.
 - **Q2. The Orchestrator repository.** Keep it as a driver for one
   Mission, keep it as a reference, or retire it? If it is kept, its
   policy declaration and its review verdict are the two things to look
-  at first.
+  at first. **[Relayed]** Since this was written the Operator has said
+  of it: "It is not a 4.x commitment yet." That gives its standing for
+  now and leaves the question open.
 - **Q3. One record for the small end and the large end.** Should an Op
   and a Mission's work be recorded by the same means?
 
@@ -871,10 +874,11 @@ of a capability, **[Interpretation]**, and asserts no requirement.
 **Observations for Core's maintainers.** Sorted on 20 December as the
 Operator asked
 ([section 13](#13-dispositions-received-after-the-page-was-written)).
-The first group was sent to the dispatcher for the Operator to judge.
-The other two are held here. None was sent to the Saving Grace session.
+The first two items were sent to the dispatcher for the Operator to
+judge, and his answers are recorded with them. Everything else is held
+here. None was sent to the Saving Grace session.
 
-*Demonstrated, and of consequence in a journey Core documents.*
+*Demonstrated, and filed.*
 
 - **[Reproduced]** **A dependency check can be walked around without a
   recorded override.** With the released RC9, a work package whose
@@ -886,19 +890,24 @@ The other two are held here. None was sent to the Saving Grace session.
   The same cause strands a work package that was blocked while still
   `planned`, which is a legitimate case. The transcript is on
   [the evidence page](./execution-traces.md#reproduction-with-the-released-rc9).
-  **[Interpretation]** A real gap in the record, and bounded. Whether
-  it matters for 4.0.0 is the Operator's to say.
+  **[Interpretation]** A real gap in the record, and bounded.
+  **[Relayed]** Filed at the Operator's instruction as
+  [open-kitty/spec-kitty#8382](https://github.com/open-kitty/spec-kitty/issues/8382),
+  with this reproduction. This session did not read the issue: its
+  access does not reach that repository's issues.
+
+*An integrity finding against the Orchestrator, held.*
+
 - **[Verified]**, not run. **The Orchestrator declares no dangerous
   flags to Core and launches tools with the flags Core bans.** Its own
   tests assert the flags are on the command line. Core checks only what
-  is declared ([section 4](#4-the-orchestrator-as-it-is)). This belongs
-  in this group only if the Orchestrator is part of a supported
-  journey. **[Observed]** RC9's documentation calls the external
-  orchestrator "the supported automation model", names
-  `spec-kitty-orchestrator`, and ships a quickstart tutorial marked
-  active; its security position calls it optional. Whether that is a
-  4.0.0 commitment is not this page's to say. Only the pinned source,
-  version 0.1.3, was read; the latest published package is 0.1.2.
+  is declared ([section 4](#4-the-orchestrator-as-it-is)). Only the
+  pinned source, version 0.1.3, was read; the latest published package
+  is 0.1.2.
+  **[Relayed]** The Operator, on the Orchestrator's standing: "It is
+  not a 4.x commitment yet." So this is not a defect in a supported
+  4.0.0 journey. It is held for the coherent assessment, and nothing is
+  filed.
 
 *Plausible and not reproduced.*
 
@@ -912,6 +921,12 @@ The other two are held here. None was sent to the Saving Grace session.
 
 *Drift and discrepancies.*
 
+- **[Observed]** RC9's documentation calls the external orchestrator
+  "the supported automation model" and names `spec-kitty-orchestrator`
+  (`docs/guides/how-to/collaboration/run-external-orchestrator.md`),
+  and ships an orchestrator quickstart marked active. Its security
+  position calls it optional. That disagrees with the standing the
+  Operator gives it, above. Held with the finding.
 - **[Reproduced]** The doctor's advice for a stale claim is to move it
   back to `planned`. RC9 refuses that move: `planned` is not reachable
   from `claimed`. The refusal was reproduced; the advice was read in
@@ -1129,11 +1144,25 @@ this repository. In the Operator's words, as relayed:
   back. The reviewer's dissent in
   [section 11](#11-dissent-and-what-the-review-changed) is quoted as it
   was written.
-- The observations for Core's maintainers are sorted into three groups.
-  The first group went to the dispatcher. The findings for Keystone in
+- The observations for Core's maintainers are sorted by how far each is
+  demonstrated. Two went to the dispatcher. The findings for Keystone in
   [section 9](#9-findings-for-operation-keystone) and the comparison of
   [section 5](#5-responsibility-and-capability-comparison) are held,
   not routed.
+
+**The Operator's answers on the two observations sent to him.**
+**[Relayed]** by the dispatcher, later the same day.
+
+- **The dependency check.** Filed at his instruction as
+  [open-kitty/spec-kitty#8382](https://github.com/open-kitty/spec-kitty/issues/8382),
+  with the reproduction. This session did not file it and did not read
+  it.
+- **The Orchestrator.** In his words: "It is not a 4.x commitment yet."
+  The dispatcher's reading, which this page follows: the declaration
+  mismatch is recorded as an integrity finding against the
+  Orchestrator, Core's documentation as a discrepancy with that
+  standing, both are held for the coherent assessment, and nothing is
+  filed.
 
 **What was run.** **[Self-attested]** The dispatcher allowed a cheap
 reproduction "with RC9 in a scratch project; nothing in production
@@ -1147,7 +1176,8 @@ it. The Orchestrator was not installed or run.
 message to the dispatcher were made before the Op for this revision was
 opened, after the page's own Op had closed. That part is disclosed here
 as work outside an Op. The edits to this page and to the evidence page
-were made under an Op of their own.
+were made under an Op of their own, and the Operator's answers above
+were recorded under a further one.
 
 **Review.** These additions were not reviewed by anyone but their
 author.
