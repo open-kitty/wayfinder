@@ -31,9 +31,10 @@ separate from the session and not independent of it
 
 > [!WARNING]
 > **The scope is a working reading, not a confirmed one.** The original
-> commission for Operation Clockwork was not found, and the
-> dispatcher's confirmation of the reading had not arrived when this
-> was written. The evidence on the four external systems does not
+> commission for Operation Clockwork was unavailable: it was given in
+> Cloud Kitty, the dispatcher does not hold it, and it was not found
+> where searched. The dispatcher's confirmation of the reading had not
+> arrived when this was written. The evidence on the four external systems does not
 > depend on the reading. Sections 4, 6 and 8 do, and would need redoing
 > if the question was another one
 > ([section 2](#2-the-question-as-researched)).
@@ -212,6 +213,22 @@ takes the cautious course on each: activation is treated only as it
 arises from the four systems; options are laid out and no relationship
 is recommended as a decision; the Cloud Kitty arrangement is used as
 evidence, labelled; ADR-0009 is read as the record of that number.
+
+**The Operator's instruction to open the pull request.**
+**[Self-attested]** With the record written and pushed, the research
+session asked, in its own conversation: "Shall I open the draft pull
+request for Operation Clockwork on Wayfinder now, on the unconfirmed
+working reading?" The Operator answered there, first-hand: "yes". The
+session then opened
+[pull request 103](https://github.com/open-kitty/wayfinder/pull/103).
+No public record shows the exchange; it is the session's account of an
+instruction it received directly, not by relay.
+
+That instruction allows the record to be published on the working
+reading. **It is not a confirmation that the reading is the question
+that was meant**, and the record does not treat it as one. Scoping
+answers that the dispatcher relayed after the pull request was opened
+are not reflected here.
 
 ## 3. Method, evidence standing and independence
 
@@ -662,9 +679,10 @@ none is proposed for decision here.
 architectural coherence (`open-kitty/spec-kitty-charter`, branch
 `op/keystone-charter-coherence` at `64f2002da`,
 `docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md`).
-**[Verified]** It predates the addendum. Its open decisions D1 to D13
-belong to the Architect and the Operator. This record decides none and
-contradicts none.
+**[Verified]** It predates the addendum. The commission says its open
+decisions D1 to D13 "belong to the Operator"; Keystone's own table
+addresses most of them to the Architect, a role the Operator also
+holds. This record decides none and contradicts none.
 
 | Keystone decision | How Clockwork bears on it **[Interpretation]** |
 |---|---|
@@ -867,7 +885,11 @@ list where the sources led".
 ## 10. Limits
 
 - **The question is a working reading.** The original commission was
-  not found, and the dispatcher's confirmation had not arrived.
+  unavailable: given in Cloud Kitty, not held by the dispatcher, and
+  not found where searched. The dispatcher's confirmation had not
+  arrived. The Operator's instruction to open the pull request on the
+  reading is not a confirmation of it
+  ([section 2](#confirmation-of-the-reading)).
 - **Public sources only.** Nothing was run. Behaviour was read, not
   observed. Limits specific to each system are on
   [the external-systems page](./external-systems.md#what-was-not-established).

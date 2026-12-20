@@ -20,6 +20,11 @@ built, run or integrated: every finding comes from reading public
 documentation and source at the revisions below. Part of
 [Operation Clockwork](./README.md).*
 
+*The original commission for Operation Clockwork was unavailable, and
+the operation's question is a working reading
+([the record's warning](./README.md#2-the-question-as-researched)). The
+findings on this page do not depend on that reading.*
+
 ## How to read this page
 
 **Pinned revisions.** All four were read from public Git repositories.
