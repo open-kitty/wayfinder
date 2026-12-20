@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Service distribution for the 4.0.0 release
 description: "Which consumer journeys of Spec Kitty 4.0.0 need service artefacts, how Charter and Events distribute today, and what a usable 4.0.0 distribution journey requires (Core issue 8363). Evidence and proposals, not decisions."
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, distribution, provisioning, product-composition, core, charter, events, release, open-questions]
@@ -14,6 +14,7 @@ related:
   - adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional
   - architecture/candidate-realisations
   - architecture/logical-architecture
+  - context/architect-rulings-2026-12-20-outstanding-decisions
 ---
 
 # Service distribution for the 4.0.0 release
@@ -39,6 +40,14 @@ corroboration ([limits](#limits)).*
 > - option D's rejection.
 >
 > Both are marked where they appear.
+>
+> **Ruled again on 20 December 2026.** The Architect gave rulings on the
+> four decisions, directly to the Wayfinder landing session. They are
+> quoted in
+> [The Architect's rulings of 20 December 2026](#the-architects-rulings-of-20-december-2026),
+> with what follows for this record's proposals and options. They confirm
+> the answers of 19 December and refine two points: the composition
+> record and the Charter #773 question.
 
 ## The question
 
@@ -241,8 +250,8 @@ provisioning service, and service-specific implementation knowledge in Core.
 | Option | What it is | Reading |
 |---|---|---|
 | **A. A documented, composed journey with consumer-facing release evidence** | Core's install guide gains a "Spec Kitty with Charter" journey. It installs `spec-kitty-cli[charter]` from the index, follows Charter's own release or install guide for the service (Java 25, jar, packs), and points Core at the service. The release checks what a consumer gets: the CLI and the `charter` extra install from the index, and the CLI runs with no service. | **Proposal**, for 4.0.0. It uses only existing mechanisms: the index, the owners' releases, and the pointer and env of #8334. It adds no machinery. |
-| **B. A composition manifest** | Each Spec Kitty release states which component releases were qualified together (Charter service tag, contract and client version, Open Packs release, Events release), as data in the release notes or a release asset. | **Hypothesis**: useful for reproducible provisioning, which the 14 December Q6 closeout asks for ("Preserve independent releases, reproducible provisioning"). It is a product-composition artefact, not Core execution knowledge. It needs a ruling on where it lives. |
-| **C. A composed install script** | A script that runs each owner's installer in turn. | **Interpretation**: premature. There is no owner installer to compose yet. Charter M1 comes first. |
+| **B. A composition manifest** | Each Spec Kitty release states which component releases were qualified together (Charter service tag, contract and client version, Open Packs release, Events release), as data in the release notes or a release asset. | **Hypothesis**: useful for reproducible provisioning, which the 14 December Q6 closeout asks for ("Preserve independent releases, reproducible provisioning"). It is a product-composition artefact, not Core execution knowledge. It needs a ruling on where it lives. **Ruled on 20 December**: product composition in the spec-kitty repository, in existing release records and qualification evidence; no separate compatibility infrastructure ([rulings](#decision-4-the-composition-manifest)). |
+| **C. A composed install script** | A script that runs each owner's installer in turn. | **Interpretation**: premature. There is no owner installer to compose yet. Charter M1 comes first. **Ruled on 20 December**: an installer is not a 4.0.0 prerequisite ([rulings](#decision-3-the-charter-installation-arrangement)). |
 | **D. Core or the index distributes jars or natives** | Listing service binaries on the release index, or a Core command that installs Charter or Events. | **Interpretation** (as first written): rejected, because it would recreate the companion under another name. **Corrected by answer E**: "Do not categorically prohibit distribution of JARs, native executables or other service artefacts." Read now as *not needed for 4.0.0; not prohibited*. Any such distribution waits for an established consumer need (answer A3). |
 
 ## Decisions for the Architect
@@ -333,6 +342,148 @@ sha256 `6a14f6cb…9f2df8`); the conversation itself was not read.
 - **Not 4.0.0:** Events service integration, any installer, service
   lifecycle management, a composition manifest, and pinning or bundling
   without a consumer need.
+
+## The Architect's rulings of 20 December 2026
+
+**Decision.** The Architect gave these rulings on 20 December 2026,
+directly to the Wayfinder landing session of Operation Cloud Kitty, under
+the heading "#96 — Distribution". The session received them first-hand.
+They are recorded in the
+[source record of 20 December](../../context/architect-rulings-2026-12-20-outstanding-decisions.md).
+The Architect asked that this record be reconciled with "the Operator's
+existing rulings", and stated them as follows. Each ruling is quoted
+verbatim and paired with the decision it answers.
+
+### Decision 1: the 4.0.0 guarantee
+
+> "A documented and qualified governed journey using the released Charter
+> service is a 4.0.0 prerequisite."
+
+- **Agrees with** answer A2 of 19 December ("Governed undertaking
+  execution against an actual released Charter service. A documented and
+  qualified consumer journey for connecting Core to Charter") and with
+  proposed ADR-0011, section 5.
+- **What follows.** Option A stands as the 4.0.0 journey. The question
+  "Is that journey release-gating?" is answered: yes.
+- **Read with.** The Forward Bearings disposition of 20 December holds
+  that "A pinned, published Charter release candidate is acceptable for
+  qualifying Core 4.0.0"
+  ([source record](../../context/architect-disposition-2026-12-20-forward-bearings.md)).
+  This record does not decide whether "the released Charter service"
+  includes such a candidate. It reads the two together and leaves the
+  reading to the Architect.
+
+### Decision 2: write-service distribution
+
+> "Events write-service integration and distribution may follow in a
+> subsequent release."
+
+- **Agrees with** answer A3 ("successor work and does not gate 4.0.0";
+  "The successor release version is not predetermined").
+- **What follows.** Write-service distribution is successor work,
+  coupled to the write-service cut-over (Core #6195) as proposed. The
+  guard stays as corrected by A3: no acquiring, pinning or bundling of
+  service artefacts without an established consumer need.
+
+### Decision 3: the Charter installation arrangement
+
+> "A dedicated installer is not a 4.0.0 prerequisite. A documented,
+> qualified manual journey is sufficient."
+
+> "Charter owns Pack registration and governance establishment. Recover
+> the precise outstanding question in Charter #773."
+
+- **Agrees with** answer B4 ("A documented and qualified manual Charter
+  installation journey is sufficient for 4.0.0. An installer is desirable
+  but is not a release gate") and with proposed ADR-0011, section 4.
+- **What follows.** Charter M1, or an equivalent installer, is not on the
+  4.0.0 path. Option C (a composed install script) stays premature and
+  is not commissioned.
+- **Ownership.** The ruling places pack registration and governance
+  establishment with Charter. That matches B5 ("The standard Charter
+  installation journey should acquire and register the foundation pack by
+  default") and leaves product composition able to *initiate*
+  registration through Charter's capabilities (B5, B6). The 14 December
+  Q6 allocation that Charter #773 still states, the aggregator's
+  "initiation of offering registration", is read with this as initiation,
+  not ownership ([tensions](#tensions-and-challenges)).
+
+**The outstanding question in Charter #773, recovered.** *Evidence:*
+open-kitty/spec-kitty-charter issue 773 and its comment of 19 December
+2026 (Op `01MA89ESXGH5H07ZSPCVXYYF3A`, read at Charter `main`
+`956ec7184`), read through the API on 20 December 2026; the issue was last
+updated at 2026-12-19T23:20Z.
+
+- **The issue.** #773 asks for Charter ADR-0065 D3 to be reconsidered.
+  D3 reads: "The `pack_level` of the staged pack must be `org` or
+  `project`; built-in is read-only (`409 registration_conflict`)." It
+  refuses registration of built-in-level packs. Seven of the nineteen Open
+  Packs packs are built-in level, `foundation` among them. The
+  development packs at org level depend on them.
+- **Already excluded.** Option 4, keeping D3 and placing files, is
+  excluded by Q5 of 14 December ("no second provisioning path").
+- **No ruling is recorded** on #773.
+- **What the ownership ruling settles.** Charter owns registration. It
+  does not answer the six questions the comment puts:
+  1. Is D3 amended by separating the level from writability (Option 1)?
+     Or is it superseded with a renamed level, for example `foundational`
+     (Option 2)?
+  2. May a foundational pack be uninstalled (sub-choice 1b)?
+  3. Is a digest required for foundational sources (sub-choice 1a)?
+  4. Does Charter carry explicitly configured first-start provisioning
+     itself (Option 3)? Or does the aggregator call `POST /packs` after
+     start, with B6's guarantees stated for the aggregator?
+  5. A replacement release may add must-have items or locks to an
+     activation's closure. Is the impact report enough, or is explicit
+     confirmation needed?
+  6. Do files placed by a deployer remain a supported route?
+- **Needs the Architect's judgement: question 4.** The ownership ruling
+  bears most directly on this question: who initiates first-start
+  provisioning. B6 already says that "The standard distribution may
+  configure foundation-pack registration on first startup, provided this
+  does not become an intrinsic requirement of the Charter service". It
+  also says that "The precise implementation remains a solution-design
+  decision". This record does not infer an answer from either ruling.
+  Questions 1 to 3, 5 and 6 are Charter's design questions under its own
+  governance, unless the Architect takes them.
+
+### Decision 4: the composition manifest
+
+> "The responsibility for recording which released components have been
+> qualified together belongs to product composition and distribution,
+> currently allocated to the Spec Kitty repository. Use existing release
+> records and qualification evidence. No separate compatibility
+> infrastructure is commissioned."
+
+- **Agrees with** answer C8 ("desirable for composed product offerings";
+  "not a mandatory artefact for every Core CLI release, nor a new
+  prerequisite for 4.0.0") and with the repository's product-composition
+  role in proposed ADR-0011, section 2.
+- **Refines option B.** The owner is product composition and distribution
+  in the spec-kitty repository, not the Core execution capability. The
+  record is kept in existing release records and qualification evidence,
+  for example the release notes and the qualification record of the
+  governed journey.
+- **No longer proposed.** A separate manifest file, a dedicated release
+  asset, or any other compatibility infrastructure ("No separate
+  compatibility infrastructure is commissioned"). Option B's "or a release
+  asset" is read accordingly.
+
+### The 4.0.0 boundary for #8363, after both sets of rulings
+
+The [interpretation above](#the-architects-answers-19-december-2026)
+stands, with two changes:
+
+- **Gates 4.0.0.** A documented, qualified governed journey with the
+  released Charter service and a manual Charter installation.
+- **Not 4.0.0.** Events write-service integration and distribution; any
+  installer; separate compatibility infrastructure.
+- **Recorded, without new machinery.** Which component releases were
+  qualified together, in the spec-kitty repository's existing release
+  records and qualification evidence.
+- **Open, and outside #8363.** The ruling on Charter ADR-0065 D3 (#773).
+  Without it, the standard installation journey cannot register the
+  foundation pack through Charter's own provisioning.
 
 ## Proposed closure of #8363 (proposals)
 
