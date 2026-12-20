@@ -420,11 +420,24 @@ Each can be accepted, changed or refused on its own. Once one is
 accepted, it is applied to the named page in a separate change, with the
 Architect's ruling as its source.
 
+## Review
+
+A reviewer subagent (reviewer-renata lens) was started by this session
+after the draft was written. It saw the draft page, the Operator's
+assignment and answers 2 to 5 as relayed, and the Clockwork record; it
+was given no summary of this session's conclusions. It checked first-hand
+every quoted current text and anchor against the pages on disk, the three
+meanings of R-1, and the governance limits, and read the proposed wording
+against each answer. It found two must-fixes (P4.1's definitions
+contradicted "not mutually exclusive"; an ADR was misattributed) and
+several should-fixes, all folded in. It shares this session's model and
+its brief was written by this session, which chose what it was shown.
+
 ## Limits
 
 - The Operator's answers reached this session through the dispatcher.
   This session did not see them first-hand. Their source record was not
-  yet on `main` when this page was written.
+  yet on `main` when this page was written; it is in pull request 109.
 - Only the passages named in Clockwork's section 8 and in the assignment
   were reconciled. A wider search for "further Undertaking", "status
   contract" and "integration" in research records was not made; those
