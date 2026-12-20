@@ -33,3 +33,14 @@ related:
   links the procedure
   [`commission-by-reference`](https://github.com/open-kitty/open-packs/blob/71814e0f1eb17c7c8dcbc2da14cd74ab1759f125/packs/foundation/procedures/commission-by-reference.procedure.yaml)
   at the same commit, instead of naming the then-open pull request.
+
+## Review at landing
+
+Reviewed by the landing session on 20 December 2026, in proportion to the
+change: it checked that `71814e0` is on Open Packs' `main` and that the
+pinned procedures exist there. The Architect's ratification of 5 December
+2026 settled the contents of `AGENTS.md` as the pointer to the ways of
+working and two guardrails. The Architect approved adding this pointer in
+the landing session on 20 December 2026. The handbook habit stays
+**Candidate**, and every page stays `draft`. This section approves nothing
+beyond that.
