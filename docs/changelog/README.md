@@ -13,11 +13,11 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-20 — Keystone D1 to D4: recorded and challenged](./2026-12-20-keystone-d1-d4.md)
 - [2026-12-20 — Operation Keystone × Clockwork: the Operator's handover recorded](./2026-12-20-keystone-clockwork-handover.md)
 - [2026-12-20 — Operation Clockwork: debrief of the implementation archaeology](./2026-12-20-operation-clockwork-archaeology-debrief.md)
 - [2026-12-20 — Clockwork reconciliation applied](./2026-12-20-clockwork-reconciliation-applied.md)
 - [2026-12-20 — Operation Clockwork reconciliation: proposed reference amendments](./2026-12-20-clockwork-reconciliation.md)
-- [2026-12-20 — Keystone D1 to D4: recorded and challenged](./2026-12-20-keystone-d1-d4.md)
 - [2026-12-20 — G-11: the dispositions of 20 December recorded and reconciled](./2026-12-20-g11-dispositions.md)
 - [2026-12-19 — Establishing governance with a team: research for G-11](./2026-12-19-establishment-by-interview.md)
 - [2026-12-20 — The last two release statements: one corrected, one put to the Architect](./2026-12-20-deferred-release-statements.md)
