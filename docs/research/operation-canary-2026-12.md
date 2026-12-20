@@ -163,18 +163,39 @@ guidance and bind nothing.
 
 ## What the Operator decided
 
-On 20 December 2026 the Operator gave a disposition of seven points for
-Charter's practice, kept as relayed in its
+On 20 December 2026 the Operator gave a disposition for Charter's
+practice. It is kept verbatim, as relayed, in its
 [source record](../context/architect-direction-2026-12-20-canary-mutation-signal.md).
-In brief: a monthly owned review Op preceded by a full sweep; targeted
-mutation testing permitted where it yields meaningful evidence, not
-mandatory; the full sweep report-only, with its missing-report failure
-kept, numeric floors retired as blocking gates, and storage kept in the
-sweep; a measurement scope that credits cross-module and contract tests
-to be investigated; existing reports and light triage first; the storage
-integrity and profile inheritance remediation commissioned; minor
-findings to contextual triage. Its closing words: "The objective is
-Charter's engineering integrity, not its mutation score."
+It opens: "Its findings substantiate the utility of mutation testing when
+accompanied by contextual examination and engineering judgement." In
+brief:
+
+- a monthly owned review Op, preceded by a full sweep, with the cadence
+  reviewed after several cycles;
+- targeted mutation testing permitted where it gives meaningful evidence,
+  not mandatory and not definition-of-done; Canary's local runs accepted
+  as proportionate;
+- the full sweep report-only: the missing-report failure and informative
+  statistics kept, numeric floors retired as blocking gates, storage kept
+  in the sweep because R5's justification is contradicted;
+- a measurement scope that credits cross-module and contract tests to be
+  investigated, with no blanket exclusions of code not shown to be
+  qualified;
+- existing reports and light human-readable triage first; deltas,
+  equivalence suppression and other machinery only on a demonstrated need;
+- the storage-integrity and profile-inheritance remediation commissioned,
+  scoped by behavioural guarantees, not mutant kills;
+- minor findings to contextual triage; the possibly redundant
+  implementation and typed factories to Operation Keystone (its
+  [assessment](https://github.com/open-kitty/spec-kitty-charter/blob/64f2002da1a1241fd57e33034a7aacec197c4e90/docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md)
+  at `64f2002`, as evidence); no coverage manufactured for machinery not
+  justified;
+- Charter PR #817 and ADR-0062 to be reconciled with it, and the 4.0.0
+  critical path not to be expanded by these changes.
+
+Its closing words: "The objective is to improve Charter's engineering
+integrity, not its mutation score." It is also the disposition that
+commissioned this page.
 
 It is the Operator's direction on how Charter's work is done
 ([glossary](../context/glossary.md#responsibility-and-authority)). This
@@ -194,5 +215,6 @@ Charter or its workflows was changed by the session that wrote this page.
   own records will.
 - **The 20 November ban and research Ops.** Canary ran PIT locally and
   flagged that this could be a deviation if the ban covers research. The
-  disposition accepts Canary's local runs; it is not known to this page
-  whether it also settles the general case.
+  disposition restores targeted runs in research, implementation and
+  review, and accepts Canary's runs as proportionate. Whether it also
+  settles the general case for research Ops is for the Operator.

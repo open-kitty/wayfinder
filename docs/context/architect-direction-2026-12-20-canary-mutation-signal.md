@@ -1,6 +1,6 @@
 ---
 title: "Operation Canary: the Operator's disposition, as relayed"
-description: "The Operator's disposition of 2026-12-20 on Charter's mutation testing after Operation Canary, relayed by the Cloud Kitty Root Dispatcher."
+description: "The Operator's disposition of 2026-12-20 on Charter's mutation testing after Operation Canary, relayed verbatim by the Cloud Kitty Root Dispatcher."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context
@@ -15,50 +15,50 @@ related:
 # Operation Canary: the Operator's disposition, as relayed
 
 > [!NOTE]
-> **Source record, relayed.** The Operator's disposition of 20 December
-> 2026 on Operation Canary's findings. Its source, as the brief gives it:
-> "the Operator in the Cloud Kitty Root Dispatcher session, 20 Dec". The
-> Root Dispatcher passed it to the curator session that prepared this
-> page, in that session's brief, as seven numbered points and a closing
-> sentence. **The recording session did not receive it from the Operator
-> directly**, and the brief does not say whether the wording is the
-> Operator's own or the Dispatcher's summary. It is copied below
-> unchanged, except that its list is given as a numbered list.
+> **Source record, relayed verbatim.** The Operator's disposition of 20
+> December 2026 on Operation Canary's findings, given in the Cloud Kitty
+> Root Dispatcher's session. The Dispatcher first passed it, abridged, in
+> the brief of the curator session that prepared this page. It then
+> relayed the text below to that session as "the Operator's own words"
+> and asked that it be recorded verbatim. **The recording session did not
+> receive it from the Operator directly.** The text is copied unchanged,
+> except that it is set as paragraphs and a numbered list.
 >
 > **Standing.** It is the Operator's direction on how Charter's work is
 > done. Under the [glossary](./glossary.md#responsibility-and-authority),
 > such a ruling governs work in that environment, not what Wayfinder
-> intends; it decides no architectural question here and approves
-> nothing. It is not confirmed in a public record. What it acts on is
-> recorded as evidence in
+> intends. It decides no architectural question here and approves
+> nothing. It is not confirmed in a public record. Canary's findings, which
+> the disposition acts on, are recorded as evidence in
 > [Operation Canary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-canary-2026-12.md).
 >
-> **Terms in it.** "R5" is recommendation R5 of the Forward Bearings
-> addendum in Charter's repository. "Keystone" is named as given; this
-> page does not say what it refers to. This page is not edited to track
-> what Charter does with the disposition.
+> **Terms in it.** "Forward Bearings R5" is recommendation R5 of the
+> Forward Bearings addendum in Charter's repository. "Keystone" is
+> Operation Keystone, the Charter architectural-coherence investigation,
+> by the Dispatcher's account. Its assessment, as evidence:
+> [`keystone-architectural-coherence-2026-12-20.md`](https://github.com/open-kitty/spec-kitty-charter/blob/64f2002da1a1241fd57e33034a7aacec197c4e90/docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md) at `64f2002`
+> (branch `op/keystone-charter-coherence`). "PR #817" and "ADR-0062" are
+> Charter's. This page is not edited to track what Charter does with the
+> disposition.
 
 ## The disposition
 
-1. A monthly owned review Op, preceded by a full sweep; revisit the
-   cadence after several cycles.
-2. Targeted mutation testing is permitted in research, implementation and
-   review where it yields meaningful evidence. It is not mandatory or
-   definition-of-done. Canary's local runs are accepted.
-3. The full sweep is report-only. The missing-report failure and
-   informative statistics are kept. Numeric floors are retired as
-   blocking gates. Storage stays in the sweep, because R5's justification
-   is contradicted.
-4. Investigate a measurement scope that credits cross-module and contract
-   tests. No blanket adapter exclusions without established
-   qualification.
-5. Start with existing reports and lightweight human-readable triage.
-   Deltas, equivalence suppression and other machinery wait for a
-   demonstrated need.
-6. Commission the storage-integrity and profile-inheritance remediation,
-   scoped by behavioural guarantees.
-7. Minor findings go to contextual triage. Redundant implementation and
-   typed factories go to Keystone. No coverage manufactured for
-   unjustified machinery.
+Operation Canary has provided valuable evidence. Its findings substantiate the utility of mutation testing when accompanied by contextual examination and engineering judgement.
 
-The objective is Charter's engineering integrity, not its mutation score.
+The following is my intended disposition.
+
+1. Establish an owned, monthly mutation-testing review Op for Charter, preceded by a full mutation sweep. Review the cadence after several actual review cycles rather than treating it as permanent.
+2. Restore permission for targeted mutation testing during research, implementation and review, where it provides meaningful evidence. It is not a mandatory Mission activity or definition-of-done requirement. Canary's local research runs are accepted as a proportionate execution of the commission.
+3. Adopt report-only mutation testing as the basis of the periodic full sweep. Retain the missing-report failure signal and informative mutation statistics. Retire numerical mutation floors as blocking gates. Retain storage in the full sweep; Forward Bearings R5's original justification is contradicted by Canary's findings.
+4. Investigate correcting the measurement scope to account for existing cross-module and contract-test assurance. Do not blanket-exclude adapters or other code without establishing that its relevant behaviour is adequately qualified.
+5. Begin with existing reports and lightweight, human-readable triage records. Automated deltas, persistent equivalence suppression and other reporting machinery are candidates for subsequently demonstrated needs, not immediate requirements.
+6. Commission the consequential storage-integrity and profile-inheritance remediation. Define its scope in terms of intended behavioural guarantees, not achieving particular mutant kills.
+7. Refer the minor findings for contextual triage. Refer the potentially redundant implementation and typed factories to Keystone for architectural assessment. Do not manufacture test coverage for machinery whose continued existence has not been justified.
+
+Reconcile PR #817 and ADR-0062 with these dispositions. Preserve the historical rationale and distinguish explicitly superseded decisions.
+
+Preserve Canary's report and supporting evidence. Record its transferable findings in Wayfinder, particularly the difference between producing assurance signals and interpreting and acting upon them.
+
+Do not expand the current 4.0.0 critical path through the mutation-testing changes themselves. Escalate any substantiated consequential product-integrity defect separately.
+
+The objective is to improve Charter's engineering integrity, not its mutation score.
