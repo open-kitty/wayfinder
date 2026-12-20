@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Service distribution for the 4.0.0 release
-description: "Which consumer journeys of Spec Kitty 4.0.0 need service artefacts, how Charter and Events distribute today, and what a usable 4.0.0 distribution journey requires (Core issue 8363). Evidence and proposals, not decisions."
+description: "Which Spec Kitty 4.0.0 journeys need service artefacts, how Charter and Events distribute today, and the 4.0.0 distribution journey (Core #8363). Evidence, not decisions."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context
