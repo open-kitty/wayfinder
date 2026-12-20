@@ -31,7 +31,7 @@ evidence is on [the archaeology page](./implementation-archaeology.md).*
 | Core, `open-kitty/spec-kitty` | **rc9**: tag `v4.0.0rc9`, the released CLI | `5876f31f3ab1673f5182929af76f9cb31aa7e864` | 2026-12-16 |
 | Core | **main** | `0a610f50efd39932ee4ed68ebb7310f99f021088` | 2026-12-20 |
 | Core | **lane**: Saving Grace implementation lane, branch `kitty/mission-core-consumes-only-01MA3P9W-lane-a` | `059b20c3392b4ce73d38b8a5f3b52324fd5b1850` | 2026-12-20 |
-| Core | planning branch: Saving Grace spec, plan, research and status | `4a6dea37` | 2026-12-20 |
+| Core | planning branch: Saving Grace spec, plan, research and status | `4a6dea3755d5fa456c2dd823bf5fbcc1f51232df` | 2026-12-20 |
 | The Orchestrator, `open-kitty/spec-kitty-orchestrator` | — | `55df93b12bb8afea93ad1729681b8646685915eb` | 2026-12-18 |
 
 **Saving Grace** is the Core Mission `core-consumes-only-01MA3P9W`
@@ -58,6 +58,8 @@ figures are given only where a report gives them.
 | **[Interpretation]** | A delegate's reading of what it observed. |
 | **[Hypothesis]** | Plausible, not established. Nothing was run. |
 | **[Reused]** | Taken from an earlier investigation, with the revision that investigation read. |
+| **[Reproduced]** | Run once by the coordinating session with the released RC9 in a scratch project. Used only in [the reproduction section](#reproduction-with-the-released-rc9). |
+| **[Relayed]** | Received by message from the dispatcher. |
 | **[Direction]** | A statement of Wayfinder's, quoted with its standing. Used only where a report sets evidence against Wayfinder's vocabulary. |
 
 A label at the head of a row, list or paragraph applies to every
@@ -994,6 +996,11 @@ records. Nothing in `status` reads Op records.
 ## The Orchestrator
 
 ### What it is
+
+**[Relayed]** Its standing, in the Operator's words on 20 December
+2026: "It is not a 4.x commitment yet." What this section finds is held
+as findings against the Orchestrator. None is a defect in a supported
+4.0.0 journey.
 
 **[Observed]** at `55df93b1`.
 

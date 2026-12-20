@@ -98,6 +98,9 @@ below.
   has defects that matter: a review "passes" on an agent's exit code,
   and it declares a policy with no dangerous flags while launching
   agents with autonomy flags, which Core records and cannot check.
+  **[Relayed]** The Operator has since said of it: "It is not a 4.x
+  commitment yet." So these are findings against the Orchestrator, not
+  defects in a supported 4.0.0 journey.
 - **Higher-level coordination has no software foundation today.**
   Whether it needs one is not shown either way. The only evidence about
   doing without is one short, unmeasured observation, whose own record
@@ -142,10 +145,10 @@ for loading profiles, and by one delegate for one read-only query
 | Core, released | `open-kitty/spec-kitty` | tag `v4.0.0rc9` ("rc9") | `5876f31f3ab1673f5182929af76f9cb31aa7e864` | 2026-12-16 |
 | Core, current | the same | `main` | `0a610f50efd39932ee4ed68ebb7310f99f021088` | 2026-12-20 |
 | Core, Saving Grace | the same | branch `kitty/mission-core-consumes-only-01MA3P9W-lane-a` ("the lane") | `059b20c3392b4ce73d38b8a5f3b52324fd5b1850` | 2026-12-20 |
-| Saving Grace's specification, plan and research | the same | its planning branch | `4a6dea37` | 2026-12-20 |
+| Saving Grace's specification, plan and research | the same | its planning branch | `4a6dea3755d5fa456c2dd823bf5fbcc1f51232df` | 2026-12-20 |
 | The Orchestrator | `open-kitty/spec-kitty-orchestrator` | default branch | `55df93b12bb8afea93ad1729681b8646685915eb` | 2026-12-18 |
 | Intended architecture | Wayfinder | this branch's base | `a5602fc` and the two commits after it | 2026-12-20 |
-| Operation Keystone | `open-kitty/spec-kitty-charter` | branch `op/keystone-charter-coherence` | `64f2002da` | 2026-12-20 |
+| Operation Keystone | `open-kitty/spec-kitty-charter` | branch `op/keystone-charter-coherence` | `64f2002da1a1241fd57e33034a7aacec197c4e90` | 2026-12-20 |
 
 **Saving Grace was in flight, and every statement about the lane is a
 statement about one moment.** It is Core's Mission
@@ -438,6 +441,16 @@ autonomously implement and review work packages (WPs) in parallel."
 held to the responsibility allocation and to Decided rules, not to a
 list of features.
 
+**Its standing.** **[Relayed]** The Operator, on 20 December, of its standing: "It is
+not a 4.x commitment yet."
+([Section 13](#13-dispositions-received-after-the-page-was-written).)
+What this section finds is therefore held as findings against the
+Orchestrator, and none is a defect in a supported 4.0.0 journey.
+**[Observed]** Core's released documentation says otherwise: it calls
+the external orchestrator "the supported automation model". That
+discrepancy is listed in
+[section 10](#10-questions-reserved-for-the-architect).
+
 **What it is.** **[Verified]** for the size, the contract floor and the
 flags; the rest **[Observed]**. A Python command-line program of 4,125
 source lines at version 0.1.3. A run is one foreground process that
@@ -695,15 +708,15 @@ none is commissioned, and none bears on 4.0.0.
 |---|---|---|
 | **The work-package state machine** | *Retain in code*, as an interim only. *Adapt*: read the lane set, edges and guards per Mission from its recorded definition, with today's machine as the first definition. *Replace* with an interpreter of lifecycle definitions. | The direction is **Decided**: the roadmap records a [future undertaking](../../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution) for "definition-driven state-transition execution and retirement of the incumbent hard-coded machinery", whose qualification "must demonstrate materially different lifecycles". What is open is the order and the first definition. A delegate lists what adapting would touch: about a dozen lists of lane names, and the Events table. **[Hypothesis]** |
 | **The Events package's copy of the lane table** | *Retain* as a wire vocabulary. *Retire* its use in deciding a forced move. *Make it neutral* to state names. | "Events must not independently determine whether an operational transition is permitted" (**Decided**). Any change crosses the Events contract. Read at one Events version only. |
-| **The planner** | *Retain*. *Restore or keep* dependencies between steps. | The general part of Core. At the lane's pin it runs a strict sequence. |
-| **Step contracts, selectable workflows and the declared gate binding** (rc9 and `main`) | *Let them go* with the governance package, as the lane does. *Bring them back* from definitions that Charter supplies. *Keep* the registry of named handlers as the seam for the second. | They are what RC9 had of a definition-driven executor, and they lived in the package Saving Grace removes. The lane marks its replacements interim. |
+| **The planner** | *Retain*. *Provide* dependencies between steps, by any means, if they are required ([Q1](#10-questions-reserved-for-the-architect)). | The general part of Core. At the lane's pin it runs a strict sequence. |
+| **Step contracts, selectable workflows and the declared gate binding** (rc9 and `main`) | *Let them go* with the governance package, as the lane does. *Source* what a step does, which workflow applies and which check runs on which move from definitions that Charter supplies, for whichever of these is required ([Q1](#10-questions-reserved-for-the-architect)). *Keep* the registry of named handlers as the seam for the second. | They are what RC9 had of a definition-driven executor, and they lived in the package Saving Grace removes. The lane marks its replacements interim. |
 | **A Mission's recorded definition** | *Retain*. *Adapt*: check the recorded digest against drift; stop re-reading a mutable copy. | ADR-0007 asks that the consumed definition's "identity, revision and provenance" stay distinguishable. Source provenance is assigned to a pull request not read here. |
 | **Guard tables keyed by Mission Type, and behaviour keyed by step name** | *Retain* for the built-in types, as an interim. *Replace* with what the definition declares. | Saving Grace's FR-014 intends the second for capabilities. Whether step and lifecycle semantics enter the packs and the service contract is Keystone's open decision D8. These checks are Core's to retire, not Charter's to own. |
 | **The Op record and the status log** | *Retain* both. *Compose*: one routine for the small and the large end. | The Op record is the one usable without a Mission. Two parallel stores fall short of Wayfinder's composability quality (D-12). |
 | **The provider seam** | *Retain*. It needs a client to be more than a contract. | The client is on pull requests not read here. |
 | **Lanes, consolidation, review, acceptance, workspace** | *Retain* as the machinery of the software-development arrangement. *Extract* the git primitives beneath them. | Tied to their shape, not to governance. |
 | **Core's programmatic interface for orchestrators** | *Retain* the envelope discipline and the version ledger. *Adapt*: one landing executor behind both doors. *Retire* the second landing verb. | Hidden Treasure gave these options on 11 December; they stand. The one known client does not use the second executor. |
-| **The Orchestrator repository** | *Retain* as a driver for one software-development Mission. *Adapt*: correct what is stale; make the policy declaration true; take the review verdict from someone entitled to give it. *Keep as a reference* for the boundary between a driver and Core. *Retire*. | It does what it says. Its loop is the incumbent flow and its lane names are Core's. |
+| **The Orchestrator repository** | *Retain* as a driver for one software-development Mission. *Adapt*: correct what is stale; make the policy declaration true; take the review verdict from someone entitled to give it. *Keep as a reference* for the boundary between a driver and Core. *Retire*. | It does what it says. Its loop is the incumbent flow and its lane names are Core's. **[Relayed]** The Operator: "It is not a 4.x commitment yet." |
 | **Higher-level coordination** (scenarios 4 and 5) | *Retain* the agentic realisation and keep observing it. *Extract* a deterministic check where one failure has already shown the need. *Build* nothing more yet. | "No compulsory central runtime orchestrator is implied" (**Decided**). Living Blueprint: "No coordination capability was measured", and one landing that "broke `main`" is recorded there as a candidate for a deterministic realisation. Neither need nor sufficiency of software is shown. |
 
 **What deserves to survive, what is missing, and what to build, if
@@ -1179,5 +1192,11 @@ as work outside an Op. The edits to this page and to the evidence page
 were made under an Op of their own, and the Operator's answers above
 were recorded under a further one.
 
-**Review.** These additions were not reviewed by anyone but their
-author.
+**Review.** These additions were written without a reviewer. They were
+then read in the landing review of the pull request that proposed this
+page, by a delegate of the landing session, which checked 18 citations
+at the pinned commits and found them sound. On its findings the
+Orchestrator's standing is now stated wherever the Orchestrator is
+described, and two rows of
+[section 8](#8-alternatives-for-existing-machinery) name a capability
+where they had named a return.
