@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('20 Dec · G-11 dispositions, as relayed', 'context/architect-disposition-2026-12-20-g11'),
         page('20 Dec · Clockwork Q5: answer', 'context/architect-answer-2026-12-20-clockwork-q5'),
         page('20 Dec · Outstanding decisions: rulings', 'context/architect-rulings-2026-12-20-outstanding-decisions'),
         page('20 Dec · Clockwork: answers, as relayed', 'context/architect-answers-2026-12-20-clockwork'),
@@ -380,6 +381,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-20 G-11 dispositions', 'changelog/2026-12-20-g11-dispositions'),
     page('2026-12-20 Last two release statements', 'changelog/2026-12-20-deferred-release-statements'),
     page('2026-12-20 Operation Clockwork: archaeology', 'changelog/2026-12-20-operation-clockwork-archaeology'),
     page('2026-12-20 Clockwork Q5 answer recorded', 'changelog/2026-12-20-clockwork-q5-answer'),
@@ -392,6 +394,7 @@ export const sidebar = [
     page('2026-12-20 Operation Canary research', 'changelog/2026-12-20-operation-canary'),
     page('2026-12-20 Operation Forward Bearings', 'changelog/2026-12-20-operation-forward-bearings'),
     page('2026-12-20 Roadmap corrections after RC9', 'changelog/2026-12-20-roadmap-corrective-rc9'),
+    page('2026-12-19 Establishing governance with a team', 'changelog/2026-12-19-establishment-by-interview'),
     page('2026-12-19 Provisioning and product composition', 'changelog/2026-12-19-provisioning-and-product-composition'),
     page('2026-12-19 Landing confirmation ruling recorded', 'changelog/2026-12-19-landing-confirmation-ruling'),
     page('2026-12-19 Clear Bearings: open decisions', 'changelog/2026-12-19-clear-bearings-register-reconciliation'),

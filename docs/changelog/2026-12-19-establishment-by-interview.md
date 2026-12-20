@@ -7,7 +7,7 @@ type: Changelog
 kind: Changelog
 tags: [research, establishment, interview, g-11]
 related:
-  - research
+  - plans/open-decisions
 ---
 
 # 2026-12-19 — Establishing governance with a team

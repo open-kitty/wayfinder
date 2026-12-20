@@ -41,3 +41,20 @@ related:
   a Decided note each, from Q1 to Q4.
 
 Issue 40 is not ratified. Charter's records are not changed from here.
+
+## Review at landing
+
+Reviewed by the landing session on 20 December 2026. The Architect
+confirmed in that session that the G-11 dispositions of 20 December 2026
+are theirs; the source records' entry says so. The session checked every
+quotation behind the **Decided** marks on Q1 to Q5 against the source
+record, and reproduced its SHA-256. Folded in: `related:` entries pointing
+into the unpublished research folder, which broke the site build, are
+replaced (on this entry's companion of 19 December and on the source
+record), and the source record links the research by its GitHub address;
+the source record and both changelog entries are added to the sidebar,
+which they were missing; "K4" in Wayfinder's own prose reads "[the Architect's
+delegate]", while the relayed text is kept verbatim, so its hash holds.
+The branch was rebased onto `main` without its merge commits. The sorting
+of issue 40 stays one delegate's reading. This section approves nothing.
+

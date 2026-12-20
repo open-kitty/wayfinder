@@ -12,7 +12,6 @@ related:
   - context/founding-sources
   - context/architect-disposition-2026-12-20-forward-bearings
   - context/architect-clarification-2026-12-12-ai-assisted-establishment
-  - research/establishment-by-interview-2026-12
   - plans/open-decisions
 ---
 
@@ -36,7 +35,7 @@ related:
 > has not been compared with a copy held by the dispatcher.
 >
 > **Standing.** It answers the seven questions of the
-> [G-11 research](../research/establishment-by-interview-2026-12/README.md),
+> [G-11 research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/establishment-by-interview-2026-12/README.md),
 > section 7, and commissions their reconciliation. Where it decides
 > architecture it does so under the heading it carries. It accepts no
 > decision record and ratifies no page. Under the
@@ -56,7 +55,8 @@ related:
 > - Q6 is referred to Charter's owners; Charter's records are not
 >   Wayfinder's to change.
 > - Q7: issue 40 is not ratified here. The research record's section 9
->   sorts its propositions for the Architect and K4.
+>   sorts its propositions for the Architect and [the Architect's
+>   delegate].
 > - It sits beside the [Forward Bearings dispositions](./architect-disposition-2026-12-20-forward-bearings.md)
 >   of the same day, section 4, which say the incumbent interview may be
 >   retired and its successor is "an intellectual authoring and
