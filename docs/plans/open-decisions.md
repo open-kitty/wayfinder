@@ -538,8 +538,9 @@ Where each stands:
 
 A question raised when Charter reconciled its former Core issues
 (Operation Forward Bearings, on the Operator and Architect's disposition
-of 20 December 2026). It is for the Architect and holds up no current
-release work.
+of 20 December 2026), and one raised when Wayfinder corrected its stale
+release statements, on the Operator's referral of the same day. Both are
+for the Architect and hold up no current release work.
 
 ### Whether, and how, pack-supplied executable code is trusted
 
@@ -581,6 +582,34 @@ runner in Core) is folded into a deferred Core issue that waits on R-1
 and on this entry. Raised by the Custodian Lab's Operation Forward
 Bearings, on the Operator and Architect's disposition of 20 December
 2026, §7; this entry records a question and no decision.
+
+### Whether the 4.0 line still keeps its own track
+
+**What is stated.** The
+[strategic direction](./strategic-direction.md), on the Legacy release:
+"The 4.0 line keeps its own track and its own qualification. This
+direction does not widen it."
+
+**What changed since.** The
+[answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md),
+A1 and A2: "4.0.0 refers to the Core CLI release", and "Successful
+Charter integration is a release gate for Core 4.0.0". The roadmap
+corrections of 20 December marked the page's other release statements;
+this sentence was left for the Operator, who referred it here as a
+question for the Architect on 20 December 2026.
+
+**What is unclear.**
+
+- Is the 4.0 line still a track of its own, apart from the successor
+  integration, now that Charter integration gates 4.0.0?
+- Is its qualification still its own, or does qualifying 4.0.0 now
+  include the Charter journey?
+- Is the sentence to be marked superseded, reworded, or kept for what
+  still holds, such as Events service integration not gating 4.0.0
+  (A3)?
+
+No answer is recorded here. The sentence stays as written, with a dated
+pointer to this question.
 
 ## Deferred until a stated condition
 

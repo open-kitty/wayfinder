@@ -279,7 +279,11 @@ compass support the navigator. They do not command the ship."
   sessions. It is not a checklist that must be completed before integration
   can begin."
 - **The Legacy release.** The 4.0 line keeps its own track and its own
-  qualification. This direction does not widen it.
+  qualification. This direction does not widen it. *Open since 19
+  December 2026:* how this reads against the
+  [answers of 19 December](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 and A2, is a question for the
+  Architect
+  ([open decisions](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track)).
 
 ## Direction, open semantics and implementation proposals, kept apart
 

@@ -377,7 +377,7 @@ only if that step's obligations cannot hold without it. The
 | Item | Why it is not a prerequisite | Label |
 |---|---|---|
 | The loopback guard and the per-activation "not found" of Charter issue 127 | Neither changes what a consumer's contract guarantees | Triage |
-| A next release candidate | Needed for the commitment, not to begin | Triage; Ruled (R-4) |
+| A next release candidate | Needed for the commitment, not to begin. *Since:* service rc.4, rc.5 and rc.6 were tagged on 16, 17 and 19 December 2026, as the [roadmap](./roadmap.md#4-worth-doing-on-their-own) records | Triage; Ruled (R-4); done |
 | Tag protection (Charter issue 196); the schema canon (issues 178, 761, 763, 417, 433) | Quality of the service, independent of a consumer | Triage |
 | Values, creeds, principles and paradigms (Charter issues 16 and 725, and the Open Book package) | "Continue domain refinement alongside integration. Only decisions materially affecting the capability being integrated need precede that increment." V-A, V-C and I-A are separate decisions | Ruled (R-6, in direction); Dispatch |
 | Fixing Core issue 7908 now | A defect in the mechanism an integration replaces; fixed for today's users on its merits | Triage |
