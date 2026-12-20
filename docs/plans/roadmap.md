@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -116,9 +116,13 @@ Each is **Decided**, by the record named.
   reproduce it; fewer competing authorities, not more; provenance and
   failure behaviour understood; no speculative infrastructure
   ([strategic direction](./strategic-direction.md#conditions-for-the-first-automated-integration)).
-- **The Legacy release line is a separate undertaking.** No additional
+- ~~**The Legacy release line is a separate undertaking.** No additional
   service integration is introduced into it
-  ([strategic direction](./strategic-direction.md#the-legacy-release)).
+  ([strategic direction](./strategic-direction.md#the-legacy-release)).~~
+  **Superseded.** There is one evolving product line, with RC9 as its
+  baseline ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10), section 4, accepted on 16 December 2026),
+  and "Successful Charter integration is a release gate for Core 4.0.0"
+  (**Decided**, [answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A2).
 - **The Charter integration undertaking is commissioned**, under Charter
   epic 768, superseding the instruction of 12 December
   ([rulings of 14 December](../context/architect-rulings-2026-12-14-roadmap-and-integration.md), R-2). "This does not waive the
@@ -155,7 +159,7 @@ Each is **Decided**, by the record named.
 | Governance resolution | Its own Python charter, 77,521 lines; 574 import lines from it in 132 files | The service, with a contract that changed 22 times in the window, 11 of them breaking |
 | Where governance reaches a consumer | Not through the module once named as the seam. `charter.offering.api` has no importer in the command line; agents get their governance through the activation package and direct scans of the pack tree (*Parallax*; *Closeout*, §3 and §14). The charter package still imports nothing above it | A generated Python client, checked against the built service |
 | How guidance reaches a harness | A provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four, and is actively maintained. What it writes mostly directs the agent back to the command line: six of fourteen consumer commands are shims, and the instruction block says to run `spec-kitty dispatch` and not to answer directly (*Observed* on 16 December, [Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md), a static reading) | It serves prompts and fragments and renders nothing. It has a skills read interface with nothing built in to serve (*Observed*, same source) |
-| Release | *Until 19 December:* a re-scoped gate (Core pull request 8039), nothing that needs Charter or Events integration gates 4.0.0, ratified on 14 December. *Since 19 December 2026* (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 to A3): 4.0.0 is the Core CLI release; "Successful Charter integration is a release gate for Core 4.0.0"; Events service integration does not gate it | No service release since rc.3 |
+| Release | *Until 19 December:* a re-scoped gate (Core pull request 8039), nothing that needs Charter or Events integration gates 4.0.0, ratified on 14 December. *Since 19 December 2026* (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 to A3): 4.0.0 is the Core CLI release; "Successful Charter integration is a release gate for Core 4.0.0"; Events service integration does not gate it | *Observed* on 14 December: no service release since rc.3. *Since:* service rc.4, rc.5 and rc.6 tagged on 16, 17 and 19 December 2026; rc.6 ships as a jar only (Charter retired native builds: Charter's ADR-0090, evidence: spec-kitty-charter `docs/adr/0090-the-service-is-distributed-as-a-jar-native-image-retired.md` at `956ec71`; as [ADR-0010](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) permits) |
 | Rule on staging | "No new compatibility shims; callers migrate in one change" (Core pull request 8086) | No compatibility between candidates while unwired |
 
 **Responsibilities transferred from Core to Charter in the window: none.**
@@ -252,9 +256,9 @@ None of these is a condition of integration. Each stands on its merits.
 | Improvement | Where | Standing |
 |---|---|---|
 | The loopback guard and the per-activation "not found" of Charter issue 127 | Charter | *Triage:* improvement |
-| A next release candidate of the service | Charter | *Triage:* an improvement to start; needed for the commitment |
+| ~~A next release candidate of the service~~ | Charter | Done: Service rc.4, rc.5 and rc.6 were tagged on 16, 17 and 19 December 2026 (tags `service-v0.1.0-rc.4` to `service-v0.1.0-rc.6` in spec-kitty-charter); rc.6 ships as a jar only (Charter retired native builds: Charter's ADR-0090, evidence: spec-kitty-charter `docs/adr/0090-the-service-is-distributed-as-a-jar-native-image-retired.md` at `956ec71`; as [ADR-0010](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) permits). Which release qualifies Core 4.0.0 is not decided here (R-4) |
 | Tag protection (Charter issue 196) and the schema canon (issues 178, 761, 763, 417, 433) | Charter | *Triage:* improvement |
-| The remaining work of Core's release line | Core | Independent: neither side waits on the other |
+| The remaining work of Core's release line | Core | ~~Independent: neither side waits on the other~~ **Superseded** on 19 December 2026: "Successful Charter integration is a release gate for Core 4.0.0"; integration with the Events services does not gate it (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A2 and A3; see also [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10), section 4, intended direction) |
 | The domain refinement of section 5 | Wayfinder, Charter | "Only decisions materially affecting the capability being integrated need precede that increment" (**accepted in direction**, R-6) |
 | The [manual composition experiment](./composition-experiment.md) | Wayfinder | Not displaced. Charter's own demonstrations on real content are evidence towards it (*Observed*) |
 | Material that does not assume the command line. The served procedures name Core's commands, so a consumer without Core cannot perform their steps (*Observed*, [Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md), sections 5 and 6; [Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md), section 6) | Open Packs, as author | *Advice* of both studies; not directed. It serves step 6 and costs nothing in step 3 |
@@ -421,7 +425,7 @@ Ruled on 14 December 2026
 
 | | Ruling | In the ruling's words | On this page |
 |---|---|---|---|
-| R-1 | **Accepted** | "Ratify Core #8039's re-scoped release gate. Legacy release qualification and successor integration remain distinct undertakings." | Sections 1 to 3 |
+| R-1 | **Accepted**; for Charter integration, see A2 | "Ratify Core #8039's re-scoped release gate. Legacy release qualification and successor integration remain distinct undertakings." Read with the [answers of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A2: "Successful Charter integration is a release gate for Core 4.0.0". Whether A2 replaces R-1 outright is the Architect's to say | Sections 1 to 3 |
 | R-2 | **Accepted; earlier restriction superseded** | "Commission the integration undertaking now under Charter epic #768." "This does not waive the compatibility obligation." "The Legacy release undertaking remains independent. Events integration remains deferred." "No publication authority is implied." | Sections 1 and 7 |
 | R-3 | **Accepted**; its "beginning with" since superseded (*Closeout*, §3) | "Core CLI is the initial consumer, beginning with a coherent authoritative offering-read capability." | Sections 1, 3, 6 and 7 |
 | R-4 | **Accepted in direction** | "Select an identifiable, reproducible baseline and matching contract, client, service and intellectual material." "Exact baseline selection and publication remain separately decidable." | Section 3 |

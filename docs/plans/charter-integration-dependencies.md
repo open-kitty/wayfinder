@@ -2,7 +2,7 @@
 title: Dependencies for Charter stability and initial integration
 description: A concise account of what bears on a stable, independently usable Charter and on a first integration, by kind of evidence, with what obstructs and what is deferred.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, integration, dependencies, strategic-direction]
@@ -86,7 +86,7 @@ route, and who owns each, are in the
 | Pack content and the service | Current Open Packs content does not load: 24 agent profiles use short directive codes the service refuses, and one such file makes the whole offering unreadable. A rewrite of the codes worked in a scratch copy. The rewrite merged on 2026-12-01 (Open Packs pull request 361, main at `1c8959f246`); loading the merged content has not been re-run here. | First Light; merge verified on GitHub |
 | Pack content and Core | Core is said to read an older, pinned Open Packs revision that still uses the short codes. Whether Core reads the rewritten codes end to end is not established. | Reported |
 | A reproducible distribution | No released build of the service's main branch exists; the assessment built it from source. A provisional baseline is named in the [experiment plan](./composition-experiment.md#the-distributions). | First Light; Reported (the baseline) |
-| | Release candidate rc.3 is published as a jar and as native builds for Linux, macOS and Windows. Charter and Open Packs pin each other at untagged commits behind both heads; no released pair is agreed. | Assessment |
+| | Release candidate rc.3 is published as a jar and as native builds for Linux, macOS and Windows. Charter and Open Packs pin each other at untagged commits behind both heads; no released pair is agreed. *Since:* service rc.4, rc.5 and rc.6 were tagged on 16, 17 and 19 December 2026, and rc.6 ships as a jar only: Charter retired its native builds (Charter's ADR-0090, evidence: spec-kitty-charter `docs/adr/0090-the-service-is-distributed-as-a-jar-native-image-retired.md` at `956ec71`), as [ADR-0010](../adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) permits | Assessment; Decision (ADR-0010; Charter's ADR-0090) |
 | Standalone operation | The service builds, starts and serves without Core. Its defaults assume Core's launcher: a random port, a token from an environment variable only, registration and pack sources switched off. | First Light |
 | | rc.3 runs on its own on a loopback address with a bearer token. No start script exists yet; a standalone launch needs about eleven flags. | Assessment |
 | | Independent deployment is endorsed and the deployer decides the lifecycle; a start managed by Core may stay a supported arrangement but is not a prerequisite. Charter's ADR-0011 (one service per worktree, started by Core) appears overtaken by this (Candidate reading, not directed); it is already superseded in part by ADR-0034 (local and hosted deployment options); whether to amend it is Charter's (evidence: spec-kitty-charter `docs/adr/0011-seam-runtime-fail-closed-daemon-and-freshness.md` and spec-kitty-charter `docs/adr/0034-local-and-hosted-deployment-options.md` at `914d0e6`). | Direction (12 December); Assessment (the ADR reading) |
