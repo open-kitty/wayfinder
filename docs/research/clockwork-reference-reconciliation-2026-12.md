@@ -52,6 +52,31 @@ The questions are those of the
 section 8. Q1, whether Clockwork answered the question that was meant,
 is not part of this assignment.
 
+## Since: the Architect's rulings of 20 December 2026
+
+The Architect ruled on this proposal, first-hand, in the
+[rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md):
+"Accept Q2, Q3 and Q4 in principle, subject to the proposed wording
+preserving the existing architectural direction. For Q5, present the
+exact proposed glossary amendment and ambiguous references before
+acceptance. Sequence #109 before #108 where required by their source
+references."
+
+What this page does with it:
+
+- **Q2 to Q4.** Accepted in principle. The wording is not yet applied:
+  each proposal is applied to its page in a later change that checks
+  it against the existing direction and cites the ruling.
+- **Q5.** The exact glossary amendment is P5.1. Every ambiguous "R-1"
+  reference in the reference, with its exact current and proposed text,
+  is in P5.2's table. Q5 awaits acceptance.
+- **Q4 and the ruling on #109.** The same rulings "Accept architectural
+  reference as the current standing of all four systems" and say "No
+  officially supported integration is established". P4.1 is consistent
+  with this: it names the relationships and establishes none.
+- **Sequence.** This page cites the Clockwork source record by path,
+  and the record is in pull request 109. It is meant to land after 109.
+
 ## Sources and their standing
 
 - **The Operator's answers to Clockwork** are recorded verbatim by the
@@ -383,25 +408,30 @@ Keystone.
 A glossary entry for a label would not help. The ambiguity is in bare
 references.
 
-**P5.2.** Where a Wayfinder page cites a label used by more than one
-register, it names the register, as open-decisions already does ("the
-governance-transfer research put R-1 to R-8"). Two places would change:
+**P5.2.** Where a Wayfinder page cites a label that more than one
+register uses, it names the register, as the open decisions already do
+("the governance-transfer research put R-1 to R-8"). The table lists
+every bare "R-1" in the reference's plans, architecture, decision
+records, handbook and operations pages at `5aa9cf7`, with the exact
+change proposed for each.
 
-- [Open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions),
-  *The release decision*: "R-1, whether the lifecycle transfer …" becomes
-  "R-1 of the governance-transfer research, whether the lifecycle
-  transfer …"; and "R-1 is not answered by these" becomes "That R-1 is
-  not answered by these".
-- The [roadmap](../plans/roadmap.md), after the table of rulings, where it
-  explains that the dispatch's D1 to D6 are R-1 to R-6: add "The
-  governance-transfer research uses R-1 to R-8 for other questions; see
-  [open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)."
+| Where | Current text | Means | Proposed |
+|---|---|---|---|
+| Roadmap, section 1, the bullet on distinct undertakings | "(same rulings, R-1)" | 14 December | Unchanged: "same rulings" names the register |
+| Roadmap, *Freeze obligations, not opportunities* | "(*Dispatch*; **accepted** with R-1)" | 14 December | "(*Dispatch*; **accepted** with R-1 of 14 December)" |
+| Roadmap, the table of rulings | "\| R-1 \| **Accepted** …" | 14 December | Unchanged: the table is introduced as the rulings of 14 December |
+| Roadmap, after the table of rulings | "The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6 here and in the source record, because D1 to D10 already name rulings of 12 December." | 14 December | Add after it: "The governance-transfer research uses R-1 to R-8 for other questions; see [open decisions](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)." |
+| Integration dependencies, the legend | "rulings of 14 December 2026 on six recommendations, R-1 to R-6" | 14 December | Unchanged: names the register |
+| Integration dependencies, the row "Core's release line" | "Ruled (R-1); Check" | 14 December | Unchanged: the legend above names the register |
+| Open decisions, *ADR-0007's undecided list* | "the governance-transfer research put R-1 to R-8" | Governance transfer | Unchanged: names the register |
+| Open decisions, the same section, *The release decision* | "R-1, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" | Governance transfer | "R-1 of the governance-transfer research, whether the lifecycle transfer (the future undertaking on the roadmap) is part of 4.0" |
+| Open decisions, the same paragraph | "R-1 is not answered by these." | Governance transfer | "That R-1 is not answered by these." |
+| Open decisions, *Whether, and how, pack-supplied executable code is trusted* | "the later definition-driven lifecycle undertaking (R-1, under ADR-0007's undecided list)" | Governance transfer | "(R-1 of the governance-transfer research, under ADR-0007's undecided list)" |
+| Open decisions, the same entry, *Related* | "a deferred Core issue that waits on R-1 and on this entry" | Governance transfer | "a deferred Core issue that waits on the governance-transfer research's R-1 and on this entry" |
 
-Other bare uses of R-1 in the roadmap (section 1 and the release
-section) and in the integration dependencies (the legend and the row
-"Core's release line") are left as they are: in each, the surrounding
-text already names the rulings of 14 December. Historical records,
-changelog entries and research pages stay as written.
+The rulings of 12 December 2026 use R-1 for release scope. No page of
+the reference cites that R-1 bare, so nothing changes for it. Source
+records, changelog entries and research pages stay as written.
 
 ## What the Architect is asked
 
@@ -414,7 +444,7 @@ changelog entries and research pages stay as written.
 3. **Q4.** Do P4.1 and P4.2 put the three relationships where they are
    useful, and is the domain hub the right home?
 4. **Q5.** Should P5.1 replace the glossary entry, and should P5.2's
-   naming rule apply?
+   naming rule, with the changes in its table, apply?
 
 Each can be accepted, changed or refused on its own. Once one is
 accepted, it is applied to the named page in a separate change, with the
