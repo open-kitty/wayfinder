@@ -2,7 +2,7 @@
 title: Guarantees and invariants
 description: The invariants INV-01 to INV-13 as they bind the logical architecture, each marked Decided or Candidate, with the four practicable guarantees that qualify them.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [invariants, guarantees, register]
@@ -179,12 +179,18 @@ QA-02. *Related:* I-07.
 **Candidate**. Confirmed in its earlier form, worded on child Missions: no
 fixed hierarchy and no entity per organisational level (29 November 2026);
 a child Mission's outcome is evidence, not fulfilment (1 December 2026).
-The general wording below is not in a source record. Whether the delegated
-pursuit is itself an Undertaking, and how far nesting is part of the
-architecture, is [left to solution design](../plans/open-decisions.md#left-to-solution-design).
+The general wording below is not in a source record, except its
+sentences on delegation and establishment, which were accepted in principle by the Architect on 20 December 2026 ([rulings](../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 2](../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed). Who may
+establish an Undertaking for a delegated pursuit, and how far nesting is
+part of the architecture, is
+[left to solution design](../plans/open-decisions.md#left-to-solution-design).
 
 A Work Package may delegate its fulfilment to a further pursuit, however
 that pursuit is coordinated. The same work semantics apply at every level.
+Delegating a Work Package's fulfilment does not by itself establish a
+further Undertaking; one that is separately established has its own
+identity, Objective and applicable authority. Nothing requires a
+delegated pursuit to be an Undertaking, or nesting to occur.
 There is no special entity, nesting depth or taxonomy for an organisational
 level. The outcome of the delegated pursuit is evidence for the delegating
 Work Package. It does not by itself establish its fulfilment. *Upheld by:*

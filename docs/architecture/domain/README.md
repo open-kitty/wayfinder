@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -420,6 +420,14 @@ needs, not parts of the domain, and the needs are not elaborated further.
   equally legitimate realisations.
 - **Absence of software is not absence of capability.** A concern that
   people already meet with a notice board or a meeting is met.
+- **An external system can stand in more than one relationship to the
+  ecosystem.** Three are distinguished: *architectural reference*, read
+  for what it shows about a problem; *independent contractual
+  interoperability*, working with the ecosystem through a contract,
+  whichever side publishes it; and *officially supported integration*.
+  They are not exclusive of one another. Being used as a realisation is
+  a separate matter again. "No officially supported integration is established"
+  ([rulings of 20 December 2026](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)). *Candidate*, accepted in principle by the Architect on 20 December 2026 ([rulings](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 4](../../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed).
 - **Collaboration before internals.** What passes between the concerns, and
   what it means, is designed before the inside of any solution. A mechanism
   is justified by the capability it provides, the guarantees it supports and

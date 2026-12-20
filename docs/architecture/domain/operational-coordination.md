@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -86,8 +86,7 @@ one lightweight record, or in the head of the person who asked.
 - **State the intended work as Work Packages.** A
   [Work Package](./work-packages-and-execution.md#work-package) may exist
   before anyone is allocated and survives interruption, reassignment and
-  further attempts. A Work Package may be fulfilled through a further
-  Undertaking; how far the same semantics recur at each level is open, on
+  further attempts. A Work Package may be fulfilled through a further pursuit, which is an Undertaking only where one is separately established; how far the same semantics recur at each level is open, on
   the [worklist](../../plans/open-decisions.md#left-to-solution-design).
 - **Allocate or offer the work.** Work may be allocated, offered and taken
   up, or held jointly. No cardinality is universal. Allocation confers no
@@ -112,8 +111,7 @@ one lightweight record, or in the head of the person who asked.
   ([partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery)).
 - **Keep ending and fulfilment apart.** That an arrangement reached its last
   step does not establish that the Undertaking fulfilled its Objective, and
-  the outcome of a further Undertaking does not by itself fulfil the Work
-  Package it served.
+  the outcome of a delegated pursuit does not by itself fulfil the Work Package it served.
 
 **Mechanisms.** A state machine that interprets a lifecycle, and execution
 mediated by events, are candidate mechanisms for these responsibilities.

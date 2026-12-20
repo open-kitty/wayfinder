@@ -2,7 +2,7 @@
 title: Quality attributes
 description: The thirteen quality attributes, QA-01 to QA-13, by which the architecture's fitness is judged, each marked Decided or Candidate, with the tensions between them.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [quality-attributes, register]
@@ -67,8 +67,10 @@ run them. *Invariants:* INV-10, INV-11. *Scenarios:* AS-09.
 
 **Candidate.** Responsibilities, performers, harnesses and surfaces
 interact through explicit contracts. A semantic collaboration contract says
-what may be relied on; a technical interface contract says how it is
-carried; the two are not confused. *Invariants:* INV-06, INV-11.
+what may be relied on; a technical interface contract says how it is carried; the two are not
+confused. Interoperating with an outside system by contract is not an
+officially supported integration
+([domain hub](./domain/README.md#domains-are-not-components)). *Invariants:* INV-06, INV-11.
 *Scenarios:* AS-05, AS-08.
 
 ### QA-05 Integrity

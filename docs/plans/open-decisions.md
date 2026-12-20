@@ -2424,10 +2424,12 @@ architectural decision first.
 
 - The floor of a mechanism that follows a recipe: initial state,
   terminality, a pending transition apart from state.
-- Recursion and delegated fulfilment: whether a Work Package fulfilled
-  through a further pursuit makes that pursuit an Undertaking, a nested
-  arrangement or an attempt, and how far such nesting is part of the
-  architecture.
+- Recursion and delegated fulfilment: delegation does not by itself make
+  the pursuit an Undertaking (accepted in principle by the Architect on 20 December 2026 ([rulings](../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 2](../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed)). Left open: who may establish an
+  Undertaking for a delegated pursuit (with
+  [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result)),
+  whether a pursuit that is not one is a nested arrangement or an
+  attempt, and how far such nesting is part of the architecture.
 - Which component or repository carries each responsibility and holds
   each contract, which copy is the record for a meaning held more than
   once. This is the next design step. The first increment is no longer
