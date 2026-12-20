@@ -1,0 +1,35 @@
+---
+title: "Front Door reach: an entry pointer to orientation, and the commissioning habit pointed at its procedure"
+description: "AGENTS.md points entering contributors to Open Packs' orient-on-entering-work; the handbook's commissioning habit links commission-by-reference, both pinned."
+doc_status: draft
+updated: 2026-12-20T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [front-door, orientation, commissioning, reach, open-packs]
+related:
+  - handbook/delegating-to-specialists
+---
+
+# 2026-12-20 — Front Door reach: an entry pointer to orientation
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page touched stays a draft, and the handbook habit stays
+> **Candidate**.
+
+## Changed
+
+- **`AGENTS.md`** points a contributor entering new work to Open Packs'
+  procedure
+  [`orient-on-entering-work`](https://github.com/open-kitty/open-packs/blob/71814e0f1eb17c7c8dcbc2da14cd74ab1759f125/packs/foundation/procedures/orient-on-entering-work.procedure.yaml),
+  pinned at the commit that merged it (open-kitty/open-packs pull request
+  425). This is the always-loaded entry line that the
+  [Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/design.md#3-how-it-is-triggered)
+  found missing: the procedure is available guidance, and the pointer
+  restates none of it. The same pointer is proposed in the other Open Kitty
+  repositories, each under its own practice.
+- **[Delegating to specialists](../handbook/delegating-to-specialists.md)**:
+  the habit "commission the undertaking, not the operating manual" now
+  links the procedure
+  [`commission-by-reference`](https://github.com/open-kitty/open-packs/blob/71814e0f1eb17c7c8dcbc2da14cd74ab1759f125/packs/foundation/procedures/commission-by-reference.procedure.yaml)
+  at the same commit, instead of naming the then-open pull request.
