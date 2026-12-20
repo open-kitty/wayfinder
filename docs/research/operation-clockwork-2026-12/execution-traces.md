@@ -93,7 +93,8 @@ pinned commits, over `src`, `packs`, `contracts` and `pyproject.toml`.
 |---|---|---|---|---|
 | rc9 → main | 136 | 1,554 | 4,256 | `specify_cli/tracker/` 44.8 %, `specify_cli/` 10.1 %, `specify_cli/core/` 9.6 % |
 | main → lane | 795 | 6,138 | 152,821 | `charter/activation/` 19.7 %, `specify_cli/` 16.8 %, `charter/offering/` 7.8 % |
-| rc9 → lane, also with `scripts`, `hatch_build.py`, `Makefile` | 812: 494 deleted, 228 modified, 118 renamed, 11 added | 3,844 | 153,229 | — |
+| rc9 → lane, `src`, `packs`, `contracts`, `pyproject.toml` | 812 | 3,844 | 153,229 | — |
+| rc9 → lane, the same with `scripts`, `hatch_build.py`, `Makefile` | 851: 494 deleted, 228 modified, 118 renamed, 11 added | 4,750 | 156,750 | — |
 
 **By package.** Python lines, physical (docstrings and blank lines
 included). **[Observed]** unless marked.
@@ -148,10 +149,18 @@ nothing **[Observed]**.
 ### What stays untouched
 
 - **[Observed]** `src/mission_runtime/`: no source change rc9 → lane.
-- **[Observed]** The execution engine (`status`, `lanes`,
-  `coordination`, `consolidation`, `workspace`, `mission_runtime`):
-  main → lane, 3 files, +7/−119. Of that, `lanes/lane_packs.py` is −93
-  and `status/_unsafe.py` changes a comment.
+- **[Observed]** The packages `status`, `lanes`, `coordination`,
+  `consolidation`, `workspace` and `mission_runtime`: main → lane, 3
+  files, +7/−119. Of that, `lanes/lane_packs.py` is −93 and
+  `status/_unsafe.py` changes a comment. **[Verified]** rc9 → lane for
+  the same packages: 9 files, +76/−132.
+- **[Verified]** This does not include the "next" loop.
+  `src/runtime/next` changes by +455/−8 from rc9 to main and by
+  +683/−4,772 from rc9 to the lane (24 files), and its planner
+  (`src/runtime/next/_internal_runtime/planner.py`) goes from 500
+  lines at rc9 and main to 157 at the lane. The opposed review found
+  this; the first draft of the assessment had called execution "almost
+  untouched".
 - **[Verified]** `git diff` is empty between rc9, main and the lane for
   `src/specify_cli/status/wp_state.py`, `transitions.py` and
   `transition_pipeline.py`. **[Observed]** The lifecycle report lists
@@ -220,6 +229,35 @@ surfaces, each with its own reader.
 - **[Observed]** A running Mission's type key is `meta.json`
   `mission_type`, read by `rc9:src/specify_cli/mission.py::get_mission_type`,
   which returns `""` and never defaults.
+
+### rc9 and main: a workflow a Mission can select
+
+This mechanism was not traced by the source reports. The opposed review
+found it, and the coordinating session re-read it for what follows and
+no further.
+
+- **[Verified]** Where a Mission's `meta.json` carries `workflow_id`,
+  `src/runtime/next/runtime_bridge_io.py::_workflow_runtime_template`
+  loads a workflow with
+  `src/runtime/next/_internal_runtime/workflow_registry.py::get_workflow`
+  and composes it onto the step template with
+  `src/runtime/next/_internal_runtime/planner.py::compose_template_with_workflow`.
+  At rc9 and main.
+- **[Verified]** The registry looks first in the project, at
+  `.kittify/overrides/workflows/<workflow_id>.workflow.yaml`, and then
+  at built-ins. The built-in
+  `rc9:src/charter/offering/workflows/software-dev-default.workflow.yaml`
+  declares `initial: specify` and a `next` list per action.
+- **[Observed]**, the opposed reviewer's: no writer of `workflow_id` at
+  Mission creation was found, so the selection is set by hand; a
+  command to import workflows exists
+  (`src/specify_cli/cli/commands/workflow.py`).
+- **[Verified]** At the lane, `_workflow_runtime_template`,
+  `get_workflow` and `compose_template_with_workflow` are absent from
+  `src/runtime/next`. The registry module and the `workflow` command
+  file remain; the registry's docstring says "Core ships no workflow".
+  Whether an imported workflow has any effect at the lane was not
+  traced.
 
 ### main: an opt-in recorded definition
 
@@ -606,8 +644,14 @@ mission-level vocabularies that do not drive WP transitions.
 
 ## Trace 3: a work package from planned to for review
 
-**[Observed]** At rc9; identical at main and the lane, the diff being
-empty for every hop's file, except where hop 1 says otherwise.
+**[Observed]** At rc9. The lifecycle files on the path (hops 3
+onwards) have an empty diff at main and the lane. Two files on the
+path do differ: `cli/commands/agent/workflow.py` (hop 1) and
+`cli/commands/agent/workflow_executor.py` (hop 2). main adds a
+governance preflight, `refuse_without_governance`, before the claim on
+implement and review, and the lane changes the governance-text path.
+The verification found this; the source report had said every file on
+the path was unchanged.
 
 1. **Entry.** `spec-kitty agent action implement WP01` →
    `rc9:src/specify_cli/cli/commands/agent/workflow.py::implement`
@@ -616,7 +660,8 @@ empty for every hop's file, except where hop 1 says otherwise.
    is otherwise unchanged.
 2. **Claim helper.**
    `src/specify_cli/cli/commands/agent/workflow_executor.py`:
-   `build_operational_context_for_claim` (928) →
+   calls `build_operational_context_for_claim` (called at line 941;
+   the function lives in `src/runtime/next/runtime_bridge.py`) →
    `start_implementation_status(...)` (963).
 3. **Lifecycle door.**
    `src/specify_cli/status/work_package_lifecycle.py::start_implementation_status`
@@ -664,8 +709,10 @@ empty for every hop's file, except where hop 1 says otherwise.
 
 ## Trace 4: review, rework, approval and done
 
-**[Observed]** Identical in all three states (every file on the path
-has an empty diff), the Events package at main aside.
+**[Observed]** The lifecycle files on the path have an empty diff in
+all three states, the Events package at main aside.
+`workflow.py::review` and `workflow_executor.py` (hops 1 and 5)
+differ: main adds the governance preflight on review.
 
 1. **Review claim.** `agent action review WP01` → `workflow.py::review`
    (2712) → `workflow_executor.py` (2128) →
@@ -813,8 +860,9 @@ around transitions.
 Intended by the Saving Grace specification: "C-005 Lifecycle untouched.
 The work-package lifecycle stays Core's one configured lifecycle (R-1)"
 (planning `spec.md` line 275). FR-013 says a definition declaring
-`work_package_lifecycle` is refused (line 185). Observed at the lane
-tip: no `work_package_lifecycle` in `lane:src`, and
+`work_package_lifecycle` is refused (line 249). That work package was
+still planned. Observed at the lane tip: no handling of a
+`work_package_lifecycle` key in `lane:src`, and
 `mission_definition.py::_Reader` shows no unknown-key check.
 
 ## What survives Saving Grace
@@ -1041,7 +1089,7 @@ records. Nothing in `status` reads Op records.
 | d. Progress observation | Polls every 2 s; `append-history` notes; logs; a console table. No events or push | Status event log, snapshot, `mission-state`, Op records |
 | e. Operator decisions, escalation | None. `blocked`, a console message, exit 1, `DeadlockError`. Never calls `next`, `open-decision` or `answer-decision` | Decision Moments in all states; `answer-decision` and `next --answer` at rc9 and main, withdrawn at the lane |
 | f. Recovery, cancellation | `resume` adopts orphans; forced review recovery by actor match; crash-safe lock; timeout then kill. No external cancellation; `abort` stops nothing | `transition --to planned` releases the claim (`status/claim_release.py`); doctor families; consolidation's rollback door (**[Reused]** Unshackled Kitty F7, not re-checked) |
-| g. Native harness integration | 11 invoker classes, each building an argv with that tool's autonomy flags; per-role tool allowlists for three. Ignores Core's `agents.selection` | Tool surfaces, skills, session presence ("Seventeen tools", **[Reused]** M6 §5.7). Core declares the autonomy flags banned: `BANNED_FLAGS` (`main:src/specify_cli/orchestrator_api/envelope.py`) |
+| g. Native harness integration | 11 invoker classes, each building an argv for its tool. Seven pass an autonomy flag (claude, codex, gemini, qwen, kilocode, copilot; letta for implementation only); cursor, augment, opencode and pi pass none of the three named flags. Per-role tool allowlists for three. Ignores Core's `agents.selection` | Tool surfaces, skills, session presence ("Seventeen tools", **[Reused]** M6 §5.7). Core declares the autonomy flags banned: `BANNED_FLAGS` (`main:src/specify_cli/orchestrator_api/envelope.py`) |
 | h. Across repositories, environments | None: one repository, one Mission, one host binary, one process per repository | Per-repository too; `delivery_profile.unavailable` lists `remote_serving`, `cross_clone_provenance`, `leases`, `watch` |
 
 ### The contract with Core
@@ -1097,7 +1145,8 @@ projected as an approval elsewhere was not traced.
 **[Verified]** Agents are launched with `--dangerously-skip-permissions`
 (`orch:agents/claude.py`), `--full-auto` (`orch:agents/codex.py`) and
 `--yolo` (several invokers; **[Observed]** gemini, qwen, kilocode,
-copilot, letta). **[Verified]** Core's `orchestrator_api/envelope.py`
+copilot, and letta for implementation only). **[Observed]** The
+invokers for cursor, augment, opencode and pi pass none of the three. **[Verified]** Core's `orchestrator_api/envelope.py`
 lists `--dangerously-skip-permissions` among banned flags.
 
 **[Observed]** The declared policy sends `dangerous_flags=[]` and
@@ -1174,7 +1223,7 @@ the report found the claim true at that state.
 | 27 verbs; `CONTRACT_VERSION` 1.35.0; policy "recorded, not verified" | [Hidden Treasure CC-10](../hidden-treasure/existing-capabilities-core.md), Core `b7b31eceeb` | 27 verbs; 1.40.0 | 27; 2.0.0; validation unchanged | 26 | `_COMMAND_TABLE`; `envelope.py` |
 | The only workflow is `publish-pypi.yml` | Clean Sweep `inventory.md` O1 | superseded: now `release.yml`; "no test workflow" holds | | | Orchestrator `.github/workflows/` |
 | README "contract ≥ 1.3.0" against Core 2.0.0 looks stale | coverage notes (Core) | true as text; not a refusal | passes | passes | `orch:host/client.py` |
-| "RC9 refuses it" | coverage notes (Wayfinder), from [Front Door handover](../operation-front-door-2026-12/evidence/source-custodian-lab-handover.md) line 153 | true about governing the repository (`.kittify` at 2.0.1); the runtime handshake passes | | | `.kittify/metadata.yaml`; `rc9:src/specify_cli/compat/safety_modes.py` |
+| RC9 refuses the Orchestrator's repository | coverage notes (Wayfinder), from [Front Door handover](../operation-front-door-2026-12/evidence/source-custodian-lab-handover.md) line 153 | true about governing the repository (`.kittify` at 2.0.1); the runtime handshake passes | | | `.kittify/metadata.yaml`; `rc9:src/specify_cli/compat/safety_modes.py` |
 | `merge-mission` call is stale | coverage notes | true; dead code | | | §The contract with Core |
 | Saving Grace withdraws `answer-decision` | coverage notes | | | holds | `commands.py`, `envelope.py`, `runtime_next.py` |
 | Forward Bearings holds "findings concerning Orchestrator" | the original commission | — | — | — | 0 `orchestrat` matches in Wayfinder's Forward Bearings records; the findings are in Hidden Treasure, Unshackled Kitty and M6 |
