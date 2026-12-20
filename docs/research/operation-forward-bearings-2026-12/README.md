@@ -210,7 +210,11 @@ independent.
 
 ## Since, in Wayfinder
 
-- [Pull request 100](https://github.com/open-kitty/wayfinder/pull/100):
-  the stale release descriptions pointed at A2 (dispositions, section 8).
+- Commit
+  [`ec736c7`](https://github.com/open-kitty/wayfinder/commit/ec736c7) on
+  `main`: the roadmap's superseded release statements marked (dispositions,
+  section 8), by another session. It overtook
+  [pull request 100](https://github.com/open-kitty/wayfinder/pull/100),
+  which made the same correction.
 - [Pull request 101](https://github.com/open-kitty/wayfinder/pull/101):
   ADR-0007 conditions 1 and 4, recovered (dispositions, section 3).
