@@ -44,3 +44,13 @@ working and two guardrails. The Architect approved adding this pointer in
 the landing session on 20 December 2026. The handbook habit stays
 **Candidate**, and every page stays `draft`. This section approves nothing
 beyond that.
+
+## Wording follow-up
+
+The pointer in `AGENTS.md` now leads with "available guidance, not a
+gate", says where an agent without web access can read the procedure, and
+drops the hand-off line, which the procedure itself carries. This gives the
+six Open Kitty repositories one wording, after the landed text of
+open-kitty/open-packs pull request 437. The Architect's approval recorded
+above was given for the earlier wording; this rewording is proposed for the
+same approval and claims none.
