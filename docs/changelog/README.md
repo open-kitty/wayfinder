@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-20 — Front Door reach: an entry pointer to orientation, and the commissioning habit pointed at its procedure](./2026-12-20-front-door-reach.md)
 - [2026-12-20 — ADR-0007 release conditions 1 and 4: research added](./2026-12-20-release-conditions-1-and-4.md)
 - [2026-12-20 — Operation Canary: producing an assurance signal is not using it; research and the Operator's disposition](./2026-12-20-operation-canary.md)
 - [2026-12-20 — Operation Forward Bearings: research recorded, and the dispositions of 20 December](./2026-12-20-operation-forward-bearings.md)

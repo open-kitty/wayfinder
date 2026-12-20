@@ -2,7 +2,7 @@
 title: Delegating to specialists
 description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and four working habits.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Guide
 kind: Reference
 tags: [handbook, delegation, orchestration, coordination]
@@ -105,8 +105,9 @@ They keep the arrangement productive rather than busy:
   interpretation.
 
   How to write such a commission is reusable operational guidance, and its
-  home is Open Packs: the procedure `commission-by-reference`, proposed in
-  open-kitty/open-packs pull request 425. This page keeps the rationale.
+  home is Open Packs: the procedure
+  [`commission-by-reference`](https://github.com/open-kitty/open-packs/blob/71814e0f1eb17c7c8dcbc2da14cd74ab1759f125/packs/foundation/procedures/commission-by-reference.procedure.yaml)
+  in the foundation pack. This page keeps the rationale.
 
   *The principle reflects the Architect's intended direction
   ([answers of 18 December 2026](../context/architect-answers-2026-12-18-front-door.md#3-wayfinder-79)),
