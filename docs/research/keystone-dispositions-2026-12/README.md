@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
-title: "Keystone dispositions D1 to D4: challenge and reconciliation, December 2026"
-description: "The four agreed Keystone decisions on Charter of 20 December 2026, challenged by a four-lens squad: refinements, contradictions, retirements, questions and a sequence."
+title: "Keystone dispositions D1 to D9: challenge and reconciliation, December 2026"
+description: "The agreed Keystone decisions D1 to D9 on Charter, Core and execution, challenged by an architecture squad: refinements, contradictions, retirements, questions, follow-ups."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context
@@ -20,9 +20,13 @@ related:
   - adr/0006-component-contracts-and-semantic-authority
   - architecture/domain/charter-domain
   - architecture/domain/contextual-governance
+  - context/architect-commission-2026-12-20-keystone-clockwork
+  - architecture/domain/operational-coordination
 ---
 
-# Keystone dispositions D1 to D4: challenge and reconciliation
+# Keystone dispositions D1 to D9: challenge and reconciliation
+
+*Part I (sections 1 to 12) covers D1 to D4. [Part II](#part-ii-d5-to-d9-the-keystone--clockwork-extension) (sections 13 to 19) covers D5 to D9, added later the same day.*
 
 > [!NOTE]
 > **Research, not a decision.** Commissioned on 20 December 2026 by the
@@ -795,3 +799,497 @@ commission text was given to each delegate in full.
   D1 to D4. Nothing here changes it.
 - Nothing here bears on Saving Grace's lane, beyond confirming that Core's
   `pack_level` reads are in the code it retires.
+
+## Part II. D5 to D9: the Keystone × Clockwork extension
+
+> [!NOTE]
+> **Added later on 20 December 2026**, under Spec Kitty Op
+> `01MAAKJX7PWA7DMDH1NE9BSA1Y` (architect-alphonso). The Operator's
+> [commission](../../context/architect-commission-2026-12-20-keystone-clockwork.md),
+> as relayed, extends this squad to D5 to D9 of the Operator and K4
+> handover `keystone-clockwork-handover-2026-12-20.md`. The Custodian
+> Lab's session records that handover as a source record of its own.
+> Until it lands, it is cited at `open-kitty/wayfinder@7cfc076`
+> (branch `claude/adoring-davinci-90czab`),
+> `handover/keystone-clockwork-handover-2026-12-20.md`, SHA-256
+> `6704215e…d3ad`. The recording session checked the file against that
+> hash. Part I is kept as written; section 18 says what Part II changes
+> in it. The labels are Part I's.
+
+**Pinned revisions, Part II.**
+- Wayfinder `6a0f91b` (main after Clockwork's #103, #109, #110 and #118).
+- Charter `888043014`, and main `c1aa2a3bd` where cited.
+- ADR-0092 on branch `kitty/mission-requirement-kinds-01MAAC7F` at
+  `e579991e6`; it is not on Charter main.
+- Open Packs `7965ea64`.
+- Core `754771487d`.
+
+**What the handover says of its own standing.** D1 to D9 are "Direct
+Operator-agreed architectural direction". Its sections 4 (Clockwork
+evidence) and 5 (methodological entanglement and the Agentic Reasoning
+Scaffold) are research interpretations, and its diagrams illustrate. The
+handover restates D1 to D4 in its own words. Part I was written against
+the earlier relay, and nothing in the restatement changes its findings.
+
+## 13. Short answer for D5 to D9
+
+**No lens recommends reconsidering any of D5 to D9.**
+- **Accepted:** D5, D6 and D9, each with a small refinement.
+- **Need refining:** D7 and D8.
+- **D1 to D9 together cohere** with Wayfinder's intended architecture.
+  The risk that remains is vocabulary that still carries the incumbent
+  method, not a conflict over who is responsible for what.
+
+- **D5 (relationship identity)** is mostly deletion.
+  - Charter enforces the structural one-per-pair rule nowhere.
+  - Its graph walks already cope with several edges between the same
+    artefacts, and with cycles.
+  - The one live harm is the relationship write. It "replaced the one
+    already registered in its slot, the same unordered pair and pair
+    class" (**Verified**, Charter's contract), so a different proposition
+    is silently overwritten.
+  - Refinement: identity is the relationship's full authored content.
+- **D6 (statement-level force)** is already largely realised.
+  - Charter's contract keeps the author's stated force (`enforcement`)
+    apart from established authority (`required`, `state`).
+  - Two of Charter's descriptions still present the author's token as how
+    strictly an item binds. That is wording, not machinery.
+- **D7 (unavailable governance)** answers ADR-0007's D-3a in behaviour,
+  per operation, and answers Wayfinder #83. Two refinements:
+  - "A recorded definition may permit progression without a fresh call"
+    must not turn into the governance cache ADR-0007 forbids.
+  - With the connection kept in each consumer's own configuration, two
+    consumers can point one project at different activations.
+
+  Two existing records conflict with D7, both **Verified**:
+  - Core's pointer key `on_unavailable: report` grants exactly the
+    exemption D7 rules out;
+  - Charter's required `Charter-Worktree` header contradicts Charter's own
+    ADR-0086.
+- **D8 (definition-driven execution)** is the most consequential, and it
+  is consistent with Wayfinder.
+  - Roadmap §8 already records a future undertaking that must show
+    "materially different lifecycles". The proposed ADR-0008 and Charter
+    ADR-0089 already decide its Work Package half.
+  - D8 widens that to the whole undertaking definition.
+  - The decisive gaps are in Charter's contract, not in Core.
+    - It carries steps, a lifecycle kind and guards.
+    - It carries no Mission-level transitions, no actions and no declared
+      terminal outcomes (**Verified**).
+    - It does carry CLI commands and a software-specific
+      `requires_substantive_spec` (**Verified**).
+    - So a research loop cannot be expressed, and today an executor can
+      only learn behaviour from step names.
+  - The strongest counterexample is Charter's guard schema. It fixes a
+    closed list of built-in guards, including `review-approved` and
+    `spec-kitty-pre-review` (**Verified**), so every executor would have
+    to implement Spec Kitty's review.
+- **D9 (project-authored governance)** is already possible by ordinary
+  registration. Charter's contract scenarios register a project pack.
+  #452's acceptance criteria target the retired synthesiser.
+- **The handover's §5 research reading** holds at contract level, not
+  only in content. It needs a falsifiable test.
+  - Under that test, Charter ADR-0092's single ID format mostly keeps a
+    real guarantee: references a generic executor can parse.
+  - Its `gated` coverage, which presumes planned Work Packages, is the
+    part to reconcile.
+
+None of this is a 4.0.0 gate. Core's surviving machinery was not assessed
+(section 17).
+
+## 14. Findings by decision
+
+### 14.1 D5: relationship identity and cardinality
+
+**Where the rule lives** (provisioning lens, Facts):
+- Charter's `Relationship` equality is keyed on an unordered pair plus a
+  "pair class", with copies in `sameSlot`, `stored()`,
+  `GraphRules.tensions` and `DoctrineGraph.merge`, which only a test
+  calls.
+- ADR-0027 D1, ADR-0028 D3, ADR-0036 §4 and ADR-0045 state it.
+- `RelationRow.heldAs` exposes it.
+- `GraphRules` has no cardinality rule (Keystone K9, confirmed).
+- Open Packs' curation dropped 39 reverse and 17 same-direction edges to
+  satisfy it, and its `test_graph_edge_identity.py` copies it.
+
+**What stays, by meaning:**
+- tension symmetry;
+- the single `enhances` edge of a step enhancement;
+- the acyclicity rules already stated per relation (`specializes_from`,
+  `overrides`, `enhances`).
+
+The walks (`ActionContextWalk`, `Reachability`, `EdgeIndex`) need no
+change. The Operator's qualification ("if … graph walking extremely
+difficult") does not arise.
+
+**Refinements (Recommendation).**
+- A "genuine duplicate" is the same full authored content: source,
+  relation, target, condition and reason. Charter's round-trip comparator
+  (`MeaningComparator`) already computes that.
+- Today the walk keeps the `when` and the reason of only one edge per
+  pair (opposed F1). Under D5 an effective read should keep each
+  proposition's own condition and provenance.
+- Op `01MA6DP2`'s "one per direction" recommendation is superseded by D5.
+- Retiring the per-artifact helper writes (Part I, Q2) also removes the
+  need to re-specify the relationship write contract.
+
+### 14.2 D6: statement-level normative force
+
+**Coherent** (domain, contract and provisioning lenses). Charter already
+keeps three things apart, per artefact:
+- the author's intent (`enforcement`);
+- established authority (`required`, selection, `state`);
+- applicability.
+
+That is what D6 asks for. #516's five-value taxonomy is deferred, with a
+reopening condition: a concrete consumer journey.
+
+**Refinements (Recommendation).**
+- Keep the one rule already in force, that an answer says whose decision
+  a force is. An author's token must never read as the adopter's
+  decision (domain F8).
+- Reword `Directive.enforcement` and `DirectiveRegistration`: today they
+  say the token is how strictly an item binds (opposed F3).
+- The word `required` carries both senses; cross-reference the two.
+- Under D6, the preset must-have floor of Part I binds only through
+  adoption. This amends Part I's Q1 (section 18).
+
+### 14.3 D7: provider discovery and unavailable governance
+
+**Coherent** (contract lens).
+- D7 keeps D-3's three outcomes and splits the unavailable case into
+  "refuse that operation" and "remain usable".
+- That answers D-3a per operation, with no project-level policy yet.
+- It answers #83 ("who owns the policy?"): no one yet; richer
+  continuation is deferred.
+- The contract needs no pointer or unavailability schema.
+- It also settles Part I's open dependency on KD7. The "unambiguous
+  provider" guarantee sits in each consumer's own configuration.
+
+**Conflicts with existing records (Verified; the owners' to resolve):**
+- Core main's `governance_provider.py` carries `on_unavailable: refuse |
+  report`. Under `report`, "an operation that hands work to a performer
+  continues" with a stated gap. D7: a pointer "does not intrinsically
+  authorise a governance exemption". That is Core's and Saving Grace's
+  to decide, not this squad's.
+- Charter's `Charter-Worktree` header is required on every response,
+  while Charter ADR-0086 says "Nothing in the service or its contract may
+  assume" a service per worktree. Part I's open question on this header
+  is now answered in direction: it is Charter's to retire or redefine.
+
+**Refinements (opposed F5, F6).**
+- "If no applicable obligation requires one" cannot be judged during an
+  outage without treating the recorded definition as current governance.
+  ADR-0007 forbids that cache. The definition should declare which steps
+  consume current guidance (Q15).
+- Two consumers configured differently can point one project at
+  different activations. That is accepted as a named risk; D7 rules out a
+  universal pointer schema.
+
+### 14.4 D8: definition-driven undertaking execution
+
+**What Wayfinder already intends** (execution and domain lenses; Facts):
+- Roadmap §8 is **Decided**: a future undertaking, sequenced with Saving
+  Grace, whose "qualification must demonstrate materially different
+  lifecycles".
+- The proposed ADR-0008 and the 17 December rulings decide the Work
+  Package half: executable definitions, coordination decides
+  transitions, Events records them.
+- Charter ADR-0089 (accepted 18 December) carries a lifecycle reference,
+  `work_package_moves`, `completes_when` and guards on transitions,
+  though not yet in its schema.
+
+D8 is an extension of that, not a contradiction.
+
+**Candidate minimum definition semantics.** The execution lens tested
+three journeys against Charter's published schema:
+- software development, with rework;
+- architectural research, with a loop back for more evidence;
+- retirement, with an external guard and an irreversible step.
+
+| Element | Needed for | Must not include | In Charter's contract today |
+|---|---|---|---|
+| Definition identity (id, revision) | Work in flight keeps its definition; facts reference it | A cache of current governance | Pack id and version; the digest is the consumer's |
+| Steps (purpose, role, inputs, outputs) | All three | Behaviour keyed on a step id; tool commands as the practice | Carried, with `substeps.command` and `path_conventions` |
+| Progression (moves, back-edges, dependencies) | Rework; research's loop; retirement's ordering | Schedules, retries, a universal stage list | **Not carried**: list order only |
+| Lifecycle (open states, transitions, terminal states with an outcome) | All three | A global lane list; a `force` bypass | Lifecycle kind carried; terminal outcome not; the Mission's lifecycle reference decided, not built |
+| Guards (named condition, configuration, policy when indeterminate) | Review approved; challenge answered; replacement qualified | The implementation; an expression language; Events evaluating them | Carried, with a closed built-in list that is method-specific |
+| Actions (a named capability request) | A workspace; a performer brief; an attributed external act | Arbitrary code; a workflow script | **Not carried**; the step-name binding stands in |
+| Completion (a step's condition; the undertaking's ending) | All WPs done; "sufficient" is a judgement; retired or withdrawn | Ending treated as fulfilment; numerical thresholds | `completes_when` decided, not built; `requires_substantive_spec` |
+
+Every element above is **Candidate**: a minimum as a ceiling, not a
+platform. The read-off:
+- Charter's contract today carries enough for the software Work Package
+  half.
+- It cannot express research's loop, or retirement's external guard and
+  irreversible action.
+- The gaps are Charter's to correct, which is D1 applied.
+- Open Packs owns the remedy for research: its research mission type is
+  authored as the software pipeline, linear and with
+  `requires_substantive_spec: true` (**Verified**).
+
+**Refinements (Recommendation).**
+1. **Scope.**
+   - The FSM direction concerns Core's realisation.
+   - Coordination stays mechanism-neutral, as
+     [operational coordination](../../architecture/domain/operational-coordination.md)
+     ("required for none") already decides.
+   - An undertaking definition is optional: a Governed Operation still
+     needs none.
+   - Read "where an undertaking is coordinated through a supplied
+     definition, Core interprets it" (Q9).
+2. **Several instances.** One definition yields a Mission-level
+   progression and one instance per Work Package (Charter ADR-0089
+   decision 3). "FSM loop" undersells that, but it is a matter of wording
+   only.
+3. **Completion is the arrangement's ending.** Fulfilment of the
+   Objective stays with whoever is accountable for it (I-01) (Q10).
+4. **Guards bind the arrangement that runs the definition.** They are
+   governance only where established. Whether the closed built-in guard
+   list belongs in Charter's contract or is a capability each executor
+   declares is a question (Q11).
+5. **Actions name capabilities, never code**, until pack-supplied code
+   is decided (#157; open-decisions "pack-supplied executable code")
+   (Q13).
+6. **Roadmap §8's "Engineering capital to keep"** reads as guarantees to
+   keep: recorded-definition continuity and lifecycle-neutral record
+   integrity. It does not read as code to keep (Q12).
+7. **Legality audit after the fact** needs definitions retrievable by
+   revision. That is the same gap as Part I's journey 6 and Keystone K16
+   (opposed F9).
+
+**Events under D8** (execution lens, from ADR-0008 and the direction of
+18 December).
+- *Must:* record attributable progression facts, with open state ids and
+  a reference to the definition revision; keep record integrity and its
+  own continuity semantics; record an override as an attributed decision;
+  supply facts to projections.
+- *Must not:* hold an edge table (it holds one today, per Clockwork);
+  evaluate guards; consult Charter; own a lane vocabulary; be mandatory.
+- **A usable test:** a rule that would change when the definition
+  changes is legality, not continuity.
+
+**Higher-level coordination.** The dispatcher, one session per
+undertaking and the per-repository landers already carry decomposition,
+sequencing, referral and landing with existing instruments (Living
+Blueprint; ADR-0009, accepted). D8's executor runs one undertaking's
+definition, and coordination across undertakings is another
+responsibility. No orchestration service follows. Stable reasoning paths
+go first to Open Packs procedures.
+
+### 14.5 D9: project-authored governance
+
+**Coherent.**
+- Charter's contract scenarios already register a project-level pack
+  through ordinary registration (journey-11, provisioning lens).
+- ADR-0007 condition 4 ("A route for a project's own governance material
+  into Charter … Not met") rests on a synthesiser's output that D9 does
+  not require.
+- #452's acceptance criteria target that synthesiser.
+
+**Recommendation.**
+- The Architect may record condition 4 as met by ordinary registration,
+  once a hand-authored pack is registered and activated within the
+  existing governed journey "where practicable". That is no new gate
+  (Q16).
+- Reframe or close #452.
+- **Named risk:** existing projects' local material is migrated by hand
+  (opposed F10). D9 rules out automated legacy migration as a
+  prerequisite.
+
+### 14.6 The handover's §5: methodological entanglement, and ADR-0092
+
+**Accepted as a lens, with a test** (opposed F11): a constraint is
+entanglement if it holds only for one way of working and nothing in the
+intended semantics needs it. Under that test, the evidence is in the
+contract, not only in content:
+- `substeps.command` carries `spec-kitty` CLI commands;
+- `requires_substantive_spec` is a required field;
+- `path_conventions.tests` presumes code;
+- the built-in guard list includes review semantics;
+- the research mission type copies the software pipeline;
+- RC9 falls back to `software-dev-default`.
+
+All of this is evidence, and interpretation where marked in the reports.
+Wayfinder's own domain pages are largely free of it. The exception is
+"lane", which is used both for a lifecycle state and for a grouping of
+Work Packages (domain F15).
+
+**ADR-0092 (requirement kinds; accepted on 20 December, as relayed; on a
+Charter branch).** The Operator ruled that it proceeds, flagged for
+reconciliation against §5.
+- *What it keeps:*
+  - it moves type-blind requirement kinds out of Core into the
+    definition;
+  - "absent means none";
+  - references a generic executor can parse.
+
+  That is §5's "traceability and meaningful references".
+- *What is residual prescription:*
+  - one universal `PREFIX-digits` format, which presumes enumerable
+    atomic requirements;
+  - `coverage: gated`, which presumes planning into Work Packages.
+- *Reconciliation without reopening it:*
+  - Wayfinder records the reading that the format is the syntax for
+    types that declare requirement kinds. It is not a requirement that
+    any undertaking carries numbered requirements.
+  - The journey-semantics undertaking (section 17, U1) tests research and
+    documentation with no requirement kinds.
+  - Any other reference form follows as an additive Charter decision, on
+    evidence.
+
+## 15. Records requiring qualification or supersession (D5 to D9)
+
+**Wayfinder** (**Recommendation**; changes only after review, and any
+approval marker on the Architect's instruction):
+
+| Record | Proposed treatment |
+|---|---|
+| [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) §3, D-3a and "Not decided here" | D-3a answered in behaviour by D7, per operation; a pointer note that the recorded-definition permission is bounded by I-1 |
+| ADR-0007, release condition 4 | Recorded as met by ordinary registration once qualified (Q16) |
+| [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md) (Proposed) | Extended for D8, or D8 recorded apart: the Architect's choice; its standing is KD11, open (Q17) |
+| [Roadmap](../../plans/roadmap.md) §8 | Scope widened to undertaking execution; "engineering capital" read as guarantees; "with Saving Grace" read as after it; no longer called "R-1" where that collides with the roadmap's R-1 (Q12) |
+| [Open decisions](../../plans/open-decisions.md): "ADR-0007's undecided list", "Statement-level normative force", "The vocabulary of intellectual relationships", "Establishment by interview and synthesis", "Recipes and binding governance in Charter" | Notes for D7, D6, D5 (identity settled, vocabulary still open), D9 and guards respectively, once the handover's source record lands |
+| [Operational coordination](../../architecture/domain/operational-coordination.md), [candidate realisations](../../architecture/candidate-realisations.md) | Say that the state machine is agreed for Core's realisation, and stays a candidate for coordination generally |
+| [Knowledge establishment and guidance](../../architecture/domain/knowledge-establishment-and-guidance.md), "Five normative concerns" | Add communicative purpose (D6) |
+| [Glossary](../../context/glossary.md) | An entry for "undertaking definition"; "lane" disambiguated; "fulfilment" against D8's "completion" |
+| Wayfinder #83 | Answerable by D7 after review |
+
+**Charter, Open Packs and Core** (evidence; their owners decide; referred
+through the dispatcher):
+- **Charter:**
+  - ADR-0027 D1 and D4, ADR-0028 D3, ADR-0036 §4, ADR-0045 and the
+    relationship contract (D5);
+  - ADR-0054's closed built-in guard list (D8);
+  - the `enforcement` and `required` wording (D6);
+  - ADR-0011 decision 2's `Charter-Worktree` against ADR-0086 (D7);
+  - ADR-0050 and ADR-0089's unbuilt fields (D8);
+  - ADR-0092's `gated` coverage (§5);
+  - #808 rescoped to deletion, #516 deferred, #452 reframed or closed.
+- **Open Packs:**
+  - the pair test and curation ranking (D5);
+  - the research mission type's software shape;
+  - `substeps.command` and the path conventions (D8, §5).
+- **Core:** `on_unavailable: report` (D7).
+
+## 16. Questions requiring architectural judgement (D5 to D9)
+
+They continue Part I's numbering. None is a 4.0.0 gate. Q9 to Q11 shape
+the definition-semantics work most.
+
+9. **Q9 (D8).** Is the FSM direction scoped to Core's realisation, with
+   coordination left mechanism-neutral and an undertaking definition
+   optional, so that a Governed Operation needs none?
+10. **Q10 (D8).** Is "Completion" the arrangement's ending, with
+    fulfilment of the Objective left to the accountable party?
+    - Which minimal terminal outcomes are shared? For example: completed,
+      abandoned, ended unfulfilled. This is Charter ADR-0089's Q3.
+11. **Q11 (D8).** Do a definition's guards bind the arrangement that runs
+    it, rather than act as governance unless established?
+    - Is Charter's closed built-in guard list part of its contract, or a
+      capability each executor declares?
+12. **Q12 (D8).** Does D8's "do not presume preservation" supersede
+    roadmap §8's "engineering capital to keep", read as guarantees?
+    - Which register does the handover's "its R-1" mean? This session did
+      not guess. The roadmap's R-1 is the release-gate ruling of
+      14 December, and §8 has no R-1 of its own.
+13. **Q13 (D8).** Do actions name capabilities, and never code, until
+    pack-supplied code is decided?
+14. **Q14 (D5).** Is relationship identity the full authored content,
+    including its condition and reason?
+    - Which relations are acyclic by meaning? Candidates: `requires` as a
+      strict prerequisite, and `refines`.
+    - Should an effective read list every suggester with its provenance?
+15. **Q15 (D7).** Must a definition declare which steps consume current
+    guidance, so that progression without a fresh call never relies on a
+    governance cache?
+16. **Q16 (D9).** May ADR-0007 condition 4 be recorded as met by ordinary
+    registration, once a hand-authored pack is qualified within the
+    existing journey?
+17. **Q17 (D8 and KD11).** Is ADR-0008 extended for D8, or is D8 recorded
+    apart? This depends on KD11 (stale and Proposed records), which is
+    open and is not presumed here.
+
+## 17. Recommended follow-up undertakings, and a sequence
+
+Named, scoped and conditioned; **none is commissioned here**, none is a
+4.0.0 gate, and each needs its owner's authorisation. They are merged
+from the lenses so that nothing overlaps.
+
+| | Undertaking | Owner | Entry condition | Scope, and what it is not |
+|---|---|---|---|---|
+| U0 | Wayfinder reconciliation | Wayfinder (an Op) | Architect review of this contribution; the handover's source record landed | Section 15's Wayfinder rows and Part I's section 4. No new concepts |
+| U1 | Journey-derived definition semantics | Wayfinder research (a Mission) | Q9 answered; Saving Grace's result available for its last step | Minimum semantics from contrasting journeys (software delivery, research, retirement, migration, documentation). Absorbs Clockwork's Q1, Charter ADR-0089's Q2 to Q4, ADR-0008's undecided list, the §5 audit and the ADR-0092 test. Reads Core only as recorded evidence. Not a workflow language |
+| U2 | Executable definition reads and content | Charter (a Mission) and Open Packs | U1 reviewed; shares the breaking 0.x minor of Part I's phases 2 and 3 where possible | Mission-level transitions, actions as capability requests, terminal outcomes, ADR-0089's fields; the `Charter-Worktree` and force wording; relationship identity (D5); Open Packs authors research with its loop and one contrasting type. No guard execution in Charter |
+| U3 | Assessment of Core's surviving capability | Core, with Clockwork | **Saving Grace complete**; U1 available | Retain, adapt, replace or retire, against U1's semantics. Not started before Saving Grace |
+| U4 | Definition-driven execution and its qualification | Roadmap §8's undertaking | U2 released; U3 disposed | Software, research and retirement through one executor, with no special cases keyed on step ids; retire Events' edge table alongside |
+| U5 | The Events progression record | Events | U1's needs for facts and definition references | Designed beside U2, realised with U4. Continuity, not legality |
+| U6 | Higher-level coordination practice | Ongoing (ADR-0009) | None | Stable reasoning paths distilled into Open Packs procedures. No service |
+| — | Charter relationship identity and Open Packs pair test | Charter, then Open Packs | Q14 answered; ordered with Part I's Q2 | One superseding Charter record, then deletions. Folds into U2 if timing allows |
+| — | Issue hygiene: #808, #516, #452; Wayfinder #83 | Each owner | This contribution reviewed | Rescope, defer, reframe or close, each citing its disposition |
+| — | D9's qualification run | The existing governed journey | None beyond the journey | A hand-authored project pack registered and activated. Folded in, not a new undertaking |
+
+**Sequence.** U0, then U1 (with U6 throughout), then U2 with U5's design.
+Then, once Saving Grace is complete, U3, and then U4 with U5. Part I's
+phases 2 and 3 run in Charter beside U1 and U2. U1 assesses no machinery,
+so the Architect may let it begin before Saving Grace ends; only its last
+step needs Saving Grace's result.
+
+## 18. What Part II changes in Part I
+
+- **Q1 and the preset floor.** Under D6, the floor binds only through
+  adoption and is attributed to its author (domain F9). Part I's G1 stays
+  as the minimum correction, and Q1 should be read with this in mind.
+- **KD7, journey 5 and Q3's carrier.** D7 places the binding of a project
+  to an activation in each consumer's configuration. Part I's open
+  dependency on KD7 is settled in direction.
+- **`Charter-Worktree`**, a question for Charter in Part I, is now
+  answered in direction by D7 and Charter ADR-0086.
+- **Q2 (helper writes)** gains a second reason: retiring them also
+  removes the relationship write contract D5 would otherwise re-specify.
+- **Charter #818** stays as section 6 records it.
+
+## 19. Disposition of the second round's findings, and its method
+
+**Method.** The same procedure as Part I, extended rather than repeated.
+- The four first-round delegates were resumed with their earlier context
+  and a second brief.
+- One lens was added: execution and coordination, planner-priti.
+- Each lens reloaded its profile.
+- One shared brief forbade assessing Core's surviving machinery.
+- Two lenses received a relayed input on ADR-0092.
+
+**Checked first-hand by this session.**
+- The handover's hash.
+- The relationship write's "replaced the one already registered in its
+  slot".
+- The built-in guard list.
+- The absence of transitions and actions from the mission-type schema,
+  and the presence of `substeps.command` and `requires_substantive_spec`.
+- The research mission type's `requires_substantive_spec: true`.
+- `on_unavailable` in Core's `governance_provider.py` at `754771487d`.
+- `Charter-Worktree` required, against ADR-0086's text.
+- ADR-0092's absence from Charter main.
+
+**Limits.** Part I's limits apply. In addition:
+- No definition was run.
+- The provisioning lens's count of dropped Open Packs edges is its own.
+- The minimum semantics are a candidate drawn from three journeys, not
+  from qualification.
+
+| Lens | Report | Dispositions |
+|---|---|---|
+| Domain (architect-alphonso) | [round2-domain.md](./evidence/round2-domain.md) | F1 to F3 became Q9 to Q11. F4 became Q17. F5 became Q12. F6 and F12 accepted (§14.3). F8 and F9 accepted (§14.2, §18). F10 became Q16. F14 to F16 accepted into U0. The rest accepted |
+| Contract (paula-patterns) | [round2-contract.md](./evidence/round2-contract.md) | C1 accepted (§14.3). C2 and C4 accepted and referred to Core and Charter (**Verified**). C6's gaps G1 to G4 accepted into U2 (**Verified**). C9 and C10 accepted (§14.2). C11 and C12 accepted (§14.5). Its questions 2 and 4 folded into U1 |
+| Charter model (java-jenny) | [round2-provisioning.md](./evidence/round2-provisioning.md) | D5 findings accepted (§14.1, the upsert **Verified**). Q-D5a to Q-D5d became Q14. Q-D5e joined Part I's Q2. Q-D9 became Q16. Its follow-ups F-1 to F-3 merged into section 17 |
+| Opposed (reviewer-renata) | [round2-opposed.md](./evidence/round2-opposed.md) | F1 changed and became Q14. F3 accepted (§14.2). F5 became Q15. F6 accepted as a named risk. F7 became Q11 (**Verified**). F9 accepted (§14.4). F10 accepted as a named risk. F11 and F12 accepted (§14.6). Its follow-up (c) folded into the governed journey |
+| Execution (planner-priti) | [round2-execution.md](./evidence/round2-execution.md) | §A and §B accepted (§14.4; the schema gaps **Verified**). Q-E1 and Q-E3 became Q12. Q-E2 became Q9. Q-E4 became Q10. Q-E5 became Q13. §C and §D accepted. §E and §F accepted (§14.6). U0 to U6 merged into section 17 |
+
+**Divergences.**
+- On D7, the contract lens accepted it and the opposed lens refined it.
+  The refinement is adopted as Q15, because the cache ADR-0007 forbids is
+  **Decided**.
+- On ADR-0092, the opposed lens found its format a guarantee and the
+  execution lens found it a residual prescription. Both are kept: the
+  syntax serves traceability, and its universality and `gated` coverage
+  are what §14.6 reconciles.

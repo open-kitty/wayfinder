@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-20 — Keystone D1 to D9: recorded and challenged](./2026-12-20-keystone-d1-d4.md)
 - [2026-12-20 — Keystone D1 to D4: recorded and challenged](./2026-12-20-keystone-d1-d4.md)
 - [2026-12-20 — Operation Keystone × Clockwork: the Operator's handover recorded](./2026-12-20-keystone-clockwork-handover.md)
 - [2026-12-20 — Operation Clockwork: debrief of the implementation archaeology](./2026-12-20-operation-clockwork-archaeology-debrief.md)
