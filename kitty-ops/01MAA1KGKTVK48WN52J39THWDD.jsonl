@@ -1,0 +1,4 @@
+{"event": "started", "invocation_id": "01MAA1KGKTVK48WN52J39THWDD", "profile_id": "curator-carla", "action": "classify", "request_text": "Link Wayfinder #108 to the Clockwork source record now that #109 is on main", "actor": "claude", "mode_of_work": "task_execution", "governance_context_hash": "5990c5a07ba8626d", "governance_context_available": true, "started_at": "2026-12-20T15:37:27.216708+00:00"}
+{"event": "completed", "invocation_id": "01MAA1KGKTVK48WN52J39THWDD", "completed_at": "2026-12-20T15:37:45.527790+00:00", "outcome": "done", "closed_by": "agent"}
+{"event": "artifact_link", "invocation_id": "01MAA1KGKTVK48WN52J39THWDD", "at": "2026-12-20T15:37:45.532711+00:00", "kind": "artifact", "ref": "docs/research/clockwork-reference-reconciliation-2026-12.md"}
+{"event": "commit_link", "invocation_id": "01MAA1KGKTVK48WN52J39THWDD", "at": "2026-12-20T15:37:45.533470+00:00", "sha": "a564ad6"}
