@@ -3,9 +3,9 @@
 Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
 
 - Start at [docs/README.md](docs/README.md).
-- For entering new work, Open Packs' foundation procedure
+- On entering new work, use Open Packs' foundation procedure
   [`orient-on-entering-work`](https://github.com/open-kitty/open-packs/blob/71814e0f1eb17c7c8dcbc2da14cd74ab1759f125/packs/foundation/procedures/orient-on-entering-work.procedure.yaml)
-  is available guidance, not a gate; use it in proportion to the risk of the work.
+  in proportion to the risk of the work; it is available guidance, not a gate.
   Without web access, read it in a clone of open-kitty/open-packs at `71814e0`,
   under `packs/foundation/procedures/`.
 - Work by the [ways of working](docs/operations/ways-of-working.md): who
