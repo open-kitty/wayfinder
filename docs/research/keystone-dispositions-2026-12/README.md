@@ -22,12 +22,13 @@ related:
   - architecture/domain/contextual-governance
   - context/architect-commission-2026-12-20-keystone-clockwork
   - context/architect-handover-2026-12-20-keystone-clockwork
+  - context/architect-disposition-2026-12-20-keystone-q1-q4
   - architecture/domain/operational-coordination
 ---
 
 # Keystone dispositions D1 to D9: challenge and reconciliation
 
-*Part I (sections 1 to 12) covers D1 to D4. [Part II](#part-ii-d5-to-d9-the-keystone--clockwork-extension) (sections 13 to 19) covers D5 to D9, added later the same day.*
+*Part I (sections 1 to 12) covers D1 to D4. [Part II](#part-ii-d5-to-d9-the-keystone--clockwork-extension) (sections 13 to 19) covers D5 to D9, added later the same day. [Part III](#part-iii-the-dispositions-on-q1-to-q4-reconciled) (sections 20 to 25) reconciles the Operator and K4's dispositions on Q1 to Q4; where a recommendation in Parts I and II is superseded or qualified, a dated marker says so.*
 
 > [!NOTE]
 > **Research, not a decision.** Commissioned on 20 December 2026 by the
@@ -292,6 +293,8 @@ close to it in spirit; the mechanism is not decided.
    The opposed lens names two alternatives the Architect may prefer:
    precedence by dependency order, or an order stated in the activation by
    the party that composes it.
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **qualified by Q1.** Precedence follows dependency-chain specificity; explicit resolution settles only siblings that no dependency orders. See section 21.
 2. **Close the defect class by removing the path, not by guarding it**
    (Q2). Retire the helper writes, so that whole-pack registration under
    the version rule is the only way content changes. Charter ADR-0065 D1
@@ -299,6 +302,8 @@ close to it in spirit; the mechanism is not decided.
    state". Then no read-only guard is needed for any pack. If a supported
    journey needs piecemeal edits, key writability on provenance
    (`PackSourceRecord`), not on level.
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **superseded by Q2.** Granular writes stay for legitimate journeys; whole-pack registration is the default. See section 21.
 3. **#773** (Q2 also). Option (a), whole-pack registration of a built-in
    pack, becomes simply registration once the level gates nothing. Option
    (b), a digest-bearing source for a released offering, is a provenance
@@ -518,7 +523,8 @@ prerequisite):
     `overrides`;
   - then the removal of the level gates;
   - then the helper writes retired, or writability keyed on provenance
-    (Q2).
+    (Q2). *Superseded by the disposition on Q2 of 20 December: the
+    granular writes stay (section 21).*
 - **PR #818: merged, kept, and to be decided with this research.** It is a
   correct fix on the carrier D3 retires, and it puts the level deeper into
   the write seam (`MutabilityCheck`). This page first recommended that it
@@ -526,9 +532,11 @@ prerequisite):
   `0ee331c3` (**Verified**), before that recommendation reached the
   Custodian Lab. The Operator's ruling, relayed by the Root Dispatcher from
   the Lab's dispatcher: keep #818 and decide it together with this
-  research. The Operator confirmed this ruling as his in the landing
+  research. The Operator confirmed this ruling as theirs in the landing
   session of #117 on 20 December. If the Architect accepts the direction, a follow-up retires
-  the per-artifact helper writes and #818's level check (Q2). #818's
+  the per-artifact helper writes and #818's level check (Q2). *Qualified
+  by the disposition of 20 December: the helper writes stay (Q2), and
+  #818's level check is transitional implementation (section 21).* #818's
   scenarios (24 of 102 red before the fix) stay as acceptance evidence,
   re-targeted at the chosen carrier. #818 is the Lab's.
 - `Charter-Worktree` on every response, and the glossary's "One active
@@ -571,7 +579,7 @@ in section 3.3.
 | Level as an ordering key | Provisioning F8 | A changelog line for prompt order |
 | `PackRegistration.level` and the required `pack_level` beside `depends_on`; the `level` readback fields | Provisioning F10 | Under Charter ADR-0022's breaking-change rule |
 | #818's `ReadOnlyLevel` (merged) | Provisioning F3; opposed F6 | In the follow-up, if the direction is accepted (Q2); its scenarios kept |
-| The per-artifact and per-relationship helper writes and the artifact `DELETE` | Provisioning F11; Keystone K3 | Q2 |
+| ~~The per-artifact and per-relationship helper writes and the artifact `DELETE`~~ Withdrawn: the writes stay (disposition on Q2, section 21); only operations with no genuine capability may go | Provisioning F11; Keystone K3 | Q2, answered |
 | The six pack-scope literal GETs; the templated item reads at their present position, with their unreachable refusal text | Contract F1 | D4's minor |
 | `getEffectiveActionContext` | Contract F3; Keystone K7 | D4's minor |
 | The duplicate unpaged per-kind lists | Contract F7 | D4's minor |
@@ -623,12 +631,16 @@ gate.
    - Alternatives: dependency order, or an order stated in the activation.
    - Who may declare a settling `overrides`? The "distribution pack"
      (Charter ADR-0048) is defined per level today.
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered**: dependency-chain specificity (section 21).
 2. **Q2 (D3).** May the per-artifact helper writes be retired, so that
    whole-pack registration is the only way content changes?
    - If a supported journey needs piecemeal edits, is writability then
      keyed on provenance?
    - Is #773 option (b), a digest-bearing source, wanted for any pack
      registered as a released offering?
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered**: no to retirement; the revision and digest detail of #773 is evaluated against Q2 (section 21).
 3. **Q3 (D2 with D3).** Is the rule "a project cannot silently relax an
    organisational obligation" satisfied by two carriers?
    - Within an arrangement: declared locks.
@@ -636,10 +648,14 @@ gate.
      exercised outside Charter.
 
    If so, may Wayfinder record that?
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered**: Charter honours declared integrity and selection within an activation; authority over the activation is a separate concern (section 21).
 4. **Q4 (journey 6).** Does "availability is not adoption" extend to
    revisions of an adopted pack, qualifying "governance is live"? Or does
    journey 6 hold only for pinned activations, which needs several
    revisions held?
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered**: availability is not adoption for revisions too, with consumer-selected automatic adoption (section 21).
 5. **Q5 (D1).** Is a narrowly scoped, recorded adaptation in Core,
    permitted while a Charter fix is unreleased, consistent with D1?
    - It is linked to the Charter issue.
@@ -647,6 +663,8 @@ gate.
 
    Is "compensatory machinery" as defined in section 3.1 the intended
    reading?
+
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **pending architectural confirmation**; a proposal, not a ruling (section 21).
 6. **Q6 (D1).** May ADR-0004 and ADR-0006 carry a pointer note to D1? An
    approval marker or a note on an accepted record needs the Architect's
    instruction.
@@ -705,7 +723,8 @@ minor if ready.
   1. G1 and precedence by `overrides`;
   2. the level gates removed;
   3. the helper writes retired, with #818's level check (or G2 by
-     provenance);
+     provenance); *superseded by Q2 of 20 December: the writes stay, and
+     #818's level check is transitional (section 21);*
   4. #773 closed by the new record;
   5. Open Packs registers its built-in packs and drops the place-as-files
      route.
@@ -943,7 +962,9 @@ difficult") does not arise.
   proposition's own condition and provenance.
 - Op `01MA6DP2`'s "one per direction" recommendation is superseded by D5.
 - Retiring the per-artifact helper writes (Part I, Q2) also removes the
-  need to re-specify the relationship write contract.
+  need to re-specify the relationship write contract. *Superseded: the
+  writes stay under the disposition on Q2 of 20 December, so the
+  relationship write contract is re-specified under D5 (section 21).*
 
 ### 14.2 D6: statement-level normative force
 
@@ -1259,6 +1280,7 @@ step needs Saving Grace's result.
   answered in direction by D7 and Charter ADR-0086.
 - **Q2 (helper writes)** gains a second reason: retiring them also
   removes the relationship write contract D5 would otherwise re-specify.
+  *Superseded by the disposition on Q2 (section 21).*
 - **Charter #818** stays as section 6 records it.
 
 ## 19. Disposition of the second round's findings, and its method
@@ -1305,3 +1327,215 @@ step needs Saving Grace's result.
   execution lens found it a residual prescription. Both are kept: the
   syntax serves traceability, and its universality and `gated` coverage
   are what §14.6 reconciles.
+
+## Part III. The dispositions on Q1 to Q4, reconciled
+
+> [!NOTE]
+> **Added on 20 December 2026**, under Spec Kitty Op
+> `01MAASPYEZ7BYQSWXQ0TVXT8Z6` (architect-alphonso), after this page was
+> merged.
+> - **The handover.** The Operator and K4 answered Part I's Q1 to Q4 in a
+>   handover recorded as
+>   [Operation Keystone: dispositions on Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md),
+>   as relayed: Q1 to Q4 "agreed", and Q5 "pending architectural
+>   confirmation".
+> - **Its section 8** asks Wayfinder to correct and qualify this
+>   research. Part III does that.
+> - **Earlier parts.** Parts I and II are kept, with short dated markers
+>   where a recommendation is superseded or qualified.
+> - **Method.** It reuses the existing research. Two lightweight lenses
+>   checked the readings with consequences: an architectural lens
+>   (architect-alphonso) and an opposed lens (reviewer-renata), with
+>   reports under `evidence/`.
+> - **Standing.** Nothing here is accepted, and Q5 to Q8 stay open.
+
+**Pinned revisions, Part III.**
+- Charter main `74a5c97`.
+- Open Packs main.
+- Wayfinder `30a00e3`.
+
+## 20. What the dispositions say, in brief
+
+Quoted from the source record; read it for the full text.
+
+| | Disposition | In its words |
+|---|---|---|
+| **Q1** | Agreed | "Use ordinary dependency-chain specificity rather than a fixed hierarchy of pack classifications." A dependent's "permitted overrides take precedence"; "A dependent pack cannot acquire permission to override an artefact that an upstream pack has protected"; siblings with no ordering: "explicit resolution through existing composition or override mechanisms. Arbitrary load order should not decide the conflict" |
+| **Q2** | Agreed | "Whole-pack registration is the default"; granular modification "must remain possible" for interactive authoring, governance editors, interview-assisted establishment, contextual refinement and hotfixes; "do not implement the recommendation to retire all per-artefact and per-relationship write operations"; "A locally modified pack should not misrepresent itself as an unchanged upstream release" |
+| **Q3** | Agreed | "Recover and preserve the established integrity levels"; required presence (governing presets) kept apart from permitted modification; "Within an established activation, Charter honours declared integrity and selection constraints. Authority over establishing or changing the activation itself is a separate concern" |
+| **Q4** | Agreed | "Availability does not imply adoption. This principle also applies to newly published revisions"; automatic adoption "appropriate for most ordinary consumer journeys"; "The consumer determines its update preference"; "An established automatic-update preference constitutes authorised adoption"; "Core should not acquire a second governance revision-management subsystem"; an adopted revision is not "permission to replace a running undertaking's FSM" |
+| **Q5** | Pending | A proposal to tell consumer adaptations from compensatory machinery; "not yet a ruling or authorisation to introduce further adaptations" |
+
+## 21. Recommendations superseded or qualified
+
+| Where | Recommendation | Now |
+|---|---|---|
+| §3.3 refinement 1; §6; §10 phase 3; Q1 | Precedence by explicit `overrides` only, with the dependency order as an alternative | **Qualified by Q1.** Precedence follows dependency-chain specificity, subject to integrity. Explicit resolution remains for siblings no dependency orders |
+| §3.3 refinement 2; §6; §7; §10 phase 3 step 3; Q2; §14.1; §18 | Retire the per-artifact and per-relationship helper writes ("removal first", R1) | **Superseded by Q2.** The writes stay. Only operations with no genuine capability may be retired. What stays from the research is release fidelity (G2), now read as Q2's "not misrepresent itself as an unchanged upstream release" (§22) |
+| §3.3 refinement 3; §6 (#773) | #773 option (b) as a provenance requirement | **Qualified by Q2.** The revision and digest detail of #773 is evaluated against Q2's semantics, with no staging, publication or version-management system |
+| §6, §10 (#818) | Retire #818's level check with the helper writes | **Qualified by Q2, Q3 and §8.6 of the handover.** The level check is transitional implementation, not a domain requirement. The helper writes stay. The opposed lens adds an order: retire the level check only together with the change that makes a locally modified pack visible on read (§22, D3) |
+| §3.2; Q3 | The organisational guarantee carried by locks within an arrangement and by authority over its composition | **Answered by Q3**, in the same terms. Pack authors declare protections; Charter honours them within an activation; authority over the activation is separate and needs no organisational model in Charter |
+| §3.3, G1 | The preset floor to tighten along lineage | **Kept, and now within Q3.** "Preserve the existing … governing-preset mechanisms". The architectural lens reads a union along the dependency chain as the reading that preserves existing behaviour, not a new rule (§22, D4) |
+| §5 journey 6; Q4; §14.4 item 7 | Journey 6 conflicts with live governance; several revisions held if journey 6 is kept | **Answered by Q4.** Revisions are adopted by the consumer's preference, and automatic adoption is authorised adoption. ADR-0085's live default is therefore one preference, "always latest", not a conflict. Pins and retained revisions become real deficiencies only for the "pin" and "range" preferences (§22) |
+| §3.1; Q5 | An interim rule and a definition of compensatory machinery | **Pending.** Q5's proposal matches §3.1 closely. It is not a ruling, and §3.1 stays a recommendation |
+| Part II, §14.4 | An adopted revision and a running undertaking's definition | **Confirmed by Q4's qualification.** Wayfinder ADR-0007 I-1 (the recorded consumed definition) already carries it; no new mechanism |
+| Q6 to Q8; Q9 to Q17 | — | **Open.** Unchanged |
+
+## 22. Real contract and user-journey deficiencies
+
+Each item is evidence. Each was **Verified** by this session where
+marked, and none is a 4.0.0 gate. They are Charter's to evaluate under
+its own contract ownership.
+
+- **D1. Same-id precedence by dependency cannot be expressed** (**Verified**).
+  - `LayerMerge` groups the holders of an id by pack level, and the level
+    nearest the project wins.
+  - Within one level, a dependent and its dependency holding the same id
+    are a sibling contest.
+  - `isDistribution`, which decides who may settle a contest, compares
+    levels.
+  - Under Q1, the winner is the holder that builds on every other holder.
+    Holders not ordered that way are a contest, settled or refused.
+  - The settlement rule has to be restated without the level before the
+    level is dropped. Otherwise an organisation's settling entry is
+    refused once a project pack builds on it (architectural lens).
+- **D2. Presets do not follow dependency at all.**
+  - Within a level, a preset copy wins only along `parent_pack`.
+  - Presets are not artefacts, so no `overrides` entry settles a preset
+    contest.
+  - Without levels, two unrelated packs holding one preset id go from a
+    union to a refusal nothing can settle (both lenses). Q1 implies
+    keying preset precedence on the same dependency relation.
+- **D3. A locally modified pack can pass as the release** (**Verified**).
+  This is the gap Q2 names.
+  - A granular write changes a pack's revision while `pack_version` and
+    its release provenance stay the same.
+  - A pin is by `pack_version` (`PackPin.version`, "as the pack declares
+    it"), so a pinned activation takes in a local hotfix unseen.
+  - The release cannot be restored at the same version: `requireNewer`
+    answers "send a newer pack_version, or the content that is stored".
+  - Nothing on read says the stored content differs from the registered
+    release.
+  - The minimum, without a version-management framework, is one of
+    these:
+    - a granular write marks the pack as locally modified, by a new
+      version or a provenance flag shown on read;
+    - pins, and recorded definitions, carry the revision or digest
+      rather than the version label alone.
+- **D4. Honoured pins, retained revisions and version ranges.**
+  - Charter holds one version of each pack. A pin to a version no longer
+    held is reported and dropped (Charter ADR-0085 decisions 2 and 5).
+  - `PackPin.version` is an exact version.
+  - These are deficiencies for Q4's "pin until changed" and "within a
+    range" preferences. They are not deficiencies for "always latest",
+    nor for the execution qualification, which ADR-0007 I-1 carries.
+- **D5. Removal by a derived pack cannot be authored** (**Verified**).
+  - The integrity table's third column ("remove from derived pack") is
+    decided in Charter ADR-0030.
+  - ADR-0030 decision 7 leaves the removal entry's shape undecided.
+  - This is a small gap, for when a journey needs it.
+- **D6. One journey strain.**
+  - Two packs an activation selects, with no common dependent, can only
+    be settled by authoring a pack that depends on both. That needs the
+    publisher scope (`offering:publish`), while composing the activation
+    needs only the composer's.
+  - The activation has no field to settle a contest, and Q1 rules out a
+    new precedence framework.
+  - This is recorded as a strain, not a proposal.
+
+**Interpretations to state explicitly** (architectural lens):
+- Under Q4, an adopted revision that adds a `depends_on` brings a new
+  pack into the closure. "An established automatic-update preference
+  constitutes authorised adoption" is read as covering the dependencies
+  of the adopted revision.
+- An "always pull latest" setting only edits the activation's pin. It
+  holds no state in Core and does not poll, so it is not the second
+  subsystem Q4 rules out.
+- Three seams stay distinct, as section 8.4 of the handover asks:
+  - **composition integrity:** the mutability policy over the closure,
+    without the written pack;
+  - **storage writability:** ADR-0065 D3, #818's level check and the
+    read-only location;
+  - **authorisation:** ADR-0087's scopes.
+
+  A successor to #818 keyed on provenance, if Charter adopts one, is its
+  own named check, not a mutability level.
+
+**What does not need changing** (**Verified** for the schema; otherwise
+the architectural lens's reading of Charter's records).
+- The integrity table is what Charter already expresses: kind defaults,
+  per-artefact entries, tightening without loosening, lock scope keyed on
+  dependency, and required presence through presets
+  (ADR-0012, ADR-0031, ADR-0063, `policy.schema.json`).
+- The integrity model is already keyed on dependency, not level.
+- Q1 needs no change to it.
+- Q1 changes no composition result in today's Open Packs: no shared ids,
+  no `overrides`, no `parent_pack` (opposed lens).
+
+## 23. Conflicts with current work
+
+- **Charter #818** (merged). It is transitional by section 8.6 of the
+  handover. The only point to carry is an order: retire its level check
+  together with deficiency D3's change, or a registered offering loses its
+  only protection against piecemeal edits other than the deployment-wide
+  publisher scope (opposed lens).
+- **Charter #773** (open). Its option (a) becomes ordinary registration
+  under D3. What remains is the revision and digest treatment, which is
+  deficiency D3 under Q2.
+- **Charter #823 G4** (open). No conflict (**Verified**). It stops
+  pinning built-in packs first in a listing test, and leaves the sort for
+  the D3 reconciliation.
+- **Charter ADR-0092 and #826** (on a branch, and an issue). No conflict
+  with Q1 to Q4. The sequencing point the dispatcher flagged (an absent
+  field meaning the base four kinds, against meaning none) is unaffected.
+- **Saving Grace and Core.** None. Q4 places update preference in the
+  activation, so Core needs no revision management. Core's recorded
+  definition (ADR-0007 I-1) already separates an adopted revision from a
+  running undertaking.
+
+## 24. Remaining consequential design questions
+
+Only those the dispositions leave genuinely open. **These are not new
+decisions.** The first three are Charter's detail under Q1 to Q4, unless
+Charter refers them; the last three are the earlier open questions.
+
+1. **The settlement of contests without levels** (D1). Which dependents
+   may settle a contest? When two settling entries both exist, which
+   prevails?
+2. **Preset precedence and the floor** (D2). Preset precedence keyed on
+   dependency. Is the must-have floor a union along the dependency chain,
+   which is the reading that preserves existing behaviour?
+3. **How a local modification shows** (D3). A new version, a provenance
+   flag, or revision-carrying pins. Q2 sets the rule; Charter chooses the
+   form, with #773.
+4. **Q5** is pending, as is "compensatory machinery".
+5. **Q6 to Q8** (Part I) and **Q9 to Q17** (Part II) stay open.
+6. **Deactivating an `extendable` artefact.** Charter's sources disagree:
+   ADR-0012 d1 forbids it, while the activation writes refuse only
+   `locked` artefacts. The handover names only "deactivating locked
+   artefacts". It is Charter's to resolve, and is not read here as
+   decided.
+
+## 25. Method and evidence, Part III
+
+- **Lenses.** Two lenses, each loading its profile, on one brief that
+  named the dispositions as agreed and asked only how they are read and
+  applied. No new comprehensive investigation, as the handover asks.
+- **Checked first-hand by this session:**
+  - `PackPin.version` ("as the pack declares it (pack_version)");
+  - `requireNewer`'s refusal text;
+  - `isDistribution` comparing levels;
+  - ADR-0030 decision 7;
+  - #823's G4 rescope;
+  - the hash of the recorded handover.
+- **Limits.**
+  - The two lenses share this session's model family and brief.
+  - Nothing was run.
+  - Open Packs was checked by the opposed lens for shared ids by
+    identifier, and the architectural lens asks for a check by full URN
+    before any landing in Charter.
+
+| Lens | Report |
+|---|---|
+| Architectural (architect-alphonso) | [q14-architectural.md](./evidence/q14-architectural.md) |
+| Opposed (reviewer-renata) | [q14-opposed.md](./evidence/q14-opposed.md) |

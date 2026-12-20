@@ -421,6 +421,31 @@ finds two guarantees the level carries today, cross-level precedence and
 the preset must-have floor, and asks the Architect what carries them
 instead (its Q1 to Q3).
 
+**Decided** on 20 December 2026
+([dispositions on Q1 to Q4](../context/architect-disposition-2026-12-20-keystone-q1-q4.md),
+as relayed), answering those questions:
+- Q1: "Use ordinary dependency-chain specificity rather than a fixed
+  hierarchy of pack classifications"; "A dependent pack cannot acquire
+  permission to override an artefact that an upstream pack has
+  protected".
+- Q2: "Whole-pack registration is the default means of registering,
+  installing and distributing packs"; granular modification "must remain
+  possible"; "A locally modified pack should not misrepresent itself as an
+  unchanged upstream release".
+- Q3: the existing integrity levels and governing presets are preserved,
+  and "Authority over establishing or changing the activation itself is a
+  separate concern".
+- Q4: "Availability does not imply adoption. This principle also applies
+  to newly published revisions"; "The consumer determines its update
+  preference".
+
+Level-based guards, Charter #818's included, are to be treated "as
+transitional implementation rather than enduring domain requirements".
+Q5 is pending. The research's
+[Part III](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#part-iii-the-dispositions-on-q1-to-q4-reconciled)
+names what these supersede and the contract gaps that remain; they are
+Charter's.
+
 The full reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition),
 and the proposed durable record is
