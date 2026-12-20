@@ -134,7 +134,11 @@ Each is **Decided**, by the record named.
 - **The Legacy release and the successor integration are distinct
   undertakings.** Core's re-scoped release gate is ratified; "Qualified
   discretionary contributions may continue without becoming mandatory
-  release prerequisites" (same rulings, R-1).
+  release prerequisites" (same rulings, R-1). *Since 19 December 2026*
+  (**Decided**, [answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1
+  to A3): 4.0.0 is the Core CLI release, and "Successful Charter
+  integration is a release gate for Core 4.0.0"; Events service
+  integration does not gate it ([section 2](#2-where-things-stand)).
 - **The initial consumer is the Core command line** (same rulings,
   R-3). This answers [D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's,
   for the initial integration; the first dedicated non-software consumer
