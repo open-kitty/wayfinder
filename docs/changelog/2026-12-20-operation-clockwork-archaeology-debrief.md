@@ -7,7 +7,8 @@ type: Changelog
 kind: Changelog
 tags: [research, clockwork, debrief, core, orchestrator]
 related:
-  - research/operation-clockwork-2026-12/implementation-archaeology
+  - architecture/domain/operational-coordination
+  - adr/0007-core-executes-work-and-consumes-established-governance
 ---
 
 # 2026-12-20 — Operation Clockwork: debrief of the implementation archaeology
