@@ -426,8 +426,8 @@ needs, not parts of the domain, and the needs are not elaborated further.
   interoperability*, working with the ecosystem through a contract,
   whichever side publishes it; and *officially supported integration*.
   They are not exclusive of one another. Being used as a realisation is
-  a separate matter again. "No officially supported integration is established"
-  ([rulings of 20 December 2026](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)). *Candidate*, accepted in principle by the Architect on 20 December 2026 ([rulings](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 4](../../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed).
+  a separate matter again.
+  *Candidate*, accepted in principle by the Architect on 20 December 2026 ([rulings](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 4](../../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed). The rulings on #109 record that "No officially supported integration is established" ([rulings of 20 December 2026](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems).
 - **Collaboration before internals.** What passes between the concerns, and
   what it means, is designed before the inside of any solution. A mechanism
   is justified by the capability it provides, the guarantees it supports and
