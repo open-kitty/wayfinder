@@ -120,28 +120,56 @@ demonstrate is A2 of the
 
 ## 4. Current state (evidence)
 
-**Condition 1, first half: reads current packs.**
+**Charter #804.** Read first-hand by the Custodian Lab dispatcher through
+the GitHub API on 20 December 2026, and relayed to this session. This
+session did not read it.
 
-- Charter's return reports that the `service-v0.1.0-rc.6` jar "reads all
-  19 Open Packs v0.2.1 packs (#804, reproduced here)". It was run on
-  Temurin 25.0.5 with the Open Packs foundation and built-in packs (same
-  file, at `2a46fb94`).
-- #804's own text was not read: this session has no API access to
-  Charter. The Charter return says #804 is now closed, and that its first
-  comment is Op `01MA7Z6A`. That Op's evidence
-  (`.kittify/evidence/01MA7Z6A3BJD5TMP317DND2FD0/install-journey-gap.md`,
-  branch `ops/install-journey-check`, at `3e5edaf5`) reports the runtime
-  journey qualified on four platforms, three of them gating, against a
-  test smoke pack. It does not itself state a read of Open Packs v0.2.1.
-- **Unverified.** "The packs it is released with" assumes that Charter is
-  released with packs, which it is not. The phrase reads naturally as "the
-  current Open Packs at the time of release". On that reading, the first
-  half is reported met on rc.6 by Charter's own records.
+- **The issue.** Its body quotes ADR-0007: "A Charter release that reads
+  the packs it is released with", which "is still not met. No published
+  Charter service release reads current Open Packs (v0.2.1 is the latest
+  Open Packs release, 2026-12-17)." It asks: "When a release is
+  published, verify that it reads the current Open Packs release, and
+  record which one." The dispatcher routed it on the Operator's approval
+  on 18 December.
+- **The closing comment.** Comment 7878230681, 20 December 01:26 UTC,
+  Op `01MA8GRH`: "Verified: the published service-v0.1.0-rc.6 reads the
+  current Open Packs release, v0.2.1".
+  - The published jar was checked against `SHA256SUMS` and run on Temurin
+    25.0.5. `/info` reports `serviceVersion` 0.1.0-rc.6, `contractVersion`
+    0.2.0-rc.6 and `packsContractVersion` 0.1.0-rc.3.
+  - All 19 v0.2.1 archives were checked and placed, the seven built-in
+    ones placed only. Pack-doctor found 0 violations.
+  - Offering, activation and read calls answered as expected, including
+    the software-dev specify context and the foundation `research` Mission
+    Type.
+  - Verdict: "The condition of Wayfinder ADR-0007, 'a Charter release that
+    reads the packs it is released with', is **met** by
+    service-v0.1.0-rc.6 with Open Packs v0.2.1. Closing as completed."
+  - Stated as not covered: runtime registration; Open Packs `main` beyond
+    v0.2.1; platforms other than Linux x64, which are covered per platform
+    by the release's jar-journey jobs.
+- **Its standing.** The verdict is a Charter session's own judgement,
+  closed under the Operator's account. It is not an Architect ruling, and
+  this page does not adopt it.
+- **Earlier on #804.** Comment 7875360932 (19 December, Op `01MA7Z6A`) is
+  the install-journey analysis. It is "analysis, not a decision".
+
+**Condition 1, first half: reads current packs.** #804 records a check
+that answers it on rc.6 with Open Packs v0.2.1, the release it names.
+Charter's Forward Bearings return reran the jar with the same result
+(at `2a46fb94`).
+
+- **Interpretation.** "The packs it is released with" assumes that
+  Charter is released with packs, which it is not. #804 reads the phrase
+  as "the current Open Packs release", which is reasonable.
 
 **Condition 1, second half: a contract version that identifies its
 contract.**
 
-- No evidence was found that it is met.
+- **Interpretation.** #804's closing comment did not judge this half, but
+  it records that rc.6 reports `contractVersion` 0.2.0-rc.6. Whether a
+  reported pre-release version is the "contract version that identifies
+  its contract" the condition meant is not settled here.
 - Who owns it, D-11, is "proposed as Charter's, for the Architect to
   confirm" ([register](../plans/open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)).
 - Charter's return reports a breaking contract fix still pending: #796, 12
@@ -175,8 +203,8 @@ contract.**
 *Interpretation.* Neither record is wrong about what it observed.
 
 - **What each record observed.** ADR-0007's *State* column records the
-  state found by the research at rc.3 on 16–17 December. Charter's records
-  report rc.6.
+  state found by the research at rc.3 on 16–17 December. #804 records
+  rc.6 on 20 December, and its verdict is a Charter session's judgement.
 - **Why the column will not update itself.** The column sits in an
   Accepted ADR, which is immutable under ADR-0001. It is a dated snapshot,
   not a status that tracks releases.
@@ -199,7 +227,6 @@ pinned, published Charter release candidate is acceptable for qualifying
 Core 4.0.0. The qualification must exercise the actual released artefact
 and intended consumer journey rather than only a development build."
 
-
 - **The reading half.** Under A2 it is part of "Governed undertaking
   execution against an actual released Charter service". It is
   qualified there, by Core's #8334 journey against the release Core pins,
@@ -207,9 +234,9 @@ and intended consumer journey rather than only a development build."
 - **The contract-version half.** It is not named by A2. It is proposed
   not to gate 4.0.0, because Core's pin identifies the contract it
   consumes. It stays with D-11.
-- **Recording "met".** Whether the reading half is met on rc.6 is for the
-  Architect to record, on the qualification evidence, and not for this
-  page.
+- **Recording "met".** #804's verdict is evidence for the reading half on
+  rc.6. Recording the condition as met is for the Architect, and not for
+  this page or for #804.
 
 **P3. Condition 4.** It is not named by A2 and is proposed not to gate
 4.0.0.
@@ -239,10 +266,9 @@ this page.
 
 ## Limits
 
-- **Charter #804** was not read first-hand. Its content comes from
-  Charter's Forward Bearings return, which this session read at
-  `2a46fb94`, and from the Op evidence it names. If #804 says more than
-  that return reports, section 4 needs correcting.
+- **Charter #804** was not read first-hand by this session. Its text comes
+  from the dispatcher's relay of 20 December (read through the API), and
+  from Charter's Forward Bearings return at `2a46fb94`. Both agree.
 - **Nothing was run.** The rc.6 reading is Charter's observation, not
   this session's.
 - **History.** Wayfinder's history in this checkout is shallow. The
