@@ -542,7 +542,7 @@ Where each stands:
   governed project offline, by ADR-0007 section 3: unavailability is
   reported, with no shadow resolver.
 - **The release decision**, which ADR-0007 reserves to the Architect:
-  R-1, whether the lifecycle transfer (the future undertaking on the
+  R-1 of the governance-transfer research, whether the lifecycle transfer (the future undertaking on the
   [roadmap](./roadmap.md#8-a-future-undertaking-definition-driven-transition-execution))
   is part of 4.0; R-8, what 4.0.0 contains. The Architect's answer of 18
   December 2026, "Wait for Charter", keeps 4.0.0 until a governed project
@@ -552,7 +552,7 @@ Where each stands:
   4.0.0"; automated Charter installation, service lifecycle management,
   integrated ecosystem provisioning and an installer are not release
   prerequisites; Events service integration "is successor work and does
-  not gate 4.0.0". R-1 is not answered by these.
+  not gate 4.0.0". That R-1 is not answered by these.
 - **D-5 is Operation Saving Grace's**, by ADR-0007 section 6: how the
   client reaches Core's distribution.
 - **Proposed as the components', for the Architect to confirm.** ADR-0007
@@ -603,7 +603,7 @@ that no Wayfinder record addresses yet.
 **Why it matters now, although nothing gates Core 4.0.0 on it.** Core
 4.0.0 keeps one built-in pre-review gate, fail-open (Operation Saving
 Grace, FR-016). A guard runner, and the later definition-driven
-lifecycle undertaking (R-1, under
+lifecycle undertaking (R-1 of the governance-transfer research, under
 [ADR-0007's undecided list](#adr-0007s-undecided-list-and-the-governance-transfer-questions)),
 would execute pack code. Deciding trust before anyone builds a runner
 avoids building one against an unstated safety model.
@@ -611,7 +611,7 @@ avoids building one against an unstated safety model.
 **Related.** Charter's side of the question is
 `open-kitty/spec-kitty-charter` issue 157 ("Trust policy for executable
 pack assets, and SBOMs", open). The former Charter issue 340 (a guard
-runner in Core) is folded into a deferred Core issue that waits on R-1
+runner in Core) is folded into a deferred Core issue that waits on the governance-transfer research's R-1
 and on this entry. Raised by the Custodian Lab's Operation Forward
 Bearings, on the Operator and Architect's disposition of 20 December
 2026, §7; this entry records a question and no decision.

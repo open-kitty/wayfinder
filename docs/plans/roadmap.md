@@ -247,8 +247,7 @@ incomplete. "Never silently truncate governance or misrepresent
 incomplete information as complete." How much is shown first is the
 consumer's choice; an acceptance check of the first increment.
 
-**Freeze obligations, not opportunities** (*Dispatch*; **accepted** with
-R-1). Qualification attaches to the selected baseline. Being eligible to
+**Freeze obligations, not opportunities** (*Dispatch*; **accepted** with R-1 of 14 December). Qualification attaches to the selected baseline. Being eligible to
 integrate does not make a contribution a prerequisite, and an open issue,
 a design question or a better model may land before, during or after an
 increment without becoming a condition of it.
@@ -436,9 +435,7 @@ Ruled on 14 December 2026
 | R-5 | **Accepted in principle** | "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open" | Section 5 |
 | R-6 | **Accepted in direction** | "Continue domain refinement alongside integration." "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." | Sections 4 and 5 |
 
-The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6
-here and in the source record, because D1 to D10 already name rulings of
-12 December.
+The dispatch numbered its recommendations D1 to D6. They are R-1 to R-6 here and in the source record, because D1 to D10 already name rulings of 12 December. The governance-transfer research uses R-1 to R-8 for other questions; see [open decisions](./open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions).
 
 ## What Wayfinder contributes
 
