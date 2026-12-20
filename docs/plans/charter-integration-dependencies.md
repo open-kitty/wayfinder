@@ -381,7 +381,7 @@ only if that step's obligations cannot hold without it. The
 | Tag protection (Charter issue 196); the schema canon (issues 178, 761, 763, 417, 433) | Quality of the service, independent of a consumer | Triage |
 | Values, creeds, principles and paradigms (Charter issues 16 and 725, and the Open Book package) | "Continue domain refinement alongside integration. Only decisions materially affecting the capability being integrated need precede that increment." V-A, V-C and I-A are separate decisions | Ruled (R-6, in direction); Dispatch |
 | Fixing Core issue 7908 now | A defect in the mechanism an integration replaces; fixed for today's users on its merits | Triage |
-| Core's release line | "Legacy release qualification and successor integration remain distinct undertakings" | Ruled (R-1); Check |
+| Core's release line | "Legacy release qualification and successor integration remain distinct undertakings". *Since 19 December 2026* this row is overtaken: "Successful Charter integration is a release gate for Core 4.0.0", which is the Core CLI release ([answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 and A2). Charter integration is a prerequisite of that release, not an improvement beside it | Ruled (R-1); overtaken, Decided (A1, A2) |
 
 ### What this overtakes on this page
 
