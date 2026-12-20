@@ -413,8 +413,8 @@ personal designations "must not intrinsically determine" mutability,
 ownership, authority, access permissions, registration behaviour,
 precedence, governance resolution or eligibility for activation; "An
 authorised provisioning operation may legitimately install, replace or
-retire a pack whose ordinary consumer operations are read-only." This
-answers B5's instruction to review Charter ADR-0065 D3 in direction; the
+retire a pack whose ordinary consumer operations are read-only." Wayfinder's
+reading (not part of the decision): this answers B5's instruction to review Charter ADR-0065 D3 in direction; the
 reconciliation of ADR-0065 D3, #773 and #818 is Charter's. The
 [reconciliation research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md)
 finds two guarantees the level carries today, cross-level precedence and
@@ -1346,7 +1346,8 @@ Charter contract." "Where Charter's technical contract fails to
 represent its intended responsibilities, remediate Charter rather than
 introduce compensatory machinery in Core." "There is no requirement for
 another canonical schema repository or central contract-management
-system." This answers the Charter half of the decision below; the Events
+system." Wayfinder's reading (not part of the decision): this
+answers the Charter half of the decision below; the Events
 half stays open. The
 [reconciliation research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md)
 proposes refinements (an interim rule for released defects, and what
