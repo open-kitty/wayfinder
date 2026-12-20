@@ -49,6 +49,14 @@ Nothing from the examined repositories was installed, imported or run.
 No recommendation is presented as accepted, and nothing is proposed for
 building.
 
+After the Operator's dispositions of 20 December, as the dispatcher
+relays them, the assessment was revised before it was proposed: its
+first question for the Architect asks which definition-driven
+capabilities are required, with the released RC9 as evidence and not as
+a list to restore; its observations for Core's maintainers are sorted
+by how far each is demonstrated; and two of them were tried with the
+released RC9 in a scratch project, which the evidence page records.
+
 ## Research added to
 
 - **[Operation Clockwork](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/README.md)**:
