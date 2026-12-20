@@ -59,3 +59,16 @@ At landing, on 20 December 2026, the Architect approved this wording in
 the landing session. Reviewed by that session alone, in proportion to the
 change: the link and pin are unchanged from the wording approved earlier.
 This approves nothing beyond the wording of the pointer.
+
+## Instruction first
+
+The pointer now puts the instruction first ("On entering new work, use
+Open Packs' foundation procedure … in proportion to the risk of the
+work") and ends with "it is available guidance, not a gate". This follows
+the Operator's choice, made after a review found that leading with "not a
+gate" weakens the entry line that the
+[Front Door research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/design.md#3-how-it-is-triggered)
+calls for, and matches the text landed in open-kitty/open-packs (`df4c7d4`).
+The link, pin and offline note are unchanged. The Architect's approval
+recorded above, at the landing of pull request 107, was given for the
+previous wording; this change claims none of it.
