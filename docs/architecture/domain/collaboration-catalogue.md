@@ -2,7 +2,7 @@
 title: Collaboration view and catalogue
 description: Who collaborates with whom in coordinated work, the kinds of exchange, what a semantic contract states, and ten principal interactions with their contracts and exchanges.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, contracts, candidate, intended-architecture]
@@ -440,7 +440,10 @@ the contracts above are read within that boundary.
 - **Meaning.** Everything going out is derived from what happened and is
   never a competing authority for it. An answer about the present must not
   claim continuing validity or availability it cannot support
-  (**Decided**). A decision found in the history is not thereby still
+  (**Decided**). A presentation contract offered to independent status
+  consumers is such a derived view (*Candidate*,
+  [logical architecture](../logical-architecture.md#an-interface-built-on-the-record-and-charter)).
+  A decision found in the history is not thereby still
   applicable.
 - **Authority.** None. Who needs to know, and who can act, follows from what
   the organisational domain establishes.

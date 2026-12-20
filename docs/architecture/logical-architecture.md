@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -215,9 +215,20 @@ the two together for its own readers. An interface is one kind of
 consumer of the record. Its builder composes it from existing
 capabilities, as in product composition among the
 [three responsibilities around native delivery](#three-responsibilities-around-native-delivery);
-it is not a new responsibility. "Consumers may independently consult
-multiple capabilities" was already **Decided**
-([domain hub](./domain/README.md#what-each-concern-answers-for-and-what-it-does-not)).
+it is not a new responsibility. "Consumers may independently consult multiple capabilities" was already **Decided** ([domain hub](./domain/README.md#what-each-concern-answers-for-and-what-it-does-not)).
+
+*Candidate.* Independent status consumers are intended (accepted in principle by the Architect on 20 December 2026 ([rulings](../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 3](../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed)).
+Offering status to them in a published shape, a presentation contract,
+is a realisation of *Awareness and presentation*. The technical contract
+is owned by the component that publishes it
+([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md#1-a-component-owns-its-technical-contract-a-domain-responsibility-owns-the-meaning)).
+What a consumer may rely on is that the contract is derived from the
+*Operational record* and from the authored lifecycle definition, and is
+not a second authority on status. Its state names, transitions and
+lifecycle rules are those of the authored definition: it carries none of
+its own as constraints on every lifecycle, closed lists of lanes or
+phases included. Which component publishes such a contract, and when, is
+left to solution design.
 
 ```mermaid
 flowchart LR

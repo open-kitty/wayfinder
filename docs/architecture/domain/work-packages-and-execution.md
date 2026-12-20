@@ -2,7 +2,7 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
@@ -531,9 +531,14 @@ every Mission Type.
   on this page stay the same across these arrangements, and participants
   can find out what an arrangement protects against and what it does not
   ([co-located and separated arrangements](./placement-and-lifetimes.md#co-located-and-separated-arrangements)).
-- **A Work Package may be fulfilled through a further Undertaking.** The
-  outcome of that Undertaking is evidence for the Work Package, not its
-  fulfilment. How far such nesting is part of the architecture is on the
+- **A Work Package may be fulfilled through a further pursuit.**
+  Delegating its fulfilment does not by itself establish an Undertaking.
+  A further Undertaking exists where one is separately established, with
+  its own identity, Objective and applicable authority. Either way, the
+  outcome of the delegated pursuit is evidence for the Work Package, not
+  its fulfilment. Composition of this kind may recur and is not required
+  to (*Candidate*, accepted in principle by the Architect on 20 December 2026 ([rulings](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#108--clockwork); [answer 2](../../context/architect-answers-2026-12-20-clockwork.md#the-operators-message-on-the-research), relayed)). Who may establish a further Undertaking, and how
+  far such nesting is part of the architecture, are on the
   [worklist](../../plans/open-decisions.md#left-to-solution-design).
 
 ## Delegation to specialists

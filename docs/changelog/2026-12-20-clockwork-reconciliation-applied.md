@@ -44,3 +44,30 @@ Accepted by the Architect as corrected
 
 Bare R-1s whose surrounding text already names the register are left as
 they are, as the proposal's table says.
+
+## Q2 to Q4
+
+Accepted in principle by the Architect, "subject to the proposed wording
+preserving the existing architectural direction"
+([rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md)).
+Each proposal was checked against the existing direction before it was
+applied. No conflict was found, so each is applied as proposed. Each stays
+*Candidate*, and cites the rulings and the Operator's relayed answer.
+
+- **Q2, delegated fulfilment**:
+  [Work Packages, attempts and contributions](../architecture/domain/work-packages-and-execution.md),
+  [operational coordination](../architecture/domain/operational-coordination.md)
+  (two places), [INV-08](../architecture/invariants.md) and the
+  [worklist](../plans/open-decisions.md#left-to-solution-design). Delegation
+  does not by itself establish an Undertaking. Recursion by child Mission
+  stays possible.
+- **Q3, presentation contracts**:
+  [logical architecture](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)
+  and the
+  [collaboration catalogue](../architecture/domain/collaboration-catalogue.md),
+  section 7. The technical contract stays with its publishing component
+  (ADR-0006), and no status authority is added.
+- **Q4, external systems**: the
+  [domain hub](../architecture/domain/README.md#domains-are-not-components),
+  with the ruling that "No officially supported integration is
+  established", and [QA-04](../architecture/quality-attributes.md).
