@@ -28,7 +28,7 @@ acceptance under
 The Operator, 20 December 2026, as the Custodian Lab dispatcher relayed
 it: "Assign their reconciliation to the existing Wayfinder reconciliation
 session, rather than fragmenting ownership across research sessions."
-The four items, in his words:
+The four items, in the Operator's words:
 
 > - Q2 — Delegated fulfilment: reconcile the distinction between
 >   delegation of activity and establishment of subordinate undertakings.
