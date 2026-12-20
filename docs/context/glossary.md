@@ -2,7 +2,7 @@
 title: Glossary
 description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -232,7 +232,7 @@ Values inform judgement. They do not by themselves prohibit a technique.
 | **Neutral**, **unknown** | Neutral: assessed as having no effect. Unknown: not assessed. |
 | **AMMERSE** | An external value framework (Agile, Minimal, Maintainable, Environmental, Reachable, Solvable, Extensible): the preferred starting vocabulary, not a fixed taxonomy. See [AMMERSE](https://www.ammerse.org/). |
 | **Value-informed selection** | Decision support that uses contextual values, creeds, impact assessments and relationships to identify suitable approaches. Neither a score nor an interview answer is activation authority. |
-| **Interview-assisted establishment**, **establishment interview** | Establishing a Charter and its first activation with an interview that helps an operator say what the organisation is for, what it values and believes, how it operates, what restricts it, and which practices it requires with how much discretion. It is not principally a wizard for picking directives from a catalogue: an interview assistant may propose material, the authorised adopter establishes, and Charter records and resolves (direction of 14 December 2026, section 5). The mechanism is undecided. See [establishing through an interview](../architecture/domain/knowledge-establishment-and-guidance.md#establishing-through-an-interview). |
+| **Interview-assisted establishment**, **establishment interview** | Establishing a Charter and its first activation with an interview that helps an operator say what the organisation is for, what it values and believes, how it operates, what restricts it, and which practices it requires with how much discretion. It is not principally a wizard for picking directives from a catalogue: an interview assistant may propose material, the authorised adopter establishes, and Charter records and resolves (direction of 14 December 2026, section 5). An interview is "an instrument, not a domain concept": workshops, conversational agents, direct authoring and other instruments may serve the same capability, which is not limited to inexperienced teams or first establishment, and an instrument's placement is decided "when a relevant consumer need arises" ([G-11 dispositions of 20 December 2026](./architect-disposition-2026-12-20-g11.md), Q1 and Q6, as relayed). See [establishing through an interview](../architecture/domain/knowledge-establishment-and-guidance.md#establishing-through-an-interview). |
 
 ## Kinds of knowledge, and normative character
 

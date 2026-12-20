@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -336,6 +336,18 @@ authorised adopter may be the same person, and the knowledge provider
 may be Charter's own offering or another source. A conceptual
 collaboration: no line is a call, and the interview mechanism is
 undecided.*
+
+**Decided** ([G-11 dispositions of 20 December 2026](../../context/architect-disposition-2026-12-20-g11.md),
+Q1 and Q2, as relayed). "An interview is an instrument, not a domain
+concept"; workshops, conversational agents and direct authoring may play
+the assistant's part. Four responsibilities are kept apart: authoring
+reusable material ("Open Packs and other authors"); facilitating
+elicitation, discussion and interpretation ("any suitable human, agent or
+application"); authorising adoption ("the contextually appropriate
+governance authority"); and supporting establishment, deterministic
+resolution and distribution ("Charter"), "independently of the
+facilitating instrument". The table above names them on this page; the
+facilitator's row is not reserved to Core or any other component.
 
 The earlier design material for an interview, the Charter service's
 "plain budget form" of 100 points over values among it (Charter
