@@ -13,7 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
-- [2026-12-20 — Release descriptions pointed at the answers of 19 December](./2026-12-20-release-descriptions-pointed-at-a2.md)
+- [2026-12-20 — Two release statements pointed at the answers of 19 December](./2026-12-20-release-descriptions-pointed-at-a2.md)
 - [2026-12-20 — Operation Clockwork: research on undertakings at scale and four external systems](./2026-12-20-operation-clockwork.md)
 - [2026-12-20 — Front Door reach: an entry pointer to orientation, and the commissioning habit pointed at its procedure](./2026-12-20-front-door-reach.md)
 - [2026-12-20 — ADR-0007 release conditions 1 and 4: research added](./2026-12-20-release-conditions-1-and-4.md)
