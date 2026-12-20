@@ -28,9 +28,9 @@ capabilities must not be lost during remediation. The Custodian Lab
 dispatcher (Op `01MA96N88CATPBWYS4QZTM3R8W`) commissioned one return per
 repository and then consolidated them.
 
-The Operator and Architect answered on 20 December 2026, in the
+The Operator answered on 20 December 2026, in the
 [dispositions](../../context/architect-disposition-2026-12-20-forward-bearings.md)
-headed "Authority: Operator / Architect". Section 2 of that record asks
+given under the heading "Authority: Operator / Architect". Section 2 of that record asks
 for this one:
 
 > Open the draft Wayfinder PR containing the consolidated recommendation
@@ -94,7 +94,7 @@ on the [source record](../../context/architect-disposition-2026-12-20-forward-be
 | Section 2.1: qualify artefacts as consumers receive them, each repository its own | 8, second paragraph: "The proposed fixes to shipped-artefact qualification should be undertaken by their respective component owners. No shared qualification framework is implied." |
 | Decision 1: the 4.0.0 integrity bar for silent loss of work | 3, *Silent loss of work*: "A confirmed defect that silently loses user work or authored intellectual material in a supported 4.0.0 consumer journey is a consequential release defect." Core's owners assess the candidates individually, in five classes |
 | Decision 2: D-6, the interview's successor | 4: the retirement may proceed. The successor is "a candidate evolutionary direction, not a commission for a new service or a 4.0.0 prerequisite" |
-| Decision 3: ADR-0007 conditions 1 and 4 | 3, *Charter qualification*: recover the conditions and reconcile with Charter #804; "Do not infer an additional release commitment from an outdated or ambiguous decision record." See [the research on conditions 1 and 4](https://github.com/open-kitty/wayfinder/pull/101) (pull request 101, not yet merged) |
+| Decision 3: ADR-0007 conditions 1 and 4 | 3, *Charter qualification*: recover the conditions and reconcile with Charter #804; "Do not infer an additional release commitment from an outdated or ambiguous decision record." See [the research on conditions 1 and 4](https://github.com/open-kitty/wayfinder/pull/101) (pull request 101) |
 | Decision 4: B5 against Charter ADR-0065 D3, as a gate | 3: "Foundation-pack provisioning automation is not a release prerequisite. A documented, qualified manual registration journey is sufficient." |
 | Decision 5: the Events line | 3, *Events*: 12.x may stay; no separate maintenance branch without a demonstrated need |
 | Decision 6: does A2 admit a pinned rc | 3: "A pinned, published Charter release candidate is acceptable for qualifying Core 4.0.0" |
@@ -121,7 +121,7 @@ section 7 lists most of them.
   later made manual registration sufficient.
 - **ADR-0007 condition 1.** Wayfinder records "Not met"; Charter #804
   recorded it met on rc.6 with Open Packs v0.2.1. Taken up in
-  [separate research](https://github.com/open-kitty/wayfinder/pull/101) (pull request 101, not yet merged).
+  [separate research](https://github.com/open-kitty/wayfinder/pull/101) (pull request 101).
 - **ADR-0089's status.** The Open Packs return reads it as Accepted on 18
   December; the Saving Grace spec reads it as Proposed. Not resolved
   here.
@@ -212,9 +212,11 @@ independent.
 
 - Commit
   [`ec736c7`](https://github.com/open-kitty/wayfinder/commit/ec736c7) on
-  `main`: the roadmap's superseded release statements marked (dispositions,
-  section 8), by another session. It overtook
+  `main`: the roadmap's superseded release statements marked, by another
+  session working from the RC9 debrief, at 07:59 UTC, before the
+  dispositions were given. It is the correction section 8 asks for, made
+  earlier and for another reason. It overtook
   [pull request 100](https://github.com/open-kitty/wayfinder/pull/100),
-  which made the same correction.
+  which made the same correction in answer to section 8.
 - [Pull request 101](https://github.com/open-kitty/wayfinder/pull/101):
   ADR-0007 conditions 1 and 4, recovered (dispositions, section 3).
