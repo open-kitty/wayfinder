@@ -48,7 +48,7 @@ component owner.
 **Pinned revisions.** Wayfinder `27dbf98` (main). Charter `888043014`
 (main); Keystone at `64f2002` (the commissioned revision) and pull request
 #822 head `9ea4cf53` (adds its sections 13 and 14); #818 head
-`2156f7470`; contract tag `contract-charter-v0.2.0-rc.6`. Open Packs
+`2156f7470`, merged later the same day at `0ee331c3`; contract tag `contract-charter-v0.2.0-rc.6`. Open Packs
 `7965ea64`. Core (spec-kitty) `754771487d`.
 
 **Numbering.** The commission's decisions are written **D1 to D4**.
@@ -91,7 +91,9 @@ refining, and one needs a decision taken before Charter acts on it.**
   (**Verified**). Everything else that reads the level either guarantees
   nothing or duplicates a guarantee already carried elsewhere.
   Charter #818, which makes the built-in level read-only on every write,
-  rests on the premise D3 retires. Its purpose is real.
+  rests on the premise D3 retires. Its purpose is real. It has merged,
+  and the Operator's ruling, as relayed, keeps it and decides it together
+  with this research (section 6).
 - **D4 (resource addressing)** is the right rule, and Charter's contract
   does not meet it yet. The twelve route collisions have **one common
   cause** (**Verified**): the path selects a representation (an item's
@@ -247,7 +249,7 @@ these places:
 | Cross-level precedence: "project over org over built-in" | `LayerMerge.java`; ADR-0053 d6 (**Verified**), ADR-0059 D3 | **Decided** rule, partly: "a project cannot silently relax"; but Wayfinder rejects "most specific wins" as universal | Replace first (Q1) |
 | Preset must-have floor, a union across levels only | `LayerMerge.copiesInForceAtEachLevel` (**Verified**) | **Decided**: the same rule. Within a level, a child copy by `parent_pack` replaces its parent's, and the parent's then "requires nothing" | Make the floor tighten along lineage too, first (G1) |
 | A pack may depend only on its own level or one nearer built-in | `PackCompositionResolver.java:1255-1274`; ADR-0048 d7 | An authoring property of an offering, not a service invariant | Remove from Charter; Open Packs may check it in its own CI |
-| Built-in read-only on every write (PR #818) | `ReadOnlyLevel` at `PackMutabilityPolicy`, on branch `fix/built-in-level-guard` | Release fidelity: see below | Do not land as written (section 6) |
+| Built-in read-only on every write (PR #818) | `ReadOnlyLevel` at `PackMutabilityPolicy`, on branch `fix/built-in-level-guard` | Release fidelity: see below | Merged and kept; retire its level check in a follow-up if the direction is accepted (section 6) |
 | Validators and pack-doctor | `LevelRules`, `OrgFragmentRules`, pack-doctor `--pack id:level` | None: the configured and declared levels are now one source | Remove; key the fragment rule on content |
 | Ordering and display | `InForceResolution`, prompt fragment order, `StorageRootLocations` | None | Replace with closure order, then pack id; note the prompt-order change |
 
@@ -511,12 +513,17 @@ prerequisite):
   - then the removal of the level gates;
   - then the helper writes retired, or writability keyed on provenance
     (Q2).
-- **PR #818: hold, and do not land as written** (**Recommendation**). It
-  is a correct fix on the carrier D3 retires, and it would put the level
-  deeper into the write seam (`MutabilityCheck`). Its scenarios (24 of 102
-  red before the fix) are good acceptance evidence, re-targeted at the
-  chosen carrier. #818 is the Custodian Lab's. This finding goes to the
-  Lab through the dispatcher, not to the pull request.
+- **PR #818: merged, kept, and decided with this research.** It is a
+  correct fix on the carrier D3 retires, and it puts the level deeper into
+  the write seam (`MutabilityCheck`). This page first recommended that it
+  not land as written. It had already merged, on 20 December at
+  `0ee331c3` (**Verified**), before that recommendation reached the
+  Custodian Lab. The Operator's ruling, relayed by the Root Dispatcher from
+  the Lab's dispatcher: keep #818 and decide it together with this
+  research. If the Architect accepts the direction, a follow-up retires
+  the per-artifact helper writes and #818's level check (Q2). #818's
+  scenarios (24 of 102 red before the fix) stay as acceptance evidence,
+  re-targeted at the chosen carrier. #818 is the Lab's.
 - `Charter-Worktree` on every response, and the glossary's "One active
   charter per project", are questions for Charter under D2 and D4.
 
@@ -556,7 +563,7 @@ in section 3.3.
 | `LevelRules`, `OrgFragmentRules` (re-keyed on content or dropped) and the pack-doctor level suffix | Provisioning F9 | None |
 | Level as an ordering key | Provisioning F8 | A changelog line for prompt order |
 | `PackRegistration.level` and the required `pack_level` beside `depends_on`; the `level` readback fields | Provisioning F10 | Under Charter ADR-0022's breaking-change rule |
-| #818's `ReadOnlyLevel` | Provisioning F3; opposed F6 | Not landed as written |
+| #818's `ReadOnlyLevel` (merged) | Provisioning F3; opposed F6 | In the follow-up, if the direction is accepted (Q2); its scenarios kept |
 | The per-artifact and per-relationship helper writes and the artifact `DELETE` | Provisioning F11; Keystone K3 | Q2 |
 | The six pack-scope literal GETs; the templated item reads at their present position, with their unreachable refusal text | Contract F1 | D4's minor |
 | `getEffectiveActionContext` | Contract F3; Keystone K7 | D4's minor |
@@ -662,7 +669,8 @@ commissions none.
 **Phase 0: now, no implementation.**
 - The Architect reviews this contribution and answers Q1 to Q4. Q5 to Q8
   can follow.
-- Hold #818 (the Lab's call, through the dispatcher). Keep its scenarios.
+- #818 has merged and is kept, to be decided with this research (the
+  Operator's ruling, relayed). Its scenarios stay as acceptance evidence.
 - Keystone folds the corrections of section 8.
 - Wayfinder amends the reference pages of section 4 after review.
 
@@ -688,7 +696,8 @@ minor if ready.
 - **Order:**
   1. G1 and precedence by `overrides`;
   2. the level gates removed;
-  3. the helper writes retired (or G2 by provenance);
+  3. the helper writes retired, with #818's level check (or G2 by
+     provenance);
   4. #773 closed by the new record;
   5. Open Packs registers its built-in packs and drops the place-as-files
      route.
@@ -716,7 +725,7 @@ component owner. **D**: deferred, with the condition.
 |---|---|
 | Domain (architect-alphonso) | F1 C (adjudicated with opposed F1: precedence removed, floor changed first, §3.3). F2 Q3. F3 A (§2; register note added). F4 A (§3.1). F5 A, KD7 not decided (§3.2). F6 Q8. F7 Q4. F8 A, remedy to Open Packs. F9 A. F10 A (§3.4; the candidate keeps Pack and Activation as the roots). F11 A. F12 A |
 | Contract (paula-patterns) | F1 A (**Verified**; the "twelve" refined to twelve GET plus four PUT-only). F2 A (§3.1, §8). F3 A. F4 R (Charter). F5 A (**Verified**). F6 R (Charter). F7 A (§7). F8 R for `Charter-Worktree`; facet discovery D, until journey 3 shows a need beyond authored conditions. F9 C, combined with opposed F9 |
-| Provisioning (java-jenny) | F1, F2 A. F3 A, to the Lab through the dispatcher. F4 C (with opposed F1). F5 A. F6 A, keep. F7 A as G1 (**Verified**). F8 A. F9 A. F10 A. F11 Q2 and G2. F12 A, the file-name limit stated. F13 A |
+| Provisioning (java-jenny) | F1, F2 A. F3 C: #818 had merged; kept and decided with this research, per the Operator's ruling (§6). F4 C (with opposed F1). F5 A. F6 A, keep. F7 A as G1 (**Verified**). F8 A. F9 A. F10 A. F11 Q2 and G2. F12 A, the file-name limit stated. F13 A |
 | Opposed (reviewer-renata) | F1 Q1 and G1. F2 Q3. F3 Q4 (**Verified**, ADR-0085). F4 A, risk named. F5 A, risk named, the open decision unchanged. F6 Q2. F7 C, the refinement adopted (§3.4). F8 Q7. F9 C (§3.4). F10 Q5. F11 A (§3.2) |
 
 **Divergences.** On D3's precedence, the domain lens said remove and the
