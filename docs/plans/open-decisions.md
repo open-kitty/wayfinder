@@ -406,6 +406,21 @@ product composition is the spec-kitty repository's product-level role,
   Distinguish compulsory embedded governance from the provisioning of an
   externally authored pack" (B5): Charter's to carry out.
 
+**Decided** on 20 December 2026
+([Keystone dispositions, D3](../context/architect-disposition-2026-12-20-keystone-d1-d4.md),
+as relayed): "A pack is a pack." The built-in, organisational and
+personal designations "must not intrinsically determine" mutability,
+ownership, authority, access permissions, registration behaviour,
+precedence, governance resolution or eligibility for activation; "An
+authorised provisioning operation may legitimately install, replace or
+retire a pack whose ordinary consumer operations are read-only." This
+answers B5's instruction to review Charter ADR-0065 D3 in direction; the
+reconciliation of ADR-0065 D3, #773 and #818 is Charter's. The
+[reconciliation research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md)
+finds two guarantees the level carries today, cross-level precedence and
+the preset must-have floor, and asks the Architect what carries them
+instead (its Q1 to Q3).
+
 The full reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition),
 and the proposed durable record is
@@ -1322,6 +1337,21 @@ accepted on the Architect's instruction. Intended architectural authority is
 distinguished from current operational authority: the intended authority
 of the Charter service transfers nothing from an existing ledger until an
 authorised transition.
+
+**Decided** on 20 December 2026, for Charter
+([Keystone dispositions, D1](../context/architect-disposition-2026-12-20-keystone-d1-d4.md),
+as relayed): "Charter owns, maintains and publishes its technical
+contract." "Core and other consumers adapt to the supported, published
+Charter contract." "Where Charter's technical contract fails to
+represent its intended responsibilities, remediate Charter rather than
+introduce compensatory machinery in Core." "There is no requirement for
+another canonical schema repository or central contract-management
+system." This answers the Charter half of the decision below; the Events
+half stays open. The
+[reconciliation research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md)
+proposes refinements (an interim rule for released defects, and what
+counts as compensatory machinery) and questions for the Architect; it
+decides none of them.
 
 **Decision required.** Two things remain open. Whether the Charter
 service's design is the intended Charter contract that Core adapts to,

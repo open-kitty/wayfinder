@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone: dispositions D1 to D4 of 20 December 2026, as relayed"
-description: 'The commission of 2026-12-20 headed "Source: Operator and K4 architectural deliberations", recording four agreed decisions on Charter (contract authority, activation and consultation, a pack is a pack, resource addressing) and commissioning their reconciliation, as relayed.'
+description: 'Keystone dispositions D1 to D4 of 2026-12-20, "Agreed architectural direction": contract authority, activation, a pack is a pack, addressing. As relayed.'
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context

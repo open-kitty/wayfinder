@@ -1,0 +1,788 @@
+---
+okf_version: "0.2"
+title: "Keystone dispositions D1 to D4: challenge and reconciliation, December 2026"
+description: "The four agreed Keystone decisions on Charter of 20 December 2026, challenged by a four-lens squad: refinements, contradictions, retirements, questions and a sequence."
+doc_status: draft
+updated: 2026-12-20T00:00:00Z
+type: Context
+kind: Reference
+tags: [research, keystone, charter, contract, activation, packs, addressing, reconciliation]
+audience:
+  - profile: architect
+    guidance_text: The short answer, the questions that need your judgement (section 9) and the sequence (section 10).
+  - profile: kitty-maintainer
+    guidance_text: The consequences per component (section 6) and the retirement candidates (section 7). Nothing here commissions implementation.
+related:
+  - research
+  - context/architect-disposition-2026-12-20-keystone-d1-d4
+  - plans/open-decisions
+  - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
+  - adr/0006-component-contracts-and-semantic-authority
+  - architecture/domain/charter-domain
+  - architecture/domain/contextual-governance
+---
+
+# Keystone dispositions D1 to D4: challenge and reconciliation
+
+> [!NOTE]
+> **Research, not a decision.** Commissioned on 20 December 2026 by the
+> Operator and Architect, through the Cloud Kitty Root Dispatcher, by the
+> text recorded as
+> [Operation Keystone: dispositions D1 to D4, as relayed](../../context/architect-disposition-2026-12-20-keystone-d1-d4.md).
+> Run as Spec Kitty Op `01MAAC5VN8CM031QW2P56G32D6` (architect-alphonso),
+> read-only outside Wayfinder. The four decisions are the Operator and
+> Architect's agreed direction; this page does not restate them as its
+> own, re-decide them or mark anything Accepted or active. Every line
+> marked **Recommendation** is the squad's or this session's, and nothing
+> more ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+> Charter, Core and Open Packs are cited as evidence, never as intended
+> architecture. It commissions no implementation.
+
+**Labels.** **Decided**: the Architect's recorded direction or an accepted
+decision record. **Agreed (20 Dec)**: the four decisions of the commission,
+as relayed. **Verified**: checked first-hand by the coordinating session
+at the pinned revision. **Interpretation**: a reading, by a lens or by
+this session. **Recommendation**: a proposal for the Architect or a
+component owner.
+
+**Pinned revisions.** Wayfinder `27dbf98` (main). Charter `888043014`
+(main); Keystone at `64f2002` (the commissioned revision) and pull request
+#822 head `9ea4cf53` (adds its sections 13 and 14); #818 head
+`2156f7470`; contract tag `contract-charter-v0.2.0-rc.6`. Open Packs
+`7965ea64`. Core (spec-kitty) `754771487d`.
+
+**Numbering.** The commission's decisions are written **D1 to D4**.
+Keystone's own open-decision table is written **KD1 to KD15**. They
+overlap: D1 answers KD1, D2 answers part of KD2, D3 answers KD3 and D4
+answers KD4. KD5 to KD13 are under deliberation and nothing here assumes
+their outcome; KD14 is open and KD15 accepted, as the dispatcher reports.
+
+## 1. Short answer
+
+**No lens recommends reconsidering any of the four decisions. Three need
+refining, and one needs a decision taken before Charter acts on it.**
+
+- **D1 (contract authority)** answers the Charter half of the open entry
+  [The contracts Core adapts to](../../plans/open-decisions.md#the-contracts-core-adapts-to).
+  It takes the alternative Wayfinder did *not* recommend, the published
+  contract, and removes that alternative's stated cost ("Differences are
+  then all Core's to close") by directing remediation to Charter. Two
+  refinements are needed. One defines "compensatory machinery" so that it
+  does not forbid duties Wayfinder already gives consumers. The other
+  gives an interim rule for the time between a Charter defect and its
+  released fix, because Core 4.0.0 may neither wait nor take new
+  prerequisites.
+- **D2 (activation and consultation)** matches the five standings,
+  Charter's boundary and the consultation Charter already serves (Charter
+  ADR-0088). Accept it with one risk named. With no levels and no
+  organisational model in Charter, "a project cannot silently relax an
+  organisational obligation" holds inside an activation. Between an
+  organisation and a project it is carried by whoever may compose the
+  project's activation, outside Charter.
+- **D3 (a pack is a pack)** holds against the source, and continues the
+  Architect's answer of 14 December (Q5). The pack level decides real
+  outcomes in only two places, and both carry a **Decided** guarantee:
+  - which copy of an artifact wins across levels ("project over org over
+    built-in");
+  - the preset must-have floor, which only tightens across levels.
+
+  Retire the level only after those two carriers are replaced. Otherwise
+  a project can silently drop an organisation's must-have items
+  (**Verified**). Everything else that reads the level either guarantees
+  nothing or duplicates a guarantee already carried elsewhere.
+  Charter #818, which makes the built-in level read-only on every write,
+  rests on the premise D3 retires. Its purpose is real.
+- **D4 (resource addressing)** is the right rule, and Charter's contract
+  does not meet it yet. The twelve route collisions have **one common
+  cause** (**Verified**): the path selects a representation (an item's
+  standing or its content) and the service module that implements it,
+  instead of naming a resource. An open `kind` slug lets every literal
+  path carve an unseen hole in the generic one. The fix is one invariant,
+  not twelve patches.
+
+**Journeys.** Of the seven representative journeys, two are coherent today
+(2 and 3, with caveats), four are coherent once Charter is remediated (1,
+4, 5 and 7), and one, journey 6, conflicts with a decided direction and
+needs a ruling (section 5).
+
+**Nothing found here calls for a new service, permissions framework,
+compatibility framework, universal DTO, context model or 4.0.0 gate.**
+Most of what follows removes Charter machinery rather than adds any.
+
+## 2. The decisions, and what they settle in Wayfinder
+
+The decisions and their rationale are in the
+[source record](../../context/architect-disposition-2026-12-20-keystone-d1-d4.md),
+verbatim; they are not repeated here. This section says what each one
+settles among Wayfinder's existing records (**Interpretation**, the domain
+lens's and this session's).
+
+| Decision | What it settles | What it leaves open |
+|---|---|---|
+| **D1** | The Charter half of "The contracts Core adapts to": Core adapts to the supported, published contract, which Charter owns and publishes. No central schema repository. Consistent with [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md) ("A component owns its technical contract") | The Events half of the same entry. Where ADR-0004's word "intended" now points (to Charter's remediation, not to a second contract Core targets) |
+| **D2** | Charter does not model projects, organisations or undertakings. An activation identifies an established arrangement; several projects may draw on the same offerings. Consultation reads; it does not change the arrangement | DA-22's cardinality moves to the consumer's binding of a project to an activation. Who owns that binding is KD7, open |
+| **D3** | B5's instruction "Review the rationale behind Charter ADR-0065 D3 and issue #773" is answered in direction. Pack level decides none of mutability, ownership, authority, access, registration, precedence, resolution or eligibility | What carries precedence and the preset floor instead (section 3.3). The whole-artifact half of KD12 |
+| **D4** | One canonical address and representation per independently retrievable resource. Hypermedia and generated clients are both conveniences; the published contract is the authority | Per-kind literal addresses against one templated read; forward reading of kinds a client does not know (section 3.4) |
+
+**Agreed direction against candidate realisation.** The four decisions are
+agreed direction. The paths in D4, the `/meta` convention, every
+retirement and every sequence step below are candidate realisations: they
+are Charter's to choose under ADR-0006, or the Architect's to rule where a
+question says so.
+
+## 3. Findings, counterarguments and proposed refinements
+
+Each lens's report is kept as evidence (section 12). This section gives
+the synthesis. Where lenses disagreed, it says how this session
+adjudicated, from the source. Section 11 gives the disposition of every
+finding.
+
+### 3.1 D1: contract authority
+
+**Coherent.** D1 is consistent with ADR-0006 and with ADR-0004's own
+"Adapting is not blind compliance". Charter already owns the pack schemas
+(Charter ADR-0015), and Open Packs validates against them, so no
+canonical schema repository is needed (opposed lens, conceded).
+
+**Challenge: there is no interim rule.** (Opposed F10; domain F4.)
+- Core already routes around the contract.
+  - It pages the whole effective list to learn whether one mission type is
+    in force, because the per-item read that carries the standing is
+    shadowed (`spec-kitty@754771487d:src/specify_cli/core/charter_provider.py:290-370`;
+    contract lens F2).
+  - It calls both consultation reads and re-derives the one behaviour that
+    sets them apart (contract lens F3).
+- Compatibility rules every consumer must copy live in generator flags,
+  not in the contract (Keystone K6): a second contract in effect.
+- Core 4.0.0 pins rc.6 and may take no new prerequisite. So when a Charter
+  fix is unreleased, Core can neither wait nor, read literally,
+  compensate.
+
+**Refinements (Recommendation).**
+1. **Define compensatory machinery** as a consumer re-deriving, validating
+   or substituting a meaning Charter owns: resolution, standing,
+   combination, pack validity. It excludes the duties Wayfinder gives
+   consumers: adherence, application, presentation, fail-closed handling,
+   local copies for discrepancy detection and the recorded consumed
+   definition
+   ([charter domain](../../architecture/domain/charter-domain.md), "What
+   Charter answers for"; ADR-0007 I-1). Forward Bearings §1 already draws
+   this line for Core's filesystem safety.
+2. **An interim rule.** A narrowly scoped, recorded routing around a
+   *released* Charter defect, linked to the Charter issue that fixes it
+   and retired when the fix is released, is an adaptation in ADR-0004's
+   sense, not compensatory machinery. Core's mission-type paging is the
+   first instance; #796 is its Charter issue.
+3. **Compatibility semantics belong in the contract document** (openness,
+   refusal statuses), not in generator configuration (Keystone K6, #133,
+   #130). This follows from D1's "the published API contract describes".
+
+### 3.2 D2: activation and consultation
+
+**Coherent.** (Domain F8, F9; opposed, conceded.)
+- Charter ADR-0088 already consults an activation with every dimension
+  optional.
+- The `env` facets are those the closure's packs declare, so the
+  vocabulary comes from the material and there is no universal schema.
+  `open-packs@7965ea64:packs/foundation/facets.yaml` declares `activity`
+  (implementation, drafting, review and others).
+- Applicability marks items without changing what is in force.
+- D2's rationale also gives a basis for not adding aggregate roots.
+  Keystone K8's "no proposal state" need not be a Charter aggregate; a
+  selection not yet established may be held by the client.
+
+**Challenge: where the organisational guarantee now lives.** (Domain F2;
+opposed F2.) The rule "a project-level preference cannot silently relax an
+applicable organisational obligation" is **Decided**
+([contextual governance](../../architecture/domain/contextual-governance.md),
+"Establishing what applies"). With D2 and D3 together:
+- Inside one activation, locks still hold. Charter ADR-0063 D3 takes the
+  highest mutability level declared along the closure, in any order, and
+  never reads the pack level (**Verified** in the provisioning lens's
+  inventory; spot-checked).
+- Between an organisation and a project, Charter cannot know an
+  obligation exists. A holder of `activation:compose` can leave the
+  organisation's pack out. That act is authorised and appears in the
+  revision history, so it is not silent to Charter's record, but Charter
+  cannot refuse it. Charter ADR-0087 grants scopes per operation, not per
+  activation, and a deployer who needs isolation "runs one service per
+  project" (**Verified**, ADR-0087 decision 7).
+
+**Refinement (Recommendation).** Accept D2 with this risk named, and state
+in Wayfinder where the guarantee is carried: within an arrangement by
+declared locks, and between contexts by authority over who may compose an
+activation, exercised outside Charter until an organisational capability
+exists. D2 already says such capabilities "are not prerequisites". This
+needs the Architect's confirmation (Q3).
+
+**Smaller points.**
+- *Context Charter already holds.* An activation's established
+  environment facts are part of the arrangement, not a context model
+  (opposed F11). Charter's glossary statement "One active charter per
+  project" is a cardinality Charter cannot check under D2. It is Charter's
+  to retire or restate as a consumer convention (domain F5).
+- *The unambiguous provider.* Wayfinder's "each project must have an
+  unambiguous authoritative governance provider" becomes a consumer-side
+  guarantee, carried by the project's binding to one activation. That
+  binding is KD7, open. D2 makes KD7 the place where this guarantee is
+  honoured; it does not decide KD7 (domain F5; opposed journey 5).
+- *Journey 3 depends on material.* Open Packs rarely authors applicability
+  conditions against the `activity` facet, and the contract offers no read
+  that lists the facets an activation's closure resolves (contract F8). An
+  independent consumer learns the vocabulary out of band. This fits D2 (no
+  universal schema), and the remedy is authored conditions in Open Packs,
+  not Charter machinery.
+
+### 3.3 D3: a pack is a pack
+
+**What the level decides today.** The provisioning lens inventoried every
+use in Charter (38 main-source files). The level decides an outcome in
+these places:
+
+| Use | Where (Charter `888043014`) | Guarantee behind it | Disposition (Recommendation) |
+|---|---|---|---|
+| Registration refuses `built-in` (409) | `PackRegistrationService.java:427-431`; ADR-0065 D3 | None intrinsic. ADR-0065 gives D3 no rationale of its own (Keystone K2) | Remove |
+| Uninstall refuses `built-in` | `PackUninstallService.java:137-141`; ADR-0081 | None beyond the dependents, closure and read-only-location checks, which stay | Remove the level check |
+| `getPack` answers 404 for a built-in pack | `contracts/charter/paths/packs_packId.yaml` (**Verified**) | None. The pack has no canonical address | Remove; `/packs/{id}` answers every pack (section 3.4) |
+| Cross-level precedence: "project over org over built-in" | `LayerMerge.java`; ADR-0053 d6 (**Verified**), ADR-0059 D3 | **Decided** rule, partly: "a project cannot silently relax"; but Wayfinder rejects "most specific wins" as universal | Replace first (Q1) |
+| Preset must-have floor, a union across levels only | `LayerMerge.copiesInForceAtEachLevel` (**Verified**) | **Decided**: the same rule. Within a level, a child copy by `parent_pack` replaces its parent's, and the parent's then "requires nothing" | Make the floor tighten along lineage too, first (G1) |
+| A pack may depend only on its own level or one nearer built-in | `PackCompositionResolver.java:1255-1274`; ADR-0048 d7 | An authoring property of an offering, not a service invariant | Remove from Charter; Open Packs may check it in its own CI |
+| Built-in read-only on every write (PR #818) | `ReadOnlyLevel` at `PackMutabilityPolicy`, on branch `fix/built-in-level-guard` | Release fidelity: see below | Do not land as written (section 6) |
+| Validators and pack-doctor | `LevelRules`, `OrgFragmentRules`, pack-doctor `--pack id:level` | None: the configured and declared levels are now one source | Remove; key the fragment rule on content |
+| Ordering and display | `InForceResolution`, prompt fragment order, `StorageRootLocations` | None | Replace with closure order, then pack id; note the prompt-order change |
+
+The mutability policy (Charter ADR-0012, ADR-0063: `open`, `extendable`,
+`locked`, "tighten, never loosen") does **not** read the pack level. Its
+"levels" are mutability levels. Keystone K19 runs the two together; the
+correction is for Keystone (section 8). Ordinary consumers already cannot
+write any pack. Every pack write takes `offering:publish` (Charter
+ADR-0087, **Verified**), so D3's "ordinary consumer operations are
+read-only" is carried by scopes today.
+
+**The guarantee #818 is really about.** (Provisioning F11; opposed F6.)
+What the built-in guard adds beyond scopes is that a *publisher* cannot
+edit a released offering piecemeal. The per-artifact and per-relationship
+"helper" writes change a pack's revision but not its `pack_version`. After
+such an edit, `foundation 1.4.0` in the store no longer equals release
+1.4.0. The meaningful guarantee is **release fidelity**: what is served
+under a pack id and version is what was registered for that version. That
+holds for any pack registered from a released source, whatever its label.
+The Architect's B6 ("no uncontrolled upgrades of registered content") is
+close to it in spirit; the mechanism is not decided.
+
+**Refinements (Recommendation).**
+1. **Replace the two carriers first** (Q1). The lenses converge on a
+   removal-first answer:
+   - Precedence by explicit `overrides` relations only, extending today's
+     within-level rule to the whole closure.
+   - A same-id contest that no `overrides` settles is refused, as
+     `pack_sibling_conflict` already does within one level. This is
+     Wayfinder's candidate rule 5, "not established, and referred".
+   - The preset floor tightens along `parent_pack` lineage as well as
+     across packs (G1).
+
+   The opposed lens names two alternatives the Architect may prefer:
+   precedence by dependency order, or an order stated in the activation by
+   the party that composes it.
+2. **Close the defect class by removing the path, not by guarding it**
+   (Q2). Retire the helper writes, so that whole-pack registration under
+   the version rule is the only way content changes. Charter ADR-0065 D1
+   already calls them "helpers … not the way to bring a pack to a known
+   state". Then no read-only guard is needed for any pack. If a supported
+   journey needs piecemeal edits, key writability on provenance
+   (`PackSourceRecord`), not on level.
+3. **#773** (Q2 also). Option (a), whole-pack registration of a built-in
+   pack, becomes simply registration once the level gates nothing. Option
+   (b), a digest-bearing source for a released offering, is a provenance
+   requirement for any pack, not for a class of packs. It is the stronger
+   form of release fidelity. Option (c), the status quo, is ruled out by
+   D3.
+4. **One superseding Charter decision record** that cites D3, rather than
+   five separate amendments, keeps the history readable: ADR-0065 D3,
+   ADR-0048 d7, ADR-0053 d6 and d8, and ADR-0059 D3. Charter's to decide.
+
+**Counterarguments recorded.**
+- *Trust.* (Opposed F5.) In Core, the level carries a naming-trust signal:
+  the `spk-` and `spec-kitty-` skill prefixes are reserved for built-in
+  material (`spec-kitty@754771487d:src/charter/offering/pack_skills/validation.py:39-40`).
+  Charter's guard trust does not depend on level: assets run only from
+  packs the project explicitly trusts (Charter ADR-0054 decision 7). Under
+  D3, trust and anti-impersonation attach to provenance and to an
+  adopter's explicit trust decision, never to level. The open decision on
+  [pack-supplied executable code](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted)
+  stays open. Accepted with the risk named.
+- *A shared offering replaced by any publisher.* (Opposed F4.) Today the
+  built-in refusal is the only thing that stops a publisher replacing
+  `foundation`. Once it goes, one project's publisher on a shared service
+  can replace a pack another project draws on, and under live governance
+  that changes the other project's governance at once. Charter ADR-0087
+  already answers isolation with one deployment per trust domain. D3 rules
+  out a new permissions framework, so the risk is recorded, not built
+  against. Accepted with the risk named.
+- *"Personal" packs.* D3 names a personal level. Charter has no such level
+  (`PackLevel` is `BUILT_IN`, `ORG`, `PROJECT`), so there is nothing to
+  retire there.
+
+**Adjudication.** The domain lens proposed retiring cross-level precedence
+outright, with no replacement. The opposed lens proposed choosing a
+replacement before any removal. From the source, this session finds that
+both are right on different carriers. Precedence can be removed in favour
+of explicit `overrides`, because Open Packs relies on no cross-level
+replacement: no org pack holds an id a built-in pack holds. That was
+checked by file name only, not by full URN (provisioning F12). The preset
+floor cannot simply be removed. It must first change (G1), or the
+**Decided** rule is lost silently.
+
+### 3.4 D4: resource addressing
+
+**The twelve collisions, and their one cause.** (Contract F1, **Verified**.)
+- At `contract-charter-v0.2.0-rc.6` and on Charter main, the generic item
+  reads `getPackArtifact` and `getEffectiveArtifact`
+  (`…/artifacts/{kind}/{artifactId}`) take `kind` as a free slug ("a slug,
+  not an enum").
+- Six literal GET paths per scope match the same URLs: `agent_profile`,
+  `asset`, `skill`, `routing_catalog`, `mission_type` and
+  `glossary/{contextId}`. That makes twelve.
+- Four further literal paths (directive, styleguide, paradigm, toolguide)
+  overlap the template for PUT only. So which operation answers a URL is
+  decided by method and server routing precedence, not by the contract.
+- The cause: the path chooses a *representation* and an *implementing
+  module*, instead of naming a *resource*. Charter ADR-0074 gives a kind
+  "a literal path only where its body needs one". That gave an item's
+  content a second operation at the same address, instead of giving its
+  content and its standing distinct addresses.
+- Hypermedia (Charter ADR-0007) hid the defect: a link-following consumer
+  never builds the colliding URL. Generated clients (Charter ADR-0021)
+  expose it, because they build every URL from templates. The tension did
+  not cause the defect.
+
+**The two scopes fail differently.**
+- *Pack scope.* The six literals answer the same `Artifact` schema as the
+  generic read. They are redundant addresses whose stated purpose is
+  placement in a service module.
+- *Activation scope.* The representations differ. That is where generated
+  clients fail, as #796 recorded and Keystone verified. It also leaves no
+  per-item read of whether a mission type is in force, which is why Core
+  pages the list.
+
+**Further D3 and D4 findings in the contract** (contract lens).
+- A built-in pack has no readable canonical address (F5, **Verified**).
+- Pack identity is described two ways: `PackId` "is not the pack.yaml's
+  pack_id", while the operations accept either (F6).
+- The step views hang from a kebab-case tree whose parent resource does
+  not exist (F4).
+- Every response carries `Charter-Worktree`, which presumes a service
+  beside one Core worktree (F8).
+
+**Overlapping consultation operations.** (Contract F3; Keystone K7.)
+- Charter ADR-0088 decision 2 keeps `getEffectiveActionContext` "as a
+  consumer entry point" beside the one consultation walk.
+- Its only distinct behaviour, answering no items for a mission type not
+  in force, is already visible in the consultation answer.
+- Two askers of the same question get differently shaped answers.
+- **Recommendation.** Redirect #784, retire the mission-keyed read in the
+  same breaking minor as the collisions, and do not grow both.
+
+**Candidate reconciliation** (contract lens; **Recommendation**, Charter's
+to decide). The paths are illustrative.
+- **Invariants**, the guarantee D4 asks for:
+  - one operation per URL and method in each scope;
+  - a path parameter admits only the values its operation answers;
+  - one canonical address per resource, authored at `/packs/{p}/…` or
+    effective at `/activations/{a}/…`.
+- **Shape.**
+  - Each kind's content at its own item address.
+  - One uniform, bodyless standing read at `…/{kind}/{id}/meta`, for every
+    kind. It collides with nothing and restores the per-item standing Core
+    lacks. This is where D4's `/meta` convention earns its place.
+  - One consultation read.
+  - `/packs/{id}` answers the pack for every pack, while registration state
+    stays at `/pack-registrations/{id}`.
+  - One pack identifier.
+- **Supersedes in part:** Charter ADR-0074's read-tree premise, and ADR-0088
+  decision 2.
+- **Qualifies:** ADR-0007 (REST stays the contract of record; hypermedia
+  not compulsory), ADR-0021 (the generated client is a convenience, not a
+  second authority), ADR-0019 and ADR-0011.
+- **Minimal interim alternative.** #796 option 1: make the shadowed kinds
+  unrepresentable on the templated read. It is acceptable only if the
+  breaking minor is distant, because it keeps two addressing models.
+
+**Counterarguments recorded.** (Opposed F7, F8, F9.)
+- *The illustrative paths repeat the cause one level up.* If kinds become
+  path segments directly under a pack, beside literal children such as
+  `meta`, `doc` and `presets`, a future kind spelled like one of them
+  collides. **Refinement:** name the common cause in the rationale: an
+  open-vocabulary segment must not share a parent with literal segments,
+  unless that vocabulary reserves those words. The candidate above keeps
+  kinds under `artifacts/`, which has no literal siblings.
+- *Forward reading of new kinds.* The generic item read is the only read
+  that serves a kind a client did not know when it was generated. Removing
+  it loses that for MCP and community consumers that discover kinds
+  through `getKindTaxonomy`. Keeping a kind-agnostic envelope may be the
+  "universal DTO" the commission rules out. The list read already takes a
+  closed enum, so openness is inconsistent today. This is a question for
+  the Architect (Q7).
+- *`/meta` beside `getPack`.* `GET /packs/{id}` already returns metadata,
+  while `PUT` on the same path takes an archive. A `/packs/{id}/meta` that
+  repeats `getPack` would be a second address for one representation,
+  which D4's own rule forbids. **Refinement:** use `/meta` only where the
+  base resource has distinct substantive content. The commission already
+  says it is "not a requirement".
+
+## 4. Contradictions in existing records
+
+**Wayfinder.** Nothing is contradicted outright. D1 to D4 consolidate
+decided direction more than they reverse it. These records need
+reconciliation (**Recommendation**; approval markers only on the
+Architect's instruction):
+
+| Record | Effect | Proposed reconciliation |
+|---|---|---|
+| [Open decisions](../../plans/open-decisions.md#the-contracts-core-adapts-to), "The contracts Core adapts to" | The Charter half is answered by D1; its recommendation (the second alternative) is overtaken | Done in this contribution: a **Decided** note recording D1 as relayed. The Events half stays open |
+| [Open decisions](../../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition), "Provisioning the foundation pack" | B5's instruction to review Charter ADR-0065 D3 is answered in direction by D3 | Done in this contribution: a **Decided** note recording D3 as relayed |
+| [ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md) (title word "intended") and [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md) | Qualified by D1: Core adapts to the supported, published contract; the intended architecture steers Charter's remediation | A pointer note on each, only on the Architect's instruction (Q6) |
+| [Charter domain](../../architecture/domain/charter-domain.md), "Authority and local copies": "The standing of the existing service as that contract is an open decision" | Overtaken by D1 | Amend after review; with the [glossary](../../context/glossary.md) row "Charter service" |
+| [Charter domain](../../architecture/domain/charter-domain.md), the open cardinality of activations; DA-22 | Under D2, cardinality is the consumer's binding | Amend after review, pointing to KD7 |
+| [Contextual governance](../../architecture/domain/contextual-governance.md), "Establishing what applies" and "Rules of combination" | The rule stands; its carrier changes | After Q3: say where the rule is carried, and that pack origin is not a layer |
+| [Charter domain](../../architecture/domain/charter-domain.md), "Evolution and applicability"; [strategic direction](../../plans/strategic-direction.md) "Governance is live" | In tension with journey 6 (section 5) | After Q4 |
+| [Forward Bearings disposition](../../context/architect-disposition-2026-12-20-forward-bearings.md) §8, "protect read-only built-in packs against unintended modification" | The same day's D3 says a label must not determine mutability. §8's purpose stands; its wording names the label | A source record is not edited. This page records the reading: §8's purpose is release fidelity (section 3.3) |
+| [Closeout of 14 December](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md), Q5 | Consistent: "Registration, intellectual ownership, normative standing and mutability are distinct concerns"; the squad "may reconsider the underlying representation of pack levels" | None: D3 completes it |
+
+**Charter** (evidence; Charter's to reconcile, referred through the
+dispatcher):
+- ADR-0065 D3, ADR-0048 d7, ADR-0053 d6 and d8, ADR-0059 D3 (D3).
+- ADR-0074's read-tree premise and ADR-0088 decision 2 (D4).
+- ADR-0007 and ADR-0021 qualified (D4).
+- The glossary's "One active charter per project" (D2).
+- `compose-packs.md` and the descriptors page where they state level
+  rules.
+- PR #818's premise (D3).
+
+**Open Packs** (evidence):
+- `docs/architecture/overview.md` and `docs/glossary/index.md` describe a
+  built-in pack as one that "ships with the CLI".
+- `scripts/ci/charter_service_check.py` places built-in packs as files and
+  asserts that the offering's level equals the descriptor's.
+
+## 5. Qualification through the representative journeys
+
+Each lens judged the journeys from its own side. This is the synthesis.
+"Today" means the released rc.6 and Charter main. "After" means after the
+remediation in section 10.
+
+| # | Journey | Today | After | What decides it |
+|---|---|---|---|---|
+| 1 | Register and apply published governance material to a project | Strained: `foundation` is refused (#773, Keystone K2), so org packs then fail `pack_dependency_unknown` | Coherent | D3. "Apply" remains strained by Keystone K1, a publisher's governing preset putting items in force; that is KD2's remainder, not decided here |
+| 2 | Two activations using shared offerings | Coherent mechanically | Coherent, with a named risk | D2. No isolation within one service (Charter ADR-0087 decision 7); a replacement by one project's publisher reaches the other at once (opposed F4) |
+| 3 | Different guidance for documentation and implementation work under one activation | Coherent in the contract | Coherent | D2. Depends on Open Packs authoring conditions against `activity`; no facet-discovery read |
+| 4 | Discover a pack, inspect its metadata, retrieve an artefact | Strained: no `GET /packs`, a built-in pack has no metadata read, two pack identities | Coherent | D3 and D4 (contract F5, F6) |
+| 5 | Retrieve effective governance from an independent consumer without Core | Strained: six kinds fail in generated clients; a mission type's standing only by paging; which activation to consult lives in Core's workspace pointer | Coherent for reading; finding the activation stays with KD7 | D4; KD7 open |
+| 6 | Replace a read-only published offering by authorised provisioning without implicitly adopting its revision | Impossible | Depends on Q4 | Conflicts with **Decided** "Governance is live" (Charter ADR-0085: an update "applies at once, unless the active charter pins a version", **Verified**), and pins are not yet honoured (Keystone K16) |
+| 7 | Consume a newly published Charter contract without compensatory domain machinery in Core | Strained: Core pages, calls both consultation reads and avoids the generic read | Coherent | D1 with the interim rule (section 3.1); D4's remediation retires each compensation |
+
+Journey 6 is the one consequential conflict. "Availability is not
+adoption" was agreed for *selection*. Under live governance, a new
+revision of an adopted pack is available and in force together for every
+unpinned activation. Journey 6 holds only if one of these is true:
+- "availability is not adoption" extends to revisions, which qualifies
+  the Architect's answer that governance is live;
+- or the journey is read as holding for pinned activations, which needs
+  Charter to hold more than one revision of a pack (Keystone K16).
+
+That is the Architect's judgement (Q4), not a Charter defect.
+
+## 6. Consequences for Charter, Core and Open Packs
+
+**Charter** (all candidate, all Charter's under ADR-0006, none a 4.0.0
+prerequisite):
+- One breaking 0.x minor for addressing (D4):
+  - the addressing invariant;
+  - #796 widened to all twelve collisions;
+  - the mission-keyed consultation read retired (#784 redirected);
+  - `/packs/{id}` for every pack;
+  - one pack identifier;
+  - compatibility rules in the contract (#133, #130, #724).
+
+  KD15's removal of `excluding` fits the same minor.
+- One superseding decision record for D3, in this order:
+  - first the preset floor along lineage (G1) and precedence by explicit
+    `overrides`;
+  - then the removal of the level gates;
+  - then the helper writes retired, or writability keyed on provenance
+    (Q2).
+- **PR #818: hold, and do not land as written** (**Recommendation**). It
+  is a correct fix on the carrier D3 retires, and it would put the level
+  deeper into the write seam (`MutabilityCheck`). Its scenarios (24 of 102
+  red before the fix) are good acceptance evidence, re-targeted at the
+  chosen carrier. #818 is the Custodian Lab's. This finding goes to the
+  Lab through the dispatcher, not to the pull request.
+- `Charter-Worktree` on every response, and the glossary's "One active
+  charter per project", are questions for Charter under D2 and D4.
+
+**Core** (evidence; nothing new for 4.0.0):
+- The pinned rc.6 journey stands.
+- Core reads `pack_level` only in its local engine and its vendoring code,
+  which Saving Grace retires. No service-client path depends on the
+  `level` field (provisioning F13), so D3 asks nothing of Core.
+- Under D1's interim rule (section 3.1), Core's mission-type paging and
+  dual consultation calls are recorded adaptations. They retire when
+  Charter's breaking minor is released and Core re-pins.
+- The narrow trust signal in the skill-prefix reservation leaves with the
+  local engine (opposed F5).
+
+**Open Packs** (evidence):
+- Once Charter stops reading the level, register the built-in packs like
+  any other, and retire the place-as-files route and its level-equality
+  assertion.
+- Keep `pack_level` only as a descriptive label until a later major
+  version. Remove it from `pack.yaml` only after Charter stops reading it.
+- If Open Packs wants foundational packs never to depend on opt-in packs,
+  check that in its own CI.
+- Author applicability conditions against the `activity` facet, so that
+  journey 3 is useful.
+
+## 7. Candidates for machinery retirement
+
+Each is a removal. None needs a replacement beyond the two carrier changes
+in section 3.3.
+
+| Candidate | Lens | Condition |
+|---|---|---|
+| Built-in refusal on registration and on uninstall; "a replace keeps the level"; the `ORG` default | Provisioning F1, F2 | After the carriers change |
+| `getPack`'s 404 for a built-in pack | Contract F5 | With D4's minor |
+| Level-based cross-level replacement and the `PackLevel` rank | Provisioning F4; domain F1 | After Q1 |
+| The `pack_level_violation` dependency rule | Provisioning F5 | None |
+| `LevelRules`, `OrgFragmentRules` (re-keyed on content or dropped) and the pack-doctor level suffix | Provisioning F9 | None |
+| Level as an ordering key | Provisioning F8 | A changelog line for prompt order |
+| `PackRegistration.level` and the required `pack_level` beside `depends_on`; the `level` readback fields | Provisioning F10 | Under Charter ADR-0022's breaking-change rule |
+| #818's `ReadOnlyLevel` | Provisioning F3; opposed F6 | Not landed as written |
+| The per-artifact and per-relationship helper writes and the artifact `DELETE` | Provisioning F11; Keystone K3 | Q2 |
+| The six pack-scope literal GETs; the templated item reads at their present position, with their unreachable refusal text | Contract F1 | D4's minor |
+| `getEffectiveActionContext` | Contract F3; Keystone K7 | D4's minor |
+| The duplicate unpaged per-kind lists | Contract F7 | D4's minor |
+| Hand-kept `SERVED` and `LITERAL_ITEM_KINDS` | Contract; Keystone K10 | Derived from the kernel |
+| Compatibility rules in generator flags | Opposed F10; Keystone K6 | Moved into the contract |
+| In Core, after re-pinning: the mission-type paging and the dual consultation calls | Contract F2, F3 | After Charter's release |
+| In Open Packs: the place-as-files route for built-in packs | Provisioning F12 | After Charter registers them |
+
+## 8. Genuine missing capabilities or guarantees
+
+None of these needs a new subsystem.
+
+- **G1. The preset floor along lineage.** It is a correction to an
+  existing rule. Without it, removing levels opens a silent-relaxation
+  path (**Verified**).
+- **G2. Release fidelity as a stated invariant.** What is served under a
+  pack id and version is what was registered for it. It becomes true by
+  construction if the helper writes are retired; otherwise it needs one
+  rule keyed on provenance at the existing `MutabilityCheck` seam.
+- **A per-item standing read for every kind** under an activation. Its
+  absence is the cause of Core's paging.
+- **A canonical read for every pack.**
+- **A stated carrier for the organisational guarantee** once levels go
+  (section 3.2, Q3). It is a statement, not machinery.
+- **Several revisions of a pack held at once**, only if Q4 keeps journey
+  6 as written.
+- **Forward reading of kinds a client does not know**, only if Q7 keeps
+  it.
+
+**Corrections for Keystone** (#822, through the dispatcher, Keystone's to
+fold):
+- K19 treats Charter's mutability levels (ADR-0012, ADR-0063) as if they
+  were pack levels. The guarantee that the level carries is narrower: the
+  preset floor and cross-level precedence.
+- K3's disposition "the fix should not wait for D3: under either option,
+  piecemeal writes to a built-in-level pack stay refused" is overtaken by
+  D3 of 20 December.
+- K4's "twelve" is right for GET. Four more PUT-only overlaps exist.
+
+## 9. Questions requiring architectural judgement
+
+For the Architect, in the order they unblock Charter. None is a 4.0.0
+gate.
+
+1. **Q1 (D3).** Once the pack level decides nothing, what carries
+   precedence and the preset floor?
+   - The squad recommends explicit `overrides` only, with unsettled
+     contests refused, and the floor tightening along lineage.
+   - Alternatives: dependency order, or an order stated in the activation.
+   - Who may declare a settling `overrides`? The "distribution pack"
+     (Charter ADR-0048) is defined per level today.
+2. **Q2 (D3).** May the per-artifact helper writes be retired, so that
+   whole-pack registration is the only way content changes?
+   - If a supported journey needs piecemeal edits, is writability then
+     keyed on provenance?
+   - Is #773 option (b), a digest-bearing source, wanted for any pack
+     registered as a released offering?
+3. **Q3 (D2 with D3).** Is the rule "a project cannot silently relax an
+   organisational obligation" satisfied by two carriers?
+   - Within an arrangement: declared locks.
+   - Between contexts: authority over who may compose an activation,
+     exercised outside Charter.
+
+   If so, may Wayfinder record that?
+4. **Q4 (journey 6).** Does "availability is not adoption" extend to
+   revisions of an adopted pack, qualifying "governance is live"? Or does
+   journey 6 hold only for pinned activations, which needs several
+   revisions held?
+5. **Q5 (D1).** Is a narrowly scoped, recorded adaptation in Core,
+   permitted while a Charter fix is unreleased, consistent with D1?
+   - It is linked to the Charter issue.
+   - It is retired with the release.
+
+   Is "compensatory machinery" as defined in section 3.1 the intended
+   reading?
+6. **Q6 (D1).** May ADR-0004 and ADR-0006 carry a pointer note to D1? An
+   approval marker or a note on an accepted record needs the Architect's
+   instruction.
+7. **Q7 (D4).** Is a minimal, kind-agnostic envelope, at a non-overlapping
+   address, a "universal DTO"? The envelope holds an id, kind, revision,
+   links and an opaque body. Or do consumers learn of a new kind only
+   through a new contract release?
+8. **Q8 (D3 and KD12).** Does D3 settle the pack-level half of KD12, so
+   that "highest level wins" is gone? Whole-artifact override stays open
+   under KD12.
+
+**Referred to component owners, not the Architect:**
+- `Charter-Worktree` (Charter);
+- the glossary cardinality (Charter);
+- per-kind literal against templated item addresses (Charter, within the
+  invariant);
+- whether step views are sub-resources or consultations (Charter);
+- version discipline under one `pack_version` (Open Packs, Keystone K18).
+
+## 10. Proposed reconciliation sequence
+
+Grounded in Keystone's sequence (section 10 of the research source) and in
+work already in flight. No new undertaking is proposed. Nothing here is a
+4.0.0 gate. Every step needs its owner's own authorisation; this page
+commissions none.
+
+**Phase 0: now, no implementation.**
+- The Architect reviews this contribution and answers Q1 to Q4. Q5 to Q8
+  can follow.
+- Hold #818 (the Lab's call, through the dispatcher). Keep its scenarios.
+- Keystone folds the corrections of section 8.
+- Wayfinder amends the reference pages of section 4 after review.
+
+**Phase 1: the 4.0.0 qualification, unchanged.**
+- Core pins rc.6 by digest, and Saving Grace proceeds.
+- The foundation pack enters by the documented manual journey that the
+  relayed disposition of 20 December accepts.
+- Charter answers defects only.
+- Core's existing routings are recorded as interim adaptations under Q5.
+
+**Phase 2: Charter, one breaking 0.x minor** (Keystone's phase 2).
+- **Entry:** Q7 answered, and the A2 pin fixed.
+- **Content:**
+  - the D4 addressing invariant and #796 widened;
+  - #784 redirected and the mission-keyed read retired;
+  - `/packs/{id}` for every pack and one pack identifier;
+  - #133, then #130, and #724;
+  - KD15.
+
+**Phase 3: Charter, the D3 decision record.** This may share phase 2's
+minor if ready.
+- **Entry:** Q1 and Q2 answered.
+- **Order:**
+  1. G1 and precedence by `overrides`;
+  2. the level gates removed;
+  3. the helper writes retired (or G2 by provenance);
+  4. #773 closed by the new record;
+  5. Open Packs registers its built-in packs and drops the place-as-files
+     route.
+
+  The internal consolidation of #636 absorbs the level-keyed copies
+  (Keystone phase 3).
+
+**Phase 4: the first final release** (Keystone's phase 4).
+- Core re-pins and retires its interim adaptations (journey 7).
+
+**Phase 5: after Core 4.0.0.**
+- Several revisions held, if Q4 asks for it.
+- KD7 settles where the project's binding to an activation lives
+  (journey 5).
+- An organisational capability, when one is commissioned, revisits Q3.
+
+## 11. Disposition of the squad's findings
+
+Every finding is accepted, changed or deferred (`procedure:adversarial-squad-deployment`).
+**A**: accepted into the synthesis. **C**: accepted with a change, said
+where. **Q**: became a question for the Architect. **R**: referred to a
+component owner. **D**: deferred, with the condition.
+
+| Lens | Findings |
+|---|---|
+| Domain (architect-alphonso) | F1 C (adjudicated with opposed F1: precedence removed, floor changed first, §3.3). F2 Q3. F3 A (§2; register note added). F4 A (§3.1). F5 A, KD7 not decided (§3.2). F6 Q8. F7 Q4. F8 A, remedy to Open Packs. F9 A. F10 A (§3.4; the candidate keeps Pack and Activation as the roots). F11 A. F12 A |
+| Contract (paula-patterns) | F1 A (**Verified**; the "twelve" refined to twelve GET plus four PUT-only). F2 A (§3.1, §8). F3 A. F4 R (Charter). F5 A (**Verified**). F6 R (Charter). F7 A (§7). F8 R for `Charter-Worktree`; facet discovery D, until journey 3 shows a need beyond authored conditions. F9 C, combined with opposed F9 |
+| Provisioning (java-jenny) | F1, F2 A. F3 A, to the Lab through the dispatcher. F4 C (with opposed F1). F5 A. F6 A, keep. F7 A as G1 (**Verified**). F8 A. F9 A. F10 A. F11 Q2 and G2. F12 A, the file-name limit stated. F13 A |
+| Opposed (reviewer-renata) | F1 Q1 and G1. F2 Q3. F3 Q4 (**Verified**, ADR-0085). F4 A, risk named. F5 A, risk named, the open decision unchanged. F6 Q2. F7 C, the refinement adopted (§3.4). F8 Q7. F9 C (§3.4). F10 Q5. F11 A (§3.2) |
+
+**Divergences.** On D3's precedence, the domain lens said remove and the
+opposed lens said replace first. They were adjudicated from the source in
+section 3.3: remove precedence, change the floor. On journey 6, the
+provisioning lens found it coherent with its R1. The domain lens found it
+strained, and the opposed lens impossible. ADR-0085 decides the matter
+(**Verified**), so it became Q4. The other lenses converged, from distinct
+evidence.
+
+## 12. Method, limits and evidence
+
+**Unit of work.** A research Op, as the commission names. It needed no
+Mission: there are no work packages, no implementation and no hand-over.
+Orientation followed Open Packs' foundation procedure
+`orient-on-entering-work` (`open-packs@71814e0`) in proportion to the
+work.
+
+**The squad.** Four delegates, run in parallel
+(`procedure:adversarial-squad-deployment`). Each loaded its profile with
+`spec-kitty agent profile show` and `spec-kitty charter context` under
+Spec Kitty 4.0.0rc9, and said what it applied.
+
+| Lens | Profile | Report |
+|---|---|---|
+| Domain architecture | architect-alphonso | [evidence/squad-domain.md](./evidence/squad-domain.md) |
+| Contract and consumer architecture | paula-patterns | [evidence/squad-contract.md](./evidence/squad-contract.md) |
+| Provisioning and information stewardship | java-jenny | [evidence/squad-provisioning.md](./evidence/squad-provisioning.md) |
+| Opposed review | reviewer-renata, in an explicitly adversarial mode | [evidence/squad-opposed.md](./evidence/squad-opposed.md) |
+
+**Brief.** One shared written brief named the question, the sources, the
+constraints and the commission. It gave no draft conclusions. The
+commission text was given to each delegate in full.
+
+**Checked first-hand by this session.**
+- The twelve collisions, plus four PUT-only overlaps, against the contract
+  on Charter main.
+- `getPack`'s 404 for a built-in pack.
+- ADR-0053 d6's "project over org over built-in".
+- ADR-0087's `offering:publish` table and decision 7.
+- `LayerMerge.copiesInForceAtEachLevel` (G1).
+- ADR-0085's live default and its pin.
+- The Decided text of
+  [contextual governance](../../architecture/domain/contextual-governance.md).
+- The text of Charter #773, #796, #818, #822 and #823.
+
+**Limits.**
+- The delegates share this session's model family and one brief, so
+  their agreement is weaker evidence than agreement between unrelated
+  reviewers.
+- The commission asks that a review not be discounted for that reason
+  alone. Each consequential claim above was checked at source where it is
+  marked **Verified**. Otherwise it rests on the lens that made it.
+- No generated client was run. The decode failures rest on #796 and on
+  Keystone's checks.
+- Nothing was run against a live service.
+- The provisioning lens's Open Packs override check is by file name, not
+  by URN.
+- No reviewer checked this synthesis after it was written. The landing
+  review is the first.
+
+**Coordination.**
+- The findings for Keystone (section 8) and for the Lab (#818, section 6)
+  go through the Cloud Kitty Root Dispatcher. No Charter repository or
+  pull request was edited.
+- Clockwork's reconciliation with Keystone bears on KD7 and KD8, not on
+  D1 to D4. Nothing here changes it.
+- Nothing here bears on Saving Grace's lane, beyond confirming that Core's
+  `pack_level` reads are in the code it retires.
