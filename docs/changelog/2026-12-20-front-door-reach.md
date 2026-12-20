@@ -72,3 +72,9 @@ calls for, and matches the text landed in open-kitty/open-packs (`df4c7d4`).
 The link, pin and offline note are unchanged. The Architect's approval
 recorded above, at the landing of pull request 107, was given for the
 previous wording; this change claims none of it.
+
+At landing, on 20 December 2026, the Architect approved this wording in
+the landing session. Reviewed by that session alone: the link, pin and
+offline note are unchanged, and open-kitty/open-packs `df4c7d4` is on that
+repository's `main`. This approves nothing beyond the wording of the
+pointer.
