@@ -377,6 +377,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-20 Release conditions 1 and 4: research', 'changelog/2026-12-20-release-conditions-1-and-4'),
     page('2026-12-20 Operation Canary research', 'changelog/2026-12-20-operation-canary'),
     page('2026-12-20 Operation Forward Bearings', 'changelog/2026-12-20-operation-forward-bearings'),
     page('2026-12-20 Roadmap corrections after RC9', 'changelog/2026-12-20-roadmap-corrective-rc9'),
