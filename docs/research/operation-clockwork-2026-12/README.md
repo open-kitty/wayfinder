@@ -53,7 +53,7 @@ separate from the session and not independent of it
 | [The commission as relayed](./commission.md) | The dispatcher's commission and the Operator's addendum in summary, unchanged |
 | [Four external systems](./external-systems.md) | Kestra, Garrison, Muster and Studio at pinned revisions, with options under three relationships |
 | [Debrief](./debrief.md) | A short reading for the Operator and [the navigator] |
-| [Candidate relationships](./candidate-relationships.md) | Added after the Operator's answers: one candidate relationship per system, with alternatives, dissent and uncertainty |
+| [Candidate relationships](./candidate-relationships.md) | Added after the Operator's answers: one candidate relationship per system, with alternatives, dissent and uncertainty. The Architect has since accepted architectural reference as the current standing of all four systems ([20 December](../../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)) |
 | [The original commission, as relayed](./original-commission.md) | Added once it was recovered: the commission of 20 December, which this record covers only in part |
 
 **Labels.** Each claim says what it rests on.
