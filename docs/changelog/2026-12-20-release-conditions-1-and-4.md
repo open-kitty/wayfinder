@@ -7,7 +7,6 @@ type: Changelog
 kind: Changelog
 tags: [research, release, adr-0007, forward-bearings]
 related:
-  - research
   - adr/0007-core-executes-work-and-consumes-established-governance
 ---
 
@@ -19,8 +18,8 @@ related:
 
 ## Research
 
-- **[ADR-0007 release conditions 1 and 4, recovered](../research/release-conditions-1-and-4-2026-12.md)**:
-  asked for by the Forward Bearings disposition of 20 December 2026,
+- **[ADR-0007 release conditions 1 and 4, recovered](https://github.com/open-kitty/wayfinder/blob/main/docs/research/release-conditions-1-and-4-2026-12.md)**,
+  kept with the research evidence and not published on the site: asked for by the Forward Bearings disposition of 20 December 2026,
   section 3, as relayed. It finds the six conditions to be a research
   session's list, which ADR-0007's acceptance did not decide, and A2 the
   Architect's own statement of the 4.0.0 gate. It sets ADR-0007's dated

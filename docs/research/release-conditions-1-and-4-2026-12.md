@@ -194,7 +194,11 @@ commitments.** They stay in ADR-0007 as written: a research checklist that
 evidence may be read against. That needs no change to ADR-0007, and
 ADR-0011 section 7 already reads so.
 
-**P2. Condition 1.**
+**P2. Condition 1.** The same disposition, section 3, as relayed: "A
+pinned, published Charter release candidate is acceptable for qualifying
+Core 4.0.0. The qualification must exercise the actual released artefact
+and intended consumer journey rather than only a development build."
+
 
 - **The reading half.** Under A2 it is part of "Governed undertaking
   execution against an actual released Charter service". It is
