@@ -31,9 +31,10 @@ related:
 ## Source record added
 
 - **[Operation Canary: the Operator's disposition, as relayed](../context/architect-direction-2026-12-20-canary-mutation-signal.md)**:
-  the Operator's seven points of 20 December 2026 on Charter's practice,
-  relayed by the Cloud Kitty Root Dispatcher. It is the Operator's
-  direction on how Charter's work is done, not a decision about
-  Wayfinder's architecture.
+  the Operator's disposition of 20 December 2026 on Charter's practice,
+  relayed verbatim by the Cloud Kitty Root Dispatcher: seven points, what
+  to reconcile in Charter, and what to keep off the 4.0.0 critical path.
+  It is the Operator's direction on how Charter's work is done, not a
+  decision about Wayfinder's architecture.
 
 Nothing in Charter or its workflows was changed.
