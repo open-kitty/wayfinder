@@ -38,3 +38,32 @@ related:
   decision about Wayfinder's architecture.
 
 Nothing in Charter or its workflows was changed.
+
+## Review at landing
+
+A review squad from the landing session read the change on 20 December
+2026 (procedure `adversarial-squad-deployment`; `reviewer-renata`,
+`researcher-robbie`, and `architect-alphonso` as the opposed lens). The
+Operator confirmed in that session that the Canary disposition's items 1
+and 3 supersede item 6 of the Forward Bearings dispositions of the same
+day on cadence and on storage; the source record's note says so. The
+lander folded in:
+
+- bounded the R5 heading to storage's write and repair paths;
+- gave the storage coverage as 386 of about 4,136 mutants;
+- stated the unread green reports as no record of their being read;
+- stated R5's premise as made without opening the PIT reports;
+- credited the confirmation of the addendum's direction to Canary's
+  re-check, not to independent agreement;
+- restored "first-floor" runs and "new untested adapters" from the report;
+- added Operation Keystone, and its later section 13 on Canary's
+  referral, to the sources, with a note that links pinned to unmerged
+  branches may stop resolving;
+- renamed "What the Operator decided" to "The Operator's disposition for
+  Charter";
+- linked the central finding to
+  [guarantees outlive mechanisms](../architecture/assurance.md#guarantees-outlive-mechanisms)
+  as consistent with it, not new.
+
+The research page's open questions stay open. This section approves
+nothing.

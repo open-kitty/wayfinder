@@ -21,24 +21,27 @@ Operation Canary found about Charter's mutation testing that holds beyond
 Charter. It is not a decision and proposes none. Charter's practice is
 Charter's to govern. The Operator's disposition of the same day is kept
 as a [source record](../context/architect-direction-2026-12-20-canary-mutation-signal.md)
-and summarised [below](#what-the-operator-decided). This page was written
-by a curator session from Canary's report. It did not rerun Canary's
-analysis, so it is not an independent reading.*
+and summarised [below](#the-operators-disposition-for-charter). This page
+was written by a curator session from Canary's report. It did not rerun
+Canary's analysis, so it is not an independent reading.*
 
 ## Sources
 
 All are evidence, from `open-kitty/spec-kitty-charter`, on branches that
-were not merged into `main` when this page was written.
+were not merged into `main` when this page was written. Links pinned to
+commits on unmerged branches may stop resolving if those branches are
+deleted.
 
 | Record | Where |
 |---|---|
 | **Operation Canary's report.** Op `01MA9CY3VG7TSPK54DVSB9GDSQ` (`researcher-robbie`), 20 December 2026. Read-only research: two local PIT runs, history of the weekly runs, survivors classified by a three-lens squad. | [`.kittify/evidence/01MA9CY3VG7TSPK54DVSB9GDSQ/operation-canary-mutation-signal.md`](https://github.com/open-kitty/spec-kitty-charter/blob/0e5c453cc1c0588f972cf611e4f02b0b8fe0c50c/.kittify/evidence/01MA9CY3VG7TSPK54DVSB9GDSQ/operation-canary-mutation-signal.md) at `0e5c453` (branch `op/canary-mutation-signal`); its survivor lists are in `survivors/` beside it |
 | **Operation Forward Bearings, addendum, R5.** Op `01MA97GP5Y1HSD4AGMN9RSE91Z` (`architect-alphonso`), 20 December 2026. Recommended taking `infra.storage` out of the weekly run. It opened no PIT report and had no opposed lens. | [`.kittify/evidence/01MA97GP5Y1HSD4AGMN9RSE91Z/forward-bearings-charter-addendum.md`](https://github.com/open-kitty/spec-kitty-charter/blob/2a46fb94d69ff95406b42097a2a5e344597b14e9/.kittify/evidence/01MA97GP5Y1HSD4AGMN9RSE91Z/forward-bearings-charter-addendum.md), section R5, at `2a46fb9` (branch `ops/forward-bearings-charter`). The main Forward Bearings report, [`01MA96SN…/forward-bearings-charter.md`](https://github.com/open-kitty/spec-kitty-charter/blob/2a46fb94d69ff95406b42097a2a5e344597b14e9/.kittify/evidence/01MA96SN1XXXD6PHQYGKEXKQN0/forward-bearings-charter.md), does not discuss mutation testing |
+| **Operation Keystone's assessment.** Op `01MA9D5C6J4GJKEXF6NQ03F984`, 20 December 2026. Charter's architectural-coherence assessment, to which the disposition refers the possibly redundant implementation and typed factories. | [`docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md`](https://github.com/open-kitty/spec-kitty-charter/blob/64f2002da1a1241fd57e33034a7aacec197c4e90/docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md) at `64f2002` (branch `op/keystone-charter-coherence`). A later addendum, [section 13](https://github.com/open-kitty/spec-kitty-charter/blob/22e2d24911821d5d6f4b238e48090c8b88de21c1/docs/plans/engineering-notes/keystone-architectural-coherence-2026-12-20.md#13-addendum-dead-typed-factories-and-unused-accessors-canary-referral) at `22e2d24` on the same branch, answers Canary's referral |
 
 Canary's own limits apply here: its local runs are comparable to the CI
-reports, not identical; it examined three storage classes of about 4,136
-storage mutants; its survivor classifications are reasoning, not killing
-tests; the summaries and artefacts of the green CI runs were unreachable
+reports, not identical; it examined three storage classes (386 of about
+4,136 storage mutants); its survivor classifications are reasoning, not
+killing tests; the summaries and artefacts of the green CI runs were unreachable
 ([Canary, section 8](https://github.com/open-kitty/spec-kitty-charter/blob/0e5c453cc1c0588f972cf611e4f02b0b8fe0c50c/.kittify/evidence/01MA9CY3VG7TSPK54DVSB9GDSQ/operation-canary-mutation-signal.md#8-limitations)).
 
 ## The central finding: a signal produced, but not interpreted or acted on
@@ -54,8 +57,8 @@ An assurance practice has at least three parts:
 
 Charter's weekly mutation run does the first. Since 20 November 2026,
 nothing has reliably done the second or the third. Canary found that the
-reports contained consequential survivors, and that no green weekly
-report had been read for survivors since that date. The runs were
+reports contained consequential survivors, and no record that any green
+weekly report had been read for survivors since that date. The runs were
 consulted for their duration, to split shards. "A green report therefore
 asks nothing of anyone"
 ([Canary, section 5](https://github.com/open-kitty/spec-kitty-charter/blob/0e5c453cc1c0588f972cf611e4f02b0b8fe0c50c/.kittify/evidence/01MA9CY3VG7TSPK54DVSB9GDSQ/operation-canary-mutation-signal.md#5-how-the-findings-have-been-acted-on-or-neglected)).
@@ -71,7 +74,9 @@ for in the same repositories.
 What transfers is not "mutation testing works" or "it does not". It is
 that the value of an assurance signal is decided where it is interpreted
 and acted on, and that a practice which invests only in producing it can
-look healthy while yielding nothing.
+look healthy while yielding nothing. This is consistent with
+[guarantees outlive mechanisms](../architecture/assurance.md#guarantees-outlive-mechanisms)
+in Wayfinder's assurance architecture; it is not a new finding.
 
 ## Findings carried over
 
@@ -82,15 +87,15 @@ Every useful outcome Canary traced came from survivors read in context:
 - The one production defect, `Pep440Range.overlaps` disagreeing with
   `admits` (Charter #386), was found by a reviewer of a survivor triage.
 - About 12 of 13 test or code commits that acted on survivors came from
-  in-mission or narrowed runs between 5 and 18 November 2026.
+  in-mission, first-floor or narrowed runs between 5 and 18 November 2026.
 
 Canary's explanation is the setting, not the technique: the survivors fell
 on code the same session had just written, and a reviewer was already
 looking. The charter banned narrowed runs in mission work on 20 November
 2026 and put nothing in their place
 ([Canary, sections 4 and 5](https://github.com/open-kitty/spec-kitty-charter/blob/0e5c453cc1c0588f972cf611e4f02b0b8fe0c50c/.kittify/evidence/01MA9CY3VG7TSPK54DVSB9GDSQ/operation-canary-mutation-signal.md#4-useful-and-unproductive-findings-examples)).
-Forward Bearings' addendum reached the same direction independently ("No
-defect has come from a weekly run").
+Canary's re-check confirmed the addendum's direction ("No defect has come
+from a weekly run").
 
 ### The recurring green runs went unread
 
@@ -112,7 +117,7 @@ Canary's reading, pack-doctor and routing at 2. A threshold of this kind
 can detect a module that stops testing. It cannot tell anyone where a
 guarantee lacks a test.
 
-### Forward Bearings R5's premise is contradicted
+### Forward Bearings R5's premise is contradicted for storage's write and repair paths
 
 R5 recommended taking `infra.storage` out of the weekly run, because "the
 pack read path is gated on every PR by the round trip and the contract
@@ -137,8 +142,9 @@ tests or a contract scenario guards counts as uncovered. Canary sampled
 this as most of kernel's uncovered mutants and all of missions'. The
 activations margin collapsed because of new REST mapper code that a
 contract scenario already guards per PR. The next red runs are therefore
-likely to come from how the measurement is scoped, not from lost tests,
-and a red run that is not a regression teaches people to ignore red runs.
+likely to come from how the measurement is scoped and from new untested
+adapters, not from lost tests, and a red run that is not a regression
+teaches people to ignore red runs.
 
 ## What a reader can take from it
 
@@ -155,13 +161,13 @@ guidance and bind nothing.
 - **Check what a threshold can and cannot see.** A floor with a large
   margin guards against wholesale loss, not single gaps.
 - **Test "already covered elsewhere" before cutting a measurement.** R5's
-  premise was plausible and stated without looking at the report it would
-  have retired.
+  premise was plausible and stated without opening the PIT reports for the
+  code it would have taken out of the weekly run.
 - **Keep the measured scope honest.** Counting guarded behaviour as
   uncovered produces false alarms, and false alarms erode the reading of
   true ones.
 
-## What the Operator decided
+## The Operator's disposition for Charter
 
 On 20 December 2026 the Operator gave a disposition for Charter's
 practice. It is kept verbatim, as relayed, in its

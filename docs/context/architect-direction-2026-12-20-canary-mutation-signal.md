@@ -32,6 +32,11 @@ related:
 > the disposition acts on, are recorded as evidence in
 > [Operation Canary](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-canary-2026-12.md).
 >
+> **Supersession.** Items 1 and 3 supersede item 6 of the
+> [Forward Bearings dispositions of the same day](./architect-disposition-2026-12-20-forward-bearings.md)
+> on cadence and on storage, as the Operator confirmed in the session
+> landing pull request 104 on 20 December 2026.
+>
 > **Terms in it.** "Forward Bearings R5" is recommendation R5 of the
 > Forward Bearings addendum in Charter's repository. "Keystone" is
 > Operation Keystone, the Charter architectural-coherence investigation,
