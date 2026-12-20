@@ -69,7 +69,14 @@ What this page does with it:
   it against the existing direction and cites the ruling.
 - **Q5.** The exact glossary amendment is P5.1. Every ambiguous "R-1"
   reference in the reference, with its exact current and proposed text,
-  is in P5.2's table. Q5 awaits acceptance.
+  is in P5.2's table. After the landing session presented them, the
+  Architect answered "Accept Q5 corrected"
+  ([answer on Clockwork Q5](../context/architect-answer-2026-12-20-clockwork-q5.md)),
+  with three corrections to P5.1: no claim that Saving Grace is Core's,
+  Operations that span the ecosystem covered, and "undertaking" not read
+  as the Decided term. P5.1 below makes all three. P5.2 is accepted as
+  presented, its two rows from pull request 106 included. Neither is
+  applied here.
 - **Q4 and the ruling on #109.** The same rulings "Accept architectural
   reference as the current standing of all four systems" and say "No
   officially supported integration is established". P4.1 is consistent
@@ -385,13 +392,13 @@ is now `open-kitty/wayfinder`.
 
 **P5.1**, proposed entry:
 
-> **Operation** (as in Operation Rosetta) | The name of an undertaking.
-> This repository's research and documentation undertakings are named
-> this way, and their records are under
+> **Operation** (as in Operation Rosetta) | A name given to a body of
+> work, such as a piece of research. This repository's research and
+> documentation work is named this way, and its records are under
 > [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md).
-> Undertakings elsewhere in the ecosystem, in one repository or across
-> several, are named the same way, as with Operation Saving Grace.
-> Unrelated to Governed Operation.
+> Work elsewhere in the ecosystem, in one repository or across several,
+> is named the same way, as with Operation Saving Grace. The name is not
+> the term *Undertaking*, and is unrelated to Governed Operation.
 
 The research link stays absolute, as in the current entry, because the
 site does not publish research pages.
@@ -454,7 +461,8 @@ records, changelog entries and research pages stay as written.
 3. **Q4.** Do P4.1 and P4.2 put the three relationships where they are
    useful, and is the domain hub the right home?
 4. **Q5.** Should P5.1 replace the glossary entry, and should P5.2's
-   naming rule, with the changes in its table, apply?
+   naming rule, with the changes in its table, apply? *Answered:*
+   "Accept Q5 corrected"; P5.1 has since made the three corrections.
 
 Each can be accepted, changed or refused on its own. Once one is
 accepted, it is applied to the named page in a separate change, with the
