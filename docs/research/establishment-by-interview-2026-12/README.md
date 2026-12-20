@@ -499,7 +499,7 @@ records count as settling. Candidate text settles nothing.*
 | K-7: coordinator and performer use what applies | Settled | ADR-0007. Native Kitty disposition, D4 |
 
 **The substantive questions that remain**, brought forward for the
-Architect and K4.
+Architect and [the Architect's delegate].
 
 1. **Notices (X-40, K-5).** Must Charter notify those affected when
    something they rely on changes? Or is it enough that every answer
