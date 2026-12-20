@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-20T00:00:00Z
 kind: Hub
 agent:
   priority: 1
@@ -67,7 +67,7 @@ build ([modelling restraint](./handbook/design-from-the-problem.md#modelling-res
 Wayfinder is moving from architectural preparation to composing the ecosystem
 ([strategic direction](./plans/strategic-direction.md)).
 
-- Five decision records are accepted:
+- Eight decision records are accepted:
   [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
   (how approval works),
   [ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (what
@@ -75,10 +75,19 @@ Wayfinder is moving from architectural preparation to composing the ecosystem
   [ADR-0004](./adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
   (who adapts when a consumer and an intended contract differ),
   [ADR-0005](./adr/0005-problem-space-direction-and-authority-over-meanings.md)
-  (the problem-space direction and authority over meanings) and
+  (the problem-space direction and authority over meanings),
   [ADR-0006](./adr/0006-component-contracts-and-semantic-authority.md)
   (a component owns its technical contract, a domain responsibility the
-  meaning). ADR-0002 is withdrawn.
+  meaning),
+  [ADR-0007](./adr/0007-core-executes-work-and-consumes-established-governance.md)
+  (Core executes work and consumes established governance),
+  [ADR-0009](./adr/0009-discover-the-operational-capability-before-its-software-realisation.md)
+  (discover the operational capability before its software realisation)
+  and
+  [ADR-0010](./adr/0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md)
+  (a qualified JVM journey on every supported operating system). ADR-0008
+  and ADR-0011 are proposed. ADR-0002 is withdrawn. The
+  [decision records](./adr/README.md) list the status of each.
 - Every other page is a draft until the Architect approves it. Each page
   carries its status in its metadata, and the site shows it.
 - The Architect's stated direction applies from the moment it is given. It
@@ -207,7 +216,7 @@ section 4). Three kinds of knowledge follow from that:
 
 | Kind | Where |
 |---|---|
-| Ratified architectural intent | The accepted [decision records](./adr/README.md): ADR-0001, ADR-0003, ADR-0004 and ADR-0005 |
+| Ratified architectural intent | The accepted [decision records](./adr/README.md), listed under [Status](#status) |
 | Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and any proposed [decision record](./adr/) |
 | Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 
