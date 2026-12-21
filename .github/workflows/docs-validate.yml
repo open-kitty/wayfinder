@@ -23,7 +23,7 @@ env:
   # install), and with the doc-kitty commit cited in docs/README.md and CONTRIBUTING.md.
   # ADR-0001 cites the same commit in its References. It is an accepted record and
   # keeps the commit it was decided against: do not bump it there.
-  DOC_TOOLKIT_VERSION: 0.8.3
+  DOC_TOOLKIT_VERSION: 0.9.0
 
 jobs:
   validate:
