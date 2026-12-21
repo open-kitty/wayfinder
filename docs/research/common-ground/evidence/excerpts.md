@@ -60,12 +60,13 @@ repeat it.
 
 | Mark | Meaning |
 |---|---|
-| `[the Operator]` | The source used the Operator's persona designation ([renderings](../sources.md#people-and-standing)). |
+| `[the Operator]` | The source used the Operator's persona designation ([role phrases](../sources.md#people-and-standing)). |
 | `[the Architect's delegate]` | The source used a persona label for the Architect's delegate. |
 | `[the qualification function]` | The source used a persona label for the qualification function. |
 | `[the coordinating agent]` | The source used a role name for the coordinating dispatcher session. |
 | `[an adviser]` | The source used another adviser's persona label. |
-| `[…]` | Profanity removed. |
+| `[the Architect]` | The source used the Operator's persona designation where a Wayfinder record attributes the direction to the Architect ([role phrases](../sources.md#people-and-standing)). |
+| `[paraphrase: …]` | The catalogue's paraphrase of a phrase in the source, not a quotation. |
 | `[removed]` | A private link, an identifier or a private reference removed. |
 | `…` | Text left out. |
 
@@ -260,11 +261,11 @@ bias".
 >
 > ATDD: [the Operator] expressed scepticism and explicitly requested challenge. Both reviewers found strict red-green performative for destructive WP01–04; disagreed for replacement WP06–10, one favouring cheap design feedback, the other positive control plus eight named evidence checks. Mission preserved disagreement and escalated. [The qualification function] recommended contextual waiver of strict technique, not assurance: baseline plus WP05 qualification, discretionary test-first for replacement, retain meaningful named checks (FR-017 consult-before-advance must fail on base for behavioural reason). No universal directive change. This is a positive counterexample to False Dawn's local optimisation and performative adherence, not proof of reviewer independence or absence of bias.
 >
-> FR-008: initial six-command refusal → squad proposes upgrade-first stop and disagrees on runtime scope → [the qualification function] recommends contextual refusal → [the Operator] challenges premise ('Just […] author them as new artefacts in the open-packs') → two reviewers corroborate native re-authoring and Charter establishment, report 96% mechanical activation transfer, agree delete refusal machinery, differ on notification → [the qualification function] recommends informational human/JSON upgrade notice, preserve old files inert, link guide, no semantic comparison or persistent acknowledgement. [The Operator] endorses direction. Legitimate concern (silent loss of governance) addressed by explicit transition communication and responsible-domain capabilities, not Core compensation. [The qualification function]'s earlier advice was itself captured by incumbent framing. Candidate transferable lesson: constraint removal before compensation can prevent liability production before any code is written. Remaining adoption fidelity and actual implementation unverified.
+> FR-008: initial six-command refusal → squad proposes upgrade-first stop and disagrees on runtime scope → [the qualification function] recommends contextual refusal → [the Operator] challenges premise ([paraphrase: author them simply as new artefacts in Open Packs]) → two reviewers corroborate native re-authoring and Charter establishment, report 96% mechanical activation transfer, agree delete refusal machinery, differ on notification → [the qualification function] recommends informational human/JSON upgrade notice, preserve old files inert, link guide, no semantic comparison or persistent acknowledgement. [The Operator] endorses direction. Legitimate concern (silent loss of governance) addressed by explicit transition communication and responsible-domain capabilities, not Core compensation. [The qualification function]'s earlier advice was itself captured by incumbent framing. Candidate transferable lesson: constraint removal before compensation can prevent liability production before any code is written. Remaining adoption fidelity and actual implementation unverified.
 
-Edits: a Mission identifier replaced by "[removed]"; one word of
-profanity replaced by "[…]"; the section's last paragraph (Living
-Blueprint) left out.
+Edits: a Mission identifier replaced by "[removed]"; the Operator's
+quoted challenge paraphrased, so the bracketed words are the catalogue's;
+the section's last paragraph (Living Blueprint) left out.
 
 Supports: CG-MEC-003 Delegation-induced liability production, as
 counterexamples; Constraint Removal Before Compensation; later evidence for
@@ -295,7 +296,7 @@ by "[removed]"; a sentence on Open Packs' remit and the paragraph of
 positive operational evidence left out.
 
 Supports: CG-MEC-004 Backlog-induced architectural regression and decision
-debt; CG-PRA-007 Preserve the need, retire the obligation.
+debt; CG-PRA-007 The need preserved, the obligation retired.
 
 ## X-08 Removing liability-producing machinery
 
@@ -303,7 +304,8 @@ debt; CG-PRA-007 Preserve the need, retire the obligation.
 "20 December — Clear Bearings and Saving Grace: removing
 liability-producing machinery". Written 20 December 2026 in the Common
 Ground register. The execution figures in the section were relayed by
-[the Operator] and are not quoted here; the [sources page](../sources.md)
+[the Operator] and are not quoted here;
+[research validation needed](../experiments-and-hypotheses.md#research-validation-needed)
 keeps them with their discrepancies. Standing at source: "Interpretation";
 "No causal proof or quantitative success target".
 
