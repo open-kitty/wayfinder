@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Research evidence
 description: Historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance - not architecture and not decisions.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -96,7 +96,7 @@ decision.
 | Operation Legacy, from 30 November 2026 | Independent advice on qualifying Core's 4.0 line, under a hypothesis of confused ownership and a repair treadmill. | The reports are not in this repository. Their claims that bear on Crime Scene are read against its findings [here](./crime-scene/legacy/README.md). See also the [research programme](../plans/research-programme.md#operation-legacy) |
 | Operation Excavation, 8 December 2026 | Reconstruct intent, responsibility migration and complexity genealogy. Execution and results unconfirmed; no report located. | Nothing to keep yet. See the [research programme](../plans/research-programme.md#operation-excavation) |
 | Operation First Light, 6 December 2026 | Does Charter let an undertaking select, adapt, extend and consume shared guidance? A reconnaissance and two delivery mappings; the Architect retained the second as consolidated consumer evidence. | Not in this repository. See the [research programme](../plans/research-programme.md#operation-first-light) |
-| Emerging Patterns & Experiments | A capture convention, with registers of candidate patterns and experiments drawn from the other bodies. | Not in this repository. See the [research programme](../plans/research-programme.md#emerging-patterns--experiments) |
+| [Operation Common Ground: research catalogue](./common-ground/README.md), from 7 December 2026, catalogued 21 December 2026 | Which architectural patterns and anti-patterns, behavioural observations and failure mechanisms, candidate explanations and causal models, remediation approaches and experiments have the engineering undertakings recorded, and how do they relate to Wayfinder's own investigations? Called Emerging Patterns & Experiments in the research programme. Research, not guidance: nothing in it is accepted direction or commissions remediation. | Here: a hub with the standing of every entry, four catalogue pages, the sources and their discrepancies, and selected source excerpts. The register moved here from the [research programme](../plans/research-programme.md#emerging-patterns--experiments) on 21 December 2026; the full export it rests on is not in this repository |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
 
 ## Dated reports, not current facts

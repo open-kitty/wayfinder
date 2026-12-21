@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-21 — Operation Common Ground: the research catalogue](./2026-12-21-common-ground-catalogue.md)
 - [2026-12-21 — Keystone: the reference reconciled](./2026-12-21-keystone-reconciliation.md)
 - [2026-12-21 — Keystone: rulings on the six gaps](./2026-12-21-keystone-gap-rulings.md)
 - [2026-12-20 — Keystone Q1 to Q4: recorded and reconciled](./2026-12-20-keystone-q1-q4.md)

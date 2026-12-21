@@ -2,7 +2,7 @@
 title: Research programme and hypotheses
 description: The bodies of research behind current hypotheses, with their mechanisms, causal models, evidence categories and intervention horizons. Evidence, not guidance.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Plan
 kind: Planning
 tags: [research, hypotheses, evidence, causal-models, intervention-horizons, candidate]
@@ -279,49 +279,24 @@ engineering undertakings, the Architect's course on emergent architecture in
 a legacy context, pattern writing, Doc Kitty authoring, and persona-based
 collaboration".
 
-**The capture convention.** Markdown records, each with a stable identifier,
-a record type, a status, sources and explicit relations (`derived-from`,
-`supports`, `challenges`). Evidence and interpretation are kept in separate
-entries. Contradictions and unresolved points are recorded. Source revisions
-are kept where they affect a finding. The record types are undertaking,
-observation, hypothesis, decision, experiment, insight, candidate pattern and
-teaching vignette. "Keep engineering evidence in its originating undertaking";
-commissioning and authorisation stay there too.
+*Moved 2026-12-21.* Its register now has a home of its own: the
+[Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md),
+in the repository's research section, not on this site. The catalogue holds
+the capture convention, the candidate patterns CG-PAT-001 to CG-PAT-009 and
+the experiments CG-EXP-001 to CG-EXP-007 that this section listed, with the
+standing each had here. It adds the patterns, mechanisms, causal models,
+remediations, experiments and hypotheses that Common Ground recorded after
+12 December. It is research. Its presence accepts nothing and commissions
+nothing.
 
-**Candidate patterns.** All are candidates. Each carries a counterexample or
-an open question in the archive.
-
-| ID | Candidate | Status |
-|---|---|---|
-| CG-PAT-001 | Semantic Firewall | Candidate |
-| CG-PAT-002 | Preserve the Guarantee | Candidate |
-| CG-PAT-003 | Independent Lifetimes | Candidate. Open: "Does the separation survive beyond Git-backed examples?" |
-| CG-PAT-004 | Manual Composition Before Automation | Candidate |
-| CG-PAT-005 | Ratify Before Representing | Candidate |
-| CG-PAT-006 | Capability Archaeology | Candidate |
-| CG-PAT-007 | Release and Abandon | Candidate |
-| CG-PAT-008 | Independent Utility | Candidate |
-| CG-PAT-009 | Normative Closure Preview | "Candidate, not independently reproduced or ratified" |
-| — | Consumer-oriented knowledge navigation | "Candidate, not validated"; its figures are "proposal figures, not implemented results" |
-| — | Content Duplication as Capability Compensation | Candidate; First Light evidence supports it but is "not independent validation" |
-| — | Rewrite Death Spiral (anti-pattern) | Endorsed candidate; see [Mechanisms](#mechanisms) |
-| — | Constraint Removal Before Compensation (practice) | Candidate; see [Mechanisms](#mechanisms) |
-
-**Experiments.**
-
-| ID | Experiment | Status |
-|---|---|---|
-| CG-EXP-001 | First Light: selective adoption | Research entry; a dedicated run unconfirmed |
-| CG-EXP-002 | First Light: silent upstream offering update | Research entry; a dedicated run unconfirmed |
-| CG-EXP-003 | First Light: independent consumption by an innocent bystander | Proposed; dispatch prepared, execution unconfirmed |
-| CG-EXP-004 | Legacy: manual catfooding of a qualified release candidate | Purpose confirmed by the Architect; protocol proposed; no completed run verified |
-| CG-EXP-005 | Manual composition of independently useful Charter and coordination capabilities | Exploratory direction agreed by the Architect. "A provisional baseline supplies exploration evidence only." |
-| CG-EXP-006 | Literary authorship as an architectural fitness test | Proposed; method and commissioning open |
-| CG-EXP-007 | Persona-based educational collaboration | Proposed; method and commissioning open |
+The mechanisms and causal models below keep their home on this page. The
+catalogue links to them and adds only later evidence.
 
 Source: transfer archive, `sources/emerging-patterns-and-experiments.md`
 § Portable capture convention, § Candidate pattern register, § Experiment
-register.
+register; and the later export of 21 December 2026, described in the
+catalogue's
+[sources](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/sources.md).
 
 ### How they inform one another
 
@@ -956,7 +931,9 @@ the round-2 addenda and their reviews, and the aggregation.
   domain concern, or an artefact of how one Git-hosted realisation stores
   evidence?"
 - Does CG-EXP-005 correspond to the
-  [composition experiment](./composition-experiment.md)?
+  [composition experiment](./composition-experiment.md)? The experiment is
+  now recorded in the
+  [Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/experiments-and-hypotheses.md).
 - Is the repository's relayed release-assurance investigation, cited by
   Independent Lives, Legacy's later research? The dossier lists Legacy's
   first report as a "release assurance reconnaissance" of 29 November. That
@@ -995,5 +972,8 @@ the round-2 addenda and their reviews, and the aggregation.
 - [Reasoning and evidence](../handbook/reasoning-and-evidence.md): the kinds
   of statement this page extends.
 - [Glossary](../context/glossary.md#research-vocabulary): the definitions.
+- [Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md):
+  the candidate patterns and experiments moved from this page on
+  2026-12-21, and the later research.
 - [Evolutionary assessment](../handbook/evolutionary-assessment.md): how
   retention and replacement are weighed, including the Rewrite Death Spiral.
