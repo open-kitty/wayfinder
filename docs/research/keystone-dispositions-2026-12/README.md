@@ -1398,8 +1398,9 @@ its own contract ownership.
     every other holder; holders not ordered that way are a contest,
     settled or refused. Whether a bare same-id redefinition in a dependent
     counts as one of its "permitted overrides" is open (section 24, item 4).
-    *Decided since, by the Architect's [rulings of 21 December](../../context/architect-rulings-2026-12-21-keystone-gaps.md), ruling A: this reading
-    holds. See section 26.*
+    *Since 21 December, the Architect's [rulings](../../context/architect-rulings-2026-12-21-keystone-gaps.md), ruling A: this winner rule is
+    decided. Whether a bare redefinition counts is this page's reading of
+    ruling A (section 24, item 4). See section 26.*
   - The settlement rule has to be restated without the level before the
     level is dropped. Otherwise an organisation's settling entry is
     refused once a project pack builds on it (architectural lens).
@@ -1513,15 +1514,25 @@ decisions.** The first three are Charter's detail under Q1 to Q4, unless
 Charter refers them; the fourth is for the Architect; the last three are
 the earlier open questions.
 
-1. ~~**The settlement of contests without levels** (D1).~~ **Decided**
-   by ruling A of 21 December: only an `overrides` entry from a common
-   dependent settles a contest; no depth or order tie-breaks (section 26).
-2. ~~**Preset precedence and the floor** (D2).~~ **Decided** by ruling B
-   of 21 December: the floor is the union across the closure. The
-   question's premise, that a union preserves existing behaviour, was
-   wrong (section 26).
-3. ~~**How a local modification shows** (D3).~~ **Decided** by ruling C
-   of 21 December: derived on read as "modified since registered". Still
+1. **The settlement of contests without levels** (D1). ~~Which dependents
+   may settle a contest?~~ When two settling entries both exist, which
+   prevails?
+   *Since 21 December:* the first question is **decided** by ruling A:
+   only an `overrides` entry from a common dependent settles a contest; no
+   depth or order tie-breaks (section 26). Ruling A does not say which of
+   two conflicting settling entries prevails; that stays **open**.
+2. ~~**Preset precedence and the floor** (D2). Preset precedence keyed on
+   dependency. Is the must-have floor a union along the dependency chain,
+   which is the reading that preserves existing behaviour?~~
+   *Since 21 December:* the floor is **decided** by ruling B: the union
+   across the closure. Charter's evaluation reports that the question's
+   premise, that a union preserves existing behaviour, does not hold
+   (section 26). Whether ruling A's dependency order also decides preset
+   precedence is not stated; this page reads it so.
+3. ~~**How a local modification shows** (D3). A new version, a provenance
+   flag, or revision-carrying pins. Q2 sets the rule; Charter chooses the
+   form, with #773.~~
+   *Since 21 December:* **decided** by ruling C: derived on read as "modified since registered". Still
    **open**: proving that a pack is the upstream release (#773's digest),
    which "waits".
 4. **What counts as an override under Q1** (D1). Is a bare same-id
@@ -1533,9 +1544,12 @@ the earlier open questions.
    accepted or refused be stated as a behaviour change, not made silently.
    For the Architect's judgement, as the handover asks for consequential
    ambiguity.
-   *Decided by ruling A of 21 December: the winner is the holder that
-   builds on every other holder, subject to inherited integrity, so a
-   dependent's same-id redefinition wins where integrity permits. Q8
+   *Since 21 December:* this page reads ruling A as answering this item:
+   the winner is the holder that builds on every other holder, subject to
+   inherited integrity, so a dependent's same-id redefinition wins where
+   integrity permits. Ruling A does not name bare redefinitions; the
+   Architect to confirm the reading. F3's behaviour change is stated by
+   Charter's evaluation (section 26), not by the ruling. Q8
    (KD12's whole-artifact half) stays open; ruling A says which holder
    wins, not the grain of what it replaces.*
 
@@ -1578,7 +1592,8 @@ the earlier open questions.
 > `01MABJJA6B2JNS2KMN9B2RY0HR` (architect-alphonso). The source record is
 > [Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps](../../context/architect-rulings-2026-12-21-keystone-gaps.md).
 > - **How the rulings reached this session.** They were relayed by the
->   Custodian Lab, pasted by the Operator to the Root Dispatcher, and
+>   dispatcher of the lab of [the Architect's delegate], pasted by the
+>   Operator to the Root Dispatcher, and
 >   relayed by it.
 > - **Confirmation.** The Operator confirmed them first-hand in this
 >   session as the Architect's.
@@ -1597,21 +1612,29 @@ the earlier open questions.
   digest) waits."
 
 **What they settle here.**
-- Section 24 items 1 to 4.
-- The reading of Q1 in section 22 (D1), which ruling A confirms.
+- Section 24 item 1's first question (ruling A), item 2's floor (ruling
+  B) and item 3 (ruling C).
+- The winner rule of Q1 in section 22 (D1), which ruling A states.
+- Section 24 item 4, on this page's reading of ruling A, for the
+  Architect to confirm.
 
 **What stays open.**
 - Q5 to Q8, and Q9 to Q17.
 - #773's proof of the upstream release.
 - Deactivating an `extendable` artefact (section 24, item 7).
-- Gaps D4 (pins, retained revisions, ranges), D5 (removal by a derived
-  pack) and D6, which Charter takes on demand.
+- Section 24 item 1's second question: which of two settling entries
+  prevails.
+- Gaps D4 (pins, retained revisions, ranges) and D5 (removal by a derived
+  pack), which Charter takes on demand ("gaps 4 and 5 on demand").
+- D6 (one journey strain). Charter's order names "the gap-6 records fix"
+  first; whether that is this page's D6 is not stated.
 
 **Charter's evaluation**, which is evidence: Op `01MABHPG6NFSV28P73QN89GMMH`,
 `spec-kitty-charter@6570088`,
 `.kittify/evidence/01MABHPG6NFSV28P73QN89GMMH/synthesis.md`, read by this
 session. It confirms all six gaps, with two corrections to this page.
-- **Gap 1 is broader than section 22 states.**
+- **Gap 1 is broader than section 22 states**, as Charter's synthesis
+  reports (the code citations below are its own, not verified here).
   - Across levels, a project pack today replaces an organisation pack's
     open artefact without depending on it (`EdgeIndexRules.java:53-82`).
     Under ruling A that becomes a refused contest. This changes behaviour
@@ -1621,8 +1644,8 @@ session. It confirms all six gaps, with two corrections to this page.
     in the contract.
   - `LEVEL_VIOLATION` (ADR-0048 d7) also depends on levels.
 - **A union does not keep today's preset behaviour.**
-  - Section 22 (D2) and section 24 item 2 said that it does, and that was
-    wrong.
+  - Section 22 (D2) and section 24 item 2 said that it does; Charter's
+    evaluation reports that it does not.
   - Today, within a level, a `parent_pack` child's copy replaces its
     parent's, and drops the parent's must-have items (operator decision
     `01M6ZCXAJ9MTTF9XJSR89F3NYG`, rules C29 and C31). Ruling B ends that.
