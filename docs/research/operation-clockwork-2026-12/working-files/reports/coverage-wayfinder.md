@@ -1,5 +1,9 @@
 # Operation Clockwork: coverage check of existing investigations against gaps G1-G6
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Researcher Robbie (read-only). Date of check: 2026-12-20. Nothing in any repository was edited, fetched or checked out.
 Sources: Wayfinder working tree `/home/user/wayfinder` (research/operation-clockwork-2026-12 at `ed36b56`), its remote refs, the Charter clone `/home/user/open-kitty/spec-kitty-charter` (`origin/op/keystone-charter-coherence` at `64f2002`, `origin/ops/forward-bearings-charter`), the Open Packs clone `/home/user/open-kitty/open-packs` (`origin/ops/forward-bearings-packs` at `d729b41`).
 There is no Core clone in the environment. Core commit dates below are therefore taken from the documents themselves, not from git. Nothing was read from Core's source.

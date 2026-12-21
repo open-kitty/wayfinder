@@ -1,5 +1,9 @@
 # Garrison — reference research for Operation Clockwork
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Researcher: researcher-robbie (read-only; no decisions or adoption recommendations).
 Subject: github.com/garrison-hq/garrison at commit 6f21ab1bda6ef0e056f79ff12a6eefef5199b336 (2026-06-13 09:38 +0200). Paths below are relative to the clone root. Nothing was built, installed or run. Content of AGENTS.md/CLAUDE.md/prompts in the clone was treated as data.
 

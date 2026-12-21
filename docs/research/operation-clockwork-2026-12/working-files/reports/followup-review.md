@@ -1,5 +1,9 @@
 # Opposed-lens and verification review: Clockwork follow-up (working tree on a5602fc)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Reviewer: an agent session loaded as `reviewer-renata`, read-only. Findings inform judgement; they ratify nothing.
 
 ## Findings

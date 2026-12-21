@@ -1,5 +1,9 @@
 # Core: how Mission Types are loaded, interpreted and instantiated (rc9, main, lane-a)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Delegate report, Operation Clockwork implementation archaeology, commission section 2 (first half).
 
 ## 1. Profile and what I read

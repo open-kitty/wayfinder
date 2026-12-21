@@ -1,5 +1,9 @@
 # Verification report: Operation Clockwork record (README.md, external-systems.md, commission.md frontmatter and framing)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Reviewer: reviewer-renata profile loaded (`spec-kitty profiles show reviewer-renata`). Read-only; nothing in any repository was edited. Wayfinder working tree = main at cda6c10 (confirmed `git rev-parse cda6c10` = origin/main tip). Method: every double-quoted passage was extracted by script from the two long pages, normalised (line wraps, Markdown emphasis and link syntax, curly quotes) and searched case-sensitively past the first character in all of Wayfinder docs/**, the dispositions page, the Forward Bearings README/consolidated, and the Keystone note; external quotations were checked by hand against the clones with the cited lines.
 
 ## 0. Headline

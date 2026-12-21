@@ -1,5 +1,9 @@
 # Verification: Clockwork implementation archaeology (pages A and B)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Reviewer profile loaded: `reviewer-renata` (released CLI 4.0.0rc9, `spec-kitty profiles show reviewer-renata`). Read only. Nothing from the examined checkouts was installed, imported or run. The Events 11.5 files were read as text (`grep`, and `python3 -I` counting enum lines in a text string); nothing was imported. Only this file was written.
 
 - Page A: `/home/user/wayfinder/docs/research/operation-clockwork-2026-12/implementation-archaeology.md` (745 lines)

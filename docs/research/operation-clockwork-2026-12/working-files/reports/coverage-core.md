@@ -1,5 +1,9 @@
 # Coverage check: existing investigations of Spec Kitty Core against the Clockwork gap topics G1–G6
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Unit of work: read-only coverage check for Operation Clockwork (researcher-robbie profile loaded via `spec-kitty profiles show researcher-robbie` in /home/user/wayfinder). Nothing was edited, committed, pushed, installed or run in any repository. I analysed no source code. I only confirmed that a few cited files exist (`git cat-file -e`).
 
 Date of check: 2026-12-20.

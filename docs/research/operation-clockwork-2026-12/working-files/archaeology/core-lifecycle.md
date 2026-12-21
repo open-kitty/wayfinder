@@ -1,5 +1,9 @@
 # Core work-package lifecycle: representations, transitions, review/rework, definition vs code (rc9 / main / lane-a)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Delegate: python-pedro (commission section 2, second half). Read only; nothing was run except `spec-kitty profiles show` and `git diff --stat`/`git diff` between pinned commits.
 
 ## 1. Profile and what I read

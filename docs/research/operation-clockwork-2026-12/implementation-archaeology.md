@@ -964,9 +964,9 @@ findings: three it rated blocking, one bordering on blocking, eleven
 more substantive, six as dissent and two minor. The coordinating session
 re-read each blocking finding at the pinned checkouts. All were right,
 and all were things the draft's own delegates had recorded and the
-synthesis had dropped. Its report is a working file. It was not
-committed when this was written and has since been kept, as written,
-among the [working files](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/working-files/reports/archaeology-opposed-review.md).
+synthesis had dropped. The reviewer's report was a working file when
+this was written. It is now kept, as written and not corrected, among
+the [working files](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/working-files/reports/archaeology-opposed-review.md).
 
 **What changed in response.**
 

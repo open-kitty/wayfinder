@@ -1,5 +1,9 @@
 # Opposed review of the Operation Clockwork draft
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Reviewer: delegate session, profile `randy-reducer` (loaded with `spec-kitty profiles show randy-reducer`, RC9). Read-only; nothing edited, committed or pushed. Draft reviewed: `docs/research/operation-clockwork-2026-12/{README,external-systems,commission}.md` (untracked, branch `research/operation-clockwork-2026-12`), against Wayfinder `main` at `cda6c10`.
 
 **My bias.** The profile is built for reduction: "remove only redundancy that evidence shows is redundant". It pulls me towards "this should be shorter or should not exist". Where a finding is driven mainly by that pull I say so. Where I tested a claim and it held, I say so in one line.

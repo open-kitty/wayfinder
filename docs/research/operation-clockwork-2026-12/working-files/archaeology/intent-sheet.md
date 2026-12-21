@@ -1,5 +1,9 @@
 # Clockwork archaeology: intent sheet (Wayfinder only)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Delegate: architect-alphonso. Date: 20 December 2026. Research only; nothing edited.
 
 ## 0. Profile, sources, standing labels
