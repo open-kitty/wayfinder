@@ -334,10 +334,11 @@ stated (**Decided**,
 Keystone ruling Q1;
 [rulings A and B](../../context/architect-rulings-2026-12-21-keystone-gaps.md);
 read on [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
-Two holders of which neither builds on the other are a contest, settled
-only by an explicit override from a common dependent; unsettled, it is
-surfaced and not resolved by depth or order, and what applies on that
-point is "not established". Combination and precedence across contexts are
+Two holders of which neither builds on the other are a contest, "settled
+only by an overrides entry from a common dependent", with "No depth or
+order tie-breaks" (ruling A). How a contest that no override settles is
+handled is Charter's realisation; by this guarantee, no silent winner is
+chosen, and what applies on that point is "not established". Combination and precedence across contexts are
 still the open decision linked above. "How strongly" is read with
 Keystone D6: force comes from adoption and applicability, not from an
 author's label

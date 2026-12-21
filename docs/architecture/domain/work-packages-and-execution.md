@@ -230,8 +230,8 @@ ended, and how it ended. These are ordinary words, not a state model. A
 configured lifecycle, such as one a Mission Type supplies, is one way to
 elaborate them, and a state machine is a candidate mechanism for it. Work
 that no recipe informs needs neither. For Core's executor the mechanism is
-set: a non-preconfigured state machine driven by the supplied definition,
-which judges only the definition's declared completion conditions
+set: a non-preconfigured state machine driven by the supplied definition;
+the executor judges only the definition's declared completion conditions
 (**Decided**, Keystone D8;
 [definition-driven execution](./operational-coordination.md#definition-driven-execution)).
 

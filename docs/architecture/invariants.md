@@ -116,13 +116,13 @@ QA-02, QA-09. *Guarantee:*
 > **Decided** by Keystone D8, an executable definition carries steps,
 > progression, lifecycle states, transitions and terminal outcomes,
 > guards, actions and completion conditions, not only the four things
-> named above. **Decided** by Keystone D7, where no provider is
-> established, operation is "ordinary ungoverned operation", on
-> explicitly supplied definitions (ADR-0007, section 2): "Charter
-> determines what applies" holds where a provider is established. Where
-> an established provider is unavailable, that is reported and never
-> read as absence. Adopting a new revision of guidance does not swap the
-> recorded definition of running work (Keystone ruling Q4). See
+> named above. **Decided** by Keystone D7: "Charter determines what
+> applies" holds where a provider is established. Where none is,
+> operation is "ordinary ungoverned operation" on explicitly supplied
+> definitions (ADR-0007, section 2). Where an established provider is
+> unavailable, that is reported and never read as absence. Automatic
+> adoption of guidance "does not by itself authorise swapping a running
+> undertaking's recorded executable definition" (Keystone ruling Q4). See
 > [definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)
 > and
 > [contracts and the direction of adaptation](./logical-architecture.md#contracts-and-the-direction-of-adaptation).

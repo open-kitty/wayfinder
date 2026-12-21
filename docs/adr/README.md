@@ -30,24 +30,7 @@ records are immutable: supersede, never edit. New records start from the
 | [0010](./0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) | ADR-0010: A qualified JVM journey on every supported OS; native distribution optional | Accepted | 2026-12-19 |
 | [0011](./0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md) | ADR-0011: Product composition, provisioning and the Core 4.0.0 boundary | Proposed | 2026-12-19 |
 
-## Latest standing, read with later direction
-
-An accepted record is not edited; later direction reaches it through a
-dated pointer note under its Status. A reader who consults a record should
-read its notes, and the reference page each names, before acting on it.
-The notes of 21 December 2026 read records with the Keystone dispositions
-confirmed as the Architect's direction
-([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md);
-[answers of 21 December](../context/architect-answers-2026-12-21-keystone-reconciliation.md)).
-
-| Record | Read with | Where the current direction is stated |
-|---|---|---|
-| [ADR-0004](./0004-core-adapts-to-the-intended-charter-and-events-contracts.md) | ADR-0005 (Events, 11 Dec); ADR-0005 and ADR-0006 (A5); ADR-0007 (A4); the design of 17 December (transitions); Keystone D1 (Charter contract, 21 Dec) | [Contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation) |
-| [ADR-0005](./0005-problem-space-direction-and-authority-over-meanings.md) | Keystone D8 for Core's executor (21 Dec) | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution) |
-| [ADR-0006](./0006-component-contracts-and-semantic-authority.md) | Keystone D1 (21 Dec) | [Who holds which contract](../architecture/logical-architecture.md#who-holds-which-contract) |
-| [ADR-0007](./0007-core-executes-work-and-consumes-established-governance.md) | The design of 17 December (D-1b); Keystone D7, D8, D1 and D9 (section 3, section 1, release conditions 1 and 4; 21 Dec) | [Correct the provider](../architecture/logical-architecture.md#correct-the-provider-do-not-rebuild-it); [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution) |
-| [ADR-0008](./0008-operational-coordination-decides-transitions-and-events-records-them.md) (Proposed) | Directions of 18 December; Keystone D8 (21 Dec) | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution) |
-| [ADR-0011](./0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md) (Proposed) | Keystone handover section 1, D1 and D7 (21 Dec) | [Who owns what in the ecosystem](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem) |
-
-ADR-0001, ADR-0003, ADR-0009 and ADR-0010 carry no later qualification;
-ADR-0002 is withdrawn.
+Accepted records are not edited. Later direction reaches a record through
+dated pointer notes under its Status, which a reader reads, with the page
+each names, before acting on the record. The current direction is stated
+on the [architecture overview](../architecture/README.md#the-direction-in-brief).

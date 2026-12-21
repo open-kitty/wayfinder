@@ -771,11 +771,14 @@ automatic adoption is appropriate; approval on every update is
 unwarranted. The consumer controls its preference": follow the latest, a
 permitted range, or an explicit pin. "An authorised automatic policy is
 still a selection policy, not implicit authority conferred by the
-upstream author." So the reading above stands, now decided: a standing
-preference to follow the latest is the uptake decision X-78 records, and
-taking a revision up under it is not a silent switch in the sense of
-G-K8, provided the notice X-40 says that it happened and what changed.
-No approval rite and no version manager follow. Ruling Q8 adds a second
+upstream author." So a standing preference to follow the latest is an
+authorised selection policy, and no approval rite and no version manager
+follow (**Decided**, Q4). *This page's reading (Candidate):* such a
+preference is the uptake decision X-78 records, and taking a revision up
+under it is not a silent switch in the sense of G-K8, provided the
+notice X-40 says that it happened and what changed. Q4 leaves that
+open: "Exact placement, refresh timing, and how the update is
+communicated remain design questions". Ruling Q8 adds a second
 addressee: the author of material that overrides or enhances the revised
 material, which names the version it was authored against, is told of
 the upstream revision; the revision "may or may not invalidate the
@@ -786,9 +789,9 @@ Who sends that notice, and how, is open.
 *Recipes.* Whether work in flight keeps the recipe revision it began with
 is [open](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 "At a stated boundary" is where that question would be answered.
-*Since 21 December 2026*, in part: adopting a revision of guidance does
-not swap the recorded executable definition of running work (Keystone
-ruling Q4; see
+*Since 21 December 2026*, in part: automatic adoption of guidance "does
+not by itself authorise swapping a running undertaking's recorded
+executable definition" (Keystone ruling Q4; see
 [whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)).
 
 *Fails or is interrupted when.* Nobody was told: the next answer carries a
@@ -910,8 +913,10 @@ rulings (**Decided**, [consolidated handover](../../context/architect-handover-2
 [answer 1](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#1-a-bare-same-id-redefinition-is-not-an-override)):
 an author's protection (open, extendable, locked) binds inside the
 dependency closure an adopter took up, so adopting the closure is what
-establishes it; a structurally invalid composition, and a bare same-id
-redefinition that is not an explicit override, are refused or surfaced
+establishes it. A structurally invalid composition is refused; a bare
+same-id redefinition that is not an explicit override "is refused or
+surfaced, not silently winning" (answer 1); and where an author's
+changed intent is unclear, that is surfaced, not invented away
 ([composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
 G-K14 is read with Keystone D5: several relationships may hold between
 the same two pieces of material, and none of them confers authority.

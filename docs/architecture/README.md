@@ -34,7 +34,8 @@ describe one current direction. They do not describe the code as built.
 - Authority over a meaning follows domain responsibility, not the repository
   that holds a copy. State machines, event mediation and particular storage
   are candidate mechanisms, with one direction decided: Core's executor is
-  to run supplied definitions, with no preconfigured methodology.
+  to run supplied definitions, with no preconfigured methodology
+  ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)).
 - The ecosystem is made of independently useful components. Open Packs and
   other authors write reusable material; Charter establishes and supplies
   governance and executable definitions and publishes its contract; Core
@@ -45,20 +46,18 @@ describe one current direction. They do not describe the code as built.
   corrected rather than compensating; an unavailable provider is reported,
   and what needs it is refused
   ([contracts](./logical-architecture.md#contracts-and-the-direction-of-adaptation)).
-- A pack is a pack: precedence follows dependency, integrity is authored,
-  and a revision is adopted by the consumer's choice
+- A pack is a pack: precedence follows dependency, an author's protections
+  (open, extendable, locked) bind within what a consumer adopted, and a
+  revision is adopted by the consumer's choice
   ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
 
 **How current this is.** The lines above include the Keystone dispositions
 and rulings of 20 and 21 December 2026, confirmed as the Architect's
 direction ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)).
-Where an older record says otherwise, it carries a dated pointer, and the
-page linked from each line says what is decided, what is incumbent
-implementation, what is a permitted interim arrangement, and what is open.
-A decision record's latest standing is on the
-[decision records](../adr/README.md) index.
-
-Each line has its home on the
+Where an older record says otherwise, it carries a dated pointer. The page
+each line links to says what is decided, what is incumbent implementation,
+what is a permitted interim arrangement and what is open; lines without a
+link have their home on the
 [domain hub](./domain/README.md#the-architecture-in-one-screen).
 
 ## Three views
