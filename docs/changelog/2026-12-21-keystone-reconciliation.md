@@ -9,7 +9,7 @@ tags: [keystone, clockwork, charter, core, packs, execution, contracts, reconcil
 related:
   - context/architect-handover-2026-12-21-keystone-consolidated
   - context/architect-answers-2026-12-21-keystone-reconciliation
-  - architecture/README
+  - architecture
 ---
 
 # 2026-12-21 — Keystone: the reference reconciled
