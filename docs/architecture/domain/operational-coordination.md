@@ -330,11 +330,11 @@ against it.
 - **A deliberate change is possible.** "An authorised decision may
   deliberately move existing work onto a different executable definition
   if operational integrity, legitimate existing outcomes, relevant
-  obligations and revision provenance can be preserved." Where that is
-  not established, the work keeps its definition or the decision is
-  referred. History is not rewritten: "Historical facts and decisions are
-  not rewritten to pretend that the undertaking always used the new
-  definition."
+  obligations and revision provenance can be preserved." The ruling's
+  diagram illustrates the other case: where that is not established, the
+  work keeps its definition or the decision is referred. History is not
+  rewritten: "Historical facts and decisions are not rewritten to pretend
+  that the undertaking always used the new definition."
 
 The reason given: "repeatable interpretation and continuity are
 valuable; permanently prohibiting deliberate adaptation is unnecessary."
@@ -344,10 +344,10 @@ representation and implementation of a definition change. No generic
 migration framework, salvage automation or additional release
 prerequisite follows, and nothing here restores RC9's partial
 definition-driven layers. The rule is separate from the transitional
-upgrade safety and salvage of Operation Saving Grace, which are Core's
-(the Architect's answer of 18 December 2026, "warn the operator and do
+upgrade safety and salvage of Operation Saving Grace, which are Core's.
+The Architect's answer of 18 December 2026, "warn the operator and do
 not proceed until they decide", is one way such a decision is reached
-across an upgrade).
+across an upgrade.
 
 **Open**, and not answered by the ruling: who holds the authority to
 move running work onto another definition, which turns on
@@ -375,6 +375,8 @@ relevant governance obligations. Avoid introducing compulsory runtime
 mediation or importing the incumbent design into new services." The
 undertaking is held on the
 [roadmap, section 8](../../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution).
+So is [Operation Crossroads](../../plans/roadmap.md#operation-crossroads-the-yardstick-first),
+which recovers the yardstick before the assessment.
 
 **Incumbent, as evidence.** Operation Clockwork read Core at three pins:
 the released RC9 (`5876f31f`), `main` (`0a610f50`) and the Saving Grace

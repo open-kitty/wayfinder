@@ -512,9 +512,9 @@ it is extended for D8 is open.
 
 **Decided** ([Crossroads and Saving Grace context](../context/architect-handover-2026-12-21-crossroads-saving-grace.md), sections 1
 and 4, confirmed first-hand as the Architect's direction, 21 December
-2026). Operation Crossroads carries out the candidate steps 2 and 3 of
+2026). It is research and authorises no implementation. *Wayfinder's
+reading:* it carries out the candidate steps 2 and 3 of
 [the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution).
-It is research, and authorises no implementation.
 
 - **The yardstick before the assessment.** Its opening activity, which
   the record calls "U1" (a label of [the Architect's delegate], not the
@@ -533,14 +533,17 @@ It is research, and authorises no implementation.
 - **Conditional and bounded.** Crossroads "remains conditional on Saving
   Grace landing". It is "not a comprehensive new requirements programme,
   a successor FSM design commission or permission to implement". It
-  recovers Keystone, Clockwork, Event Horizon and existing Open Packs
-  material first, Open Packs' procedures, tactics, templates, profiles,
-  toolguides and Mission Types among it, before proposing additions.
-- **Distinctions kept.** Among them: operational reality and execution
-  state; contribution completion and integration; fulfilment and
+  first recovers Keystone, Clockwork, Event Horizon and existing Open
+  Packs material (among it Open Packs' procedures, tactics, templates,
+  profiles, toolguides and Mission Types) before it proposes
+  additions.
+- **Distinctions kept.** Operational reality and execution state;
+  contribution completion and integration; undertaking fulfilment and
   authorised acceptance; lifecycle terminality and migration safety;
-  applicable governance and its provider's availability; lifecycle
-  legality and record continuity. "A merge is evidence of integration,
+  applicable governance and its provider's availability; execution
+  versus coordination and event recording; lifecycle legality versus
+  record continuity and integrity; higher-level coordination versus
+  individual execution and delegation. "A merge is evidence of integration,
   not universal fulfilment."
 
 **Release readiness stays separate.** Crossroads assesses Core's
@@ -557,9 +560,8 @@ and deferred work is not converted into a gate (the
 #8334's `report` behaviour stays transitional for 4.0.0
 ([contracts](../architecture/logical-architecture.md#correct-the-provider-do-not-rebuild-it));
 the Documentation Mission Type declares its FR and SC identifiers
-untracked, since "useful requirements do not require artificial WP
-traceability" (a statement about that Mission Type, not a rule for every
-Mission Type); "Relocated needs are not implementation inheritance or
+untracked, and "useful requirements do not require artificial WP
+traceability"; "Relocated needs are not implementation inheritance or
 automatic obligations"; and Saving Grace is not burdened with unrelated
 compatibility machinery or broad scope expansion.
 

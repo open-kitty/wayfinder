@@ -274,9 +274,14 @@ no more than that. The fifth was exercised by no scenario.
 
 "What applies here?" has three answers: *these apply*, *nothing applies*
 and *not established*. The third is legitimate and is never reported as
-either of the others, and "could not ask" is never "nothing applies". To
-be combined at all, an item carries its source and its force: where it
-comes from, and whether it advises or binds. Force is a property of the
+either of the others, and "could not ask" is never "nothing applies".
+*Since 21 December 2026* (**Decided**, [rulings](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+section 4): a resolution may also be *partial*, returned with what is
+unresolved and why; see
+[incomplete resolution](../logical-architecture.md#incomplete-resolution).
+How the five conditions there map onto these three answers is not yet
+drawn. To be combined at all, an item carries its source and its force:
+where it comes from, and whether it advises or binds. Force is a property of the
 item and of the authority behind it, not of where it sits among the
 contexts.
 

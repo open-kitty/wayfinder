@@ -604,7 +604,11 @@ capability.
 
 *Three answers and one failure.* *These apply*, *nothing applies* and
 *not established* are answers. *Could not answer* is a failure and is
-never reported as any of them.
+never reported as any of them. *Since 21 December 2026* (**Decided**,
+[rulings](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 4), a partial resolution is a
+meaningful answer that reports what is unresolved
+([incomplete resolution](../logical-architecture.md#incomplete-resolution));
+G-K4 below is read with it.
 
 *Fails or is interrupted when.*
 

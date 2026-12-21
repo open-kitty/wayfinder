@@ -54,7 +54,7 @@ describe one current direction. They do not describe the code as built.
   guidance that applies stays live
   ([work in flight](./domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
 - Registering, adopting, trusting, authorising and running an executable
-  asset are five things; execution authority is the consuming context's
+  asset are five distinct things; execution authority is the consuming context's
   ([executable assets](./logical-architecture.md#executable-assets-trust-and-authority)).
 - Interfaces share HTTP conventions, applied proportionately: standard
   semantics, resources and discovery, RFC 9457-inspired problem

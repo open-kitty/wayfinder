@@ -19,7 +19,12 @@ related:
 # Definition continuity, execution trust and API semantics: the Architect's rulings of 21 December 2026
 
 > [!NOTE]
-> **Source record.** "Wayfinder — Architectural reconciliation: definition continuity, execution trust and API semantics", dated 21 December 2026, from "direct Operator/architectural deliberation with K4::Navigator" ([the Architect's delegate]). It supplements the [consolidated Keystone handover](./architect-handover-2026-12-21-keystone-consolidated.md).
+> **Source record.** "Wayfinder — Architectural reconciliation:
+> definition continuity, execution trust and API semantics", dated 21
+> December 2026, from "direct Operator/architectural deliberation with
+> K4::Navigator" ([the Architect's delegate]). It supplements the
+> [consolidated Keystone
+> handover](./architect-handover-2026-12-21-keystone-consolidated.md).
 >
 > **How it reached Wayfinder.** The Operator supplied it to the Cloud
 > Kitty Root Dispatcher's session (`session_019C2Tk4FVcpEaNNTZmcgAVV`)
@@ -31,11 +36,32 @@ related:
 > and diagrams stay as written; between the fences, with one trailing
 > newline, it hashes to SHA-256 `e9a1bbedbd50519052bfbc33078a33fba8cd5975d026ba52ee202c69b97c7494`.
 >
-> **Confirmation.** In the recording session on 21 December 2026, the Operator, who also holds the Architect role, answered a question asking whether sections 2 to 5 of this record are the Architect's direction, to be recorded as Decided and reconciled into the reference, with field names, diagrams and examples kept illustrative. The answer was "Yes, all §2–§5".
+> **Confirmation.** In the recording session on 21 December 2026, the
+> Operator, who also holds the Architect role, answered a question
+> asking whether sections 2 to 5 of this record are the Architect's
+> direction, to be recorded as Decided and reconciled into the
+> reference, with field names, diagrams and examples kept illustrative.
+> The answer was "Yes, all §2–§5".
 >
-> **Standing.** The Architect's direction, which applies from the moment it is given ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2), for sections 2 to 5. Section 1 is reconciliation method; section 6 names questions that stay open; section 7 is references. The record accepts no decision record and ratifies no page. "The diagrams and concrete field names are K4 illustrations rather than prescribed interfaces." Not edited to track later decisions.
+> **Standing.** The Architect's direction, which applies from the moment
+> it is given
+> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+> §2), for sections 2 to 5. Section 1 is reconciliation method; section
+> 6 names questions that stay open; section 7 is references. The record
+> accepts no decision record and ratifies no page. "The diagrams and
+> concrete field names are K4 illustrations rather than prescribed
+> interfaces." Not edited to track later decisions.
 >
-> **Where it is applied.** [Definition-driven execution](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition) (section 2); [executable assets](../architecture/logical-architecture.md#executable-assets-trust-and-authority) (section 3); [incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution) (section 4); [shared interface conventions](../architecture/logical-architecture.md#shared-interface-conventions) (section 5 and the HTTP representation of section 4); the [open decisions](../plans/open-decisions.md) entries the record names.
+> **Where it is applied.** [Definition-driven
+> execution](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)
+> (section 2); [executable
+> assets](../architecture/logical-architecture.md#executable-assets-trust-and-authority)
+> (section 3); [incomplete
+> resolution](../architecture/logical-architecture.md#incomplete-resolution)
+> (section 4); [shared interface
+> conventions](../architecture/logical-architecture.md#shared-interface-conventions)
+> (section 5 and the HTTP representation of section 4); the [open
+> decisions](../plans/open-decisions.md) entries the record names.
 
 <!-- rulings: begin -->
 ````markdown

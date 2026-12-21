@@ -948,7 +948,8 @@ Later the same day (**Decided**, [rulings](../../context/architect-rulings-2026-
 section 2): running work ordinarily keeps its recorded executable
 definition while the guidance that applies to it stays live
 ([work in flight](./operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
-Whether work in flight keeps its recipe's revision is answered with it.
+*Wayfinder's reading:* a recipe is a Mission Type, so whether work in
+flight keeps its recipe's revision is answered with it.
 
 ## Collaboration
 
