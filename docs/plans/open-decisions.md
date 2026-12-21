@@ -432,15 +432,17 @@ as relayed), answering those questions:
   installing and distributing packs"; granular modification "must remain
   possible"; "A locally modified pack should not misrepresent itself as an
   unchanged upstream release".
-- Q3: the existing integrity levels and governing presets are preserved,
-  and "Authority over establishing or changing the activation itself is a
+- Q3: "Recover and preserve the established integrity levels rather than
+  introducing a replacement governance hierarchy", and "Authority over establishing or changing the activation itself is a
   separate concern".
 - Q4: "Availability does not imply adoption. This principle also applies
   to newly published revisions"; "The consumer determines its update
   preference".
 
-Level-based guards, Charter #818's included, are to be treated "as
-transitional implementation rather than enduring domain requirements".
+The handover's required reconciliation (its §8.6, not itself headed as a
+disposition) asks to "Treat incumbent level-based guards, including those
+introduced or retained through Charter #818, as transitional
+implementation rather than enduring domain requirements".
 Q5 is pending. The research's
 [Part III](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#part-iii-the-dispositions-on-q1-to-q4-reconciled)
 names what these supersede and the contract gaps that remain; they are
