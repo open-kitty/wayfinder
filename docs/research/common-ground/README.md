@@ -17,7 +17,7 @@ audience:
   - profile: architect
     guidance_text: What the undertakings have observed and proposed, each entry with its standing, evidence and counterexamples. Nothing here is decided; the questions reserved to you are at the end.
   - profile: software-engineer
-    guidance_text: Research to consult when you investigate a failure or weigh a design, not rules for your work. Read an entry's counterexamples before relying on it.
+    guidance_text: Research to consult when you investigate a failure or weigh a design, not rules for your work. Each entry's counterexamples sit beside its claims.
   - profile: kitty-maintainer
     guidance_text: Candidate explanations of how engineering practice turned against its purpose, with the evidence each rests on. A remediation here is a proposal, not an obligation.
 agent:
@@ -42,11 +42,12 @@ The catalogue is research. Its presence does not establish architectural
 acceptance, governance, applicability or an obligation to implement anything
 it proposes. "Do not commission remediation on the strength of the research
 hypotheses alone"
-([commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md#4-work-package-b--research-formalisation)).
+([commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md#intervention-horizons)).
 
-Five kinds of knowledge are kept apart. This catalogue holds only the first.
+The commission asks for five concerns to be kept apart. This catalogue holds
+only the first.
 
-| | Kind | Where it lives |
+| | Concern | Where it lives |
 |---|---|---|
 | 1 | **Architectural research and observed failure mechanisms** | This catalogue, the other [research bodies](../README.md) and the [research programme](../../plans/research-programme.md) |
 | 2 | **Accepted architectural direction** | Accepted [decision records](../../adr/README.md), the Architect's [rulings and directions](../../context/founding-sources.md), and statements marked Decided on the [architecture pages](../../architecture/README.md) |

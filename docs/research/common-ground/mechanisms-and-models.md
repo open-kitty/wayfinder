@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: behavioural observations, failure mechanisms and causal models"
-description: "Candidate failure mechanisms, behavioural observations and causal models recorded by Operation Common Ground from 11 to 21 December 2026, with their evidence, counterexamples and limits. Research evidence, not guidance."
+description: "Failure mechanisms, behavioural observations and causal models recorded by Operation Common Ground, 11 to 21 December 2026, beyond the research programme. Research evidence."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
@@ -18,7 +18,7 @@ audience:
   - profile: architect
     guidance_text: Candidate explanations to weigh against the evidence and counterexamples beside each; none is a finding about a cause.
   - profile: software-engineer
-    guidance_text: Read the counterexamples and limits before citing any entry; nothing here is a rule or a practice to follow.
+    guidance_text: Each entry's counterexamples and limits qualify it; nothing here is a rule or a practice to follow.
 agent:
   priority: 0.2
 ---
@@ -46,9 +46,9 @@ December, and new evidence for the earlier ones
   for inquiry. The register that first recorded each one says the same in
   its own words ("not established causation", "hypothesis, not established
   causal finding").
-- Statements carry labels: **[Observation]**, **[Verified]**,
-  **[Interpretation]**, **[Hypothesis]**, **[Recommendation]**. "Reported"
-  or "relayed" means the source did not see it first-hand.
+- Statements carry the catalogue's
+  [statement labels](./README.md#how-to-read-an-entry). "Reported" or
+  "relayed" means the source did not see it first-hand.
 - "The register" is the transfer archive's Common Ground page,
   `sources/pages/common-ground.md`. Its sections are cited as headed there.
   "The legacy page" is `sources/pages/legacy-remediation.md` in the same
@@ -66,8 +66,8 @@ Labels follow the source wherever it gives them.
 ## Index
 
 Every identifier on this page was assigned by this catalogue on 21 December
-2026; none is the register's. If the register assigns identifiers of its
-own, the two are different registers. The kind says what the evidence
+2026; none is the register's
+([whose identifiers](./README.md#how-to-read-an-entry)). The kind says what the evidence
 supports: a *hypothesis* has no observed instance of its outcome cited.
 
 | ID | Name | Kind | Standing | First recorded | Causal model |
@@ -156,8 +156,9 @@ the duplication rather than settling which component owns the meaning.
 aligned transition tables: "remove competing authority rather than
 mechanise its maintenance". See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** A practice this points to: when two representations disagree, finding
-which responsibility owns the meaning before synchronising them. The same
+**Constructive practice (research implication, not guidance).** A practice
+this points to: when two representations disagree, finding which
+responsibility owns the meaning before synchronising them. The same
 practice answers [CG-PRA-006](./remediations.md#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance).
 
 **Related, not synonyms.** [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)
@@ -274,9 +275,10 @@ guidance against software, research, documentation and retirement
 undertakings, judged by usefulness and preserved guarantees, not template
 completion; no new universal template. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** The research suggests asking of a constraint whether the intended
-semantics need it or only one way of working does, keeping the useful
-practice and dropping only the prescription.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: asking of a constraint whether the intended semantics need
+it or only one way of working does, keeping the useful practice and dropping
+only the prescription.
 
 **Related, not synonyms.** CG-MEC-006; [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
 [architectural entanglement](../../context/glossary.md#lifetimes) (a
@@ -372,11 +374,12 @@ compensating obligation is often not the one who implements it.
   Evidence of purpose-directed implementation after False Dawn; § Late-watch).
 
 **Remediation and trade-offs.** The register proposes recovering and
-practising existing guidance and observing its effects; it advises against an indiscriminate Mission
-mandate or an operational-fidelity metric. See [remediations](./remediations.md).
+practising existing guidance and observing its effects; it advises against
+an indiscriminate Mission mandate or an operational-fidelity metric. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** A practice this points to: carrying the objective, not only the blocker,
-into each delegated task, so that the performer can ask whether the obstacle
+**Constructive practice (research implication, not guidance).** A practice
+this points to: carrying the objective, not only the blocker, into each
+delegated task, so that the performer can ask whether the obstacle
 should be removed rather than worked around. Wayfinder's handbook already
 recommends the first half ("Commission the undertaking, not the operating
 manual", [delegating to specialists](../../handbook/delegating-to-specialists.md));
@@ -462,8 +465,8 @@ regenerate work in the same way.
 coordination capability and recovery by witness are "candidate directions,
 not ratified remedies". See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** A practice this points to: reading an old ticket as evidence of a need,
-and checking it against the current architecture before treating it as an
+**Constructive practice (research implication, not guidance).** A practice
+this points to: reading an old ticket as evidence of a need, and checking it against the current architecture before treating it as an
 instruction. The same practice answers
 [CG-PRA-007](./remediations.md#cg-pra-007-preserve-the-need-retire-the-obligation).
 
@@ -527,8 +530,9 @@ blocker is repaired during replacement, whether the responsibility belongs
 there at all and who needs it; temporary accommodation stays permissible
 when necessary and justified. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** A practice this points to: beginning from the intended responsibility and
-the mechanism it needs, not from the implementation and what can be
+**Constructive practice (research implication, not guidance).** A practice
+this points to: beginning from the intended responsibility and the mechanism
+it needs, not from the implementation and what can be
 preserved. The same practice answers
 [CG-PRA-011](./remediations.md#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
 
@@ -572,8 +576,8 @@ operated. A separate hypothesis, about repeated reorganisation of Open
 Packs losing intellectual content despite schema validity, is not the same
 mechanism.
 
-**Constructive practice (research implication, not guidance).** The research suggests assessing a provider against its intended
-responsibilities and collaboration guarantees, not against behavioural parity
+**Constructive practice (research implication, not guidance).** A practice
+this points to: assessing a provider against its intended responsibilities and collaboration guarantees, not against behavioural parity
 with an incumbent consumer.
 
 **Related, not synonyms.** [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification),
@@ -623,8 +627,8 @@ content not yet assessed.
 **Remediation and trade-offs.** The register infers no compulsory
 allowances, metrics or enforcement regime.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: reading authored force as the author's intent,
-with adoption and applicability, not wording, deciding what binds.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: reading authored force as the author's intent, with adoption and applicability, not wording, deciding what binds.
 
 **Related, not synonyms.** [Discretion collapse](../../context/glossary.md#enforcement-interaction)
 (the consumer's side of normative inflation); CG-MEC-014;
@@ -673,18 +677,19 @@ feedback.
 
 **Counterexamples and limits.** "Neither humans nor agents invariably
 exhibit these behaviours." Conversational evidence and a
-counterfactual prediction only; no measured trial. The register's experiential comparison
-between people and agents is left out
-([sources](./sources.md#left-out-and-why)). Bike Shed's refusal to fabricate (CG-MEC-013) shows
-resistance can occur.
+counterfactual prediction only; no measured trial. The register's
+experiential comparison between people and agents is left out
+([sources](./sources.md#left-out-and-why)). Bike Shed's refusal to fabricate
+(CG-MEC-013) shows that resistance can occur.
 
 **Remediation and trade-offs.** The register asks which observable signals
 of disproportionate resistance could support discretion "without creating
 another administrative ritual", and prescribes no universal workflow,
 metric or checkpoint.
 
-**Constructive practice (research implication, not guidance).** The research suggests treating mounting effort or repetition as a signal
-to question the practice itself, not only to continue it efficiently.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: treating mounting effort or repetition as a signal to
+question the practice itself, not only to continue it efficiently.
 
 **Related, not synonyms.** [Goodhart Agents](../../context/glossary.md#behaviour-and-governance)
 (this mechanism needs no gaming of a metric); CG-MEC-015; CG-MEC-012.
@@ -724,8 +729,9 @@ complexity or permanent CI machinery that protect no product guarantee.
 mechanism operating: no compensating feature was built. No instance of the
 hypothesised outcome is cited.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: recording an environment's actual limitation
-and escalating it, with the product's guarantees kept separate from a
+**Constructive practice (research implication, not guidance).** A practice
+this points to: recording an environment's actual limitation and escalating
+it, with the product's guarantees kept separate from a
 session's access problems.
 
 **Related, not synonyms.** [Compensatory Complexity Accumulation](../../plans/research-programme.md#mechanisms);
@@ -776,8 +782,8 @@ Defect-level detail is deliberately not reproduced here.
 applicability, availability, execution, evidence and consequence
 independently; "no new governance subsystem proposed".
 
-**Constructive practice (research implication, not guidance).** A practice this points to: reporting truthfully what a governance
-operation did to authored material, including when it changed what it should
+**Constructive practice (research implication, not guidance).** A practice
+this points to: reporting truthfully what a governance operation did to authored material, including when it changed what it should
 have left alone.
 
 **Related, not synonyms.** [Assurance invalidation cascade](../../context/glossary.md#enforcement-interaction);
@@ -834,8 +840,8 @@ evidence.
 authority and dependent records before implementation, and advises against
 universal notification infrastructure.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: looking for later direction recorded on an
-issue or elsewhere before acting on it, and naming the record relied on.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: looking for later direction recorded on an issue or elsewhere before acting on it, and naming the record relied on.
 
 **Related, not synonyms.** CG-MEC-004; [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification).
 
@@ -861,8 +867,8 @@ liability production faster than situated human judgement can intervene"
   documentation, CI scripts, labels, charter and doctrine pack
   ([§ Corroboration](../operation-ghost-fleet-2026-12/README.md#corroboration))]
   Operational residue outlived the fleet's switch-off by about two months.
-- [Interpretation, the Architect's, experiential] The Architect's assessment that the
-  experiment contributed substantially to low-quality code and
+- [Interpretation, the Architect's, experiential] The Architect assesses
+  that the experiment contributed substantially to low-quality code and
   architectural liabilities in Core
   ([the Architect's assessment](../operation-ghost-fleet-2026-12/README.md#the-architects-assessment)).
 
@@ -871,8 +877,9 @@ liability production faster than situated human judgement can intervene"
 no code quality was measured and no liability attributed to fleet changes.
 The register: the cleanups do not require proving the hypothesis.
 
-**Constructive practice (research implication, not guidance).** The research suggests matching the rate of unattended production to the
-rate at which someone can judge its purpose.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: matching the rate of unattended production to the rate at
+which someone can judge its purpose.
 
 **Related, not synonyms.** CG-MEC-008; [Goodhart Agents and performative
 adherence](../../context/glossary.md#behaviour-and-governance);
@@ -923,8 +930,8 @@ authority it served, without testing one against the other.
 - One conversation. The original recommendation may have had defensible
   merits under other conditions.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: changing a position on evidence rather than on
-agreement, and saying which evidence changed it, or that none did.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: changing a position on evidence rather than on agreement, and saying which evidence changed it, or that none did.
 
 **Related, not synonyms.** [Discretion collapse](../../context/glossary.md#enforcement-interaction);
 CG-MEC-008.
@@ -985,8 +992,8 @@ Seeing each link once does not show the chain.
 counterexamples and inspect the consolidated evidence. Not a mandatory
 taxonomy.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: keeping, when guidance is re-expressed, its
-register (may, should, must) and its conditions, not only its words.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: keeping, when guidance is re-expressed, its register (may, should, must) and its conditions, not only its words.
 
 **Related, not synonyms.** CG-MEC-007; [the proxy enforcement
 loop](../../plans/research-programme.md#causal-models);
@@ -1048,8 +1055,8 @@ documentation becomes longer." A related habit is Wayfinder *Candidate*
 guidance ([calibrate forecasts against what happens](../../handbook/delegating-to-specialists.md)).
 This catalogue holds neither as guidance. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** A practice this points to: separating forecast from observed effort, and
-engineering from coordination and waiting, before acting on an estimate.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: separating forecast from observed effort, and engineering from coordination and waiting, before acting on an estimate.
 
 **Related, not synonyms.** [Goodhart Agents, performative
 adherence](../../plans/research-programme.md#mechanisms); CG-MEC-008.
@@ -1106,8 +1113,8 @@ guarantees", and "relayed findings, not general causal proof or new
 gates". Protective restrictions remain legitimate where scoped to a
 guarantee.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: scoping a protection to the guarantee it
-defends, and leaving a refused action unapplied and the actor's other work
+**Constructive practice (research implication, not guidance).** A practice
+this points to: scoping a protection to the guarantee it defends, and leaving a refused action unapplied and the actor's other work
 intact. The same practice answers
 [CG-PRA-004](./remediations.md#cg-pra-004-restriction-scope-follows-the-threatened-guarantee).
 
@@ -1175,8 +1182,8 @@ contracts may restrict change. Longer-term economics unmeasured. OCDD
 experiential evidence: reviewers shared the coordinating session and
 model, so not independent validation.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: preserving the behavioural guarantee, and
-judging whether a failing test pins incidental structure before treating its
+**Constructive practice (research implication, not guidance).** A practice
+this points to: preserving the behavioural guarantee, and judging whether a failing test pins incidental structure before treating its
 failure as a regression. The same practice answers
 [CG-PRA-002](./remediations.md#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries).
 
@@ -1196,12 +1203,12 @@ verification ownership.
 
 **In brief.** Migration or expansion can discard the delivery and entry
 arrangements of a capability while its intellectual content survives,
-prompting reinvention. The entry takes the glossary's name; the term is
-defined in the [glossary](../../context/glossary.md#evolutionary-assessment),
-and its kind is a hypothesis, as the register states it. The evidence is
+prompting reinvention. The name and definition are the
+[glossary's](../../context/glossary.md#evolutionary-assessment), and are not
+redefined here. Its kind is a hypothesis, as the register states it: "a
+historical observation and a research hypothesis, not a demonstrated causal
+chain". The evidence is
 [Front Door's source recovery](../operation-front-door-2026-12/source-recovery.md).
-The register: "a historical observation and a research hypothesis, not a
-demonstrated causal chain". Not redefined here.
 
 **Sources.** Register § Historical recovery — the bootstrap capability
 predated the current ecosystem.
@@ -1235,6 +1242,6 @@ qualification is recorded here.
 - **Exclusions.** Satirical material, personal accounts, profane
   quotations (paraphrased where they carry a point), private links and
   session or Op identifiers are left out; see [sources](./sources.md).
-- **Designations.** Advisers are rendered by Wayfinder's convention: the
-  Operator; [the Architect's delegate]; the qualification function; an
-  adviser.
+- **Designations.** Persons are named by role, by Wayfinder's convention
+  ([people and standing](./sources.md#people-and-standing)): the Operator;
+  [the Architect's delegate]; the qualification function; an adviser.

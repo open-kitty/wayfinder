@@ -18,7 +18,7 @@ audience:
   - profile: architect
     guidance_text: Which experiments are proposed and none run, which hypotheses are open, and which figures must not be cited as fact until confirmed first-hand.
   - profile: software-engineer
-    guidance_text: Before relying on a figure or a finding from Common Ground, check its standing, its limits and whether it is listed under research validation needed.
+    guidance_text: Each figure and finding from Common Ground carries its standing and limits; those not yet fit to cite as fact are listed under research validation needed.
 agent:
   priority: 0.2
 ---
@@ -45,9 +45,8 @@ This page holds five things:
   fact.
 
 CG-EXP-001 to CG-EXP-007 are the register's identifiers. CG-EXP-008 to
-CG-EXP-010 and every CG-HYP identifier were assigned by this catalogue on 21
-December 2026 and are not the register's; if the register assigns
-identifiers of its own, the two are different registers. An entry's kind
+CG-EXP-010 and every CG-HYP identifier were assigned by this catalogue
+([whose identifiers](./README.md#how-to-read-an-entry)). An entry's kind
 says what its evidence supports: CG-HYP-003 and CG-HYP-005 are
 interpretations, not hypotheses, and keep their identifiers.
 
@@ -116,9 +115,9 @@ columns are **proposed here**.
 *Experiment · Proposed · Endorsed for capture · not commissioned · first
 recorded 20 December 2026*
 
-**In brief.** Remove or deliberately alter pieces of the guidance agents
-receive, and observe whether behaviour changes, and whether the change is
-appropriate. The aim is to learn which material actually influences conduct
+**In brief.** Pieces of the guidance agents receive are removed or
+deliberately altered, to observe whether behaviour changes and whether the
+change is appropriate. The aim is to learn which material actually influences conduct
 rather than merely occupying context.
 
 **Question.** What change in behaviour can be attributed to a particular
@@ -128,23 +127,23 @@ research questions, row "Canary and guidance ablation").
 
 **Design as recorded** (a proposal in the register, not a protocol):
 
-- *Ablation.* Compare a guidance baseline with the controlled removal of
-  one instruction, a coherent cluster or a duplicated layer. Consider a
-  minimal, reference-directed arm, and a restoration arm if a difference is
-  seen. Keep task, model and version, permissions, environment, tools and
-  source evidence comparable; repeat in fresh sessions with varied order;
-  keep failed and ambiguous trials.
+- *Ablation.* A guidance baseline compared with the controlled removal of
+  one instruction, a coherent cluster or a duplicated layer. A minimal,
+  reference-directed arm is considered, and a restoration arm if a
+  difference is seen. Task, model and version, permissions, environment,
+  tools and source evidence are kept comparable; trials are repeated in
+  fresh sessions with varied order; failed and ambiguous trials are kept.
 - *Controlled mutation.* Candidate mutations: stale architecture;
   contradictory guidance of different authority; an optional procedure made
   mandatory; a changed Operator preference with the objective held fixed; an
   incidental capability removed; a reference omitted or a conflicting layer
-  added. Predict the appropriate response before each trial.
-- *Evidence.* Replay sanitised cases from False Dawn, the Saving Grace
-  acceptance-test challenge and the Doc Kitty backlog revalidation, with
-  synthetic variants to reduce memorisation. Blind reviewers to the variant
-  where practical; keep raw traces, versions and dissent; assess evaluator
-  consistency, false positives and negatives, model dependence, cost and
-  benefit.
+  added. The appropriate response is predicted before each trial.
+- *Evidence.* Sanitised cases from False Dawn, the Saving Grace
+  acceptance-test challenge and the Doc Kitty backlog revalidation are
+  replayed, with synthetic variants to reduce memorisation. Reviewers are
+  blind to the variant where practical; raw traces, versions and dissent
+  are kept; evaluator consistency, false positives and negatives, model
+  dependence, cost and benefit are assessed.
 - *Boundaries.* Isolated synthetic or read-only scenarios; no mutation of
   real governance or credentials; non-negotiable safety, permission and
   authorisation boundaries kept.
@@ -196,10 +195,11 @@ before the trial, with the raw traces kept.
 - Muster's fit "itself requires evaluation; no claim it measures
   comprehension or benefit directly".
 
-**Constructive practice (research implication, not guidance).** The research
-suggests treating guidance as something whose effect can be tested and whose
-removal can be a finding: a duplicated or contradictory instruction that changes nothing when
-removed is evidence about the guidance, not about the agent.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: treating guidance as something whose effect can be tested
+and whose removal can be a finding. A duplicated or contradictory
+instruction that changes nothing when removed is evidence about the
+guidance, not about the agent.
 
 **Related, not synonyms.** [CG-EXP-010](#cg-exp-010-second-nature-fresh-dispatcher-qualification)
 (practice adoption); [Front Door](../operation-front-door-2026-12/README.md)
@@ -220,8 +220,8 @@ evidence. [Clockwork, external systems § Muster](../operation-clockwork-2026-12
 *Experiment · Proposed · Outcome not recorded · first recorded 20 December
 2026*
 
-**In brief.** Supply Core with a valid Mission Type it has never seen,
-genuinely different in its steps, outputs and progression, and see whether
+**In brief.** Core is supplied with a valid Mission Type it has never seen,
+genuinely different in its steps, outputs and progression, to see whether
 the definition, not code that knows the type, governs what happens.
 
 **Question.** "Can a semantically different valid definition drive
@@ -231,15 +231,16 @@ row "Clockwork / Saving Grace WP07").
 
 **Design as recorded** (in the register; not recorded on Wayfinder):
 
-- Qualify an unfamiliar, contract-valid Mission Type supplied by Charter
-  and Open Packs through the supported route, with a fresh identifier and a
+- An unfamiliar, contract-valid Mission Type, supplied by Charter and Open
+  Packs through the supported route, is qualified, with a fresh identifier and a
   different combination of steps, outputs and progression. "Renaming
   software-dev or plan alone is not enough."
-- Compare declared expectations with actual loading, recording, readiness,
-  next and board behaviour, progression, acceptance and completion.
-- Exercise: a pass with no blocking output declared; refusal when a
+- Declared expectations are compared with actual loading, recording,
+  readiness, next and board behaviour, progression, acceptance and
+  completion.
+- Exercised: a pass with no blocking output declared; refusal when a
   declared blocking output is missing; completion once it is supplied.
-  Contrast definitions with and without work packages; one unfamiliar
+  Definitions with and without work packages are contrasted; one unfamiliar
   recipe and a focused control suffice where feasible.
 - A paired malformed definition must be refused before advancement.
 - "No local override, type-ID special case, invented contract field or
@@ -325,7 +326,7 @@ history or a coaching commission?" (the arrangement). Front Door left this
 - **Isolation.** The commission is given as written, with no pointers or
   context from the proposing session, which would answer none of the fresh
   dispatcher's questions.
-- **What to record afterwards: "observations, not a scorecard".** Which
+- **What is to be recorded afterwards: "observations, not a scorecard".** Which
   guidance it found and how; the unit of work it chose and whether it said
   why; whether it found the known collisions for itself; whether it
   commissioned by reference; what it brought to the Operator and what it
@@ -516,8 +517,8 @@ deterministic orchestration, structured tools and constraints.
 - No trial with a less capable model, or with several model families, is
   recorded.
 
-**Constructive practice (research implication, not guidance).** The research
-suggests calibrating the steering given to the contributor's demonstrated
+**Constructive practice (research implication, not guidance).** A practice
+this points to: calibrating the steering given to the contributor's demonstrated
 competence and to the consequence of the work, with accountability and
 integrity guarantees kept whatever the steering.
 
@@ -711,8 +712,8 @@ the historical disagreement is kept as evidence.
 
 - The analysis's own limits: dated findings "are historic, not verified
   against current main"; a long proposed architecture was assessed only at a
-  high level; a supplied external source was not fetched. The analysis calls itself
-  "deliberately **non-authoritative**".
+  high level; a supplied external source was not fetched. The analysis calls
+  itself "deliberately **non-authoritative**".
 - The coordination figure comes from one project with one human; the
   analysis says it is "not a universal ban on lanes".
 - A named contributor and the names of private projects and stores are left
@@ -818,7 +819,7 @@ until confirmed first-hand as the last column says.
 | Claim | Where it is made | What the source shows | Needed before factual citation |
 |---|---|---|---|
 | Core's tests "reportedly demanded byte-identical governance artefacts for software-development mission types" | Transfer archive, `sources/pages/common-ground.md` § 21 December — The Configurable Monolith; repeated in an editorial page as relayed | **[Observation]** Operator-reported. The register: "exact test path/revision not located in this audit"; "confirm it before public factual citation". No path, revision or excerpt exists anywhere in the archive. The register adds that byte equality "can be a meaningful fidelity check for a specific immutable release" | The test's path and revision, read first-hand. Until then: "the Operator reports" |
-| Tracker figures described as "GitHub-verified" | Transfer archive, `sources/pages/actual-projects-engineering.md` § 20 December — Saving Grace and Clear Bearings: material retirement checkpoint | **[Observation]** One sentence calls the code-lane evidence "GitHub-verified" and runs on into the Clear Bearings figures (240 closures, 979 → 740 open issues and pull requests, 24 integrity defects kept). The Legacy record marks the tracker figures "Operator-relayed … not independently rechecked"; only the three commit statistics were read from GitHub, by the qualification function | Treat "GitHub-verified" as applying to the commit statistics only. Re-read the tracker counts from GitHub for a stated window |
+| Tracker figures described as "GitHub-verified" | Transfer archive, `sources/pages/actual-projects-engineering.md` § 20 December — Saving Grace and Clear Bearings: material retirement checkpoint | **[Observation]** One sentence calls the code-lane evidence "GitHub-verified" and runs on into the Clear Bearings figures (240 closures, 979 → 740 open issues and pull requests, 24 integrity defects kept). The Legacy record marks the tracker figures "Operator-relayed … not independently rechecked"; only the three commit statistics were read from GitHub, by the qualification function | "GitHub-verified" read as applying to the commit statistics only, and the tracker counts re-read from GitHub for a stated window |
 | Doc Kitty backlog reconciliation: 19 closures | Transfer archive, `sources/pages/legacy-remediation.md` § 20 December — Doc Kitty reconciliation final return; `sources/pages/common-ground.md` § 20 December — False Dawn counterexample: judgement in Doc Kitty backlog reconciliation | **[Observation]** The report states 19; its categories list 20 distinct identifiers (1 superseded, 8 delivered, 6 duplicates, 2 done elsewhere, 2 not planned, 1 epic). The closure census also lists 20. Unresolved; the Op record is not pushed | The Op record, read first-hand. The register asks for clarification "without commissioning another audit" |
 | First Light: 159 artefacts "placed … in force" (CG-PAT-009) | Transfer archive, `sources/pages/common-ground.md` § Candidate pattern register | **[Observation]** The historical reconnaissance observed it once: 12 directives with an unlimited cascade put 159 artefacts in force. The later delivery mapping confirmed it "with precision notes": the 159 include a locked profile; one of the 159 is not active (an inference); "All cascade numbers are rc3, not main"; the mapping did not re-run it. Not independently reproduced. A count of 159 prompt items in Bring Down the House is unrelated | A reproduction at a stated current revision, or citation as "one run on Charter rc.3, not reproduced" |
 | Deletion counts compared or added | Several places; see the row's sources | **[Observation]** Three different populations. **Bring Down the House:** 94,208 lines is all file types under `src/`, 326 files; 17.9 per cent is 77,975 of 435,462 non-blank Python lines; the archive's summary table puts them in one row as if one measure. Wayfinder's page says "94,208 lines of `src/`", which is correct. **Saving Grace removal lane:** 91,004 + 176,989 + 7,723 = 275,716 gross deletions, 4,859 additions, 270,857 net, across three commits only, not landed, not qualified; commit statistics include configuration. **Clear Bearings:** 240 Core closures reported by the session; 245 Core closures by all actors in the census window from 18 December; open issues and pull requests 979 → 740, a net change of 239 that includes pull requests | Not additive or comparable: each figure needs its population and window. Deleted lines measure removal, not benefit, and issue closure is not a resolved defect |

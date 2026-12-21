@@ -15,7 +15,7 @@ audience:
   - profile: architect
     guidance_text: Candidate remedies with their trade-offs and evidence of use; none is a decision, and none obliges implementation.
   - profile: software-engineer
-    guidance_text: Read for the trade-offs and counterexamples; adoption in a named repository is recorded, efficacy is not shown.
+    guidance_text: The trade-offs and counterexamples of each approach; adoption in a named repository is recorded, efficacy is not shown.
 agent:
   priority: 0.2
 ---
@@ -45,8 +45,8 @@ retirement count, a removed-line total, a refusal or a mutation score can
 stand in for the guarantee it was meant to serve. Each entry names how.
 
 Every CG-PRA identifier was assigned by this catalogue on 21 December 2026;
-none is the register's. If the register assigns identifiers of its own, the
-two are different registers. Entry identifiers point to the sibling pages
+none is the register's
+([whose identifiers](./README.md#how-to-read-an-entry)). Entry identifiers point to the sibling pages
 [mechanisms and models](./mechanisms-and-models.md) (CG-MEC),
 [patterns and anti-patterns](./patterns-and-anti-patterns.md) (CG-PAT) and
 [experiments and hypotheses](./experiments-and-hypotheses.md) (CG-EXP).
@@ -55,7 +55,7 @@ written>", as the [research programme](../../plans/research-programme.md#mechani
 does; CG stands for `sources/pages/common-ground.md` and LEG for
 `sources/pages/legacy-remediation.md`.
 
-## Contents
+## Index
 
 | ID | Approach | Answers | Standing |
 |---|---|---|---|
@@ -176,8 +176,8 @@ checks are merged because they look alike.
   unreachable retrospective completion-gate chain of about 5,000 proposed
   lines; distinct completion predicates were deliberately not unified (CG §
   11 December — Clear Deck / Decalcification: transferable observations; LEG
-  § 11 December — [the qualification function]'s dispatch). Landing status was not individually
-  verified.
+  § 11 December — [the qualification function]'s dispatch). Landing status
+  was not individually verified.
 - [Observation, reported] Decalcification reported more than 340 test
   functions removed, net 13,385 lines, across merged Phase I changes;
   whole-suite timing and longer-term refactoring economics are unmeasured
@@ -209,7 +209,8 @@ structured self-check, not independent review.
 
 **Standing.** Candidate.
 
-**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+**Constructive practice (research implication, not guidance).** The practice
+this approach points to is the one named for
 [CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance):
 preserving the behavioural guarantee, and judging whether a failing test
 pins incidental structure before treating its failure as a regression.
@@ -220,8 +221,8 @@ different one); [CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiply
 
 **Sources.** Transfer archive, CG § 11 December — Clear Deck /
 Decalcification: transferable observations; CG § 12 December — expressive
-fidelity and verification ownership; LEG § 11 December — [the qualification function]'s dispatch:
-recovering freedom to engineer.
+fidelity and verification ownership; LEG § 11 December — [the qualification
+function]'s dispatch: recovering freedom to engineer.
 
 ### CG-PRA-003 Establish the invariant before multiplying enforcement
 
@@ -274,7 +275,8 @@ machinery introduced first, with tests then making it appear indispensable.
   recovering the intent of Charter ADR-0065 D3 and #773 before any
   storage-layer follow-up, and that a refusal should be truthful,
   intelligible and leave the prohibited write unapplied (LEG § 20 December —
-  [the Architect's delegate]'s assurance guidance for the Lab). Advice, not acceptance.
+  [the Architect's delegate]'s assurance guidance for the Lab). Advice, not
+  acceptance.
 
 **Counterexamples and limits.**
 - The register states this "is not a prohibition on defence in depth where
@@ -308,8 +310,8 @@ this case and asked for research capture of the wider guidance (CG § 20
 December — Inverted assurance and mutation as a challenge to necessity). Not
 a ratified engineering process.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: asking which guarantee a proposed check
-protects, and whether something already provides it, before the check is
+**Constructive practice (research implication, not guidance).** A practice
+this points to: asking which guarantee a proposed check protects, and whether something already provides it, before the check is
 added.
 
 **Related, not synonyms.** [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition);
@@ -361,8 +363,8 @@ recovery → more complexity.
 
 **Trade-offs and risks.**
 - A narrow restriction needs an accurate model of what the guarantee
-  depends on. Too narrow, and it misses an indirect consequence: the
-  Architect's delegate supported proportionate protection "including
+  depends on. Too narrow, and it misses an indirect consequence: [the
+  Architect's delegate] supported proportionate protection "including
   indirect consequences".
 - As a proxy: a restriction's narrowness can be optimised for its own sake.
   The test is whether the threatened guarantee is protected, not how little
@@ -375,7 +377,8 @@ measurement.
 other Second Watch recommendations on 13 December; it does not list this
 principle among them.
 
-**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+**Constructive practice (research implication, not guidance).** The practice
+this approach points to is the one named for
 [CG-MEC-016](./mechanisms-and-models.md#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action):
 leaving a refused action unapplied and the actor's other work intact, and
 saying what was refused and why.
@@ -407,8 +410,8 @@ it.
   irrelevant behaviour, an unnecessary distinction or an unjustified
   responsibility. A killed mutant may only show that a test notices an
   incidental difference. The intended guarantee, its owner and its
-  consumers are recovered first. Dispositions include strengthening a meaningful test,
-  retaining justified behaviour, collapsing distinctions, removing
+  consumers are recovered first. Dispositions include strengthening a
+  meaningful test, retaining justified behaviour, collapsing distinctions, removing
   unnecessary code with its coupled tests, or referring an unresolved
   responsibility. An adviser's formulation: sometimes the right response to
   a surviving mutant is to remove the original code.
@@ -431,8 +434,8 @@ signals produced without being read.
   argument is not contradicted
   ([Canary, on R5](../operation-canary-2026-12.md#forward-bearings-r5s-premise-is-contradicted-for-storages-write-and-repair-paths);
   [Forward Bearings addendum, R5](../operation-forward-bearings-2026-12/charter-addendum.md#r5-mutation-testing-narrow-it-take-infrastorage-out-of-the-weekly-run-and-make-the-change-the-operators-ruling)).
-  The Forward Bearings overview does not mention the contradiction; read the
-  two together.
+  The Forward Bearings overview does not mention the contradiction; the two
+  are kept together here.
 - [Observation, reported] The qualification function read Charter #824's
   Operator acceptance and merge on 20 December: necessity-focused survivor
   disposition is adopted in that repository, with DIRECTIVE_041 and the
@@ -476,8 +479,8 @@ recorded.
 Charter #824. Signal before frequency: Candidate here, and part of the
 Operator's disposition for Charter's own practice.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: reading an assurance signal where its context
-is, and treating a surviving mutant as a question about the behaviour, not
+**Constructive practice (research implication, not guidance).** A practice
+this points to: reading an assurance signal where its context is, and treating a surviving mutant as a question about the behaviour, not
 only about the test.
 
 **Related, not synonyms.** [Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms);
@@ -557,7 +560,8 @@ authoritative provider; do not rebuild it in a consumer". The remedy for
 Core's copy of the lifecycle is decided in direction (D1, D8, Q5); the
 mechanism stays a candidate explanation.
 
-**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+**Constructive practice (research implication, not guidance).** The practice
+this approach points to is the one named for
 [CG-MEC-001](./mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities):
 finding which responsibility owns a meaning before synchronising, or adding
 a parity check between, two copies of it.
@@ -631,7 +635,8 @@ No measured effect on regeneration of retired mechanisms.
 
 **Standing.** Candidate.
 
-**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+**Constructive practice (research implication, not guidance).** The practice
+this approach points to is the one named for
 [CG-MEC-004](./mechanisms-and-models.md#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt):
 reading an open ticket as evidence of a need and of a past proposal, and
 keeping the objective, not the proposed realisation, when the architecture
@@ -747,7 +752,7 @@ which of three situations it was in is established.
 
 **What it proposes.** Three cases, kept apart:
 
-| Case | Situation | What to report |
+| Case | Situation | How it is reported |
 |---|---|---|
 | Ungoverned | A deliberately ungoverned project with no established provider | Absence, not breach; legitimate under [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) |
 | Unavailable | An established provider that cannot be reached | A distinct uncertainty or failure; not a silent downgrade to ungoverned. The policy remains [Wayfinder #83](https://github.com/open-kitty/wayfinder/issues/83) |
@@ -791,8 +796,8 @@ complies with it"); the Charter domain's boundaries say "applicability is not
 compliance" ([Charter domain, boundaries](../../architecture/domain/charter-domain.md#boundaries)).
 The three-case classification is new.
 
-**Constructive practice (research implication, not guidance).** A practice this points to: saying which of the three cases applies before
-reporting adherence or breach, and disclosing a gap rather than
+**Constructive practice (research implication, not guidance).** A practice
+this points to: saying which of the three cases applies before reporting adherence or breach, and disclosing a gap rather than
 reconstructing a record.
 
 **Sources.** Transfer archive, CG § 20 December — Cloud constraints,
@@ -809,8 +814,8 @@ what can be preserved.
 
 **What it proposes.** The register proposes asking, before a blocker is
 repaired, whether the responsibility belongs there at all, which consumer
-needs it, and whether deleting it would advance the current undertaking. Labels such as
-"integrity", "validation" or "safety" do not by themselves justify a
+needs it, and whether deleting it would advance the current undertaking.
+Labels such as "integrity", "validation" or "safety" do not by themselves justify a
 mechanism; a consumer's responsibility for a distinct outcome can.
 
 **What it answers.** Repair of superseded responsibility, on
@@ -856,7 +861,8 @@ necessary and justified.
 **Standing.** Candidate. The principle overlaps Constraint Removal Before
 Compensation ([below](#later-evidence-for-entries-defined-elsewhere)).
 
-**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+**Constructive practice (research implication, not guidance).** The practice
+this approach points to is the one named for
 [CG-MEC-005](./mechanisms-and-models.md#cg-mec-005-repair-of-a-superseded-responsibility):
 beginning from the intended responsibility, with the objective, not only the
 local unblocking task, kept in view.

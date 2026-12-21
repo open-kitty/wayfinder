@@ -17,7 +17,7 @@ audience:
   - profile: architect
     guidance_text: Where each entry's evidence comes from, which sources disagree, and what was left out of a public repository and why.
   - profile: software-engineer
-    guidance_text: Before citing an entry, check here whether its evidence was seen first-hand, relayed or only reported.
+    guidance_text: Whether an entry's evidence was seen first-hand, relayed or only reported, and where it comes from.
 agent:
   priority: 0.2
 ---
@@ -30,7 +30,8 @@ explanations, not architecture, not guidance and not a decision. See the
 
 ## The transfer archive
 
-The catalogue rests on an export prepared by an adviser and supplied by the Operator on 21 December 2026 for Operation Common Ground.
+The catalogue rests on an export prepared by an adviser and supplied by the
+Operator on 21 December 2026 for Operation Common Ground.
 
 | | |
 |---|---|
@@ -85,7 +86,8 @@ that archive held is the same record, continued, as
 ## Snapshots of Wayfinder pages
 
 Of the archive's 23 copies of Wayfinder pages, 22 are byte-identical to
-`main` at `41090ed` (checked before rebasing onto `690ba34`, which changed none of the 22). The Keystone copy is older. Two library copies of the
+`main` at `41090ed` (checked before rebasing onto `690ba34`, which changed
+none of the 22). The Keystone copy is older. Two library copies of the
 Clockwork debriefs are older too. In each case `main` is newer:
 
 | Page | What `main` adds |
@@ -208,11 +210,15 @@ the decision record wherever an entry is binding elsewhere.
   independence. Their findings were applied to the draft; the review
   reports are summarised in the pull request that adds the catalogue, not
   committed.
+- **Editorial pass.** A further subagent of the same session, working from
+  Open Packs' `comms-cleo` writer profile and Wayfinder's writing rules,
+  edited for readability, consistency and descriptive rather than
+  instructive language. It changed no claim, standing, figure, quotation or
+  citation.
 - **Decisions taken by the Operator** for this work, first-hand in the
   authoring session on 21 December 2026 and kept in the
   [commission's source record](../../context/architect-commission-2026-12-21-common-ground.md):
-  the register moves out of the research
-  programme into this research body; sensitive material is excluded and
+  the register moves out of the research programme into this research body; sensitive material is excluded and
   persons anonymised; selected excerpts are committed; the Operator's
   publication review (the archive's own condition for public use) happens
   on the draft pull request.

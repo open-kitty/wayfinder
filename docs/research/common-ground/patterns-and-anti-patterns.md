@@ -17,7 +17,7 @@ audience:
   - profile: architect
     guidance_text: Candidate patterns and anti-patterns with the evidence and counterexamples behind each; nothing here is accepted direction.
   - profile: software-engineer
-    guidance_text: Read an entry for what was observed and what argues against it; an entry is not a rule for your work.
+    guidance_text: Each entry records what was observed and what argues against it; an entry is not a rule for your work.
 agent:
   priority: 0.2
 ---
@@ -33,11 +33,10 @@ Ground. CG-PAT-001 to CG-PAT-009, consumer-oriented knowledge navigation and
 Content Duplication as Capability Compensation moved here on 21 December 2026
 from the [research programme](../../plans/research-programme.md), which listed
 them by name and status. CG-PAT-001 to CG-PAT-009 are the register's
-identifiers. CG-PAT-010 to CG-PAT-014 were assigned by this catalogue on 21
-December 2026 to entries the register named but did not number; they are not
-the register's, and if the register assigns identifiers of its own, the two
-are different registers. Every entry keeps the
-counterexample or open question the register recorded beside it.
+identifiers; CG-PAT-010 to CG-PAT-014 were assigned by this catalogue to
+entries the register named but did not number
+([whose identifiers](./README.md#how-to-read-an-entry)). Every entry keeps
+the counterexample or open question the register recorded beside it.
 
 A pattern on this page is a name for something seen or proposed. Being listed
 here accepts nothing, commissions nothing and is not evidence that the
@@ -45,7 +44,7 @@ pattern holds. Mechanisms and causal models that already have a home on the
 [research programme](../../plans/research-programme.md#mechanisms), the
 [failure-patterns handbook](../../handbook/failure-patterns.md) or the
 [glossary](../../context/glossary.md#research-vocabulary) are not redefined
-here; they are listed under [Indexed elsewhere](#indexed-elsewhere).
+here; they are listed under [Defined elsewhere](#defined-elsewhere).
 
 | ID | Name | Kind | Standing |
 |---|---|---|---|
@@ -105,9 +104,9 @@ register.
 
 *Pattern · Candidate · proposed in Legacy, 30 November 2026; in the early register*
 
-**In brief.** Escalate a decision as its guarantee, authority, alternatives
-and consequences, so that the person deciding does not have to reconstruct
-incidental implementation machinery. Defined in the
+**In brief.** The pattern: a decision is escalated as its guarantee,
+authority, alternatives and consequences, so that the person deciding does
+not have to reconstruct incidental implementation machinery. Defined in the
 [glossary](../../context/glossary.md#behaviour-and-governance).
 
 **Observed.**
@@ -169,8 +168,9 @@ incidental implementation machinery. Defined in the
   pattern coverage review).
 
 **Constructive practice (research implication, not guidance).** A practice
-this points to: stating a decision in the terms of the guarantee it affects, while keeping the
-implementation detail available to anyone who asks for it.
+this points to: stating a decision in the terms of the guarantee it
+affects, while keeping the implementation detail available to anyone who
+asks for it.
 
 **Related, not synonyms.** [CG-PAT-009](#cg-pat-009-normative-closure-preview);
 [CG-PAT-005](#cg-pat-005-ratify-before-representing);
@@ -184,8 +184,9 @@ architectural entanglement ([glossary](../../context/glossary.md#lifetimes)).
 
 *Pattern · Candidate · in the early register; Legacy's operating boundary of 30 November 2026*
 
-**In brief.** Keep the intended outcomes and protections when a mechanism is
-replaced, not necessarily the mechanism or the tests that defended it.
+**In brief.** The pattern: when a mechanism is replaced, its intended
+outcomes and protections are kept, not necessarily the mechanism or the
+tests that defended it.
 Defined in the [glossary](../../context/glossary.md#evolutionary-assessment);
 Wayfinder's assurance architecture holds the working rule
 [guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms),
@@ -269,9 +270,9 @@ one undertaking constrained another with an independent lifecycle.
 
 *Pattern · Candidate · in the early register*
 
-**In brief.** Compose independently useful components by hand, on meaningful
-work, before automating their integration, to learn what has to cross the
-boundary.
+**In brief.** The pattern: independently useful components are composed by
+hand, on meaningful work, before their integration is automated, to learn
+what has to cross the boundary.
 
 **Observed.**
 - [Observation] The Operator agreed to meaningful non-software manual
@@ -301,8 +302,8 @@ pattern composes *components* by hand.
 
 *Pattern · Candidate · in the early register*
 
-**In brief.** Do not present a proposal in a form that implies it has been
-authorised before the authorised decision exists.
+**In brief.** The pattern: a proposal is not presented in a form that
+implies it has been authorised before the authorised decision exists.
 
 **Observed.**
 - [Observation] Wayfinder records proposals, authorised decisions and the
@@ -335,8 +336,9 @@ authorised before the authorised decision exists.
 
 *Pattern · Candidate · in the early register*
 
-**In brief.** Recover the lineage, consumers and purpose of what existing
-and earlier realisations already provide before deciding what is missing.
+**In brief.** The pattern: the lineage, consumers and purpose of what
+existing and earlier realisations already provide are recovered before what
+is missing is decided.
 
 **Observed.**
 - [Observation] Open Packs recovery sought the lineage of authoring guidance
@@ -370,10 +372,10 @@ and earlier realisations already provide before deciding what is missing.
 
 *Pattern · Candidate · setting superseded for Spec Kitty by ADR-0007 § 4 · in the early register; Legacy's release strategy of 1 December 2026*
 
-**In brief.** Bring an incumbent product to a bounded, qualified release
-that protects existing users and work, while its successor architecture
-proceeds independently; then close it responsibly rather than carry it
-forward.
+**In brief.** The pattern: an incumbent product is brought to a bounded,
+qualified release that protects existing users and work, while its successor
+architecture proceeds independently; it is then closed responsibly rather
+than carried forward.
 
 **Observed.**
 - [Observation] The qualification function recommended bounded preservation
@@ -425,7 +427,7 @@ forward.
   [experiments and hypotheses](./experiments-and-hypotheses.md).
 
 **Related, not synonyms.** [CG-PAT-003](#cg-pat-003-independent-lifetimes);
-the Rewrite Death Spiral (see [Indexed elsewhere](#indexed-elsewhere)).
+the Rewrite Death Spiral (see [Defined elsewhere](#defined-elsewhere)).
 
 **Sources.** As cited.
 
@@ -464,9 +466,10 @@ compulsory mediation ([Native Kitty](../operation-native-kitty-2026-12/README.md
 
 *Pattern · Candidate · first recorded 6 December 2026*
 
-**In brief.** Before ways of working are committed, show what would become
-binding, where it comes from, why it is included and whether it applies,
-keeping accessible knowledge apart from binding obligation. Normative closure
+**In brief.** The pattern: before ways of working are committed, what would
+become binding is shown, with where it comes from, why it is included and
+whether it applies, and accessible knowledge is kept apart from binding
+obligation. Normative closure
 is defined in the [glossary](../../context/glossary.md#behaviour-and-governance).
 
 **Observed.**
@@ -509,8 +512,8 @@ is defined in the [glossary](../../context/glossary.md#behaviour-and-governance)
   different measure of a different system state. The two counts are
   unrelated.
 - [Observation] The delivery mapping (same source) classed both behaviours
-  as intended by Charter's decisions, from their documented intent: unlimited cascade depth by ADR-0059 D2.1,
-  and binding of an unapplied governing preset's requirements by ADR-0031
+  as intended by Charter's decisions, from their documented intent:
+  unlimited cascade depth by ADR-0059 D2.1, and binding of an unapplied governing preset's requirements by ADR-0031
   (rule C31). It called the consequence undocumented: a `suggests` link
   becomes a binding `selected` entry that cannot be told from a deliberate
   choice. The friction lies in undocumented semantics and in the gap between
@@ -531,9 +534,9 @@ is defined in the [glossary](../../context/glossary.md#behaviour-and-governance)
 
 *Pattern · Candidate · first recorded 7 December 2026*
 
-**In brief.** Organise knowledge for its consumers, not for the convenience
-of its storage mechanism: keep logical classification, navigation, physical
-addressing and provenance apart.
+**In brief.** The pattern: knowledge is organised for its consumers, not for
+the convenience of its storage mechanism, and logical classification,
+navigation, physical addressing and provenance are kept apart.
 
 **Observed.**
 - [Observation] A navigation review of Wayfinder reported 93 sidebar links
@@ -601,9 +604,9 @@ honest. Defined in the [glossary](../../context/glossary.md#patterns-and-anti-pa
   corroboration.
 
 **Constructive practice (research implication, not guidance).** A practice
-this points to: asking which missing capability a copy compensates for, and whether that capability can be
-supplied by its responsible owner, before adding machinery to keep copies in
-step.
+this points to: asking which missing capability a copy compensates for, and
+whether its responsible owner can supply that capability, before machinery
+is added to keep copies in step.
 
 **Related, not synonyms.** Compensatory complexity
 ([glossary](../../context/glossary.md#complexity-and-assurance)); competing
@@ -777,8 +780,8 @@ the same inquiry; it is in [experiments and hypotheses](./experiments-and-hypoth
   anti-pattern.
 
 **Constructive practice (research implication, not guidance).** A practice
-this points to: qualifying a claim of configurability by executing an unfamiliar valid definition end to
-end, and reporting an inexpressible variation as a gap in the contract
+this points to: qualifying a claim of configurability by executing an
+unfamiliar valid definition end to end, and reporting an inexpressible variation as a gap in the contract
 rather than accommodating it with an identifier check.
 
 **Related, not synonyms.** The register lists methodological entanglement
@@ -879,8 +882,8 @@ before multiplying enforcement (invariant against authorisation policy) is
 also there.
 
 **Constructive practice (research implication, not guidance).** A practice
-this points to: recovering the guarantee, its owner and its actual consumers before adding or defending
-a mechanism, and treating a red test on removal as a question about that
+this points to: recovering the guarantee, its owner and its actual consumers
+before adding or defending a mechanism, and treating a red test on removal as a question about that
 guarantee rather than as its answer.
 
 **Related, not synonyms.** Structural ossification and assurance debt
@@ -930,7 +933,7 @@ different mechanisms.
 
 **Sources.** As cited.
 
-## Indexed elsewhere
+## Defined elsewhere
 
 These patterns have their home on another page. They are listed so that the
 catalogue is complete; they are not redefined here.
