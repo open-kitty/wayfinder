@@ -611,7 +611,10 @@ obligations and legitimate authority." Over HTTP, a meaningful result is
 [shared interface conventions](../architecture/logical-architecture.md#shared-interface-conventions). Today's
 incumbent behaviour above stays evidence, and the transitional `report`
 behaviour of Core 4.0.0 is not reversed. **Left:** the vocabulary and
-representation are Charter's realisation choices; no further semantic
+representation are Charter's realisation choices (Charter files the
+completeness outcome as `open-kitty/spec-kitty-charter` issue 841,
+waiting for its modelling pause, as relayed from the lab of [the
+Architect's delegate] on 21 December 2026); no further semantic
 question is known here. Where the "established obligations" that judge
 sufficiency are declared is not drawn, and may be the same question as
 where a required guard's consequences are declared, left for the
@@ -846,8 +849,12 @@ and one does not "intrinsically confer the next". Against the questions above:
 - *When trust is absent:* unavailable, unauthorised, failed and passed
   are told apart; the established consequences apply or the matter is
   referred, and no check is reported as passed that did not pass.
-- *A warning on registration:* not answered; Charter's to consider
-  (issues 2536 and 815).
+- *A warning on registration:* not answered by the ruling; Charter's to
+  consider (issues 2536 and 815). *Since, as relayed from the lab of
+  [the Architect's delegate] on 21 December 2026:* Charter records that
+  the trust warning belongs to adoption, not registration
+  (`open-kitty/spec-kitty-charter` issue 157). Charter's record, not
+  verified here.
 
 **Left for the Architect:** where the established consequences of a
 required guard that cannot run are declared, which turns on whether a
@@ -855,7 +862,11 @@ definition's guards bind the arrangement that runs it (Keystone research
 Q11, on [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
 **Not verified here:** whether Core 4.0.0's fail-open pre-review gate
 reports a gate that could not run as anything other than passed; Saving
-Grace's specification was not read. *Wayfinder's reading:* fail-open is
+Grace's specification was not read. *As relayed from the lab of [the
+Architect's delegate] on 21 December 2026:* Saving Grace is tracing every
+path on which the fail-open gate cannot run, and any false "passed" is to
+be fixed in Core #8393 before it merges; the result is pending, and this
+stays unverified until it is reported. *Wayfinder's reading:* fail-open is
 consistent with the ruling as an established consequence only if the
 report is truthful.
 Open Packs' checksum and SBOM direction is a publishing direction, not a

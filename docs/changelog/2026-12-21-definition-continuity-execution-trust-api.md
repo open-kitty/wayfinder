@@ -172,3 +172,23 @@ release gate (LAND-WITH-REMEDIATION). Text-only fixes:
 In the landing session the Architect confirmed rulings §§2–5 and
 Crossroads §1 and §4 as his, and authorised the pointer note on ADR-0007,
 whose wording now says so.
+
+## Follow-up after landing
+
+After pull request 126 landed, the lab of [the Architect's delegate]
+replied to the coordination block, relayed by the Root Dispatcher. Its
+points are reports, recorded as relayed, and decide nothing:
+
+- **Apparent Interoperability:** the Operation Crossroads landing probe
+  is cited as evidence on the lead in the
+  [Common Ground catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md#recorded-but-not-yet-catalogued),
+  with its limits. The probe's recorded output was read first-hand at
+  `d8ebca5`.
+- **Charter:** the trust warning belongs to adoption (Charter issue 157),
+  and the completeness outcome is Charter issue 841; both added to the
+  residues on the [worklist](../plans/open-decisions.md).
+- **Saving Grace's fail-open gate:** still not verified here; a pointer to
+  the pending trace in Core #8393 is added.
+- No change for Core #8334 or the Open Packs publishing direction.
+
+A Spec Kitty Op (`architect-alphonso`, `01MACYDWQ3W3FR44E5JXN610KG`).
