@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone: dispositions on Q1 to Q4 of 20 December 2026, as relayed"
-description: "The Operator and K4 handover of 2026-12-20 on questions Q1 to Q4 of the Keystone research (Q5 pending): precedence, granular writes, integrity, revision adoption."
+description: "Handover of 2026-12-20 by the Operator and [the Architect's delegate] on Keystone Q1 to Q4 (Q5 pending): precedence, granular writes, integrity, revision adoption."
 doc_status: draft
 updated: 2026-12-20T00:00:00Z
 type: Context
