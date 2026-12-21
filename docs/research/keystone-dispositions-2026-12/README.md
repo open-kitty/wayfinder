@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Keystone dispositions D1 to D9: challenge and reconciliation, December 2026"
 description: "The agreed Keystone decisions D1 to D9 on Charter, Core and execution, challenged by an architecture squad: refinements, contradictions, retirements, questions, follow-ups."
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, keystone, charter, contract, activation, packs, addressing, reconciliation]
@@ -24,6 +24,7 @@ related:
   - context/architect-handover-2026-12-20-keystone-clockwork
   - context/architect-disposition-2026-12-20-keystone-q1-q4
   - architecture/domain/operational-coordination
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 ---
 
 # Keystone dispositions D1 to D9: challenge and reconciliation
@@ -1707,3 +1708,11 @@ decision*):
 **Still open from sections 24 and 26:** which of two `overrides` entries
 prevails when both would settle the same contest; #773's proof of the upstream release; deactivating an
 extendable artefact (Charter's); how an upstream revision is notified.
+*Since 21 December 2026, later the same day*, two of these are answered
+([the Architect's answers](../../context/architect-answers-2026-12-21-keystone-reconciliation.md)): which of two `overrides`
+entries prevails is ruling A applied recursively, the settlers being
+themselves a contest
+([answer 5](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#5-two-settling-overrides-ruling-a-applied-recursively)); and the
+notice of an upstream revision is Charter's to decide, Wayfinder
+recording only the guarantee
+([answer 8](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#8-notice-of-an-upstream-revision-is-charters-to-decide)).

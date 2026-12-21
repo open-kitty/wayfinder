@@ -119,13 +119,13 @@ Each is **Decided**, by the record named.
 - **Capability before integration**, while Charter is unwired; no
   compatibility between candidates is owed yet
   ([debrief of 12 December](../context/design-debrief-2026-12-12-capability-before-integration.md),
-  direction as relayed). *Note, 21 December 2026, Wayfinder's reading:*
-  overtaken for Core by the one product line (ADR-0007, section 4), by
-  Charter integration gating Core 4.0.0 (A2, below) and by section 1 of
-  the [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md);
-  no source says so, and the question stays with the Architect
+  direction as relayed). *Since 21 December 2026*, **superseded**
+  (**Decided**, [the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)):
+  by the one evolving product line
+  ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10),
+  section 4) and by Charter integration gating Core 4.0.0 (A2, below).
+  Kept as the direction of its day
   ([worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track)).
-  Kept as the direction of its day.
 - **The proxy and shadow approach is retired as the target.** "This does
   not prohibit justified temporary transition mechanisms"
   ([revised rulings, E7-D4](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation)).
@@ -138,11 +138,10 @@ Each is **Decided**, by the record named.
   demonstrated necessity and utility", if it preserves the provider's
   authority, identifies the actual defect and is retired when a corrected
   release is adopted; it is never a second implementation of
-  applicability, standing, combination or validation. *Wayfinder's
-  reading, not stated by the source:* Q5 bounds E7-D4's allowance where a
-  transition mechanism adapts around an authoritative provider. The
-  Architect has not ruled on how Q5 bears on E7-D4, which stands as
-  stated.
+  applicability, standing, combination or validation. Q5 bounds E7-D4:
+  "Any temporary transition mechanism around Charter is held to Q5's
+  conditions" (**Decided**, [the Architect's answer 6 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#6-keystone-ruling-q5-bounds-e7-d4));
+  E7-D4's text is kept as the ruling of its day.
 - **Five conditions on a first automated integration:** Charter keeps
   authority over resolution; the coordinating capability does not
   reproduce it; fewer competing authorities, not more; provenance and
@@ -171,13 +170,15 @@ Each is **Decided**, by the record named.
   to A3): 4.0.0 is the Core CLI release, and "Successful Charter
   integration is a release gate for Core 4.0.0"; Events service
   integration does not gate it ([section 2](#2-where-things-stand)).
-  *Note, 21 December 2026, Wayfinder's reading:* the heading of this entry
-  no longer holds for Core: there is one product line (ADR-0007, section 4), and the handover
-  of 21 December speaks of "the already established 4.0.0 governed Charter
-  integration qualification" ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1).
-  The entry is kept as the ruling of its day; whether the strategic
-  direction's own-track sentence is superseded stays with the Architect,
-  [on the worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track).
+  *Since 21 December 2026*, the heading of this entry is **superseded**
+  for Core (**Decided**, [the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)):
+  there is one product line (ADR-0007, section 4), and Charter
+  integration gates Core 4.0.0 (A2); the handover of 21 December speaks
+  of "the already established 4.0.0 governed Charter integration
+  qualification" ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1).
+  The entry is kept as the ruling of its day, as is the strategic
+  direction's own-track sentence
+  ([worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track)).
 - **Charter's requirement kinds are a target for 4.0.0, not a release
   condition** (**Decided**, [the Architect's answer 3 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)).
   Charter issue 826 (closed by 831; Charter ADR-0092 on `main`, not yet

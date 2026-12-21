@@ -28,6 +28,7 @@ related:
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
   - plans/open-decisions
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 sidebar:
   order: 16
 ---
@@ -784,7 +785,9 @@ material, which names the version it was authored against, is told of
 the upstream revision; the revision "may or may not invalidate the
 downstream relationship"
 ([composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
-Who sends that notice, and how, is open.
+Who sends that notice, and how, is Charter's to decide; Wayfinder
+records only the guarantee that it is given (**Decided**,
+[the Architect's answer 8 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#8-notice-of-an-upstream-revision-is-charters-to-decide)).
 
 *Recipes.* Whether work in flight keeps the recipe revision it began with
 is [open](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).

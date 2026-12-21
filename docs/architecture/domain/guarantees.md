@@ -336,8 +336,13 @@ Keystone ruling Q1;
 read on [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
 Two holders of which neither builds on the other are a contest, "settled
 only by an overrides entry from a common dependent", with "No depth or
-order tie-breaks" (ruling A). How a contest that no override settles is
-handled is Charter's realisation; by this guarantee, no silent winner is
+order tie-breaks" (ruling A). Where two `overrides` entries would each
+settle the same contest, the settlers are themselves a contest: the one
+that builds on the other wins, and if they are unordered "the composition
+is refused and surfaced until a common dependent settles it" (**Decided**,
+[the Architect's answer 5 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#5-two-settling-overrides-ruling-a-applied-recursively)).
+How a contest that no override settles is otherwise handled is Charter's
+realisation; by this guarantee, no silent winner is
 chosen, and what applies on that point is "not established". Combination and precedence across contexts are
 still the open decision linked above. "How strongly" is read with
 Keystone D6: force comes from adoption and applicability, not from an

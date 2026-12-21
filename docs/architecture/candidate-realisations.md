@@ -17,6 +17,7 @@ related:
   - context/architect-direction-2026-12-14-cartographers-compass
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 sidebar:
   order: 8
 ---
@@ -495,10 +496,10 @@ utility", preserves the provider's authority, identifies the actual defect
 and is retired when a corrected release is adopted, and "does not
 authorise a second implementation of applicability, standing, combination
 or validation". No shadow resolver or fallback governance engine.
-*Wayfinder's reading, not stated by the source:* Q5 bounds the allowance
-of E7-D4 where a transition mechanism adapts around an authoritative
-provider. The Architect has not ruled on how Q5 bears on E7-D4, which
-stands as stated
+*Since 21 December 2026* (**Decided**, [the Architect's answer 6](../context/architect-answers-2026-12-21-keystone-reconciliation.md#6-keystone-ruling-q5-bounds-e7-d4)):
+Q5 bounds E7-D4. "Any temporary transition mechanism around Charter is
+held to Q5's conditions"; E7-D4's text above is kept as the ruling of its
+day
 ([correct the provider](./logical-architecture.md#correct-the-provider-do-not-rebuild-it)).
 The revised rulings also
 refine N1: "Preserve reviewable and attributable governance changes,
@@ -523,9 +524,9 @@ the Architect's authorisation. The release planning assumption is unchanged.
 
 Interpretation, not ratified. A proxy or shadow beside the consumer's own engine
 is AA-3 in standing form: retired as a target by decision, not prohibited as a
-bounded transition (since 21 December 2026, and on Wayfinder's reading
-only, within the narrow adaptation Keystone ruling Q5 allows where it
-adapts around a provider, above). AA-1 and AA-2 are what "independently useful and qualified"
+bounded transition (since 21 December 2026, only within the conditions
+Keystone ruling Q5 sets for any temporary transition mechanism around
+Charter: **Decided**, answer 6, above). AA-1 and AA-2 are what "independently useful and qualified"
 asks for first; AA-5, executed in increments, is the shape the direction gives
 to integration; AA-4 and AA-6 are ways of cutting increments. AA-6 was first
 proposed on a relayed reading of Core that has since been corrected, and is

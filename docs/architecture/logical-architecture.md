@@ -18,6 +18,7 @@ related:
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 sidebar:
   order: 3
 ---
@@ -865,13 +866,12 @@ How a consumer behaves towards an established governance provider
   establishes it. There is no universal pointer schema, blanket gate,
   shadow resolver, fallback governance engine or retry framework.
 
-*Wayfinder's reading, not stated by the source:* the earlier ruling that
-retiring the proxy or shadow approach "does not prohibit justified
-temporary transition mechanisms" (E7-D4;
-[candidate realisations](./candidate-realisations.md#evolutionary-alternatives))
-is read with Q5 where such a mechanism adapts around an authoritative
-provider. The Architect has not ruled on how Q5 bears on E7-D4, which
-stands as stated.
+**Decided** ([the Architect's answer 6 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#6-keystone-ruling-q5-bounds-e7-d4)):
+Q5 bounds the earlier ruling that retiring the proxy or shadow approach
+"does not prohibit justified temporary transition mechanisms" (E7-D4;
+[candidate realisations](./candidate-realisations.md#evolutionary-alternatives)).
+"Any temporary transition mechanism around Charter is held to Q5's
+conditions." E7-D4's text is kept as the ruling of its day.
 
 ### Addressing and representations
 
