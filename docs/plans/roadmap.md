@@ -333,7 +333,7 @@ says which step needs it.
 | **Who owns project-specific intellectual material, and who provisions it?** **Accepted in principle** (R-5): "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open for the domain-model discussion." *Dispatch:* Core may scaffold project assets without owning their meaning or adoption; Charter must be able to consume properly authored project material; do not assume Charter owns project-pack generation because of Charter issue 452 | The establishment and activation increment, where Charter issue 452 is now placed | The domain-model discussion, of which no record exists yet; held on the [worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open). Narrowed by [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md) for Mission Type definitions |
 | **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification. *Since 21 December 2026:* precedence between packs follows dependency, not level (**Decided**, Keystone ruling Q1 and the Architect's ruling A; [composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs)) | The activation increment | [Worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open); evidence in the [Evolutionary Bridge reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
 | Principle and Paradigm; relationship semantics; normative force; Values; Creeds; establishment and collaboration contracts. **Accepted in direction** (R-6): "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." *Dispatch:* do not ratify D.1 option 1; V-A, V-C and I-A are separate decisions; guidance about a lifecycle is distinct from owning its execution. Axiom is no longer a separate Charter concept (the direction of 14 December, as relayed; no source record in this repository) | None. No representation of Principle, Creed or values now proposed is needed by any step below (*Parallax*) | The Open Book package (Charter pull request 762); Charter issue 16, re-scoped to the Values and Creeds undertaking with issue 725 as its umbrella and its decisions taken separately; [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
-| Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026); the policy for unreadable governance under [governance that is incomplete or cannot be read](./open-decisions.md#governance-that-is-incomplete-or-cannot-be-read) |
+| Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026); the policy for unreadable governance under [governance that is incomplete or cannot be read](./open-decisions.md#governance-that-is-incomplete-or-cannot-be-read), *decided in direction on 21 December 2026* ([incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution)) |
 | The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | [Worklist](./open-decisions.md#provisioning-the-foundation-pack-and-product-composition) |
 | The semantic collaboration contracts (D-A), who owns workflow artefacts (D-M) | None named | [Worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | ~~Who holds the legality of a change of standing~~ **Decided** on 17 December 2026: operational coordination, against the definition it interprets; the record's keeper records ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)). What follows from it is [section 8](#8-a-future-undertaking-definition-driven-transition-execution) | Section 8 | [Worklist](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
@@ -507,6 +507,67 @@ package's validator anything. They are on the
 (proposed, not accepted) gathers this direction into one decision record.
 Keystone D8 confirms its substance; its standing is unchanged, and whether
 it is extended for D8 is open.
+
+### Operation Crossroads: the yardstick first
+
+**Decided** ([Crossroads and Saving Grace context](../context/architect-handover-2026-12-21-crossroads-saving-grace.md), sections 1
+and 4, confirmed first-hand as the Architect's direction, 21 December
+2026). Operation Crossroads carries out the candidate steps 2 and 3 of
+[the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution).
+It is research, and authorises no implementation.
+
+- **The yardstick before the assessment.** Its opening activity, which
+  the record calls "U1" (a label of [the Architect's delegate], not the
+  urgency horizon U1 of the
+  [research programme](./research-programme.md#intervention-horizons)),
+  recovers actual needs from representative undertaking journeys and the
+  minimum expressive and execution semantics they require, before
+  surviving Core is assessed. "Do not use the historical Core
+  implementation as the normative yardstick."
+- **Two options against one understanding.** Evolutionary adaptation of
+  the surviving implementation, and selective reconstruction from
+  recovered intellectual and engineering capital, are compared against
+  the same grounded understanding; assets are retained, adapted,
+  composed, extracted, replaced, introduced or retired at the
+  appropriate capability or asset level.
+- **Conditional and bounded.** Crossroads "remains conditional on Saving
+  Grace landing". It is "not a comprehensive new requirements programme,
+  a successor FSM design commission or permission to implement". It
+  recovers Keystone, Clockwork, Event Horizon and existing Open Packs
+  material first, Open Packs' procedures, tactics, templates, profiles,
+  toolguides and Mission Types among it, before proposing additions.
+- **Distinctions kept.** Among them: operational reality and execution
+  state; contribution completion and integration; fulfilment and
+  authorised acceptance; lifecycle terminality and migration safety;
+  applicable governance and its provider's availability; lifecycle
+  legality and record continuity. "A merge is evidence of integration,
+  not universal fulfilment."
+
+**Release readiness stays separate.** Crossroads assesses Core's
+FSM–Events entanglement and its implications for 4.0 release readiness,
+and surfaces consequential recommendations for the Operator's decision.
+It declares no release gate. Its findings are recommendations, kept
+apart from the conditions already agreed for 4.0.0
+([section 3](#3-obligations-of-an-integration); the Architect's
+[answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)),
+and deferred work is not converted into a gate (the
+[rulings of 21 December](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 6).
+
+**Dispositions to preserve meanwhile** (section 4 of the record). Core
+#8334's `report` behaviour stays transitional for 4.0.0
+([contracts](../architecture/logical-architecture.md#correct-the-provider-do-not-rebuild-it));
+the Documentation Mission Type declares its FR and SC identifiers
+untracked, since "useful requirements do not require artificial WP
+traceability" (a statement about that Mission Type, not a rule for every
+Mission Type); "Relocated needs are not implementation inheritance or
+automatic obligations"; and Saving Grace is not burdened with unrelated
+compatibility machinery or broad scope expansion.
+
+**Saving Grace, as evidence.** Core pull request 8393 was open at the
+record's inspection (head `a277de47`); on 21 December 2026 the same
+head was found by git not to be on Core's `main`. The changes it
+reports are the pull request's own account, not intended architecture,
+and Saving Grace landing does not establish generic execution.
 
 ## The six rulings
 

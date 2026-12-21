@@ -69,7 +69,12 @@ the [rulings A to C](../context/architect-rulings-2026-12-21-keystone-gaps.md)
 and the [answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md)
 of that day, each confirmed first-hand, decide several entries here in
 whole or in part. Each affected entry carries a dated note, and keeps
-its earlier text or says where it is.
+its earlier text or says where it is. Later the same day, the
+[rulings on definition continuity, execution trust and API semantics](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+confirmed first-hand, decide three more entries in direction: work in
+flight, executable assets and incomplete governance. Their notes say
+what is left, and whether it is a realisation choice or a question for
+the Architect.
 
 ## Decided in direction, with a residue for solution design
 
@@ -525,7 +530,11 @@ it:
   ([how expectations from several contexts combine](#how-expectations-from-several-contexts-combine)).
 - **KD13** (an incomplete or unreadable offering): partly informed by
   Keystone D7 and ruling Q5, which speak of an unavailable provider, not
-  a partly unreadable offering. Open.
+  a partly unreadable offering. Open. *Since 21 December 2026, later:*
+  decided in direction by section 4 of the
+  [rulings on definition continuity, execution trust and API semantics](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+  which "qualifies KD13"
+  ([governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read)).
 
 The full reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition),
@@ -588,6 +597,23 @@ error").
 **Why it matters.** The compatibility commitment covers "the intended
 guarantees of the consumed contract"; this one is not yet stated.
 
+*Since 21 December 2026* (**Decided** in direction, the
+[rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 4, confirmed first-hand). What an answer says:
+where meaningful partial resolution is possible, the available material
+is returned with an explicit report of partial success, of what is
+unresolved and why; no applicable governance, an unavailable provider,
+incomplete resolution, complete resolution and outright failure are kept
+apart. Whose policy: "Charter owns truthful resolution. Consumers
+determine sufficiency in the intended operation under established
+obligations and legitimate authority." Over HTTP, a meaningful result is
+200 with a mandatory completeness outcome. The reference states it under
+[incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution) and the
+[shared interface conventions](../architecture/logical-architecture.md#shared-interface-conventions). Today's
+incumbent behaviour above stays evidence, and the transitional `report`
+behaviour of Core 4.0.0 is not reversed. **Left:** the vocabulary and
+representation are Charter's realisation choices; no question for the
+Architect remains in this entry.
+
 ### Whether work in flight keeps its definition
 
 **Decided, in part.** A Mission records the executable definition it
@@ -628,6 +654,27 @@ changing the definition running work is interpreted against; whether an authoris
 move running work to a new definition, and how, is still open, and is
 reconciled with Clockwork
 ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+*(Answered later the same day: below.)*
+
+*Since 21 December 2026, later* (**Decided**, the
+[rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 2, confirmed first-hand). Both questions are
+answered yes: running work ordinarily continues under the executable
+definition and referenced lifecycle revisions recorded when it was
+established, and the principle covers referenced Work Package
+lifecycles. An authorised decision may move existing work onto another
+definition where operational integrity, legitimate outcomes, relevant
+obligations and revision provenance are preserved, without rewriting
+history. Live applicable guidance stays distinct from recorded execution
+semantics
+([work in flight](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+**Left.** The mechanism, compatibility mapping and representation of a
+change are deferred realisation choices, and no migration framework or
+release prerequisite follows. *Wayfinder's reading:* a recipe is a
+Mission Type, and a Mission Type in executable form is the definition
+the rule covers, so the recipe question absorbed here is answered with
+it. One question stays open for the Architect: who holds the authority
+to move running work, which belongs with
+[who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
 ### What a qualified JVM journey promises
 
@@ -779,6 +826,35 @@ and on this entry. Raised by the Custodian Lab's Operation Forward
 Bearings, on the Operator and Architect's disposition of 20 December
 2026, §7; this entry records a question and no decision.
 
+*Since 21 December 2026* (**Decided** in part, the
+[rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 3, confirmed first-hand; stated under
+[executable assets](../architecture/logical-architecture.md#executable-assets-trust-and-authority)).
+Registration, adoption, trust, authorisation and execution are distinct,
+and none confers the next. Against the questions above:
+
+- *Who decides:* execution authority is established in the consuming
+  context; which actor within it is that context's.
+- *Per pack, release or asset:* any, "as appropriate"; none is
+  mandatory.
+- *Minimum sandbox:* none is prescribed; established permission,
+  security and isolation mechanisms are reused where adequate.
+- *When trust is absent:* unavailable, unauthorised, failed and passed
+  are told apart; the established consequences apply or the matter is
+  referred, and no check is reported as passed that did not pass.
+- *A warning on registration:* not answered; Charter's to consider
+  (issues 2536 and 815).
+
+**Left for the Architect:** where the established consequences of a
+required guard that cannot run are declared, which turns on whether a
+definition's guards bind the arrangement that runs it (Keystone research
+Q11, on [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+**Not verified here:** whether Core 4.0.0's fail-open pre-review gate
+reports a gate that could not run as anything other than passed; Saving
+Grace's specification was not read. Fail-open is consistent with the
+ruling as an established consequence only if the report is truthful.
+Open Packs' checksum and SBOM direction is a publishing direction, not a
+registration or adoption criterion, and does not settle KD10.
+
 ### Whether the 4.0 line still keeps its own track
 
 **Decided, 21 December 2026: superseded** ([the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)).
@@ -884,6 +960,11 @@ of the long-term semantics of force", and "The event ledger must not
 acquire responsibility for selecting the operationally correct outcome
 merely because it detects the conflict."
 
+*Since 21 December 2026.* The [rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 6, keep this
+deferred and add: distinguish "record consistency from lifecycle
+legality and decision authority; existing interim risk disposition is
+not the final design". Nothing here is decided by them.
+
 ## Candidate answer recorded
 
 Six entries. The direction is decided, the reference states a Candidate
@@ -923,6 +1004,13 @@ of the referral and termination journeys (UJ-10, UJ-11).
 
 Sources: UK-57, UK-65, UK-14, UK-31, UK-35, UK-58, UK-04; DA-08, DA-10;
 Hidden Treasure F-08.
+
+*Since 21 December 2026.* The [rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 6, keep this
+open: "identify accountable party, authority and relevant disposition
+without mandatory separation or new organisational machinery. Defaults
+and delegation still to be discussed." One more thing now depends on it:
+who may authorise moving running work onto another executable definition
+([work in flight](#whether-work-in-flight-keeps-its-definition)).
 
 ### Who keeps an established dependency available
 

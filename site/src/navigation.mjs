@@ -148,6 +148,9 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('21 Dec · Reconciliation: commission', 'context/architect-commission-2026-12-21-wayfinder-reconciliation'),
+        page('21 Dec · Crossroads and Saving Grace: context', 'context/architect-handover-2026-12-21-crossroads-saving-grace'),
+        page('21 Dec · Definitions, trust and API: rulings', 'context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api'),
         page('21 Dec · Common Ground: commission', 'context/architect-commission-2026-12-21-common-ground'),
         page('21 Dec · Unavailable provider: #8334 transitional', 'context/architect-disposition-2026-12-21-unavailable-provider-transitional'),
         page('21 Dec · Keystone reconciliation: answers', 'context/architect-answers-2026-12-21-keystone-reconciliation'),
@@ -390,6 +393,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-21 Definitions, trust and API reconciled', 'changelog/2026-12-21-definition-continuity-execution-trust-api'),
     page('2026-12-21 Common Ground research catalogue', 'changelog/2026-12-21-common-ground-catalogue'),
     page('2026-12-21 Unavailable provider: transitional', 'changelog/2026-12-21-unavailable-provider-transitional'),
     page('2026-12-21 Keystone reconciled', 'changelog/2026-12-21-keystone-reconciliation'),

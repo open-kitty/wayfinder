@@ -126,6 +126,19 @@ QA-02, QA-09. *Guarantee:*
 > [definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)
 > and
 > [contracts and the direction of adaptation](./logical-architecture.md#contracts-and-the-direction-of-adaptation).
+>
+> Later the same day (**Decided**, [rulings on definition continuity](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+> sections 2 and 4, confirmed first-hand): running work ordinarily keeps
+> the executable definition and referenced lifecycles recorded when it
+> was established, and an authorised decision may move it to another
+> where integrity is preserved; live applicable guidance stays distinct
+> from those recorded semantics
+> ([work in flight](./domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+> Where what applies could be resolved only in part, that is reported,
+> and nothing whose applicability is undetermined is presented as
+> applicable ([incomplete resolution](./logical-architecture.md#incomplete-resolution)).
+> The wording of INV-02 above is unchanged: it states what applies, and
+> neither ruling changes who determines it.
 
 ### INV-03 Derived representations do not compete with authoritative information
 
