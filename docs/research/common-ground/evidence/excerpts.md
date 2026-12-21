@@ -19,7 +19,7 @@ related:
   - research/operation-canary-2026-12
 audience:
   - profile: architect
-    guidance_text: Read an excerpt to see what a catalogue entry rests on, with the standing its source gives it.
+    guidance_text: What a catalogue entry rests on, in its source's words, with the standing its source gives it.
   - profile: software-engineer
     guidance_text: Evidence behind candidate research entries; nothing here is a requirement or a practice to follow.
 agent:
@@ -73,7 +73,8 @@ Marks are capitalised at the start of a sentence.
 
 Hyperlinks to public GitHub issues, pull requests and Wayfinder pages have
 been dropped and their link text kept; the catalogue cites those artefacts
-by name. Other square brackets inside a quotation, such as a severity label, are the source's own.
+by name. Other square brackets inside a quotation, such as a severity
+label, are the source's own.
 
 **Excerpts.**
 

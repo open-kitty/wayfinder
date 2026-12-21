@@ -31,6 +31,13 @@ related:
   are. Sensitive and editorial material was left out and persons are named
   by role. It decides nothing and commissions nothing.
 
+## Source record added
+
+- **[Operation Common Ground: commission, as relayed, and the Operator's choices](../context/architect-commission-2026-12-21-common-ground.md)**:
+  the Operator's commission of 21 December 2026, relayed verbatim by the
+  Root Dispatcher, and the five choices the Operator made first-hand in the
+  authoring session. It decides no architectural question.
+
 ## Pages changed
 
 - **[Research programme](../plans/research-programme.md)**: the candidate
@@ -43,6 +50,9 @@ related:
   adopt.
 - **[Discover before building](../handbook/discover-before-building.md)**:
   the links for CG-PAT-004 and CG-PAT-006 now point to the catalogue.
+- **[Context](../context/README.md)** and
+  **[source records](../context/founding-sources.md)**: one row each for the
+  source record above.
 - **[Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)**:
   the row for Emerging Patterns & Experiments now points to the catalogue.
 

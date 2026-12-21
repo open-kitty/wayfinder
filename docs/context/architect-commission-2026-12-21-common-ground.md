@@ -28,7 +28,7 @@ related:
 >    Operator took in the authoring session itself, in answer to questions
 >    that session put, recorded as answered.
 >
-> **Standing.** It is the Operator's commission of a piece of research
+> **Standing.** The commission is the Operator's, for a piece of research
 > consolidation. It decides no architectural question and approves
 > nothing. The commission itself says the catalogue "introduces no new
 > enforcement machinery or implementation commitments". What it produced
@@ -117,8 +117,8 @@ Recorded by the authoring session, not by the Operator:
 - The commission names a "published website, where appropriate". The
   research section is excluded from the site by the
   [direction of 1 December 2026](./architect-direction-2026-12-01-research-placement.md).
-  The catalogue stays in the repository; whether any of it is published is
-  left to the Architect on the catalogue's hub.
+  The catalogue stays in the repository. Whether any of it is published is
+  a question for the Architect, listed on the catalogue's hub.
 - The commission is the Operator's. Where it bears on Wayfinder's own
   practice (the research programme's shape), the catalogue lists the
   question for the Architect rather than treating the commission as a
