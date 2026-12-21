@@ -2,7 +2,7 @@
 title: Failure patterns
 description: Historical Calcification and the patterns it must not be confused with, erosion patterns during structural change with three guardrails, and the three fidelities.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [failure-pattern, historical-calcification, reconciliation, ocdd, evolution]
@@ -112,13 +112,6 @@ maintenance cost as debt.
 | Performative adherence, Goodhart Agents | Observable compliance displaces the intended benefit. | [Glossary](../context/glossary.md#research-vocabulary) |
 | Rewrite Death Spiral | Replacement reproduces the mechanisms that generate liabilities. | [Glossary](../context/glossary.md#research-vocabulary) |
 | Accommodation Creep | Special accommodations generate further variation and friction. **Candidate**, introduced by the source; Switchyard reportedly supports it only in part. | [Glossary](../context/glossary.md#research-vocabulary), as a candidate |
-
-Later candidate mechanisms of the same family, such as competing semantic
-authorities, methodological entanglement and the Configurable Monolith, are
-recorded in the
-[Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md).
-That catalogue is research evidence, not guidance, and this page does not
-adopt its entries.
 
 Technical, architectural, organisational and conceptual debt are related
 general terms. So are purpose fidelity and the
@@ -238,4 +231,4 @@ valuable historical understanding without perpetuating obsolete arrangements.
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 1.
 - [Operation Switchyard](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), research evidence derived from its synthesis, for the Switchyard rows. Standing, by the Architect's instruction of 11 December 2026: historical investigation evidence, "not automatically current implementation facts or approved remedies".
 - [Reconciliation direction of 1 December 2026](../context/architect-direction-2026-12-01-reconciliation.md): the advisers' collection, for the erosion patterns and the three guardrail ideas. They stood on the assurance page until 11 December 2026.
-- Related: [glossary, research vocabulary](../context/glossary.md#research-vocabulary); [Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md) (research evidence); [research programme, mechanisms](../plans/research-programme.md#mechanisms); [architectural approach and evolutionary assessment](./evolutionary-assessment.md).
+- Related: [glossary, research vocabulary](../context/glossary.md#research-vocabulary); [research programme, mechanisms](../plans/research-programme.md#mechanisms); [architectural approach and evolutionary assessment](./evolutionary-assessment.md).

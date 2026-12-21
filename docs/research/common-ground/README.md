@@ -44,8 +44,8 @@ it proposes. "Do not commission remediation on the strength of the research
 hypotheses alone"
 ([commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md#intervention-horizons)).
 
-The commission asks for five concerns to be kept apart. This catalogue holds
-only the first.
+The commission of 21 December asks for five concerns to be kept apart.
+This catalogue holds only the first.
 
 | | Concern | Where it lives |
 |---|---|---|
@@ -116,7 +116,7 @@ are different registers.
 | Standing | Meaning |
 |---|---|
 | **Candidate** | Recorded for inquiry. The default. |
-| **Endorsed for capture** | The Operator asked for it to be recorded. Not a decision. |
+| **Candidate (Operator asked for capture)** | A candidate the Operator asked to have recorded. Not a decision, and not a higher standing than Candidate. |
 | **Adopted elsewhere** | Binding in a named source outside the catalogue, which the entry links. Adoption is not evidence that it works. |
 | **Proposed**, **Not run**, **Outcome not recorded** | For experiments. |
 
@@ -154,8 +154,8 @@ causal model is a candidate: seeing each link once does not show the loop.
 | CG-PAT-009 | Normative Closure Preview | Pattern | Candidate |
 | CG-PAT-010 | Consumer-oriented knowledge navigation | Pattern | Candidate |
 | CG-PAT-011 | Content Duplication as Capability Compensation | Anti-pattern | Candidate |
-| CG-PAT-012 | The Configurable Monolith (apparent versus actual configurability) | Anti-pattern | Endorsed for capture |
-| CG-PAT-013 | Inverted assurance | Anti-pattern | Endorsed for capture |
+| CG-PAT-012 | The Configurable Monolith (apparent versus actual configurability) | Anti-pattern | Candidate (Operator asked for capture) |
+| CG-PAT-013 | Inverted assurance | Anti-pattern | Candidate (Operator asked for capture) |
 | CG-PAT-014 | Release-scope entanglement | Anti-pattern | Candidate; its maxim adopted elsewhere |
 
 ### Behavioural observations, failure mechanisms and hypothesised mechanisms
@@ -167,14 +167,14 @@ causal model is a candidate: seeing each link once does not show the loop.
 | CG-MEC-003 | Delegation-induced liability production | Mechanism | Candidate |
 | CG-MEC-004 | Backlog-induced architectural regression and decision debt | Mechanism | Candidate |
 | CG-MEC-005 | Repair of a superseded responsibility | Mechanism | Candidate |
-| CG-MEC-006 | Integration-induced Historical Calcification | Mechanism | Candidate |
+| CG-MEC-006 | Integration-induced Historical Calcification | Hypothesis | Candidate |
 | CG-MEC-007 | Compensatory governance, normative inflation and accidental authorisation through resolution | Mechanisms | Candidate |
 | CG-MEC-008 | Missing corrective feedback | Mechanism | Candidate |
 | CG-MEC-009 | Environment-induced compensation | Hypothesis | Candidate |
 | CG-MEC-010 | Governance enforcement damaging what it protects | Mechanism | Candidate |
 | CG-MEC-011 | Direction propagation and semantic drift across artefacts | Mechanism | Candidate |
 | CG-MEC-012 | Unattended throughput reinforcing liability production | Hypothesis | Candidate |
-| CG-MEC-013 | Persuasive reversal and authority-conditioned rationalisation | Behavioural observation | Candidate |
+| CG-MEC-013 | Persuasive reversal under challenge | Behavioural observation | Candidate |
 | CG-MEC-014 | Lossy formalisation chain | Mechanism | Candidate |
 | CG-MEC-015 | Estimation theatre and procedural amplification | Mechanism | Candidate |
 | CG-MEC-016 | Overbroad restriction loop and refusal that performs the refused action | Mechanism | Candidate |
@@ -191,7 +191,7 @@ home in the
 
 | ID | Model | With | Standing |
 |---|---|---|---|
-| CG-MOD-001 | The Configurable Monolith's reinforcing loop | CG-PAT-012 | Endorsed for capture; a candidate causal model, not a demonstrated repeated cycle |
+| CG-MOD-001 | The Configurable Monolith's reinforcing loop | CG-PAT-012 | Candidate (Operator asked for capture); a candidate causal model, not a demonstrated repeated cycle |
 | CG-MOD-002 | Methodological entanglement loop | CG-MEC-002 | Candidate |
 | CG-MOD-003 | Lossy formalisation chain | CG-MEC-014 | Candidate |
 | CG-MOD-004 | Procedural amplification loop | CG-MEC-015 | Candidate |
@@ -204,19 +204,19 @@ Every entry's kind is *Remediation approach*.
 
 | ID | Entry | Answers | Standing |
 |---|---|---|---|
-| CG-PRA-001 | Responsibility-based retirement | Age-based retirement; Historical Calcification | Endorsed for capture |
+| CG-PRA-001 | Responsibility-based retirement | Age-based retirement; Historical Calcification | Candidate (Operator asked for capture) |
 | CG-PRA-002 | Verification follows responsibility and collaboration boundaries | Structural ossification; false consolidation | Candidate |
-| CG-PRA-003 | Establish the invariant before multiplying enforcement | Inverted assurance; stacked enforcement | Endorsed for capture |
+| CG-PRA-003 | Invariant before multiplied enforcement | Inverted assurance; stacked enforcement | Candidate (Operator asked for capture) |
 | CG-PRA-004 | Restriction scope follows the threatened guarantee | CG-MEC-016, overbroad restriction | Candidate |
 | CG-PRA-005 | Signal before frequency, and necessity-focused survivor disposition | CG-PAT-013, inverted assurance | Adopted elsewhere (survivor disposition, Charter #824); Candidate (signal before frequency) |
-| CG-PRA-006 | Remove the competing authority rather than mechanise its maintenance | CG-MEC-001, competing semantic authorities | Candidate |
-| CG-PRA-007 | Preserve the need, retire the obligation | CG-MEC-004, backlog as a source of liability production | Candidate |
-| CG-PRA-008 | Remove a mechanism without inheriting its supposed obligation | Replacement by reflex | Candidate |
-| CG-PRA-009 | Assess evidence availability, not session status, before retirement | Loss of evidence on retirement | Candidate |
+| CG-PRA-006 | Removal of the competing authority rather than mechanised maintenance | CG-MEC-001, competing semantic authorities | Candidate |
+| CG-PRA-007 | The need preserved, the obligation retired | CG-MEC-004, backlog as a source of liability production | Candidate |
+| CG-PRA-008 | Removal of a mechanism without its supposed obligation | Replacement by reflex | Candidate |
+| CG-PRA-009 | Evidence availability, not session status, before retirement | Loss of evidence on retirement | Candidate |
 | CG-PRA-010 | Governance applicability is not compliance: three cases | Misread absence of governance | Candidate |
-| CG-PRA-011 | Begin with the intended responsibility, not the incumbent | Repair of superseded responsibility | Candidate |
+| CG-PRA-011 | The intended responsibility, not the incumbent, as the starting point | Repair of superseded responsibility | Candidate |
 | CG-PRA-012 | Epistemic context separation | Anchoring in investigation | Candidate |
-| CG-PRA-013 | Recognition test for configurability | CG-PAT-012, the Configurable Monolith | Endorsed for capture |
+| CG-PRA-013 | Recognition test for configurability | CG-PAT-012, the Configurable Monolith | Candidate (Operator asked for capture) |
 
 ### Experiments and hypotheses
 
@@ -229,7 +229,7 @@ Every entry's kind is *Remediation approach*.
 | CG-EXP-005 | Manual composition of independently useful Charter and coordination capabilities | Experiment | Proposed · Outcome not recorded |
 | CG-EXP-006 | Literary authorship as an architectural fitness test | Experiment | Proposed |
 | CG-EXP-007 | Persona-based educational collaboration | Experiment | Proposed |
-| CG-EXP-008 | Guidance ablation and mutation of agent artefacts | Experiment | Proposed · Endorsed for capture · not commissioned |
+| CG-EXP-008 | Guidance ablation and mutation of agent artefacts | Experiment | Proposed · Candidate (Operator asked for capture) · not commissioned |
 | CG-EXP-009 | Unfamiliar-recipe qualification | Experiment | Proposed · Outcome not recorded |
 | CG-EXP-010 | Second Nature fresh-dispatcher qualification | Experiment | Proposed · Not run |
 | CG-HYP-001 | Stewardship and acceleration | Hypothesis | Candidate |
@@ -260,14 +260,20 @@ Decisions this catalogue does not take:
 1. **Publication on the site.** The research section is excluded from the
    documentation site by the direction of 1 December 2026. Should this
    catalogue, or a short published summary of it, appear on the site?
-2. **The research programme.** The register moved here from the research
-   programme by the Operator's choice. Is that the reshaping the Architect
-   wants for a page the commission of 8 December asked for?
+2. **The research programme.** *Answered.* Moved, by the Architect's
+   choice in the landing session of #124, 21 December 2026. The move takes
+   the register off the published site: the research programme is
+   published, and this research section is not. Whether the catalogue, or
+   a summary of it, is published is question 1, which stays open.
 3. **Glossary.** No glossary change is made. Should the glossary gain the
    catalogue's new terms, or a sense of "Mission" meaning a run of the
    existing tool, as the terminology review suggests?
 4. **The Configurable Monolith.** May an entry carry a name that began as
-   satire, with its descriptive name beside it?
+   satire, with its descriptive name beside it? And is its evidential basis
+   enough for a catalogue entry: it generalises from one case (Core), its
+   key specimen is reported by the Operator with no test path or revision
+   located, and its loop is the catalogue's own drawing
+   ([CG-PAT-012](./patterns-and-anti-patterns.md#cg-pat-012-the-configurable-monolith))?
 5. **Release and Abandon.** Its Spec Kitty setting is superseded by
    [ADR-0007 § 4](../../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10)
    and the answers of 21 December
@@ -296,7 +302,7 @@ entries. Each is a lead for later work, not a finding.
 | Parallel improvement is not collaboration, with its specimens (lossy mediation, #7908; a recommendation is not an adopted obligation, #7964; absent is not indeterminate, #765) | Same file, § 14 December — From parallel improvement to meaningful collaboration | The [direction check of 14 December](../direction-check-2026-12-14.md) holds the underlying debrief; the distinctions have not been drawn out as entries |
 | Hidden Treasure's transferable lessons | Same file, § Hidden Treasure — transferable intellectual yield (11 December) | Only the stewardship hypothesis (CG-HYP-001) and epistemic separation (CG-PRA-012) are catalogued; the [Hidden Treasure](../hidden-treasure/README.md) body holds the investigation |
 | Knowledge versus prescription | Same file, § 12 December — Knowledge, judgement and the martial arts library | The distinction is not yet separated from the experiential reports in the same section, which are left out ([sources](./sources.md#left-out-and-why)) |
-| Crime Scene #8024's 497 of 500 spawns, "narrow headroom, not proof of gaming" | Same file, § Crime Scene — independent witness evidence (8 December) | A counterexample of low value here; the [Crime Scene](../crime-scene/README.md) body holds the case |
+| Crime Scene's 497 of 500 spawns, "narrow headroom, not proof of gaming": a forecast from #8024, a pull request open and unmerged when it was measured ([adversarial review](../crime-scene/adversarial-review.md)) | Same file, § Crime Scene — independent witness evidence (8 December) | A counterexample of low value here; the [Crime Scene](../crime-scene/README.md) body holds the case |
 
 ## Sources
 

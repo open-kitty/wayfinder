@@ -112,8 +112,8 @@ columns are **proposed here**.
 
 ### CG-EXP-008 Guidance ablation and mutation of agent artefacts
 
-*Experiment · Proposed · Endorsed for capture · not commissioned · first
-recorded 20 December 2026*
+*Experiment · Proposed · Candidate (Operator asked for capture) · not
+commissioned · first recorded 20 December 2026*
 
 **In brief.** Pieces of the guidance agents receive are removed or
 deliberately altered, to observe whether behaviour changes and whether the

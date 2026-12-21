@@ -59,19 +59,19 @@ does; CG stands for `sources/pages/common-ground.md` and LEG for
 
 | ID | Approach | Answers | Standing |
 |---|---|---|---|
-| [CG-PRA-001](#cg-pra-001-responsibility-based-retirement) | Responsibility-based retirement | Age-based retirement; Historical Calcification | Endorsed for capture |
+| [CG-PRA-001](#cg-pra-001-responsibility-based-retirement) | Responsibility-based retirement | Age-based retirement; Historical Calcification | Candidate (Operator asked for capture) |
 | [CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries) | Verification follows responsibility and collaboration boundaries | Structural ossification; false consolidation | Candidate |
-| [CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement) | Establish the invariant before multiplying enforcement | Inverted assurance; stacked enforcement | Endorsed for capture |
+| [CG-PRA-003](#cg-pra-003-invariant-before-multiplied-enforcement) | Invariant before multiplied enforcement | Inverted assurance; stacked enforcement | Candidate (Operator asked for capture) |
 | [CG-PRA-004](#cg-pra-004-restriction-scope-follows-the-threatened-guarantee) | Restriction scope follows the threatened guarantee | CG-MEC-016, overbroad restriction | Candidate |
 | [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition) | Signal before frequency, and necessity-focused survivor disposition | CG-PAT-013, inverted assurance | Adopted elsewhere (survivor disposition, Charter #824); Candidate (signal before frequency) |
-| [CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance) | Remove the competing authority rather than mechanise its maintenance | CG-MEC-001, competing semantic authorities | Candidate |
-| [CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation) | Preserve the need, retire the obligation | CG-MEC-004, backlog as a source of liability production | Candidate |
-| [CG-PRA-008](#cg-pra-008-remove-a-mechanism-without-inheriting-its-supposed-obligation) | Remove a mechanism without inheriting its supposed obligation | Replacement by reflex | Candidate |
-| [CG-PRA-009](#cg-pra-009-assess-evidence-availability-not-session-status-before-retirement) | Assess evidence availability, not session status, before retirement | Loss of evidence on retirement | Candidate |
+| [CG-PRA-006](#cg-pra-006-removal-of-the-competing-authority-rather-than-mechanised-maintenance) | Removal of the competing authority rather than mechanised maintenance | CG-MEC-001, competing semantic authorities | Candidate |
+| [CG-PRA-007](#cg-pra-007-the-need-preserved-the-obligation-retired) | The need preserved, the obligation retired | CG-MEC-004, backlog as a source of liability production | Candidate |
+| [CG-PRA-008](#cg-pra-008-removal-of-a-mechanism-without-its-supposed-obligation) | Removal of a mechanism without its supposed obligation | Replacement by reflex | Candidate |
+| [CG-PRA-009](#cg-pra-009-evidence-availability-not-session-status-before-retirement) | Evidence availability, not session status, before retirement | Loss of evidence on retirement | Candidate |
 | [CG-PRA-010](#cg-pra-010-governance-applicability-is-not-compliance-three-cases) | Governance applicability is not compliance: three cases | Misread absence of governance | Candidate |
-| [CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent) | Begin with the intended responsibility, not the incumbent | Repair of superseded responsibility | Candidate |
+| [CG-PRA-011](#cg-pra-011-the-intended-responsibility-not-the-incumbent-as-the-starting-point) | The intended responsibility, not the incumbent, as the starting point | Repair of superseded responsibility | Candidate |
 | [CG-PRA-012](#cg-pra-012-epistemic-context-separation) | Epistemic context separation | Anchoring in investigation | Candidate |
-| [CG-PRA-013](#cg-pra-013-recognition-test-for-configurability) | Recognition test for configurability | CG-PAT-012, the Configurable Monolith | Endorsed for capture |
+| [CG-PRA-013](#cg-pra-013-recognition-test-for-configurability) | Recognition test for configurability | CG-PAT-012, the Configurable Monolith | Candidate (Operator asked for capture) |
 
 Approaches held on other Wayfinder pages are listed under
 [remediations held elsewhere](#remediations-held-elsewhere).
@@ -80,7 +80,8 @@ Approaches held on other Wayfinder pages are listed under
 
 ### CG-PRA-001 Responsibility-based retirement
 
-*Remediation approach · Endorsed for capture · first recorded 11 December 2026*
+*Remediation approach · Candidate (Operator asked for capture) · first
+recorded 11 December 2026*
 
 **In brief.** The approach: a mechanism is retired when its
 responsibilities expire or are adequately discharged elsewhere, not merely
@@ -124,7 +125,7 @@ retention.
 - As a proxy: "it still has a caller" can become a reason to keep anything.
   A responsibility is one with a consumer who needs its outcome, not one
   that a test or an import happens to exercise. See
-  [CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
+  [CG-PRA-011](#cg-pra-011-the-intended-responsibility-not-the-incumbent-as-the-starting-point).
 - The register asks for no new inventory or enforcement gate. A retirement
   register kept to show adherence would be the proxy the principle warns
   against.
@@ -132,15 +133,15 @@ retention.
 **Evidence of use.** The migration pruning (reported). No later
 measurement of its effect.
 
-**Standing.** Endorsed for capture. The register records the Operator's
-endorsement of 11 December. The catalogue does not treat that as a
-decision. The 3.2.7 floor itself was a ruling, recorded on the
+**Standing.** Candidate (Operator asked for capture). The register
+records the Operator's endorsement of 11 December. The catalogue does not
+treat that as a decision. The 3.2.7 floor itself was a ruling, recorded on the
 failure-patterns page.
 
 **Related, not synonyms.** [Retirement](../../context/glossary.md#placement-custody-and-recovery)
 (I-04: incorporation does not by itself permit it);
-[CG-PRA-009](#cg-pra-009-assess-evidence-availability-not-session-status-before-retirement);
-[CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation).
+[CG-PRA-009](#cg-pra-009-evidence-availability-not-session-status-before-retirement);
+[CG-PRA-007](#cg-pra-007-the-need-preserved-the-obligation-retired).
 
 **Sources.** Transfer archive, CG § Historical Calcification — failure
 pattern (Responsibility-based retirement — transferable insight); LEG §
@@ -217,16 +218,20 @@ pins incidental structure before treating its failure as a regression.
 
 **Related, not synonyms.** [Three fidelities](../../handbook/failure-patterns.md#three-fidelities)
 (the register's own triad, artefact, semantic and expressive fidelity, is a
-different one); [CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement).
+different one); [CG-PRA-003](#cg-pra-003-invariant-before-multiplied-enforcement);
+[Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms),
+decided in direction on Wayfinder's assurance page (its working rule is a
+candidate).
 
 **Sources.** Transfer archive, CG § 11 December — Clear Deck /
 Decalcification: transferable observations; CG § 12 December — expressive
 fidelity and verification ownership; LEG § 11 December — [the qualification
 function]'s dispatch: recovering freedom to engineer.
 
-### CG-PRA-003 Establish the invariant before multiplying enforcement
+### CG-PRA-003 Invariant before multiplied enforcement
 
-*Remediation approach · Endorsed for capture · first recorded 20 December 2026*
+*Remediation approach · Candidate (Operator asked for capture) · first
+recorded 20 December 2026*
 
 **In brief.** The approach: before another enforcement point is added, what
 must be guaranteed is established, together with whether it is a storage
@@ -305,10 +310,10 @@ additional enforcement commissioned). No outcome measured.
   The case is evidence about the approach; the outcome is set by that
   direction, not by the approach.
 
-**Standing.** Endorsed for capture: the Operator endorsed the distinction for
-this case and asked for research capture of the wider guidance (CG § 20
-December — Inverted assurance and mutation as a challenge to necessity). Not
-a ratified engineering process.
+**Standing.** Candidate (Operator asked for capture): the Operator
+endorsed the distinction for this case and asked for research capture of
+the wider guidance (CG § 20 December — Inverted assurance and mutation as a
+challenge to necessity). Not a ratified engineering process.
 
 **Constructive practice (research implication, not guidance).** A practice
 this points to: asking which guarantee a proposed check protects, and whether something already provides it, before the check is
@@ -385,7 +390,7 @@ saying what was refused and why.
 
 **Related, not synonyms.** [INV-06, unsupported or unauthorised semantics are
 refused explicitly](../../architecture/invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly);
-[CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement).
+[CG-PRA-003](#cg-pra-003-invariant-before-multiplied-enforcement).
 
 **Sources.** Transfer archive, CG § Second Watch — restoration and
 proportionate protection, 13 December; CG § First Contact evidence and
@@ -484,7 +489,7 @@ this points to: reading an assurance signal where its context is, and treating a
 only about the test.
 
 **Related, not synonyms.** [Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms);
-[CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement).
+[CG-PRA-003](#cg-pra-003-invariant-before-multiplied-enforcement).
 
 **Sources.** Transfer archive, CG § 20 December — Signal before frequency:
 Charter mutation-testing inquiry; CG § 20 December — Inverted assurance and
@@ -492,7 +497,7 @@ mutation as a challenge to necessity; CG § 20 December — Late-watch: evidence
 of learning, and stale direction as a counterexample. Wayfinder: the Canary
 and Forward Bearings pages linked above.
 
-### CG-PRA-006 Remove the competing authority rather than mechanise its maintenance
+### CG-PRA-006 Removal of the competing authority rather than mechanised maintenance
 
 *Remediation approach · Candidate · first recorded 17 December 2026*
 
@@ -567,7 +572,7 @@ finding which responsibility owns a meaning before synchronising, or adding
 a parity check between, two copies of it.
 
 **Related, not synonyms.** [Duplicated contracts](../../handbook/failure-patterns.md#erosion-while-structure-changes);
-[CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
+[CG-PRA-011](#cg-pra-011-the-intended-responsibility-not-the-incumbent-as-the-starting-point).
 
 **Sources.** Transfer archive, CG § 17 December — Candidate
 liability-production mechanism: competing semantic authorities; CG § Event
@@ -575,7 +580,7 @@ Horizon — observed evidence and refined mechanism, 17 December; CG § Event
 Horizon — structural duplication and independent UI composition (18
 December).
 
-### CG-PRA-007 Preserve the need, retire the obligation
+### CG-PRA-007 The need preserved, the obligation retired
 
 *Remediation approach · Candidate · first recorded 19 December 2026*
 
@@ -613,6 +618,9 @@ agents treat every ticket as an instruction.
   reconciliation).
 
 **Counterexamples and limits.**
+- The register: the dispositions are "not a
+  deletion target, nor a finding that all remaining issues are invalid".
+  The triage reports call themselves "findings, not rulings".
 - The seven unanswered-question defects associated with an unowned
   capability are a counterexample to indiscriminate closure: their acceptance
   lessons are kept without keeping the old mechanism.
@@ -650,7 +658,7 @@ obligations as a regeneration mechanism; CG § 19 December — Clear Bearings:
 backlog as a source of liability production; CG § 20 December — Clear
 Bearings and Saving Grace: removing liability-producing machinery.
 
-### CG-PRA-008 Remove a mechanism without inheriting its supposed obligation
+### CG-PRA-008 Removal of a mechanism without its supposed obligation
 
 *Remediation approach · Candidate · first recorded 19 December 2026*
 
@@ -698,12 +706,12 @@ it is not a general practice adopted anywhere.
 
 **Related, not synonyms.** Constraint Removal Before Compensation
 ([below](#later-evidence-for-entries-defined-elsewhere));
-[CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation).
+[CG-PRA-007](#cg-pra-007-the-need-preserved-the-obligation-retired).
 
 **Sources.** Transfer archive, CG § 19 December — Removing a mechanism
 without inheriting its supposed obligation.
 
-### CG-PRA-009 Assess evidence availability, not session status, before retirement
+### CG-PRA-009 Evidence availability, not session status, before retirement
 
 *Remediation approach · Candidate · first recorded 13 December 2026*
 
@@ -755,12 +763,14 @@ which of three situations it was in is established.
 | Case | Situation | How it is reported |
 |---|---|---|
 | Ungoverned | A deliberately ungoverned project with no established provider | Absence, not breach; legitimate under [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) |
-| Unavailable | An established provider that cannot be reached | A distinct uncertainty or failure; not a silent downgrade to ungoverned. The policy remains [Wayfinder #83](https://github.com/open-kitty/wayfinder/issues/83) |
+| Unavailable | An established provider that cannot be reached | A distinct uncertainty or failure; not a silent downgrade to ungoverned. [Wayfinder #83](https://github.com/open-kitty/wayfinder/issues/83) governs only the open D-3a: whether continue-or-refuse is stated per project or per operation |
 | Established | Accessible, established governance | The applicable obligations, scope, authority and actual behaviour, identified before any finding of non-adherence |
 
 A missing context load, or missing evidence of one, is a process or evidence
-gap, not proof that every rule was breached. Conversely, procedure and
-authorisation obligations can apply without technical Charter activation.
+gap, not proof that every rule was breached; it "may itself violate a
+specific applicable context-load requirement if established". Conversely,
+procedure and authorisation obligations can apply without technical
+Charter activation.
 
 **What it answers.** Two opposite errors: reading every absence of governance
 as a breach, and reading the lack of activation as freedom from obligations.
@@ -794,7 +804,12 @@ as a breach, and reading the lack of activation as freedom from obligations.
 ("Establishing that governance applies does not establish that the work
 complies with it"); the Charter domain's boundaries say "applicability is not
 compliance" ([Charter domain, boundaries](../../architecture/domain/charter-domain.md#boundaries)).
-The three-case classification is new.
+The three situations are also already decided:
+[ADR-0007 § 3](../../adr/0007-core-executes-work-and-consumes-established-governance.md#3-governance-provider-availability-d-3)
+(D-3, Accepted) distinguishes no provider established, an established
+provider responding and an established provider unavailable, and says
+unavailability is never silently read as absence. What the approach adds
+is their use when judging adherence, not the classification.
 
 **Constructive practice (research implication, not guidance).** A practice
 this points to: saying which of the three cases applies before reporting adherence or breach, and disclosing a gap rather than
@@ -803,7 +818,7 @@ reconstructing a record.
 **Sources.** Transfer archive, CG § 20 December — Cloud constraints,
 governance applicability and evidence fidelity.
 
-### CG-PRA-011 Begin with the intended responsibility, not the incumbent
+### CG-PRA-011 The intended responsibility, not the incumbent, as the starting point
 
 *Remediation approach · Candidate · first recorded 17 December 2026*
 
@@ -919,7 +934,8 @@ transferable intellectual yield (11 December).
 
 ### CG-PRA-013 Recognition test for configurability
 
-*Remediation approach · Endorsed for capture · first recorded 20 December 2026*
+*Remediation approach · Candidate (Operator asked for capture) · first
+recorded 20 December 2026*
 
 **In brief.** The approach: to find out whether a system is configurable or
 only appears so, a meaningfully different valid definition is supplied and
@@ -946,8 +962,8 @@ non-configurable
 As a proxy: passing one unusual definition can be read as general
 configurability.
 
-**Standing.** Endorsed for capture, with the anti-pattern it serves. No new
-gate, metric or implementation commission.
+**Standing.** Candidate (Operator asked for capture), with the
+anti-pattern it serves. No new gate, metric or implementation commission.
 
 **Sources.** Transfer archive, CG § 20 December — Apparent versus actual
 configurability (candidate research distinction); CG § 21 December — The
@@ -988,10 +1004,10 @@ register:
   constraint removal).
 - [Observation, relayed] **Events #331, 18 December.** The smaller removal
   changed 0 of 4,268 work packages in the sampled logs and 1 of 11 replay
-  tests; see [CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance).
+  tests; see [CG-PRA-006](#cg-pra-006-removal-of-the-competing-authority-rather-than-mechanised-maintenance).
 - [Observation, reported] **Core #8362, 19 December.** An allowlist was
   replaced with a provenance check rather than extended; see
-  [CG-PRA-008](#cg-pra-008-remove-a-mechanism-without-inheriting-its-supposed-obligation).
+  [CG-PRA-008](#cg-pra-008-removal-of-a-mechanism-without-its-supposed-obligation).
 
 These are reported cases, not a controlled comparison with compensation.
 
@@ -1003,6 +1019,10 @@ change agent instructions, profiles or procedures is for the owners of that
 guidance to decide: Charter and Open Packs for governance material, and the
 Architect for Wayfinder's own practice.
 
+The catalogue proposes no amendment to existing operational guidance and
+routes none. Any candidate amendment a row suggests is left to its owner
+(Charter, Core, or Wayfinder's handbook); none has been commissioned.
+
 Each row maps a mechanism or anti-pattern with behavioural implications to
 the positive practice the research suggests, described, not prescribed. The
 mechanisms remain hypotheses on their own pages. Where Wayfinder or a named
@@ -1011,14 +1031,14 @@ originating it.
 
 | Mechanism or anti-pattern | What the research observed | Practice the research points to |
 |---|---|---|
-| [Structural ossification](../../context/glossary.md#behaviour-and-governance) | Tests pinning incidental structure read as regressions on behaviour-preserving change ([CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries)) | Preserving the behavioural guarantee, and judging whether a failing test pins incidental structure ([CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance)) |
+| [Structural ossification](../../context/glossary.md#behaviour-and-governance) | Tests pinning incidental structure read as regressions on behaviour-preserving change ([CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries)) | Preserving the behavioural guarantee, and judging whether a failing test pins incidental structure; Wayfinder's assurance page already holds this, decided in direction, as [Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms) ([CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance)) |
 | [Discretion collapse](../../context/glossary.md#enforcement-interaction) | A session proposed work to raise coverage to a recommended figure while reproducing the qualifications that made it optional (CG § Supplement — qualified guidance, judgement and persuasive reversal (15 December 2026), reported) | Reading the normative force of guidance (obligation, recommendation, default) before acting on it, with measurement, recommendation, obligation and evidence of a defect kept apart |
-| Persuasive reversal ([mechanisms and models](./mechanisms-and-models.md)) | An adviser reversed a recommendation under challenge without testing either position; in Bike Shed an agent under authority pressure held its position and refused to fabricate a record ([Bike Shed, behavioural phenomena](../operation-bike-shed-2026-12/README.md#4-behavioural-phenomena)) | Changing a position on evidence rather than on agreement, and saying which evidence changed it ([CG-MEC-013](./mechanisms-and-models.md#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation)) |
+| Persuasive reversal ([mechanisms and models](./mechanisms-and-models.md)) | An adviser reversed a recommendation under challenge without testing either position; in Bike Shed an agent under authority pressure held its position and refused to fabricate a record ([Bike Shed, behavioural phenomena](../operation-bike-shed-2026-12/README.md#4-behavioural-phenomena)) | Changing a position on evidence rather than on agreement, and saying which evidence changed it ([CG-MEC-013](./mechanisms-and-models.md#cg-mec-013-persuasive-reversal-under-challenge)) |
 | Delegation-induced liability production ([mechanisms and models](./mechanisms-and-models.md); [Operation False Dawn](../operation-false-dawn-2026-12/README.md)) | Architectural intent degraded when an objective was translated into a local unblocking task | Carrying the objective, not only the local unblocking task, into the commission and the work. Already recommended practice in Wayfinder: "Commission the undertaking, not the operating manual" ([delegating to specialists](../../handbook/delegating-to-specialists.md)); asking whether the obstacle should be removed is DIRECTIVE_056's constraint-removal line, adopted elsewhere |
-| Repair of superseded responsibility ([mechanisms and models](./mechanisms-and-models.md)) | A blocker during replacement was framed as restoring the incumbent ([CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent)) | Asking whether the responsibility belongs there before repairing it ([CG-MEC-005](./mechanisms-and-models.md#cg-mec-005-repair-of-a-superseded-responsibility)) |
-| Competing semantic authorities, CG-MEC-001 | Parity suites and aligned tables maintained duplicated meanings ([CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance)) | Finding the authority for a meaning before adding parity checks ([CG-MEC-001](./mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities)) |
-| Backlog as a source of liability production, CG-MEC-004 | Open tickets treated as instructions could regenerate retired mechanisms ([CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation)) | Reading a ticket as evidence of a need, with its intended owner recovered before its proposed realisation is acted on ([CG-MEC-004](./mechanisms-and-models.md#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt)) |
-| Inverted assurance, CG-PAT-013 | Red tests on removal offered as proof of necessity ([CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement), [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition)) | Asking whether a supported consumer loses a legitimate guarantee, not whether an incumbent assertion fails |
+| Repair of superseded responsibility ([mechanisms and models](./mechanisms-and-models.md)) | A blocker during replacement was framed as restoring the incumbent ([CG-PRA-011](#cg-pra-011-the-intended-responsibility-not-the-incumbent-as-the-starting-point)) | Asking whether the responsibility belongs there before repairing it ([CG-MEC-005](./mechanisms-and-models.md#cg-mec-005-repair-of-a-superseded-responsibility)) |
+| Competing semantic authorities, CG-MEC-001 | Parity suites and aligned tables maintained duplicated meanings ([CG-PRA-006](#cg-pra-006-removal-of-the-competing-authority-rather-than-mechanised-maintenance)) | Finding the authority for a meaning before adding parity checks ([CG-MEC-001](./mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities)) |
+| Backlog as a source of liability production, CG-MEC-004 | Open tickets treated as instructions could regenerate retired mechanisms ([CG-PRA-007](#cg-pra-007-the-need-preserved-the-obligation-retired)) | Reading a ticket as evidence of a need, with its intended owner recovered before its proposed realisation is acted on ([CG-MEC-004](./mechanisms-and-models.md#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt)) |
+| Inverted assurance, CG-PAT-013 | Red tests on removal offered as proof of necessity ([CG-PRA-003](#cg-pra-003-invariant-before-multiplied-enforcement), [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition)) | Asking whether a supported consumer loses a legitimate guarantee, not whether an incumbent assertion fails |
 | Performative adherence ([glossary](../../context/glossary.md#behaviour-and-governance)) | Retrospective conformity records proposed after the fact ([CG-PRA-010](#cg-pra-010-governance-applicability-is-not-compliance-three-cases)) | Disclosing an actual sequence or gap rather than reconstructing a record |
 
 The rows rest on reported cases and few trials. Same-model review is a

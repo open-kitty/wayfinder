@@ -45,9 +45,6 @@ related:
   moved to the catalogue, by the Operator's choice of 21 December 2026.
   The section keeps a summary and a link. The mechanisms and causal models
   stay on the page.
-- **[Failure patterns](../handbook/failure-patterns.md)**: a pointer to the
-  later candidate mechanisms in the catalogue, which the page does not
-  adopt.
 - **[Discover before building](../handbook/discover-before-building.md)**:
   the links for CG-PAT-004 and CG-PAT-006 now point to the catalogue.
 - **[Context](../context/README.md)** and
@@ -58,3 +55,43 @@ related:
 
 The glossary is not changed. The questions the catalogue leaves to the
 Architect are listed on its hub.
+
+## Review at landing
+
+A review session independent of the authoring session, but of the same
+model family, read the change before landing. It is a structured check, not
+independent review. The lander folded in its substantive findings:
+
+- Reverted this change's edit to the
+  [failure patterns](../handbook/failure-patterns.md): operational guidance
+  is not edited inside a research change.
+- Corrected claims: the three governance situations are already ADR-0007
+  § 3 (D-3, Accepted), and Wayfinder #83 governs only the open D-3a; X-09's
+  and X-07's dropped qualifications restored; the 21 December handover's
+  cited parts named; "has since settled" marked as the catalogue's
+  interpretation; the Clear Deck figures attributed to X-11 and the
+  ambiguous byte figure quoted as written; the #8024 figure marked as a
+  forecast; an unlocated specimen said to be "not located in this audit".
+- Corrected labels: "Endorsed for capture" became "Candidate (Operator
+  asked for capture)"; a reported reading of Charter #818 is no longer
+  labelled Verified; CG-MEC-006 is a hypothesis; CG-MEC-013 is renamed
+  "Persuasive reversal under challenge"; CG-PRA headings are descriptive.
+- Added: CG-PAT-012's limits, the routing statement (no amendment to
+  operational guidance proposed or routed), and links to "Guarantees
+  outlive mechanisms".
+
+The Operator, who also holds the Architect role, decided first-hand in the
+landing session on 21 December 2026:
+
+- The commission and the five authoring choices are the Operator's own.
+- The table mapping archive personas to role phrases is dropped, and the
+  profanity in excerpt X-06 is paraphrased rather than marked as removed.
+- The register's move out of the research programme stands. That answers
+  the hub's question 2 and takes the register off the published site.
+  Question 1, publication of the catalogue or a summary, stays open.
+
+Deferred to a follow-up: de-duplication (CG-MEC-017 and the glossary's
+structural ossification, the Configurable Monolith restated about seven
+times, CG-MEC-001 restating Event Horizon and ADR-0006); hub index links
+and anchors for CG-MOD and CG-EXP; a codename key; citation style; arrow
+chains; long table cells; missing Counterexamples blocks.

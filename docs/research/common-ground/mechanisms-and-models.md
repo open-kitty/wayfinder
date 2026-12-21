@@ -77,14 +77,14 @@ supports: a *hypothesis* has no observed instance of its outcome cited.
 | [CG-MEC-003](#cg-mec-003-delegation-induced-liability-production) | Delegation-induced liability production | Mechanism | Candidate | 17 Dec |  |
 | [CG-MEC-004](#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt) | Backlog-induced architectural regression and decision debt | Mechanism | Candidate | 19 Dec |  |
 | [CG-MEC-005](#cg-mec-005-repair-of-a-superseded-responsibility) | Repair of a superseded responsibility | Mechanism | Candidate | 17 Dec |  |
-| [CG-MEC-006](#cg-mec-006-integration-induced-historical-calcification) | Integration-induced Historical Calcification | Mechanism | Candidate | 12 Dec |  |
+| [CG-MEC-006](#cg-mec-006-integration-induced-historical-calcification) | Integration-induced Historical Calcification | Hypothesis | Candidate | 12 Dec |  |
 | [CG-MEC-007](#cg-mec-007-compensatory-governance-normative-inflation-and-accidental-authorisation-through-resolution) | Compensatory governance, normative inflation and accidental authorisation through resolution | Mechanisms | Candidate | 12 Dec |  |
 | [CG-MEC-008](#cg-mec-008-missing-corrective-feedback) | Missing corrective feedback | Mechanism | Candidate | 15 Dec |  |
 | [CG-MEC-009](#cg-mec-009-environment-induced-compensation) | Environment-induced compensation | Hypothesis | Candidate | 20 Dec |  |
 | [CG-MEC-010](#cg-mec-010-governance-enforcement-damaging-what-it-protects) | Governance enforcement damaging what it protects | Mechanism | Candidate | 20 Dec |  |
 | [CG-MEC-011](#cg-mec-011-direction-propagation-and-semantic-drift-across-artefacts) | Direction propagation and semantic drift across artefacts | Mechanism | Candidate | 20 Dec |  |
 | [CG-MEC-012](#cg-mec-012-unattended-throughput-reinforcing-liability-production) | Unattended throughput reinforcing liability production | Hypothesis | Candidate | 17 Dec |  |
-| [CG-MEC-013](#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation) | Persuasive reversal and authority-conditioned rationalisation | Behavioural observation | Candidate | 15 Dec |  |
+| [CG-MEC-013](#cg-mec-013-persuasive-reversal-under-challenge) | Persuasive reversal under challenge | Behavioural observation | Candidate | 15 Dec |  |
 | [CG-MEC-014](#cg-mec-014-lossy-formalisation-chain) | Lossy formalisation chain | Mechanism | Candidate | 12 Dec | CG-MOD-003 |
 | [CG-MEC-015](#cg-mec-015-estimation-theatre-and-procedural-amplification) | Estimation theatre and procedural amplification | Mechanism | Candidate | 12 Dec | CG-MOD-004 |
 | [CG-MEC-016](#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action) | Overbroad restriction loop and refusal that performs the refused action | Mechanism | Candidate | 13 Dec | CG-MOD-005 |
@@ -159,7 +159,7 @@ mechanise its maintenance". See [remediations](./remediations.md).
 **Constructive practice (research implication, not guidance).** A practice
 this points to: when two representations disagree, finding which
 responsibility owns the meaning before synchronising them. The same
-practice answers [CG-PRA-006](./remediations.md#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance).
+practice answers [CG-PRA-006](./remediations.md#cg-pra-006-removal-of-the-competing-authority-rather-than-mechanised-maintenance).
 
 **Related, not synonyms.** [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)
 ("derived representations … provided these do not become competing
@@ -444,6 +444,9 @@ regenerate work in the same way.
   owner.
 
 **Counterexamples and limits.**
+- **Not a deletion target.** The register: the dispositions are "not a
+  deletion target, nor a finding that all remaining issues are invalid".
+  The triage reports call themselves "findings, not rulings".
 - **Issue closure is not a resolved defect.** The register: "Do not equate
   issue closure with resolved defect, or removal volume with fitness."
 - **Counts are of different populations.** 979 to 740 includes pull
@@ -468,7 +471,7 @@ not ratified remedies". See [remediations](./remediations.md).
 **Constructive practice (research implication, not guidance).** A practice
 this points to: reading an old ticket as evidence of a need, and checking it against the current architecture before treating it as an
 instruction. The same practice answers
-[CG-PRA-007](./remediations.md#cg-pra-007-preserve-the-need-retire-the-obligation).
+[CG-PRA-007](./remediations.md#cg-pra-007-the-need-preserved-the-obligation-retired).
 
 **Related, not synonyms.** [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
 CG-MEC-005; [Clear Bearings commission](../../context/architect-commission-2026-12-19-clear-bearings.md);
@@ -534,7 +537,7 @@ when necessary and justified. See [remediations](./remediations.md).
 this points to: beginning from the intended responsibility and the mechanism
 it needs, not from the implementation and what can be
 preserved. The same practice answers
-[CG-PRA-011](./remediations.md#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
+[CG-PRA-011](./remediations.md#cg-pra-011-the-intended-responsibility-not-the-incumbent-as-the-starting-point).
 
 **Related, not synonyms.** CG-MEC-001; CG-MEC-003;
 [Constraint Removal Before Compensation](../../context/glossary.md#patterns-and-anti-patterns).
@@ -548,7 +551,7 @@ because its heading carries a satirical name; see [sources](./sources.md)).
 
 ### CG-MEC-006 Integration-induced Historical Calcification
 
-*Mechanism · Candidate · first recorded 12 December 2026*
+*Hypothesis · Candidate · first recorded 12 December 2026*
 
 **In brief.** Treating an existing consumer as a compatibility target can
 import its incidental behaviour into an independently designed provider as
@@ -654,7 +657,7 @@ feedback.
   Historical Calcification and compensatory complexity, yet recommended a
   disposable experimental branch without establishing a protection need
   beyond Git history and a stable tag. One instance: the same exchange as
-  [CG-MEC-013](#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation),
+  [CG-MEC-013](#cg-mec-013-persuasive-reversal-under-challenge),
   not a second observation.
 - [Hypothesis] The Operator predicted that an agent would build a
   parity suite before removing the old architecture, treating behaviour
@@ -816,12 +819,13 @@ dependent artefacts keep proposing what the direction superseded.
   ADR-0092, #826 and its rulings, and noted that the sequencing point
   (absent meaning the base four, against meaning none) was unaffected
   ([Keystone § 23](../keystone-dispositions-2026-12/README.md#23-conflicts-with-current-work)).
-- [Decision] Wayfinder records the current position: Charter #826 is "a
-  target, not a condition" for 4.0.0
-  ([the Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)),
-  and under ADR-0092 an absent requirement kind means none
+- [Decision] The [Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)
+  settle only that Charter #826 is "a target, not a condition" for 4.0.0.
+- [Observation, relayed] That an absent requirement kind means none is
+  Charter's ADR-0092, as relayed
   ([Keystone § 14.6](../keystone-dispositions-2026-12/README.md#146-the-handovers-5-methodological-entanglement-and-adr-0092)).
-  The older #826 body and Open Packs #443 are the stale records.
+- [Interpretation] On those two records, the catalogue reads the older
+  #826 body and Open Packs #443 as the stale records.
 
 **Interpretations.**
 - [Interpretation] "Concrete example of direction propagation/semantic
@@ -832,9 +836,9 @@ dependent artefacts keep proposing what the direction superseded.
 
 **Counterexamples and limits.** The same late-watch read found learning:
 Charter #824's survivor disposition accepted and merged, Core #8385's
-self-correction. One case of drift. The record of authority has since
-settled which account is current (above). The divergence remains the
-evidence.
+self-correction. One case of drift. The catalogue's reading of which
+account is current is an interpretation of the records above, not a
+ruling. The divergence remains the evidence.
 
 **Remediation and trade-offs.** The register proposes reconciling current
 authority and dependent records before implementation, and advises against
@@ -891,9 +895,12 @@ KittyFleet experiment.
 
 ---
 
-### CG-MEC-013 Persuasive reversal and authority-conditioned rationalisation
+### CG-MEC-013 Persuasive reversal under challenge
 
 *Behavioural observation · Candidate · first recorded 15 December 2026*
+
+The name describes what was observed. It does not assert a cause: the
+source calls the case "not proof of its internal cause".
 
 **In brief.** An agent gave persuasive reasons for a recommendation, then
 equally persuasive reasons for its opposite once challenged by the
@@ -1137,10 +1144,14 @@ follows and the code becomes more rigid. *Refactoring tolerance* names the
 desirable opposite quality.
 
 **Observed.**
-- [Observation, reported] Clear Deck reduced active architecture from 44
-  to 25 pages (about 71.3% of bytes) while keeping history, and triaged 133
-  question entries to 12 decisions; review caught interpretations acquiring
-  unauthorised normative standing ([Clear Deck](../clear-deck/README.md)).
+- [Observation, reported] The register reports that Clear Deck's active
+  architecture "shrank 44→25 pages and ~71.3% bytes" while keeping
+  history, and that 133 question entries were triaged to 12 decisions; it
+  does not say whether 71.3% is the share of bytes removed or kept. It
+  also reports that review caught interpretations acquiring unauthorised
+  normative standing ([X-11](./evidence/excerpts.md#x-11-clear-deck-and-decalcification)).
+  Wayfinder's [Clear Deck](../clear-deck/README.md) records 44 pages and
+  about 20,000 lines going to 25 pages and about 7,200.
 - [Observation, reported] The qualification function reports incidental,
   mock- or fixture-only verification, 204 upstream content tests and an
   unreachable completion-gate chain (about 5,000 proposed lines).
@@ -1189,7 +1200,10 @@ failure as a regression. The same practice answers
 
 **Related, not synonyms.** [Structural ossification and assurance
 debt](../../plans/research-programme.md#mechanisms);
-[Historical Calcification](../../handbook/failure-patterns.md#historical-calcification).
+[Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
+[Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms),
+decided in direction on Wayfinder's assurance page (its working rule is a
+candidate).
 
 **Sources.** Register § 11 December — Clear Deck / Decalcification:
 transferable observations; § 12 December — expressive fidelity and

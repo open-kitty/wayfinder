@@ -281,7 +281,10 @@ collaboration".
 
 *Moved 2026-12-21.* Its register now has a home of its own: the
 [Common Ground research catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md),
-in the repository's research section, not on this site. The catalogue holds
+in the repository's research section, which this site does not publish.
+The register is therefore no longer on the published site; the Architect
+chose the move in the landing session of #124, 21 December 2026. The
+catalogue holds
 the capture convention, the candidate patterns CG-PAT-001 to CG-PAT-009 and
 the experiments CG-EXP-001 to CG-EXP-007 that this section listed, with the
 standing each had here. It adds the patterns, mechanisms, causal models,

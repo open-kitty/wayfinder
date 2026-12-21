@@ -114,10 +114,11 @@ evidence.
   #164, no undeclared defaults) and the older issue body with Open Packs #443
   (base-four defaults, other sequencing) give different accounts. Both are
   kept as evidence of drift ([CG-MEC-011](./mechanisms-and-models.md#cg-mec-011-direction-propagation-and-semantic-drift-across-artefacts)).
-  The record of authority has since settled which account is current: #826
-  is "a target, not a condition" for 4.0.0
-  ([the Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)),
-  and under ADR-0092 an absent requirement kind means none
+  [Interpretation] The catalogue reads later records as narrowing the
+  question, not settling which account is current. The
+  [Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)
+  settle only that #826 is "a target, not a condition" for 4.0.0. That an
+  absent requirement kind means none is Charter's ADR-0092, as relayed
   ([Keystone § 14.6](../keystone-dispositions-2026-12/README.md#146-the-handovers-5-methodological-entanglement-and-adr-0092)).
   The divergence remains the evidence.
 - **The Configurable Monolith.** The research establishes a fixed
@@ -165,16 +166,18 @@ evidence.
 
 ## People and standing
 
-The archive uses persona designations. The catalogue renders them as
-Wayfinder does:
+The archive uses persona designations. The catalogue does not reproduce
+them, and does not say which designation stands for which role. It names
+persons by role, as Wayfinder does, with these phrases:
 
-| In the archive | In the catalogue |
+| Role phrase | Meaning |
 |---|---|
-| The Captain | The Operator, who also holds the Architect role; "the Architect" only where a Wayfinder source record shows architectural direction |
-| The adviser designated K4 | [the Architect's delegate] |
-| The adviser designated K5 | the qualification function |
-| The dispatcher | the coordinating agent, or a dispatcher |
-| Other designated advisers | an adviser |
+| the Operator | The person who commissions and directs the work, who also holds the Architect role |
+| [the Architect] | The same person, where a Wayfinder source record shows architectural direction |
+| [the Architect's delegate] | An adviser acting for the Architect |
+| the qualification function | The adviser that qualifies work before it is accepted |
+| the coordinating agent | A session that commissions and coordinates others |
+| an adviser | Any other adviser |
 
 The archive's standing words ("ratified", "approved", "endorsed", "endorsed
 for capture") are not Wayfinder's. The catalogue uses its own small set of
@@ -189,11 +192,11 @@ the decision record wherever an entry is binding elsewhere.
 | Names of people, an employer and its programme, personal projects and their paths | Privacy; the source itself asks for the employer's anonymity |
 | Personal, experiential and health material, including an experiential comparison between people and agents | Not engineering knowledge, and private |
 | How a hosting session handled credentials and fetches | About the session environment, not the product |
-| Profanity | Paraphrased where the distinction it carries matters |
+| Profanity | Paraphrased, never quoted or marked as removed |
 | Satire and editorial drafts (Core Wars and its imagery, an essay, editorial plans) | Editorial, not evidence. Satirical coinages are never cited as evidence |
 | Detail of integrity defects not yet fixed | Kept at the level of the mechanism |
 | Operational material: the implementer runbook, dispatch queues, pull-request queues, issue-by-issue triage | Operational, not research. Triage reports are cited only as evidence about the backlog |
-| Architectural direction in the Keystone and Clockwork handovers | Direction belongs in source records under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), not in a research catalogue. Both handovers are now source records: [20 December](../../context/architect-handover-2026-12-20-keystone-clockwork.md) and [21 December](../../context/architect-handover-2026-12-21-keystone-consolidated.md). The catalogue cites the second only for its section 5, candidate research on methodological entanglement |
+| Architectural direction in the Keystone and Clockwork handovers | Direction belongs in source records under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), not in a research catalogue. Both handovers are now source records: [20 December](../../context/architect-handover-2026-12-20-keystone-clockwork.md) and [21 December](../../context/architect-handover-2026-12-21-keystone-consolidated.md). The catalogue cites the second for its section 5 (candidate research on methodological entanglement), and for its D1, D5, D8, Q1 and Q5 where an entry records direction that bears on it; it does not restate that direction |
 | Diagrams not drawn from a cited entry | No missing diagram was reconstructed |
 
 ## How the catalogue was made

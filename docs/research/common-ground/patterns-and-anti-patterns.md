@@ -59,8 +59,8 @@ here; they are listed under [Defined elsewhere](#defined-elsewhere).
 | [CG-PAT-009](#cg-pat-009-normative-closure-preview) | Normative Closure Preview | Pattern | Candidate |
 | [CG-PAT-010](#cg-pat-010-consumer-oriented-knowledge-navigation) | Consumer-oriented knowledge navigation | Pattern | Candidate |
 | [CG-PAT-011](#cg-pat-011-content-duplication-as-capability-compensation) | Content Duplication as Capability Compensation | Anti-pattern | Candidate |
-| [CG-PAT-012](#cg-pat-012-the-configurable-monolith) | The Configurable Monolith (apparent versus actual configurability) | Anti-pattern | Endorsed for capture |
-| [CG-PAT-013](#cg-pat-013-inverted-assurance) | Inverted assurance | Anti-pattern | Endorsed for capture |
+| [CG-PAT-012](#cg-pat-012-the-configurable-monolith) | The Configurable Monolith (apparent versus actual configurability) | Anti-pattern | Candidate (Operator asked for capture) |
+| [CG-PAT-013](#cg-pat-013-inverted-assurance) | Inverted assurance | Anti-pattern | Candidate (Operator asked for capture) |
 | [CG-PAT-014](#cg-pat-014-release-scope-entanglement) | Release-scope entanglement | Anti-pattern | Candidate; its maxim adopted elsewhere |
 
 The page also holds one causal model,
@@ -619,7 +619,8 @@ coverage review asks this entry to be connected;
 
 ### CG-PAT-012 The Configurable Monolith
 
-*Anti-pattern · Endorsed for capture · first recorded 20 December 2026*
+*Anti-pattern · Candidate (Operator asked for capture) · first recorded
+20 December 2026*
 
 Descriptive name: **apparent versus actual configurability**.
 
@@ -694,7 +695,7 @@ evidence. Neither is the endorsement.
   byte-identical governance artefacts for software-development Mission Types.
   The register says: "exact test path/revision not located in this audit";
   "confirm it before public factual citation". No path or
-  revision exists anywhere in the archive. It is not cited here as fact, and
+  revision was located in this audit either. It is not cited here as fact, and
   locating it is a [research need](./experiments-and-hypotheses.md).
 
 **Interpretations.**
@@ -708,8 +709,8 @@ evidence. Neither is the endorsement.
 
 #### CG-MOD-001 The Configurable Monolith's reinforcing loop
 
-*Causal model · Endorsed for capture · candidate causal model, not a
-demonstrated repeated cycle*
+*Causal model · Candidate (Operator asked for capture) · candidate causal
+model, not a demonstrated repeated cycle*
 
 ```mermaid
 flowchart TD
@@ -728,16 +729,15 @@ edges are the register's sequence; the return edge from further compensation
 to new accommodations is this catalogue's drawing of "reinforcing". No case
 in the record traces the loop round more than once.
 
-**Recognition test.** The register's practical recognition
-(§ 21 December — The Configurable Monolith):
-- supply a meaningfully different valid definition, with different steps,
-  dependencies, states and terminal outcomes;
-- trace whether the authored semantics govern actual progression without an
-  identifier-specific branch, a shadow interpreter or an independent
-  validator being added;
-- test the consumer guarantee rather than a match with historical packaging;
-- distinguish *acceptance* of configuration from *execution* of
-  configuration.
+**Recognition test.** The register describes how the anti-pattern shows
+itself (§ 21 December — The Configurable Monolith). It shows when a
+meaningfully different valid definition, with different steps,
+dependencies, states and terminal outcomes, is supplied, and its authored
+semantics govern actual progression only once an identifier-specific
+branch, a shadow interpreter or an independent validator is added. What
+is at stake is the consumer guarantee, not a match with historical
+packaging; and *acceptance* of configuration is a different thing from its
+*execution*.
 
 The source proposes no new gate, metric, mandatory framework or
 implementation commission, and asks for the assessment after Saving Grace.
@@ -745,6 +745,10 @@ The unfamiliar-recipe qualification endorsed for Saving Grace's WP07 applies
 the same inquiry; it is in [experiments and hypotheses](./experiments-and-hypotheses.md).
 
 **Counterexamples and limits.**
+- **Limits of the entry.** It generalises from one case, Core. Its key
+  specimen, the tests demanding byte-identical artefacts, is reported by
+  the Operator, and its test path and revision were not located. The loop
+  of CG-MOD-001 closes by this catalogue's own drawing, not the register's.
 - [Observation] RC9 was not wholly unconfigurable. It had partial authored
   step graphs with dependencies, step contracts as data, a workflow a Mission
   could select and a project override, one lifecycle gate bound by pack data,
@@ -799,7 +803,8 @@ abstraction fidelity ([Clockwork](../operation-clockwork-2026-12/README.md)).
 
 ### CG-PAT-013 Inverted assurance
 
-*Anti-pattern · Endorsed for capture · first recorded 20 December 2026*
+*Anti-pattern · Candidate (Operator asked for capture) · first recorded
+20 December 2026*
 
 **In brief.** Assurance is built from the mechanism outwards: a possible
 enforcement mechanism is identified, circumstances are imagined in which it
@@ -823,11 +828,12 @@ mutation as a challenge to necessity).
   Lab proposed an additional fail-closed storage check. The Operator endorsed
   the qualification function's distinction: not to commission it until the
   guarantee is established.
-- [Verified, by a direct reading of the pull request at `568be1f` recorded
-  in the register; the reader is not named] The cause was confirmed as
-  reported: a mutability policy that omitted the target pack's own level for
-  per-artefact writes; the pull request centralises the rule. The pull
-  request's own local verification is reported, not rerun (§ 20 December —
+- [Observation, reported] The register records a direct reading of the
+  pull request at `568be1f`, by a reader it does not name: the cause was
+  as reported, a mutability policy that omitted the target pack's own level
+  for per-artefact writes; the pull request centralises the rule. Not
+  re-read for this catalogue. The pull request's own local verification is
+  reported, not rerun (§ 20 December —
   Establish the invariant before multiplying enforcement (Charter #818 /
   B3)).
 - [Decision] Since 21 December the Architect's ruling C retires #818's
