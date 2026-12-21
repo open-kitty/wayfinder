@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps"
-description: "Rulings A to C on the gaps Wayfinder #120 named, relayed by the Custodian Lab, pasted by the Operator and confirmed first-hand: dependency precedence, the floor, modified packs."
+description: "Rulings A to C on the gaps Wayfinder #120 named, relayed, pasted by the Operator and confirmed first-hand: dependency precedence, the floor, modified packs."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
@@ -17,12 +17,12 @@ related:
 # Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps
 
 > [!NOTE]
-> **Source record.** A message from the Custodian Lab's dispatcher, which
+> **Source record.** A message from the dispatcher of the lab of [the Architect's delegate], which
 > reports Charter's evaluation of the six gaps named in Wayfinder #120 and
 > states "The Architect's rulings (21 Dec)" A to C.
 >
 > **How it reached Wayfinder.**
-> 1. The Custodian Lab's dispatcher wrote the message.
+> 1. The dispatcher of the lab of [the Architect's delegate] wrote the message.
 > 2. The Operator pasted it into the Cloud Kitty Root Dispatcher's
 >    session (`session_019C2Tk4FVcpEaNNTZmcgAVV`) on 21 December 2026, as
 >    that dispatcher reports.
