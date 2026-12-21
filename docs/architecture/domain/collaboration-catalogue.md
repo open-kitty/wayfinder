@@ -241,7 +241,9 @@ X-42 and X-43) are listed on the
   same as changing the course of work already in progress.
 - **Authority.** Selection, activation and declaration are authorised
   decisions. Revisions and notices carry none.
-- **Outcome and failure.** Governance is live. Neither universal pinning of
+- **Outcome and failure.** Governance is live (*since 21 December 2026*,
+  read with Keystone ruling Q4: the consumer's update preference decides
+  adoption; [Charter domain](./charter-domain.md#evolution-and-applicability)). Neither universal pinning of
   a revision nor universal immediate adoption is assumed. What work under
   way does when expectations change is on
   [contextual governance](./contextual-governance.md#when-expectations-change-during-work);

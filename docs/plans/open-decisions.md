@@ -662,14 +662,16 @@ Where each stands:
 - **Answered in substance on 21 December 2026.** D-3a (R-3): is
   "continue or refuse when the provider cannot be asked" stated per
   project or per operation, and who owns the key that states it?
-  Keystone D7 answers it per operation
+  *Wayfinder's reading:* Keystone D7 answers the behaviour per operation
   ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
   D7, confirmed first-hand): an operation that requires unavailable input
   is refused, unrelated and recovery operations remain usable, a pointer
   "does not intrinsically authorise a governance exemption", and richer
   authorised continuation policy is deferred "until a concrete need
   establishes it"; connection and credentials are consumer
-  configuration, with no universal pointer schema. The table is on
+  configuration, with no universal pointer schema. Who owns the key that
+  states richer continuation policy is deferred by D7, not answered. The
+  table is on
   [contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation).
   *Before 21 December* this item read "Open for the Architect", and
   continued: the behaviour is decided, in that it
@@ -1236,7 +1238,7 @@ activation arrangement": it gives their direction and settles neither.
 It is reflected on
 [realisations of the Charter responsibilities](../architecture/candidate-realisations.md#evolutionary-alternatives).
 *Since 21 December 2026*, "capability before integration" is superseded
-for Core by the one evolving product line and by Charter integration
+by the one evolving product line and by Charter integration
 gating Core 4.0.0 (**Decided**,
 [the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded);
 [entry](#whether-the-40-line-still-keeps-its-own-track)); the paragraph is
@@ -1292,7 +1294,8 @@ wording since revised where marked, and see below). In the rulings' words:
 - E-D4, labelled E7-D4 in the [revised record](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation),
   section 6: "Retire the proxy/shadow approach as the intended target
   architecture. This does not prohibit justified temporary transition
-  mechanisms." This bears on D-L above.
+  mechanisms." This bears on D-L above. *Since 21 December 2026*, bounded
+  by Keystone ruling Q5 (**Decided**, [answer 6](../context/architect-answers-2026-12-21-keystone-reconciliation.md#6-keystone-ruling-q5-bounds-e7-d4)).
 - A1: the language mechanism is retained for the first increment and
   converged in the second. (Superseded the same day; see below.)
 - General direction: organisations establish ways of working with

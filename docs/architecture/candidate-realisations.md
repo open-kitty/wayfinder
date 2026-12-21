@@ -88,8 +88,8 @@ performer's native form is left out for brevity.
 > [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)
 > (**Decided**, confirmed first-hand). Keystone D8: the executor "maintains
 > operational state" and owns the operational decision, and Events
-> "validates record continuity, not transition legality"; so "the event
-> record is the authority for where the Mission stands" is read as the
+> "validates record continuity, not transition legality"; *Wayfinder's reading:*
+> "the event record is the authority for where the Mission stands" is read as the
 > record of the progression facts the executor decided, not as an
 > authority over lifecycle legality. Keystone D7: "A recorded executable
 > definition may permit progression without a fresh Charter call if no
@@ -484,7 +484,10 @@ Charter "is currently unwired and pre-stabilisation"; "Backwards compatibility
 with earlier RCs is not a present architectural requirement". Integration is a
 transfer: "Do not permanently run duplicate governance authorities." That
 governance entanglement impedes the tool's evolution is "a working hypothesis,
-not established causation".
+not established causation". *Since 21 December 2026*, "capability before
+integration" is **superseded** by the one evolving product line and by Charter
+integration gating Core 4.0.0 (**Decided**, [the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)); this
+paragraph is kept as the direction of its day.
 
 **Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
 approach as the intended target architecture. This does not prohibit
@@ -511,7 +514,9 @@ promising realisation, not a universal domain requirement." They add:
 Six alternatives for how the collaborations could come into use, none ratified.
 One consumer usefully asking what applies needs no decision about meaning; a
 full transfer of operational responsibility needs most of the open decisions and
-the Architect's authorisation. The release planning assumption is unchanged.
+the Architect's authorisation. The release planning assumption is unchanged. *Since 19 December 2026*,
+"Successful Charter integration is a release gate for Core 4.0.0" (answer A2
+of the [provisioning answers](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md)).
 
 | | Alternative | Gives | Costs |
 |---|---|---|---|

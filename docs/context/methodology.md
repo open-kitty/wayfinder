@@ -576,7 +576,8 @@ cell says so.
 *Legacy.* Wayfinder's [strategic direction](../plans/strategic-direction.md#what-does-not-change)
 says "**Legacy** is Core's 4.0 release line", Core being the existing
 spec-kitty implementation, and that "The 4.0 line keeps its own track and its
-own qualification." That the commission's "Legacy" initiative is the work on
+own qualification." (*Since 21 December 2026* that sentence is superseded:
+[the Architect's answer 7](./architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded).) That the commission's "Legacy" initiative is the work on
 that release line is an identification made here, not a statement of the
 commission. *Switchyard.* The primary commission (section 1) names "Operation
 Switchyard" among the earlier work the design builds on. Its findings are not

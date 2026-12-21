@@ -258,8 +258,8 @@ Keystone ruling Q1;
 read on [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
 That is dependency specificity between packs, not "most specific wins"
 between contexts, and it leaves this section's statements standing for
-combining expectations from several contexts. It changes how the first
-of them is kept: a pack carries no precedence for being an
+combining expectations from several contexts. *Wayfinder's reading:* it
+changes how the first of them is kept: a pack carries no precedence for being an
 organisation's (Keystone D3), so an organisational obligation is kept
 from silent relaxation by authored integrity and required presence in
 the closure, and by who may establish or change an activation, not by a
