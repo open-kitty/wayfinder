@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: selected source excerpts"
-description: "Short excerpts, kept as written apart from marked edits, of the Common Ground sources that Wayfinder holds no public copy of and that catalogue entries rest on. Research evidence, not guidance."
+description: "Short excerpts, as written apart from marked edits, of Common Ground sources with no public copy in Wayfinder. Research evidence, not guidance."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
