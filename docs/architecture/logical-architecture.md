@@ -994,9 +994,9 @@ How such a result is represented over HTTP is stated with the
 
 **Decided** (the Architect's rulings of 21 December 2026,
 [section 5](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), and section 4 for resolution results;
-confirmed first-hand). The ecosystem prefers shared HTTP conventions, so that a
-consumer of one component's interface finds the same semantics in the
-next. These are preferences for designing a component's contract,
+confirmed first-hand). The ecosystem prefers shared HTTP conventions
+(*Wayfinder's reading* of their purpose: so that a consumer of one
+component's interface finds the same semantics in the next). These are preferences for designing a component's contract,
 "applied proportionately". They are not an API standard, a conformance
 regime or a release condition. Each component owns and publishes its
 own contract ([who holds which contract](#who-holds-which-contract)).
@@ -1028,7 +1028,8 @@ own contract ([who holds which contract](#who-holds-which-contract)).
 - **Other transports.** Possible MCP interfaces and native clients keep
   their own usefulness. Adapting an interface keeps its domain
   semantics: a partial result stays partial and an unavailable provider
-  stays unavailable, whatever the transport's own status vocabulary.
+  stays unavailable (*Wayfinder's reading:* whatever the transport's own
+  status vocabulary).
 - **Proportion.** Recover existing vocabulary and tooling first. "No
   mandatory common library, central error/discovery service, compulsory
   hypermedia framework, uniform URI grammar, or retrospective redesign of

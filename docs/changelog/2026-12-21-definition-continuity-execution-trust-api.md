@@ -62,8 +62,8 @@ related:
   both still open.
 - **[ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)**:
   a second dated pointer note in Status, for sections 5 and 3, and a row
-  in its editorial corrections. No decision text changed; the note awaits
-  the Architect's review.
+  in its editorial corrections. No decision text changed; the Architect
+  authorised the note in the landing session.
 - Pointers on [INV-02](../architecture/invariants.md#inv-02-charter-determines-what-applies),
   the [Charter domain](../architecture/domain/charter-domain.md),
   the [architecture overview](../architecture/README.md#the-direction-in-brief)
@@ -86,24 +86,24 @@ and the editorial pass ran on the draft
 | Finding | Disposition |
 |---|---|
 | A standalone page for section 5 would read as an API standard; fold it into the logical architecture (architect, opposed) | **Changed**: a subsection, [shared interface conventions](../architecture/logical-architecture.md#shared-interface-conventions), before D4, which is named as Charter's instance |
-| "Provider" means the established service in D7 and a pack inside a resolution in section 4 (opposed) | **Accepted**: stated, as Wayfinder's reading, under [incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution) |
-| Section 2 could be read as a freeze against live governance (architect) | **Accepted**: "Live applicable guidance and recorded execution semantics are distinct" stated, with scenario 6 |
-| The ADR-0007 pointer must say "answers", not "supersedes" (opposed, architect) | **Accepted**: the note says it supersedes nothing |
-| Checksums could be read as settling KD10 or as adoption criteria (architect, opposed) | **Accepted**: stated as Open Packs' publishing direction, not proving an upstream release; no algorithm or format named |
-| `resolutionStatus` and `PARTIAL` read as field names (opposed) | **Accepted**: the guarantee is stated; the names are marked illustrative; the JSON stays in the source record |
-| Four scopes of trust must not become four policy engines (opposed) | **Accepted**: one sentence, no table of scopes |
-| Section 3 "isolation" is not workspace isolation (architect) | **Accepted**: distinguished inline |
+| "Provider" means the established service in D7 and a pack inside a resolution in section 4 (opposed) | **Adopted**: stated, as Wayfinder's reading, under [incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution) |
+| Section 2 could be read as a freeze against live governance (architect) | **Adopted**: "Live applicable guidance and recorded execution semantics are distinct" stated, with scenario 6 |
+| The ADR-0007 pointer must say "answers", not "supersedes" (opposed, architect) | **Adopted**: the note says it supersedes nothing |
+| Checksums could be read as settling KD10 or as adoption criteria (architect, opposed) | **Adopted**: stated as Open Packs' publishing direction, not proving an upstream release; no algorithm or format named |
+| `resolutionStatus` and `PARTIAL` read as field names (opposed) | **Adopted**: the guarantee is stated; the names are marked illustrative; the JSON stays in the source record |
+| Four scopes of trust must not become four policy engines (opposed) | **Adopted**: one sentence, no table of scopes |
+| Section 3 "isolation" is not workspace isolation (architect) | **Adopted**: distinguished inline |
 | Fail-open pre-review gate (FR-016) against "no false assertion that the check passed" (all three) | **Deferred with rationale**: not verifiable here; recorded as not verified on the [worklist](../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted), and put to the lab of [the Architect's delegate] for relay |
-| Crossroads must not fold its 4.0 findings into the agreed release conditions (opposed) | **Accepted**: kept apart in the roadmap subsection |
-| Crossroads realisation material and the #8393 metrics stay in the source record (opposed) | **Accepted**: the roadmap cites the record; no metrics copied |
-| The FR/SC disposition must not become a rule for every Mission Type (architect, opposed) | **Accepted**: worded as a statement about the Documentation Mission Type |
-| No resurrection of RC9's layers or salvage automation (opposed) | **Accepted**: stated beside the authorised-change rule |
-| Section 6's open questions stay out of the reference (opposed) | **Accepted**: dated notes on two worklist entries only |
-| "U1" collides with the research programme's urgency horizon (researcher) | **Accepted**: glossed at first use |
+| Crossroads must not fold its 4.0 findings into the agreed release conditions (opposed) | **Adopted**: kept apart in the roadmap subsection |
+| Crossroads realisation material and the #8393 metrics stay in the source record (opposed) | **Adopted**: the roadmap cites the record; no metrics copied |
+| The FR/SC disposition must not become a rule for every Mission Type (architect, opposed) | **Adopted**: worded as a statement about the Documentation Mission Type |
+| No resurrection of RC9's layers or salvage automation (opposed) | **Adopted**: stated beside the authorised-change rule |
+| Section 6's open questions stay out of the reference (opposed) | **Adopted**: dated notes on two worklist entries only |
+| "U1" collides with the research programme's urgency horizon (researcher) | **Adopted**: glossed at first use |
 | Common Ground: three candidates are new, four are duplicates (researcher, opposed) | **Changed**: three leads, not entries, because their evidence was not read here; four pointers to existing entries |
 | Who may authorise moving running work, and where a guard's consequences are declared, are the Architect's (architect) | **Deferred with rationale**: recorded as open on the worklist |
 | Whether recipes count as executable definitions (researcher) | **Changed**: answered as Wayfinder's reading (a recipe is a Mission Type), marked as a reading |
-| Descriptions over 180 characters (researcher) | **Accepted**: trimmed |
+| Descriptions over 180 characters (researcher) | **Adopted**: trimmed |
 | Keystone residues of section 6 (researcher) | **No change needed**: each is settled or already tracked (KD10, KD11, KD12, D-4); none is new |
 
 ### Review and editorial pass
@@ -145,3 +145,30 @@ capitalisation of "undertaking", which predates this change.
 - Open Packs at `e193c0392a76`: per-pack tree digests and per-release
   archive checksums exist; per-asset checksums and SBOMs do not (the
   researcher lens's reading, evidence only).
+
+## Review at landing
+
+An opposed review (architect-alphonso) at landing found every Decided
+claim traceable to the rulings confirmed first-hand, and nothing made a
+release gate (LAND-WITH-REMEDIATION). Text-only fixes:
+- the Architect's answer of 18 December on in-flight Missions is quoted
+  exactly and linked, and its bearing on an upgrade labelled as
+  Wayfinder's reading;
+- "one does not intrinsically confer the next" keeps the ruling's
+  qualifier in the open decisions;
+- the executable-semantics list is credited to Keystone D8 as a reading,
+  with Q11 left open, and the scenario 6 line is labelled as a reading;
+- the roadmap follows the record's wording on "U1", which the record
+  does not define;
+- two purpose clauses in the shared interface conventions are labelled as
+  readings;
+- finding dispositions read "Adopted", not "Accepted", which is a
+  governance term;
+- the entry on what a partial resolution answers no longer says no
+  question remains: where the "established obligations" are declared is
+  not drawn, and may join the open question on a required guard's
+  consequences (the Architect's choice in the landing session).
+
+In the landing session the Architect confirmed rulings §§2–5 and
+Crossroads §1 and §4 as his, and authorised the pointer note on ADR-0007,
+whose wording now says so.

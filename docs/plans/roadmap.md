@@ -516,11 +516,9 @@ and 4, confirmed first-hand as the Architect's direction, 21 December
 reading:* it carries out the candidate steps 2 and 3 of
 [the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution).
 
-- **The yardstick before the assessment.** Its opening activity, which
-  the record calls "U1" (a label of [the Architect's delegate], not the
-  urgency horizon U1 of the
-  [research programme](./research-programme.md#intervention-horizons)),
-  recovers actual needs from representative undertaking journeys and the
+- **The yardstick before the assessment.** The record incorporates "U1"
+  into its opening activity; the record does not define "U1". The opening
+  activity recovers actual needs from representative undertaking journeys and the
   minimum expressive and execution semantics they require, before
   surviving Core is assessed. "Do not use the historical Core
   implementation as the normative yardstick."
