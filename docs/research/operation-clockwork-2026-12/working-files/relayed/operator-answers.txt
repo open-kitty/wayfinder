@@ -1,0 +1,30 @@
+The Clockwork external assessment is valuable, and the changes resulting from its opposed review are encouraging.
+
+The distinctions between common undertaking semantics, execution realisations and independently developed consumers are aligned with our intended direction.
+
+However, please recover the original Operation Clockwork commission from the Operator or [the navigator].
+
+The current debrief appears to cover the conceptual and external comparison aspects, but does not demonstrate completion of the requested implementation archaeology:
+
+- Core's actual Mission Type interpretation and progression machinery.
+- Hard-coded lifecycle, lane, action and Mission Type semantics.
+- The distinction between RC9, current main and the Saving Grace implementation.
+- Orchestrator's actual capabilities and implementation.
+- Which reusable execution capabilities survive governance retirement.
+- Reconciliation of those findings with Keystone.
+
+Determine whether these are already being investigated by another session before commissioning additional work. Do not duplicate existing investigations.
+
+Regarding the questions:
+
+1. The conceptual and comparative reading is aligned, but it represents only part of the original commission.
+2. Delegation of an activity does not intrinsically establish a new undertaking. A separately established undertaking has its own identity, objective and applicable authority. Preserve the possibility of recursive composition without imposing it universally.
+3. Independent status consumers are intended. Preserve the open lifecycle vocabulary and the responsibilities established by Event Horizon. A presentation contract must not reintroduce incumbent lifecycle semantics as universal constraints.
+4. Distinguish architectural reference, independent contractual interoperability and officially supported integrations. No external integration commitment is made by this research.
+5. Reconcile terminology and ambiguous decision references through existing material.
+
+The qualified findings about Kestra, Garrison, Muster and Studio should be retained. In particular, Muster's static Spec Kitty adapter and its broader behavioural research capabilities should be considered separately.
+
+The existing sequencing stands: complete and reconcile the architectural research, continue the 4.0.0 qualification, and subsequently investigate external integration where justified.
+
+No new implementation, compatibility mechanism or release prerequisite is authorised.

@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-21 — Operation Clockwork: the working files kept](./2026-12-21-operation-clockwork-working-files.md)
 - [2026-12-21 — Definition continuity, execution trust and API semantics: the reference reconciled](./2026-12-21-definition-continuity-execution-trust-api.md)
 - [2026-12-21 — Operation Common Ground: the research catalogue](./2026-12-21-common-ground-catalogue.md)
 - [2026-12-21 — Unavailable provider: a transitional arrangement for 4.0.0](./2026-12-21-unavailable-provider-transitional.md)

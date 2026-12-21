@@ -60,6 +60,7 @@ separate from the session and not independent of it
 | [Implementation archaeology](./implementation-archaeology.md) | The second part of the commission: whether Core and the Orchestrator are a suitable foundation, with a comparison, a candidate model, alternatives, findings for Operation Keystone and questions for the Architect |
 | [Core and the Orchestrator as they are](./execution-traces.md) | The evidence for the second part: Core at three pinned states, four execution traces, the lifecycle representations, the Orchestrator |
 | [Debrief of the implementation archaeology](./archaeology-debrief.md) | A short reading of the second part for the Operator and [the navigator] |
+| [Working files](https://github.com/open-kitty/wayfinder/tree/main/docs/research/operation-clockwork-2026-12/working-files) | Not pages: the delegates' reports, the relayed texts as received and the two debriefs as PDF, kept as working material when the session closed |
 
 **Labels.** Each claim says what it rests on.
 
@@ -787,8 +788,9 @@ several of these and settle none.
 of the external-systems page. It made 21 findings: three it rated
 blocking, eleven substantive, two as dissent and five minor. The
 coordinating session checked the blocking findings at source and found
-all three right. The reviewer's report is a working file and is not
-committed.
+all three right. The reviewer's report is a working file. It was not
+committed when this was written and has since been kept, as written,
+among the [working files](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/working-files/reports/opposed-review.md).
 
 **What changed in response.**
 
@@ -919,10 +921,11 @@ list where the sources led".
 - **Wayfinder was read at one commit**, `cda6c10`, and by one
   inventory, which missed at least one Decided passage. Others may have
   been missed.
-- **Working files are not committed.** The inventory, the four system
-  reports, the review and the verification report are the session's
-  working files. What matters from them is on these pages with its
-  source.
+- **Working files were not committed** when this was written. The
+  inventory, the four system reports, the review and the verification
+  report are the session's working files. What matters from them is on
+  these pages with its source. They have since been kept, as written
+  and not corrected, in the [working files](https://github.com/open-kitty/wayfinder/tree/main/docs/research/operation-clockwork-2026-12/working-files) beside these pages.
 - **One session's synthesis**, made in an afternoon and substantially
   revised after one opposed review.
 - **Not read.** Core's source, beyond a listing of its tree for one
@@ -1045,9 +1048,10 @@ this section, the source record, the candidates page and the index
 entries before they were proposed. It was commissioned and briefed by
 the coordinating session and worked from that session's copy of the
 relayed texts. In its words, that makes it "a second reading, not
-independent corroboration". Its report is a working file and is not
-committed; quotations of both reviews on the candidates page are from
-their reports.
+independent corroboration". Its report is a working file; quotations
+of both reviews on the candidates page are from their reports. It was
+not committed when this was written and has since been kept among the
+[working files](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/working-files/reports/followup-review.md).
 
 **Confirmed.** The two texts on the source record differ from the
 relayed copy only by the two changes the record declares, and both

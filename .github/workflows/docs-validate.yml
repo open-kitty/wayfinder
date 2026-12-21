@@ -56,11 +56,12 @@ jobs:
           echo "$RUNNER_TEMP/doc-toolkit/node_modules/.bin" >> "$GITHUB_PATH"
 
       - name: Validate frontmatter
-        # The probe files of the research evidence are files, not pages.
-        run: dockitty-validate-frontmatter docs --exclude docs/research/operation-rosetta/probes
+        # The probe files and the working files of the research evidence are
+        # files, not pages.
+        run: dockitty-validate-frontmatter docs --exclude docs/research/operation-rosetta/probes --exclude docs/research/operation-clockwork-2026-12/working-files
 
       - name: Check internal links
-        run: dockitty-check-links docs --exclude docs/research/operation-rosetta/probes
+        run: dockitty-check-links docs --exclude docs/research/operation-rosetta/probes --exclude docs/research/operation-clockwork-2026-12/working-files
 
       - name: Check the ADR index
         run: |
