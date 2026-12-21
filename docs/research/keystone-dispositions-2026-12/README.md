@@ -649,7 +649,7 @@ gate.
 
    If so, may Wayfinder record that?
 
-   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered**: Charter honours declared integrity and selection within an activation; authority over the activation is a separate concern (section 21).
+   > **Disposition of 20 December** ([Q1 to Q4](../../context/architect-disposition-2026-12-20-keystone-q1-q4.md), as relayed): **answered in substance**: Charter honours declared integrity and selection within an activation; authority over the activation is a separate concern (section 21). The sub-question "may Wayfinder record that?" is **not answered** by the disposition and stays **open**.
 4. **Q4 (journey 6).** Does "availability is not adoption" extend to
    revisions of an adopted pack, qualifying "governance is live"? Or does
    journey 6 hold only for pinned activations, which needs several
