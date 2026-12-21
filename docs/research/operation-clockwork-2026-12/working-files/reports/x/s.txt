@@ -1,0 +1,6 @@
+1. Scheduling and triggered activation are relevant insofar as they illuminate responsibility allocation and the assessment of existing capabilities. Do not expand these into separate design undertakings.
+2. Recommend candidate relationships for each external system, preserving alternatives, dissent and uncertainty.
+3. Cloud Kitty's current arrangement is observational evidence, not a prescribed architecture.
+4. ADR-0009 is the relevant architectural reference.
+
+Preserve the qualification concerning the unavailable original commission. No external product adoption, integration or implementation is authorised.

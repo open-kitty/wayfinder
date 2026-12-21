@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "mode": "record",
+    "repo": "open-kitty/wayfinder",
+    "commit": "d8affb73a187d815d7f1de8291ad86f6e6327126",
+    "branch": "research/operation-clockwork-2026-12",
+    "pull_request": 103,
+    "pull_request_draft": true,
+    "as_of": "2026-12-20T11:57:26Z",
+    "method": "Not a window or milestone report, and the pack's collector was not run. Counts were taken by script from the research record on open-kitty/wayfinder at d8affb7 (branch research/operation-clockwork-2026-12, draft pull request #103, as of 2026-12-20T11:57:26Z) and from the opposed review's working file: 4 systems, 5 questions, 21 review findings (3 blocking, 11 substantive, 2 dissent, 5 minor)."
+  },
+  "metrics": {
+    "systems_read": 4,
+    "questions_for_architect": 5,
+    "candidate_readings": 4,
+    "review_findings": 21,
+    "review_blocking": 3,
+    "review_substantive": 11,
+    "review_dissent": 2,
+    "review_minor": 5,
+    "keystone_decisions_named": 13
+  },
+  "valid_refs": [
+    "#103"
+  ]
+}
