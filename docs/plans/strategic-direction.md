@@ -182,7 +182,10 @@ Engineering progress approves nothing.
   intended design, not a limitation (interview, answer 5). Charter's
   ADR-0085, of 5 December 2026, now agrees: governance is live unless the
   active charter pins a version, as the operator's choice; it supersedes
-  ADR-0033 d7 (evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted). The service as
+  ADR-0033 d7. *Since 21 December 2026*, read with Keystone ruling Q4
+  (**Decided**): publishing a revision does not adopt it, and the
+  consumer's update preference decides; "live" is one such preference
+  ([Charter domain](../architecture/domain/charter-domain.md#evolution-and-applicability)) (evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted). The service as
   built does not yet honour a pin (evidence: the
   [consolidated research transfer](https://github.com/open-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
   section D). Being able to reconstruct what applied to earlier work is a

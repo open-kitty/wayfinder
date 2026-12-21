@@ -106,7 +106,10 @@ ruling on First Light first recorded this as a limitation. The Architect has
 since chosen "Intended: governance is live" from the options put
 (interview, answer 5). Work in flight sees the change. A fingerprint of the
 governing set changes on an update, which lets a consumer notice; that is an
-experimental mitigation, not a guarantee.
+experimental mitigation, not a guarantee. *Since 21 December 2026*, read
+with Keystone ruling Q4 (**Decided**): publishing a revision does not adopt
+it, and the consumer's update preference decides
+([Charter domain](../architecture/domain/charter-domain.md#evolution-and-applicability)).
 
 Being able to say what applied to earlier work is a second capability
 beside live governance, not an alternative to it

@@ -143,3 +143,20 @@ version? The handover mandates notice but no notification service."
 
 **Answered:** "Charter's to decide". As offered: "Wayfinder records only
 the guarantee; the mechanism is wholly Charter's."
+
+## 9. The R-1 heading of 14 December is superseded
+
+> [!NOTE]
+> Given in a different session: the session landing pull request 123
+> (`session_019C2Tk53DTh9D7u6SzgbjoQ`), on 21 December 2026, through its
+> question tool, after review at landing found that the roadmap marked a
+> third statement superseded on the strength of answer 7.
+
+**Asked.** "Your answer 7 superseded two sentences. #123 also marks the
+roadmap R-1 heading of 14 Dec ('The Legacy release and the successor
+integration are distinct undertakings') as superseded 'for Core', citing
+answer 7, and narrows 'capability before integration' to 'for Core'. Is
+the R-1 heading superseded too?"
+
+**Answered:** "Yes, superseded". As offered: "Record it as your ruling
+now, in this landing session."

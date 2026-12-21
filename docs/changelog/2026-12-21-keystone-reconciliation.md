@@ -71,8 +71,10 @@ engineering decisions".
   collaborations also carry answers 5 and 8.
 - **The [glossary](../context/glossary.md)**: executable definition,
   override and enhancement, authored integrity, required presence, the
-  three version facts, governance provider, incumbent and interim; a
-  table of identifiers that repeat across registers.
+  three version facts, governance provider, incumbent and interim,
+  dependency specificity, temporary adaptation, communicative purpose,
+  and how "[the Architect's delegate]" renders "K4"; a table of
+  identifiers that repeat across registers.
 - **The [roadmap](../plans/roadmap.md)**: section 1 read with D1,
   ruling Q5 (bounding E7-D4, answer 6) and D9, with "capability before
   integration" and the Legacy release's separate track marked
@@ -105,3 +107,37 @@ KD10 (release archives and version identity, partly informed), KD11
 for packs) and KD13 (an incomplete or unreadable offering, partly
 informed). Who notifies an upstream revision, and how, is not open in
 Wayfinder: it is Charter's to decide (answer 8).
+
+## Review at landing
+
+Two reviews at landing: an opposed review of authority and fidelity
+(architect-alphonso) and a consistency review (curator-carla). Both found
+the ADR and approval boundaries held: no decision text or status changed,
+nothing marked accepted or active (LAND-WITH-REMEDIATION). Text-only
+fixes:
+- the roadmap's R-1 heading of 14 December was marked superseded "for
+  Core" on the strength of answer 7, which names two other sentences. The
+  Architect ruled it superseded in the landing session; the ruling is
+  recorded as section 9 of the [answers record](../context/architect-answers-2026-12-21-keystone-reconciliation.md#9-the-r-1-heading-of-14-december-is-superseded),
+  and the "for Core" narrowing of "capability before integration" is
+  dropped, as answer 7 is unqualified;
+- readings presented as decisions are labelled as Wayfinder's: D7 on
+  D-3a (whose key-ownership half D7 defers), the event record's
+  authority under D8, and how D3 changes contextual governance;
+- the roadmap's Sequencing row marks its earlier "with Operation Saving
+  Grace" as qualified by D8;
+- ADR-0007's pointer note keeps to section 1, as answer 2 authorises;
+- the ADR index states the rule once: an Accepted record's decision text
+  and status are never edited, and dated pointer notes under Status are
+  added only on the Architect's authorisation (confirmed by the Architect
+  in the landing session); the overview "summarises" the direction;
+- dated pointers where text was left stale: Keystone ruling Q4 on
+  "governance is live" (strategic direction, Charter integration
+  dependencies, collaboration catalogue), answer 7 on "capability before
+  integration" (candidate realisations) and the 4.0 line's own track
+  (methodology), answer 6 on E-D4 (open decisions), and A2 on the
+  release-planning assumption;
+- the context index row covers all nine answers.
+
+In the landing session the Operator confirmed the consolidated handover
+and the answers record as his, as Architect.

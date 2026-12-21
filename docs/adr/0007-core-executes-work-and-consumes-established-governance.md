@@ -94,7 +94,7 @@ distinct, and the record keeps them so:
 >   usable. A recorded executable definition may permit progression
 >   without a fresh call to Charter where no applicable obligation
 >   requires one. Richer continuation policy is deferred.
-> - **Section 1 and "Not decided here"** with D8: Core is to become a
+> - **Section 1** with D8: Core is to become a
 >   non-preconfigured executor of supplied definitions, judging only the
 >   definition's declared completion conditions; the realisation is
 >   assessed after Saving Grace and is not a 4.0.0 condition

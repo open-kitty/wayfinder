@@ -12,8 +12,10 @@ kind: Hub
 
 An ADR's decision status is in its `## Status` section; its `doc_status` is the
 document lifecycle. A record is accepted only as described in
-[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md). Accepted
-records are immutable: supersede, never edit. New records start from the
+[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md). An
+Accepted record's decision text and status are never edited: supersede it
+instead. The one exception is a dated pointer note under its Status, added
+on the Architect's authorisation. New records start from the
 [template](./template.md).
 
 | ID | Title | Status | Date |
@@ -30,7 +32,8 @@ records are immutable: supersede, never edit. New records start from the
 | [0010](./0010-a-qualified-jvm-journey-on-every-supported-os-native-distribution-optional.md) | ADR-0010: A qualified JVM journey on every supported OS; native distribution optional | Accepted | 2026-12-19 |
 | [0011](./0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md) | ADR-0011: Product composition, provisioning and the Core 4.0.0 boundary | Proposed | 2026-12-19 |
 
-Accepted records are not edited. Later direction reaches a record through
-dated pointer notes under its Status, which a reader reads, with the page
-each names, before acting on the record. The current direction is stated
-on the [architecture overview](../architecture/README.md#the-direction-in-brief).
+An Accepted record's decision text and status are not edited. Later
+direction reaches a record through dated pointer notes under its Status,
+added on the Architect's authorisation, which a reader reads, with the
+page each names, before acting on the record. The current direction is
+summarised, with links to its sources, on the [architecture overview](../architecture/README.md#the-direction-in-brief).
