@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: patterns and anti-patterns"
-description: The candidate patterns and anti-patterns recorded by Operation Common Ground, CG-PAT-001 to CG-PAT-014, with their evidence, counterexamples and standing. Research evidence, not guidance.
+description: "Candidate patterns and anti-patterns of Operation Common Ground, CG-PAT-001 to 014, with evidence, counterexamples and standing. Research evidence, not guidance."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context

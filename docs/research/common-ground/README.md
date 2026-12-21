@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Common Ground: research catalogue"
-description: A catalogue of the architectural patterns and anti-patterns, failure mechanisms, causal models, remediations, experiments and hypotheses recorded by Operation Common Ground, cross-linked with Wayfinder's investigations. Research evidence, not guidance.
+description: "Operation Common Ground's research catalogue: patterns, failure mechanisms, causal models, remediations, experiments and hypotheses. Research evidence, not guidance."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context

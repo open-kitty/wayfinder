@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: experiments, findings and open hypotheses"
-description: The Common Ground experiment register, the findings of investigations already on Wayfinder, open hypotheses, open questions and the claims that need first-hand validation before they are cited as fact. Research evidence, not guidance.
+description: "Common Ground experiments, related findings, open hypotheses and questions, and claims to validate before citing as fact. Research evidence, not guidance."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
