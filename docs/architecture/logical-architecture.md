@@ -852,6 +852,19 @@ How a consumer behaves towards an established governance provider
 | Operation requires unavailable input | Refuse that operation under current integration semantics. |
 | Unrelated operation or recovery | Remain usable. |
 
+**Transitional, for Core 4.0.0** (**Decided**,
+[the Architect's disposition of 21 December 2026](../context/architect-disposition-2026-12-21-unavailable-provider-transitional.md)).
+Core #8334's qualified behaviour is retained for 4.0.0 "as an explicitly
+transitional arrangement". It differs from the table: when an established
+provider is unavailable, Core continues under `report`, where the table
+says to refuse an operation that requires the unavailable input.
+Continuing so "does not establish governance adherence when required
+governance information could not be obtained", and no fallback governance
+mechanism or additional release prerequisite follows from it. The table
+above stays the intended direction. Core's own record of the arrangement
+(the Saving Grace specification, FR-017) is cited by reference and was not
+verified from here.
+
 - Connection, discovery and credentials are the consumer's configuration.
   "A pointer locates a provider/activation; it does not intrinsically
   authorise a governance exemption." Core "owns operational failure
