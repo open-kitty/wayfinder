@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('21 Dec · Keystone gaps: rulings', 'context/architect-rulings-2026-12-21-keystone-gaps'),
         page('20 Dec · Keystone Q1–Q4, as relayed', 'context/architect-disposition-2026-12-20-keystone-q1-q4'),
         page('20 Dec · Keystone × Clockwork: commission', 'context/architect-commission-2026-12-20-keystone-clockwork'),
         page('20 Dec · Keystone D1–D4, as relayed', 'context/architect-disposition-2026-12-20-keystone-d1-d4'),
@@ -385,6 +386,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-21 Keystone gap rulings', 'changelog/2026-12-21-keystone-gap-rulings'),
     page('2026-12-20 Keystone Q1 to Q4', 'changelog/2026-12-20-keystone-q1-q4'),
     page('2026-12-20 Keystone D1 to D9', 'changelog/2026-12-20-keystone-d1-d4'),
     page('2026-12-20 Keystone × Clockwork handover', 'changelog/2026-12-20-keystone-clockwork-handover'),

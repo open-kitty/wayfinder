@@ -448,6 +448,20 @@ Q5 is pending. The research's
 names what these supersede and the contract gaps that remain; they are
 Charter's.
 
+**Decided** on 21 December 2026
+([the Architect's rulings on the six gaps](../context/architect-rulings-2026-12-21-keystone-gaps.md),
+relayed and confirmed first-hand):
+- **A:** "The winner is the holder that builds on every other holder
+  (depends_on ∪ parent_pack), subject to inherited integrity. Unordered
+  holders are a contest settled only by an overrides entry from a common
+  dependent. No depth or order tie-breaks."
+- **B:** "The required-presence floor is the union across the closure."
+- **C:** "'Modified since registered' is derived on read; restoring the
+  release is allowed; granular writes return activationsAffected; then
+  #818's level guard is retired."
+
+Still open: "Proving the upstream release (#773 digest) waits"; Q5 to Q8.
+
 The full reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition),
 and the proposed durable record is
