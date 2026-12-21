@@ -2,7 +2,7 @@
 title: Qualities, invariants and guarantees
 description: Design qualities D-01 to D-27, semantic invariants I-01 to I-08, and the four practicable guarantees with their common condition, responsible parties and breach tests.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, guarantees, invariants, desiderata, intended-architecture]
@@ -326,6 +326,22 @@ legitimate answer. The conflict is surfaced to someone entitled to judge.
 It is not resolved silently by the actor it binds. An answer from a copy
 names the copy's revision and does not claim currency. Establishing what
 applies is never a finding that it was complied with.
+
+*Since 21 December 2026.* For the material composed from packs within
+an adopted closure, precedence and the required-presence floor are now
+stated (**Decided**,
+[consolidated handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone ruling Q1;
+[rulings A and B](../../context/architect-rulings-2026-12-21-keystone-gaps.md);
+read on [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
+Two holders of which neither builds on the other are a contest, settled
+only by an explicit override from a common dependent; unsettled, it is
+surfaced and not resolved by depth or order, and what applies on that
+point is "not established". Combination and precedence across contexts are
+still the open decision linked above. "How strongly" is read with
+Keystone D6: force comes from adoption and applicability, not from an
+author's label
+([five normative concerns](./knowledge-establishment-and-guidance.md#five-normative-concerns)).
 
 *Breach test.* An actor was bound by an expectation it could not have
 found; or two askers about the same work at the same reference received

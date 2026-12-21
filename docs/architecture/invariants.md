@@ -2,7 +2,7 @@
 title: Guarantees and invariants
 description: The invariants INV-01 to INV-13 as they bind the logical architecture, each marked Decided or Candidate, with the four practicable guarantees that qualify them.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [invariants, guarantees, register]
@@ -74,6 +74,14 @@ phases, lifecycle states or organisational levels. Such names belong to
 whoever defines an arrangement or a Mission Type, and to presentation.
 *Upheld by:* coordinating work. *Serves:* QA-01, QA-09.
 
+> Note, 21 December 2026: **Decided** for Core's executor
+> ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), Keystone D8, confirmed first-hand): it "must not infer
+> undertaking semantics from hard-coded Mission Type, step or state
+> identifiers", and its future state machine has no preconfigured
+> software-development methodology. For coordination generally the
+> invariant stays **Candidate**. See
+> [definition-driven execution](./domain/operational-coordination.md#definition-driven-execution).
+
 ### INV-02 Charter determines what applies
 
 **Decided** in two respects (disposition, Decision 1 and section 3.2): what
@@ -103,6 +111,21 @@ contexts combine is
 *Upheld by:* establishing what applies; coordinating work. *Serves:*
 QA-02, QA-09. *Guarantee:*
 [applicable expectations](./domain/guarantees.md#applicable-expectations).
+
+> Note, 21 December 2026 ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), confirmed first-hand):
+> **Decided** by Keystone D8, an executable definition carries steps,
+> progression, lifecycle states, transitions and terminal outcomes,
+> guards, actions and completion conditions, not only the four things
+> named above. **Decided** by Keystone D7, where no provider is
+> established, operation is "ordinary ungoverned operation", on
+> explicitly supplied definitions (ADR-0007, section 2): "Charter
+> determines what applies" holds where a provider is established. Where
+> an established provider is unavailable, that is reported and never
+> read as absence. Adopting a new revision of guidance does not swap the
+> recorded definition of running work (Keystone ruling Q4). See
+> [definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)
+> and
+> [contracts and the direction of adaptation](./logical-architecture.md#contracts-and-the-direction-of-adaptation).
 
 ### INV-03 Derived representations do not compete with authoritative information
 
@@ -231,7 +254,9 @@ The meaning of a concept, and the guarantees intended for it, are
 established where the domain responsibility lies. A component is
 authoritative for the technical interface and transport contracts it
 publishes and for its internal design. **Candidate:** the meanings are
-stated in Wayfinder. Owning an
+stated in Wayfinder (*since 21 December 2026* **Decided**: "Wayfinder
+describes intended domain semantics and collaboration contracts",
+Keystone D1, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). Owning an
 envelope, a schema or a delivery mechanism does not confer authority over
 the meaning carried. Wayfinder holds no technical contract. The kinds are
 set out under

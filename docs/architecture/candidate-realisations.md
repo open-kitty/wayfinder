@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -83,6 +83,21 @@ The diagram is logical. It names who decides and who records, not calls,
 transports or process boundaries. The adaptation of the request to the
 performer's native form is left out for brevity.
 
+> Note, 21 December 2026: two points of this design are read with the
+> [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)
+> (**Decided**, confirmed first-hand). Keystone D8: the executor "maintains
+> operational state" and owns the operational decision, and Events
+> "validates record continuity, not transition legality"; so "the event
+> record is the authority for where the Mission stands" is read as the
+> record of the progression facts the executor decided, not as an
+> authority over lifecycle legality. Keystone D7: "A recorded executable
+> definition may permit progression without a fresh Charter call if no
+> applicable obligation requires one"; so steps 2 and 3 of the diagram
+> are not a call on every progression. The current direction is on
+> [definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)
+> and the D7 table on
+> [contracts and the direction of adaptation](./logical-architecture.md#contracts-and-the-direction-of-adaptation).
+
 ## The lifecycle interpreter
 
 The interpreter runs configuration-defined state machines. The lifecycle of
@@ -153,7 +168,15 @@ dedicated operational module. This is not a decision to create another
 service." The full allocation, and what is ruled out, is on
 [operational coordination](./domain/operational-coordination.md#transition-authority).
 
-That the interpreter is the mechanism stays a candidate realisation. What
+That the interpreter is the mechanism stays a candidate realisation.
+*Since 21 December 2026*, for Core's executor only, a non-preconfigured,
+definition-driven state machine is the direction (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone D8, read with
+[answer 4](../context/architect-answers-2026-12-21-keystone-reconciliation.md#4-d8-the-executor-judges-the-definitions-conditions)):
+the executor judges only the definition's declared completion conditions,
+and fulfilment of the Objective stays with the accountable party.
+Elsewhere coordination stays mechanism-neutral (ADR-0005, decision 1),
+and this page's event mediation stays a candidate. What
 the research [observed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-event-horizon/README.md)
 of today's implementations against the boundary test is evidence, not
 part of this design.
@@ -427,12 +450,12 @@ for are on the
 | Responsibility | Carried today by | Reading |
 |---|---|---|
 | **R1 Authoring and maintaining** | Pack authors in Open Packs, and any organisation for its own packs. 19 packs, all for software work (*read*); a practice's purpose, applicability and remedies sit partly in relationship reasons and prose nothing evaluates (*relayed*) | **Adapt**, in content: a practice should be understood from itself |
-| **R2 Representing and offering** | The pack form (schemas owned by Charter), Open Packs as one publisher, registration in the Charter service. No released version of either pairing (*read*) | **Retain** the division. **Adapt**: a named, paired release |
+| **R2 Representing and offering** | The pack form (schemas owned by Charter), Open Packs as one publisher, registration in the Charter service. No released version of either pairing (*read*) | **Retain** the division. **Adapt**: a named, paired release. *Since 21 December 2026* (**Decided**, Keystone D3 and rulings Q2 and C, [composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)): whole-pack registration is the default write and granular edits stay for authoring and hotfixes; registering a conforming offering needs no reclassification, and built-in, organisational and personal designations decide nothing |
 | **R3 Discovering and assessing** | Pack files and generated pack pages; the service's offering reads (*read*) | **Retain**; R1 limits it |
 | **R4 Selecting and composing** | Presets in packs; a consumer's interview; a dry run of a write (Charter ADR-0081, *read*). No selection apart from its activation (*dated*, *relayed*) | **Compose**: a dry run with the tension read gives the consequences of a selection (X-75) |
 | **R5 Adopting** | Activation management in the Charter service, as intended authority (Charter ADR-0084, *read*); Core's activation ledger, as operational authority today (*relayed*). No decider or basis on an activation, no history of one (*read*, *relayed*): G-K3 is not yet served; G-K11 is, by ADR-0084 | **Retain** as intended authority. **Introduce**: a stated decider and basis; the record's own history. No operational authority moves |
-| **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally. The code reads only its arguments; the register and pack store enter through two ports (*relayed*). Keyed by Mission Type and action (*read*). A proposed revision answers the same walk for any combination of Mission Type, action, profile and environment, none required, and keeps the keyed read as an entry point to it (evidence: spec-kitty-charter `docs/adr/0088-a-charter-is-consulted-without-a-mission.md` at `b04bc71`, *Proposed*) | **Retain** the mechanism. **Adapt** what the question may state, so that no Mission Type is needed ([Operation Open Door](../context/architect-direction-2026-12-15-operation-open-door.md), **Decided**), and what the answer says of each item. **Introduce**: a way to resolve without the register |
-| **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen |
+| **R6 Resolving** | Deterministic resolution in the Charter service; Core's own resolution, operationally. The code reads only its arguments; the register and pack store enter through two ports (*relayed*). Keyed by Mission Type and action (*read*). A proposed revision answers the same walk for any combination of Mission Type, action, profile and environment, none required, and keeps the keyed read as an entry point to it (evidence: spec-kitty-charter `docs/adr/0088-a-charter-is-consulted-without-a-mission.md` at `b04bc71`, *Proposed*) | **Retain** the mechanism, deterministic resolution, but not its level-based precedence or floor: *since 21 December 2026* those are incumbent, not intended (**Decided**, Keystone ruling Q1 and rulings A and B, [composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs); Charter implements them). **Adapt** what the question may state, so that no Mission Type is needed ([Operation Open Door](../context/architect-direction-2026-12-15-operation-open-door.md), **Decided**), and what the answer says of each item. **Introduce**: a way to resolve without the register |
+| **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen. *Since 21 December 2026* (**Decided**, [ruling C](../context/architect-rulings-2026-12-21-keystone-gaps.md)): a locally modified pack does not pass as an unchanged release ("modified since registered", derived on read, with restoring the release allowed, is Charter's realisation); proving that a pack is the upstream release (#773's digest) waits. Keystone ruling Q8 adds the authored-against version of dependent material, kept apart from the permitted range and the selected revision |
 | **R8 Using what applies** | Generated clients, Core, a person reading. A Java client generated from the published contract (*read*); Core does not consume the service (*relayed*) | Per consumer, in the research page |
 | *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service. In Core, a provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four; six of fourteen consumer commands are shims to the command line, and projected agent profiles carry a name, a description, roles, purpose and focus only (*relayed*: a research agent's static reading of `open-kitty/spec-kitty` at `341cb19158` on 16 December 2026, partly re-read by the session that reported it: [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)) | **Retain** the separation from the neutral answer, and the mechanism that knows each harness. Shims and pointers are legitimate (D2). **Adapt** where mediation is compulsory without need: what is delivered should be usable without the coordinating command line where a contributor can consume the capability directly, in proportion, and say what it left out (D4) ([harness adaptation](./logical-architecture.md#harness-adaptation)). Preparing, provisioning and composing may share an implementation (D3); product composition is not thereby Core's, and is not a responsibility of the Core execution engine ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)). The bounds are **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md)); the assessment is a reading, not a decision |
 
@@ -464,7 +487,14 @@ not established causation".
 
 **Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
 approach as the intended target architecture. This does not prohibit
-justified temporary transition mechanisms." The revised rulings also
+justified temporary transition mechanisms."
+*Since 21 December 2026* that allowance is narrowed (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone ruling Q5 and D7): workarounds and failover mechanics are not
+wanted; a narrow temporary adaptation needs demonstrated necessity and
+utility, preserves the provider's authority, names the actual defect and
+is retired when a corrected release is adopted, and never becomes "a
+second implementation of applicability, standing, combination or
+validation". No shadow resolver or fallback governance engine. The revised rulings also
 refine N1: "Preserve reviewable and attributable governance changes,
 including the Git-based PR-review journey. Distinguish proposals,
 established governance and historical evidence. A committed export is a
@@ -487,7 +517,8 @@ the Architect's authorisation. The release planning assumption is unchanged.
 
 Interpretation, not ratified. A proxy or shadow beside the consumer's own engine
 is AA-3 in standing form: retired as a target by decision, not prohibited as a
-bounded transition. AA-1 and AA-2 are what "independently useful and qualified"
+bounded transition (since 21 December 2026, only within the narrow
+adaptation Keystone ruling Q5 allows, above). AA-1 and AA-2 are what "independently useful and qualified"
 asks for first; AA-5, executed in increments, is the shape the direction gives
 to integration; AA-4 and AA-6 are ways of cutting increments. AA-6 was first
 proposed on a relayed reading of Core that has since been corrected, and is

@@ -1660,3 +1660,48 @@ relayed:
 2. then the retirement of #818's guard;
 3. then A and B;
 4. gaps 4 and 5 on demand.
+
+## 27. Since 21 December: the rulings Q1 to Q8, and the reference
+
+> [!NOTE]
+> **Added on 21 December 2026**, under Spec Kitty Op
+> `01MABKV5KSV0HN5CQ20FEBENE7` (architect-alphonso). This research is
+> kept as written; this section only says where its questions now stand
+> and where the current direction is stated.
+
+**What answered them.**
+- The [consolidated handover of 21 December](../../context/architect-handover-2026-12-21-keystone-consolidated.md)
+  gives rulings Q1 to Q8 on section 9's questions, confirmed first-hand as
+  the Architect's direction. Q5 is no longer pending: "Correct the
+  authoritative provider; do not rebuild it in a consumer", with a narrow
+  temporary adaptation only by demonstrated necessity. Section 3.1 is read
+  with it.
+- The [Architect's answers of the same day](../../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+  answer 1, settle section 24 item 4 **against** this page's reading of
+  ruling A: a whole replacement is an explicit override naming its target
+  and authored-against version, and "A bare same-id redefinition in a
+  dependent is refused or surfaced, not silently winning".
+
+**Where the current direction is stated.** Not here. Pack composition is on
+[composing packs](../../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs);
+contracts, unavailable governance and addressing on the
+[logical architecture](../../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation);
+execution on
+[definition-driven execution](../../architecture/domain/operational-coordination.md#definition-driven-execution).
+
+**Questions of Part II, as this session reads them** (*a reading, not a
+decision*):
+- Settled in substance: Q12 (D8: no presumed preservation), Q15 for now
+  (D7), Q16 (D9; ADR-0007 condition 4 carries a pointer).
+- Mostly settled: Q9 (the state-machine direction is for Core's executor;
+  a Governed Operation may need no definition, by answer 4), Q13 (actions
+  are declared apart from their implementation; trust in pack-supplied
+  code stays open).
+- Partly answered: Q10, by answer 4 (the executor judges only the
+  definition's completion conditions; the shared terminal outcomes stay
+  open).
+- Open: Q11, Q14, Q17 (with KD11).
+
+**Still open from section 24 and 26:** which of two settling overrides
+prevails; #773's proof of the upstream release; deactivating an
+extendable artefact (Charter's); how an upstream revision is notified.

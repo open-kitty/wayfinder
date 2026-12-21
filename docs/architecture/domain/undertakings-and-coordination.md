@@ -2,7 +2,7 @@
 title: Undertakings and coordination arrangements
 description: An Undertaking is the pursuit of an Objective within an established scope, apart from how it is coordinated; arrangements, their characteristics and Mission Types.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, undertaking, operational-coordination, mission, governed-operation, mission-type, intended-architecture]
@@ -192,6 +192,12 @@ Three things hold for every arrangement:
   event-mediated execution is a candidate interaction mechanism. Neither is
   a foundation that every arrangement must rest on. One candidate design is
   described under [candidate realisations](../candidate-realisations.md).
+  *Since 21 December 2026:* for Core's executor, a non-preconfigured,
+  definition-driven state machine is the direction (**Decided**, Keystone
+  D8, read with ADR-0005 as the
+  [Architect's answers](../../context/architect-answers-2026-12-21-keystone-reconciliation.md)
+  say); for arrangements in general the mechanism stays open
+  ([definition-driven execution](./operational-coordination.md#definition-driven-execution)).
 
 ## Characteristics that vary independently
 
@@ -243,6 +249,15 @@ applicable governance
 It is advisory unless governance requires it. A recipe does not become
 binding by being used often. Holding and offering Mission Types is part of
 the [Charter domain](./charter-domain.md).
+
+Where a Mission Type is run by an executor, it is run in executable
+form: an *undertaking definition*, carrying steps, progression, lifecycle,
+guards, actions and completion conditions, which the executor interprets
+and does not infer from names (**Decided**, Keystone D8 and the
+[Architect's answer 4 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#4-d8-the-executor-judges-the-definitions-conditions)).
+The term names that definition, not the Undertaking, and a Governed
+Operation may need none
+([definition-driven execution](./operational-coordination.md#definition-driven-execution)).
 
 Nor is a recipe a prerequisite for asking what applies. A Mission Type
 and its step are contextual inputs to that question, stated when one is

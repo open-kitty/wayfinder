@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -22,6 +22,9 @@ related:
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
   - context/architect-ruling-2026-12-18-installer-placement
   - adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary
+  - context/architect-handover-2026-12-21-keystone-consolidated
+  - context/architect-rulings-2026-12-21-keystone-gaps
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 sidebar:
   order: 2
 ---
@@ -59,6 +62,14 @@ decision first are listed [apart](#left-to-solution-design). No open
 decision holds up remediation or release work, and nothing here proposes a
 cutover: intended architectural authority is not current operational
 authority.
+
+*Since 21 December 2026.* The
+[consolidated Keystone handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+the [rulings A to C](../context/architect-rulings-2026-12-21-keystone-gaps.md)
+and the [answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md)
+of that day, each confirmed first-hand, decide several entries here in
+whole or in part. Each affected entry carries a dated note, and keeps
+its earlier text or says where it is.
 
 ## Decided in direction, with a residue for solution design
 
@@ -283,6 +294,17 @@ entry (Q7); the
 [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/establishment-by-interview-2026-12/README.md),
 section 9, sorts its propositions for separate assessment.
 
+*Since 21 December 2026* (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone D9, confirmed first-hand). "Project-authored material is
+legitimate through Charter's ordinary offering, registration and
+establishment mechanisms. Manual registration and activation of
+conforming independently authored material is sufficient for the
+present release direction." Core's synthesiser or interview, a special
+project-pack representation, compatibility translation and automated
+legacy-governance migration are not 4.0.0 prerequisites; Charter #452 is
+to be reconsidered against this. "The interview is an instrument, not a
+domain concept."
+
 Sources: the records above; ADR-0007, Not decided here; the
 [Bring Down the House findings](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bring-down-the-house/findings.md),
 D-6; the governance-responsibility-transfer research, R-6.
@@ -406,61 +428,53 @@ product composition is the spec-kitty repository's product-level role,
   Distinguish compulsory embedded governance from the provisioning of an
   externally authored pack" (B5): Charter's to carry out.
 
-**Decided** on 20 December 2026
-([Keystone dispositions, D3](../context/architect-disposition-2026-12-20-keystone-d1-d4.md),
-as relayed): "A pack is a pack." The built-in, organisational and
-personal designations "must not intrinsically determine" mutability,
-ownership, authority, access permissions, registration behaviour,
-precedence, governance resolution or eligibility for activation; "An
-authorised provisioning operation may legitimately install, replace or
-retire a pack whose ordinary consumer operations are read-only." Wayfinder's
-reading (not part of the decision): this answers B5's instruction to review Charter ADR-0065 D3 in direction; the
-reconciliation of ADR-0065 D3, #773 and #818 is Charter's. The
-[reconciliation research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md)
-finds two guarantees the level carries today, cross-level precedence and
-the preset must-have floor, and asks the Architect what carries them
-instead (its Q1 to Q3).
+**Decided** on 20 and 21 December 2026, and consolidated on
+[composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs),
+which is where the current direction is read: "A pack is a pack"
+(Keystone D3); precedence by declared dependency, not by pack
+classification, subject to authored integrity (Keystone ruling Q1, with
+ruling A); authored integrity as open, extendable or locked (ruling Q3);
+the required-presence floor as the union across the closure (ruling B);
+whole-pack registration as the default write, with granular edits kept
+and a locally modified pack never passing as an unchanged release
+(ruling Q2, with ruling C); availability of a revision is not its
+adoption (ruling Q4); replacement, enhancement and granular edit kept
+apart, with the authored-against version (ruling Q8); and a whole
+replacement only by an explicit override, so that a bare same-id
+redefinition does not silently win (answer 1). Sources: the
+[dispositions on D1 to D4](../context/architect-disposition-2026-12-20-keystone-d1-d4.md)
+and [on Q1 to Q4](../context/architect-disposition-2026-12-20-keystone-q1-q4.md)
+of 20 December, as relayed; the
+[consolidated handover of 21 December](../context/architect-handover-2026-12-21-keystone-consolidated.md)
+(D1 to D9, Q1 to Q8), the
+[rulings A to C](../context/architect-rulings-2026-12-21-keystone-gaps.md)
+and the
+[answers of the same day](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+each confirmed first-hand. Incumbent level-based guards, including
+Charter #818's, are transitional implementation, not domain
+requirements; the reconciliation of Charter ADR-0065 D3, #773 and #818
+is Charter's.
 
-**Decided** on 20 December 2026
-([dispositions on Q1 to Q4](../context/architect-disposition-2026-12-20-keystone-q1-q4.md),
-as relayed), answering those questions:
-- Q1: "Use ordinary dependency-chain specificity rather than a fixed
-  hierarchy of pack classifications"; "A dependent pack cannot acquire
-  permission to override an artefact that an upstream pack has
-  protected".
-- Q2: "Whole-pack registration is the default means of registering,
-  installing and distributing packs"; granular modification "must remain
-  possible"; "A locally modified pack should not misrepresent itself as an
-  unchanged upstream release".
-- Q3: "Recover and preserve the established integrity levels rather than
-  introducing a replacement governance hierarchy", and "Authority over establishing or changing the activation itself is a
-  separate concern".
-- Q4: "Availability does not imply adoption. This principle also applies
-  to newly published revisions"; "The consumer determines its update
-  preference".
-
-The handover's required reconciliation (its §8.6, not itself headed as a
-disposition) asks to "Treat incumbent level-based guards, including those
-introduced or retained through Charter #818, as transitional
-implementation rather than enduring domain requirements".
-Q5 is pending. The research's
+*Since 21 December 2026.* This entry once quoted the records of
+20 December and rulings A to C in full, and read "Q5 is pending" and
+"Still open: … Q5 to Q8". Keystone rulings Q5 to Q8 are now decided in
+the handover; the earlier text is in this page's history, and the
+research's
 [Part III](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#part-iii-the-dispositions-on-q1-to-q4-reconciled)
-names what these supersede and the contract gaps that remain; they are
-Charter's.
+stands as written.
 
-**Decided** on 21 December 2026
-([the Architect's rulings on the six gaps](../context/architect-rulings-2026-12-21-keystone-gaps.md),
-relayed and confirmed first-hand):
-- **A:** "The winner is the holder that builds on every other holder
-  (depends_on ∪ parent_pack), subject to inherited integrity. Unordered
-  holders are a contest settled only by an overrides entry from a common
-  dependent. No depth or order tie-breaks."
-- **B:** "The required-presence floor is the union across the closure."
-- **C:** "'Modified since registered' is derived on read; restoring the
-  release is allowed; granular writes return activationsAffected; then
-  #818's level guard is retired."
+**Still open on pack composition.**
 
-Still open: "Proving the upstream release (#773 digest) waits"; Q5 to Q8.
+- which of two settling explicit overrides prevails (not decided by
+  ruling A or answer 1);
+- proving that a registered pack is the upstream release (#773's digest:
+  "waits", ruling C);
+- deactivating an `extendable` artefact (Charter's sources disagree;
+  Charter's to resolve);
+- whether dependency order also decides preset precedence, and whether
+  ruling B's union reaches presets that were never applied;
+- who is notified of an upstream revision, and how (ruling Q8 asks for
+  notice; its realisation is Charter's and is not verified to exist).
 
 The full reading is on
 [candidate realisations](../architecture/candidate-realisations.md#the-intended-product-composition),
@@ -552,6 +566,18 @@ can change under running work is a realisation choice; the wording of
 [INV-02](../architecture/invariants.md#inv-02-charter-determines-what-applies)
 depends on it.
 
+*Since 21 December 2026* (**Decided**, in part,
+[consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone rulings Q4 and D8). "Automatic adoption of guidance does not by
+itself authorise swapping a running undertaking's recorded executable
+definition" (Q4), and D8 asks to "preserve operational integrity,
+recorded-definition continuity and relevant governance obligations".
+So adopting a new revision of guidance does not change the definition
+running work is interpreted against; whether an authorised decision may
+move running work to a new definition, and how, is still open, and is
+reconciled with Clockwork
+([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+
 ### What a qualified JVM journey promises
 
 **Decided:**
@@ -582,9 +608,20 @@ governance-transfer research put R-1 to R-8
 ([research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#6-decisions-reserved-for-the-architect)).
 Where each stands:
 
-- **Open for the Architect.** D-3a (R-3): is "continue or refuse when
-  the provider cannot be asked" stated per project or per operation, and
-  who owns the key that states it? The behaviour is decided, in that it
+- **Answered in substance on 21 December 2026.** D-3a (R-3): is
+  "continue or refuse when the provider cannot be asked" stated per
+  project or per operation, and who owns the key that states it?
+  Keystone D7 answers it per operation
+  ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+  D7, confirmed first-hand): an operation that requires unavailable input
+  is refused, unrelated and recovery operations remain usable, a pointer
+  "does not intrinsically authorise a governance exemption", and richer
+  authorised continuation policy is deferred "until a concrete need
+  establishes it"; connection and credentials are consumer
+  configuration, with no universal pointer schema. The table is on
+  [contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation).
+  *Before 21 December* this item read "Open for the Architect", and
+  continued: the behaviour is decided, in that it
   "depends on the applicable obligation and on the operation"
   (ADR-0007, section 3); the form is not. The research recommends
   refusing only hand-offs that need the provider now, and a per-operation
@@ -609,6 +646,12 @@ Where each stands:
   integrated ecosystem provisioning and an installer are not release
   prerequisites; Events service integration "is successor work and does
   not gate 4.0.0". That R-1 is not answered by these.
+  *Since 21 December 2026* it is answered in substance by Keystone D8
+  ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+  D8, confirmed first-hand): definition-driven execution is a candidate
+  sequence that follows Saving Grace and the current 4.0.0 Charter
+  qualification, and "is not a new 4.0.0 gate"
+  ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
 - **D-5 is Operation Saving Grace's**, by ADR-0007 section 6: how the
   client reaches Core's distribution.
 - **Proposed as the components', for the Architect to confirm.** ADR-0007
@@ -697,7 +740,20 @@ question for the Architect on 20 December 2026.
   still holds, such as Events service integration not gating 4.0.0
   (A3)?
 
-No answer is recorded here. The sentence stays as written, with a dated
+*Since 21 December 2026*, **answered in substance**. The
+[consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+§1, confirmed first-hand, directs: "Complete Saving Grace and the
+already established 4.0.0 governed Charter integration qualification."
+Read with ADR-0007 and the answers of 19 December: 4.0.0 is the Core CLI
+release, and its qualification includes the governed Charter
+integration journey, so the 4.0 line is not a track apart from that
+integration. What still holds of the sentence is that the direction adds
+nothing to it: Events service integration does not gate 4.0.0 (A3), and
+no new 4.0.0 prerequisite follows from the handover. Charter #826
+(requirement kinds) is a target for 4.0.0, not a release condition
+([answers of 21 December](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+answer 3). Whether the strategic direction's sentence is reworded is
+left to that page's owner. Until then it stays as written, with a dated
 pointer to this question.
 
 ## Deferred until a stated condition
@@ -839,6 +895,18 @@ a general preference need not override a deliberately selected one. Neither
 are developed through scenarios, and consequential policy is referred to the
 Architect.
 
+*Since 21 December 2026.* Precedence among packs within an adopted
+closure is decided: it follows declared dependency, subject to authored
+integrity, and the required-presence floor is the union across the
+closure (Keystone ruling Q1, rulings A and B,
+[composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs)).
+That is not a rule for combining expectations from different contexts,
+which this entry keeps open. An organisation's pack has no precedence
+by being the organisation's: what must not be relaxed is protected by
+authored integrity and required presence, and by who may establish.
+Still open: whether those together carry all of what "cannot silently
+relax an organisational obligation" asks.
+
 **Decision.** Whether the rules the design used stand, and two policy
 points: whether the terms of an Undertaking bind, and what applies where
 nothing was selected.
@@ -968,6 +1036,9 @@ No change to the 4.0/5.0 release planning is authorised.
 - "D-A: semantic collaboration contracts." It bears on
   [the contracts Core adapts to](#the-contracts-core-adapts-to).
 - "D-C: normative force, contextual preferences and requester discretion."
+  *Since 21 December 2026*, decided in part by Keystone D6: force is
+  established by adoption and applicability, not by an author's label
+  ([statement-level normative force](#statement-level-normative-force)).
 - "D-M: ownership and portability of intellectual workflow artefacts."
 - "Selection of the initial integration responsibility and transitional
   activation arrangement."
@@ -1262,6 +1333,17 @@ Sources: the direction of 12 December 2026, part 3, section 2.
 
 ### Recipes and binding governance in Charter
 
+*Since 21 December 2026*, **decided in part**
+([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone D8 and ruling Q4): an executable definition carries steps,
+progression, lifecycle, guards, actions and completion conditions, and
+Core's executor interprets it without inferring semantics from
+hard-coded identifiers
+([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution));
+adopting a new revision of guidance does not swap the recorded
+definition of running work (Q4). Whether advisory recipes and binding
+governance follow one update rule stays open below.
+
 **Decided:** see
 [Mission Types](../architecture/domain/undertakings-and-coordination.md#mission-types)
 and
@@ -1379,9 +1461,11 @@ distinguished from current operational authority: the intended authority
 of the Charter service transfers nothing from an existing ledger until an
 authorised transition.
 
-**Decided** on 20 December 2026, for Charter
-([Keystone dispositions, D1](../context/architect-disposition-2026-12-20-keystone-d1-d4.md),
-as relayed): "Charter owns, maintains and publishes its technical
+**Decided** on 20 December 2026, for Charter, and confirmed first-hand on
+21 December
+([Keystone dispositions, D1](../context/architect-disposition-2026-12-20-keystone-d1-d4.md);
+[consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+D1): "Charter owns, maintains and publishes its technical
 contract." "Core and other consumers adapt to the supported, published
 Charter contract." "Where Charter's technical contract fails to
 represent its intended responsibilities, remediate Charter rather than
@@ -1395,10 +1479,25 @@ proposes refinements (an interim rule for released defects, and what
 counts as compensatory machinery) and questions for the Architect; it
 decides none of them.
 
-**Decision required.** Two things remain open. Whether the Charter
+*Since 21 December 2026.* The consolidated handover adds, in D1: "A
+release contract is authoritative for interaction with that release, not
+an immutable architectural commitment", and "A qualified released
+Charter RC may satisfy the present Core release journey". Keystone ruling
+Q5 answers what counts as compensatory machinery: refuse an operation
+that needs unavailable authoritative input, and allow only a narrow
+temporary adaptation, by demonstrated necessity, that preserves the
+provider's authority, names the defect and is retired with the corrected
+release. Keystone D4 and ruling Q7 bound the contract's shape. All three
+are read on
+[contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation).
+So the first question below is answered for Charter: the contract Core
+adapts to is Charter's published release contract.
+
+**Decision required.** Two things were open. Whether the Charter
 service's design is the intended Charter contract that Core adapts to,
-and where that contract is described. Who describes the Events contract,
-and what makes it sufficiently described.
+and where that contract is described: answered for Charter by Keystone
+D1 (above). Who describes the Events contract, and what makes it
+sufficiently described: still open.
 
 **Why it matters.** Hidden Treasure reports that the Charter service and
 the running implementation differ in many recorded, deliberate ways. Until
@@ -1493,7 +1592,14 @@ silent truncation (section 13).
   and whose is the order in which an asset is selected
   ([roadmap](./roadmap.md#5-undecided)). No record of "the domain-model
   discussion" exists in this repository; until one does, these questions
-  are held here.
+  are held here. *Since 21 December 2026*, two are answered in
+  substance: project-specific material enters through Charter's ordinary
+  registration (Keystone D9,
+  [establishment by interview](#establishment-by-interview-and-synthesis)),
+  and precedence in composing packs follows declared dependency, not
+  classification or order (Keystone ruling Q1 and ruling A,
+  [composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs)).
+  Consumer-specific asset selection stays as stated.
 - **The domain proposals.** "No blanket ratification of the outstanding
   Principle, Values, Creed or relationship-semantics proposals is
   implied." The
@@ -1868,6 +1974,25 @@ existing relation". On these pages, a composer's added relationship
 
 **Decision required now?** No. With the previous entry.
 
+*Since 21 December 2026* (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone D5 and ruling Q8, confirmed first-hand). Relationship identity
+"follows semantic meaning, not occupancy of a graph-edge slot". Several
+meaningful relationships between the same artefacts, reciprocal ones
+included, are legitimate; the universal one-relationship-per-unordered-pair
+restriction is retired and not replaced by one per direction.
+Cardinality, symmetry and acyclicity "require justification specific to
+relationship semantics"; "A traversal algorithm's need to avoid cycling
+is not in itself a domain invariant." Ruling Q8 adds that an artefact
+that depends on, overrides or enhances material in another pack
+identifies the source pack by stable id and the version it was authored
+against
+([composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs)).
+Still open: the vocabulary itself, as below; what a relationship's
+identity consists of and what counts as a genuine duplicate; and which
+relations are acyclic by meaning (the
+[Keystone research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#16-questions-requiring-architectural-judgement-d5-to-d9),
+Q14).
+
 **Recommendation.** The second, with one rule stated for all of them:
 an intellectual relation is never traversed to decide what is adopted or
 what binds.
@@ -1917,6 +2042,23 @@ today's tokens.
 
 **Recommendation.** None between the first two. Whichever is taken, the
 third's rule holds: an answer says whose statement a force is.
+
+*Since 21 December 2026* (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone D6, confirmed first-hand). Three things are distinguished: the
+author's normative intent ("obligation, recommendation, default or
+discretionary guidance"); "authority established by adoption and
+contextual applicability"; and communicative purpose ("instruction,
+rationale, background or example"). "Examples are not weak
+requirements. An author labelling an instruction REQUIRED does not
+establish its authority over a consumer." The universal five-value
+statement-authority taxonomy of Charter #516 (INVARIANT / REQUIRED /
+DEFAULT / EXAMPLE / BACKGROUND) is not introduced "at present"; structured
+statement semantics are revisited "when a concrete consumer journey
+establishes a need", and "This is not a prohibition on structured
+governance." So where force comes from is decided (adoption and
+applicability); what it attaches to, an artefact or a statement, and how
+it is represented stay open, as above. The direction is read on
+[five normative concerns](../architecture/domain/knowledge-establishment-and-guidance.md#five-normative-concerns).
 
 ### Charter's existing enforcement vocabulary against the boundary
 

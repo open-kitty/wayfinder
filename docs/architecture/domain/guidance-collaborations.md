@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -764,9 +764,32 @@ Explicitly established live-update policies may legitimately choose that
 behaviour; the architecture must not silently equate publication with
 adoption in every case."
 
+*Since 21 December 2026* (**Decided**, [consolidated handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone ruling Q4, confirmed first-hand). "Publication or availability
+of a new version does not itself constitute adoption. For most end users
+automatic adoption is appropriate; approval on every update is
+unwarranted. The consumer controls its preference": follow the latest, a
+permitted range, or an explicit pin. "An authorised automatic policy is
+still a selection policy, not implicit authority conferred by the
+upstream author." So the reading above stands, now decided: a standing
+preference to follow the latest is the uptake decision X-78 records, and
+taking a revision up under it is not a silent switch in the sense of
+G-K8, provided the notice X-40 says that it happened and what changed.
+No approval rite and no version manager follow. Ruling Q8 adds a second
+addressee: the author of material that overrides or enhances the revised
+material, which names the version it was authored against, is told of
+the upstream revision; the revision "may or may not invalidate the
+downstream relationship"
+([composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
+Who sends that notice, and how, is open.
+
 *Recipes.* Whether work in flight keeps the recipe revision it began with
 is [open](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 "At a stated boundary" is where that question would be answered.
+*Since 21 December 2026*, in part: adopting a revision of guidance does
+not swap the recorded executable definition of running work (Keystone
+ruling Q4; see
+[whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)).
 
 *Fails or is interrupted when.* Nobody was told: the next answer carries a
 new reference, and a consumer that compares references notices. The change
@@ -881,6 +904,17 @@ keeps, it can be told which representation is authoritative
 ## Guarantees, gathered
 
 **Candidate**, each from a collaboration above, G-K1 to G-K15. Ids are stable and not in sequence.
+
+*Since 21 December 2026.* G-K15 is read with the pack-composition
+rulings (**Decided**, [consolidated handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md), Keystone rulings Q3 and Q8;
+[answer 1](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#1-a-bare-same-id-redefinition-is-not-an-override)):
+an author's protection (open, extendable, locked) binds inside the
+dependency closure an adopter took up, so adopting the closure is what
+establishes it; a structurally invalid composition, and a bare same-id
+redefinition that is not an explicit override, are refused or surfaced
+([composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
+G-K14 is read with Keystone D5: several relationships may hold between
+the same two pieces of material, and none of them confers authority.
 
 | | Guarantee | From | Provided by |
 |---|---|---|---|

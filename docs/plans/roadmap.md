@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -24,6 +24,8 @@ related:
   - context/design-debrief-2026-12-12-capability-before-integration
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
+  - context/architect-handover-2026-12-21-keystone-consolidated
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 ---
 
 # Roadmap
@@ -96,6 +98,16 @@ Each is **Decided**, by the record named.
   that contract is sufficiently described
   ([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
   [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
+  *Since 21 December 2026* (**Decided**, Keystone D1,
+  [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)): Charter owns and publishes the
+  authoritative technical contract of each release; Core and other
+  consumers adopt the supported published contract, through instruments
+  such as generated clients; where it fails to represent the intended
+  semantics, Charter is corrected, not Core's duplicated representations.
+  A release contract binds interaction with that release and is not an
+  immutable commitment; "A qualified released Charter RC may satisfy the
+  present Core release journey"
+  ([contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation)).
 - **Charter is a deterministic service, deployed independently**; the
   deployer decides how it runs
   ([direction of 12 December](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md)).
@@ -107,10 +119,21 @@ Each is **Decided**, by the record named.
 - **Capability before integration**, while Charter is unwired; no
   compatibility between candidates is owed yet
   ([debrief of 12 December](../context/design-debrief-2026-12-12-capability-before-integration.md),
-  direction as relayed).
+  direction as relayed). *Note, 21 December 2026:* overtaken for Core by
+  the one product line (ADR-0007, section 4) and by Charter integration
+  gating Core 4.0.0 (A2, below); kept as the direction of its day.
 - **The proxy and shadow approach is retired as the target.** "This does
   not prohibit justified temporary transition mechanisms"
   ([revised rulings, E7-D4](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation)).
+  *Narrowed on 21 December 2026* (**Decided**, Keystone ruling Q5 and
+  Keystone D7, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)): no workarounds or failover
+  mechanics, and no shadow resolver or fallback governance engine. An
+  operation that needs unavailable authoritative input is refused and the
+  unavailability reported; unrelated operations stay usable. A narrow,
+  temporary adaptation is permitted only on demonstrated necessity, if it
+  preserves the provider's authority, names the actual defect and is
+  retired when a corrected release is adopted; it is never a second
+  implementation of applicability, standing, combination or validation.
 - **Five conditions on a first automated integration:** Charter keeps
   authority over resolution; the coordinating capability does not
   reproduce it; fewer competing authorities, not more; provenance and
@@ -139,6 +162,26 @@ Each is **Decided**, by the record named.
   to A3): 4.0.0 is the Core CLI release, and "Successful Charter
   integration is a release gate for Core 4.0.0"; Events service
   integration does not gate it ([section 2](#2-where-things-stand)).
+  *Note, 21 December 2026:* the heading of this entry no longer holds for
+  Core: there is one product line (ADR-0007, section 4), and the handover
+  of 21 December speaks of "the already established 4.0.0 governed Charter
+  integration qualification" ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1).
+  The entry is kept as the ruling of its day; whether the strategic
+  direction's own-track sentence is superseded is
+  [on the worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track).
+- **Charter's requirement kinds are a target for 4.0.0, not a release
+  condition** (**Decided**, [the Architect's answer 3 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)).
+  Charter issue 826 (closed by 831; Charter ADR-0092 on `main`, not yet
+  released) is planning intent that Charter's contract carries it for
+  4.0.0. It is not added to ADR-0007's release conditions, and pack
+  authoring and Core adoption are separate matters.
+- **Project-authored governance goes through Charter's ordinary
+  journeys** (**Decided**, Keystone D9, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+  Manual registration and activation of conforming, independently
+  authored material is enough for the present release direction. No
+  synthesiser, interview, special project-pack representation,
+  compatibility translation or automated legacy-governance migration is a
+  4.0.0 prerequisite.
 - **The initial consumer is the Core command line** (same rulings,
   R-3). This answers [D-14](./open-decisions.md#charter-matters-left-open-on-12-december-2026), the earlier register's,
   for the initial integration; the first dedicated non-software consumer
@@ -277,7 +320,7 @@ says which step needs it.
 | Question | Needed by | Where it is held |
 |---|---|---|
 | **Who owns project-specific intellectual material, and who provisions it?** **Accepted in principle** (R-5): "Distinguish intellectual ownership, provisioning, registration, consumer selection and authoritative governance resolution. Specific ownership decisions remain open for the domain-model discussion." *Dispatch:* Core may scaffold project assets without owning their meaning or adoption; Charter must be able to consume properly authored project material; do not assume Charter owns project-pack generation because of Charter issue 452 | The establishment and activation increment, where Charter issue 452 is now placed | The domain-model discussion, of which no record exists yet; held on the [worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open). Narrowed by [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md) for Mission Type definitions |
-| **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification | The activation increment | [Worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open); evidence in the [Evolutionary Bridge reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
+| **Whose is the order in which an asset is selected?** Open under the same ruling (R-5). *Dispatch:* not inherently Charter's alone. Shared traversal mechanics, consumer-specific asset selection and authoritative governance resolution are three things. Ratified precedence is preserved; the implementation is not the specification. *Since 21 December 2026:* precedence between packs follows dependency, not level (**Decided**, Keystone ruling Q1 and the Architect's ruling A; [composing packs](../architecture/domain/knowledge-establishment-and-guidance.md#composing-packs)) | The activation increment | [Worklist](./open-decisions.md#what-the-rulings-of-14-december-leave-open); evidence in the [Evolutionary Bridge reconciliation](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md), section C |
 | Principle and Paradigm; relationship semantics; normative force; Values; Creeds; establishment and collaboration contracts. **Accepted in direction** (R-6): "No blanket ratification of the outstanding Principle, Values, Creed or relationship-semantics proposals is implied." *Dispatch:* do not ratify D.1 option 1; V-A, V-C and I-A are separate decisions; guidance about a lifecycle is distinct from owning its execution. Axiom is no longer a separate Charter concept (the direction of 14 December, as relayed; no source record in this repository) | None. No representation of Principle, Creed or values now proposed is needed by any step below (*Parallax*) | The Open Book package (Charter pull request 762); Charter issue 16, re-scoped to the Values and Creeds undertaking with issue 725 as its umbrella and its decisions taken separately; [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026) |
 | Whose statement a served force is, and who may depart from it (D-C); what a performer's own declaration of its circumstances may do; where the policy for unreadable governance is held; what a relation may bring into force | Not walking the first journey, which makes each an explicit choice. What a project establishes by default, and the compatibility commitment (*Parallax*) | [Parallax synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-parallax-2026-12/synthesis.md#4-decision-agenda); [worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026); the policy for unreadable governance under [governance that is incomplete or cannot be read](./open-decisions.md#governance-that-is-incomplete-or-cannot-be-read) |
 | The contents of a starter Charter. "The intended initial establishment mechanism is a coherent, prepared Charter arrangement that an authorised adopter can deliberately adopt"; the runner's arrangement "is not the ratified product default" (*Closeout*, §8) | The product default; not adapter, registration or experiment | [Worklist](./open-decisions.md#provisioning-the-foundation-pack-and-product-composition) |
@@ -335,12 +378,18 @@ flowchart TD
 *Step 1 is commissioned. Step 2 and the building of step 3 may proceed
 now. Nothing here adopts Charter into the product.*
 
+*Note, 21 December 2026:* the box "not yet taken" is as of 14 December.
+Since 19 December "Successful Charter integration is a release gate for
+Core 4.0.0" (A2), and the handover of 21 December calls the governed
+Charter integration qualification "already established" for 4.0.0
+([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1). The diagram is kept as drawn.
+
 | Step | What it is | Notes |
 |---|---|---|
 | 1 | **The Charter integration undertaking**, commissioned under Charter epic 768 (**Decided**, R-2). "[The Architect's delegate] owns operational realisation and qualification. [The Architect's delegate] owns architectural reconciliation, intended responsibilities, collaboration semantics and domain-model refinement." *Dispatch:* ratification, consequential allocation and publication are the Architect's | "Preparation and contribution do not constitute product adoption" (*Closeout*, §1) |
 | 2 | Settle the contract changes of section 3, then select the baseline (**accepted in direction**, R-4) | Cheap while unwired. Local, identified builds are enough to develop against; a published offering baseline is needed for qualification and is the Architect's to release (*Closeout*, §7) |
 | 3 | **The first increment** (*Closeout*, §3): "Establishing project governance in Charter, consulting it from Charter and delivering the resulting guidance to actual operational consumers." Registration, retrieval and client preparation are supporting activities inside it; their order is the undertaking's | A fresh project may go first (*Closeout*, §4). "Do not introduce another facade solely to manufacture a nominal integration seam." The guarantee from Core issue 7908 applies |
-| 4 | Existing projects are carried over, and the superseded Python governance machinery is retired | This ends the transition of section 3. Needs the ownership questions of section 5 for project material |
+| 4 | Existing projects are carried over, and the superseded Python governance machinery is retired | This ends the transition of section 3. Needs the ownership questions of section 5 for project material. *Since 21 December 2026* (Keystone D9): carrying over is by Charter's ordinary registration and activation; automated legacy-governance migration is not a 4.0.0 prerequisite |
 | 5 | An integrated baseline usable for our own work | |
 | 6 | Consumers that use Charter directly, and coordination by other means | Independent utility, exercised. Two studies of 15 December tried it early, as research and not as this step: a capable contributor did consume the service directly for a bounded task, and could not learn what applies to work that is not a mission step (since addressed in direction by Operation Open Door, whose proposed revision of resolution is on the [candidate realisation](../architecture/candidate-realisations.md) page), nor leave a record of what governed its work ([Bike Shed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-bike-shed-2026-12/README.md); one session); removing Core's own governance wholesale is not yet possible, and the served material still assumes Core's command line ([Unencumbered Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/unencumbered-kitty/findings.md); a local, destructive probe). Direct consultation and delivery into a harness's native form are complementary ways to the same answer ([harness adaptation](../architecture/logical-architecture.md#harness-adaptation); [commission of 16 December](../context/architect-direction-2026-12-16-operation-native-kitty.md)), and a native artefact may be a pointer to the direct route ([disposition](../context/architect-disposition-2026-12-16-native-kitty.md), D2), so the "delivering" of step 3 and the "direct consumption" of this step are not rivals |
 
@@ -386,15 +435,40 @@ It is recorded here and not commissioned. It is not a step of section 7,
 and it authorises no implementation, service, merge or release. "Do not
 interrupt unrelated release or overhaul work."
 
+**Widened on 21 December 2026** (**Decided**, Keystone D8,
+[consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), confirmed first-hand as the Architect's
+direction). The undertaking is definition-driven *undertaking*
+execution, not only Work Package transitions: the supplied definition
+carries steps, progression, lifecycle, guards, actions and completion
+conditions, and Core's executor is to be "a non-preconfigured FSM loop
+defined by the supplied configuration from Charter". "Ensure that current
+Core does not accidentally take over the successor design." The full
+account is on
+[definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution).
+The heading of this section is kept so that links to it hold.
+
+**The label "R-1".** The handover of 21 December cites this section as
+"its R-1, not the similarly named Saving Grace register". *Wayfinder's
+reading:* that is R-1 of the
+[governance-transfer research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md#6-decisions-reserved-for-the-architect),
+"Is the lifecycle's transfer part of 4.0?", which the
+[worklist](./open-decisions.md#adr-0007s-undecided-list-and-the-governance-transfer-questions)
+ties to this section. It is not this page's R-1 of 14 December (the
+release-gate ruling, [below](#the-six-rulings)), and not R-1 of Saving
+Grace's own register. Nothing is renamed. D8 answers that question in
+substance: the undertaking follows Saving Grace and is "not a new 4.0.0
+gate".
+
 | | |
 |---|---|
-| **What it is for** | Operational coordination decides Work Package transitions from the executable definition it was given, and the hard-coded machinery and its copies are retired ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)) |
-| **Qualification** | **Decided**: materially different lifecycles are demonstrated. Reproducing the nine-lane software-development machine from a definition is not enough. [AS-11](../architecture/acceptance-scenarios.md) is the illustrative case |
-| **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated |
+| **What it is for** | Operational coordination decides Work Package transitions from the executable definition it was given, and the hard-coded machinery and its copies are retired ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)). *Since 21 December 2026:* the executor interprets the whole definition an arrangement runs, and must not infer its semantics from hard-coded Mission Type, step or state identifiers (Keystone D8) |
+| **Qualification** | **Decided**: materially different lifecycles are demonstrated. Reproducing the nine-lane software-development machine from a definition is not enough. [AS-11](../architecture/acceptance-scenarios.md) is the illustrative case. Keystone D8 adds: qualify meaningfully different undertaking definitions through the same generic mechanism, and remove obsolete special cases and assurance machinery |
+| **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated. *Since 21 December 2026* (Keystone D8): **after** Saving Grace, in a *candidate* sequence that is "not a production commission" and "not a new 4.0.0 gate": complete Saving Grace and the 4.0.0 Charter qualification; recover minimum definition semantics from contrasting real journeys; assess surviving Core capabilities; reconcile Open Packs and Charter's contract, then retire hard-coded progression; qualify different definitions through one mechanism ([the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution)) |
 | **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2) |
 | **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)). On 18 December 2026 it was reshaped around removing the rollback exemption, with the same removal in both Java folds, "not as the completed realisation of Event Horizon" |
-| **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service" |
-| **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)) |
+| **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service". *Since 21 December 2026* (Keystone D8): "If a separate transition management capability is later useful, consider it on its own merits"; do not import the incumbent design into new services |
+| **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)). *Since 21 December 2026, read as guarantees, not mechanisms* (Keystone D8): "Preserve operational integrity, recorded-definition continuity and relevant governance obligations." "Do not presume restoration of RC9's partial definition-driven layers or preservation of current Core"; what survives is assessed for retention, adaptation, replacement or retirement |
+| **Evidence** | The incumbent at three Core revisions, read by Operation Clockwork: the Work Package lifecycle fixed in code throughout ([observed implementation](../architecture/observed-implementation.md#definition-driven-execution-incumbent)). Evidence, not a list of things to restore |
 
 **Decided** ([rulings on executable lifecycles](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md),
 ruling 5, as relayed and confirmed): "Deferred to the definition-driven
@@ -420,6 +494,8 @@ package's validator anything. They are on the
 
 [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
 (proposed, not accepted) gathers this direction into one decision record.
+Keystone D8 confirms its substance; its standing is unchanged, and whether
+it is extended for D8 is open.
 
 ## The six rulings
 

@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -15,6 +15,7 @@ related:
     note: Section 4 rules that implementation descriptions belong outside Wayfinder.
   - adr/0003-wayfinder-scope-authority-and-views
   - context/architect-direction-2026-12-18-event-horizon-reconciliation
+  - context/architect-handover-2026-12-21-keystone-consolidated
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
     title: Consolidated writeup of the architecture recovery investigation
@@ -134,11 +135,62 @@ record
 Worth keeping from the incumbent, by the
 [research disposition](../context/architect-disposition-2026-12-17-event-horizon.md):
 "configurable Mission step sequences, definition freezing and hashing,
-and generic event integrity capabilities".
+and generic event integrity capabilities". *Since 21 December 2026* this
+is read as guarantees to assess, not mechanisms to keep: "Do not presume
+restoration of RC9's partial definition-driven layers or preservation of
+current Core" (Keystone D8,
+[consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md);
+[definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)).
 
 [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
 (proposed, not accepted) gathers the intended direction into one decision
 record.
+
+## Definition-driven execution: incumbent
+
+*Evidence, not direction. The intended architecture is on
+[definition-driven execution](./domain/operational-coordination.md#definition-driven-execution).*
+
+[Operation Clockwork](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/implementation-archaeology.md)
+read these revisions, as the consolidated handover of 21 December 2026
+also reports them:
+
+| What | Revision |
+|---|---|
+| Core, released RC9 (tag `v4.0.0rc9`) | `5876f31f` |
+| Core, `main` | `0a610f50` |
+| Core, the Saving Grace lane at the time of reading | `059b20c3` |
+| The Orchestrator, 0.1.3 | `55df93b1` |
+
+What it reports, each an observation at those revisions:
+
+- The Work Package lifecycle is fixed in code, identical at the three
+  Core revisions; no supplied definition decides its moves or guards,
+  and the Events package holds a second copy of its edge table.
+- RC9 had partial definition-driven layers: an authored step graph with
+  dependencies, step contracts, a selectable and overridable workflow, a
+  gate bound by pack data, and a frozen run template.
+- The sampled Saving Grace lane removes most of those layers with the
+  governance package. It keeps a strict step sequence and a gate
+  constant as interim choices, and makes the definition recorded in the
+  Mission its only source. A lane in flight is not characterised by one
+  pin.
+- Core orders and prompts unfamiliar steps, but obtains work packages,
+  worktrees and gates by a step being named `implement`. This is not a
+  general claim of behavioural configurability.
+- The Orchestrator drives the work-package loop of one
+  software-development Mission. Absence of a dedicated software
+  foundation for higher-level coordination is not absence of capability.
+- Two one-off reproductions on RC9: a dependency refusal bypassed by
+  moving through `blocked` to `in_progress` (a later review refusal
+  still held; reported filed as Core issue 8382), and stale-claim advice
+  from `doctor` that conflicts with the state machine.
+
+**Limits**, as the handover states them: mainly source reading, two
+one-off RC9 observations, no full suite and no Orchestrator run. The
+opposed reviewer challenged the yardsticks and untested reuse. The
+findings are not evidence of a current defect without checking current
+code.
 
 ## Obstacles by scenario
 

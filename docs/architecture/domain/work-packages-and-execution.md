@@ -2,7 +2,7 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
@@ -229,7 +229,11 @@ every arrangement, where the meanings coincide: not begun, under way,
 ended, and how it ended. These are ordinary words, not a state model. A
 configured lifecycle, such as one a Mission Type supplies, is one way to
 elaborate them, and a state machine is a candidate mechanism for it. Work
-that no recipe informs needs neither.
+that no recipe informs needs neither. For Core's executor the mechanism is
+set: a non-preconfigured state machine driven by the supplied definition,
+which judges only the definition's declared completion conditions
+(**Decided**, Keystone D8;
+[definition-driven execution](./operational-coordination.md#definition-driven-execution)).
 
 What the performer of an attempt owes is on
 [collaborative execution](./collaborative-execution.md#responsibilities).

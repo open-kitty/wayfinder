@@ -2,7 +2,7 @@
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]
@@ -246,6 +246,25 @@ restrictive wins" nor "most specific wins" is accepted as a universal
 resolution rule. The combination and resolution semantics are to be
 developed through representative scenarios, and consequential policy
 decisions are referred to the Architect.
+
+*Since 21 December 2026.* Composing packs within an adopted closure has
+its own decided precedence: the dependent that builds on every other
+holder prevails, subject to authored integrity, and a whole replacement
+must be an explicit override (**Decided**,
+[consolidated handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md),
+Keystone ruling Q1;
+[rulings A and B](../../context/architect-rulings-2026-12-21-keystone-gaps.md);
+[answer 1](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#1-a-bare-same-id-redefinition-is-not-an-override);
+read on [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
+That is dependency specificity between packs, not "most specific wins"
+between contexts, and it leaves this section's statements standing for
+combining expectations from several contexts. It changes how the first
+of them is kept: a pack carries no precedence for being an
+organisation's (Keystone D3), so an organisational obligation is kept
+from silent relaxation by authored integrity and required presence in
+the closure, and by who may establish or change an activation, not by a
+pack level. Whether those together carry all of what "cannot silently
+relax" asks is [open](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
 
 ### Rules of combination
 
