@@ -611,8 +611,11 @@ obligations and legitimate authority." Over HTTP, a meaningful result is
 [shared interface conventions](../architecture/logical-architecture.md#shared-interface-conventions). Today's
 incumbent behaviour above stays evidence, and the transitional `report`
 behaviour of Core 4.0.0 is not reversed. **Left:** the vocabulary and
-representation are Charter's realisation choices; no question for the
-Architect remains in this entry.
+representation are Charter's realisation choices; no further semantic
+question is known here. Where the "established obligations" that judge
+sufficiency are declared is not drawn, and may be the same question as
+where a required guard's consequences are declared, left for the
+Architect under [pack-supplied executable code](#whether-and-how-pack-supplied-executable-code-is-trusted).
 
 ### Whether work in flight keeps its definition
 
@@ -831,7 +834,7 @@ Bearings, on the Operator and Architect's disposition of 20 December
 [rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 3, confirmed first-hand; stated under
 [executable assets](../architecture/logical-architecture.md#executable-assets-trust-and-authority)).
 Registration, adoption, trust, authorisation and execution are distinct,
-and none confers the next. Against the questions above:
+and one does not "intrinsically confer the next". Against the questions above:
 
 - *Who decides:* execution authority is established in the consuming
   context (*Wayfinder's reading:* which actor within it is that

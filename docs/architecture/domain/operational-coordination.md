@@ -321,12 +321,15 @@ against it.
   covers both the undertaking definition and the Work Package lifecycle
   definitions it references ([D-1b](#transition-authority)).
 - **Live guidance still reaches running work.** "Live applicable guidance
-  and recorded execution semantics are distinct." What is kept is the
-  executable semantics: steps, progression, lifecycle, guards, actions
-  and completion conditions. The guidance that applies to the work stays
+  and recorded execution semantics are distinct." *Wayfinder's reading,*
+  drawing on Keystone D8's list ([the sequence](#definition-driven-execution)):
+  what is kept is the executable semantics, such as steps, progression,
+  lifecycle, guards, actions and completion conditions; whether a
+  definition's guards bind the arrangement that runs it stays open
+  (Keystone research Q11). The guidance that applies to the work stays
   live, as the [Charter domain](./charter-domain.md#live-governance-and-historical-provenance)
-  states; a revision a medicines committee applies at once
-  ([scenario 6](./scenarios.md)) is not held back by this rule.
+  states. *Wayfinder's reading:* a revision a medicines committee applies
+  at once ([scenario 6](./scenarios.md)) is not held back by this rule.
 - **A deliberate change is possible.** "An authorised decision may
   deliberately move existing work onto a different executable definition
   if operational integrity, legitimate existing outcomes, relevant
@@ -345,9 +348,11 @@ migration framework, salvage automation or additional release
 prerequisite follows, and nothing here restores RC9's partial
 definition-driven layers. The rule is separate from the transitional
 upgrade safety and salvage of Operation Saving Grace, which are Core's.
-The Architect's answer of 18 December 2026, "warn the operator and do
-not proceed until they decide", is one way such a decision is reached
-across an upgrade.
+The Architect's answer of 18 December 2026 on in-flight Missions,
+"Warn the operator, do not proceed until they have decided"
+([governance-transfer research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/governance-responsibility-transfer-2026-12/proposal.md)),
+is, on *Wayfinder's reading*, one way such a decision is reached across
+an upgrade.
 
 **Open**, and not answered by the ruling: who holds the authority to
 move running work onto another definition, which turns on
