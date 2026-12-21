@@ -14,7 +14,7 @@ related:
   - context/architect-handover-2026-12-20-keystone-clockwork
   - context/architect-disposition-2026-12-20-keystone-q1-q4
   - context/architect-rulings-2026-12-21-keystone-gaps
-  - architecture/README
+  - architecture
   - plans/open-decisions
 ---
 
@@ -27,7 +27,7 @@ related:
 > 20 December (recorded as
 > [the handover of 20 December](./architect-handover-2026-12-20-keystone-clockwork.md))
 > and gives the rulings Q1 to Q8 on the questions of section 9 of the
-> [Keystone research](../research/keystone-dispositions-2026-12/README.md#9-questions-requiring-architectural-judgement).
+> [Keystone research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#9-questions-requiring-architectural-judgement).
 > Q1 to Q4 restate and elaborate
 > [the dispositions of 20 December](./architect-disposition-2026-12-20-keystone-q1-q4.md);
 > Q5, pending there, is now ruled; Q6 to Q8 are new.
