@@ -17,7 +17,7 @@ related:
 # Unavailable provider: the Architect's disposition of 21 December 2026 on Core #8334
 
 > [!NOTE]
-> **Source record.** A message from the Custodian Lab to the Cloud Kitty
+> **Source record.** A message from the lab of [the Architect's delegate] to the Cloud Kitty
 > Root Dispatcher, dated 21 December 2026, which the Operator pasted into
 > the Root Dispatcher's session (`session_019C2Tk4FVcpEaNNTZmcgAVV`). The
 > Root Dispatcher relayed it by session message to the session that made

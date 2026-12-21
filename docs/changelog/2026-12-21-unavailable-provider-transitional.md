@@ -20,7 +20,7 @@ related:
 ## Added
 
 - **[The Architect's disposition of 21 December 2026 on Core #8334](../context/architect-disposition-2026-12-21-unavailable-provider-transitional.md)**,
-  a source record, relayed by the Custodian Lab and confirmed first-hand,
+  a source record, relayed by the lab of [the Architect's delegate] and confirmed first-hand,
   with rows in the [context index](../context/README.md) and
   [founding sources](../context/founding-sources.md).
 
@@ -36,3 +36,11 @@ related:
 
 Core's own record (the Saving Grace specification, FR-017) is cited by
 reference and was not verified from here.
+
+## Review at landing
+
+Checked by the lander. The logical architecture note now quotes the
+disposition exactly ("Do not claim that continuing under `report`
+establishes governance adherence …"), and "Custodian Lab" in Wayfinder's
+prose reads "the lab of [the Architect's delegate]". In the landing
+session the Operator confirmed the disposition as his, as Architect.

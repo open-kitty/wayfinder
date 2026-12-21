@@ -858,9 +858,10 @@ Core #8334's qualified behaviour is retained for 4.0.0 "as an explicitly
 transitional arrangement". It differs from the table: when an established
 provider is unavailable, Core continues under `report`, where the table
 says to refuse an operation that requires the unavailable input.
-Continuing so "does not establish governance adherence when required
-governance information could not be obtained", and no fallback governance
-mechanism or additional release prerequisite follows from it. The table
+The disposition adds: "Do not claim that continuing under `report`
+establishes governance adherence when required governance information could
+not be obtained", and no fallback governance mechanism or additional release
+prerequisite follows from it. The table
 above stays the intended direction. Core's own record of the arrangement
 (the Saving Grace specification, FR-017) is cited by reference and was not
 verified from here.
