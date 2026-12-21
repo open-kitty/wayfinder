@@ -82,6 +82,22 @@ confirmed the acceptance on 2026-12-01 in the maintainer landing pass of
 > obligation and Part B stand. This note is a pointer added on the
 > Architect's instruction; the record's text is unchanged.
 
+> Note, 21 December 2026: Part A's Charter obligation is read with
+> Keystone disposition D1, confirmed as the Architect's direction
+> ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+> Wayfinder describes the intended semantics; Charter owns and publishes
+> the authoritative technical contract of each release; Core adapts to the
+> supported published contract, through instruments such as generated
+> clients. Where that contract fails to represent the intended semantics,
+> Charter is corrected, not Core's duplicated representation. A release
+> contract binds interaction with that release and is not an immutable
+> architectural commitment; there is no parallel canonical schema. A
+> narrow, temporary adaptation in a consumer is permitted only as
+> disposition Q5 bounds it. Read with the
+> [logical architecture](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation). This note is
+> a pointer added on the Architect's instruction (Q6); the record's text
+> is unchanged.
+
 The record carries two things at different levels of abstraction, and the
 Architect asks that they stay distinct:
 
@@ -107,6 +123,7 @@ section 1, require. No decision text changed.
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 | 2026-12-16 | A third pointer note added to Status: A4 is read with ADR-0007, section 7 (proposed when the note was written; accepted by the Architect later the same day, and the note's wording updated to match). Added in the pull request that reconciles ADR-0007 for Operation Saving Grace, whose commission asks to "Reconcile ADR-0004 A4 and your proposed ADR-0007 with this direction" and to make sure the Legacy restriction "does not accidentally constrain the successor direction on the single product line". The commission was relayed by a dispatching session and the operator confirmed the work in the recording session; the note awaits the Architect's review in that pull request. No decision text changed. | Operation Saving Grace SG-6 ([record](../context/architect-direction-2026-12-16-saving-grace-sg6.md)) |
 | 2026-12-17 | A fourth pointer note added to Status: Part A is read with the agreed design of 17 December 2026 for transition legality. That design reached the recording session by relay and was confirmed there by the operator, as its [record](../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md) states. The note's wording was drafted by the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71), and the note awaits the Architect's review in that pull request. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
+| 2026-12-21 | A fifth pointer note added to Status: Part A's Charter obligation is read with Keystone disposition D1. No decision text changed. | On the Architect's instruction, Keystone ruling Q6: "Qualify Wayfinder ADR-0004 and ADR-0006 through dated pointers to D1", confirmed first-hand as the Architect's direction in the recording session on 21 December 2026 ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)) |
 | 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-01), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context
