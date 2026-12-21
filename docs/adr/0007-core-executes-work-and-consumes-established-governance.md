@@ -109,6 +109,25 @@ distinct, and the record keeps them so:
 > This note is a pointer added on the Architect's instruction; the
 > record's text, its release conditions and their states are unchanged.
 
+> Note, 21 December 2026, later: read with the rulings on definition
+> continuity, execution trust and API semantics, confirmed as the
+> Architect's direction ([source record](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md)):
+> - **Section 5**, "must remain distinguishable", with section 2 of the
+>   rulings: running work is also ordinarily *interpreted* against its
+>   recorded definition and referenced lifecycles, and an authorised
+>   decision may move it to another with integrity preserved. This
+>   answers what section 5 left open; it supersedes nothing
+>   ([work in flight](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+> - **Section 3** with section 4 of the rulings: a partial resolution
+>   from an established provider is a condition of its own, reported
+>   truthfully, and continuing under `report` is not evidence of
+>   adherence ([incomplete resolution](../architecture/logical-architecture.md#incomplete-resolution)).
+>
+> This note is a pointer, added under the Operator's commission of the
+> same day ([record](../context/architect-commission-2026-12-21-wayfinder-reconciliation.md))
+> and awaiting the Architect's review in its pull request; the record's
+> text, its release conditions and their states are unchanged.
+
 **Editorial corrections.** Recorded as the Architect's
 [rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
 section 1, require. No decision text changed.
@@ -117,6 +136,7 @@ section 1, require. No decision text changed.
 |---|---|---|
 | 2026-12-17 | A pointer note added to Status: D-1b has since been decided elsewhere, and sections 1 and 2 are read with the agreed design of 17 December 2026. Both source records reached the recording session by relay and were confirmed there by the operator, as each states. The note's wording was drafted by the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71), and the note awaits the Architect's review in that pull request. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
 | 2026-12-21 | A pointer note added to Status: section 3 and D-3a read with Keystone D7, section 1 with D8, release condition 1 with D1 and condition 4 with D9. No decision text changed. | On the Architect's instruction given first-hand to the reconciliation session on 21 December 2026 ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 2) |
+| 2026-12-21 | A second pointer note added to Status: section 5 read with section 2 of the rulings on definition continuity, section 3 with their section 4. No decision text changed. | Under the Operator's [commission of 21 December 2026](../context/architect-commission-2026-12-21-wayfinder-reconciliation.md), step 3, as relayed; awaits the Architect's review in the pull request |
 
 **History of this proposal.**
 

@@ -350,6 +350,61 @@ community-built UIs"
   governance, not by hiding controls. A visible representation never limits
   what the system can do.
 
+### Executable assets: trust and authority
+
+**Decided** (the Architect's rulings of 21 December 2026,
+[section 3](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), confirmed first-hand). Reusable executable assets are
+legitimate pack material. "Registration, adoption, trust, authorisation
+and actual execution are conceptually distinct: one does not
+intrinsically confer the next." This extends the
+[four questions about execution](#separations-the-boundaries-protect):
+governance requiring a check is not authority to run the asset that
+implements it.
+
+| Who | What it does | What it does not confer |
+|---|---|---|
+| Open Packs or another author | Provides material, executable assets among it | Any authority to run it |
+| Charter | Establishes applicable governance, exposes requirements, provides authored definitions | "authority to execute an asset" |
+| Operational coordination | Determines which action or check is needed, given the definitions and governance that apply | Execution authority |
+| The consuming context | Establishes execution authority; its instruments invoke capabilities "within their granted permissions and isolation" | A pass that did not happen |
+
+- **Authorisation and trust.** "Explicit and standing authorisation are
+  legitimate." Trust may be scoped to an author or source, a pack, a
+  revision or an asset as appropriate; "these are possible arrangements,
+  not four mandatory policy engines".
+- **Isolation.** Established environment permission, security and
+  isolation mechanisms are reused where adequate. No universal runner,
+  runtime or language, bespoke sandbox, or compulsory dependency on Core
+  or Charter is prescribed. This is isolation of executed code; it is a
+  different thing from the isolation of places of work, which stays
+  available and never mandatory
+  ([placement](./domain/placement-and-lifetimes.md)).
+- **A required guard that cannot run.** The outcomes unavailable,
+  unauthorised, failed and passed are told apart; the established
+  consequences apply, or the matter is referred to an authorised actor.
+  "No false assertion that the check passed." Discretionary guidance may
+  have different consequences. Where the consequences of a required but
+  unrunnable guard are declared is
+  [open](../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted).
+- **No organisational prerequisite.** The organisational domain may
+  later support delegated authority and organisational trust policies;
+  it is not a prerequisite for the above.
+
+**Open Packs' publishing direction** (same section, the Operator's
+addition): Open Packs aims to include checksums of shipped scripts in
+their asset descriptions, and a per-pack SBOM in each pack release, both
+associated with the released pack identity and revision. "Checksums
+verify correspondence to expected bytes, not safety or authorisation. An
+SBOM describes included components/dependencies, not a safety
+certification." It is a direction for Open Packs' own publishing, "not
+compulsory registration/adoption criteria for third-party packs". It
+does not prove a registered pack against its upstream release, which
+stays open (KD10 on the
+[worklist](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)).
+Algorithms, descriptor fields, formats, scope and automation are Open
+Packs' realisation choices, made after inspecting its existing release
+metadata.
+
 ## Who owns what in the ecosystem
 
 *View: logical architecture, at the level of the ecosystem's components.*
@@ -851,6 +906,7 @@ How a consumer behaves towards an established governance provider
 | Established provider unavailable | Report explicitly; never treat it as absence. |
 | Operation requires unavailable input | Refuse that operation under current integration semantics. |
 | Unrelated operation or recovery | Remain usable. |
+| Established provider responds with a partial resolution | Consume what was resolved; judge whether it suffices for the operation; never report adherence that could not be established ([incomplete resolution](#incomplete-resolution)). *Since 21 December 2026.* |
 
 **Transitional, for Core 4.0.0** (**Decided**,
 [the Architect's disposition of 21 December 2026](../context/architect-disposition-2026-12-21-unavailable-provider-transitional.md)).
@@ -886,6 +942,122 @@ Q5 bounds the earlier ruling that retiring the proxy or shadow approach
 [candidate realisations](./candidate-realisations.md#evolutionary-alternatives)).
 "Any temporary transition mechanism around Charter is held to Q5's
 conditions." E7-D4's text is kept as the ruling of its day.
+
+### Incomplete resolution
+
+**Decided** (the Architect's rulings of 21 December 2026,
+[section 4](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), confirmed first-hand). "When meaningful partial
+resolution is possible, return available material and explicitly report
+partial success, unresolved material and reasons insofar as known."
+Five conditions are kept apart:
+
+- no applicable governance: a complete result, possibly empty;
+- established provider unavailable;
+- incomplete resolution;
+- complete resolution;
+- outright failure to produce a meaningful result.
+
+**Two senses of "provider".** In D7's table above, the provider is the
+governance provider the consumer established, such as the Charter
+service; when it cannot be reached, no resolution result exists, and the
+table applies. Inside a resolution, something the result depends on may
+be unavailable, such as a pack the activation depends on; that is
+incomplete resolution, reported in a meaningful result. *This
+distinction is Wayfinder's reading of how section 4 and D7 fit
+together.*
+
+- **Whose judgement.** "Charter owns truthful resolution. Consumers
+  determine sufficiency in the intended operation under established
+  obligations and legitimate authority." D7's rule still holds
+  downstream: an operation that genuinely requires what could not be
+  resolved is refused, and "missing policy and explicit refusal are
+  equivalent" in consequence, while what is reported keeps them apart.
+- **No false applicability.** Material whose applicability depends on
+  unresolved precedence or overrides is not presented as definitively
+  applicable. "Do not report adherence where required information could
+  not be obtained."
+- **Nothing substitutes.** "No substitute governance, fallback resolver,
+  or additional release prerequisite." The rule qualifies KD13 and the
+  earlier rule against silent truncation; it does not reverse the
+  transitional `report` behaviour of Core 4.0.0 above: "continuation
+  under report is not evidence of adherence".
+
+How such a result is represented over HTTP is stated with the
+[shared interface conventions](#shared-interface-conventions).
+
+### Shared interface conventions
+
+**Decided** (the Architect's rulings of 21 December 2026,
+[section 5](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), and for resolution results section 4; confirmed
+first-hand). The ecosystem prefers shared HTTP conventions, so that a
+consumer of one component's interface finds the same semantics in the
+next. These are preferences for designing a component's contract,
+"applied proportionately". They are not an API standard, a conformance
+regime or a release condition. Each component owns and publishes its
+own contract ([who holds which contract](#who-holds-which-contract)).
+
+- **Standard semantics.** Use the standard semantics of HTTP methods,
+  status codes, headers and content negotiation
+  ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)). Transport
+  success is distinguished from the domain outcome.
+- **Resources and discovery.** Prefer resource-oriented REST interfaces
+  with stable resource identities. Help a consumer discover related
+  resources and the interactions available "through documented links or
+  equivalent hypermedia where useful"; a consumer is not required "to
+  infer unrelated URIs from server implementation details". Use standard
+  link relations when suitable. Publish accurate collaboration
+  contracts; no new central registry follows.
+- **Problem descriptions.** Prefer consistent, machine-readable problem
+  descriptions inspired by
+  [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457.html): typically a
+  type, title, status and detail, an instance when useful, and
+  extensions for context. A conformant standalone HTTP error response
+  uses `application/problem+json`. Structured diagnostics embedded in a
+  successful partial result "are domain information, not contradictory
+  top-level HTTP errors".
+- **Endpoints are not services.** API read and presentation endpoints
+  are separated from the business services and data access beneath
+  them. Several endpoints may delegate to one domain or business
+  service; endpoint topology "need not mirror storage or imply
+  duplicated implementations". No layering inside a component is
+  prescribed.
+- **Other transports.** Possible MCP interfaces and native clients keep
+  their own usefulness. Adapting an interface keeps its domain
+  semantics: a partial result stays partial and an unavailable provider
+  stays unavailable, whatever the transport's own status vocabulary.
+- **Proportion.** Recover existing vocabulary and tooling first. "No
+  mandatory common library, central error/discovery service, compulsory
+  hypermedia framework, uniform URI grammar, or retrospective redesign of
+  working APIs."
+
+**A resolution result over HTTP.** A meaningful result, complete,
+partial or empty, is HTTP 200 and carries an explicit, mandatory,
+machine-readable completeness outcome, with structured reasons for what
+is unresolved. A request that failed, or that could produce no
+meaningful result, gets the appropriate 4xx or 5xx status.
+
+| Example outcome | HTTP status | Domain result |
+|---|---|---|
+| Fully resolved | 200 | Complete |
+| Meaningful partial result | 200 | Partial, with diagnostics |
+| No applicable guidance | 200 | Complete, empty result |
+| Requested activation not found | 404 | Not found |
+| Temporary service failure preventing meaningful result | 503 | Unavailable |
+| Unexpected internal failure | 500 | Failed |
+
+The table is the ruling's. 206 Partial Content is for range requests
+(RFC 9110, section 15.3.7), and 207 Multi-Status, from WebDAV
+([RFC 4918](https://www.rfc-editor.org/rfc/rfc4918.html), section 13),
+reports the outcomes of several resources; neither is the preferred
+design. The names in the ruling's example (`resolutionStatus`,
+`unresolved`, `PACK_UNAVAILABLE`) are illustrative: Charter recovers its
+existing contract vocabulary first.
+
+Keystone D4 and ruling Q7, below, are Charter's instance of these
+conventions; how capabilities are reached through MCP is the separate
+undertaking Open Reach
+([pull request 97](https://github.com/open-kitty/wayfinder/pull/97), a
+draft).
 
 ### Addressing and representations
 
@@ -930,6 +1102,9 @@ boundary of all operational coordination.
 
 ## Sources
 
+- [The Architect's rulings of 21 December 2026 on definition continuity, execution trust and API semantics](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md):
+  executable assets, incomplete resolution and the shared interface
+  conventions.
 - [Disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md):
   Decisions 1 to 4 and the supplementary direction on custody.
 - [Disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)

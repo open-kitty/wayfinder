@@ -46,6 +46,20 @@ describe one current direction. They do not describe the code as built.
   corrected rather than compensating; an unavailable provider is reported,
   and what needs it is refused
   ([contracts](./logical-architecture.md#contracts-and-the-direction-of-adaptation)).
+  A partial resolution is returned and reported as partial, and the
+  consumer judges whether it suffices
+  ([incomplete resolution](./logical-architecture.md#incomplete-resolution)).
+- Running work keeps the executable definition recorded when it began,
+  unless an authorised decision moves it with integrity preserved; the
+  guidance that applies stays live
+  ([work in flight](./domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+- Registering, adopting, trusting, authorising and running an executable
+  asset are five things; execution authority is the consuming context's
+  ([executable assets](./logical-architecture.md#executable-assets-trust-and-authority)).
+- Interfaces share HTTP conventions, applied proportionately: standard
+  semantics, resources and discovery, RFC 9457-inspired problem
+  descriptions, and a partial result as a success that says it is partial
+  ([shared interface conventions](./logical-architecture.md#shared-interface-conventions)).
 - A pack is a pack: precedence follows dependency, an author's protections
   (open, extendable, locked) bind within what a consumer adopted, and a
   revision is adopted by the consumer's choice
@@ -53,7 +67,8 @@ describe one current direction. They do not describe the code as built.
 
 **How current this is.** The lines above include the Keystone dispositions
 and rulings of 20 and 21 December 2026, confirmed as the Architect's
-direction ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+direction ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)),
+and the [rulings of 21 December on definition continuity, execution trust and API semantics](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md).
 Where an older record says otherwise, it carries a dated pointer. The page
 each line links to says what is decided, what is incumbent implementation,
 what is a permitted interim arrangement and what is open; lines without a

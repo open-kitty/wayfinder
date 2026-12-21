@@ -298,7 +298,60 @@ the accountable party (answer 4).
   [contracts and the direction of adaptation](../logical-architecture.md#contracts-and-the-direction-of-adaptation)).
   Automatic adoption of guidance "does not by itself authorise
   swapping a running undertaking's recorded executable definition"
-  (Keystone ruling Q4).
+  (Keystone ruling Q4). What running work keeps is stated
+  [below](#work-in-flight-keeps-its-recorded-definition).
+
+### Work in flight keeps its recorded definition
+
+**Decided** (the Architect's rulings of 21 December 2026,
+[section 2](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+confirmed first-hand). This answers the question that
+[ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md#5-two-principles-that-the-implementation-decisions-serve),
+section 5, left open: the consumed definition stays distinguishable
+from later governance, and running work is ordinarily *interpreted*
+against it.
+
+- **Continuity is the ordinary case.** "An underway undertaking
+  ordinarily continues under the executable definition and referenced
+  lifecycle revisions recorded when established." Adopting updated
+  governance, or a new definition becoming available, "does not silently
+  replace those recorded execution semantics". New undertakings may use
+  the newly adopted revision.
+- **The definition and the lifecycles it references.** The principle
+  covers both the undertaking definition and the Work Package lifecycle
+  definitions it references ([D-1b](#transition-authority)).
+- **Live guidance still reaches running work.** "Live applicable guidance
+  and recorded execution semantics are distinct." What is kept is the
+  executable semantics: steps, progression, lifecycle, guards, actions
+  and completion conditions. The guidance that applies to the work stays
+  live, as the [Charter domain](./charter-domain.md#live-governance-and-historical-provenance)
+  states; a revision a medicines committee applies at once
+  ([scenario 6](./scenarios.md)) is not held back by this rule.
+- **A deliberate change is possible.** "An authorised decision may
+  deliberately move existing work onto a different executable definition
+  if operational integrity, legitimate existing outcomes, relevant
+  obligations and revision provenance can be preserved." Where that is
+  not established, the work keeps its definition or the decision is
+  referred. History is not rewritten: "Historical facts and decisions are
+  not rewritten to pretend that the undertaking always used the new
+  definition."
+
+The reason given: "repeatable interpretation and continuity are
+valuable; permanently prohibiting deliberate adaptation is unnecessary."
+
+**Deferred**, by the same ruling: the mechanisms, compatibility mapping,
+representation and implementation of a definition change. No generic
+migration framework, salvage automation or additional release
+prerequisite follows, and nothing here restores RC9's partial
+definition-driven layers. The rule is separate from the transitional
+upgrade safety and salvage of Operation Saving Grace, which are Core's
+(the Architect's answer of 18 December 2026, "warn the operator and do
+not proceed until they decide", is one way such a decision is reached
+across an upgrade).
+
+**Open**, and not answered by the ruling: who holds the authority to
+move running work onto another definition, which turns on
+[who answers for an Undertaking](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
 **The evolutionary sequence.** *Candidate*, in D8's words "not a
 production commission", and "not a new 4.0.0 gate":
@@ -345,8 +398,11 @@ architecture, and a moving lane is not characterised by one pin
 - Whether ADR-0008 is extended for D8 or D8 is recorded apart, which
   turns on the standing of stale and Proposed records (Keystone research
   question 17; KD11).
-- Whether, and how, pack-supplied executable code is trusted
-  ([worklist](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted)).
+- *Since 21 December 2026*, whether pack-supplied executable code is
+  trusted is decided in direction
+  ([executable assets](../logical-architecture.md#executable-assets-trust-and-authority));
+  its residue is on the
+  [worklist](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted).
 
 ## Collaboration
 

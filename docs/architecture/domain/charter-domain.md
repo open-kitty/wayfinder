@@ -416,6 +416,13 @@ separate question is whether the volume established as governance is
 proportionate to the undertaking: "Do not mistake presentation
 optimisation for a remedy to excessive governance adoption."
 
+*Since 21 December 2026* (**Decided**, [rulings](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+section 4): "Charter owns truthful resolution." Where meaningful
+partial resolution is possible, Charter returns what it resolved and
+reports explicitly what is unresolved and why; consumers judge
+sufficiency. The one account is
+[incomplete resolution](../logical-architecture.md#incomplete-resolution).
+
 Two statements of the direction of 14 December
 ([section 7](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance))
 bear on the left of the diagram. "An actor may supply operational
@@ -937,6 +944,11 @@ consumer's update preference decides, and automatic adoption of guidance
 "does not by itself authorise swapping a running undertaking's recorded
 executable definition". See
 [composing packs](./knowledge-establishment-and-guidance.md#composing-packs).
+Later the same day (**Decided**, [rulings](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md),
+section 2): running work ordinarily keeps its recorded executable
+definition while the guidance that applies to it stays live
+([work in flight](./operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+Whether work in flight keeps its recipe's revision is answered with it.
 
 ## Collaboration
 
