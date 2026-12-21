@@ -1,6 +1,6 @@
 ---
-title: "Keystone: the Architect's rulings on the six gaps, and Q3's recording question"
-description: "Rulings A to C of 21 December 2026 recorded and reflected in the Keystone research and the register; Q3's question whether Wayfinder may record its answer marked open."
+title: "Keystone: the Architect's rulings on the six gaps"
+description: "Rulings A to C of 21 December 2026 on the gaps Wayfinder #120 named, recorded and reflected in the Keystone research and the register; the release proof stays open."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Changelog
@@ -35,9 +35,9 @@ related:
 
 ## Changed
 
-- **The Keystone research, sections 9, 22 and 24.**
-  - Q3's sub-question "may Wayfinder record that?" is marked open: the
-    disposition answers only the substance.
+- **The Keystone research, sections 22 and 24.** (Q3's sub-question
+  "may Wayfinder record that?" was marked open separately, in pull
+  request 121.)
   - Section 22's readings carry dated "decided since" markers.
   - Section 24 items 1 to 4 are marked decided.
   - #773's proof of the upstream release, and Q5 to Q8, stay open.
