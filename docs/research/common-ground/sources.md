@@ -30,8 +30,7 @@ explanations, not architecture, not guidance and not a decision. See the
 
 ## The transfer archive
 
-The catalogue rests on an export prepared by an adviser acting as archivist
-and supplied by the Operator on 21 December 2026 for Operation Common Ground.
+The catalogue rests on an export prepared by an adviser and supplied by the Operator on 21 December 2026 for Operation Common Ground.
 
 | | |
 |---|---|
@@ -100,7 +99,9 @@ The catalogue always cites the page on `main`.
 ## Discrepancies kept
 
 Where sources disagree, both readings are kept with their standing. The
-catalogue does not reconcile them.
+catalogue does not reconcile them. Where a Wayfinder record of authority has
+since decided the point, the entry says so and the discrepancy is kept as
+evidence.
 
 - **Canary and Forward Bearings.** [Operation Canary](../operation-canary-2026-12.md)
   contradicts a claim in [Forward Bearings](../operation-forward-bearings-2026-12/README.md)
@@ -110,7 +111,13 @@ catalogue does not reconcile them.
 - **Requirement kinds.** A later Operator comment on Charter #826 (superseding
   #164, no undeclared defaults) and the older issue body with Open Packs #443
   (base-four defaults, other sequencing) give different accounts. Both are
-  kept ([CG-MEC-011](./mechanisms-and-models.md)).
+  kept as evidence of drift ([CG-MEC-011](./mechanisms-and-models.md#cg-mec-011-direction-propagation-and-semantic-drift-across-artefacts)).
+  The record of authority has since settled which account is current: #826
+  is "a target, not a condition" for 4.0.0
+  ([the Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)),
+  and under ADR-0092 an absent requirement kind means none
+  ([Keystone § 14.6](../keystone-dispositions-2026-12/README.md#146-the-handovers-5-methodological-entanglement-and-adr-0092)).
+  The divergence remains the evidence.
 - **The Configurable Monolith.** The research establishes a fixed
   work-package lifecycle and duplicated edge semantics beside real but partial
   configured behaviour. The specimen of governance tests asserting
@@ -118,8 +125,11 @@ catalogue does not reconcile them.
   revision were not located. It is not cited as fact
   ([CG-PAT-012](./patterns-and-anti-patterns.md)).
 - **Relationship cardinality.** The Operator suspected an implementation
-  convenience. The squad that investigated found the decided rule correctly
-  applied. Both are kept.
+  convenience. The squad that investigated found the rule as then decided
+  correctly applied. Both are kept. The Architect's D5 of 21 December has
+  since retired the rule
+  ([handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md));
+  the discrepancy is now historical.
 - **False Dawn.** The investigator and its reviewers belonged to the workflow
   they examined, and pull-request bodies were unreadable for most of the
   sample. Later cases of situated judgement are counterexamples to a general
@@ -175,7 +185,8 @@ the decision record wherever an entry is binding elsewhere.
 |---|---|
 | Private links, library and account identifiers, session identifiers | Private references |
 | Names of people, an employer and its programme, personal projects and their paths | Privacy; the source itself asks for the employer's anonymity |
-| Personal, experiential and health material | Not engineering knowledge, and private |
+| Personal, experiential and health material, including an experiential comparison between people and agents | Not engineering knowledge, and private |
+| How a hosting session handled credentials and fetches | About the session environment, not the product |
 | Profanity | Paraphrased where the distinction it carries matters |
 | Satire and editorial drafts (Core Wars and its imagery, an essay, editorial plans) | Editorial, not evidence. Satirical coinages are never cited as evidence |
 | Detail of integrity defects not yet fixed | Kept at the level of the mechanism |
@@ -192,15 +203,19 @@ the decision record wherever an entry is binding elsewhere.
   one model: structured self-checks, not independent review.
 - **Drafting.** The entry pages were drafted from one specification, with
   each claim checked against the archive's source file, not its summaries.
-- **Review.** An architectural and research review, then an editorial pass,
-  each by a separate subagent of the same session, with the same limit on
-  independence. The findings and what was changed are in the pull request
-  that adds the catalogue.
-- **Decisions taken by the Operator** for this work, in the coordinating
-  session on 21 December 2026: the register moves out of the research
+- **Review.** An architectural review and an evidence-fidelity review, each
+  by a separate subagent of the same session, with the same limit on
+  independence. Their findings were applied to the draft; the review
+  reports are summarised in the pull request that adds the catalogue, not
+  committed.
+- **Decisions taken by the Operator** for this work, first-hand in the
+  authoring session on 21 December 2026 and kept in the
+  [commission's source record](../../context/architect-commission-2026-12-21-common-ground.md):
+  the register moves out of the research
   programme into this research body; sensitive material is excluded and
-  persons anonymised; selected excerpts are committed; the Captain/editor
-  publication review happens on the draft pull request.
+  persons anonymised; selected excerpts are committed; the Operator's
+  publication review (the archive's own condition for public use) happens
+  on the draft pull request.
 - **Not done.** Nothing in the archive was reproduced or re-measured. Issues
   and pull requests in other repositories were not re-read unless an entry
   says so.

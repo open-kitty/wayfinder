@@ -60,13 +60,16 @@ repeat it.
 
 | Mark | Meaning |
 |---|---|
-| `[the Operator]` | The source wrote "Captain". |
+| `[the Operator]` | The source used the Operator's persona designation ([renderings](../sources.md#people-and-standing)). |
 | `[the Architect's delegate]` | The source used a persona label for the Architect's delegate. |
 | `[the qualification function]` | The source used a persona label for the qualification function. |
 | `[the coordinating agent]` | The source used a role name for the coordinating dispatcher session. |
+| `[an adviser]` | The source used another adviser's persona label. |
 | `[…]` | Profanity removed. |
 | `[removed]` | A private link, an identifier or a private reference removed. |
 | `…` | Text left out. |
+
+Marks are capitalised at the start of a sentence.
 
 Hyperlinks to public GitHub issues, pull requests and Wayfinder pages have
 been dropped and their link text kept; the catalogue cites those artefacts
@@ -88,7 +91,7 @@ by name. Other square brackets inside a quotation, such as a severity label, are
 | [X-10](#x-10-mobilisation-evidence-and-candidate-mechanisms) | Mobilisation evidence and candidate mechanisms | 12 December |
 | [X-11](#x-11-clear-deck-and-decalcification) | Clear Deck and Decalcification | 11 December |
 | [X-12](#x-12-late-watch-stale-direction-as-a-counterexample) | Late-watch: stale direction as a counterexample | 20 December |
-| [X-13](#x-13-relationship-cardinality-a-suspicion-not-borne-out) | Relationship cardinality: a suspicion not borne out | 19 December |
+| [X-13](#x-13-relationship-cardinality-the-rule-as-decided-on-19-december) | Relationship cardinality: the rule as decided on 19 December | 19 December |
 | [X-14](#x-14-second-nature-the-question-and-the-design) | Second Nature: the question and the design | 19 December |
 
 **Not excerpted, because Wayfinder already publishes them.**
@@ -200,7 +203,8 @@ distinction".
 >
 > … At the early Saving Grace pin, strict sequencing and constant gate binding reduced some flexibility while recording one authoritative definition with digest. This is a deliberate restoration/transition, not proof either of architectural regression or final generality. Subsequent reported WP07 removes several type-ID and family assumptions; it does not retroactively alter the historical pin or demonstrate arbitrary lifecycles. Preserve both observations and the previously endorsed unfamiliar-recipe qualification.
 
-Edits: four private links replaced by "[removed]"; the read pins, the
+Edits: four private links dropped with their text kept, marked once by
+"[removed]"; the read pins, the
 summary of Clockwork's findings (public in
 [Clockwork implementation archaeology](../../operation-clockwork-2026-12/implementation-archaeology.md#short-answer)),
 the guidance-level example and the assurance contrast, which names a
@@ -346,9 +350,10 @@ December 2026 in the Common Ground register, from a dispatcher's report.
 Standing at source: "not new named patterns or established causal
 findings".
 
-> Dispatcher report at Open-Packs f3349a7: 47/63 directives required ([an adviser's count:] 50, unreconciled), 24/25 required foundation directives no explicit allowances, 71/279 foundation files workflow-specific, ~40 paraphrases of DIRECTIVE_051 across 9 profiles/7 mission files. Persona preferences as obligations, contradictory test guidance, coverage/mutation/TDD ritual, DIRECTIVE_056 precedence clause leaves contradictions intact. Candidate mechanisms: compensatory governance (new guidance to reconcile retained contradictions), normative inflation (preferences harden into obligations), accidental authorisation through resolution (suggests becomes selected, empty selection activates all, unmet requires silent in Charter). Relate existing Historical Calcification, Goodhart Agents, Airlock Problem and compensatory complexity; not new named patterns or established causal findings. Format gaps may contribute but schema alone not cure. Historical content loss not yet assessed. Same dispatcher/session family and relayed findings not independent corroboration; [the Architect's delegate] review report only. No compulsory allowances, metrics or enforcement regime inferred.
+> Dispatcher report at Open-Packs f3349a7: 47/63 directives required ([an adviser] 50, unreconciled), 24/25 required foundation directives no explicit allowances, 71/279 foundation files workflow-specific, ~40 paraphrases of DIRECTIVE_051 across 9 profiles/7 mission files. Persona preferences as obligations, contradictory test guidance, coverage/mutation/TDD ritual, DIRECTIVE_056 precedence clause leaves contradictions intact. Candidate mechanisms: compensatory governance (new guidance to reconcile retained contradictions), normative inflation (preferences harden into obligations), accidental authorisation through resolution (suggests becomes selected, empty selection activates all, unmet requires silent in Charter). Relate existing Historical Calcification, Goodhart Agents, Airlock Problem and compensatory complexity; not new named patterns or established causal findings. Format gaps may contribute but schema alone not cure. Historical content loss not yet assessed. Same dispatcher/session family and relayed findings not independent corroboration; [the Architect's delegate] review report only. No compulsory allowances, metrics or enforcement regime inferred.
 
-Edits: none beyond the persona.
+Edits: two persona labels replaced ([the Architect's delegate]; [an
+adviser]).
 
 Supports: CG-MEC-007 Compensatory governance, normative inflation and
 accidental authorisation through resolution; CG-PAT-009 Normative Closure
@@ -397,7 +402,7 @@ Supports: CG-MEC-011 Direction propagation and semantic drift across
 artefacts; CG-PRA-005 necessity-focused mutation (adopted in Charter #824;
 adoption is not efficacy).
 
-## X-13 Relationship cardinality: a suspicion not borne out
+## X-13 Relationship cardinality: the rule as decided on 19 December
 
 **Provenance.** Transfer archive,
 `sources/research-2026-12-19/relationship-cardinality-research-2026-12-19.md`,
@@ -407,8 +412,8 @@ reviewer) and relayed to [the coordinating agent]. Standing at source:
 "Findings, not rulings"; referrals "drafted, none posted". The rule itself
 and the live case are public in
 [Keystone § 14.1](../../keystone-dispositions-2026-12/README.md#141-d5-relationship-identity-and-cardinality);
-this excerpt keeps the squad's finding that the suspected proxy was the
-decided rule.
+this excerpt keeps the squad's finding that the refusal applied the rule
+as then decided.
 
 > Result: Charter's decided unit is the UNORDERED PAIR, PER PAIR CLASS (≤1 structural + ≤1 tension), per pack across all its graph documents; `suggests` is structural, so #425's failure was a correct application of the rule. Gaps and discrepancies below; 4 referrals drafted, none posted (need Operator confirmation). open-packs API attach (push) was refused for this session, so I could not search open-packs issues or read #425 comments; I read #425 only from its git ref dc6c074.
 >
@@ -423,10 +428,16 @@ from the provenance (they are not in the quoted lines); the detailed
 sections 1 to 4 and discrepancies other than D5 left out. "D5" is the
 squad's own discrepancy number, not a Wayfinder decision identifier.
 
-Supports: later evidence for structural ossification, as a counterexample
-(a refusal suspected of being a proxy was the decided rule, applied
-correctly); CG-MEC-001 Competing semantic authorities, as a qualification
-(the squad also found the rule copied in two repositories with differences).
+Supports: later evidence for structural ossification. The squad found the
+19 December refusal a correct application of the rule then decided. On 21
+December the Architect's direction retired that rule (handover D5: "Retire
+the universal one-relationship-per-unordered-pair restriction"; the
+[handover source record](../../../context/architect-handover-2026-12-21-keystone-consolidated.md)),
+as [Keystone § 14.1](../../keystone-dispositions-2026-12/README.md#141-d5-relationship-identity-and-cardinality)
+records. The excerpt shows the rule was applied correctly. It is not
+evidence that the rule was warranted. Also CG-MEC-001 Competing semantic
+authorities, as a qualification (the squad also found the rule copied in two
+repositories with differences).
 
 ## X-14 Second Nature: the question and the design
 

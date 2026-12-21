@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('21 Dec · Common Ground: commission', 'context/architect-commission-2026-12-21-common-ground'),
         page('21 Dec · Keystone reconciliation: answers', 'context/architect-answers-2026-12-21-keystone-reconciliation'),
         page('21 Dec · Keystone × Clockwork: consolidated handover', 'context/architect-handover-2026-12-21-keystone-consolidated'),
         page('21 Dec · Keystone gaps: rulings', 'context/architect-rulings-2026-12-21-keystone-gaps'),
