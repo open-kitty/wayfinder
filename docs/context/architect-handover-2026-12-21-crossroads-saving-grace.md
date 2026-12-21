@@ -18,7 +18,10 @@ related:
 # Crossroads and Saving Grace: research context of 21 December 2026
 
 > [!NOTE]
-> **Source record.** "Crossroads and Saving Grace — research context for Wayfinder reconciliation", dated 21 December 2026. Its standing line reads "confirmed commission direction plus labelled evidence. Research only; no implementation authority."
+> **Source record.** "Crossroads and Saving Grace — research context for
+> Wayfinder reconciliation", dated 21 December 2026. Its standing line
+> reads "confirmed commission direction plus labelled evidence. Research
+> only; no implementation authority."
 >
 > **How it reached Wayfinder.** The Operator supplied it to the Cloud
 > Kitty Root Dispatcher's session (`session_019C2Tk4FVcpEaNNTZmcgAVV`)
@@ -30,11 +33,28 @@ related:
 > and diagrams stay as written; between the fences, with one trailing
 > newline, it hashes to SHA-256 `e34f7d605b455be8a27f216dfd137630d6bf0221e7d1b13c005f3f449aeb19eb`.
 >
-> **Confirmation.** In the recording session on 21 December 2026, the Operator, who also holds the Architect role, answered a question asking whether sections 1 and 4 of this record are to be recorded as the Architect's direction or only as commission context for Operation Crossroads. The answer was "Direction, Decided".
+> **Confirmation.** In the recording session on 21 December 2026, the
+> Operator, who also holds the Architect role, answered a question
+> asking whether sections 1 and 4 of this record are to be recorded as
+> the Architect's direction or only as commission context for Operation
+> Crossroads. The answer was "Direction, Decided".
 >
-> **Standing.** Sections 1 and 4 are the Architect's direction, which applies from the moment it is given ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2). Section 2 is evidence: a snapshot of Core pull request 8393 taken by [the Architect's delegate], "PR-reported changes, not independently tested here". Section 3 names research candidates, not guidance. The record authorises no implementation, publication or release gate. Not edited to track later decisions.
+> **Standing.** Sections 1 and 4 are the Architect's direction, which
+> applies from the moment it is given
+> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+> §2). Section 2 is evidence: a snapshot of Core pull request 8393 taken
+> by [the Architect's delegate], "PR-reported changes, not independently
+> tested here". Section 3 names research candidates, not guidance. The
+> record authorises no implementation, publication or release gate. Not
+> edited to track later decisions.
 >
-> **Where it is applied.** [Operation Crossroads on the roadmap](../plans/roadmap.md#operation-crossroads-the-yardstick-first); [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution); the [Common Ground catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md) (section 3).
+> **Where it is applied.** [Operation Crossroads on the
+> roadmap](../plans/roadmap.md#operation-crossroads-the-yardstick-first);
+> [definition-driven
+> execution](../architecture/domain/operational-coordination.md#definition-driven-execution);
+> the [Common Ground
+> catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/README.md)
+> (section 3).
 
 <!-- handover: begin -->
 ````markdown

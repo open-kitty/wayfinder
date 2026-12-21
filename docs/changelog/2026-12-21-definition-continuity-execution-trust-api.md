@@ -108,7 +108,33 @@ and the editorial pass ran on the draft
 
 ### Review and editorial pass
 
-Recorded when the passes are run.
+**Architecture review** (`architect-alphonso`, independent, on
+`d610fcc`): LAND-WITH-REMEDIATION. Its repository Charter context could
+not be loaded (no `.kittify/charter/charter.yaml`). All ten findings
+were text-only and **accepted**: the ruling's own words for what section
+4 qualifies (the worklist entry, not the rule of 14 December on silent
+truncation); the downstream reading of D7, the KD10 sentence, the
+recipe answer, two lines in the executable-code entry and the
+Crossroads mapping labelled as Wayfinder's readings; the dropped limit
+on built-in, organisation and personal pack semantics and a central
+trust service restored; the source named in D7's new row; dated pointers
+from the three-answers model on
+[contextual governance](../architecture/domain/contextual-governance.md)
+and [collaborations around ways of working](../architecture/domain/guidance-collaborations.md);
+all eight Crossroads distinctions listed; a pointer from the
+evolutionary sequence to Crossroads; the layering line dropped; the
+diagram cited for the referral case. Its question, which decision
+section 4 qualifies, is answered by the ruling's section 7, which links
+the worklist entry.
+
+**Editorial pass** (`comms-cleo`, the writer profile, applying the
+[ways of working](../operations/ways-of-working.md) on language and
+writing): sentence splits, wrapping and word order on the lines this
+change added; no quotation, standing mark, link or heading changed. The
+source records' hashes were rechecked after it. Its question, whether
+"does not settle KD10" is a reading, is answered from the ruling, which
+does not name KD10: it is labelled a reading. Left as found: mixed
+capitalisation of "undertaking", which predates this change.
 
 ## Evidence and checks
 

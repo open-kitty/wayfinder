@@ -794,7 +794,8 @@ which its consumer runs, failing closed (evidence:
 `open-kitty/spec-kitty-charter`
 [`docs/adr/0054-guards-are-enforced-checks-implemented-by-executable-assets.md`](https://github.com/open-kitty/spec-kitty-charter/blob/1f9e74bc19f8f055636c1c1843b3740360677490/docs/adr/0054-guards-are-enforced-checks-implemented-by-executable-assets.md)
 at `1f9e74bc19`). Running code that arrives in a pack is a safety boundary
-that no Wayfinder record addresses yet.
+that no Wayfinder record addresses yet. *(Overtaken on 21 December 2026:
+see the note at the end of this entry.)*
 
 **What is unclear.**
 
@@ -833,7 +834,8 @@ Registration, adoption, trust, authorisation and execution are distinct,
 and none confers the next. Against the questions above:
 
 - *Who decides:* execution authority is established in the consuming
-  context; which actor within it is that context's.
+  context (*Wayfinder's reading:* which actor within it is that
+  context's to say).
 - *Per pack, release or asset:* any, "as appropriate"; none is
   mandatory.
 - *Minimum sandbox:* none is prescribed; established permission,
@@ -850,10 +852,12 @@ definition's guards bind the arrangement that runs it (Keystone research
 Q11, on [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
 **Not verified here:** whether Core 4.0.0's fail-open pre-review gate
 reports a gate that could not run as anything other than passed; Saving
-Grace's specification was not read. Fail-open is consistent with the
-ruling as an established consequence only if the report is truthful.
+Grace's specification was not read. *Wayfinder's reading:* fail-open is
+consistent with the ruling as an established consequence only if the
+report is truthful.
 Open Packs' checksum and SBOM direction is a publishing direction, not a
-registration or adoption criterion, and does not settle KD10.
+registration or adoption criterion. *Wayfinder's reading:* it does not
+settle KD10.
 
 ### Whether the 4.0 line still keeps its own track
 

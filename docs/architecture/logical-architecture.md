@@ -366,7 +366,7 @@ implements it.
 | Open Packs or another author | Provides material, executable assets among it | Any authority to run it |
 | Charter | Establishes applicable governance, exposes requirements, provides authored definitions | "authority to execute an asset" |
 | Operational coordination | Determines which action or check is needed, given the definitions and governance that apply | Execution authority |
-| The consuming context | Establishes execution authority; its instruments invoke capabilities "within their granted permissions and isolation" | A pass that did not happen |
+| The consuming context | Establishes execution authority; its instruments invoke capabilities "within their granted permissions and isolation" | A report that a check passed when it did not run |
 
 - **Authorisation and trust.** "Explicit and standing authorisation are
   legitimate." Trust may be scoped to an author or source, a pack, a
@@ -397,9 +397,11 @@ associated with the released pack identity and revision. "Checksums
 verify correspondence to expected bytes, not safety or authorisation. An
 SBOM describes included components/dependencies, not a safety
 certification." It is a direction for Open Packs' own publishing, "not
-compulsory registration/adoption criteria for third-party packs". It
-does not prove a registered pack against its upstream release, which
-stays open (KD10 on the
+compulsory registration/adoption criteria for third-party packs", and
+introduces no "built-in/organisation/personal pack semantics or a
+central trust service". *Wayfinder's reading:* it does not prove a
+registered pack against its upstream release, which stays open (KD10 on
+the
 [worklist](../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)).
 Algorithms, descriptor fields, formats, scope and automation are Open
 Packs' realisation choices, made after inspecting its existing release
@@ -906,7 +908,7 @@ How a consumer behaves towards an established governance provider
 | Established provider unavailable | Report explicitly; never treat it as absence. |
 | Operation requires unavailable input | Refuse that operation under current integration semantics. |
 | Unrelated operation or recovery | Remain usable. |
-| Established provider responds with a partial resolution | Consume what was resolved; judge whether it suffices for the operation; never report adherence that could not be established ([incomplete resolution](#incomplete-resolution)). *Since 21 December 2026.* |
+| Established provider responds with a partial resolution | Consume what was resolved; judge whether it suffices for the operation; never report adherence that could not be established ([incomplete resolution](#incomplete-resolution)). *Added 21 December 2026 from the [rulings](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), section 4, not D7* |
 
 **Transitional, for Core 4.0.0** (**Decided**,
 [the Architect's disposition of 21 December 2026](../context/architect-disposition-2026-12-21-unavailable-provider-transitional.md)).
@@ -968,19 +970,22 @@ together.*
 
 - **Whose judgement.** "Charter owns truthful resolution. Consumers
   determine sufficiency in the intended operation under established
-  obligations and legitimate authority." D7's rule still holds
-  downstream: an operation that genuinely requires what could not be
-  resolved is refused, and "missing policy and explicit refusal are
-  equivalent" in consequence, while what is reported keeps them apart.
+  obligations and legitimate authority." *Wayfinder's reading:* D7's
+  rule for an operation that "requires unavailable input" bears on the
+  consumer's judgement here, and its "missing policy and explicit
+  refusal are equivalent" holds for the consequence, while the report
+  still keeps them apart. The ruling itself leaves sufficiency to the consumer.
 - **No false applicability.** Material whose applicability depends on
   unresolved precedence or overrides is not presented as definitively
   applicable. "Do not report adherence where required information could
   not be obtained."
 - **Nothing substitutes.** "No substitute governance, fallback resolver,
-  or additional release prerequisite." The rule qualifies KD13 and the
-  earlier rule against silent truncation; it does not reverse the
-  transitional `report` behaviour of Core 4.0.0 above: "continuation
-  under report is not evidence of adherence".
+  or additional release prerequisite." In the ruling's words it
+  "qualifies KD13 and the incomplete-governance decision", the worklist
+  entry on
+  [governance that is incomplete](../plans/open-decisions.md#governance-that-is-incomplete-or-cannot-be-read).
+  It does not reverse the transitional `report` behaviour of Core 4.0.0
+  above: "continuation under report is not evidence of adherence".
 
 How such a result is represented over HTTP is stated with the
 [shared interface conventions](#shared-interface-conventions).
@@ -988,8 +993,8 @@ How such a result is represented over HTTP is stated with the
 ### Shared interface conventions
 
 **Decided** (the Architect's rulings of 21 December 2026,
-[section 5](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), and for resolution results section 4; confirmed
-first-hand). The ecosystem prefers shared HTTP conventions, so that a
+[section 5](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md), and section 4 for resolution results;
+confirmed first-hand). The ecosystem prefers shared HTTP conventions, so that a
 consumer of one component's interface finds the same semantics in the
 next. These are preferences for designing a component's contract,
 "applied proportionately". They are not an API standard, a conformance
@@ -1019,8 +1024,7 @@ own contract ([who holds which contract](#who-holds-which-contract)).
   are separated from the business services and data access beneath
   them. Several endpoints may delegate to one domain or business
   service; endpoint topology "need not mirror storage or imply
-  duplicated implementations". No layering inside a component is
-  prescribed.
+  duplicated implementations".
 - **Other transports.** Possible MCP interfaces and native clients keep
   their own usefulness. Adapting an interface keeps its domain
   semantics: a partial result stays partial and an unavailable provider
@@ -1053,9 +1057,9 @@ design. The names in the ruling's example (`resolutionStatus`,
 `unresolved`, `PACK_UNAVAILABLE`) are illustrative: Charter recovers its
 existing contract vocabulary first.
 
-Keystone D4 and ruling Q7, below, are Charter's instance of these
-conventions; how capabilities are reached through MCP is the separate
-undertaking Open Reach
+*Wayfinder's reading:* Keystone D4 and ruling Q7, below, are Charter's
+instance of these conventions. How capabilities are reached through MCP
+is a separate undertaking, Open Reach
 ([pull request 97](https://github.com/open-kitty/wayfinder/pull/97), a
 draft).
 
