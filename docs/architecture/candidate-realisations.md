@@ -488,13 +488,19 @@ not established causation".
 **Decided** ([the Architect's revised rulings of 12 December 2026](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation), section 6, E7-D4, labelled E-D4 on the earlier sheet): "Retire the proxy/shadow
 approach as the intended target architecture. This does not prohibit
 justified temporary transition mechanisms."
-*Since 21 December 2026* that allowance is narrowed (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md),
-Keystone ruling Q5 and D7): workarounds and failover mechanics are not
-wanted; a narrow temporary adaptation needs demonstrated necessity and
-utility, preserves the provider's authority, names the actual defect and
-is retired when a corrected release is adopted, and never becomes "a
-second implementation of applicability, standing, combination or
-validation". No shadow resolver or fallback governance engine. The revised rulings also
+*Since 21 December 2026*, Keystone ruling Q5 and D7 (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)):
+"Prefer not to allow workarounds and failover mechanics"; a narrow
+temporary adaptation "may be justified by demonstrated necessity and
+utility", preserves the provider's authority, identifies the actual defect
+and is retired when a corrected release is adopted, and "does not
+authorise a second implementation of applicability, standing, combination
+or validation". No shadow resolver or fallback governance engine.
+*Wayfinder's reading, not stated by the source:* Q5 bounds the allowance
+of E7-D4 where a transition mechanism adapts around an authoritative
+provider. The Architect has not ruled on how Q5 bears on E7-D4, which
+stands as stated
+([correct the provider](./logical-architecture.md#correct-the-provider-do-not-rebuild-it)).
+The revised rulings also
 refine N1: "Preserve reviewable and attributable governance changes,
 including the Git-based PR-review journey. Distinguish proposals,
 established governance and historical evidence. A committed export is a
@@ -517,8 +523,9 @@ the Architect's authorisation. The release planning assumption is unchanged.
 
 Interpretation, not ratified. A proxy or shadow beside the consumer's own engine
 is AA-3 in standing form: retired as a target by decision, not prohibited as a
-bounded transition (since 21 December 2026, only within the narrow
-adaptation Keystone ruling Q5 allows, above). AA-1 and AA-2 are what "independently useful and qualified"
+bounded transition (since 21 December 2026, and on Wayfinder's reading
+only, within the narrow adaptation Keystone ruling Q5 allows where it
+adapts around a provider, above). AA-1 and AA-2 are what "independently useful and qualified"
 asks for first; AA-5, executed in increments, is the shape the direction gives
 to integration; AA-4 and AA-6 are ways of cutting increments. AA-6 was first
 proposed on a relayed reading of Core that has since been corrected, and is

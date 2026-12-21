@@ -360,12 +360,13 @@ the ecosystem is for. Each line is **Decided**
 the Architect's direction); the wording is this page's, and the quotations
 are the handover's. The ecosystem is "independently useful capabilities":
 none needs another's internal design, and none is a second authority for
-another's meaning.
+another's meaning. In this section, D and Q numbers are the handover's
+dispositions and rulings ("Keystone D7", "Keystone ruling Q5").
 
 | Component | What it is for | What it does not own |
 |---|---|---|
-| **Open Packs and other authors** | Author reusable intellectual material and undertaking definitions. | Acceptance, establishment and applicability: Charter's. Whether a project adopts the material. |
-| **Charter** | "establishes and supplies applicable governance and executable definitions"; owns and publishes its authoritative technical contract for each release (D1); owns activation identity and the semantics of established governance (D7). | "every consumer's work context, orchestration, or organisational authority" (D2, D7). Operational failure handling and execution. |
+| **Open Packs and other authors** | Author reusable intellectual material, including [executable definitions](../context/glossary.md#charter-and-its-content). | Acceptance and applicability: Charter's; establishment: the authorised adopter's, recorded in Charter. Whether a project adopts the material. |
+| **Charter** | "establishes and supplies applicable governance and executable definitions"; establishment rests on an authorised adopter's decision, to which Charter gives standing ([establish](../context/glossary.md#words-with-more-than-one-sense), sense (a)); owns and publishes its authoritative technical contract for each release (D1); owns activation identity and the semantics of established governance (D7). | "every consumer's work context, orchestration, or organisational authority" (section 1). Operational failure handling and execution. |
 | **Core** | "executes work on supplied definitions"; owns operational failure handling (D7) and the operational decision on transitions (D8). Its future executor "should not have a preconfigured software-development methodology" ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)). | The semantics of governance, of applicability or of an undertaking definition; authority to grant a governance exemption (D7). |
 | **Events** | "records facts with continuity and consistency, not lifecycle legality". | Whether a transition was permitted: the executor's (D8). |
 | **Presentation** | "composes authoritative information without becoming a second authority": it may combine Charter's meaning with Events' facts and show the active Charter. | Any status of its own. |
@@ -377,7 +378,7 @@ Three things follow, each **Decided** by the same handover:
   collaboration contracts; Charter publishes the technical contract; a
   consumer adopts the supported published contract. Where they diverge,
   Charter is corrected ([contracts and the direction of adaptation](#contracts-and-the-direction-of-adaptation)).
-- **Unavailable governance** (D7, Q5). A consumer reports an unavailable
+- **Unavailable governance** (D7, ruling Q5). A consumer reports an unavailable
   provider, refuses what needs it, and rebuilds none of it
   ([same section](#contracts-and-the-direction-of-adaptation)).
 - **Execution** (D8). Charter supplies definitions, Core interprets and
@@ -824,14 +825,14 @@ or are realised by other components.
 
 ### Correct the provider; do not rebuild it
 
-**Decided** (Keystone Q5 and D7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). "Prefer not to allow
+**Decided** (Keystone ruling Q5 and D7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). "Prefer not to allow
 workarounds and failover mechanics": their proliferation rebuilds the
 provider inside the consumer. A narrow, temporary adaptation "may be
 justified by demonstrated necessity and utility". It must preserve the
 provider's authority, identify the actual defect, and be retired when a
-corrected release is adopted; for example, reading provider-owned
-information through another valid provider endpoint while one route is
-defective. It "does not authorise a second implementation of
+corrected release is adopted. An example: reading provider-owned
+information through another valid endpoint of the same provider while one
+route is defective. Such an adaptation "does not authorise a second implementation of
 applicability, standing, combination or validation".
 
 The consumer still owns safe local application (path containment, for
@@ -847,7 +848,7 @@ How a consumer behaves towards an established governance provider
 | No provider established | Ordinary ungoverned operation. |
 | Established provider responds | Consume applicable governance. |
 | Established provider unavailable | Report explicitly; never treat it as absence. |
-| Operation requires unavailable input | Refuse that operation. |
+| Operation requires unavailable input | Refuse that operation under current integration semantics. |
 | Unrelated operation or recovery | Remain usable. |
 
 - Connection, discovery and credentials are the consumer's configuration.
@@ -855,21 +856,26 @@ How a consumer behaves towards an established governance provider
   authorise a governance exemption." Core "owns operational failure
   handling, not authority to grant exemptions".
 - "A recorded executable definition may permit progression without a
-  fresh Charter call if no applicable obligation requires one." Whether
-  one does is read from the recorded definition, not decided by the
-  consumer's own resolution.
+  fresh Charter call if no applicable obligation requires one." How it is
+  known whether an applicable obligation requires one, for example
+  whether a definition must declare which steps consume current guidance,
+  is open
+  ([Keystone research question 15](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#16-questions-requiring-architectural-judgement-d5-to-d9)).
 - Richer authorised continuation policy is deferred until a concrete need
   establishes it. There is no universal pointer schema, blanket gate,
   shadow resolver, fallback governance engine or retry framework.
 
-These supersede, as direction, earlier wording that allowed "justified
-temporary transition mechanisms" beside a retired proxy or shadow
-([candidate realisations](./candidate-realisations.md)): such a mechanism
-is now permitted only within Q5's bounds.
+*Wayfinder's reading, not stated by the source:* the earlier ruling that
+retiring the proxy or shadow approach "does not prohibit justified
+temporary transition mechanisms" (E7-D4;
+[candidate realisations](./candidate-realisations.md#evolutionary-alternatives))
+is read with Q5 where such a mechanism adapts around an authoritative
+provider. The Architect has not ruled on how Q5 bears on E7-D4, which
+stands as stated.
 
 ### Addressing and representations
 
-**Decided** (Keystone D4 and Q7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). These are guarantees of
+**Decided** (Keystone D4 and ruling Q7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). These are guarantees of
 Charter's published contract; the endpoints, paths and conventions that
 realise them are Charter's.
 
@@ -881,8 +887,8 @@ realise them are Charter's.
 - Typed content resources are kept. Generic navigation, catalogue and
   metadata are legitimate. "A universal artefact-body DTO is not
   necessary; consumers requiring semantic access to a new kind adopt its
-  typed contract." A raw representation needs an actual transfer or
-  export journey.
+  typed contract." A raw representation "may be justified for an actual
+  transfer/export journey".
 - The published contract describes the operations and representations.
   Hypermedia, generated clients, direct HTTP and possibly MCP are delivery
   choices; none is a competing contract or creates competing governance

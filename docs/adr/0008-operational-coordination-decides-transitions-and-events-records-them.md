@@ -134,8 +134,8 @@ does:
 > substance: definitions supplied to the executor carry lifecycle
 > semantics, guards, actions and completion conditions; the executor
 > decides transitions; Events validates the continuity of the record,
-> not the legality of transitions. It differs in two places. Section 7's
-> preference for a dedicated operational module is replaced by "If a
+> not the legality of transitions. Two points are read with D8. Section
+> 7's preference for a dedicated operational module is qualified by "If a
 > separate transition management capability is later useful, consider it
 > on its own merits". Section 8's sequence is placed after Saving Grace,
 > "not a production commission" and "not a new 4.0.0 gate". The executor
@@ -143,7 +143,9 @@ does:
 > ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 4). See
 > [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution).
 > Whether this record is extended for D8, or D8 is recorded apart, is
-> open, with its standing ([KD11](../plans/open-decisions.md)). This
+> open; it turns on the standing of stale and Proposed records, KD11 in
+> the [Keystone research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#16-questions-requiring-architectural-judgement-d5-to-d9),
+> its question 17. This
 > note was added on the Architect's instruction ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
 > answer 2); the record stays Proposed.
 

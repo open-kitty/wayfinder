@@ -243,16 +243,18 @@ from Work Package transitions to the whole definition an arrangement runs.
 "Core should be a non-preconfigured FSM loop defined by the supplied
 configuration from Charter." "Avoid coupling between systems and ensure
 that current Core does not accidentally take over the successor design."
-The direction is for **Core's executor**. Elsewhere this concern stays
-mechanism-neutral: people, agents, deterministic tools and external
-systems may coordinate, and "Human, agent, deterministic and external
-execution remain legitimate" (answer 2; ADR-0005, decision 1, read with D8).
+The direction is for **Core's executor**; elsewhere this concern stays
+mechanism-neutral (answer 2; ADR-0005, decision 1, read with D8). People,
+agents, deterministic tools and external systems may coordinate: "Human,
+agent, deterministic and external execution remain legitimate" (D8).
 
 **What the definition carries, and what the executor does.** "Authored
 undertaking definitions and Charter's published contract carry executable
 steps, progression arrangements, applicable lifecycle semantics (states,
 transitions, terminal outcomes), guards, actions and fulfilment
-conditions."
+conditions." D8's "fulfilment conditions" are read as the definition's
+declared *completion* conditions; fulfilment of the Objective stays with
+the accountable party (answer 4).
 
 | Concern | The supplied definition says | The executor |
 |---|---|---|
@@ -294,8 +296,9 @@ conditions."
   definition may permit progression without a fresh call to Charter
   where no applicable obligation requires one (Keystone D7; the
   [contracts and the direction of adaptation](../logical-architecture.md#contracts-and-the-direction-of-adaptation)).
-  Adopting a newer revision of guidance does not by itself swap a
-  running undertaking's recorded definition (Keystone ruling Q4).
+  Automatic adoption of guidance "does not by itself authorise
+  swapping a running undertaking's recorded executable definition"
+  (Keystone ruling Q4).
 
 **The evolutionary sequence.** *Candidate*, in D8's words "not a
 production commission", and "not a new 4.0.0 gate":
@@ -340,7 +343,8 @@ architecture, and a moving lane is not characterised by one pin
   whether a closed built-in guard list is part of Charter's contract
   (research Q11).
 - Whether ADR-0008 is extended for D8 or D8 is recorded apart, which
-  turns on the standing of Proposed records (research Q17; Keystone D11).
+  turns on the standing of stale and Proposed records (Keystone research
+  question 17; KD11).
 - Whether, and how, pack-supplied executable code is trusted
   ([worklist](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted)).
 

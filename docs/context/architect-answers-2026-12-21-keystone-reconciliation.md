@@ -27,6 +27,7 @@ related:
 > through the session's question tool. Each question is given as asked,
 > shortened only where marked; each answer is the option chosen, quoted
 > as labelled, with the option's description as shown to the Operator.
+> In a label, "(Rec.)" marks the option the session recommended.
 >
 > **Standing.** The Architect's direction, which applies from the moment
 > it is given
@@ -43,7 +44,7 @@ with the same id and has no `overrides` relationship, is that a permitted
 whole replacement? (This is research §24 item 4, read as yes but left
 open; Charter has both mechanisms today.)"
 
-**Answered:** "No: overrides explicit". As offered: "A whole replacement
+**Answered:** "No: overrides explicit (Rec.)". As offered: "A whole replacement
 must be an explicit override naming its target and authored-against
 version (Q8). A bare same-id redefinition in a dependent is refused or
 surfaced, not silently winning."
@@ -77,7 +78,7 @@ Proposed either way."
 #831, ADR-0092 on main, no release yet) 'is not deferred beyond 4.0.0',
 and also 'no new 4.0.0 prerequisite'. How should Wayfinder record it?"
 
-**Answered:** "Target, not a condition". As offered: "Planning intent
+**Answered:** "Target, not a condition (Rec.)". As offered: "Planning intent
 that Charter's contract carries it for 4.0.0; not added to ADR-0007's
 release conditions; pack authoring and Core adoption are separate."
 
@@ -89,7 +90,7 @@ Wayfinder keeps an Undertaking independent of its arrangement, and
 fulfilment of the Objective with the accountable party. How should the
 reference read D8?"
 
-**Answered:** "Definition's conditions". As offered: "The executor judges
+**Answered:** "Definition's conditions (Rec.)". As offered: "The executor judges
 only the definition's declared completion conditions; Objective
 fulfilment stays with the accountable party. 'Undertaking definition' =
 the executable definition an arrangement runs (a Mission Type in

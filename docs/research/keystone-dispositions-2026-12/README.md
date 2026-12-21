@@ -1691,8 +1691,8 @@ execution on
 
 **Questions of Part II, as this session reads them** (*a reading, not a
 decision*):
-- Settled in substance: Q12 (D8: no presumed preservation), Q15 for now
-  (D7), Q16 (D9; ADR-0007 condition 4 carries a pointer).
+- Settled in substance: Q12 (D8: no presumed preservation), Q16 (D9;
+  ADR-0007 condition 4 carries a pointer).
 - Mostly settled: Q9 (the state-machine direction is for Core's executor;
   a Governed Operation may need no definition, by answer 4), Q13 (actions
   are declared apart from their implementation; trust in pack-supplied
@@ -1700,8 +1700,10 @@ decision*):
 - Partly answered: Q10, by answer 4 (the executor judges only the
   definition's completion conditions; the shared terminal outcomes stay
   open).
-- Open: Q11, Q14, Q17 (with KD11).
+- Open: Q11, Q14, Q15 (D7 allows progression without a fresh call where
+  no applicable obligation requires one, and does not say how that is
+  known), Q17 (with KD11).
 
-**Still open from section 24 and 26:** which of two settling overrides
-prevails; #773's proof of the upstream release; deactivating an
+**Still open from sections 24 and 26:** which of two `overrides` entries
+prevails when both would settle the same contest; #773's proof of the upstream release; deactivating an
 extendable artefact (Charter's); how an upstream revision is notified.

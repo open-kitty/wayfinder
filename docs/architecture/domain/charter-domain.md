@@ -222,7 +222,7 @@ execution apply them (**Candidate**).
 Charter does not model the organisation. Packs are not tiers of
 governance: "A pack is a pack", and precedence follows declared dependency,
 not a pack's level or its place in an organisation (**Decided**, Keystone
-D3 and Q1, [handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md);
+D3 and ruling Q1, [handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md);
 [composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
 Charter needs awareness of the context it is consulted for, "not ownership
 or modelling of it" (D2).
@@ -677,11 +677,16 @@ service is authoritative." A local copy "may serve discrepancy detection,
 recovery, comparison, or offline availability. It does not constitute a
 competing source of authority" (**Decided**,
 [direction of 1 December 2026](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md)).
-*Since 21 December 2026:* a copy kept for offline availability is not a
-fallback when an established Charter is unavailable; that is reported, and
-an operation that needs the unavailable input is refused (**Decided**,
-Keystone D7 and Q5,
-[correct the provider](../logical-architecture.md#correct-the-provider-do-not-rebuild-it)).
+*Since 21 December 2026*, Keystone D7 and ruling Q5 (**Decided**,
+[correct the provider](../logical-architecture.md#correct-the-provider-do-not-rebuild-it)):
+an established provider that is unavailable is reported, never treated
+as absent, and an operation that requires the unavailable input is
+refused under current integration semantics; D7 also lets "A recorded
+executable definition … permit progression without a fresh Charter call
+if no applicable obligation requires one". *Wayfinder's reading, not
+decided:* a copy kept for offline availability does not stand in for an
+unavailable established Charter as a fallback. Whether serving from such
+a copy counts as requiring unavailable input is not ruled.
 This is one case of the general rule that authority over a meaning follows
 domain responsibility, and that a consumer's copy is a derived
 representation
@@ -925,16 +930,12 @@ through a case. Whether work in flight keeps the revision of a recipe it
 started with is part of the open decision on
 [recipes and binding governance](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 
-*Since 21 December 2026* (**Decided**, Keystone Q4,
-[handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)): "Publication or availability of a new version does not
-itself constitute adoption." The consumer controls its update preference,
-following the latest, a permitted range or a pin; for most consumers
-automatic adoption is appropriate, and approval on every update is
-unwarranted. An authorised automatic preference "is still a selection
-policy, not implicit authority conferred by the upstream author". Adopting
-a revision of guidance does not by itself swap a running undertaking's
-recorded executable definition. The candidate reading above is read with
-this; how a revision is noticed is on
+*Since 21 December 2026* (**Decided**, Keystone ruling Q4,
+[handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)):
+publishing or making a revision available does not adopt it; the
+consumer's update preference decides, and automatic adoption of guidance
+"does not by itself authorise swapping a running undertaking's recorded
+executable definition". See
 [composing packs](./knowledge-establishment-and-guidance.md#composing-packs).
 
 ## Collaboration

@@ -61,8 +61,8 @@ section 1, require. No decision text changed.
 
 | Date | Correction | Where |
 |---|---|---|
-| 2026-12-21 | A pointer note added to Status: section 1 is read with Keystone disposition D1. No decision text changed. | On the Architect's instruction, Keystone ruling Q6: "Qualify Wayfinder ADR-0004 and ADR-0006 through dated pointers to D1", confirmed first-hand as the Architect's direction in the recording session on 21 December 2026 ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)) |
 | 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
+| 2026-12-21 | A pointer note added to Status: section 1 is read with Keystone disposition D1. No decision text changed. | On the Architect's instruction, Keystone ruling Q6: "Qualify Wayfinder ADR-0004 and ADR-0006 through dated pointers to D1", confirmed first-hand as the Architect's direction in the recording session on 21 December 2026 ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)) |
 
 ## Context
 

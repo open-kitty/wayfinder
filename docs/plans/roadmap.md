@@ -119,21 +119,30 @@ Each is **Decided**, by the record named.
 - **Capability before integration**, while Charter is unwired; no
   compatibility between candidates is owed yet
   ([debrief of 12 December](../context/design-debrief-2026-12-12-capability-before-integration.md),
-  direction as relayed). *Note, 21 December 2026:* overtaken for Core by
-  the one product line (ADR-0007, section 4) and by Charter integration
-  gating Core 4.0.0 (A2, below); kept as the direction of its day.
+  direction as relayed). *Note, 21 December 2026, Wayfinder's reading:*
+  overtaken for Core by the one product line (ADR-0007, section 4), by
+  Charter integration gating Core 4.0.0 (A2, below) and by section 1 of
+  the [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md);
+  no source says so, and the question stays with the Architect
+  ([worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track)).
+  Kept as the direction of its day.
 - **The proxy and shadow approach is retired as the target.** "This does
   not prohibit justified temporary transition mechanisms"
   ([revised rulings, E7-D4](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md#6-integration-preparation)).
-  *Narrowed on 21 December 2026* (**Decided**, Keystone ruling Q5 and
-  Keystone D7, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)): no workarounds or failover
-  mechanics, and no shadow resolver or fallback governance engine. An
-  operation that needs unavailable authoritative input is refused and the
-  unavailability reported; unrelated operations stay usable. A narrow,
-  temporary adaptation is permitted only on demonstrated necessity, if it
-  preserves the provider's authority, names the actual defect and is
-  retired when a corrected release is adopted; it is never a second
-  implementation of applicability, standing, combination or validation.
+  *Since 21 December 2026*, Keystone ruling Q5 and Keystone D7
+  (**Decided**, [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)): "Prefer not to allow
+  workarounds and failover mechanics", and no shadow resolver or fallback
+  governance engine. An operation that needs unavailable authoritative
+  input is refused and the unavailability reported; unrelated operations
+  stay usable. A narrow, temporary adaptation "may be justified by
+  demonstrated necessity and utility", if it preserves the provider's
+  authority, identifies the actual defect and is retired when a corrected
+  release is adopted; it is never a second implementation of
+  applicability, standing, combination or validation. *Wayfinder's
+  reading, not stated by the source:* Q5 bounds E7-D4's allowance where a
+  transition mechanism adapts around an authoritative provider. The
+  Architect has not ruled on how Q5 bears on E7-D4, which stands as
+  stated.
 - **Five conditions on a first automated integration:** Charter keeps
   authority over resolution; the coordinating capability does not
   reproduce it; fewer competing authorities, not more; provenance and
@@ -162,12 +171,12 @@ Each is **Decided**, by the record named.
   to A3): 4.0.0 is the Core CLI release, and "Successful Charter
   integration is a release gate for Core 4.0.0"; Events service
   integration does not gate it ([section 2](#2-where-things-stand)).
-  *Note, 21 December 2026:* the heading of this entry no longer holds for
-  Core: there is one product line (ADR-0007, section 4), and the handover
+  *Note, 21 December 2026, Wayfinder's reading:* the heading of this entry
+  no longer holds for Core: there is one product line (ADR-0007, section 4), and the handover
   of 21 December speaks of "the already established 4.0.0 governed Charter
   integration qualification" ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1).
   The entry is kept as the ruling of its day; whether the strategic
-  direction's own-track sentence is superseded is
+  direction's own-track sentence is superseded stays with the Architect,
   [on the worklist](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track).
 - **Charter's requirement kinds are a target for 4.0.0, not a release
   condition** (**Decided**, [the Architect's answer 3 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)).
@@ -466,7 +475,7 @@ gate".
 | **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated. *Since 21 December 2026* (Keystone D8): **after** Saving Grace, in a *candidate* sequence that is "not a production commission" and "not a new 4.0.0 gate": complete Saving Grace and the 4.0.0 Charter qualification; recover minimum definition semantics from contrasting real journeys; assess surviving Core capabilities; reconcile Open Packs and Charter's contract, then retire hard-coded progression; qualify different definitions through one mechanism ([the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution)) |
 | **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2) |
 | **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)). On 18 December 2026 it was reshaped around removing the rollback exemption, with the same removal in both Java folds, "not as the completed realisation of Event Horizon" |
-| **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service". *Since 21 December 2026* (Keystone D8): "If a separate transition management capability is later useful, consider it on its own merits"; do not import the incumbent design into new services |
+| **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service". *Since 21 December 2026* this preference is qualified by Keystone D8: "If a separate transition management capability is later useful, consider it on its own merits"; do not import the incumbent design into new services |
 | **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)). *Since 21 December 2026, read as guarantees, not mechanisms* (Keystone D8): "Preserve operational integrity, recorded-definition continuity and relevant governance obligations." "Do not presume restoration of RC9's partial definition-driven layers or preservation of current Core"; what survives is assessed for retention, adaptation, replacement or retirement |
 | **Evidence** | The incumbent at three Core revisions, read by Operation Clockwork: the Work Package lifecycle fixed in code throughout ([observed implementation](../architecture/observed-implementation.md#definition-driven-execution-incumbent)). Evidence, not a list of things to restore |
 

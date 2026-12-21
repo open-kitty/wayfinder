@@ -388,10 +388,10 @@ and
 [statement-level force](../../plans/open-decisions.md#statement-level-normative-force).
 
 *Since 21 December 2026:* replacement and specialisation are read with
-Keystone Q8, which tells an explicit replacement apart from a permitted
+Keystone ruling Q8, which tells an explicit replacement apart from a permitted
 enhancement and from a granular edit ([composing packs](#composing-packs)).
 Whether "specialisation" and "enhancement" name one concept is not
-settled.
+settled ([still open](#composing-packs), below).
 
 ### Relationships are not governance
 
@@ -470,7 +470,7 @@ through Charter's ordinary capabilities, without reclassification.
 defaults, per-artefact exceptions and protections inherited and tightened,
 never loosened:
 
-| | Meaning |
+| Integrity | Meaning |
 |---|---|
 | **Open** | Replacement and valid enhancement are permitted under applicable policy. |
 | **Extendable** | Legitimate kind-specific enhancement is permitted; wholesale replacement is not. |
@@ -511,8 +511,9 @@ release is allowed.
 consumer's update preference (following the latest, a permitted range, or
 a pin) is an authorised selection policy, "not implicit authority
 conferred by the upstream author"; automatic adoption suits most consumers,
-with no approval on every update. Adopting a revision of guidance does not
-by itself swap a running undertaking's recorded executable definition.
+with no approval on every update. Automatic adoption of guidance "does not
+by itself authorise swapping a running undertaking's recorded executable
+definition".
 Three facts are kept apart:
 
 | Fact | Why it matters |
@@ -539,15 +540,18 @@ meaning; a traversal's need to avoid cycles is not one. Obsolete
 constraints are investigated for deletion before validation is added.
 
 **Still open** ([worklist](../../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)):
-- which of two settling overrides prevails;
+- which of two `overrides` entries prevails when both would settle the
+  same contest;
 - proving that a registered pack is the upstream release (Charter #773's
   digest), which "waits";
 - deactivating an extendable artefact, on which Charter's records
   disagree (Charter's to resolve);
-- how an upstream revision is notified, and by whom;
+- how, and by whom, an upstream revision is notified;
 - whether dependency order also decides preset precedence, and whether
   ruling B's union reaches presets an activation never applied
-  (Charter's detail unless referred).
+  (Charter's detail unless referred);
+- whether "specialisation" (the four acts) and "enhancement" (ruling Q8)
+  name one concept.
 
 ## Who this is for
 
