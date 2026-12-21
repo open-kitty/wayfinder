@@ -192,3 +192,8 @@ points are reports, recorded as relayed, and decide nothing:
 - No change for Core #8334 or the Open Packs publishing direction.
 
 A Spec Kitty Op (`architect-alphonso`, `01MACYDWQ3W3FR44E5JXN610KG`).
+
+At landing of this follow-up, the lander removed an adviser designation
+from the Common Ground lead (the catalogue renders persons by role only)
+and marked Charter issue 841 as not verified here, on the Operator's
+confirmation in the landing session.

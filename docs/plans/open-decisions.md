@@ -614,7 +614,8 @@ behaviour of Core 4.0.0 is not reversed. **Left:** the vocabulary and
 representation are Charter's realisation choices (Charter files the
 completeness outcome as `open-kitty/spec-kitty-charter` issue 841,
 waiting for its modelling pause, as relayed from the lab of [the
-Architect's delegate] on 21 December 2026); no further semantic
+Architect's delegate] on 21 December 2026; Charter's record, not verified
+here); no further semantic
 question is known here. Where the "established obligations" that judge
 sufficiency are declared is not drawn, and may be the same question as
 where a required guard's consequences are declared, left for the
