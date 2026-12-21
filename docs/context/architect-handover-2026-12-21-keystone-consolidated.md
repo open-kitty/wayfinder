@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone × Clockwork: the consolidated handover of 21 December 2026"
-description: "The Operator and K4::Navigator's consolidated handover: D1 to D9 and the follow-up rulings Q1 to Q8, confirmed first-hand as the Architect's direction, with the reconciliation commission."
+description: "The consolidated handover of the Operator and [the Architect's delegate]: D1 to D9 and rulings Q1 to Q8, confirmed first-hand as the Architect's direction, with the reconciliation commission."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
@@ -14,7 +14,7 @@ related:
   - context/architect-handover-2026-12-20-keystone-clockwork
   - context/architect-disposition-2026-12-20-keystone-q1-q4
   - context/architect-rulings-2026-12-21-keystone-gaps
-  - architecture/current-direction
+  - architecture/README
   - plans/open-decisions
 ---
 
@@ -68,9 +68,10 @@ related:
 > Wayfinder rests on it.
 >
 > **Where it is applied.** The reference's
-> [current direction](../architecture/current-direction.md) consolidates
-> it with the earlier records, and says what is decided, incumbent,
-> interim and open.
+> [architecture overview](../architecture/README.md#the-direction-in-brief)
+> states the current direction it settles, and links each line to the
+> page that holds it, which says what is decided, incumbent, interim and
+> open.
 
 <!-- handover: begin -->
 ````markdown
