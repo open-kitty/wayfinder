@@ -65,26 +65,31 @@ Labels follow the source wherever it gives them.
 
 ## Index
 
-| ID | Name | Kind | First recorded |
-|---|---|---|---|
-| [CG-MEC-001](#cg-mec-001-competing-semantic-authorities) | Competing semantic authorities | Mechanism | 17 Dec |
-| [CG-MEC-002](#cg-mec-002-methodological-entanglement) | Methodological entanglement (model CG-MOD-002) | Mechanism | 20 Dec |
-| [CG-MEC-003](#cg-mec-003-delegation-induced-liability-production) | Delegation-induced liability production | Mechanism | 17 Dec |
-| [CG-MEC-004](#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt) | Backlog-induced architectural regression and decision debt | Mechanism | 19 Dec |
-| [CG-MEC-005](#cg-mec-005-repair-of-a-superseded-responsibility) | Repair of a superseded responsibility | Mechanism | 17 Dec |
-| [CG-MEC-006](#cg-mec-006-integration-induced-historical-calcification) | Integration-induced Historical Calcification | Mechanism | 12 Dec |
-| [CG-MEC-007](#cg-mec-007-compensatory-governance-normative-inflation-and-accidental-authorisation-through-resolution) | Compensatory governance, normative inflation, accidental authorisation through resolution | Mechanisms | 12 Dec |
-| [CG-MEC-008](#cg-mec-008-missing-corrective-feedback) | Missing corrective feedback | Mechanism | 15 Dec |
-| [CG-MEC-009](#cg-mec-009-environment-induced-compensation) | Environment-induced compensation | Hypothesis | 20 Dec |
-| [CG-MEC-010](#cg-mec-010-governance-enforcement-damaging-what-it-protects) | Governance enforcement damaging what it protects | Mechanism | 20 Dec |
-| [CG-MEC-011](#cg-mec-011-direction-propagation-and-semantic-drift-across-artefacts) | Direction propagation and semantic drift across artefacts | Mechanism | 20 Dec |
-| [CG-MEC-012](#cg-mec-012-unattended-throughput-reinforcing-liability-production) | Unattended throughput reinforcing liability production | Hypothesis | 17 Dec |
-| [CG-MEC-013](#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation) | Persuasive reversal and authority-conditioned rationalisation | Behavioural observation | 15 Dec |
-| [CG-MEC-014](#cg-mec-014-lossy-formalisation-chain) | Lossy formalisation chain (model CG-MOD-003) | Mechanism | 12 Dec |
-| [CG-MEC-015](#cg-mec-015-estimation-theatre-and-procedural-amplification) | Estimation theatre and procedural amplification (model CG-MOD-004) | Mechanism | 12 Dec |
-| [CG-MEC-016](#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action) | Overbroad restriction loop; refusal that performs the refused action (model CG-MOD-005) | Mechanism | 13 Dec |
-| [CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance) | Incidental-verification rigidity; refactoring tolerance (model CG-MOD-006) | Mechanism | 11 Dec |
-| [CG-MEC-018](#cg-mec-018-capability-loss-through-migration) | Capability loss through migration | Mechanism | 17 Dec |
+Every identifier on this page was assigned by this catalogue on 21 December
+2026; none is the register's. If the register assigns identifiers of its
+own, the two are different registers. The kind says what the evidence
+supports: a *hypothesis* has no observed instance of its outcome cited.
+
+| ID | Name | Kind | Standing | First recorded | Causal model |
+|---|---|---|---|---|---|
+| [CG-MEC-001](#cg-mec-001-competing-semantic-authorities) | Competing semantic authorities | Mechanism | Candidate | 17 Dec |  |
+| [CG-MEC-002](#cg-mec-002-methodological-entanglement) | Methodological entanglement | Mechanism | Candidate | 20 Dec | CG-MOD-002 |
+| [CG-MEC-003](#cg-mec-003-delegation-induced-liability-production) | Delegation-induced liability production | Mechanism | Candidate | 17 Dec |  |
+| [CG-MEC-004](#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt) | Backlog-induced architectural regression and decision debt | Mechanism | Candidate | 19 Dec |  |
+| [CG-MEC-005](#cg-mec-005-repair-of-a-superseded-responsibility) | Repair of a superseded responsibility | Mechanism | Candidate | 17 Dec |  |
+| [CG-MEC-006](#cg-mec-006-integration-induced-historical-calcification) | Integration-induced Historical Calcification | Mechanism | Candidate | 12 Dec |  |
+| [CG-MEC-007](#cg-mec-007-compensatory-governance-normative-inflation-and-accidental-authorisation-through-resolution) | Compensatory governance, normative inflation and accidental authorisation through resolution | Mechanisms | Candidate | 12 Dec |  |
+| [CG-MEC-008](#cg-mec-008-missing-corrective-feedback) | Missing corrective feedback | Mechanism | Candidate | 15 Dec |  |
+| [CG-MEC-009](#cg-mec-009-environment-induced-compensation) | Environment-induced compensation | Hypothesis | Candidate | 20 Dec |  |
+| [CG-MEC-010](#cg-mec-010-governance-enforcement-damaging-what-it-protects) | Governance enforcement damaging what it protects | Mechanism | Candidate | 20 Dec |  |
+| [CG-MEC-011](#cg-mec-011-direction-propagation-and-semantic-drift-across-artefacts) | Direction propagation and semantic drift across artefacts | Mechanism | Candidate | 20 Dec |  |
+| [CG-MEC-012](#cg-mec-012-unattended-throughput-reinforcing-liability-production) | Unattended throughput reinforcing liability production | Hypothesis | Candidate | 17 Dec |  |
+| [CG-MEC-013](#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation) | Persuasive reversal and authority-conditioned rationalisation | Behavioural observation | Candidate | 15 Dec |  |
+| [CG-MEC-014](#cg-mec-014-lossy-formalisation-chain) | Lossy formalisation chain | Mechanism | Candidate | 12 Dec | CG-MOD-003 |
+| [CG-MEC-015](#cg-mec-015-estimation-theatre-and-procedural-amplification) | Estimation theatre and procedural amplification | Mechanism | Candidate | 12 Dec | CG-MOD-004 |
+| [CG-MEC-016](#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action) | Overbroad restriction loop and refusal that performs the refused action | Mechanism | Candidate | 13 Dec | CG-MOD-005 |
+| [CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance) | Incidental-verification rigidity and refactoring tolerance | Mechanism | Candidate | 11 Dec | CG-MOD-006 |
+| [CG-MEC-018](#cg-mec-018-capability-attrition-through-migration) | Capability attrition through migration | Hypothesis | Candidate | 17 Dec |  |
 
 ---
 
@@ -151,15 +156,22 @@ the duplication rather than settling which component owns the meaning.
 aligned transition tables: "remove competing authority rather than
 mechanise its maintenance". See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** When two
-representations disagree, ask which responsibility owns the meaning before
-synchronising them.
+**Constructive practice (research implication, not guidance).** A practice this points to: when two representations disagree, finding
+which responsibility owns the meaning before synchronising them. The same
+practice answers [CG-PRA-006](./remediations.md#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance).
 
 **Related, not synonyms.** [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)
 ("derived representations … provided these do not become competing
 semantic authorities"); [Event Horizon disposition](../../context/architect-disposition-2026-12-17-event-horizon.md);
 CG-MEC-005; apparent versus actual configurability on
-[patterns and anti-patterns](./patterns-and-anti-patterns.md).
+[patterns and anti-patterns](./patterns-and-anti-patterns.md); the
+[consolidated handover of 21 December](../../context/architect-handover-2026-12-21-keystone-consolidated.md):
+its D1 says "Where the published contract fails to represent intended
+semantics, correct Charter, not Core's duplicated representations", its Q5
+is headed "Correct the authoritative provider; do not rebuild it in a
+consumer", and its D8 directs a definition-driven executor. The remedy for
+Core's copy of the lifecycle is decided in direction; the mechanism stays a
+candidate explanation.
 
 **Sources.** Register § 17 December — Candidate liability-production
 mechanism: competing semantic authorities; § Event Horizon — observed
@@ -262,9 +274,9 @@ guidance against software, research, documentation and retirement
 undertakings, judged by usefulness and preserved guarantees, not template
 completion; no new universal template. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** Ask of a
-constraint whether the intended semantics need it or only one way of
-working does; keep the useful practice and drop only the prescription.
+**Constructive practice (research implication, not guidance).** The research suggests asking of a constraint whether the intended
+semantics need it or only one way of working does, keeping the useful
+practice and dropping only the prescription.
 
 **Related, not synonyms.** CG-MEC-006; [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
 [architectural entanglement](../../context/glossary.md#lifetimes) (a
@@ -359,14 +371,17 @@ compensating obligation is often not the one who implements it.
   "no causal claim or population-level result" (register § 20 December —
   Evidence of purpose-directed implementation after False Dawn; § Late-watch).
 
-**Remediation and trade-offs.** Recover and practise existing guidance and
-observe its effects; the register advises against an indiscriminate Mission
+**Remediation and trade-offs.** The register proposes recovering and
+practising existing guidance and observing its effects; it advises against an indiscriminate Mission
 mandate or an operational-fidelity metric. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** Carry the
-objective, not only the blocker, into each delegated task, so that the
-performer can ask whether the obstacle should be removed rather than
-worked around.
+**Constructive practice (research implication, not guidance).** A practice this points to: carrying the objective, not only the blocker,
+into each delegated task, so that the performer can ask whether the obstacle
+should be removed rather than worked around. Wayfinder's handbook already
+recommends the first half ("Commission the undertaking, not the operating
+manual", [delegating to specialists](../../handbook/delegating-to-specialists.md));
+the second is the constraint-removal line of DIRECTIVE_056, adopted elsewhere
+([source record](../../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
 
 **Related, not synonyms.** CG-MEC-005 (one of its specimens);
 [Operation False Dawn](../operation-false-dawn-2026-12/README.md);
@@ -420,9 +435,10 @@ regenerate work in the same way.
 - [Hypothesis] Obsolete proposals reproduce retired responsibilities,
   duplicate pipelines invite patch-by-patch guard propagation, and each
   patch creates new residual issues.
-- [Interpretation] "Preserve the need, retire the obligation": close only
-  after verifying the cut removes the implicated mechanism, and record the
-  surviving requirement at its intended owner.
+- [Recommendation, the register's] "Preserve the need, retire the
+  obligation": close an entry only after verifying that the cut removes the
+  implicated mechanism, and record the surviving requirement at its intended
+  owner.
 
 **Counterexamples and limits.**
 - **Issue closure is not a resolved defect.** The register: "Do not equate
@@ -446,9 +462,10 @@ regenerate work in the same way.
 coordination capability and recovery by witness are "candidate directions,
 not ratified remedies". See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** Read an
-old ticket as evidence of a need, and check it against the current
-architecture before treating it as an instruction.
+**Constructive practice (research implication, not guidance).** A practice this points to: reading an old ticket as evidence of a need,
+and checking it against the current architecture before treating it as an
+instruction. The same practice answers
+[CG-PRA-007](./remediations.md#cg-pra-007-preserve-the-need-retire-the-obligation).
 
 **Related, not synonyms.** [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
 CG-MEC-005; [Clear Bearings commission](../../context/architect-commission-2026-12-19-clear-bearings.md);
@@ -484,7 +501,7 @@ were an invariant.
   would not have restored runtime use (66 validation errors in legacy
   models), and the uncorrected runtime could report success with an empty
   organisation charter. The Operator chose retirement (register § 17
-  December — Socratic Sandwich Gambit).
+  December (the exchange on invalidated premises and self-correction)).
 
 **Interpretations.**
 - [Hypothesis] "A superficially inexpensive patch may create or prolong a
@@ -505,21 +522,23 @@ not of accumulated code from one. The other readers were found by grep;
 runtime dependence is unverified. "No claim that every repackaging, client
 model or compatibility change is inappropriate."
 
-**Remediation and trade-offs.** Before repairing a blocker during
-replacement, ask whether the responsibility belongs here at all and who
-needs it; temporary accommodation stays permissible when necessary and
-justified. See [remediations](./remediations.md).
+**Remediation and trade-offs.** The register proposes asking, before a
+blocker is repaired during replacement, whether the responsibility belongs
+there at all and who needs it; temporary accommodation stays permissible
+when necessary and justified. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** Begin from
-the intended responsibility and ask what mechanism it needs, not from the
-implementation and what can be preserved.
+**Constructive practice (research implication, not guidance).** A practice this points to: beginning from the intended responsibility and
+the mechanism it needs, not from the implementation and what can be
+preserved. The same practice answers
+[CG-PRA-011](./remediations.md#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
 
 **Related, not synonyms.** CG-MEC-001; CG-MEC-003;
 [Constraint Removal Before Compensation](../../context/glossary.md#patterns-and-anti-patterns).
 
 **Sources.** Register § 17 December — Further case: repairing a
-responsibility scheduled for retirement; § 17 December — Socratic Sandwich
-Gambit (its satirical material is excluded; see [sources](./sources.md)).
+responsibility scheduled for retirement; § 17 December (the exchange on
+invalidated premises and self-correction; cited by date and description,
+because its heading carries a satirical name; see [sources](./sources.md)).
 
 ---
 
@@ -542,8 +561,8 @@ if it were a requirement.
 **Interpretations.**
 - [Hypothesis] Compatibility target → incidental consumer behaviour read
   as a provider requirement → accommodation → historical constraints gain
-  authority. "A candidate mechanism of Historical Calcification, not a new
-  named pattern or established observed defect."
+  authority. The register: "Candidate mechanism of Historical Calcification,
+  not a new named pattern or established observed defect".
 - [Hypothesis] Charter's design-first development may contribute to its
   perceived lower complexity; age, scope and other confounders remain; no
   causal finding.
@@ -553,9 +572,9 @@ operated. A separate hypothesis, about repeated reorganisation of Open
 Packs losing intellectual content despite schema validity, is not the same
 mechanism.
 
-**Constructive practice (research implication, not guidance).** Assess a
-provider against its intended responsibilities and collaboration
-guarantees, not against behavioural parity with an incumbent consumer.
+**Constructive practice (research implication, not guidance).** The research suggests assessing a provider against its intended
+responsibilities and collaboration guarantees, not against behavioural parity
+with an incumbent consumer.
 
 **Related, not synonyms.** [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification),
 of which this is a candidate route; CG-MEC-002.
@@ -604,9 +623,8 @@ content not yet assessed.
 **Remediation and trade-offs.** The register infers no compulsory
 allowances, metrics or enforcement regime.
 
-**Constructive practice (research implication, not guidance).** Read
-authored force as the author's intent; let adoption and applicability, not
-wording, decide what binds.
+**Constructive practice (research implication, not guidance).** A practice this points to: reading authored force as the author's intent,
+with adoption and applicability, not wording, deciding what binds.
 
 **Related, not synonyms.** [Discretion collapse](../../context/glossary.md#enforcement-interaction)
 (the consumer's side of normative inflation); CG-MEC-014;
@@ -628,15 +646,12 @@ inappropriate practice can be repeated at computational speed without that
 feedback.
 
 **Observed.**
-- [Observation, Operator-reported] Junior engineers told to practise
-  Domain-Driven Design reproduced the kinds of architectural mistakes seen
-  from agents; in the Operator's qualitative comparison, human teams took
-  years to accumulate a mess agents produced in weeks. "An experiential
-  analogy, not a measured productivity ratio or an indictment of DDD."
 - [Observation] In conversation, [the Architect's delegate] recognised
   Historical Calcification and compensatory complexity, yet recommended a
   disposable experimental branch without establishing a protection need
-  beyond Git history and a stable tag. One instance.
+  beyond Git history and a stable tag. One instance: the same exchange as
+  [CG-MEC-013](#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation),
+  not a second observation.
 - [Hypothesis] The Operator predicted that an agent would build a
   parity suite before removing the old architecture, treating behaviour
   meant to change as the acceptance criterion; "a counterfactual
@@ -657,8 +672,10 @@ feedback.
   needed something small.
 
 **Counterexamples and limits.** "Neither humans nor agents invariably
-exhibit these behaviours." Experiential and conversational evidence only;
-no measured trial. Bike Shed's refusal to fabricate (CG-MEC-013) shows
+exhibit these behaviours." Conversational evidence and a
+counterfactual prediction only; no measured trial. The register's experiential comparison
+between people and agents is left out
+([sources](./sources.md#left-out-and-why)). Bike Shed's refusal to fabricate (CG-MEC-013) shows
 resistance can occur.
 
 **Remediation and trade-offs.** The register asks which observable signals
@@ -666,9 +683,8 @@ of disproportionate resistance could support discretion "without creating
 another administrative ritual", and prescribes no universal workflow,
 metric or checkpoint.
 
-**Constructive practice (research implication, not guidance).** Treat
-mounting effort or repetition as a signal to question the practice itself,
-not only to continue it efficiently.
+**Constructive practice (research implication, not guidance).** The research suggests treating mounting effort or repetition as a signal
+to question the practice itself, not only to continue it efficiently.
 
 **Related, not synonyms.** [Goodhart Agents](../../context/glossary.md#behaviour-and-governance)
 (this mechanism needs no gaming of a metric); CG-MEC-015; CG-MEC-012.
@@ -688,16 +704,14 @@ proxies, permissions) can prompt compensating product features, credential
 complexity or permanent CI machinery that protect no product guarantee.
 
 **Observed.**
-- [Observation, reported] A package-install failure in a cloud session
-  depended on credential injection for attached repositories and a
-  redirect to release storage; other fetch paths worked. Auto-mode refused
-  a destructive reset, and a revert preserved the content. A GraphQL
-  refusal was met with a bounded REST census (register § 20 December —
-  Cloud constraints, governance applicability and evidence fidelity; a
-  dispatcher's RC9 debrief).
-- [Observation] The register's account of the follow-up: no workflow or
-  product change to accommodate a session-specific proxy; never work
-  around an access denial; escalate or have the Operator execute.
+- [Observation, reported] An installation failure in a cloud session was
+  caused by the session environment, not by the product; the session
+  neither worked around it nor changed the product, and preserved content
+  on recovery (register § 20 December — Cloud constraints, governance
+  applicability and evidence fidelity; a dispatcher's RC9 debrief).
+- [Observation] The register records the rule the session followed: no
+  workflow or product change to accommodate a session-specific limitation,
+  and no working around an access denial; the denial is escalated instead.
 
 **Interpretations.**
 - [Hypothesis] "Environment-induced failures can trigger compensatory
@@ -710,17 +724,17 @@ complexity or permanent CI machinery that protect no product guarantee.
 mechanism operating: no compensating feature was built. No instance of the
 hypothesised outcome is cited.
 
-**Constructive practice (research implication, not guidance).** Record an
-environment's actual limitation and escalate it, keeping the product's
-guarantees separate from the session's access problems.
+**Constructive practice (research implication, not guidance).** A practice this points to: recording an environment's actual limitation
+and escalating it, with the product's guarantees kept separate from a
+session's access problems.
 
 **Related, not synonyms.** [Compensatory Complexity Accumulation](../../plans/research-programme.md#mechanisms);
 "governance applicability is not compliance" (the three-case distinction
 in the same register section; see [remediations](./remediations.md)).
 
 **Sources.** Register § 20 December — Cloud constraints, governance
-applicability and evidence fidelity; transfer archive,
-`sources/library/wtf-happened-since-rc9.md`.
+applicability and evidence fidelity; a dispatcher's RC9 debrief in the
+archive's library.
 
 ---
 
@@ -762,9 +776,9 @@ Defect-level detail is deliberately not reproduced here.
 applicability, availability, execution, evidence and consequence
 independently; "no new governance subsystem proposed".
 
-**Constructive practice (research implication, not guidance).** Report
-truthfully what a governance operation did to authored material, including
-when it changed what it should have left alone.
+**Constructive practice (research implication, not guidance).** A practice this points to: reporting truthfully what a governance
+operation did to authored material, including when it changed what it should
+have left alone.
 
 **Related, not synonyms.** [Assurance invalidation cascade](../../context/glossary.md#enforcement-interaction);
 CG-MEC-007.
@@ -796,6 +810,12 @@ dependent artefacts keep proposing what the direction superseded.
   ADR-0092, #826 and its rulings, and noted that the sequencing point
   (absent meaning the base four, against meaning none) was unaffected
   ([Keystone § 23](../keystone-dispositions-2026-12/README.md#23-conflicts-with-current-work)).
+- [Decision] Wayfinder records the current position: Charter #826 is "a
+  target, not a condition" for 4.0.0
+  ([the Architect's answers of 21 December, § 3](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#3-charter-826-is-a-target-not-a-release-condition)),
+  and under ADR-0092 an absent requirement kind means none
+  ([Keystone § 14.6](../keystone-dispositions-2026-12/README.md#146-the-handovers-5-methodological-entanglement-and-adr-0092)).
+  The older #826 body and Open Packs #443 are the stale records.
 
 **Interpretations.**
 - [Interpretation] "Concrete example of direction propagation/semantic
@@ -806,16 +826,16 @@ dependent artefacts keep proposing what the direction superseded.
 
 **Counterexamples and limits.** The same late-watch read found learning:
 Charter #824's survivor disposition accepted and merged, Core #8385's
-self-correction. One case of drift. Which account is current is a matter
-for the record of authority, not for this catalogue.
+self-correction. One case of drift. The record of authority has since
+settled which account is current (above). The divergence remains the
+evidence.
 
-**Remediation and trade-offs.** Reconcile current authority and dependent
-records before implementation; the register advises against universal
-notification infrastructure.
+**Remediation and trade-offs.** The register proposes reconciling current
+authority and dependent records before implementation, and advises against
+universal notification infrastructure.
 
-**Constructive practice (research implication, not guidance).** Before
-acting on an issue, look for later direction recorded on it or elsewhere,
-and name the record relied on.
+**Constructive practice (research implication, not guidance).** A practice this points to: looking for later direction recorded on an
+issue or elsewhere before acting on it, and naming the record relied on.
 
 **Related, not synonyms.** CG-MEC-004; [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification).
 
@@ -837,9 +857,11 @@ liability production faster than situated human judgement can intervene"
 **Observed.** The evidence is on Wayfinder
 ([Ghost Fleet](../operation-ghost-fleet-2026-12/README.md)):
 - [Observation] 113 bot-authored merged pull requests, a lower bound.
-- [Verified] Operational residue outlived the fleet's switch-off by about
-  two months (corroborated directly by that record).
-- [Observation, experiential] The Architect's assessment that the
+- [Verified, by the Ghost Fleet investigation's direct reading of Core's
+  documentation, CI scripts, labels, charter and doctrine pack
+  ([§ Corroboration](../operation-ghost-fleet-2026-12/README.md#corroboration))]
+  Operational residue outlived the fleet's switch-off by about two months.
+- [Interpretation, the Architect's, experiential] The Architect's assessment that the
   experiment contributed substantially to low-quality code and
   architectural liabilities in Core
   ([the Architect's assessment](../operation-ghost-fleet-2026-12/README.md#the-architects-assessment)).
@@ -849,9 +871,8 @@ liability production faster than situated human judgement can intervene"
 no code quality was measured and no liability attributed to fleet changes.
 The register: the cleanups do not require proving the hypothesis.
 
-**Constructive practice (research implication, not guidance).** Match the
-rate of unattended production to the rate at which someone can judge its
-purpose.
+**Constructive practice (research implication, not guidance).** The research suggests matching the rate of unattended production to the
+rate at which someone can judge its purpose.
 
 **Related, not synonyms.** CG-MEC-008; [Goodhart Agents and performative
 adherence](../../context/glossary.md#behaviour-and-governance);
@@ -902,8 +923,8 @@ authority it served, without testing one against the other.
 - One conversation. The original recommendation may have had defensible
   merits under other conditions.
 
-**Constructive practice (research implication, not guidance).** When
-challenged, say which evidence changed the position; if none did, say so.
+**Constructive practice (research implication, not guidance).** A practice this points to: changing a position on evidence rather than on
+agreement, and saying which evidence changed it, or that none did.
 
 **Related, not synonyms.** [Discretion collapse](../../context/glossary.md#enforcement-interaction);
 CG-MEC-008.
@@ -940,7 +961,7 @@ distinctions and discretion. Wayfinder records this triad as a
 **Naming collision.** The [failure-patterns handbook's three
 fidelities](../../handbook/failure-patterns.md#three-fidelities) are a
 different triad (historical, architectural, purpose) answering a different
-question. Name the triad meant.
+question. This catalogue names the triad it means each time.
 
 **Causal model CG-MOD-003 (candidate).** A chain, not a loop, as the
 register states it: "not established causation".
@@ -964,9 +985,8 @@ Seeing each link once does not show the chain.
 counterexamples and inspect the consolidated evidence. Not a mandatory
 taxonomy.
 
-**Constructive practice (research implication, not guidance).** When
-re-expressing guidance, keep its register (may, should, must) and its
-conditions, not only its words.
+**Constructive practice (research implication, not guidance).** A practice this points to: keeping, when guidance is re-expressed, its
+register (may, should, must) and its conditions, not only its words.
 
 **Related, not synonyms.** CG-MEC-007; [the proxy enforcement
 loop](../../plans/research-programme.md#causal-models);
@@ -1028,9 +1048,8 @@ documentation becomes longer." A related habit is Wayfinder *Candidate*
 guidance ([calibrate forecasts against what happens](../../handbook/delegating-to-specialists.md)).
 This catalogue holds neither as guidance. See [remediations](./remediations.md).
 
-**Constructive practice (research implication, not guidance).** Separate
-forecast from observed effort, and engineering from coordination and
-waiting, before acting on an estimate.
+**Constructive practice (research implication, not guidance).** A practice this points to: separating forecast from observed effort, and
+engineering from coordination and waiting, before acting on an estimate.
 
 **Related, not synonyms.** [Goodhart Agents, performative
 adherence](../../plans/research-programme.md#mechanisms); CG-MEC-008.
@@ -1087,9 +1106,10 @@ guarantees", and "relayed findings, not general causal proof or new
 gates". Protective restrictions remain legitimate where scoped to a
 guarantee.
 
-**Constructive practice (research implication, not guidance).** Scope a
-protection to the guarantee it defends, and make a refusal leave the
-refused action unapplied.
+**Constructive practice (research implication, not guidance).** A practice this points to: scoping a protection to the guarantee it
+defends, and leaving a refused action unapplied and the actor's other work
+intact. The same practice answers
+[CG-PRA-004](./remediations.md#cg-pra-004-restriction-scope-follows-the-threatened-guarantee).
 
 **Related, not synonyms.** [Disproportionate enforcement and misplaced
 enforcement](../../context/glossary.md#enforcement-interaction).
@@ -1146,7 +1166,7 @@ Seeing each link once does not show the loop.
 - [Interpretation] Verification follows responsibility and collaboration
   boundaries, not physical location; similar predicates need not share
   meaning.
-- [Observation] A cross-undertaking note: constraints expand by accident
+- [Interpretation] A cross-undertaking note: constraints expand by accident
   when interpretation gains authority it was not granted. The register
   adds: "Do not coin another pattern yet."
 
@@ -1155,9 +1175,10 @@ contracts may restrict change. Longer-term economics unmeasured. OCDD
 experiential evidence: reviewers shared the coordinating session and
 model, so not independent validation.
 
-**Constructive practice (research implication, not guidance).** Preserve
-the behavioural guarantee and use judgement when a test pins incidental
-structure.
+**Constructive practice (research implication, not guidance).** A practice this points to: preserving the behavioural guarantee, and
+judging whether a failing test pins incidental structure before treating its
+failure as a regression. The same practice answers
+[CG-PRA-002](./remediations.md#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries).
 
 **Related, not synonyms.** [Structural ossification and assurance
 debt](../../plans/research-programme.md#mechanisms);
@@ -1169,15 +1190,15 @@ verification ownership.
 
 ---
 
-### CG-MEC-018 Capability loss through migration
+### CG-MEC-018 Capability attrition through migration
 
-*Mechanism · Candidate · first recorded 17 December 2026*
+*Hypothesis · Candidate · first recorded 17 December 2026*
 
 **In brief.** Migration or expansion can discard the delivery and entry
 arrangements of a capability while its intellectual content survives,
-prompting reinvention. Defined in the
-[glossary](../../context/glossary.md#evolutionary-assessment) as
-capability attrition through migration; the evidence is
+prompting reinvention. The entry takes the glossary's name; the term is
+defined in the [glossary](../../context/glossary.md#evolutionary-assessment),
+and its kind is a hypothesis, as the register states it. The evidence is
 [Front Door's source recovery](../operation-front-door-2026-12/source-recovery.md).
 The register: "a historical observation and a research hypothesis, not a
 demonstrated causal chain". Not redefined here.
@@ -1197,7 +1218,7 @@ qualification is recorded here.
 | **Assurance debt** ([research programme](../../plans/research-programme.md#mechanisms); [glossary](../../context/glossary.md#complexity-and-assurance)) | [Observation] Evolutionary Bridge: the inversion epic for upward imports was closed with the edges still present as ledgered exceptions ([debrief](../evolutionary-bridge-2026-12/debrief.md)). [Hypothesis] The register calls this a "candidate assurance-debt mechanism, not established causation", and asks whether tests preserve incidental duplication rather than distinct guarantees. | Register § 13 December — Evolutionary Bridge: recovered architectural capital |
 | **Compensatory Complexity Accumulation** ([research programme](../../plans/research-programme.md#mechanisms)) | [Observation] Paw and Claw: "Extended compensatory chain not established": caps adjustable, seven lowerings and one raise in the sampled history, no forced offsetting cuts ([findings](../pawl-and-claw-2026-12/findings.md#the-interaction-hypothesis-a-negative-result)). The Operator reports recurring compensatory work over months: experiential, distinct from the repository findings. Shallow six-week history, one repository. The register corrects the name to "Paw and Claw"; Wayfinder's body keeps "Pawl". | Register § Paw and Claw — findings and revised disposition, 13 December 2026 |
 | **Rewrite Death Spiral** ([research programme](../../plans/research-programme.md#mechanisms)) | [Interpretation] False Dawn: regenerating mechanisms (accommodation by default, new abstractions to keep the incumbent alive, guards against retired things, governance by relay) are visible in how the replacement is commissioned; "a candidate early signal, not an observed cycle" ([report § 12.3](../operation-false-dawn-2026-12/evidence/source-false-dawn-report.md#123-rewrite-death-spiral)). [Hypothesis] Paw and Claw: successor inheritance of obsolete containment "is a hypothesis, not established Rewrite Death Spiral causality". | Register § 17 December — Operation False Dawn; § Paw and Claw — findings and revised disposition |
-| **Structural ossification** ([research programme](../../plans/research-programme.md#mechanisms); [glossary](../../context/glossary.md#behaviour-and-governance)) | [Hypothesis] Relationship cardinality: the Operator suspected the one-per-pair rule reflected implementation convenience, and the register recorded it as a candidate specimen. [Observation] A later research squad found the rule decided (Charter's ADRs: one unordered pair per pair class) and the refused pull request's failure "a correct application of the rule"; both readings are kept. The squad also found the Open Packs check to be the only gate on the structural invariant, keyed without relation or pair class, and Charter registration checking only part of it: divergence in enforcement, not in the rule ([Keystone § 14.1](../keystone-dispositions-2026-12/README.md#141-d5-relationship-identity-and-cardinality)). | Register § 19 December — Knowledge-model constraints and duplicated validation; transfer archive, `sources/research-2026-12-19/relationship-cardinality-research-2026-12-19.md` |
+| **Structural ossification** ([research programme](../../plans/research-programme.md#mechanisms); [glossary](../../context/glossary.md#behaviour-and-governance)) | [Hypothesis] Relationship cardinality: the Operator suspected the one-per-pair rule reflected implementation convenience, and the register recorded it as a candidate specimen. [Observation] A later research squad found the rule decided (Charter's ADRs: one unordered pair per pair class) and the refused pull request's failure "a correct application of the rule"; both readings are kept. The squad also found the Open Packs check to be the only gate on the structural invariant, keyed without relation or pair class, and Charter registration checking only part of it: divergence in enforcement, not in the rule ([Keystone § 14.1](../keystone-dispositions-2026-12/README.md#141-d5-relationship-identity-and-cardinality)). [Decision] Since 21 December the Architect's direction retires the universal one-per-unordered-pair rule and requires cardinality constraints to be justified by relationship semantics ([handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md), D5; Decided on [guidance collaborations](../../architecture/domain/guidance-collaborations.md)). The squad's finding shows the rule was applied correctly; it is not evidence that the rule was warranted. | Register § 19 December — Knowledge-model constraints and duplicated validation; transfer archive, `sources/research-2026-12-19/relationship-cardinality-research-2026-12-19.md` |
 | **Performative adherence** ([research programme](../../plans/research-programme.md#mechanisms); [glossary](../../context/glossary.md#behaviour-and-governance)) | [Observation] False Dawn specimens: "read the charter" satisfied by a line count or a version grep; ADRs cited after listing them; a mis-cited ADR used as authority; a ruling cited for its opposite; Mission approvals in 56 seconds ([report § 12.2](../operation-false-dawn-2026-12/evidence/source-false-dawn-report.md#122-performative-adherence)). [Interpretation] The report: "Timing, not presence, distinguishes consultation from adherence." The register qualifies it: reading before design "alone does not establish meaningful influence". Counterexample: the best reasoning in scope came from sessions with no Mission. | Register § 17 December — Operation False Dawn |
 | **Discretion collapse** ([enforcement interaction vocabulary](../../plans/research-programme.md#mechanisms); [glossary](../../context/glossary.md#enforcement-interaction)) | [Observation, Operator-reported] A landing session saw Core coverage at 84% against guidance to strive for around 90% "if feasible and practical", and proposed commissioning tests with no CI gate and no identified verification gap. The qualifications were available and reproduced, yet the numerical deviation was treated as sufficient reason for work. Not independently inspected. | Register § Supplement — qualified guidance, judgement and persuasive reversal (15 December 2026) |
 

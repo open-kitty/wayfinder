@@ -44,6 +44,13 @@ This page holds five things:
   specimens that must be confirmed first-hand before anyone cites them as
   fact.
 
+CG-EXP-001 to CG-EXP-007 are the register's identifiers. CG-EXP-008 to
+CG-EXP-010 and every CG-HYP identifier were assigned by this catalogue on 21
+December 2026 and are not the register's; if the register assigns
+identifiers of its own, the two are different registers. An entry's kind
+says what its evidence supports: CG-HYP-003 and CG-HYP-005 are
+interpretations, not hypotheses, and keep their identifiers.
+
 No experiment on this page has a recorded run or outcome. "What would count
 as a result" and the metric risks for CG-EXP-001 to 007 are **proposed
 here**, unless quoted. Sources are cited as the
@@ -57,15 +64,18 @@ pages first, otherwise "transfer archive, path § heading".
 The research programme listed seven experiments under § Emerging Patterns &
 Experiments. They move here unchanged. Both statuses are given: the
 research programme's, as it stood, and the register's, quoted with persona
-designations replaced in brackets.
+designations replaced in brackets. For CG-EXP-004 and CG-EXP-005 the
+register's designation is rendered "[the Architect]", not by the catalogue's
+default, because the research programme, a Wayfinder record, attributes them
+to the Architect ([sources](./sources.md#people-and-standing)).
 
 | ID | Experiment | Status on the research programme | Status in the register | Catalogue standing |
 |---|---|---|---|---|
 | CG-EXP-001 | First Light: selective adoption | Research entry; a dedicated run unconfirmed | "Research entry. Wayfinder interview records candidate adoption modes. A dedicated run, commissioning, and outcome remain unconfirmed." | Outcome not recorded |
 | CG-EXP-002 | First Light: silent upstream offering update | Research entry; a dedicated run unconfirmed | "Research entry. Prior reported First Light evidence says live pack changes can affect existing activations. A dedicated silent-update run, its commissioning, and its result remain unconfirmed." | Outcome not recorded |
 | CG-EXP-003 | First Light: independent consumption by an innocent bystander | Proposed; dispatch prepared, execution unconfirmed | "Proposed experiment. [The Operator] agreed to the proposed audience persona. Dispatch prepared, execution unconfirmed. This entry adds no First Light scope." | Proposed · Outcome not recorded |
-| CG-EXP-004 | Legacy: manual catfooding of a qualified release candidate | Purpose confirmed by the Architect; protocol proposed; no completed run verified | "[The Operator]-confirmed purpose for rc9. [The qualification function]'s test protocol remains proposed. Qualification and a completed run are unverified here." | Proposed · Outcome not recorded |
-| CG-EXP-005 | Manual composition of independently useful Charter and coordination capabilities | Exploratory direction agreed by the Architect. "A provisional baseline supplies exploration evidence only." | "[The Operator]-agreed exploratory direction. Meaningful non-software work, manual transfer, and observation of boundary crossings. Core coordination is optional during exploration. A provisional baseline supplies exploration evidence only." | Proposed · Outcome not recorded |
+| CG-EXP-004 | Legacy: manual catfooding of a qualified release candidate | Purpose confirmed by the Architect; protocol proposed; no completed run verified | "[The Architect]-confirmed purpose for rc9. [The qualification function]'s test protocol remains proposed. Qualification and a completed run are unverified here." | Proposed · Outcome not recorded |
+| CG-EXP-005 | Manual composition of independently useful Charter and coordination capabilities | Exploratory direction agreed by the Architect. "A provisional baseline supplies exploration evidence only." | "[The Architect]-agreed exploratory direction. Meaningful non-software work, manual transfer, and observation of boundary crossings. Core coordination is optional during exploration. A provisional baseline supplies exploration evidence only." | Proposed · Outcome not recorded |
 | CG-EXP-006 | Literary authorship as an architectural fitness test | Proposed; method and commissioning open | "Proposed research opportunity from Common Ground. Define a real authoring outcome and observe whether capabilities help without imposing software-shaped work. Method and commissioning open." | Proposed |
 | CG-EXP-007 | Persona-based educational collaboration | Proposed; method and commissioning open | "Proposed research opportunity from Common Ground. Compare the educational contribution and collaboration overhead with the source evidence and [the Operator]'s course goals. Method and commissioning open." | Proposed |
 
@@ -93,8 +103,8 @@ columns are **proposed here**.
 
 | ID | Question (archive's index) | Design as recorded | What would count as a result | Risk of driving another metric |
 |---|---|---|---|---|
-| CG-EXP-001 | "Can a consumer bound obligations while keeping knowledge accessible?" | Candidate adoption modes from a Wayfinder interview; no protocol | A recorded run in which a consumer adopts part of an offering, and the record shows which obligations bind and which material stays available as knowledge only | Counting obligations avoided, or artefacts not adopted, as success. Narrow adoption is not better adoption |
-| CG-EXP-002 | "Can it identify which revision governs ongoing work?" | Prior First Light evidence that live pack changes can affect existing activations; no protocol | A run in which an offering changes upstream without notice, recording whether the consumer can tell which revision governs work in progress | A count of detected changes invites sync and freshness machinery: the kind Bike Shed estimated as removable ([Bike Shed § 5](../operation-bike-shed-2026-12/README.md#5-evolutionary-assessment-of-core)) |
+| CG-EXP-001 | "Can a consumer bound obligations while keeping knowledge accessible" (first half of a joint question for CG-EXP-001 and 002) | Candidate adoption modes from a Wayfinder interview; no protocol | A recorded run in which a consumer adopts part of an offering, and the record shows which obligations bind and which material stays available as knowledge only | Counting obligations avoided, or artefacts not adopted, as success. Narrow adoption is not better adoption |
+| CG-EXP-002 | "can it identify which revision governs ongoing work?" (second half of the same question) | Prior First Light evidence that live pack changes can affect existing activations; no protocol | A run in which an offering changes upstream without notice, recording whether the consumer can tell which revision governs work in progress | A count of detected changes invites sync and freshness machinery: the kind Bike Shed estimated as removable ([Bike Shed § 5](../operation-bike-shed-2026-12/README.md#5-evolutionary-assessment-of-core)) |
 | CG-EXP-003 | Was this protocol run, and with what result? "Consult subsequent First Light records for related observations." | An agreed audience persona; a dispatch prepared | A run record of a consumer with no stake succeeding or failing at a task with the material alone, with the gaps named | Time-to-success or a satisfaction score standing in for whether the consumer could do the work |
 | CG-EXP-004 | "Distinguish that objective, the proposed test protocol, actual tool use, and later qualification evidence in the debriefs." | Purpose: use the qualified release candidate by hand. Protocol proposed by the qualification function | A completed run against a qualified release, with its record kept apart from qualification evidence | Use of the release counted as adoption. False Dawn shows Mission records can wrap work they did not shape ([False Dawn report](../operation-false-dawn-2026-12/evidence/source-false-dawn-report.md), section 10) |
 | CG-EXP-005 | "Can standalone Charter and coordination support meaningful non-software work while exposing failures at actual boundary crossings?" | Meaningful non-software work, manual transfer, boundary crossings observed; the [composition experiment](../../plans/composition-experiment.md) plans a manual experiment of this kind | A record of what had to cross each boundary, when and under whose authority, marked as exploration evidence | The number of crossings recorded becoming the measure. Whether CG-EXP-005 is the composition experiment is still an [open question](#open-questions) |
@@ -186,9 +196,9 @@ before the trial, with the raw traces kept.
 - Muster's fit "itself requires evaluation; no claim it measures
   comprehension or benefit directly".
 
-**Constructive practice (research implication, not guidance).** Treat
-guidance as something whose effect can be tested and whose removal can be a
-finding: a duplicated or contradictory instruction that changes nothing when
+**Constructive practice (research implication, not guidance).** The research
+suggests treating guidance as something whose effect can be tested and whose
+removal can be a finding: a duplicated or contradictory instruction that changes nothing when
 removed is evidence about the guidance, not about the agent.
 
 **Related, not synonyms.** [CG-EXP-010](#cg-exp-010-second-nature-fresh-dispatcher-qualification)
@@ -366,10 +376,10 @@ result, as it was for Front Door's fresh contributor.
 - A single arm cannot separate the dispatcher's competence from what the
   environment now makes discoverable.
 
-**Constructive practice (research implication, not guidance).** Transfer
-competence through discoverable material rather than conversation history:
-what a successor needs should be findable where it works, not carried in a
-predecessor's transcript.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: transferring competence through discoverable material rather
+than conversation history, so that what a successor needs is findable where
+it works, not carried in a predecessor's transcript.
 
 **Related, not synonyms.** [Front Door](../operation-front-door-2026-12/README.md);
 [Living Blueprint](../operation-living-blueprint-2026-12/README.md)
@@ -506,10 +516,10 @@ deterministic orchestration, structured tools and constraints.
 - No trial with a less capable model, or with several model families, is
   recorded.
 
-**Constructive practice (research implication, not guidance).** Calibrate
-the steering given to the contributor's demonstrated competence and to the
-consequence of the work, and keep accountability and integrity guarantees
-whatever the steering.
+**Constructive practice (research implication, not guidance).** The research
+suggests calibrating the steering given to the contributor's demonstrated
+competence and to the consequence of the work, with accountability and
+integrity guarantees kept whatever the steering.
 
 **Related, not synonyms.** [Bike Shed](../operation-bike-shed-2026-12/README.md);
 [Unencumbered Kitty](../unencumbered-kitty/README.md);
@@ -674,15 +684,17 @@ inferences are those of [the Architect's delegate]):
 - **Contract drift.** October reports of contradictory source ownership,
   stale vendored copies and drifting contract seams across repositories.
 
-**Disagreements to preserve** (§ 2 of the analysis):
+**Disagreements to preserve** (§ 2 of the analysis). They were open on 30
+November 2026. The last column records where Wayfinder has since decided;
+the historical disagreement is kept as evidence.
 
-| | Question | The disagreement |
-|---|---|---|
-| A | What is authoritative state? | Historical dispatches name different stores as authority, and a per-repository ledger is planned elsewhere. They may concern different kinds of state. "Do not reconcile by choosing a technology." |
-| B | Who may decide? | A historical security model's "agents never decide", against the later "Human in Charge" without approval of every transition. "Do not universalise one security workflow into all mission types." |
-| C | What is the unit of composition? | Mission, work package, lane, branch, role, attempt, session and profile used in overlapping ways. Definition against instance, fulfilment against completion, assignment against attempt, to be told apart |
-| D | Where does governance live? | Historical extraction seams against Charter's later conceptual model; historical terms not to be used as current Charter terms |
-| E | Deployment against architecture | Several proposed distributions; logical responsibility, source ownership, contract, packaged artefact and deployment to be kept apart |
+| | Question | The disagreement | Later Wayfinder direction |
+|---|---|---|---|
+| A | What is authoritative state? | Historical dispatches name different stores as authority, and a per-repository ledger is planned elsewhere. They may concern different kinds of state. "Do not reconcile by choosing a technology." | In principle, [INV-11](../../architecture/invariants.md#inv-11-authority-over-a-meaning-follows-domain-responsibility) (Decided): authority over a meaning follows domain responsibility. [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md) is a draft |
+| B | Who may decide? | A historical security model's "agents never decide", against the later "Human in Charge" without approval of every transition. "Do not universalise one security workflow into all mission types." | [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md) (Human in Charge; architectural authority) |
+| C | What is the unit of composition? | Mission, work package, lane, branch, role, attempt, session and profile used in overlapping ways. Definition against instance, fulfilment against completion, assignment against attempt, to be told apart | In part: the [glossary](../../context/glossary.md)'s senses of Mission, Work Package, Mission Type and executable definition. "Lane" is still used in two senses ([Keystone § 14.6](../keystone-dispositions-2026-12/README.md#146-the-handovers-5-methodological-entanglement-and-adr-0092)) |
+| D | Where does governance live? | Historical extraction seams against Charter's later conceptual model; historical terms not to be used as current Charter terms | [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) (Core consumes established governance) |
+| E | Deployment against architecture | Several proposed distributions; logical responsibility, source ownership, contract, packaged artefact and deployment to be kept apart | Open in part: [ADR-0011](../../adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary.md), on product composition, is a draft |
 
 **Interpretations.**
 
@@ -691,8 +703,9 @@ inferences are those of [the Architect's delegate]):
   [Event Horizon](../operation-event-horizon/README.md), assurance attached
   to guarantees ([assurance](../../architecture/assurance.md#guarantees-outlive-mechanisms)),
   and the reach finding of [Front Door](../operation-front-door-2026-12/README.md).
-  That is consistent with the analysis; it is not corroboration of it, since
-  the same people worked on both.
+  That is consistent with the analysis; it is not corroboration of it: both
+  come from one commissioner and one family of advisers (the analysis is
+  [the Architect's delegate]'s, per its § 6).
 
 **Counterexamples and limits.**
 
@@ -804,15 +817,15 @@ until confirmed first-hand as the last column says.
 
 | Claim | Where it is made | What the source shows | Needed before factual citation |
 |---|---|---|---|
-| Core's tests "reportedly demanded byte-identical governance artefacts for software-development mission types" | Transfer archive, `sources/pages/common-ground.md` § 21 December — The Configurable Monolith; repeated in an editorial page as relayed | **[Observation]** Operator-reported. The register: "exact test path/revision not located in this audit; confirm it before public factual citation". No path, revision or excerpt exists anywhere in the archive. The register adds that byte equality "can be a meaningful fidelity check for a specific immutable release" | The test's path and revision, read first-hand. Until then: "the Operator reports" |
+| Core's tests "reportedly demanded byte-identical governance artefacts for software-development mission types" | Transfer archive, `sources/pages/common-ground.md` § 21 December — The Configurable Monolith; repeated in an editorial page as relayed | **[Observation]** Operator-reported. The register: "exact test path/revision not located in this audit"; "confirm it before public factual citation". No path, revision or excerpt exists anywhere in the archive. The register adds that byte equality "can be a meaningful fidelity check for a specific immutable release" | The test's path and revision, read first-hand. Until then: "the Operator reports" |
 | Tracker figures described as "GitHub-verified" | Transfer archive, `sources/pages/actual-projects-engineering.md` § 20 December — Saving Grace and Clear Bearings: material retirement checkpoint | **[Observation]** One sentence calls the code-lane evidence "GitHub-verified" and runs on into the Clear Bearings figures (240 closures, 979 → 740 open issues and pull requests, 24 integrity defects kept). The Legacy record marks the tracker figures "Operator-relayed … not independently rechecked"; only the three commit statistics were read from GitHub, by the qualification function | Treat "GitHub-verified" as applying to the commit statistics only. Re-read the tracker counts from GitHub for a stated window |
 | Doc Kitty backlog reconciliation: 19 closures | Transfer archive, `sources/pages/legacy-remediation.md` § 20 December — Doc Kitty reconciliation final return; `sources/pages/common-ground.md` § 20 December — False Dawn counterexample: judgement in Doc Kitty backlog reconciliation | **[Observation]** The report states 19; its categories list 20 distinct identifiers (1 superseded, 8 delivered, 6 duplicates, 2 done elsewhere, 2 not planned, 1 epic). The closure census also lists 20. Unresolved; the Op record is not pushed | The Op record, read first-hand. The register asks for clarification "without commissioning another audit" |
 | First Light: 159 artefacts "placed … in force" (CG-PAT-009) | Transfer archive, `sources/pages/common-ground.md` § Candidate pattern register | **[Observation]** The historical reconnaissance observed it once: 12 directives with an unlimited cascade put 159 artefacts in force. The later delivery mapping confirmed it "with precision notes": the 159 include a locked profile; one of the 159 is not active (an inference); "All cascade numbers are rc3, not main"; the mapping did not re-run it. Not independently reproduced. A count of 159 prompt items in Bring Down the House is unrelated | A reproduction at a stated current revision, or citation as "one run on Charter rc.3, not reproduced" |
-| Deletion counts compared or added | Several places; see the row's sources | **[Observation]** Three different populations. **Bring Down the House:** 94,208 lines is all file types under `src/`, 326 files; 17.9 per cent is 77,975 of 435,462 non-blank Python lines; the archive's summary table puts them in one row as if one measure. Wayfinder's page says "94,208 lines of `src/`", which is correct. **Saving Grace removal lane:** 91,004 + 176,989 + 7,723 = 275,716 gross deletions, 4,859 additions, 270,857 net, across three commits only, not landed, not qualified; commit statistics include configuration. **Clear Bearings:** 240 Core closures reported by the session; 245 Core closures by all actors in the census window from 18 December; open issues and pull requests 979 → 740, a net change of 239 that includes pull requests | Never add or compare them. State the population and window each time. Deleted lines measure removal, not benefit, and issue closure is not a resolved defect |
+| Deletion counts compared or added | Several places; see the row's sources | **[Observation]** Three different populations. **Bring Down the House:** 94,208 lines is all file types under `src/`, 326 files; 17.9 per cent is 77,975 of 435,462 non-blank Python lines; the archive's summary table puts them in one row as if one measure. Wayfinder's page says "94,208 lines of `src/`", which is correct. **Saving Grace removal lane:** 91,004 + 176,989 + 7,723 = 275,716 gross deletions, 4,859 additions, 270,857 net, across three commits only, not landed, not qualified; commit statistics include configuration. **Clear Bearings:** 240 Core closures reported by the session; 245 Core closures by all actors in the census window from 18 December; open issues and pull requests 979 → 740, a net change of 239 that includes pull requests | Not additive or comparable: each figure needs its population and window. Deleted lines measure removal, not benefit, and issue closure is not a resolved defect |
 
 **Sources for the last row.** [Operation Bring Down the
 House](../operation-bring-down-the-house/README.md); transfer archive,
-`sources/library/WTF-bring-down-the-house (1).md` (summary table and
+the Bring Down the House summary in the archive library (summary table and
 definitions); `sources/pages/legacy-remediation.md` § 20 December — Saving
 Grace and Clear Bearings: verified cut, executed tracker retirement;
 `sources/library/issues-closed-per-repo-2026-12-20.md`; `sources/pages/common-ground.md`

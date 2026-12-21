@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -51,6 +51,7 @@ related:
   - context/architect-disposition-2026-12-20-keystone-d1-d4
   - context/architect-commission-2026-12-20-keystone-clockwork
   - context/architect-disposition-2026-12-20-keystone-q1-q4
+  - context/architect-commission-2026-12-21-common-ground
   - context/architect-rulings-2026-12-21-keystone-gaps
   - context/architect-handover-2026-12-21-keystone-consolidated
   - context/architect-answers-2026-12-21-keystone-reconciliation
@@ -229,6 +230,7 @@ Approving a page or a decision record remains the separate act of
 | [Research disposition of Operation Event Horizon](./architect-disposition-2026-12-17-event-horizon.md), 2026-12-17 | The Architect, by the operator's confirmation; the text signed by a navigator as relaying a ratification | Relayed by a dispatching agent session to the research session, which did not act on the relay; the operator confirmed the eight dispositions in the research session with the words "Confirm and proceed"; text unchanged apart from designations and headings. Not confirmed in a public record |
 | [Operation Event Horizon: intended architecture, as relayed](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md), 2026-12-17 | The Architect, by the operator's confirmation; the relayed text names a commissioning authority and a navigator as its authors | Two messages relayed by a dispatching agent session, the first a transcription of a two-page PDF the operator holds, which the recording session has not seen; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations and headings |
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
+| [Operation Common Ground: commission, as relayed, and the Operator's choices](./architect-commission-2026-12-21-common-ground.md), 2026-12-21 | The Operator | The commission given in the Cloud Kitty Root Dispatcher's session and relayed verbatim to the authoring session, which did not receive it first-hand; the Operator's five choices given first-hand in the authoring session, as answered |
 | [Operation Keystone reconciliation: the Architect's answers of 21 December 2026](./architect-answers-2026-12-21-keystone-reconciliation.md), 2026-12-21 | The Architect, answering first-hand | Questions put by the reconciliation session through its question tool and answered there by the Operator, who also holds the Architect role; questions and chosen options recorded as shown |
 | [Operation Keystone × Clockwork: the consolidated handover of 21 December 2026](./architect-handover-2026-12-21-keystone-consolidated.md), 2026-12-21 | The Operator and [the Architect's delegate]; confirmed first-hand as the Architect's direction | Uploaded by the Operator to the Cloud Kitty Root Dispatcher's session and relayed to the reconciliation session; the relayed text reproduces the upload's SHA-256 with its final blank line; the Operator confirmed D1 to D9 and Q1 to Q8 first-hand in the reconciliation session on 21 December 2026 |
 | [Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps](./architect-rulings-2026-12-21-keystone-gaps.md), 2026-12-21 | The Architect, as stated in the message of the lab of [the Architect's delegate] and confirmed by the Operator | Written by the dispatcher of the lab of [the Architect's delegate], pasted by the Operator into the Cloud Kitty Root Dispatcher's session and relayed verbatim to the session that wrote the Keystone research; the Operator confirmed rulings A to C first-hand in that session on 21 December 2026; text as relayed in a literal block (SHA-256 of the recorded text stated; no original hash) |

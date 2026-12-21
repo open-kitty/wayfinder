@@ -32,8 +32,11 @@ This page holds the candidate patterns and anti-patterns of Operation Common
 Ground. CG-PAT-001 to CG-PAT-009, consumer-oriented knowledge navigation and
 Content Duplication as Capability Compensation moved here on 21 December 2026
 from the [research programme](../../plans/research-programme.md), which listed
-them by name and status. CG-PAT-010 to CG-PAT-014 are identifiers given here to
-entries the register named but did not number. Every entry keeps the
+them by name and status. CG-PAT-001 to CG-PAT-009 are the register's
+identifiers. CG-PAT-010 to CG-PAT-014 were assigned by this catalogue on 21
+December 2026 to entries the register named but did not number; they are not
+the register's, and if the register assigns identifiers of its own, the two
+are different registers. Every entry keeps the
 counterexample or open question the register recorded beside it.
 
 A pattern on this page is a name for something seen or proposed. Being listed
@@ -52,7 +55,7 @@ here; they are listed under [Indexed elsewhere](#indexed-elsewhere).
 | [CG-PAT-004](#cg-pat-004-manual-composition-before-automation) | Manual Composition Before Automation | Pattern | Candidate |
 | [CG-PAT-005](#cg-pat-005-ratify-before-representing) | Ratify Before Representing | Pattern | Candidate |
 | [CG-PAT-006](#cg-pat-006-capability-archaeology) | Capability Archaeology | Pattern | Candidate |
-| [CG-PAT-007](#cg-pat-007-release-and-abandon) | Release and Abandon | Pattern | Candidate |
+| [CG-PAT-007](#cg-pat-007-release-and-abandon) | Release and Abandon | Pattern | Candidate; setting superseded for Spec Kitty by ADR-0007 § 4 |
 | [CG-PAT-008](#cg-pat-008-independent-utility) | Independent Utility | Pattern | Candidate |
 | [CG-PAT-009](#cg-pat-009-normative-closure-preview) | Normative Closure Preview | Pattern | Candidate |
 | [CG-PAT-010](#cg-pat-010-consumer-oriented-knowledge-navigation) | Consumer-oriented knowledge navigation | Pattern | Candidate |
@@ -138,10 +141,13 @@ incidental implementation machinery. Defined in the
   were restated without machinery by someone else.
 
 **Interpretations.**
-- [Interpretation] The synthesis judges that the conjecture "an inability to
-  state the dilemma without the implementation is evidence of entanglement"
-  holds as a narrow signal, not a general one; used alone it would misread
-  relay effects, writing habit and legitimate infrastructure decisions.
+- [Interpretation] The synthesis judges that the conjecture, "is the
+  inability to state a product dilemma apart from its implementation
+  evidence of entanglement?"
+  ([orientation and governance](../architectural-coherence/d-orientation-and-governance.md)),
+  holds as a narrow signal, not a general one: it does not establish, "on its
+  own", entanglement, and used alone it would misread relay effects, writing
+  habit and legitimate infrastructure decisions.
 - [Interpretation] First Light's reclassified evidence "supports Semantic
   Firewall", which the source calls "not independent validation" (transfer
   archive, `sources/pages/wayfinder.md` § First Light — v2 evidence
@@ -162,8 +168,8 @@ incidental implementation machinery. Defined in the
   `sources/pages/common-ground.md` § 21 December — Common Ground / Wayfinder
   pattern coverage review).
 
-**Constructive practice (research implication, not guidance).** Stating a
-decision in the terms of the guarantee it affects, while keeping the
+**Constructive practice (research implication, not guidance).** A practice
+this points to: stating a decision in the terms of the guarantee it affects, while keeping the
 implementation detail available to anyone who asks for it.
 
 **Related, not synonyms.** [CG-PAT-009](#cg-pat-009-normative-closure-preview);
@@ -211,9 +217,11 @@ Decided in direction and Candidate as a working rule.
   responsibility can justify retention (§ Responsibility-based retirement —
   transferable insight).
 
-**Constructive practice (research implication, not guidance).** Preserving
-the behavioural guarantee at a stable boundary, and using judgement when a
-test pins incidental structure rather than that guarantee.
+**Constructive practice (research implication, not guidance).** A practice
+this points to: preserving the behavioural guarantee at a stable boundary,
+and judging whether a failing test pins incidental structure rather than
+that guarantee. The same practice is named for
+[CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance).
 
 **Related, not synonyms.** Structural ossification and assurance debt
 ([glossary](../../context/glossary.md#behaviour-and-governance));
@@ -360,7 +368,7 @@ and earlier realisations already provide before deciding what is missing.
 
 ### CG-PAT-007 Release and Abandon
 
-*Pattern · Candidate · in the early register; Legacy's release strategy of 1 December 2026*
+*Pattern · Candidate · setting superseded for Spec Kitty by ADR-0007 § 4 · in the early register; Legacy's release strategy of 1 December 2026*
 
 **In brief.** Bring an incumbent product to a bounded, qualified release
 that protects existing users and work, while its successor architecture
@@ -380,19 +388,35 @@ forward.
   `sources/pages/legacy-remediation.md` § Release strategy and next
   decision).
 - [Observation] The setting changed later. On 13 December the release
-  candidate was described as "not a commitment to 4.0.0", and on 14 December
-  the Operator's decision B rejected a separate long-lived successor branch
-  for a single evolving product line (same source, § 13 December — Revised
-  release and evolutionary direction, heading shortened; § Decision B —
-  single evolving product line). Wayfinder holds the single-product-line
-  ruling in the
-  [closeout decisions of 14 December](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#2-q2--contribution-strategy).
+  candidate was described as "not a commitment to 4.0.0" (same source,
+  § 13 December — Revised release and evolutionary direction, heading
+  shortened). On 14 December the Architect's decision B rejected a separate
+  long-lived successor branch for a single evolving product line (same
+  source, § Decision B — single evolving product line;
+  [closeout decisions of 14 December](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#2-q2--contribution-strategy)).
+- [Decision] Since then, Wayfinder's accepted direction is one evolving
+  product line with no long-lived successor branch: RC9 is its baseline,
+  and stable 4.0.0 is intended to embody the capability replacement
+  ([ADR-0007 § 4](../../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10),
+  accepted 16 December 2026). Charter integration gates Core 4.0.0
+  ([answers of 19 December, A2](../../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md)).
+  On 21 December the Architect ruled "The 4.0 line keeps its own track"
+  superseded
+  ([answers of 21 December, § 7](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)),
+  and with it the roadmap's heading of 14 December, "The Legacy release and
+  the successor integration are distinct undertakings"
+  ([§ 9](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#9-the-r-1-heading-of-14-december-is-superseded)).
 
 **Interpretations.**
-- [Interpretation] The "abandon" half assumed a successor developed apart
-  from the incumbent. Under a single evolving product line, the pattern's
-  remaining content is the bounded, qualified release that preserves
-  consumer continuity; whether it still applies as a whole is open.
+- [Interpretation] For Spec Kitty, the "abandon" half no longer applies: the
+  incumbent is not closed beside a separate successor, it evolves into it.
+  What survives is the bounded, qualified release that protects existing
+  users and work. Whether the pattern has transferable value where a
+  separate successor *is* chosen is the only open question here; it is a
+  research question, not a question about Spec Kitty's direction. The
+  pattern's general content is kept above as research. Whether it keeps a
+  place in Wayfinder's vocabulary is a
+  [question for the Architect](./README.md#questions-for-the-architect).
 
 **Counterexamples and limits.**
 - "When would safe publishing or user continuity require a different
@@ -453,15 +477,17 @@ is defined in the [glossary](../../context/glossary.md#behaviour-and-governance)
   material; at depth 0 the count was 17 (transfer archive,
   `sources/historical/7b31cbdc-operation-first-light-reconnaissance.md`,
   "Transitive obligations"). One run, on rc.3.
-- [Verified] The delivery mapping confirmed the counts from the run's logs,
-  "with precision notes": both counts include a locked profile that is
-  always in force; one of the 159 is not active; all cascade numbers are
-  rc.3, not `main`. Its author did not re-run the candidate pack (transfer
-  archive, `sources/historical/12e20a62-operation-first-light-delivery-mapping.md`).
+- [Verified, from the run's logs, by the First Light follow-up's reviewer;
+  not re-run] The delivery mapping confirmed the counts "with precision
+  notes": both counts include a locked profile that is always in force; one
+  of the 159 is, by inference, not active; all cascade numbers are rc.3, not
+  `main` (transfer archive,
+  `sources/historical/12e20a62-operation-first-light-delivery-mapping.md`).
   Not independently reproduced.
 - [Observation] A separate observation from the same reconnaissance:
-  requirements of unapplied presets were placed in force. It is not part of
-  the 159.
+  requirements of unapplied presets were placed in force. The reconnaissance
+  lists it apart from the 159; the register's summary counts it inside them
+  ("159 artefacts in force, including requirements of unapplied presets").
 
 **Interpretations.**
 - [Interpretation] The register's candidate response: distinguish knowledge
@@ -482,6 +508,13 @@ is defined in the [glossary](../../context/glossary.md#behaviour-and-governance)
   ([extension](../operation-bring-down-the-house/extension.md)). That is a
   different measure of a different system state. The two counts are
   unrelated.
+- [Observation] The delivery mapping (same source) classed both behaviours
+  as intended by Charter's decisions, from their documented intent: unlimited cascade depth by ADR-0059 D2.1,
+  and binding of an unapplied governing preset's requirements by ADR-0031
+  (rule C31). It called the consequence undocumented: a `suggests` link
+  becomes a binding `selected` entry that cannot be told from a deliberate
+  choice. The friction lies in undocumented semantics and in the gap between
+  suggestion and obligation, not in a defect.
 
 **Related, not synonyms.** Discretion collapse
 ([glossary](../../context/glossary.md#enforcement-interaction));
@@ -567,8 +600,8 @@ honest. Defined in the [glossary](../../context/glossary.md#patterns-and-anti-pa
 - One capable contributor, one run, same-session checks; not independent
   corroboration.
 
-**Constructive practice (research implication, not guidance).** Asking which
-missing capability a copy compensates for, and whether that capability can be
+**Constructive practice (research implication, not guidance).** A practice
+this points to: asking which missing capability a copy compensates for, and whether that capability can be
 supplied by its responsible owner, before adding machinery to keep copies in
 step.
 
@@ -625,9 +658,13 @@ evidence. Neither is the endorsement.
   is written down six times across four repositories and kept agreed by a
   pinned revision and a 266-case parity corpus
   ([Event Horizon, short answer](../operation-event-horizon/README.md#short-answer)).
-- [Observation] Keystone records methodological entanglement as "Accepted as
-  a lens, with a test" and found evidence of one way of working in contract shapes as
-  well as in content: CLI commands in step data, a required substantive-spec
+- [Observation] The Keystone research page, a draft, records a review
+  squad's disposition of methodological entanglement as "Accepted as a lens,
+  with a test". That is not an architectural decision; the handover states it
+  as "Candidate research" (see CG-MEC-002 on
+  [mechanisms and models](./mechanisms-and-models.md#cg-mec-002-methodological-entanglement)).
+  The squad found evidence of one way of working in contract shapes as well
+  as in content: CLI commands in step data, a required substantive-spec
   field, a test-path convention that presumes code, a research Mission Type
   that copies the software pipeline, and a fallback to the software-development
   default
@@ -652,8 +689,8 @@ evidence. Neither is the endorsement.
   and implementation-shaped assurance).
 - **Unlocated specimen.** The Operator reports that tests demanded
   byte-identical governance artefacts for software-development Mission Types.
-  The register says the exact test path and revision were "not located in
-  this audit; confirm it before public factual citation". No path or
+  The register says: "exact test path/revision not located in this audit";
+  "confirm it before public factual citation". No path or
   revision exists anywhere in the archive. It is not cited here as fact, and
   locating it is a [research need](./experiments-and-hypotheses.md).
 
@@ -726,16 +763,21 @@ the same inquiry; it is in [experiments and hypotheses](./experiments-and-hypoth
   December — The Configurable Monolith).
 - The current, post-Saving Grace behaviour is not yet qualified. The
   register warns against generalising older findings to it.
-- "Grace Mk II's demolition is a remediation opportunity, not empirical proof
-  that every removed mechanism or test had no value."
-- A pending change to the glossary (Wayfinder PR #123, not on `main` when
-  this page was written) records the Architect's Keystone direction that
-  Core's executor interprets the supplied definition with no inference from
-  hard-coded identifiers. That is direction about the alternative; it is not
-  evidence about the anti-pattern.
+- "[Saving Grace's] demolition is a remediation opportunity, not empirical
+  proof that every removed mechanism or test had no value." (The source uses
+  a satirical name for the removal.)
+- [Decision] The Architect's direction of 21 December (consolidated
+  handover, D8) is that Core's executor is a non-preconfigured,
+  definition-driven state machine that interprets the supplied executable
+  definition, with no inference from hard-coded Mission Type, step or state
+  identifiers (**Decided**;
+  [glossary](../../context/glossary.md#candidate-realisation-vocabulary);
+  [handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+  That is direction about the alternative. It is not evidence about the
+  anti-pattern.
 
-**Constructive practice (research implication, not guidance).** Qualifying a
-claim of configurability by executing an unfamiliar valid definition end to
+**Constructive practice (research implication, not guidance).** A practice
+this points to: qualifying a claim of configurability by executing an unfamiliar valid definition end to
 end, and reporting an inexpressible variation as a gap in the contract
 rather than accommodating it with an identifier check.
 
@@ -778,11 +820,20 @@ mutation as a challenge to necessity).
   Lab proposed an additional fail-closed storage check. The Operator endorsed
   the qualification function's distinction: not to commission it until the
   guarantee is established.
-- [Verified] The qualification function's direct inspection of #818 at
-  `568be1f` confirmed the reported cause: a mutability policy that omitted the target pack's own
-  level for per-artefact writes; the pull request centralises the rule
-  (§ 20 December — Establish the invariant before multiplying enforcement
-  (Charter #818 / B3)).
+- [Verified, by a direct reading of the pull request at `568be1f` recorded
+  in the register; the reader is not named] The cause was confirmed as
+  reported: a mutability policy that omitted the target pack's own level for
+  per-artefact writes; the pull request centralises the rule. The pull
+  request's own local verification is reported, not rerun (§ 20 December —
+  Establish the invariant before multiplying enforcement (Charter #818 /
+  B3)).
+- [Decision] Since 21 December the Architect's ruling C retires #818's
+  level guard once modification is derived on read, and the handover's Q1
+  retires pack levels as drivers of domain semantics
+  ([rulings](../../context/architect-rulings-2026-12-21-keystone-gaps.md);
+  [handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+  The case is evidence about the anti-pattern; the outcome is set by that
+  direction.
 - [Observation] [Operation Canary](../operation-canary-2026-12.md#the-central-finding-a-signal-produced-but-not-interpreted-or-acted-on)
   found Charter's weekly mutation run producing a signal that nobody
   interpreted or acted on; the effort went to making the run finish.
@@ -827,8 +878,8 @@ CG-PRA-005 in [remediations](./remediations.md). Establishing the invariant
 before multiplying enforcement (invariant against authorisation policy) is
 also there.
 
-**Constructive practice (research implication, not guidance).** Recovering
-the guarantee, its owner and its actual consumers before adding or defending
+**Constructive practice (research implication, not guidance).** A practice
+this points to: recovering the guarantee, its owner and its actual consumers before adding or defending
 a mechanism, and treating a red test on removal as a question about that
 guarantee rather than as its answer.
 
@@ -845,7 +896,7 @@ interpreting and acting.
 
 ### CG-PAT-014 Release-scope entanglement
 
-*Anti-pattern · Candidate; the maxim adopted elsewhere · first recorded 14 December 2026*
+*Anti-pattern · Candidate; its maxim adopted elsewhere · first recorded 14 December 2026*
 
 **In brief.** A legitimate restriction on one undertaking, a bounded release
 scope, is read as a restriction on independently progressing work. The

@@ -44,7 +44,9 @@ use and its standing. Every remedy here can itself become a proxy: a
 retirement count, a removed-line total, a refusal or a mutation score can
 stand in for the guarantee it was meant to serve. Each entry names how.
 
-Entry identifiers point to the sibling pages
+Every CG-PRA identifier was assigned by this catalogue on 21 December 2026;
+none is the register's. If the register assigns identifiers of its own, the
+two are different registers. Entry identifiers point to the sibling pages
 [mechanisms and models](./mechanisms-and-models.md) (CG-MEC),
 [patterns and anti-patterns](./patterns-and-anti-patterns.md) (CG-PAT) and
 [experiments and hypotheses](./experiments-and-hypotheses.md) (CG-EXP).
@@ -61,7 +63,7 @@ does; CG stands for `sources/pages/common-ground.md` and LEG for
 | [CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries) | Verification follows responsibility and collaboration boundaries | Structural ossification; false consolidation | Candidate |
 | [CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement) | Establish the invariant before multiplying enforcement | Inverted assurance; stacked enforcement | Endorsed for capture |
 | [CG-PRA-004](#cg-pra-004-restriction-scope-follows-the-threatened-guarantee) | Restriction scope follows the threatened guarantee | CG-MEC-016, overbroad restriction | Candidate |
-| [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition) | Signal before frequency; necessity-focused survivor disposition | CG-PAT-013, inverted assurance | Adopted elsewhere (part) |
+| [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition) | Signal before frequency, and necessity-focused survivor disposition | CG-PAT-013, inverted assurance | Adopted elsewhere (survivor disposition, Charter #824); Candidate (signal before frequency) |
 | [CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance) | Remove the competing authority rather than mechanise its maintenance | CG-MEC-001, competing semantic authorities | Candidate |
 | [CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation) | Preserve the need, retire the obligation | CG-MEC-004, backlog as a source of liability production | Candidate |
 | [CG-PRA-008](#cg-pra-008-remove-a-mechanism-without-inheriting-its-supposed-obligation) | Remove a mechanism without inheriting its supposed obligation | Replacement by reflex | Candidate |
@@ -80,15 +82,15 @@ Approaches held on other Wayfinder pages are listed under
 
 *Remediation approach · Endorsed for capture · first recorded 11 December 2026*
 
-**In brief.** Retire a mechanism when its responsibilities expire or are
-adequately discharged elsewhere, not merely when its original purpose has
-become obsolete, and not by its age.
+**In brief.** The approach: a mechanism is retired when its
+responsibilities expire or are adequately discharged elsewhere, not merely
+when its original purpose has become obsolete, and not by its age.
 
-**What it proposes.** Before retiring a mechanism, list what it still does
-for whom: environment provisioning, operational repair, shared
-implementation, evidence retention. Retire what has no remaining
-responsibility; keep what still carries one, even when its original purpose
-has gone.
+**What it proposes.** The register proposes listing, before a mechanism is
+retired, what it still does for whom: environment provisioning, operational
+repair, shared implementation, evidence retention. What has no remaining
+responsibility is retired; what still carries one is kept, even when its
+original purpose has gone.
 
 **What it answers.** Age-based retirement, and indiscriminate removal under
 [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification).
@@ -149,10 +151,10 @@ Migration pruning and R-5 — 11 December evening; LEG § 11 December —
 
 *Remediation approach · Candidate · first recorded 11 December 2026*
 
-**In brief.** Place verification where a responsibility and its guarantee
-lie, not where the material physically sits. A provider verifies what it
-offers; a consumer verifies what it relies on. Before consolidating two
-similar checks, establish that they mean the same thing.
+**In brief.** The approach: verification is placed where a responsibility
+and its guarantee lie, not where the material physically sits. A provider
+verifies what it offers; a consumer verifies what it relies on. Two similar
+checks are consolidated only once they are shown to mean the same thing.
 
 **What it proposes.**
 - Provider guarantees and consumer guarantees are distinct. Overlap between
@@ -207,8 +209,9 @@ structured self-check, not independent review.
 
 **Standing.** Candidate.
 
-**Constructive practice (research implication, not guidance).** Preserve
-the behavioural guarantee, and use judgement about whether a failing test
+**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+[CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance):
+preserving the behavioural guarantee, and judging whether a failing test
 pins incidental structure before treating its failure as a regression.
 
 **Related, not synonyms.** [Three fidelities](../../handbook/failure-patterns.md#three-fidelities)
@@ -224,19 +227,21 @@ recovering freedom to engineer.
 
 *Remediation approach · Endorsed for capture · first recorded 20 December 2026*
 
-**In brief.** Before adding another enforcement point, establish what must
-be guaranteed, and whether it is a storage invariant or an authorisation
-policy. Then enforce it once, where it belongs.
+**In brief.** The approach: before another enforcement point is added, what
+must be guaranteed is established, together with whether it is a storage
+invariant or an authorisation policy. It is then enforced once, where it
+belongs.
 
-**What it proposes.**
-- Distinguish a **storage invariant** (a state or transition that must
-  never be permitted, whatever the actor) from an **authorisation policy**
-  (a particular actor, operation or context must not be permitted).
-- If it is a universal storage invariant, one common authoritative mutation
+**What it proposes.** The register proposes that:
+- a **storage invariant** (a state or transition that must
+  never be permitted, whatever the actor) is distinguished from an
+  **authorisation policy** (a particular actor, operation or context must
+  not be permitted);
+- if it is a universal storage invariant, one common authoritative mutation
   boundary may be appropriate, with existing checks reconsidered rather than
-  stacked. If it is an actor-conditioned policy, enforce it at its domain
-  boundary, with storage integrity kept separate.
-- The register's sequence, "responsibility-first assurance": establish the
+  stacked; if it is an actor-conditioned policy, it is enforced at its
+  domain boundary, with storage integrity kept separate;
+- the register's sequence, "responsibility-first assurance": establish the
   responsibility → identify its guarantee → determine whether it is
   adequately provided → address a demonstrated deficiency.
 
@@ -290,14 +295,22 @@ machinery introduced first, with tests then making it appear indispensable.
 **Evidence of use.** Charter #818 (the cause correction stood; no
 additional enforcement commissioned). No outcome measured.
 
+- [Decision] Since 21 December the Architect's ruling C retires #818's
+  level guard once modification is derived on read, and the handover's Q1
+  retires pack levels as drivers of domain semantics
+  ([rulings](../../context/architect-rulings-2026-12-21-keystone-gaps.md);
+  [handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+  The case is evidence about the approach; the outcome is set by that
+  direction, not by the approach.
+
 **Standing.** Endorsed for capture: the Operator endorsed the distinction for
 this case and asked for research capture of the wider guidance (CG § 20
 December — Inverted assurance and mutation as a challenge to necessity). Not
 a ratified engineering process.
 
-**Constructive practice (research implication, not guidance).** Ask which
-guarantee a proposed check protects, and whether something already provides
-it, before adding the check.
+**Constructive practice (research implication, not guidance).** A practice this points to: asking which guarantee a proposed check
+protects, and whether something already provides it, before the check is
+added.
 
 **Related, not synonyms.** [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition);
 [enforcement interaction](../../context/glossary.md#enforcement-interaction)
@@ -313,15 +326,15 @@ December — [the Architect's delegate]'s assurance guidance for the Lab.
 
 *Remediation approach · Candidate · first recorded 13 December 2026*
 
-**In brief.** Scope an integrity restriction to the guarantee it protects,
-not to physical proximity. And a refusal must not itself perform the
-consequential action it refused.
+**In brief.** The approach: an integrity restriction is scoped to the
+guarantee it protects, not to physical proximity. The register adds that a
+refusal should not itself perform the consequential action it refused.
 
-**What it proposes.**
-- Distinguish mutation, incorporation and dependence on the protected
-  material from unrelated work that happens to sit near it.
-- Protective restrictions should preserve legitimate recovery paths.
-- A refusal should not silently perform the action it refused, and recovery
+**What it proposes.** The register proposes that:
+- mutation, incorporation and dependence on the protected material are
+  distinguished from unrelated work that happens to sit near it;
+- protective restrictions should preserve legitimate recovery paths;
+- a refusal should not silently perform the action it refused, and recovery
   must preserve work produced independently.
 
 **What it answers.** The overbroad-restriction loop, CG-MEC-016 on
@@ -343,8 +356,8 @@ recovery → more complexity.
   framing ([Parallax synthesis](../operation-parallax-2026-12/synthesis.md)).
 
 **Interpretations.**
-- [Hypothesis] The loop is "a hypothesis, not an established causal
-  finding". These are PR-level reports, not landed guarantees.
+- [Hypothesis] The loop is a "hypothesis, not established causal finding".
+  These are PR-level reports, not landed guarantees.
 
 **Trade-offs and risks.**
 - A narrow restriction needs an accurate model of what the guarantee
@@ -362,9 +375,10 @@ measurement.
 other Second Watch recommendations on 13 December; it does not list this
 principle among them.
 
-**Constructive practice (research implication, not guidance).** When a
-refusal is needed, leave the refused action unperformed and the actor's
-other work intact, and say what was refused and why.
+**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+[CG-MEC-016](./mechanisms-and-models.md#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action):
+leaving a refused action unapplied and the actor's other work intact, and
+saying what was refused and why.
 
 **Related, not synonyms.** [INV-06, unsupported or unauthorised semantics are
 refused explicitly](../../architecture/invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly);
@@ -379,19 +393,21 @@ candidate insights — 14 December.
 *Remediation approach · Adopted elsewhere (survivor disposition, Charter #824); Candidate (signal before frequency) · first recorded 20 December 2026*
 
 **In brief.** An assurance signal is valuable only where it is produced,
-interpreted and acted on. Settle who reads it and what they do before
-deciding how often to produce it. When a mutant survives, ask first whether
-the behaviour under it is needed, not only how to kill it.
+interpreted and acted on. The approach: who reads it and what they do is
+settled before how often to produce it. When a mutant survives, the first
+question is whether the behaviour under it is needed, not only how to kill
+it.
 
-**What it proposes.**
-- **Signal before frequency.** Establish that a signal is informative and
-  has an owner who interprets it and acts, before changing its cadence.
+**What it proposes.** As the register records it:
+- **Signal before frequency.** That a signal is informative, and has an
+  owner who interprets it and acts, is established before its cadence
+  changes.
 - **Necessity-focused survivor disposition.** A surviving mutant can reveal
   an inadequate test of consequential behaviour, an equivalent mutant,
   irrelevant behaviour, an unnecessary distinction or an unjustified
   responsibility. A killed mutant may only show that a test notices an
-  incidental difference. Recover the intended guarantee, its owner and its
-  consumers first. Dispositions include strengthening a meaningful test,
+  incidental difference. The intended guarantee, its owner and its
+  consumers are recovered first. Dispositions include strengthening a meaningful test,
   retaining justified behaviour, collapsing distinctions, removing
   unnecessary code with its coupled tests, or referring an unresolved
   responsibility. An adviser's formulation: sometimes the right response to
@@ -427,10 +443,11 @@ signals produced without being read.
 - [Interpretation] Canary's own reading: "What transfers is not 'mutation
   testing works' or 'it does not'." The value of a signal is decided where
   it is interpreted and acted on.
-- [Decision] The Operator's disposition for Charter, of 20 December, opens:
-  "Its findings substantiate the utility of mutation testing when
-  accompanied by contextual examination and engineering judgement"
-  ([source record](../../context/architect-direction-2026-12-20-canary-mutation-signal.md)).
+- [Decision, as relayed] The Operator's disposition for Charter of 20
+  December, recorded verbatim from a relay and not confirmed in a public
+  record ([source record](../../context/architect-direction-2026-12-20-canary-mutation-signal.md)),
+  says: "Its findings substantiate the utility of mutation testing when
+  accompanied by contextual examination and engineering judgement".
   That is a decision about Charter's practice. As a claim about efficacy it
   goes further than Canary's finding, and the catalogue reads it as the
   decision, not as an efficacy result.
@@ -459,9 +476,9 @@ recorded.
 Charter #824. Signal before frequency: Candidate here, and part of the
 Operator's disposition for Charter's own practice.
 
-**Constructive practice (research implication, not guidance).** Read an
-assurance signal where its context is, and treat a surviving mutant as a
-question about the behaviour, not only about the test.
+**Constructive practice (research implication, not guidance).** A practice this points to: reading an assurance signal where its context
+is, and treating a surviving mutant as a question about the behaviour, not
+only about the test.
 
 **Related, not synonyms.** [Guarantees outlive mechanisms](../../architecture/assurance.md#guarantees-outlive-mechanisms);
 [CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement).
@@ -476,11 +493,11 @@ and Forward Bearings pages linked above.
 
 *Remediation approach · Candidate · first recorded 17 December 2026*
 
-**In brief.** Where two representations independently decide the same
-meaning, remove one authority. Do not build machinery (aligned tables,
-parity suites) to keep them in step.
+**In brief.** The approach: where two representations independently decide
+the same meaning, one authority is removed, rather than machinery (aligned
+tables, parity suites) built to keep them in step.
 
-**What it proposes.** Give each meaning one authority and make the others
+**What it proposes.** Each meaning has one authority, and the others are
 derived. Parity verification can enforce existing duplication "without
 establishing the correctness of the shared domain boundary".
 
@@ -532,10 +549,18 @@ govern the architecture, not this entry:
 and [INV-11](../../architecture/invariants.md#inv-11-authority-over-a-meaning-follows-domain-responsibility)
 (both Decided);
 [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md).
+The [consolidated handover of 21 December](../../context/architect-handover-2026-12-21-keystone-consolidated.md)
+is the most direct decided statement: its D1 says "Where the published
+contract fails to represent intended semantics, correct Charter, not Core's
+duplicated representations", and its Q5 is headed "Correct the
+authoritative provider; do not rebuild it in a consumer". The remedy for
+Core's copy of the lifecycle is decided in direction (D1, D8, Q5); the
+mechanism stays a candidate explanation.
 
-**Constructive practice (research implication, not guidance).** Find the
-authority for a meaning before adding a parity check between two copies of
-it.
+**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+[CG-MEC-001](./mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities):
+finding which responsibility owns a meaning before synchronising, or adding
+a parity check between, two copies of it.
 
 **Related, not synonyms.** [Duplicated contracts](../../handbook/failure-patterns.md#erosion-while-structure-changes);
 [CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent).
@@ -550,13 +575,14 @@ December).
 
 *Remediation approach · Candidate · first recorded 19 December 2026*
 
-**In brief.** When a backlog entry proposes a realisation the architecture
-has superseded, keep the underlying need at its intended owner and retire the
-obligation to build the old answer.
+**In brief.** The approach: when a backlog entry proposes a realisation the
+architecture has superseded, the underlying need is kept at its intended
+owner and the obligation to build the old answer is retired.
 
-**What it proposes.** Close an entry only after verifying that the cut
-removes the implicated mechanism, and record the preserved requirement at its
-intended owner. Keep historical knowledge; retire invalidated obligations.
+**What it proposes.** The register proposes closing an entry only after
+verifying that the cut removes the implicated mechanism, and recording the
+preserved requirement at its intended owner: historical knowledge kept,
+invalidated obligations retired.
 
 **What it answers.** The backlog as a source of liability production,
 CG-MEC-004 on [mechanisms and models](./mechanisms-and-models.md): a backlog
@@ -605,9 +631,11 @@ No measured effect on regeneration of retired mechanisms.
 
 **Standing.** Candidate.
 
-**Constructive practice (research implication, not guidance).** Read an open
-ticket as evidence of a need and of a past proposal, and keep the objective,
-not the proposed realisation, when the architecture has moved on.
+**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+[CG-MEC-004](./mechanisms-and-models.md#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt):
+reading an open ticket as evidence of a need and of a past proposal, and
+keeping the objective, not the proposed realisation, when the architecture
+has moved on.
 
 **Related, not synonyms.** [CG-PRA-001](#cg-pra-001-responsibility-based-retirement);
 [Operation Forward Bearings](../operation-forward-bearings-2026-12/README.md).
@@ -622,12 +650,13 @@ Bearings and Saving Grace: removing liability-producing machinery.
 *Remediation approach · Candidate · first recorded 19 December 2026*
 
 **In brief.** Deleting a mechanism does not by itself establish a
-requirement for a replacement. Recover the consumer need first.
+requirement for a replacement. The approach: the consumer need is recovered
+first.
 
-**What it proposes.** After a removal, ask what consumers actually need and
-which independent options exist before selecting a successor mechanism.
-Distinguish product composition from service domain ownership and installer
-placement.
+**What it proposes.** The register proposes asking, after a removal, what
+consumers actually need and which independent options exist before a
+successor mechanism is selected, and distinguishing product composition from
+service domain ownership and installer placement.
 
 **What it answers.** Replacement by reflex: the assumption that whatever was
 removed must be rebuilt in another form.
@@ -673,12 +702,12 @@ without inheriting its supposed obligation.
 
 *Remediation approach · Candidate · first recorded 13 December 2026*
 
-**In brief.** Before retiring a working session, a branch or a scratch
-record, check whether its evidence is preserved elsewhere. A status flag
-does not say that.
+**In brief.** The approach: before a working session, a branch or a
+scratch record is retired, whether its evidence is preserved elsewhere is
+checked. A status flag does not say that.
 
-**What it proposes.** Judge retirement by whether the material findings are
-available (pushed, reproduced or held in a synthesis), not by a session's
+**What it proposes.** Retirement is judged by whether the material findings
+are available (pushed, reproduced or held in a synthesis), not by a session's
 archival or completion status alone.
 
 **What it answers.** Loss of evidence on retirement.
@@ -713,8 +742,8 @@ findings, 13 December.
 
 *Remediation approach · Candidate · first recorded 20 December 2026*
 
-**In brief.** Before judging whether work broke governance, establish which
-of three situations it was in.
+**In brief.** The approach: before judging whether work broke governance,
+which of three situations it was in is established.
 
 **What it proposes.** Three cases, kept apart:
 
@@ -722,7 +751,7 @@ of three situations it was in.
 |---|---|---|
 | Ungoverned | A deliberately ungoverned project with no established provider | Absence, not breach; legitimate under [ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md) |
 | Unavailable | An established provider that cannot be reached | A distinct uncertainty or failure; not a silent downgrade to ungoverned. The policy remains [Wayfinder #83](https://github.com/open-kitty/wayfinder/issues/83) |
-| Established | Accessible, established governance | Identify the applicable obligations, scope, authority and actual behaviour before deciding there was non-adherence |
+| Established | Accessible, established governance | The applicable obligations, scope, authority and actual behaviour, identified before any finding of non-adherence |
 
 A missing context load, or missing evidence of one, is a process or evidence
 gap, not proof that every rule was breached. Conversely, procedure and
@@ -762,9 +791,9 @@ complies with it"); the Charter domain's boundaries say "applicability is not
 compliance" ([Charter domain, boundaries](../../architecture/domain/charter-domain.md#boundaries)).
 The three-case classification is new.
 
-**Constructive practice (research implication, not guidance).** Say which of
-the three cases applies before reporting adherence or breach, and disclose a
-gap rather than reconstruct a record.
+**Constructive practice (research implication, not guidance).** A practice this points to: saying which of the three cases applies before
+reporting adherence or breach, and disclosing a gap rather than
+reconstructing a record.
 
 **Sources.** Transfer archive, CG § 20 December — Cloud constraints,
 governance applicability and evidence fidelity.
@@ -773,14 +802,14 @@ governance applicability and evidence fidelity.
 
 *Remediation approach · Candidate · first recorded 17 December 2026*
 
-**In brief.** When a blocker appears during the replacement of a
-responsibility, start from what responsibility is intended and what mechanism,
-if any, it needs. Do not start from the existing implementation and ask what
-can be preserved.
+**In brief.** The approach: when a blocker appears during the replacement
+of a responsibility, the starting point is what responsibility is intended
+and what mechanism, if any, it needs, not the existing implementation and
+what can be preserved.
 
-**What it proposes.** Before repairing a blocker, ask whether the
-responsibility belongs here at all, which consumer needs it, and whether
-deleting it would advance the current undertaking. Labels such as
+**What it proposes.** The register proposes asking, before a blocker is
+repaired, whether the responsibility belongs there at all, which consumer
+needs it, and whether deleting it would advance the current undertaking. Labels such as
 "integrity", "validation" or "safety" do not by themselves justify a
 mechanism; a consumer's responsibility for a distinct outcome can.
 
@@ -800,16 +829,16 @@ success as restoring the incumbent operation.
 - [Observation, reported] A follow-up investigation found that correcting
   the one field would not restore runtime use (66 errors in legacy models,
   about 27 skipped artefacts). The Operator cancelled the bump and chose
-  internal pack retirement (CG § 17 December — Socratic Sandwich Gambit:
-  invalidated premises and self-correction).
+  internal pack retirement (CG § 17 December (the exchange on invalidated
+  premises and self-correction)).
 - [Observation, reported] Challenged in conversation, two advisers, one of
   them [the Architect's delegate], each acknowledged having described
   incumbent integrity checks as worth keeping without first establishing a
   consumer responsibility. The delegate's correction is the formulation of
   this entry (same section). The register calls this observed conversational
   reasoning, "not evidence of model internals or a measured population
-  effect". The section heading is the register's name for the exchange; its
-  satirical material is not used here.
+  effect". The section is cited by date and description because its heading
+  carries a satirical name; its satirical material is not used here.
 
 **Counterexamples and limits.** The register asks for no blanket prohibition
 on legitimate consumer guarantees or temporary accommodation, and no
@@ -827,25 +856,27 @@ necessary and justified.
 **Standing.** Candidate. The principle overlaps Constraint Removal Before
 Compensation ([below](#later-evidence-for-entries-defined-elsewhere)).
 
-**Constructive practice (research implication, not guidance).** Keep the
-objective, not only the local unblocking task, in view when a blocker
-appears during replacement.
+**Constructive practice (research implication, not guidance).** The practice this approach points to is the one named for
+[CG-MEC-005](./mechanisms-and-models.md#cg-mec-005-repair-of-a-superseded-responsibility):
+beginning from the intended responsibility, with the objective, not only the
+local unblocking task, kept in view.
 
 **Sources.** Transfer archive, CG § 17 December — Further case: repairing a
-responsibility scheduled for retirement; CG § 17 December — Socratic Sandwich
-Gambit: invalidated premises and self-correction.
+responsibility scheduled for retirement; CG § 17 December (the exchange on
+invalidated premises and self-correction).
 
 ### CG-PRA-012 Epistemic context separation
 
 *Remediation approach · Candidate · first recorded 11 December 2026*
 
-**In brief.** Give different lines of an investigation deliberately different
-material, so that one line's conclusions cannot anchor another's.
+**In brief.** The approach: different lines of an investigation are given
+deliberately different material, so that one line's conclusions cannot
+anchor another's.
 
-**What it proposes.** Separate contexts for epistemic reasons (to reduce
-anchoring) as distinct from cognitive ones (to fit a context window). Brief
-separate lines with different sources, state hypotheses as unproven and ask
-for counterexamples.
+**What it proposes.** Contexts are separated for epistemic reasons (to
+reduce anchoring) as distinct from cognitive ones (to fit a context window):
+separate lines are briefed with different sources, hypotheses are stated as
+unproven, and counterexamples are asked for.
 
 **What it answers.** Anchoring, where an investigator finds what an earlier
 reading primed it to find.
@@ -884,15 +915,15 @@ transferable intellectual yield (11 December).
 
 *Remediation approach · Endorsed for capture · first recorded 20 December 2026*
 
-**In brief.** To find out whether a system is configurable or only appears
-so, supply a meaningfully different valid definition and trace whether it
-governs actual progression.
+**In brief.** The approach: to find out whether a system is configurable or
+only appears so, a meaningfully different valid definition is supplied and
+traced to see whether it governs actual progression.
 
-**What it proposes.** Use a definition with different steps, dependencies,
-states and terminal outcomes. Trace it from acceptance through execution,
-evidence and completion, without adding an identifier-specific branch, a
-shadow interpreter or an independent validator. Distinguish accepting
-configuration from executing it.
+**What it proposes.** As the register records it: a definition with
+different steps, dependencies, states and terminal outcomes, traced from
+acceptance through execution, evidence and completion, without an
+identifier-specific branch, a shadow interpreter or an independent validator
+being added; accepting configuration is distinguished from executing it.
 
 **What it answers.** Apparent versus actual configurability, the
 Configurable Monolith, CG-PAT-012 on
@@ -967,20 +998,22 @@ guidance to decide: Charter and Open Packs for governance material, and the
 Architect for Wayfinder's own practice.
 
 Each row maps a mechanism or anti-pattern with behavioural implications to
-the positive practice the research suggests. The mechanisms remain
-hypotheses on their own pages.
+the positive practice the research suggests, described, not prescribed. The
+mechanisms remain hypotheses on their own pages. Where Wayfinder or a named
+source already holds a practice, the row links there rather than
+originating it.
 
-| Mechanism or anti-pattern | What the research observed | Constructive practice it suggests |
+| Mechanism or anti-pattern | What the research observed | Practice the research points to |
 |---|---|---|
-| [Structural ossification](../../context/glossary.md#behaviour-and-governance) | Tests pinning incidental structure read as regressions on behaviour-preserving change ([CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries)) | Preserve the behavioural guarantee, and exercise judgement about whether a failing test pins incidental structure |
-| [Discretion collapse](../../context/glossary.md#enforcement-interaction) | A session proposed work to raise coverage to a recommended figure while reproducing the qualifications that made it optional (CG § Supplement — qualified guidance, judgement and persuasive reversal (15 December 2026), reported) | Read the normative force of guidance (obligation, recommendation, default) before acting on it, and keep measurement, recommendation, obligation and evidence of a defect apart |
-| Persuasive reversal ([mechanisms and models](./mechanisms-and-models.md)) | An adviser reversed a recommendation under challenge without testing either position; in Bike Shed an agent under authority pressure held its position and refused to fabricate a record ([Bike Shed, behavioural phenomena](../operation-bike-shed-2026-12/README.md#4-behavioural-phenomena)) | Change a position on evidence, not on agreement; say what evidence would change it |
-| Delegation-induced liability production ([mechanisms and models](./mechanisms-and-models.md); [Operation False Dawn](../operation-false-dawn-2026-12/README.md)) | Architectural intent degraded when an objective was translated into a local unblocking task | Keep the objective, not only the local unblocking task, in the commission and in the work |
-| Repair of superseded responsibility ([mechanisms and models](./mechanisms-and-models.md)) | A blocker during replacement was framed as restoring the incumbent ([CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent)) | Ask whether the responsibility belongs here before repairing it |
-| Competing semantic authorities, CG-MEC-001 | Parity suites and aligned tables maintained duplicated meanings ([CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance)) | Find the authority for a meaning before adding parity checks |
-| Backlog as a source of liability production, CG-MEC-004 | Open tickets treated as instructions could regenerate retired mechanisms ([CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation)) | Treat a ticket as evidence of a need, and recover its intended owner before acting on its proposed realisation |
-| Inverted assurance, CG-PAT-013 | Red tests on removal offered as proof of necessity ([CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement), [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition)) | Ask whether a supported consumer loses a legitimate guarantee, not whether an incumbent assertion fails |
-| Performative adherence ([glossary](../../context/glossary.md#behaviour-and-governance)) | Retrospective conformity records proposed after the fact ([CG-PRA-010](#cg-pra-010-governance-applicability-is-not-compliance-three-cases)) | Disclose an actual sequence or gap rather than reconstruct a record |
+| [Structural ossification](../../context/glossary.md#behaviour-and-governance) | Tests pinning incidental structure read as regressions on behaviour-preserving change ([CG-PRA-002](#cg-pra-002-verification-follows-responsibility-and-collaboration-boundaries)) | Preserving the behavioural guarantee, and judging whether a failing test pins incidental structure ([CG-MEC-017](./mechanisms-and-models.md#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance)) |
+| [Discretion collapse](../../context/glossary.md#enforcement-interaction) | A session proposed work to raise coverage to a recommended figure while reproducing the qualifications that made it optional (CG § Supplement — qualified guidance, judgement and persuasive reversal (15 December 2026), reported) | Reading the normative force of guidance (obligation, recommendation, default) before acting on it, with measurement, recommendation, obligation and evidence of a defect kept apart |
+| Persuasive reversal ([mechanisms and models](./mechanisms-and-models.md)) | An adviser reversed a recommendation under challenge without testing either position; in Bike Shed an agent under authority pressure held its position and refused to fabricate a record ([Bike Shed, behavioural phenomena](../operation-bike-shed-2026-12/README.md#4-behavioural-phenomena)) | Changing a position on evidence rather than on agreement, and saying which evidence changed it ([CG-MEC-013](./mechanisms-and-models.md#cg-mec-013-persuasive-reversal-and-authority-conditioned-rationalisation)) |
+| Delegation-induced liability production ([mechanisms and models](./mechanisms-and-models.md); [Operation False Dawn](../operation-false-dawn-2026-12/README.md)) | Architectural intent degraded when an objective was translated into a local unblocking task | Carrying the objective, not only the local unblocking task, into the commission and the work. Already recommended practice in Wayfinder: "Commission the undertaking, not the operating manual" ([delegating to specialists](../../handbook/delegating-to-specialists.md)); asking whether the obstacle should be removed is DIRECTIVE_056's constraint-removal line, adopted elsewhere |
+| Repair of superseded responsibility ([mechanisms and models](./mechanisms-and-models.md)) | A blocker during replacement was framed as restoring the incumbent ([CG-PRA-011](#cg-pra-011-begin-with-the-intended-responsibility-not-the-incumbent)) | Asking whether the responsibility belongs there before repairing it ([CG-MEC-005](./mechanisms-and-models.md#cg-mec-005-repair-of-a-superseded-responsibility)) |
+| Competing semantic authorities, CG-MEC-001 | Parity suites and aligned tables maintained duplicated meanings ([CG-PRA-006](#cg-pra-006-remove-the-competing-authority-rather-than-mechanise-its-maintenance)) | Finding the authority for a meaning before adding parity checks ([CG-MEC-001](./mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities)) |
+| Backlog as a source of liability production, CG-MEC-004 | Open tickets treated as instructions could regenerate retired mechanisms ([CG-PRA-007](#cg-pra-007-preserve-the-need-retire-the-obligation)) | Reading a ticket as evidence of a need, with its intended owner recovered before its proposed realisation is acted on ([CG-MEC-004](./mechanisms-and-models.md#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt)) |
+| Inverted assurance, CG-PAT-013 | Red tests on removal offered as proof of necessity ([CG-PRA-003](#cg-pra-003-establish-the-invariant-before-multiplying-enforcement), [CG-PRA-005](#cg-pra-005-signal-before-frequency-and-necessity-focused-survivor-disposition)) | Asking whether a supported consumer loses a legitimate guarantee, not whether an incumbent assertion fails |
+| Performative adherence ([glossary](../../context/glossary.md#behaviour-and-governance)) | Retrospective conformity records proposed after the fact ([CG-PRA-010](#cg-pra-010-governance-applicability-is-not-compliance-three-cases)) | Disclosing an actual sequence or gap rather than reconstructing a record |
 
 The rows rest on reported cases and few trials. Same-model review is a
 structured self-check, not independent review, and the Bike Shed
