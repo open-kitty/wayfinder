@@ -1,5 +1,9 @@
 # Kestra research report (Operation Clockwork) - researcher-robbie
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Role: investigate and report; no decisions, no adoption recommendations.
 Sources: docs clone `/tmp/claude-0/s/050426965370/scratchpad/ext/kestra-docs` at pinned commit 78519d72 (2026-12-18). Paths below are relative to `src/contents/docs/` (abbreviated `D/`) unless prefixed `core:`.
 Engine source (optional, ONE shallow clone) at `/tmp/claude-0/s/050426965370/scratchpad/ext/kestra-core`, HEAD cdbbec3574c01bee664cda3c48a3486f28e2219b (2026-12-18, develop head, NOT necessarily the commit the docs describe). Paths prefixed `core:` are relative to `core/src/main/java/io/kestra/core/`.

@@ -1,5 +1,9 @@
 # Opposed review: "Operation Clockwork: implementation archaeology of Core and the Orchestrator"
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Reviewer: opposed lens, one delegate. Target: Wayfinder working tree, branch
 `research/operation-clockwork-archaeology-2026-12`, untracked
 `docs/research/operation-clockwork-2026-12/implementation-archaeology.md` (main

@@ -1,5 +1,9 @@
 # Operation Clockwork, implementation archaeology: common brief for delegates
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 You are one delegate of a small research squad. Research only. Read this whole file first.
 
 ## How you are commissioned (by reference)

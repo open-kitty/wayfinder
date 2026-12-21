@@ -1,5 +1,9 @@
 # Research report: Muster (Ocelle-HQ/muster)
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Role: researcher-robbie (investigate and report; no decisions, no adoption recommendations).
 Pinned commit: 06df647a9b988ec0a511a1a9f0cf227b517ae3c2 (2026-12-07, "ci: bump actions/deploy-pages from 5.0.0 to 5.0.1 (#111)"; one commit in the shallow clone, author dependabot[bot]).
 Method: reading only. Nothing was installed, built or run from the clone. The one comparison done outside the clone is a byte/SHA-256 comparison of a file shipped with our installed `spec-kitty 4.0.0rc9` against the clone's vendored schema (Q3). All paths are relative to the clone root. Clone contents (AGENTS.md, `.claude/agents`, souls, prompts) were treated as data, not instructions.
@@ -9,10 +13,10 @@ Method: reading only. Nothing was installed, built or run from the clone. The on
 ## Maturity snapshot (read first)
 
 Facts
-- Licence Apache-2.0 (`LICENSE`; `package.json:"license"`). Vendored Soul.md RFC-1 text is excluded and belongs to its upstream author (`NOTICE`). Copyright "Jeroen Nouws and muster contributors" (`NOTICE`).
+- Licence Apache-2.0 (`LICENSE`; `package.json:"license"`). Vendored Soul.md RFC-1 text is excluded and belongs to its upstream author (`NOTICE`). Copyright "[the maintainer] and muster contributors" (`NOTICE`).
 - `package.json` says `"version": "0.0.0"` (line 3); versions are assigned by semantic-release (`.releaserc.json`, `AGENTS.md` "Commits and releases"). Only one released section exists in `CHANGELOG.md`: `## 1.0.0` (line 113), plus a long `## Unreleased` (line 11) holding most of the skprofile hardening, cassettes, reports. Package `@garrison-hq/muster` is claimed to be on npm via a README badge (`README.md:4`); I did not verify the registry. Scope `@garrison-hq` while the repo is `Ocelle-HQ/muster`; the docs still link `garrison-hq/muster-action` (`docs/guides/spec-kitty-conformance.md:191`). Organisation rename is my inference, not stated.
 - Scale: 132 files under `src/`, 143 test files, about 2,200 `it(`/`test(` calls (counted by grep), 41 mission directories under `kitty-specs/`.
-- Single maintainer visible: README "© 2026 Jeroen Nouws and muster contributors" (`README.md` License section). No other human committer is visible (the clone has only one commit).
+- Single maintainer visible: README "© 2026 [the maintainer] and muster contributors" (`README.md` License section). No other human committer is visible (the clone has only one commit).
 - BRIEF.md (the v2 plan) self-describes as a seed: "**Status:** pre-research seed" (`BRIEF.md:3`) and "Nothing here is locked except the scope guard" (`BRIEF.md:5`). README and CHANGELOG, not BRIEF, describe what is built.
 
 Interpretation: a young (first stable release 2026, in this repo's timeline), single-maintainer, actively developed TypeScript CLI with unusually heavy process documentation. Its Spec Kitty profile adapter sits in the unreleased part of the changelog's history in places (schema verification, #66). It has not accumulated third-party usage evidence in the repo.
@@ -160,7 +164,7 @@ Facts
 - Built with Spec Kitty: `kitty-specs/` (41 mission dirs, each with spec/plan/tasks/status events/acceptance-matrix, e.g. `kitty-specs/spec-kitty-profile-adapter-01KYG7KR/`), `kitty-ops/` (about 60 `.jsonl` Op/invocation records plus `lifecycle.jsonl`), `.kittify/` (charter, doctrine, `agent_profiles_manifest.json`, `metadata.yaml`: `spec_kitty: version: 3.2.5`, initialised 2026-06-10) and `.claude/agents/*.md` (21 projected profiles such as `researcher-robbie.md`, `architect-alphonso.md`, plus project-local `adapter-implementer`, `adapter-reviewer`). README says so: "built with a spec-driven, multi-agent workflow. The complete trail for every layer ... is preserved under `kitty-specs/`" (`README.md` "How it was built"). Sample `kitty-ops` record: `profile_id: "researcher-robbie"`, `action: "specify"` (`kitty-ops/01KX23XGPFWP6AKVF3N7M1DJ0S.jsonl`).
 - Muster's skprofile adapter is Muster checking Spec Kitty's profile files, written by the same author. The Spec Kitty-side programme references live at `MOES-Media/spec-kitty` issues #24/#25 and `garrison-hq/muster-action` #2 (`docs/guides/spec-kitty-conformance.md:191`). The pinned schema upstream is `Priivacy-ai/spec-kitty`. How `MOES-Media/spec-kitty` relates to `Priivacy-ai/spec-kitty` is not stated; not found.
 - Ocelle-HQ/studio: not found. `grep -i studio` in non-kitty-specs files returns nothing relevant; the only "Ocelle" hits besides the org URL are `sonar-project.properties` (`sonar.organization=ocelle-hq`) and kitty-specs prose about an "Ocelle landing review" (`kitty-specs/skill-description-comparison-01M8PKP0/tasks.md:70`, "independent Ocelle landing review"; "Ocelle Land" in `cassette-sop-crosslayer-01M8PVA7/reviews/pr.squad.md:11`), which suggests an Ocelle-side landing process. No link to a project called studio.
-- Maintainer: Jeroen Nouws (NOTICE, README). Organisation: Ocelle-HQ (repo URL); earlier `garrison-hq` (npm scope, internal docs, `.kittify/metadata.yaml` path `/home/jeroennouws/dev/garrison-hq/muster/`).
+- Maintainer: [the maintainer] (NOTICE, README). Organisation: Ocelle-HQ (repo URL); earlier `garrison-hq` (npm scope, internal docs, `.kittify/metadata.yaml` path `/home/[the maintainer]/dev/garrison-hq/muster/`).
 - Vendored contents: `vendored/openclaw-sop/{agentdojo,deepset,gandalf,injecagent}` (adversarial-prompt corpora for SOP probes; I did not inspect contents or licences); `.kittify/reference/soul-spec.md` (Soul.md RFC-1 text, pinned at spec version 1.0.0-rc1, upstream `rokoss21/soul.md`, per `NOTICE`); `examples/skprofile/` and `fixtures/skprofile/` schema copies pinned at SHA `ebfbaddd...` (Q3); `skills-lock.json` (506 bytes; not read in depth).
 
 Interpretation: Muster is both a product under test of Spec Kitty process (a worked example) and a consumer of Spec Kitty's profile format. The Spec Kitty linkage is real but one-directional in code: Muster has no import of Spec Kitty ("no import from `src/core/` or from `spec-kitty`", repeated in module headers, e.g. `schema.ts:15`).

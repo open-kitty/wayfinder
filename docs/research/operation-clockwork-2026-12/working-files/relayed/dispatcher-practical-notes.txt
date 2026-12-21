@@ -1,9 +1,9 @@
 (From the dispatcher's relay of 20 Dec ~13:25 UTC, its own notes, not the Operator's text.)
-- Operator: the four reference changes (Q2-Q5) go to the Wayfinder reconciliation session (session_01E5wJUB1csf6cFh4isWmX5t), not this session. Follow-up PR 1 after #103 stays as agreed; its head warning should say the original commission has now been recovered, and archaeology follows in a later contribution.
+- Operator: the four reference changes (Q2-Q5) go to the Wayfinder reconciliation session ([the reconciliation session]), not this session. Follow-up PR 1 after #103 stays as agreed; its head warning should say the original commission has now been recovered, and archaeology follows in a later contribution.
 - Keystone ran in Cloud Kitty and has finished: Charter branch op/keystone-charter-coherence at 64f2002da. Cannot reach that session. Do the exchange through findings written for it; dispatcher passes them to the Operator for Cloud Kitty. Name the disagreements explicitly.
-- Saving Grace is running (session_01E5wJUABPU85K6coVE8B8GG, lane kitty/mission-core-consumes-only-01MA3P9W-lane-a). Read its branches only. Don't message it except through the dispatcher; don't block it.
+- Saving Grace is running ([the Saving Grace session], lane kitty/mission-core-consumes-only-01MA3P9W-lane-a). Read its branches only. Don't message it except through the dispatcher; don't block it.
 - Orchestrator repo open-kitty/spec-kitty-orchestrator: try add_repo read; if refused tell dispatcher.
 - Work under a new Op, release RC9 as the instrument. Pin every Core read to a SHA: rc9, main and the lane tip.
 - Deliverable: a second page in the same research folder, as a draft PR after #103 lands, then ready when green. Profile-loaded subagents: an architect, a python implementer for the traces, a researcher, and an opposed-lens reviewer. Models on merit; describe actual independence.
-- Escalate consequential ambiguity to the dispatcher (session_01E5wJU8baCXrqRPo7NdkXTY, @parent).
-- Lander session: session_01E5wJU8tSDcj5XFeug4UgvZ (holds #103; will linearize after #101; carries my 3 README hunks; I pushed a5602fc at its request).
+- Escalate consequential ambiguity to the dispatcher ([the dispatcher's session], @parent).
+- Lander session: [the lander's session] (holds #103; will linearize after #101; carries my 3 README hunks; I pushed a5602fc at its request).

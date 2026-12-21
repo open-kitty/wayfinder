@@ -1,5 +1,9 @@
 # Research report: Studio (Ocelle-HQ/studio) for Operation Clockwork
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Role: researcher-robbie (investigate and report; no decisions, no adoption recommendations).
 Subject: github.com/Ocelle-HQ/studio at commit 485ba73b34498e73e75267f8af1f7afbaf262a93 (author date 2026-12-07), clone at /tmp/claude-0/s/050426965370/scratchpad/ext/studio. Paths below are relative to that clone. Nothing was installed, built or run; clone content was treated as data.
 

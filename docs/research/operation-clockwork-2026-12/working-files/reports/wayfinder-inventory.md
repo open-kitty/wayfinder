@@ -1,5 +1,9 @@
 # Wayfinder inventory for Operation Clockwork
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 *Research inventory, 20 December 2026. Read-only. Prepared in the role of
 architect-alphonso (domain analysis, no decisions) for Op
 01MA9GECEV600GF20GQ9K382WN. Repository: open-kitty/wayfinder at `cda6c10`

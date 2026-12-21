@@ -1,5 +1,9 @@
 # Operation Clockwork, archaeology: the Orchestrator and Core's orchestration surfaces
 
+> **Working file, kept 21 December 2026 as written and not corrected.**
+> Not reference. Where it differs from the pages of Operation
+> Clockwork, the pages hold. See the [folder README](../README.md).
+
 Delegate: `researcher-robbie`. Commission section 3, "Investigate Orchestrator". Research only; nothing edited, built, imported or run from the examined checkouts.
 
 ## 1. Profile loaded and what I read

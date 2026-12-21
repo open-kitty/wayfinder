@@ -6,6 +6,6 @@ Escalate demonstrated, consequential defects affecting supported consumer journe
 
 Bring Q1 to the Architect together with the Clockwork findings. Assess which definition-driven capabilities we actually require, rather than assuming that RC9's implementation or its feature set must be restored.
 
-Relayed by the dispatcher, 20 December 2026, about 15:22 UTC (the Operator's answers on the two observations sent to him):
-(1) Dependency guard defect: filed, at his instruction, as open-kitty/spec-kitty#8382 (status:triage), with your reproduction. Cite it in the page.
+Relayed by the dispatcher, 20 December 2026, about 15:22 UTC (the Operator's answers on the two observations sent to the Operator):
+(1) Dependency guard defect: filed, at the Operator's instruction, as open-kitty/spec-kitty#8382 (status:triage), with your reproduction. Cite it in the page.
 (2) Orchestrator: "It is not a 4.x commitment yet." So your (a)2 is not a defect in a supported 4.0.0 journey. Record the dangerous-flags declaration mismatch in the page as an integrity finding against the Orchestrator. Record RC9's docs calling it "the supported automation model" (run-external-orchestrator.md, the active orchestrator-quickstart) as a discrepancy with that standing. Both are held for the coherent assessment; file nothing.
