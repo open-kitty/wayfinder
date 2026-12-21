@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -23,6 +23,8 @@ related:
     note: The direction of 2026-12-12 on Charter's deterministic boundary, independent deployment and the bounded continuation, cited below as "direction of 12 December".
   - ref: context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
     note: The closeout decisions of 2026-12-14 on the first increment and on adoption.
+  - ref: context/architect-answers-2026-12-21-keystone-reconciliation
+    note: The Architect's answers of 2026-12-21; answer 7 supersedes the Legacy release's own-track sentence.
   - plans/roadmap
   - plans/charter-integration-dependencies
   - plans/composition-experiment
@@ -284,6 +286,14 @@ compass support the navigator. They do not command the ship."
   [answers of 19 December](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md), A1 and A2, is a question for the
   Architect
   ([open decisions](./open-decisions.md#whether-the-40-line-still-keeps-its-own-track)).
+  *Since 21 December 2026*, **superseded** (**Decided**,
+  [the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)):
+  there is one evolving product line
+  ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10),
+  section 4), and "Successful Charter integration is a release gate for
+  Core 4.0.0"
+  ([answers of 19 December](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md),
+  A2). The sentence is kept as the direction of its day.
 
 ## Direction, open semantics and implementation proposals, kept apart
 

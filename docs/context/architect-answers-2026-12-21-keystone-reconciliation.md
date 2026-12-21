@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone reconciliation: the Architect's answers of 21 December 2026"
-description: "Four answers given first-hand to the reconciliation session: explicit overrides, pointer notes on ADRs 0005, 0007, 0008 and 0011, #826 a target, D8's completion."
+description: "Eight answers given first-hand to the reconciliation session: explicit overrides, ADR pointer notes, #826 a target, D8's completion, two settlers, Q5 and E7-D4, notice."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context
@@ -18,7 +18,7 @@ related:
 # Operation Keystone reconciliation: the Architect's answers of 21 December 2026
 
 > [!NOTE]
-> **Source record.** Four questions put by the session reconciling
+> **Source record.** Eight questions, in two rounds, put by the session reconciling
 > Wayfinder with the
 > [consolidated handover of 21 December](./architect-handover-2026-12-21-keystone-consolidated.md)
 > (`session_019C2Tk2zc9E9hRBappP5tyM`, Spec Kitty Op
@@ -52,7 +52,8 @@ surfaced, not silently winning."
 This answers
 [Keystone research §24 item 4](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#24-remaining-consequential-design-questions)
 against the research's reading of ruling A. Which of two settling
-`overrides` entries prevails was not asked and stays open.
+`overrides` entries prevails was not asked in this round; it is answered
+in section 5.
 
 ## 2. Pointer notes on ADR-0005, ADR-0007, ADR-0008 and ADR-0011
 
@@ -95,3 +96,50 @@ only the definition's declared completion conditions; Objective
 fulfilment stays with the accountable party. 'Undertaking definition' =
 the executable definition an arrangement runs (a Mission Type in
 executable form); a Governed Operation may need none."
+
+## 5. Two settling overrides: ruling A applied recursively
+
+Asked later the same day, after the reconciliation's review, as residual
+questions.
+
+**Asked.** "Residual 1 (Keystone ruling A): when two `overrides` entries
+would each settle the same contest (e.g. two dependents both override the
+same item), which prevails? Charter's ADR-0048 today refuses entries from
+two settlers."
+
+**Answered:** "Apply A recursively (Rec.)". As offered: "The settlers are
+themselves a contest: the one that builds on the other wins; if
+unordered, the composition is refused and surfaced until a common
+dependent settles it. No new rule."
+
+## 6. Keystone ruling Q5 bounds E7-D4
+
+**Asked.** "Residual 2: does Keystone ruling Q5 (no workarounds; a narrow
+temporary adaptation only by demonstrated necessity, retired with the
+corrected release) also bound the 12 Dec ruling E7-D4 that retiring
+proxy/shadow 'does not prohibit justified temporary transition
+mechanisms'? The branch records this only as Wayfinder's reading."
+
+**Answered:** "Yes, Q5 bounds it (Rec.)". As offered: "Any temporary
+transition mechanism around Charter is held to Q5's conditions; recorded
+as Decided."
+
+## 7. "The 4.0 line keeps its own track" and "Capability before integration" are superseded
+
+**Asked.** "Residual 3: the strategic direction still says 'The 4.0 line
+keeps its own track' and the roadmap 'Capability before integration,
+while Charter is unwired'. ADR-0007 (one product line) and the 19 Dec
+answer A2 (Charter integration gates 4.0.0) appear to overtake both. The
+branch only calls this Wayfinder's reading. Are they superseded?"
+
+**Answered:** "Both superseded (Rec.)". As offered: "Marked superseded by
+ADR-0007 §4 and the 19 Dec answers A2, text kept with a dated note."
+
+## 8. Notice of an upstream revision is Charter's to decide
+
+**Asked.** "Residual 4 (Keystone ruling Q8): who gives notice when an
+upstream revision affects an artefact authored against an earlier
+version? The handover mandates notice but no notification service."
+
+**Answered:** "Charter's to decide". As offered: "Wayfinder records only
+the guarantee; the mechanism is wholly Charter's."

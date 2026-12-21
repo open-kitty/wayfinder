@@ -446,7 +446,9 @@ and a locally modified pack never passing as an unchanged release
 adoption (ruling Q4); replacement, enhancement and granular edit kept
 apart, with the authored-against version (ruling Q8); and a whole
 replacement only by an explicit override, so that a bare same-id
-redefinition does not silently win (answer 1). Sources: the
+redefinition does not silently win (answer 1); and, where two
+`overrides` entries would settle the same contest, ruling A applied to
+the settlers (answer 5). Sources: the
 [dispositions on D1 to D4](../context/architect-disposition-2026-12-20-keystone-d1-d4.md)
 and [on Q1 to Q4](../context/architect-disposition-2026-12-20-keystone-q1-q4.md)
 of 20 December, as relayed; the
@@ -476,17 +478,27 @@ stands as written.
 
 **Still open on pack composition.**
 
-- which of two `overrides` entries prevails when both would settle the
-  same contest (not decided by ruling A or answer 1);
 - proving that a registered pack is the upstream release (#773's digest:
   "waits", ruling C);
 - deactivating an `extendable` artefact (Charter's sources disagree;
   Charter's to resolve);
 - whether dependency order also decides preset precedence, and whether
-  ruling B's union reaches presets that were never applied;
+  ruling B's union reaches presets that were never applied.
+
+*Since 21 December 2026*, two matters once listed here are decided
+([the Architect's answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md)):
+
+- which of two `overrides` entries prevails when both would settle the
+  same contest: **Decided**,
+  [answer 5](../context/architect-answers-2026-12-21-keystone-reconciliation.md#5-two-settling-overrides-ruling-a-applied-recursively),
+  ruling A applied recursively. "The settlers are themselves a contest:
+  the one that builds on the other wins; if unordered, the composition is
+  refused and surfaced until a common dependent settles it. No new rule."
 - how, and by whom, an upstream revision is notified (ruling Q8 asks for
-  notice and mandates no notification service; who gives it is open, and
-  no realisation is verified to exist).
+  notice and mandates no notification service): **Decided**,
+  [answer 8](../context/architect-answers-2026-12-21-keystone-reconciliation.md#8-notice-of-an-upstream-revision-is-charters-to-decide),
+  Charter's to decide. Wayfinder records only the guarantee that notice
+  is given; "the mechanism is wholly Charter's".
 
 **Keystone's earlier register, checked on 21 December 2026.** The
 handover asks that "D10–D13 in the earlier Keystone register" be
@@ -507,7 +519,8 @@ it:
   Charter's side, such as Charter's ADR-0091 and its ADR-0022 D6, are
   Charter's; on Wayfinder's, ADR-0008 and ADR-0011 stay Proposed.
 - **KD12** (combination semantics, "highest level wins"): settled in
-  substance for packs by Keystone ruling Q1, ruling A and answer 1;
+  substance for packs by Keystone ruling Q1, ruling A and answers 1
+  and 5;
   combining expectations across contexts stays open
   ([how expectations from several contexts combine](#how-expectations-from-several-contexts-combine)).
 - **KD13** (an incomplete or unreadable offering): partly informed by
@@ -709,8 +722,10 @@ Where each stands:
 A question raised when Charter reconciled its former Core issues
 (Operation Forward Bearings, on the Operator and Architect's disposition
 of 20 December 2026), and one raised when Wayfinder corrected its stale
-release statements, on the Operator's referral of the same day. Both are
-for the Architect and hold up no current release work.
+release statements, on the Operator's referral of the same day. Both were
+for the Architect and hold up no current release work. *Since
+21 December 2026*, the second is decided, and is kept here with its
+decision so that its links still lead to it.
 
 ### Whether, and how, pack-supplied executable code is trusted
 
@@ -755,6 +770,18 @@ Bearings, on the Operator and Architect's disposition of 20 December
 
 ### Whether the 4.0 line still keeps its own track
 
+**Decided, 21 December 2026: superseded** ([the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded)).
+"The 4.0 line keeps its own track" in the strategic direction, and
+"Capability before integration, while Charter is unwired" in the roadmap,
+are superseded by
+[ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md#4-one-evolving-product-line-d-10),
+section 4 (one evolving product line), and by the
+[answers of 19 December](../context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers.md),
+A2 ("Successful Charter integration is a release gate for Core 4.0.0").
+Both sentences are kept with a dated note. What the strategic direction
+says of Events service integration not gating 4.0.0 (A3) is not
+affected. Not open; the entry below is kept as the question was put.
+
 **What is stated.** The
 [strategic direction](./strategic-direction.md), on the Legacy release:
 "The 4.0 line keeps its own track and its own qualification. This
@@ -792,7 +819,7 @@ prerequisite, and Charter #826 (requirement kinds) is a target for
 ([answers of 21 December](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
 answer 3). No source answers the questions above. They stay open for the
 Architect, and the sentence stays as written, with a dated pointer to
-this question.
+this question. *(Overtaken the same day by answer 7: decided, above.)*
 
 ## Deferred until a stated condition
 
@@ -1208,6 +1235,12 @@ D-L above and on the "initial integration responsibility and transitional
 activation arrangement": it gives their direction and settles neither.
 It is reflected on
 [realisations of the Charter responsibilities](../architecture/candidate-realisations.md#evolutionary-alternatives).
+*Since 21 December 2026*, "capability before integration" is superseded
+for Core by the one evolving product line and by Charter integration
+gating Core 4.0.0 (**Decided**,
+[the Architect's answer 7](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded);
+[entry](#whether-the-40-line-still-keeps-its-own-track)); the paragraph is
+kept as the direction of its day.
 
 **Architect-endorsed direction since, relayed** (the design transfer of
 12 December 2026 by the Architect's delegate,
@@ -2751,6 +2784,7 @@ Not open. Listed so that an old question is not asked again.
 | The Charter service is authoritative for the Active Charter, as intended architectural authority; operational authority stays where it is until an authorised transition (disposition of Operation Clear Deck, section 3) | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
 | The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
+| "The 4.0 line keeps its own track" and "Capability before integration" are superseded by the one evolving product line and by Charter integration gating Core 4.0.0. The entry is [above](#whether-the-40-line-still-keeps-its-own-track) | The Architect's [answer 7 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded) |
 | How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
 
 The Architect's answers of 11 December 2026 were given to the reconciliation's

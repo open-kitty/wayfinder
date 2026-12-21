@@ -28,6 +28,7 @@ related:
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
   - plans/open-decisions
   - context/architect-direction-2026-12-14-cartographers-compass
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 sidebar:
   order: 6
 ---
@@ -453,7 +454,7 @@ replacement or retirement of a read-only offering is distinct from
 ordinary consumer editing. Conforming published offerings are registered
 through Charter's ordinary capabilities, without reclassification.
 
-**Precedence follows dependency** (Q1, ruling A, answer 1).
+**Precedence follows dependency** (Q1, ruling A, answers 1 and 5).
 - A dependent's permitted overrides win over its dependencies. Dependency
   is a partial order, not a global rank: two packs that neither depends on
   the other are incomparable.
@@ -465,6 +466,12 @@ through Charter's ordinary capabilities, without reclassification.
 - A whole replacement is an explicit override that names its target and
   the version it was authored against. "A bare same-id redefinition in a
   dependent is refused or surfaced, not silently winning" (answer 1).
+- Where two `overrides` entries would each settle the same contest, for
+  example two dependents both overriding the same item, ruling A applies
+  to them in turn: "The settlers are themselves a contest: the one that
+  builds on the other wins; if unordered, the composition is refused and
+  surfaced until a common dependent settles it. No new rule" (**Decided**,
+  [the Architect's answer 5 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#5-two-settling-overrides-ruling-a-applied-recursively)).
 
 **Authored integrity** (Q3). The existing vocabulary is kept, with kind
 defaults, per-artefact exceptions and protections inherited and tightened,
@@ -524,7 +531,10 @@ Three facts are kept apart:
 
 Selecting a later revision does not rewrite what the artefact was
 authored against. A newer upstream revision is notified to the consumer or
-author; it may or may not invalidate the relationship. Structural
+author; it may or may not invalidate the relationship. Wayfinder records
+only that guarantee: who gives the notice, and how, is Charter's to
+decide, and "the mechanism is wholly Charter's" (**Decided**,
+[the Architect's answer 8 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#8-notice-of-an-upstream-revision-is-charters-to-decide)). Structural
 invalidity is refused according to the contract; unclear intent is
 surfaced, "rather than invented away". *Evidence, not direction:* Charter's
 pack descriptor records a dependency's pack and version range, and no
@@ -540,18 +550,19 @@ meaning; a traversal's need to avoid cycles is not one. Obsolete
 constraints are investigated for deletion before validation is added.
 
 **Still open** ([worklist](../../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)):
-- which of two `overrides` entries prevails when both would settle the
-  same contest;
 - proving that a registered pack is the upstream release (Charter #773's
   digest), which "waits";
 - deactivating an extendable artefact, on which Charter's records
   disagree (Charter's to resolve);
-- how, and by whom, an upstream revision is notified;
 - whether dependency order also decides preset precedence, and whether
   ruling B's union reaches presets an activation never applied
   (Charter's detail unless referred);
 - whether "specialisation" (the four acts) and "enhancement" (ruling Q8)
   name one concept.
+
+*Since 21 December 2026*, two matters once listed here are decided: which
+of two `overrides` entries prevails (answer 5, above) and who notifies an
+upstream revision (Charter's, answer 8, above).
 
 ## Who this is for
 
