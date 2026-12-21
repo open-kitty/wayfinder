@@ -673,6 +673,15 @@ Where each stands:
   states richer continuation policy is deferred by D7, not answered. The
   table is on
   [contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation).
+  **Transitional for Core 4.0.0** (**Decided**,
+  [disposition of 21 December 2026](../context/architect-disposition-2026-12-21-unavailable-provider-transitional.md)):
+  Core #8334's qualified behaviour, which continues under `report` when an
+  established provider is unavailable, is retained as an explicitly
+  transitional arrangement. That is a discrepancy against D7, which
+  refuses an operation needing unavailable input; continuing does not
+  establish governance adherence, and no fallback mechanism or release
+  prerequisite follows. Tracked in Wayfinder
+  [#83](https://github.com/open-kitty/wayfinder/issues/83).
   *Before 21 December* this item read "Open for the Architect", and
   continued: the behaviour is decided, in that it
   "depends on the applicable obligation and on the operation"
