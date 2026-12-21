@@ -2,7 +2,7 @@
 title: Knowledge, establishment and guidance
 description: "The problem around ways of working - knowledge and offerings, establishment, applicability, authority and judgement, with responsibilities, capabilities and ownership."
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, knowledge, establishment, applicability, suitability, environmental-forces, intended-architecture]
@@ -342,6 +342,10 @@ activation and operational consultation".
 Open, by the transfer's own account: the layering and persistence of an
 adopter's relationships, who may add them and with what scope, and what
 they do to resolution.
+*Since 21 December 2026:* what relationships do to resolution, for packs,
+is decided: see [composing packs](#composing-packs). The layering and
+persistence of an adopter's relationships, and who may add them, stay
+open.
 
 ### Four acts on material, as a candidate
 
@@ -383,6 +387,12 @@ P2–P3 or statement-level force". It is recorded with the referrals on
 and
 [statement-level force](../../plans/open-decisions.md#statement-level-normative-force).
 
+*Since 21 December 2026:* replacement and specialisation are read with
+Keystone Q8, which tells an explicit replacement apart from a permitted
+enhancement and from a granular edit ([composing packs](#composing-packs)).
+Whether "specialisation" and "enhancement" name one concept is not
+settled.
+
 ### Relationships are not governance
 
 The [direction of 14 December 2026](../../context/architect-direction-2026-12-14-cartographers-compass.md#7-intellectual-relationships-versus-operational-governance)
@@ -422,6 +432,122 @@ into one graph-edge semantic." The column on the right is this page's
 placement (*Candidate*). Whether force attaches to a whole artefact or
 to a statement within it is
 [open](../../plans/open-decisions.md#statement-level-normative-force).
+
+### Composing packs
+
+This is the one place in the reference that states how packs compose. Each
+rule is **Decided**, by the Keystone dispositions confirmed as the
+Architect's direction ([handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md), D3, D5, Q1 to
+Q4 and Q8), the [Architect's rulings A to C of 21 December](../../context/architect-rulings-2026-12-21-keystone-gaps.md) and the
+[Architect's answers of the same day](../../context/architect-answers-2026-12-21-keystone-reconciliation.md). The wording is this page's;
+quotations are the sources'. How Charter realises each rule, in fields,
+checks and endpoints, is Charter's.
+
+**A pack is a pack** (D3). Built-in, organisational, project and personal
+designations are "historical artefacts of CLI-bundled distribution". They
+may describe a pack, but "must not intrinsically determine authority,
+ownership, access, registration, mutability, precedence or governance
+resolution". Provenance, ownership, explicit authority, mutability and the
+provisioning lifecycle are separate concerns. An authorised install,
+replacement or retirement of a read-only offering is distinct from
+ordinary consumer editing. Conforming published offerings are registered
+through Charter's ordinary capabilities, without reclassification.
+
+**Precedence follows dependency** (Q1, ruling A, answer 1).
+- A dependent's permitted overrides win over its dependencies. Dependency
+  is a partial order, not a global rank: two packs that neither depends on
+  the other are incomparable.
+- Where several packs hold the same item, "The winner is the holder that
+  builds on every other holder", subject to inherited integrity.
+  "Unordered holders are a contest settled only by an overrides entry from
+  a common dependent. No depth or order tie-breaks." Registration date,
+  load order, location and author decide nothing.
+- A whole replacement is an explicit override that names its target and
+  the version it was authored against. "A bare same-id redefinition in a
+  dependent is refused or surfaced, not silently winning" (answer 1).
+
+**Authored integrity** (Q3). The existing vocabulary is kept, with kind
+defaults, per-artefact exceptions and protections inherited and tightened,
+never loosened:
+
+| | Meaning |
+|---|---|
+| **Open** | Replacement and valid enhancement are permitted under applicable policy. |
+| **Extendable** | Legitimate kind-specific enhancement is permitted; wholesale replacement is not. |
+| **Locked** | Cannot be replaced, enhanced or deactivated through downstream composition. |
+
+Authors and organisations can protect a whole pack or selected parts of
+it, including its sine-qua-non elements, "to prevent nominal subscription
+followed by replacement of the essential guidance". Charter honours
+protections "inside the adopted dependency closure and established
+selection". Ceasing to adopt an offering, or changing an activation, is a
+separate, authorised act; "A lock is not a means to police unrelated
+consumers who never adopted that offering."
+
+**Required presence** (Q3, ruling B). A governing preset establishes an
+obligation to retain applicable material; that is a separate question
+from whether the material may be modified. "The required-presence floor is
+the union across the closure." This changes Charter's incumbent behaviour,
+in which a child's copy could drop its parent's must-have items; it does
+not preserve it ([ruling B's record](../../context/architect-rulings-2026-12-21-keystone-gaps.md)).
+
+**Replacement, enhancement and editing are three things** (Q8, Q2).
+- A **replacement** wholly substitutes an artefact by an explicit
+  semantic override.
+- An **enhancement** extends it in a permitted, kind-appropriate way.
+- A **granular edit** changes an artefact in the pack that owns it.
+
+There is "No generic implicit field merge". Dependency precedence and
+authored integrity apply to each relationship.
+
+**Registering and editing** (Q2, ruling C). Registering a pack as a
+coherent unit is the default; changing individual artefacts or
+relationships stays possible for authoring and legitimate hotfixes. "A
+hotfix must not masquerade as an unchanged upstream publication": a pack
+modified since it was registered shows as such, and restoring the
+release is allowed.
+
+**Revisions** (Q4, Q8). Publishing a revision does not adopt it. The
+consumer's update preference (following the latest, a permitted range, or
+a pin) is an authorised selection policy, "not implicit authority
+conferred by the upstream author"; automatic adoption suits most consumers,
+with no approval on every update. Adopting a revision of guidance does not
+by itself swap a running undertaking's recorded executable definition.
+Three facts are kept apart:
+
+| Fact | Why it matters |
+|---|---|
+| The source pack, by stable identity, and the version an artefact was authored against | The basis of the author's relationship and intent |
+| The permitted resolution constraint, if any | Which revisions may be selected |
+| The revision actually selected | What applies now |
+
+Selecting a later revision does not rewrite what the artefact was
+authored against. A newer upstream revision is notified to the consumer or
+author; it may or may not invalidate the relationship. Structural
+invalidity is refused according to the contract; unclear intent is
+surfaced, "rather than invented away". *Evidence, not direction:* Charter's
+pack descriptor records a dependency's pack and version range, and no
+authored-against version
+(`open-kitty/spec-kitty-charter@f9f1d88`, `contracts/packs/schemas/pack-descriptor.schema.json`).
+
+**Relationships** (D5). A relationship's identity follows its meaning,
+"not occupancy of a graph-edge slot". Several meaningful relationships
+between the same artefacts, reciprocal ones included, are legitimate; no
+universal one-per-pair or one-per-direction rule applies. Cardinality,
+symmetry and acyclicity need a justification in the relationship's
+meaning; a traversal's need to avoid cycles is not one. Obsolete
+constraints are investigated for deletion before validation is added.
+
+**Still open** ([worklist](../../plans/open-decisions.md#provisioning-the-foundation-pack-and-product-composition)):
+- which of two settling overrides prevails;
+- proving that a registered pack is the upstream release (Charter #773's
+  digest), which "waits";
+- deactivating an extendable artefact, on which Charter's records
+  disagree (Charter's to resolve);
+- how an upstream revision is notified, and by whom;
+- whether dependency order also decides preset precedence, and whether
+  ruling B's union reaches presets an activation never applied
+  (Charter's detail unless referred).
 
 ## Who this is for
 
@@ -549,6 +675,18 @@ force is established by whoever adopts, and an author's conviction is not
 force. How each of the five is represented, and what a person asking for
 work may say about strictness, remain
 [open](../../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+
+*Since 21 December 2026* (**Decided**, Keystone D6,
+[handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)): three things are distinguished in every statement: the
+author's normative intent (obligation, recommendation, default or
+discretionary guidance); authority established by adoption and contextual
+applicability; and communicative purpose (instruction, rationale,
+background or example). "Examples are not weak requirements. An author
+labelling an instruction REQUIRED does not establish its authority over a
+consumer." The universal five-value statement-authority taxonomy of
+Charter #516 is not introduced at present; structured statement semantics
+return when a concrete consumer journey needs them. This is "not a
+prohibition on structured governance".
 
 ### Four questions an actor asks
 

@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
@@ -219,11 +219,18 @@ execution apply them (**Candidate**).
 | **Included** | What could be selected (the offering), what has been selected (a Charter) and what is in force where (activation). Composing, selecting, activating and resolving guidance for a context. Support for choosing among ways of working. Principles, values and creeds as intellectual material, and the assessed effect of a way of working on a value. The adherence expected and the kind of enforcement a way of working calls for, as statements. Reusable recipes, the roles a recipe asks for, and vocabulary. |
 | **Excluded** | Who holds a role or an authority, and what has been delegated to whom: the [organisational domain](./organisational-domain.md#decision-authority). A rule may say that a restart "needs supervisor approval"; it does not say who tonight's supervisor is. What to pursue: [strategic coordination](./strategic-coordination.md). Coordinating or performing work, including following a recipe for work in progress: [operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). Finding that work complied, and observing or enforcing conduct: applicability is not compliance. Applying, verifying and enforcing what applies: the consumer's. |
 
-Charter does not model the organisation. A hierarchy of packs expresses
-tiers of governance; it need not match the organisation's hierarchy
-(**Candidate**: reported as a clarification of 1 December 2026 only by the
-[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
-no committed source record states it).
+Charter does not model the organisation. Packs are not tiers of
+governance: "A pack is a pack", and precedence follows declared dependency,
+not a pack's level or its place in an organisation (**Decided**, Keystone
+D3 and Q1, [handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md);
+[composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
+Charter needs awareness of the context it is consulted for, "not ownership
+or modelling of it" (D2).
+
+*Superseded, kept for its history:* "A hierarchy of packs expresses tiers
+of governance; it need not match the organisation's hierarchy", a
+**Candidate** reported as a clarification of 1 December 2026 only by the
+[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md).
 
 ## A deterministic service, judgement with actors
 
@@ -577,6 +584,22 @@ these responsibilities are in the
 
 ## Offering, selection and activation
 
+**Activation and consultation** (**Decided**, Keystone D2,
+[handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md)). "An activation identifies an
+established governance arrangement." Different projects can hold distinct
+activations while drawing on the same offerings. A consultation supplies
+the activation and the relevant local work context, such as the kind of
+work, the technology, the role, the task and the circumstances: "These are
+illustrative dimensions, not a universal schema." "Consultation does not
+implicitly modify the activation." Selection, establishment, activation
+and applicability "are conceptual distinctions, not required separate
+commands or persistence stages", and no organisational hierarchy is
+needed now. How packs compose within an activation is on
+[composing packs](./knowledge-establishment-and-guidance.md#composing-packs).
+Project-authored material enters through the same ordinary offering,
+registration and establishment as any other (D9); an interview is an
+instrument for it, not a domain concept.
+
 Five things are kept apart (**Decided**,
 [closeout decisions of 14 December 2026](../../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#9-q9--established-selected-and-in-force)):
 
@@ -654,6 +677,11 @@ service is authoritative." A local copy "may serve discrepancy detection,
 recovery, comparison, or offline availability. It does not constitute a
 competing source of authority" (**Decided**,
 [direction of 1 December 2026](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md)).
+*Since 21 December 2026:* a copy kept for offline availability is not a
+fallback when an established Charter is unavailable; that is reported, and
+an operation that needs the unavailable input is refused (**Decided**,
+Keystone D7 and Q5,
+[correct the provider](../logical-architecture.md#correct-the-provider-do-not-rebuild-it)).
 This is one case of the general rule that authority over a meaning follows
 domain responsibility, and that a consumer's copy is a derived
 representation
@@ -699,9 +727,13 @@ see
 Adapting is not blind compliance: a consumer may show, with evidence, that
 the contract has a real defect. These statements say where authority lies
 and which way adaptation runs. They do not say that any existing
-implementation already delivers the responsibilities on this page. The
-standing of the existing service as that contract is an
-[open decision](../../plans/open-decisions.md#the-contracts-core-adapts-to).
+implementation already delivers the responsibilities on this page.
+*Since 21 December 2026:* Charter owns and publishes the authoritative
+technical contract of each release, and consumers adopt the supported
+published contract (**Decided**, Keystone D1,
+[handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md); [who holds which contract](../logical-architecture.md#who-holds-which-contract)).
+The earlier open decision on the standing of the existing service as that
+contract is answered in direction by D1.
 
 ## Values and creeds
 
@@ -892,6 +924,18 @@ and scenario 6 of the [representative scenarios](./scenarios.md) walks
 through a case. Whether work in flight keeps the revision of a recipe it
 started with is part of the open decision on
 [recipes and binding governance](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
+
+*Since 21 December 2026* (**Decided**, Keystone Q4,
+[handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)): "Publication or availability of a new version does not
+itself constitute adoption." The consumer controls its update preference,
+following the latest, a permitted range or a pin; for most consumers
+automatic adoption is appropriate, and approval on every update is
+unwarranted. An authorised automatic preference "is still a selection
+policy, not implicit authority conferred by the upstream author". Adopting
+a revision of guidance does not by itself swap a running undertaking's
+recorded executable definition. The candidate reading above is read with
+this; how a revision is noticed is on
+[composing packs](./knowledge-establishment-and-guidance.md#composing-packs).
 
 ## Collaboration
 

@@ -84,6 +84,33 @@ distinct, and the record keeps them so:
 > a pointer added on the Architect's instruction; the record's text is
 > unchanged.
 
+> Note, 21 December 2026: read with the Keystone dispositions confirmed
+> as the Architect's direction ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)):
+> - **Section 3 and D-3a** with D7: with no provider established,
+>   operation is ordinarily ungoverned; an established provider that is
+>   unavailable is reported, never treated as absent; an operation that
+>   needs the unavailable input is refused, and unrelated and recovery
+>   operations stay usable. A recorded executable definition may permit
+>   progression without a fresh call to Charter where no applicable
+>   obligation requires one. Richer continuation policy is deferred.
+>   Disposition Q5 bounds any temporary adaptation in Core.
+> - **Section 1 and "Not decided here"** with D8: Core is to become a
+>   non-preconfigured executor of supplied definitions, judging only the
+>   definition's declared completion conditions; the realisation is
+>   assessed after Saving Grace and is not a 4.0.0 condition
+>   ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+> - **Release condition 1** with D1: a qualified, released Charter release
+>   candidate may satisfy the present Core release journey.
+> - **Release condition 4** with D9: in direction, ordinary registration
+>   and activation of conforming, independently authored project material
+>   meets it once qualified within the existing governed journey; no
+>   synthesiser, special project-pack form or migration is a prerequisite.
+>
+> Charter #826 (requirement kinds) is a target for 4.0.0, not a release
+> condition ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 3). This note is a pointer added on
+> the Architect's instruction; the record's text, its release conditions
+> and their states are unchanged.
+
 **Editorial corrections.** Recorded as the Architect's
 [rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
 section 1, require. No decision text changed.
@@ -91,6 +118,7 @@ section 1, require. No decision text changed.
 | Date | Correction | Where |
 |---|---|---|
 | 2026-12-17 | A pointer note added to Status: D-1b has since been decided elsewhere, and sections 1 and 2 are read with the agreed design of 17 December 2026. Both source records reached the recording session by relay and were confirmed there by the operator, as each states. The note's wording was drafted by the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71), and the note awaits the Architect's review in that pull request. No decision text changed. | On the Architect's instruction, given to the agent session preparing [open-kitty/wayfinder#71](https://github.com/open-kitty/wayfinder/pull/71) on 17 December 2026 in these words: "add the pointer notes to ADR-0007 and ADR-0004" |
+| 2026-12-21 | A pointer note added to Status: section 3 and D-3a read with Keystone D7, section 1 with D8, release condition 1 with D1 and condition 4 with D9; #826 noted as a target, not a condition. No decision text changed. | On the Architect's instruction given first-hand to the reconciliation session on 21 December 2026 ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 2) |
 
 **History of this proposal.**
 

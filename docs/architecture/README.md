@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -33,7 +33,30 @@ describe one current direction. They do not describe the code as built.
   and limits.
 - Authority over a meaning follows domain responsibility, not the repository
   that holds a copy. State machines, event mediation and particular storage
-  are candidate mechanisms.
+  are candidate mechanisms, with one direction decided: Core's executor is
+  to run supplied definitions, with no preconfigured methodology.
+- The ecosystem is made of independently useful components. Open Packs and
+  other authors write reusable material; Charter establishes and supplies
+  governance and executable definitions and publishes its contract; Core
+  executes work on supplied definitions; Events records facts, not
+  legality; presentation and product composition add no authority of
+  their own ([who owns what](./logical-architecture.md#who-owns-what-in-the-ecosystem)).
+- A consumer adopts Charter's published contract and gets Charter
+  corrected rather than compensating; an unavailable provider is reported,
+  and what needs it is refused
+  ([contracts](./logical-architecture.md#contracts-and-the-direction-of-adaptation)).
+- A pack is a pack: precedence follows dependency, integrity is authored,
+  and a revision is adopted by the consumer's choice
+  ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
+
+**How current this is.** The lines above include the Keystone dispositions
+and rulings of 20 and 21 December 2026, confirmed as the Architect's
+direction ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)).
+Where an older record says otherwise, it carries a dated pointer, and the
+page linked from each line says what is decided, what is incumbent
+implementation, what is a permitted interim arrangement, and what is open.
+A decision record's latest standing is on the
+[decision records](../adr/README.md) index.
 
 Each line has its home on the
 [domain hub](./domain/README.md#the-architecture-in-one-screen).

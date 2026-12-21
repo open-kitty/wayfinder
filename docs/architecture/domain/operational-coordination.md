@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -26,6 +26,8 @@ related:
   - context/architect-disposition-2026-12-17-event-horizon-intended-architecture
   - context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles
   - context/architect-direction-2026-12-18-event-horizon-reconciliation
+  - context/architect-handover-2026-12-21-keystone-consolidated
+  - context/architect-answers-2026-12-21-keystone-reconciliation
   - architecture/observed-implementation
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decisions 1 and 3, and section 3.1.
@@ -119,7 +121,11 @@ one lightweight record, or in the head of the person who asked.
 mediated by events, are candidate mechanisms for these responsibilities.
 They suit some work and are required for none. They are described once, as
 [candidate realisations](../candidate-realisations.md), and that design
-serves part of this concern, not the whole of it.
+serves part of this concern, not the whole of it. *Since 21 December
+2026:* for Core's executor, a non-preconfigured, definition-driven state
+machine is the direction (**Decided**, Keystone D8); elsewhere this
+concern stays mechanism-neutral
+([definition-driven execution](#definition-driven-execution)).
 
 ## Transition authority
 
@@ -214,11 +220,129 @@ This section states the intended allocation. What existing software does
 instead, and the interim arrangement, are kept apart as
 [observation](../observed-implementation.md#transition-authority-incumbent-and-interim).
 That a state machine is the mechanism stays a
-[candidate realisation](../candidate-realisations.md); the allocation
-holds whatever interprets the definition.
+[candidate realisation](../candidate-realisations.md) for coordination in
+general; the allocation holds whatever interprets the definition. For
+Core's executor the direction is now set
+([definition-driven execution](#definition-driven-execution)).
 
 [ADR-0008](../../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
 (proposed, not accepted) gathers this direction into one decision record.
+Its substance is confirmed by Keystone D8 of 21 December 2026, below; its
+standing is unchanged.
+
+## Definition-driven execution
+
+**Decided** (Keystone D8, in the
+[consolidated handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md),
+confirmed first-hand as the Architect's direction; read with the
+[Architect's answers of the same day](../../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+answers 2 and 4). This section is the reference's one account of D8; other
+pages point here. It extends [transition authority](#transition-authority)
+from Work Package transitions to the whole definition an arrangement runs.
+
+"Core should be a non-preconfigured FSM loop defined by the supplied
+configuration from Charter." "Avoid coupling between systems and ensure
+that current Core does not accidentally take over the successor design."
+The direction is for **Core's executor**. Elsewhere this concern stays
+mechanism-neutral: people, agents, deterministic tools and external
+systems may coordinate, and "Human, agent, deterministic and external
+execution remain legitimate" (answer 2; ADR-0005, decision 1, read with D8).
+
+**What the definition carries, and what the executor does.** "Authored
+undertaking definitions and Charter's published contract carry executable
+steps, progression arrangements, applicable lifecycle semantics (states,
+transitions, terminal outcomes), guards, actions and fulfilment
+conditions."
+
+| Concern | The supplied definition says | The executor |
+|---|---|---|
+| Steps | Which steps exist and what they represent | Executes or facilitates them |
+| Progression | Permitted sequences and dependencies | Determines the available next moves |
+| Lifecycle | States, transitions and terminal outcomes | Maintains operational state |
+| Guards | Conditions applicable to transitions | Evaluates them, or obtains their results |
+| Actions | What a step or transition entails | Invokes available execution capabilities |
+| Completion | Declared completion conditions | Judges whether those conditions hold |
+
+- **No hard-coded identifiers.** Core "must not infer undertaking
+  semantics from hard-coded Mission Type, step or state identifiers".
+  Declared conditions and actions are kept apart from the capabilities
+  that implement them; "no arbitrary-code execution requirement or
+  universal workflow language follows".
+- **Completion is the definition's, fulfilment is not.** The executor
+  judges only the definition's declared completion conditions. Whether
+  the Objective is fulfilled stays with the accountable party (answer 4;
+  [keep ending and fulfilment apart](#responsibilities)).
+- **What an "undertaking definition" is.** The executable definition an
+  arrangement runs: a Mission Type in executable form. It is not the
+  Undertaking, which stays independent of its arrangement, and a Governed
+  Operation may need none (answer 4).
+- **Events records continuity, not legality.** "Charter supplies
+  definitions; Events validates record continuity, not transition
+  legality. Core owns the operational decision." No dependency from
+  Events to Charter is needed to validate transitions
+  ([legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)).
+- **Same mechanism, different undertakings.** The handover's software and
+  research examples "illustrate configurations, not mandatory stages or
+  canonical state names". Work Package decomposition is contextual, and
+  delegating work does not by itself establish another Undertaking
+  ([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)).
+- **A separate capability only on its merits.** "If a separate
+  transition management capability is later useful, consider it on its
+  own merits." This qualifies the earlier preference for "a dedicated
+  operational module" (above).
+- **What the recorded definition allows.** A recorded executable
+  definition may permit progression without a fresh call to Charter
+  where no applicable obligation requires one (Keystone D7; the
+  [contracts and the direction of adaptation](../logical-architecture.md#contracts-and-the-direction-of-adaptation)).
+  Adopting a newer revision of guidance does not by itself swap a
+  running undertaking's recorded definition (Keystone ruling Q4).
+
+**The evolutionary sequence.** *Candidate*, in D8's words "not a
+production commission", and "not a new 4.0.0 gate":
+
+1. Complete Saving Grace and the current 4.0.0 Charter qualification.
+2. Recover requirements from contrasting real journeys; specify the
+   minimum expressive definition semantics, "not an ambitious generic
+   workflow platform".
+3. Assess surviving Core capabilities for retention, adaptation,
+   replacement or retirement. "Do not presume restoration of RC9's
+   partial definition-driven layers or preservation of current Core."
+4. Reconcile Open Packs and Charter's contract, then retire hard-coded
+   progression in favour of definition interpretation.
+5. Qualify meaningfully different undertaking definitions through the
+   same generic mechanism; remove obsolete special cases and assurance
+   machinery.
+
+What is kept throughout is a set of guarantees, not mechanisms:
+"Preserve operational integrity, recorded-definition continuity and
+relevant governance obligations. Avoid introducing compulsory runtime
+mediation or importing the incumbent design into new services." The
+undertaking is held on the
+[roadmap, section 8](../../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution).
+
+**Incumbent, as evidence.** Operation Clockwork read Core at three pins:
+the released RC9 (`5876f31f`), `main` (`0a610f50`) and the Saving Grace
+lane (`059b20c3`). It found the Work Package lifecycle fixed in code at
+all three, with a second copy of its edge table in the Events package;
+partial definition-driven layers in RC9 that the lane mostly removes;
+and work packages, worktrees and gates obtained only by naming a step
+`implement`. These are observations at those revisions, not intended
+architecture, and a moving lane is not characterised by one pin
+([observed implementation](../observed-implementation.md#definition-driven-execution-incumbent)).
+
+**Still open.**
+
+- How far completion and terminal outcomes are shared across
+  definitions: answer 4 settles whose judgement completion is, not the
+  minimal shared outcomes (Keystone research
+  [Q10](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#16-questions-requiring-architectural-judgement-d5-to-d9)).
+- Whether a definition's guards bind the arrangement that runs it, and
+  whether a closed built-in guard list is part of Charter's contract
+  (research Q11).
+- Whether ADR-0008 is extended for D8 or D8 is recorded apart, which
+  turns on the standing of Proposed records (research Q17; Keystone D11).
+- Whether, and how, pack-supplied executable code is trusted
+  ([worklist](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted)).
 
 ## Collaboration
 
@@ -276,6 +400,10 @@ silence.
 - [Design handover](../../context/architect-direction-2026-12-07-operation-cartography.md)
   of 7 December 2026, sections 3.2, 3.3 and 3.5: the concern and its
   distinction from strategic coordination; ending and fulfilment.
+- [Consolidated handover of 21 December 2026](../../context/architect-handover-2026-12-21-keystone-consolidated.md),
+  Keystone D7 and D8, with the
+  [Architect's answers of the same day](../../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+  answers 2 and 4: definition-driven execution.
 - Historical record: the Architect's answers of 7 December on establishment,
   fulfilment and the coordination canvas are in the
   [questions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/cartography/questions.md);

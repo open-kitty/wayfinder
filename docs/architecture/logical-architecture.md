@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-21T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -348,6 +348,51 @@ community-built UIs"
   semantics. A real organisational restriction is enforced through
   governance, not by hiding controls. A visible representation never limits
   what the system can do.
+
+## Who owns what in the ecosystem
+
+*View: logical architecture, at the level of the ecosystem's components.*
+
+The responsibilities above say what the ecosystem does for work and
+allocate nothing to a component. This section says what each component of
+the ecosystem is for. Each line is **Decided**
+([Keystone handover of 21 December 2026](../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1, confirmed as
+the Architect's direction); the wording is this page's, and the quotations
+are the handover's. The ecosystem is "independently useful capabilities":
+none needs another's internal design, and none is a second authority for
+another's meaning.
+
+| Component | What it is for | What it does not own |
+|---|---|---|
+| **Open Packs and other authors** | Author reusable intellectual material and undertaking definitions. | Acceptance, establishment and applicability: Charter's. Whether a project adopts the material. |
+| **Charter** | "establishes and supplies applicable governance and executable definitions"; owns and publishes its authoritative technical contract for each release (D1); owns activation identity and the semantics of established governance (D7). | "every consumer's work context, orchestration, or organisational authority" (D2, D7). Operational failure handling and execution. |
+| **Core** | "executes work on supplied definitions"; owns operational failure handling (D7) and the operational decision on transitions (D8). Its future executor "should not have a preconfigured software-development methodology" ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)). | The semantics of governance, of applicability or of an undertaking definition; authority to grant a governance exemption (D7). |
+| **Events** | "records facts with continuity and consistency, not lifecycle legality". | Whether a transition was permitted: the executor's (D8). |
+| **Presentation** | "composes authoritative information without becoming a second authority": it may combine Charter's meaning with Events' facts and show the active Charter. | Any status of its own. |
+| **Product composition** | "makes supported component combinations available and demonstrates interoperability"; the spec-kitty repository may fulfil it "as a product role, distinct from Core's domain responsibility" ([below](#composition-provisioning-operation-and-consumption)). | The responsibilities of the components it composes. Connection conventions it offers bind no independent consumer (D7). |
+
+Three things follow, each **Decided** by the same handover:
+
+- **Contracts** (D1). Wayfinder describes the intended domain semantics and
+  collaboration contracts; Charter publishes the technical contract; a
+  consumer adopts the supported published contract. Where they diverge,
+  Charter is corrected ([contracts and the direction of adaptation](#contracts-and-the-direction-of-adaptation)).
+- **Unavailable governance** (D7, Q5). A consumer reports an unavailable
+  provider, refuses what needs it, and rebuilds none of it
+  ([same section](#contracts-and-the-direction-of-adaptation)).
+- **Execution** (D8). Charter supplies definitions, Core interprets and
+  executes them, Events records the facts; the arrows are collaborations,
+  "not mandatory live calls for every operation". How far Core's present
+  machinery survives is assessed after Saving Grace
+  ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)).
+
+**Incumbent, not intended.** Core today carries several responsibilities
+at once, among them a hard-coded software-development work-package
+lifecycle, as the
+[Clockwork archaeology](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/implementation-archaeology.md)
+reports at pinned revisions; Charter today keys several behaviours to pack
+levels ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
+Both are evidence of the as-is, not the design.
 
 ## Composition, provisioning, operation and consumption
 
@@ -735,40 +780,115 @@ with it:
   of responsibility, a difficulty of integration or migration, or a
   legitimate change in what the product needs.
 
-How this applies to the existing implementation, called Core, which today
-carries several responsibilities at once (**Decided**; ADR-0004 Part A, read
-with ADR-0005):
+### Who holds which contract
 
-- **Charter.** Core is the adapting consumer of the intended Charter
-  contract. The obligation stands as ADR-0004 states it. Intended
-  architectural authority is distinguished from current operational
-  authority: a decision about the intended authority of the Charter
-  service does not itself transfer operational authority from an existing
-  Core ledger. The current authority remains in effect until an authorised
-  transition establishes its successor and preserves the applicable
-  guarantees, and nothing here authorises that transition (**Decided**,
-  [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
-  section 3).
-- **Events.** The intended Events contract is not yet described in
-  Wayfinder, and this page does not describe it. What is missing is the
-  *semantic* contract: which domain responsibility owns each meaning the
-  events carry. A *technical* contract exists in the Events repository
-  and is reported as extensive and tested (envelope, conformance
-  fixtures, a bounded version pin); it is evidence, and it does not
-  supply the meanings
-  ([reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#f-across-domains)). Core is not required to
-  conform to an intended Events contract that has not been sufficiently
-  described
-  ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
-- **Direction, not topology.** The decision fixes who adapts. It does not
-  fix whether Core's present responsibilities stay together, are
-  decomposed or are realised by other components.
+**Decided** (Keystone D1, [handover of 21 December 2026](../context/architect-handover-2026-12-21-keystone-consolidated.md); ADR-0004
+and ADR-0006 carry dated pointers to it):
 
-The principle is stated for responsibilities and assigns none to a
-component. What remains open, the standing of the Charter service as the
-contract Core adapts to and the describing of the Events contract, is on
-the
-[worklist](../plans/open-decisions.md#the-contracts-core-adapts-to).
+- Wayfinder describes the intended domain semantics and collaboration
+  contracts.
+- Charter "owns and publishes its authoritative technical contract for
+  each release". "A release contract is authoritative for interaction with
+  that release, not an immutable architectural commitment."
+- Core and other consumers "adopt supported contracts via appropriate
+  instruments, including generated clients". "Where the published contract
+  fails to represent intended semantics, correct Charter, not Core's
+  duplicated representations."
+- There is "No parallel canonical schema or universal contract-management
+  repository". "A qualified released Charter RC may satisfy the present
+  Core release journey."
+
+The question this page once left open, the standing of the Charter service
+as the contract Core adapts to, is answered by D1. Intended authority is
+still distinguished from operational authority: a decision about the
+intended authority of the Charter service does not itself transfer
+operational authority from an existing Core ledger, and nothing here
+authorises that transition (**Decided**,
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3).
+
+**Events.** The intended Events contract is not yet described in
+Wayfinder. What is missing is the *semantic* contract: which domain
+responsibility owns each meaning the events carry. A *technical* contract
+exists in the Events repository and is evidence; it does not supply the
+meanings
+([reconciliation of the Evolutionary Bridge research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/evolutionary-bridge-2026-12/reconciliation.md#f-across-domains)).
+Core is not required to conform to an intended Events contract that has
+not been sufficiently described
+([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
+Events records continuity, not legality (D8).
+
+**Direction, not topology.** The decision fixes who adapts. It does not
+fix whether Core's present responsibilities stay together, are decomposed
+or are realised by other components.
+
+### Correct the provider; do not rebuild it
+
+**Decided** (Keystone Q5 and D7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). "Prefer not to allow
+workarounds and failover mechanics": their proliferation rebuilds the
+provider inside the consumer. A narrow, temporary adaptation "may be
+justified by demonstrated necessity and utility". It must preserve the
+provider's authority, identify the actual defect, and be retired when a
+corrected release is adopted; for example, reading provider-owned
+information through another valid provider endpoint while one route is
+defective. It "does not authorise a second implementation of
+applicability, standing, combination or validation".
+
+The consumer still owns safe local application (path containment, for
+example), integration and transformation of what it receives, adherence
+to established governance, its execution and its presentation.
+Provider-owned semantics stay with the provider.
+
+How a consumer behaves towards an established governance provider
+(D7):
+
+| Condition | Handling |
+|---|---|
+| No provider established | Ordinary ungoverned operation. |
+| Established provider responds | Consume applicable governance. |
+| Established provider unavailable | Report explicitly; never treat it as absence. |
+| Operation requires unavailable input | Refuse that operation. |
+| Unrelated operation or recovery | Remain usable. |
+
+- Connection, discovery and credentials are the consumer's configuration.
+  "A pointer locates a provider/activation; it does not intrinsically
+  authorise a governance exemption." Core "owns operational failure
+  handling, not authority to grant exemptions".
+- "A recorded executable definition may permit progression without a
+  fresh Charter call if no applicable obligation requires one." Whether
+  one does is read from the recorded definition, not decided by the
+  consumer's own resolution.
+- Richer authorised continuation policy is deferred until a concrete need
+  establishes it. There is no universal pointer schema, blanket gate,
+  shadow resolver, fallback governance engine or retry framework.
+
+These supersede, as direction, earlier wording that allowed "justified
+temporary transition mechanisms" beside a retired proxy or shadow
+([candidate realisations](./candidate-realisations.md)): such a mechanism
+is now permitted only within Q5's bounds.
+
+### Addressing and representations
+
+**Decided** (Keystone D4 and Q7, [handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)). These are guarantees of
+Charter's published contract; the endpoints, paths and conventions that
+realise them are Charter's.
+
+- Each independently retrievable resource has one unambiguous canonical
+  address within its scope and a defined representation. Finer-grained
+  material is reached through the resource that contains it. Authored and
+  effective representations may have distinct addresses when that is
+  meaningful.
+- Typed content resources are kept. Generic navigation, catalogue and
+  metadata are legitimate. "A universal artefact-body DTO is not
+  necessary; consumers requiring semantic access to a new kind adopt its
+  typed contract." A raw representation needs an actual transfer or
+  export journey.
+- The published contract describes the operations and representations.
+  Hypermedia, generated clients, direct HTTP and possibly MCP are delivery
+  choices; none is a competing contract or creates competing governance
+  semantics.
+- API resources and business services are distinct: several resources may
+  share one retrieval. This mandates no layering inside Charter.
 
 ## Semantic boundaries
 

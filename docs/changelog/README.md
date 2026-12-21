@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-21 — Keystone: the reference reconciled](./2026-12-21-keystone-reconciliation.md)
 - [2026-12-21 — Keystone: rulings on the six gaps](./2026-12-21-keystone-gap-rulings.md)
 - [2026-12-20 — Keystone Q1 to Q4: recorded and reconciled](./2026-12-20-keystone-q1-q4.md)
 - [2026-12-20 — Keystone D1 to D9: recorded and challenged](./2026-12-20-keystone-d1-d4.md)

@@ -58,12 +58,23 @@ the qualification of
 is for "Events only". [ADR-0002](./0002-founding-logical-architecture.md)
 is withdrawn in favour of this record, as answer 1 states.
 
+> Note, 21 December 2026: Decision 1's "state machines are candidate
+> mechanisms" is read with Keystone disposition D8
+> ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)), as the Architect directed: for Core's executor,
+> a non-preconfigured, definition-driven state machine is the direction;
+> elsewhere operational coordination stays mechanism-neutral, and an
+> arrangement such as a Governed Operation may run with no definition.
+> See [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution).
+> This note is a pointer added on the Architect's instruction; the
+> record's text is unchanged.
+
 **Editorial corrections.** Recorded as the Architect's
 [rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
 section 1, require. No decision text changed.
 
 | Date | Correction | Where |
 |---|---|---|
+| 2026-12-21 | A pointer note added to Status: Decision 1's state machines are read with Keystone disposition D8 for Core's executor. No decision text changed. | On the Architect's instruction given first-hand to the reconciliation session on 21 December 2026 ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 2) |
 | 2026-12-13 | A `verified` stamp added to the frontmatter (`human:stijn-dejongh`, 2026-12-11), recording the acceptance stated under Status, so that the check that every `active` page carries `verified` passes. The acceptance time was not recorded; the stamp reads midnight UTC of the acceptance date. No decision text changed. | The Architect's instruction in the dispatching session ([recorded on the pull request](https://github.com/open-kitty/wayfinder/pull/43#issuecomment-7671475589)), 2026-12-13: "enforce verified on active pages through that follow-up PR"; [open-kitty/wayfinder#43](https://github.com/open-kitty/wayfinder/pull/43) |
 
 ## Context

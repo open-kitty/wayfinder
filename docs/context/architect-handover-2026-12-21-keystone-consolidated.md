@@ -1,6 +1,6 @@
 ---
 title: "Operation Keystone × Clockwork: the consolidated handover of 21 December 2026"
-description: "The consolidated handover of the Operator and [the Architect's delegate]: D1 to D9 and rulings Q1 to Q8, confirmed first-hand as the Architect's direction, with the reconciliation commission."
+description: "The Operator and [the Architect's delegate]: D1 to D9 consolidated with rulings Q1 to Q8, confirmed first-hand as the Architect's direction; the reconciliation commission."
 doc_status: draft
 updated: 2026-12-21T00:00:00Z
 type: Context

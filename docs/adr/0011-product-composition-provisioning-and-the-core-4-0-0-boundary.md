@@ -65,6 +65,20 @@ words) and the installer-placement ruling, given by the Operator.
   [logical architecture](../architecture/logical-architecture.md#composition-provisioning-operation-and-consumption)
   page, and this record is their durable form.
 
+> **Note, 21 December 2026.** Read with the Keystone dispositions
+> confirmed as the Architect's direction ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)). Its
+> section 1 affirms section 2 here: product composition "makes supported
+> component combinations available and demonstrates interoperability",
+> and "The Spec Kitty repository may fulfil aggregation/distribution as a
+> product role, distinct from Core's domain responsibility". D1 refines
+> A2's released Charter service: "A qualified released Charter RC may
+> satisfy the present Core release journey." D7: "Product
+> composition/First Contact may provide convenient connection conventions
+> without imposing them on independent consumers." See
+> [who owns what in the ecosystem](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem).
+> This note was added on the Architect's instruction
+> ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 2); the record stays Proposed.
+
 ## Context
 
 - **What was conflated.** The glossary defined Core as "the existing

@@ -129,6 +129,24 @@ does:
 >   of "Source record plus ADRs" is thus carried out in part; the revision
 >   of this record to carry the direction is pending.
 
+> **Note, 21 December 2026.** Keystone disposition D8, confirmed as the
+> Architect's direction ([source record](../context/architect-handover-2026-12-21-keystone-consolidated.md)), confirms this draft's
+> substance: definitions supplied to the executor carry lifecycle
+> semantics, guards, actions and completion conditions; the executor
+> decides transitions; Events validates the continuity of the record,
+> not the legality of transitions. It differs in two places. Section 7's
+> preference for a dedicated operational module is replaced by "If a
+> separate transition management capability is later useful, consider it
+> on its own merits". Section 8's sequence is placed after Saving Grace,
+> "not a production commission" and "not a new 4.0.0 gate". The executor
+> judges only the definition's declared completion conditions
+> ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md), answer 4). See
+> [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution).
+> Whether this record is extended for D8, or D8 is recorded apart, is
+> open, with its standing ([KD11](../plans/open-decisions.md)). This
+> note was added on the Architect's instruction ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
+> answer 2); the record stays Proposed.
+
 ## Context
 
 The Architect's rulings of 29 November 2026 put "Mission definition:
