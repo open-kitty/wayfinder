@@ -26,9 +26,17 @@ export default defineConfig({
     // Remove this line to return to the sidebar generated from the folders and
     // docs/_meta/sections.yaml.
     sidebar,
-    // Keeps "previous" and "next" on the site: they step over the sidebar's
-    // external link. Remove it together with `sidebar`.
-    starlight: { routeMiddleware: './src/navigation.mjs' },
+    // Each page links its file on GitHub ("source") and GitHub's editor ("Edit page").
+    // The docs tree sits outside site/, so the source link needs siteDir, and the edit
+    // base ends in site/: the page's ../docs/... path then leads to docs/... in the
+    // repository. An edit proposed there is a pull request like any other.
+    repository: { provider: 'github', repo: 'open-kitty/wayfinder', branch: 'main', siteDir: 'site' },
+    starlight: {
+      // Keeps "previous" and "next" on the site: they step over the sidebar's
+      // external link. Remove it together with `sidebar`.
+      routeMiddleware: './src/navigation.mjs',
+      editLink: { baseUrl: 'https://github.com/open-kitty/wayfinder/edit/main/site/' },
+    },
     theme: { extends: specKittyTheme, customCss: ['./src/styles/canvas.css'] },
     markua: true,
     // A printed page drops the screen chrome and prints on white, also from dark mode.
