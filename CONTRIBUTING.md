@@ -135,6 +135,19 @@ Markdown. The `site/` project only renders it for GitHub Pages
 ([publication](docs/operations/repository-governance.md#publication)); to preview
 locally, run `npm run build` in `site/` after the install above.
 
+### Reading the knowledge base from an assistant
+
+An assistant working in another repository can read the published site
+through Doc Kitty's generic MCP server, `@open-kitty/doc-kitty-mcp` on GitHub
+Packages. It needs the same `read:packages` token as the toolkit. Point the MCP
+client at `doc-kitty-mcp --site https://open-kitty.github.io/wayfinder`, or at a
+local build with `doc-kitty-mcp --dir site/dist`; the
+[MCP server quickstart](https://github.com/open-kitty/doc-kitty/blob/e5181b89709548d48542b7ec291f6c86d6840763/docs/guides/mcp-server-quickstart.md)
+has the client configuration. The server is not a dependency of this
+repository, and a page read through it is no more approved than its
+`doc_status` says. In a checkout, the Markdown under `docs/` is the same
+content.
+
 ### Working with Spec Kitty
 
 The repository is initialised for Spec Kitty (`.kittify/`), so a contributor
