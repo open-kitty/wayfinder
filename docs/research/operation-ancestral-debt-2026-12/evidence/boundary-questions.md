@@ -28,7 +28,20 @@ related:
 > answers and that no code on Core's main writes the two event rows. Nothing
 > else here was verified or reviewed, and none of it is used on the other
 > pages. The delegate shares the session's harness and model family: not
-> independent corroboration. Paths that begin
+> independent corroboration.
+>
+> **A qualification from the asking session, on the fourth answer.** The
+> drift check is still in the code and still blocks on a difference, but
+> Operation Clockwork's follow-up reports, from its own reading and a
+> governed run at Core `fc3e5231`, that for a run started from a recorded
+> definition the path the check is given names no file, so the check is
+> skipped and no drift is reported. "Still verified at main" therefore
+> holds for the mechanism and for the frozen copy on the query path, and
+> not, in practice, for a recorded definition. That is that session's
+> finding ([its record](https://github.com/open-kitty/wayfinder/pull/142))
+> and was not re-checked here.
+>
+> Paths that begin
 > `/tmp/claude-0/s/180076782443/scratchpad/` are the session's scratch
 > space, which no longer exists.
 

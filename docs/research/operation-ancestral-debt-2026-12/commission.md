@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Ancestral Debt: the commission, as relayed"
-description: "The Operator's instructions of 22 December 2026 and the commission of Operation Ancestral Debt, as the Custodian Lab dispatcher relayed them to the research session."
+description: "The Operator's instructions of 22 December 2026 and the commission of Operation Ancestral Debt, as relayed to the research session by its dispatcher."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Context
@@ -20,7 +20,8 @@ audience:
 
 # Operation Ancestral Debt: the commission, as relayed
 
-The Custodian Lab dispatcher (`session_01E5wJU8baCXrqRPo7NdkXTY`) created the
+The dispatcher of the lab of [the Architect's delegate]
+(`session_01E5wJU8baCXrqRPo7NdkXTY`) created the
 research session (`session_01E5wJU8bdRQiEDqLNPNFf1g`) on 22 December 2026 with
 the two texts below. It described the first as "THE OPERATOR'S INSTRUCTIONS
 (22 Dec, verbatim)" and the second as "YOUR COMMISSION (verbatim)". The
