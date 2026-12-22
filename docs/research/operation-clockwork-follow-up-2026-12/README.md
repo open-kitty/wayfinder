@@ -91,6 +91,12 @@ findings hold; that a state name outside the ten is refused at decode and
 blocks the whole Mission; the Orchestrator's verbs, handshake, declared
 policy and acceptance refusal. Each is marked as prior where it appears.
 
+Operation Ancestral Debt, commissioned with this follow-up, traces the
+history of what Saving Grace removed; this record traces only what survives.
+Its draft is [Wayfinder pull request 141](https://github.com/open-kitty/wayfinder/pull/141).
+It was published after this record was written, and nothing here rests on
+it.
+
 "Shattered Glass", named in the Operator's instructions, has no research
 record in Wayfinder; in Core it names the removal of dead code under issue
 8399. Nothing of it was needed here.
