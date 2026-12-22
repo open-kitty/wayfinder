@@ -1,0 +1,37 @@
+spec_kitty_events 12.0.0 from /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/lib/python3.13/site-packages/spec_kitty_events/__init__.py
+
+== A. control: predecessor stamped in the past
+  planned->claimed@past, then claimed->in_progress now
+     before(sha,lane,rows)=('86dc887fc5c0', 'claimed', 2)
+     RETURNED event claimed->in_progress at=2026-12-22T17:41:43 force=False
+     after (sha,lane,rows)=('bb0beecaa955', 'in_progress', 3) status.json lane=in_progress warnings=''
+
+== B. predecessor stamped by a clock running ahead (2027-06), then the next move on a correct clock
+  planned->claimed@FUTURE, then claimed->in_progress now
+     before(sha,lane,rows)=('e6dc75fe64c3', 'claimed', 2)
+     RETURNED event claimed->in_progress at=2026-12-22T17:41:43 force=False
+     after (sha,lane,rows)=('cf97b94512ba', 'claimed', 3) status.json lane=claimed warnings=''
+
+== C. a refused move: is anything recorded?
+  planned -> done (illegal, unforced)
+     before(sha,lane,rows)=('f2fd22225f6a', 'planned', 1)
+     RAISED TransitionError: Illegal transition: planned -> done
+     after (sha,lane,rows)=('f2fd22225f6a', 'planned', 1) status.json lane=<no status.json> warnings=''
+  planned -> assess (unknown state)
+     before(sha,lane,rows)=('70589e839241', 'planned', 1)
+     RAISED TransitionError: Unknown lane: assess
+     after (sha,lane,rows)=('70589e839241', 'planned', 1) status.json lane=<no status.json> warnings=''
+  planned -> assess (unknown state) forced
+     before(sha,lane,rows)=('29aa3ce75031', 'planned', 1)
+     RAISED TransitionError: Unknown lane: assess
+     after (sha,lane,rows)=('29aa3ce75031', 'planned', 1) status.json lane=<no status.json> warnings=''
+
+== D. an override and a retry
+  planned -> in_progress forced with reason (skips claimed)
+     before(sha,lane,rows)=('d9d654ff8a78', 'planned', 1)
+     RETURNED event planned->in_progress at=2026-12-22T17:41:43 force=True
+     after (sha,lane,rows)=('887bd9484366', 'in_progress', 2) status.json lane=in_progress warnings=''
+  retry of a move already made: claimed -> claimed
+     before(sha,lane,rows)=('053e8a63597c', 'claimed', 2)
+     RAISED TransitionError: Illegal transition: claimed -> claimed
+     after (sha,lane,rows)=('053e8a63597c', 'claimed', 2) status.json lane=<no status.json> warnings=''

@@ -26,12 +26,16 @@ audience:
 
 *Research evidence, 22 December 2026. Not architecture and not a decision.
 Source reading by one delegate, with the decisive points re-read by the
-session lead and three of them run. The provider's side of this page rests
+research session and three of them run. The provider's side of this page rests
 on an unmerged branch and will go stale; each such statement says so.*
 
 Labels: **[Read]** delegate's source reading; **[Lead]** re-read or run by
-the session lead; **[Run]** executed on the composition of
-[the journeys page](./journeys.md); **[Prior]** recovered from Crossroads.
+the research session itself; **[Run]** executed on the composition of
+[the journeys page](./journeys.md#1-composition); **[Prior]** recovered from
+Crossroads. Code is cited as evidence. Paths are in `open-kitty/spec-kitty` at `fc3e5231`, under
+`src/specify_cli/` unless they begin `runtime/` or `kernel/`, which are
+under `src/`. The full revisions are on
+[the hub](./README.md#4-composition-and-qualification).
 
 ## 1. The two sides, at pinned revisions
 
@@ -54,7 +58,7 @@ Two call sites write a recorded definition: Mission create, and salvage
 
 | Door | Source | Recorded as |
 |---|---|---|
-| Governed create | Charter, through the client: handshake, type in force, every read at one source fingerprint, a closing list read; then the same loader as below | `kitty-specs/<mission>/mission-type/` and `provenance.yaml`: `id`, `sha256`, `source: charter`, `activation`, `revision`, `governance_fingerprint`, `source_fingerprint`, `pack` [Lead: [run](./journeys.md)] |
+| Governed create | Charter, through the client: handshake, type in force, every read at one source fingerprint, a closing list read; then the same loader as below | `kitty-specs/<mission>/mission-type/` and `provenance.yaml`: `id`, `sha256`, `source: charter`, `activation`, `revision`, `governance_fingerprint`, `source_fingerprint`, `pack` [Lead: [run](./journeys.md#1-composition)] |
 | Ungoverned create | `.kittify/mission-types/<id>/`, placed there by `init --mission-type` or `mission-type add` | the same directory, with `source: project` and a location; no pack, version or commit |
 | Salvage | a path the operator gives | `source: supplied`, `recorded_after_creation: true`. It never asks the provider, in a governed project either |
 
@@ -63,7 +67,11 @@ With no type named, create asks for `software-dev` by a literal
 
 ## 3. The governed door is an allow-list, and the loader is closed-world
 
-These two rules meet at the seam and do not agree.
+The *governed door* is the code that writes a definition received from
+Charter into a Mission. The *loader* is the code that reads a recorded
+definition before Core runs it. The door writes only the fields it names.
+The loader refuses any field it does not execute. The two rules do not
+agree.
 
 **The loader refuses what it does not execute.** Its stated rule is
 "available means executed": any key outside the accepted sets is refused
@@ -71,6 +79,7 @@ with `MISSION_DEFINITION_UNSUPPORTED_FIELD`, "never ignored". Its docstring
 names the lifecycle keys: "`work_package_lifecycle`, `work_package_moves`,
 `completes_when`: the lifecycle stays Core's one configured lifecycle,
 C-005" (`runtime/next/mission_definition.py:20-26`, `:341-348`) [Lead].
+C-005 is a constraint of the Saving Grace Mission.
 *Class: deliberate transition accommodation.*
 
 **The governed door writes a fixed list of fields.**
@@ -82,8 +91,9 @@ ungoverned door refuses `model_tier` by name. *Class: confirmed limitation.*
 
 **Core reads exactly one contract version.**
 `_contract_compatible` compares versions for equality, prerelease included,
-"operator ruling 2026-12-21", and an unreadable version is never compatible
-(`:236-252`) [Lead]. Every other contract answers
+and an unreadable version is never compatible (`:236-252`) [Lead]. Its
+docstring cites an "operator ruling 2026-12-21"; that is Core's own account,
+and no Wayfinder record of the ruling was found. Every other contract answers
 `CHARTER_CONTRACT_MISMATCH` before any definition is read. *Class:
 deliberate transition accommodation.*
 
@@ -97,16 +107,20 @@ Core [Read; depends on the moving branch]:
 | step `transitions`, `workPackageMoves`, `completesWhen` | never read | dropped | refused at step level |
 | `ETag` on the effective reads | never read | present on the response and not read; Core sends no conditional request | not a file key |
 
-The middle column is the consequential one. **After a routine client bump
-and no other change, Core would record a lifecycle-bearing definition
+The middle column is a projection, not an observation: no released contract
+carries the members, so nothing was run. **If Core's client pin moved and
+the door stayed as it is, Core would record a lifecycle-bearing definition
 without its lifecycle and run the Mission on its built-in machine, with a
-valid record and no message.** The code's own comment warns of this loss for
-a mismatched client; the same loss occurs with a matched one. *Class:
-confirmed limitation, projected from source; not run, because no released
-contract carries the members.* The pull request that added
-`requirement_kinds` (Core commit `eb876dbc`) is the precedent for how a
-member is carried: named at the seam, accepted by the loader, recorded as
-served.
+valid record and no message.** Two things stand in the way of that
+happening unnoticed. The exact-version rule makes every adoption a
+deliberate change of Core. And at the one adoption so far, of rc.7, the new
+member `requirement_kinds` was carried in the same change: named at the
+door, accepted by the loader, recorded as served (`open-kitty/spec-kitty`
+`eb876dbcb60e65818c7f7e138ac66016a0fdc9bf`, 13 files). Charter's change note
+for the branch read marks it breaking and tells consumers to regenerate
+their client. What the door lacks is anything that would notice an omission.
+*Class: confirmed limitation for the fixed list and for the members it drops
+today; its effect on a lifecycle is projected, not run.*
 
 ## 4. What the record holds, and what it cannot hold yet
 
@@ -136,26 +150,38 @@ served.
 
 | Question | Answer at `fc3e5231` |
 |---|---|
-| Is the recorded digest ever compared? | **No.** `provenance.yaml` `sha256` is written at create (`mission_definition.py:514`) and `frozen_definition` re-reads the directory without comparing (`:544-555`) [Lead]. An edited prompt, 22 flipped `blocking` flags, a deleted step and a zeroed digest all took effect or passed unreported [Run]. No reader of any provenance field exists in `src/` [Lead]. No tracked fix was found in the tree; Wayfinder holds it as handling direction (Crossroads Q5) |
-| Does any recorded fact name the definition or its revision? | **No.** A status row's keys are `actor, at, event_id, evidence, execution_mode, force, from_lane, mission_id, mission_slug, policy_metadata, reason, review_ref, to_lane, wp_id`; `MissionCreated` carries the type id as a string; `meta.json` carries the id [Lead: [run](./journeys.md)]. The one binding of execution state to a digest is a string in the git-ignored run snapshot [Read] |
+| Is the recorded digest ever compared? | **No.** Written at create, never compared [Lead]; four kinds of edit passed unreported [Run]. Detail below the table |
+| Does any recorded fact name the definition or its revision? | **No.** A status row's keys are `actor, at, event_id, evidence, execution_mode, force, from_lane, mission_id, mission_slug, policy_metadata, reason, review_ref, to_lane, wp_id`; `MissionCreated` carries the type id as a string; `meta.json` carries the id [Lead: [run](./journeys.md#3-a-work-package-software-undertaking-run-w)]. The one binding of execution state to a digest is a string in the git-ignored run snapshot [Read] |
 | Can a Mission move to another definition? | No route: `MISSION_ALREADY_RECORDED`. None records an authorised move [Read]. *Deferred capability*: the ruling of 21 December defers the mechanism |
 | What does `next` ask the provider? | The **live** activation, about the Mission's type and the recorded step id, once per advancing call (`runtime_bridge.py`, `_dn_governance_gate`) [Lead] |
 | After run start, where do order and text come from? | Step order from the frozen copy in clone-local run state; prompt text from the recorded directory at issue time. A step deleted from the directory after run start is refused by name lookup [Run] |
 | What does upgrade check? | That a record exists. Nothing re-validates in-flight records against a changed reader [Read] |
+
+**The digest.** `provenance.yaml` `sha256` is written at create
+(`runtime/next/mission_definition.py:514`) and `frozen_definition` re-reads
+the directory without comparing (`:545-556`) [Lead]. An edited prompt, 22
+flipped `blocking` flags, a deleted step and a zeroed digest all took effect
+or passed unreported [Run]. No reader of any provenance field exists in
+`src/` [Lead]. No tracked fix was found in the tree. Wayfinder holds a
+direction on how to handle it: row Q5 of the [dispositions of 22 December](../../context/architect-disposition-2026-12-22-crossroads.md), as relayed.
 
 **Live consultation and recorded semantics share one key.** With the
 recorded definition intact, removing the type from the activation's
 selections made the next advancing `next` refuse with
 `CHARTER_MISSION_TYPE_NOT_IN_FORCE`; `on_unavailable: report` did not apply,
 because a provider refusal always refuses; re-selecting restored it [Lead:
-run, [transcript](./journeys.md)]. The ruling of 21 December says running
-work "ordinarily continues under the executable definition ... recorded when
-established" and that live guidance and recorded execution semantics are
-distinct. The recorded semantics were not replaced here; the Mission could
-not proceed under them either. Whether a live activation that drops a type
-should stop work in flight is not stated in any record read. *Class: design
-uncertainty; it is question A3 on
-[the options page](./options-and-sequencing.md#7-questions-for-the-architect).*
+one run, [journeys](./journeys.md#9-definition-integrity-and-governance-in-flight)].
+This is what Core's guide says a refusal does, and the commands that move,
+accept and consolidate ask the provider nothing. The Architect's [rulings of 21 December](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md)
+say running work "ordinarily continues under the executable definition ...
+recorded when established" and that live guidance and recorded execution
+semantics are distinct
+([work in flight keeps its recorded definition](../../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)).
+The recorded semantics were not replaced here. Whether a live activation
+that drops a type is meant to hold work in flight is not stated in any
+record read. *Class: design uncertainty; it adds a case to the worklist
+entry [whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)
+([open points](./options-and-sequencing.md#7-open-points)).*
 
 One further observation, whose meaning is Charter's to state: removing the
 Mission Type selection changed the activation's `revision` and left its
@@ -189,15 +215,16 @@ has no runner [Read]. Missing semantics, identified and not designed:
 |---|---|
 | Sandbox, timeout, trust check and verdict enforced by the client (Charter ADR-0054, decision 4) | absent |
 | Asset-backed guards run only from packs the project explicitly trusts (ADR-0054, decision 7) | absent in Core; the rc.7 contract has no member that carries the mark |
-| "Registration, adoption, trust, authorisation and actual execution are conceptually distinct"; a guard that cannot run is reported "unavailable, unauthorised, failed" or "passed" (ruling of 21 December) | no vocabulary for the four outcomes; the one gate is fail-open |
+| "Registration, adoption, trust, authorisation and actual execution are conceptually distinct"; a guard that cannot run is reported "unavailable, unauthorised, failed" or "passed" (rulings of 21 December, linked above) | no vocabulary for the four outcomes; the one gate is fail-open |
 | A digest of shipped scripts in the asset description | the rc.7 asset schema has no digest member |
 | The executor's check, when it obtains the definition, that it can run each guard, failing closed (ADR-0089, decision 11) | absent; no place where it would run |
 | Where the executable bytes live once a Mission has recorded its definition | not stated in any record read |
 
-*Class: deferred capability.* The ruling of 22 December keeps action and
-asset execution out of the current Charter Mission and says to recover
-existing mechanisms first. On Core's side the recoverable mechanism is the
-gate registry.
+*Class: deferred capability.* The Architect's [ruling of 22 December](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md), as relayed,
+"does not broaden the current Mission into action execution, event emission
+or Core redesign" and says "Recover these mechanisms before proposing new
+ones". *Reading of this research:* on Core's side the existing mechanism
+that could be recovered is the gate registry.
 
 ## 7. Software delivery stated as a definition, against the machine
 
@@ -230,21 +257,23 @@ differ.
 |---|---|---|
 | Release | the read is on an unmerged branch with a snapshot contract and descriptor `"2.0"` | provider side |
 | Handshake | one exact version | deliberate accommodation |
-| Projection | fixed list; silent loss after a client bump | confirmed limitation |
+| Projection | fixed list; a member not named is dropped without notice | confirmed limitation (fixed list); its effect on a lifecycle is projected, not run |
 | Representation | no decided recorded form for a resolved lifecycle and guards | design uncertainty |
 | Explicit supply | one directory; no resolver without Charter | design uncertainty |
 | Loader | lifecycle keys refused by name; schema version silent | deliberate accommodation; design uncertainty |
 | Record | named files only; digest covers them only; no `ETag` or per-artefact revision in provenance | confirmed limitation |
 | Guard implementations | one built-in id; no asset acquisition; no trust, integrity or authority semantics; no check at obtain time | deferred capability |
 | Identity and continuity | digest unchecked; no reference on facts; no authorised move; live consultation keyed on the step id | confirmed limitation; deferred capability; design uncertainty |
-| First read by the executor | the definition becomes a strict sequence of steps; there is no slot for events, guards, back edges or an end | [responsibility map](./responsibility-map.md) |
+| First read by the executor | the definition becomes a strict sequence of steps; there is no place for events, guards, back edges or an end | [responsibility map](./responsibility-map.md) |
 | Work-package machine | takes no definition; its lane set is closed and shared with Events | [Events coupling](./events-coupling.md) |
 
 ## 9. Limits
 
 - Source reading, except where marked. Nothing was built from the provider's
   branches.
-- Every statement about `wp04/lifecycle-reads` may be stale within days.
+- Every statement about `wp04/lifecycle-reads` may be stale within days. By
+  the claims check's reading the branch had already moved, to `664e019e`,
+  and its remote head was `78781a12` when the session last looked.
 - Whether Charter's source fingerprint covers Mission Type, lifecycle and
   guard files was not verified.
 - The delegate's full record, with file and line for every row, is

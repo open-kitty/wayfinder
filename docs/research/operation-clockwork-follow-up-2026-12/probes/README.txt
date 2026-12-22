@@ -31,7 +31,8 @@ Folders
                                     (charter-proxy.py) and the helpers that derive step and event
                                     tables. The unmodified originals are in
                                     ../../operation-crossroads-2026-12/probes/journeys/
-  journeys-without-work-packages/   scripts/: journeys N1 to N6; packs/: the two project packs
+  journeys-without-work-packages/   scripts/: journeys N1 to N4 and N6 (N5, the clone check, is
+                                    inside the N1 script); packs/: the two project packs
                                     built for the named-step variants (nw-fieldstudy, nw-neutral).
                                     Crossroads' probe pack is used unmodified from
                                     ../../operation-crossroads-2026-12/probes/definitions/
@@ -41,7 +42,8 @@ Folders
   events/                           library probes p1 to p4 (scripts) with their transcripts on
                                     Events 12.0.0 as Core installs it (*.events12.txt) and on a
                                     checkout of Events main 2cc55e8e, 13.0.0 unreleased
-                                    (*.events13.txt); lead-rerun-p1-12.txt is the lead's re-run
+                                    (*.events13.txt); lead-rerun-p1-12.txt and lead-rerun-p4-12.txt
+                                    are the research session's own re-runs of p1 and p4 on 12.0.0
   census/                           name_census.py and its output for Core e7ad884e, fc3e5231 and
                                     the tree of pull request 8446
   seam/                             l1_edge_diff.py: Open Packs' work-package lifecycle against

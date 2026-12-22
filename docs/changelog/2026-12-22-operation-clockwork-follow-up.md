@@ -21,12 +21,12 @@ related:
 ## Research added
 
 - **[Operation Clockwork, follow-up, December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/README.md)**:
-  kept with the research evidence and not published on the site. It is the
-  investigation of Core's receiving side that the dispositions of 22
-  December place after Charter's lifecycle provision, begun with the parts
-  that could proceed at once. It first recovers what Operation Clockwork and
-  Operation Crossroads established and does not repeat it. It holds, as
-  research evidence:
+  kept with the research evidence and not published on the site. It bears on
+  the investigation of Core's receiving side, which the dispositions of 22
+  December, as relayed, place after Charter's lifecycle provision, and
+  covers the parts its commission says may proceed at once. It first
+  recovers what Operation Clockwork and Operation Crossroads established. It
+  holds, as research evidence:
   - [a responsibility and dependency map](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/responsibility-map.md)
     of Core at `fc3e5231`: per capability, who decides, from what, and what
     is recorded; the inventory of generic, transitional, duplicated and
@@ -47,32 +47,33 @@ related:
     12.0.0. They are not qualification evidence for Core issue 8410;
   - [the separate Orchestrator repository](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/orchestrator.md)
     as it is at `55df93b1`;
-  - [options, a candidate sequence, questions for the Architect, and
-    corrections to current descriptions](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/options-and-sequencing.md),
-    the last kept apart from interpretation;
-  - each delegate's record as returned, and the scripts, transcripts and
-    census.
+  - [options, dependencies, open points and corrections of fact](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/options-and-sequencing.md),
+    with what an opposed review removed from the draft;
+  - the records of seven delegates, of the opposed reviewer and of the
+    claims verifier as returned, notes on the reviews, and the scripts,
+    transcripts and census.
 
   It decides nothing and authorises nothing. It designs no state machine,
   record kind or contract, proposes no release prerequisite, and chooses
-  neither retention nor reconstruction.
+  neither retention nor reconstruction. An opposed review withdrew a staged
+  sequence the draft had proposed; its dissent is kept with the record.
 
 ## Source record
 
 - [The commission, as relayed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-follow-up-2026-12/commission.md):
   the Operator's instructions of 22 December 2026 and the commission
-  "Surviving execution machinery and its boundaries", as the Custodian Lab
-  dispatcher relayed them. Kept with the research, as Crossroads' commission
+  "Surviving execution machinery and its boundaries", as the dispatcher of
+  the lab of [the Architect's delegate] relayed them. Kept with the research, as Crossroads' commission
   is; it is not entered among the source records.
 
 ## Indexed
 
-- [Research evidence](../research/README.md): one row.
+- [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md): one row.
 
 ## Not changed
 
 No page of the reference, no decision record and no worklist entry. The
-research offers corrections to
-[observed implementation](../architecture/observed-implementation.md) and
-evidence for five worklist entries; they are on its options page for whoever
-reconciles the reference.
+research offers two corrections of fact to
+[observed implementation](../architecture/observed-implementation.md), one
+new open point, and evidence against entries the worklist already holds;
+they are on its options page for whoever reconciles the reference.

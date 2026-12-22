@@ -22,7 +22,8 @@ audience:
 
 # Operation Clockwork, follow-up: the commission, as relayed
 
-The Custodian Lab dispatcher (`session_01E5wJU8baCXrqRPo7NdkXTY`) created the
+The dispatcher of the lab of [the Architect's delegate]
+(`session_01E5wJU8baCXrqRPo7NdkXTY`) created the
 research session (`session_01E5wJU8T1kYQRoeXvy8gxhN`) on 22 December 2026 with
 the two texts below, each described as verbatim. The research session did not
 receive either first-hand and has not compared them with a copy held
@@ -46,18 +47,23 @@ decision record and changes no page of the reference.
 
 ## The Operator's instructions of 22 December, as relayed
 
-```text
-Saving Grace has landed. You are authorised to commission the two attached research undertakings: Operation Ancestral Debt; Operation Clockwork — Follow-up. Launch separate research sessions. They may proceed in parallel, coordinating their findings with one another and drawing upon the existing Wayfinder, Keystone, Crossroads, Canary and Shattered Glass research.
-Before undertaking new research, recover the relevant existing findings and establish what genuinely remains to be investigated. Avoid duplication.
-Ensure both sessions understand our current architectural direction, particularly the ongoing Charter lifecycle provision undertaking and our intention to evolve Core towards generic, definition-driven execution.
-Neither investigation is to interrupt the ongoing implementation or release qualification work. Relay consequential findings to active implementation sessions where appropriate.
-The commissions authorise research and its publication through the existing Wayfinder contribution process. They do not authorise product implementation, additional release prerequisites, new governance machinery or premature technology commitments.
-Preserve the distinction between observed facts, historical evidence, candidate explanations, architectural decisions and proposed remediations. ...
-Have both sessions challenge their findings through appropriate research and review lenses before presenting their conclusions.
-Apply our standing implementer authorisation. Escalate consequential uncertainties and decisions, but do not seek repeated permission to perform the research already commissioned. Proceed.
-```
+> Saving Grace has landed. You are authorised to commission the two attached research undertakings: Operation Ancestral Debt; Operation Clockwork — Follow-up. Launch separate research sessions. They may proceed in parallel, coordinating their findings with one another and drawing upon the existing Wayfinder, Keystone, Crossroads, Canary and Shattered Glass research.
+>
+> Before undertaking new research, recover the relevant existing findings and establish what genuinely remains to be investigated. Avoid duplication.
+>
+> Ensure both sessions understand our current architectural direction, particularly the ongoing Charter lifecycle provision undertaking and our intention to evolve Core towards generic, definition-driven execution.
+>
+> Neither investigation is to interrupt the ongoing implementation or release qualification work. Relay consequential findings to active implementation sessions where appropriate.
+>
+> The commissions authorise research and its publication through the existing Wayfinder contribution process. They do not authorise product implementation, additional release prerequisites, new governance machinery or premature technology commitments.
+>
+> Preserve the distinction between observed facts, historical evidence, candidate explanations, architectural decisions and proposed remediations. ...
+>
+> Have both sessions challenge their findings through appropriate research and review lenses before presenting their conclusions.
+>
+> Apply our standing implementer authorisation. Escalate consequential uncertainties and decisions, but do not seek repeated permission to perform the research already commissioned. Proceed.
 
-## The commission
+## The commission, as relayed
 
 ### Operation Clockwork — Follow-up
 
@@ -294,14 +300,16 @@ commitments unless the Operator explicitly revises them.
 
 The dispatcher added its own account of the state of the work on 22 December,
 marked "verify at source; it may be stale". It is the dispatcher's, not the
-Operator's. In summary: Core `main` at `fc3e5231` or later with eight P0
-fixes merged and Core pull request 8446 in review; Charter's latest release
-`service-v0.1.0-rc.7`, composition without levels (S2) in implementation, and
-lifecycle provision in Charter pull request 845 as a draft; Open Packs at
+Operator's. In summary: Core `main` at `fc3e5231` or later with eight fixes
+the dispatcher calls P0 merged and Core pull request 8446 in review;
+Charter's latest release `service-v0.1.0-rc.7`, "composition without levels
+(S2)" in implementation ("S1" and "S2" are the dispatcher's names for two
+Charter contract changes), and lifecycle provision in Charter pull request
+845 as a draft; Open Packs at
 `v0.3.0`; the Crossroads curation and the ruling of 22 December in Wayfinder;
 Operation Ancestral Debt commissioned in parallel; four active sessions not
 to be interrupted, findings for them to go through the dispatcher; the
 Orchestrator repository to be attached read-only; publication by a draft pull
-request through the Custodian Lab's lander; released 4.0.0rc9 as the
+request through that lab's lander; released 4.0.0rc9 as the
 instrument, in a governed Op. What the research session found at source is on
 [the record's first page](./README.md).

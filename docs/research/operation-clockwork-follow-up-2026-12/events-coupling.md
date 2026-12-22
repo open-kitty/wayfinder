@@ -18,7 +18,7 @@ related:
   - plans/open-decisions
 audience:
   - profile: architect
-    guidance_text: The hypothesis tested against its opposite. The result separates three steps toward definition-driven execution by what each needs from Events, and states the release-allocation evidence without proposing a gate.
+    guidance_text: The hypothesis holds. This page grades three steps toward definition-driven execution by what each needs from Events, and states the release-allocation evidence without proposing a gate.
   - profile: kitty-maintainer
     guidance_text: The seam ladder names every point a state move passes in Core and in the Events library, with what each does for a supplied lifecycle.
 ---
@@ -43,7 +43,11 @@ classified, legality decided twice, every door's answer to an unknown state,
 merge and repair, and 863 recorded logs replayed. The status package is
 unchanged since in every file that matters: between `e7ad884e` and
 `fc3e5231` only the review-window stamp changed (`lane_head.py`, 9 lines of
-`transition_pipeline.py`, 13 of `work_package_lifecycle.py`) [Lead: diff].
+`transition_pipeline.py`, 13 of `work_package_lifecycle.py`, and 4 lines of
+re-exports in `status/__init__.py`) [Lead: diff].
+
+Paths on this page are under Core's `src/specify_cli/` unless they begin
+`runtime/` or `kernel/`, which are under `src/`.
 
 What was open is the consequence: **does a step toward definition-driven
 execution need a change on the Events side, and which?** One delegate was
@@ -51,12 +55,28 @@ briefed to argue the opposite reading first and to try to break it: "a
 first, useful step needs no change in Events, and record continuity can
 already be kept independent of lifecycle legality." Its probes ran on Events
 12.0.0 as Core installs it and on a checkout of unreleased 13.0.0
-(`2cc55e8e`). The session lead re-ran two of the four probe sets and got the
-saved transcripts.
+(`2cc55e8e`). The research session re-ran two of the four probe sets, the fold
+and the write function, and got the saved transcripts; both re-runs are
+kept.
 
-Labels: **[Probe]** run in this follow-up, transcript kept; **[Lead]** re-run
-or re-read by the session lead; **[Read]** source reading; **[Prior]**
-recovered.
+Three of the results below were first shown by Crossroads' experiment on
+Events and are marked prior: a state name outside the enum is refused at
+decode; the inner fold takes foreign names; one foreign row blocks the whole
+Mission. Crossroads also corrected its own trace on one point, which stands:
+the fold that takes foreign names does not stand under Core's decisions as a
+whole, because the snapshot Core materialises goes through the entry that
+checks names.
+
+Labels: **[Probe]** a library probe run in this follow-up, transcript kept;
+**[Run]** observed in a journey ([journeys](./journeys.md)); **[Lead]**
+re-run or re-read by the research session itself; **[Read]** source reading;
+**[Prior]** recovered.
+
+"The ten" on this page are the ten names of the Events library's lane enum
+at 12.0.0: the nine lanes of the work-package lifecycle and `genesis`, the
+state of a work package before its tasks are finalised. Core's own machine
+has eleven state classes, the ten and one for an uninitialised unit. "The
+fold" is the function that turns the status log into current state.
 
 ## 2. Who decides, records, folds and presents
 
@@ -64,7 +84,7 @@ recovered.
 |---|---|---|
 | Decides whether a move is legal | **Core**, from lane names in code | `status/wp_state.py`, through the one door `status/transition_pipeline.py::prepare_transition` |
 | Decides whether the row is marked `force` on a backward `move-task` | **Events' copy of Core's table**, asked by Core | `cli/commands/agent/tasks_transition_core.py::_wire_contract_allows_force_free` calls `spec_kitty_events.validate_transition` [Lead] |
-| Owns the lane vocabulary | **Events**: Core derives its authorable lanes from the library's enum ("the lane authority") | `status_lanes.py:17-28` [Lead] |
+| Owns the lane vocabulary | **Events**: Core derives its authorable lanes from the library's enum; Core's module says the package "is the lane authority" | `status_lanes.py:3`, derivation at `:17-28` [Lead] |
 | Records | **Core**: a locked, whole-file append to `status.events.jsonl` | `status/store.py`, `kernel/event_log_append.py` |
 | Folds the record into state | **Events**: Core's reducer calls `diary.reduce_parsed` and `status.reduce` | `status/reducer.py` |
 | Reads the folded state back to decide the next move, readiness, acceptance and consolidation | **Core** | the projection feeds execution |
@@ -73,10 +93,13 @@ recovered.
 So the dependency runs both ways. Core takes its vocabulary and its fold
 from Events; Events' edge table is, in its own words, a "read-side mirror"
 of "core's lane machine" at a pinned Core commit
-(`spec_kitty_events/status.py`, 12.0.0) [Lead]. The direction is that Events
-"records, and keeps the record consistent" and holds no authority over
-transitions; Events' own compatibility notes for 13.0.0 call the validation
-it still holds "a remnant due for retirement".
+(`spec_kitty_events/status.py`, 12.0.0) [Lead]. Events' own compatibility
+notes for 13.0.0 say "Events records outcomes and keeps the record
+consistent; it does not decide which Mission transitions are legitimate",
+and call the validation the library still holds "a remnant due for
+retirement". In Wayfinder the same split is the substance of ADR-0008, which
+is Proposed, and of the direction of 18 December, which the reference marks
+decided.
 
 ## 3. Three steps, and what each needs from Events
 
@@ -86,27 +109,31 @@ incumbent. The full ladder, one row per point a move passes, is in
 
 | Step | Needs no change in Events? | Is continuity independent of legality? |
 |---|---|---|
-| **A. The incumbent lifecycle, same names and edges, supplied as a definition and interpreted by Core** | **Yes**, on 12.0.0 and 13.0.0. Every Events point passes. The refusals are Core's own: its loader rejects a declared lifecycle | Not exercised: the names are the incumbent's |
+| **A. The incumbent lifecycle, same names and edges, supplied as a definition and interpreted by Core** | **Yes**, on 12.0.0 and 13.0.0, because it changes no recorded row. The refusals are Core's own: its loader rejects a declared lifecycle. One accommodation remains: on 12.0.0 two edges the shipped lifecycle file declares as ordinary, `in_progress` to `planned` and `approved` to `planned`, are still written `force: true` | Not exercised: the names are the incumbent's |
 | **B. The same state names with other edges or guards** | **Yes, with named restrictions.** Nothing in the library on Core's path refuses such a row: the fold checks neither edges nor terminality [Probe] | **No, on 12.0.0 as pinned**, in two places (section 4) |
-| **C. Other state names** | **No.** The row decoder refuses, on 12.0.0 and equally on 13.0.0 [Probe] [Lead]; the vocabulary contract forbids the emission. It holds only as a record private to Core (section 6) | Yes for the inner fold on rows already parsed, where continuity is equality of two tokens; two slot rules then leave wrong values |
+| **C. State names outside the ten** | **No.** The row decoder refuses, on 12.0.0 and equally on 13.0.0 [Prior] [Probe] [Lead]; the vocabulary contract forbids the emission. It holds only as a record private to Core (section 6) | Yes for the inner fold on rows already parsed, where continuity is equality of two tokens [Prior] [Probe]; two slot rules then leave wrong values |
 
-**The hypothesis, refined.** A first definition-driven step of kind A, and a
-step of kind B with its restrictions accepted, need nothing from Events and
-leave Core's pin where it is. An event-related change becomes necessary at
-two points only: for continuity that does not depend on what a move means
-(done in 13.0.0, unreleased), and for any state name outside the ten
-(done nowhere).
+**The hypothesis holds, and this is its grading.** The only step that needs
+nothing from Events is a restatement of the incumbent, which changes no
+recorded row and delivers neither of the two properties the direction asks
+of the record: state names as open identifiers, and a reference to the
+executable definition. Step B can be recorded on the present library. It
+cannot be read correctly: Core's acceptance reads the claim and verdict
+slots the fold writes by lane name, and continuity on 12.0.0 depends on a
+lane-named ranking. Of the changes B needs on the Events side, one exists,
+in unreleased 13.0.0; the slot and ordering rules are in no version. Step C
+needs a change of contract.
 
 The restrictions of step B [Probe unless marked]:
 
 | # | Restriction | Sits in | Removed by |
 |---|---|---|---|
-| b1 | The fold ranks a rejection-shaped row by lane name | Events 12.0.0 | Already in unreleased 13.0.0 |
-| b2 | `force` comes from Events' copy of the incumbent table. A backward edge the definition allows and the table lacks is recorded as forced, and a forced row is never dropped by the fold | Core's call into Events | Core alone |
-| b3 | Claim and verdict slots are written by lane name (`planned` to `claimed`; exits from `in_review`). Core's acceptance reads both | Events, both versions | Not in 13.0.0 |
-| b4 | Under clock skew, departures other than from `approved` are dropped | Events, both versions | Not in 13.0.0 |
-| b5 | `move-task` expands a move along a hard-coded forward order: an authored direct edge `in_progress` to `done` is planned as four rows | Core (`tasks_finalize_validation.py`) | Core alone |
-| b6 | Core's readers assume meanings from names: "approved and done are reached only through a passed review", acceptable endings, dependency readiness, the fork check's notion of backward | Core | Core alone |
+| r1 | The fold ranks a rejection-shaped row by lane name | Events 12.0.0 | Already in unreleased 13.0.0 |
+| r2 | `force` comes from Events' copy of the incumbent table. A backward edge the definition allows and the table lacks is recorded as forced, and a forced row is never dropped by the fold | Core's call into Events | Core alone; the worklist's deferred entry keeps the forcing until Core adopts Events 13 |
+| r3 | Claim and verdict slots are written by lane name (`planned` to `claimed`; exits from `in_review`). Core's acceptance reads both | Events, both versions | Not in 13.0.0. An annotation row can carry the claim [Probe]; nothing was shown for the verdict |
+| r4 | Under clock skew, departures other than from `approved` are dropped | Events, both versions | Not in 13.0.0 |
+| r5 | `move-task` expands a move along a hard-coded forward order: an authored direct edge `in_progress` to `done` is planned as four rows | Core (`tasks_finalize_validation.py`) | Core alone |
+| r6 | Core's readers assume meanings from names: `approved` and `done` as "Lanes a work package reaches only through a passed review" (`status_lanes.py`), acceptable endings, dependency readiness, the fork check's notion of backward | Core | Core alone |
 
 ## 4. Is record continuity independent of lifecycle legality?
 
@@ -129,19 +156,27 @@ So the fold Core uses does not adjudicate edges, which is why 7,458 of
 fold [Prior]. It is not neutral either:
 
 - **On 12.0.0 it ranks by what a move means.** A stale, unforced
-  `in_review` to `planned` row reopens a unit that is `done` [Probe].
-  Corrected in 13.0.0.
-- **The exemption from continuity is set from a legality answer** (b2).
-- **Continuity is decided on wall-clock order.** Through Core's own write
-  function, a legal move appended after a predecessor stamped by a clock
-  running ahead is recorded and returned as a success, and the state does not
-  change; on 12.0.0 nothing says so [Probe] [Lead: re-run]. The fold repairs
-  this for departures from `approved` only. Core's own project notes state
-  the rule ("a non-approval transition minted on a clock behind the event it
-  follows still sorts before that event") and place the remedy after general
-  availability; the probe shows the consequence at the write door. It does
-  not depend on any step above. Run on a bare scratch Mission through
-  `emit_status_transition`, not through `move-task`.
+  `in_review` to `planned` row reopens a unit that is `done` [Probe]. This
+  is the rollback exemption. The direction of 18 December had it removed,
+  which 13.0.0 does; the interim risk on the pinned version was accepted.
+- **The exemption from continuity is set from a legality answer** (r2).
+
+A third property is not about legality and is recorded here because it
+decides what "continuity" can mean for any lifecycle. **Continuity is
+decided on wall-clock order.** Through Core's own write function, a legal
+move appended after a predecessor stamped by a clock running ahead is
+recorded and returned as a success, and the state does not change; the
+write function says nothing on 12.0.0 [Probe] [Lead: re-run, transcript
+kept]. The fold repairs this for departures from `approved` only. **This is
+not new.** It is the residual that Core's own decision record on ordering
+names: "a non-approval transition minted on a clock behind the event it
+follows still sorts before that event" (Core ADR `2026-02-09-3`, amendment
+of 22 October 2026, at `fc3e5231`), with the remedy placed after general
+availability. Core's `agent status validate` is written to flag the shape as
+a warning (`status/validate.py`, read and not run). The probe adds only the
+view from the write function. It was run on a bare scratch Mission with a
+hand-stamped predecessor, through `emit_status_transition` and not through
+`move-task`.
 
 **What a fold would need from a definition for step C: nothing.** Not the
 terminal set, which it does not enforce. What it lacks is on the row, and no
@@ -165,8 +200,8 @@ or an undo for the fork check.
 | Recorded and not applied (clock skew) | the row; state unchanged; the command reported success | the fold |
 | Work continued while governance was unavailable (`report`) | no trace in the status log or the Mission's event file [Run] | — |
 
-Against the open decision on "the representation of a progression fact, an
-override and a refusal", the present record cannot represent: a refusal; a
+Against the open decision on "The representation of a progression fact, of
+an override and of a refusal", the present record cannot represent: a refusal; a
 guard evaluation, passed or failed, which matters once a guard entry may be
 non-blocking; an override as distinct from a mark; which named transition
 was taken, where a row holds only a pair of states; a state outside the ten;
@@ -175,8 +210,9 @@ conflict and its resolution; which row a row follows.
 
 Undertaking-level facts are outside the event record altogether. Acceptance
 and landing are fields of `meta.json`; Core has no Mission completion or
-closure event [Lead: search of `src/`]; the completion of a Mission without
-work packages is in clone-local run state.
+closure event [Lead: search of `src/`]. For a Mission without work packages
+the only tracked trace of completion is the line of the `next` call that
+answered `terminal`; the run's completion event is in clone-local state.
 
 ## 6. Step C without an Events change, and what each way costs
 
@@ -207,7 +243,7 @@ still open to change under the same number.
 
 | Change | Forced by | Bump | Existing logs | Older readers | In flight, across an upgrade | Acceptance and consolidation |
 |---|---|---|---|---|---|---|
-| None | step A | — | unaffected | unaffected | unaffected | unaffected |
+| None | step A | — | unaffected | unaffected; two ordinary edges still appear forced on 12.0.0 | unaffected | unaffected |
 | None, Core keeps asking the validator | step B as it stands | — | unaffected | degrade: ordinary moves appear forced | unaffected | degrade: force discounts and slots misread |
 | Adopt 13.0.0 as written | step B, if neutral continuity is wanted | major, already declared | unaffected: all sampled logs fold the same [Prior] | one fork reads differently on 12.x and 13.x clones | degrades while clones are on different majors | Events reports Core test failures if Core also stops forcing; not re-run |
 | Lane fields open at decode | step C, on the lane-row route | **major** | unaffected | **break**: one such row makes the Mission unreadable, and repair refuses | unaffected unless the Mission declares other states | break in Core until its readers know the definition |
@@ -257,16 +293,18 @@ What would have to move, if someone chose each step:
 
 **No step toward definition-driven execution that this page describes is
 needed for 4.0.0, and none is proposed as a gate.** Step A changes no
-release allocation. The first step that does is neutral continuity, and it
-coincides with a decision Wayfinder already holds open.
+release allocation and no recorded row. The first step that changes either
+is neutral continuity, and it coincides with a decision Wayfinder already
+holds deferred, where the Architect's selection was to accept the interim
+risk with no new work until Core adopts Events 13.
 
 ## 10. Findings, classified
 
 | # | Finding | Class |
 |---|---|---|
-| E1 | A legal move appended after a future-stamped predecessor is recorded, reported as success and not applied; only departures from `approved` are repaired | Demonstrated defect of the incumbent, on 12.0.0 and 13.0.0; the ordering rule is documented in Core as a known limitation |
-| E2 | On 12.0.0 a stale unforced rejection-shaped row reopens a `done` unit | Demonstrated defect on the pinned version; corrected in unreleased 13.0.0 |
-| E3 | Events refuses a state name outside the enum at decode; 13.0.0 did not change it | Confirmed limitation |
+| E1 | A legal move appended after a future-stamped predecessor is recorded, reported as success and not applied; only departures from `approved` are repaired | Confirmed limitation: the residual named in Core's ordering decision, re-observed at the write function on 12.0.0. The 13.0.0 run put Core on a library its pin excludes |
+| E2 | On 12.0.0 a stale unforced rejection-shaped row reopens a `done` unit | Confirmed limitation of the pinned version, shown in the library's fold on a hand-built history and not through a Core command: on 12.0.0 `move-task` writes rejections forced. It is the rollback exemption, removed in unreleased 13.0.0 by the direction of 18 December, the interim risk accepted |
+| E3 | Events refuses a state name outside the enum at decode; 13.0.0 did not change it | Confirmed limitation [Prior, re-probed on both versions] |
 | E4 | The fold checks neither edges nor terminality | Confirmed property; it is what lets step B record |
 | E5 | Four lane-named rules remain in the 13.0.0 fold | Confirmed limitation |
 | E6 | Core marks `force` from Events' table, and forced rows cannot be dropped | The forcing is a deliberate transition accommodation (direction of 18 December: retain it for now); its effect under step B is a confirmed limitation |
@@ -289,3 +327,6 @@ coincides with a decision Wayfinder already holds open.
 - The delegate that produced the ladder was briefed by this session; the
   lead re-ran two probe sets and re-read the sites cited as [Lead]. That is
   a check, not independent corroboration.
+- An earlier draft of this page said the consequence of the coupling was
+  "narrower than the hypothesis". The opposed review showed that reading to
+  be an effect of how the steps were drawn; section 3 was rewritten.
