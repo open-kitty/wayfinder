@@ -1,6 +1,6 @@
 ---
 title: "Operation Crossroads: the dispositions of 22 December 2026 and the curation commission, as relayed"
-description: "The handover written by [the Architect's delegate] after Crossroads: Q1 and Q2 disposed, Q3 to Q11 given handling directions, the qualification correction, and the curation commission. With the Architect's rulings of the same day on Charter #434."
+description: "After Crossroads, as relayed: Q1 and Q2 disposed, Q3 to Q11 handling directions, the qualification correction, the curation commission and the rulings on Charter #434."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Context

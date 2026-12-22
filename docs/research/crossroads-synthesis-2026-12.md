@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Crossroads: a synthesis for implementors"
-description: "What Operation Crossroads found about supplying and consuming lifecycle definitions after Saving Grace: findings, their strength and limits, recoverable capital, corrections, and what the Architect has disposed. Evidence, not guidance."
+description: "What Operation Crossroads found on supplying and consuming lifecycle definitions after Saving Grace: findings, limits, capital and dispositions. Evidence, not guidance."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Context

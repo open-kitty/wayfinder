@@ -1,6 +1,6 @@
 ---
 title: "Operation Crossroads curated into the reference"
-description: "The findings of Operation Crossroads and the dispositions of 22 December reconciled with the reference: the supply, consumption and recording chain, the next work, the qualification correction, and a synthesis for implementors."
+description: "Operation Crossroads and the dispositions of 22 December reconciled with the reference: the definition chain, the next work, the qualification correction, a synthesis."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Changelog
