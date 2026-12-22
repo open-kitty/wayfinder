@@ -396,6 +396,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-22 Operation Ancestral Debt', 'changelog/2026-12-22-operation-ancestral-debt'),
     page('2026-12-22 Clockwork follow-up', 'changelog/2026-12-22-operation-clockwork-follow-up'),
     page('2026-12-22 Shared label taxonomy', 'changelog/2026-12-22-shared-label-taxonomy'),
     page('2026-12-22 Crossroads: worklist homes', 'changelog/2026-12-22-crossroads-worklist-homes'),
