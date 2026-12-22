@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-22 — Common Ground: a candidate anti-pattern on how decisions are put, and a pointer for agents](./2026-12-22-common-ground-decision-solicitation.md)
 - [2026-12-22 — After Operation Ancestral Debt: catalogue evidence, one candidate observation and one source record](./2026-12-22-ancestral-debt-follow-up.md)
 - [2026-12-22 — Operation Ancestral Debt: the genealogy of what Saving Grace removed](./2026-12-22-operation-ancestral-debt.md)
 - [2026-12-22 — Operation Clockwork, follow-up: the surviving execution machinery and its boundaries](./2026-12-22-operation-clockwork-follow-up.md)
