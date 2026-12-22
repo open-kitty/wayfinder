@@ -31,8 +31,7 @@ This page is for people evolving Charter, Open Packs or Core. It says what
 [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md)
 found, how far each finding reaches, and where its evidence is. The record
 itself is about 20,000 lines of pages and evidence, with some 400 probe
-files. This page does
-not replace it. Links to it are pinned to `2e57a94`, the head of
+files. This page does not replace it. Links to it are pinned to `2e57a94`, the head of
 [Wayfinder pull request 136](https://github.com/open-kitty/wayfinder/pull/136)
 when this page was written. That pull request was still a draft and had
 not been merged.
@@ -95,17 +94,17 @@ records and does not yet act on.
    Type id. 19 step names have built-in checks. Twelve of them ask for a
    fixed file that Core does not look for unless the definition declares it.
    So a legitimate definition with a step called `publish` or `design` can
-   be held indefinitely **[Run]** for `publish`; for `design`, by one
-   runner's account, with no transcript kept. A step named `implement`
+   be held indefinitely. For `publish` this was run **[Run]**; for `design`
+   it rests on one runner's account, with no transcript kept. A step named `implement`
    turns on the whole work-package mode. Without work packages, acceptance
    is refused unless a step is named `review`, a blocking output is
    declared and every step is complete. No such Mission has been shown
-   accepted **[Run, Read]**. This is the
-   incumbent's behaviour. It is not intended general-purpose semantics.
+   accepted **[Run, Read]**. This is the incumbent's behaviour. It is not
+   intended general-purpose semantics.
 2. **The recorded definition's digest is written and never compared.** An
    edit to the recorded prompt or to a blocking output takes effect with no
-   notice **[Run]**; nothing compares the digest **[Read]**. That is different from an authorised change of
-   definition, which the
+   notice **[Run]**; nothing compares the digest **[Read]**. That is
+   different from an authorised change of definition, which the
    [rulings of 21 December](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)
    allow.
 3. **The work-package lifecycle is fixed in code.** A definition that names
@@ -124,8 +123,8 @@ records and does not yet act on.
    it.** Of 32,107 moves in Core's own 863 logs, Events' published
    transition contract would not accept 7,458. Of those, 7,181 are moves
    Events cannot represent, 6,743 of them lacking only one key, and 277
-   are refused by Events' rules. All 863 logs fold all the same **[Run]**. Core
-   asks Events' legality check one thing: whether to mark a backward move
+   are refused by Events' rules. All 863 logs fold all the same **[Run]**.
+   Core asks Events' legality check one thing: whether to mark a backward move
    as `force`. It never refuses a move on that answer **[Read]**. So the
    7,458 are not shown to be illegal. And `force` mixes "an override was
    authorised" with "a checker said no", so it is not evidence of an
@@ -249,7 +248,7 @@ Some were found by the session, others by the opposed reviewer or by
 delegates. Two verifiers found eight errors that would have changed a
 reader's conclusion, one of them also among the nine
 ([hub, section 5](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md#5-corrections-made-during-the-work)).
-Three of them matter for anyone reading the earlier record:
+Three corrections matter for anyone reading the earlier record:
 
 - The Orchestrator's Missions are refused at acceptance for **one** cause:
   a single identity recorded for implementer and reviewer. The Orchestrator
