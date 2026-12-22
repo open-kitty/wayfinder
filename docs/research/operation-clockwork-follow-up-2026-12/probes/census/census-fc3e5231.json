@@ -1,0 +1,2836 @@
+{
+ "deciding_sites": [
+  "mission_runtime/artifacts.py:342\tstep\ttasks\tdict_key",
+  "mission_runtime/artifacts.py:365\ttype_or_step\tresearch\tdict_key",
+  "mission_runtime/artifacts.py:567\tstep\ttasks\tcompare",
+  "mission_runtime/claim_commit.py:103\tlane_attr\tLane.CLAIMED\tcompare",
+  "mission_runtime/lifecycle_phase.py:265\tlane_str\tdone\tcompare",
+  "mission_runtime/resolution.py:411\tstep\tspecify\tset_member",
+  "mission_runtime/resolution.py:412\ttype_or_step\tplan\tset_member",
+  "mission_runtime/resolution.py:413\tstep\tanalyze\tset_member",
+  "mission_runtime/resolution.py:414\tstep\ttasks\tset_member",
+  "mission_runtime/resolution.py:415\tstep\ttasks_outline\tset_member",
+  "mission_runtime/resolution.py:416\tstep\ttasks_packages\tset_member",
+  "mission_runtime/resolution.py:417\tstep\ttasks_finalize\tset_member",
+  "mission_runtime/resolution.py:418\tstep\taccept\tset_member",
+  "mission_runtime/resolution.py:832\tstep\timplement\tcompare",
+  "mission_runtime/resolution.py:837\tstep\timplement\tcompare",
+  "mission_runtime/resolution.py:865\tlane_str\tuninitialized\tcompare",
+  "mission_runtime/resolution.py:967\tlane_str\tuninitialized\tcompare",
+  "mission_runtime/resolution.py:1007\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "mission_runtime/resolution.py:1007\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "mission_runtime/resolution.py:1055\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "mission_runtime/resolution.py:1055\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "mission_runtime/resolution.py:1068\tstep\timplement\tcompare",
+  "mission_runtime/resolution.py:1075\tstep\treview\tcompare",
+  "runtime/next/_internal_runtime/engine.py:246\tlane_str\tblocked\tcompare",
+  "runtime/next/decision.py:294\tlane_attr\tLane.DONE\tcompare",
+  "runtime/next/decision.py:296\tlane_attr\tLane.APPROVED\tcompare",
+  "runtime/next/decision.py:300\tstep\treview\tcompare",
+  "runtime/next/decision.py:587\tstep\timplement\tcompare",
+  "runtime/next/decision.py:593\tstep\treview\tcompare",
+  "runtime/next/decision.py:600\tlane_str\tdone\tcompare",
+  "runtime/next/discovery.py:51\tlane_attr\tLane.CLAIMED\tset_member",
+  "runtime/next/discovery.py:51\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "runtime/next/discovery.py:51\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "runtime/next/discovery.py:51\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "runtime/next/discovery.py:145\tlane_attr\tLane.GENESIS\tcompare",
+  "runtime/next/discovery.py:148\tlane_attr\tLane.PLANNED\tcompare",
+  "runtime/next/next_invocation_lifecycle.py:150\tstep\timplement\tset_member",
+  "runtime/next/next_invocation_lifecycle.py:150\tstep\treview\tset_member",
+  "runtime/next/prompt_builder.py:66\tstep\timplement\tcompare",
+  "runtime/next/prompt_builder.py:66\tstep\treview\tcompare",
+  "runtime/next/prompt_builder.py:170\tstep\treview\tcompare",
+  "runtime/next/prompt_builder.py:228\tstep\timplement\tcompare",
+  "runtime/next/prompt_builder.py:340\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge.py:304\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge.py:304\tstep\treview\tcompare",
+  "runtime/next/runtime_bridge.py:696\tlane_attr\tLane.GENESIS\tcompare",
+  "runtime/next/runtime_bridge.py:696\tlane_attr\tLane.PLANNED\tcompare",
+  "runtime/next/runtime_bridge_cores.py:241\ttype_or_step\tresearch\tcompare",
+  "runtime/next/runtime_bridge_cores.py:391\ttype_or_step\tresearch\tcompare",
+  "runtime/next/runtime_bridge_cores.py:553\tstep\ttasks_outline\tset_member",
+  "runtime/next/runtime_bridge_cores.py:553\tstep\ttasks_packages\tset_member",
+  "runtime/next/runtime_bridge_cores.py:553\tstep\ttasks_finalize\tset_member",
+  "runtime/next/runtime_bridge_cores.py:689\tstep\ttasks_outline\tcompare",
+  "runtime/next/runtime_bridge_cores.py:691\tstep\ttasks_packages\tcompare",
+  "runtime/next/runtime_bridge_cores.py:719\tstep\ttasks_outline\tcompare",
+  "runtime/next/runtime_bridge_cores.py:721\tstep\ttasks_packages\tcompare",
+  "runtime/next/runtime_bridge_cores.py:729\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge_cores.py:795\tstep\tspecify\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:796\ttype_or_step\tplan\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:797\ttype_or_step\tresearch\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:798\tstep\ttasks\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:800\tstep\tscoping\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:801\tstep\tmethodology\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:802\tstep\tgathering\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:803\tstep\tsynthesis\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:804\tstep\toutput\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:805\tstep\tdiscover\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:806\tstep\taudit\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:807\tstep\tdesign\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:808\tstep\tgenerate\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:809\tstep\tvalidate\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:810\tstep\tpublish\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:813\tstep\timplement\tset_member",
+  "runtime/next/runtime_bridge_cores.py:813\tstep\treview\tset_member",
+  "runtime/next/runtime_bridge_cores.py:824\tstep\tspecify\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:825\ttype_or_step\tplan\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:826\ttype_or_step\tresearch\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:827\tstep\ttasks\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:828\tstep\ttasks_outline\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:829\tstep\ttasks_packages\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:830\tstep\ttasks_finalize\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:831\tstep\tscoping\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:832\tstep\tmethodology\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:833\tstep\tsynthesis\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:834\tstep\toutput\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:835\tstep\tdiscover\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:836\tstep\taudit\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:837\tstep\tdesign\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:838\tstep\tgenerate\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:839\tstep\tvalidate\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:840\tstep\tpublish\tdict_key",
+  "runtime/next/runtime_bridge_cores.py:848\tstep\ttasks\tcompare",
+  "runtime/next/runtime_bridge_cores.py:848\tstep\ttasks_outline\tcompare",
+  "runtime/next/runtime_bridge_cores.py:848\tstep\ttasks_packages\tcompare",
+  "runtime/next/runtime_bridge_cores.py:1125\tstep\taccept\tset_member",
+  "runtime/next/runtime_bridge_cores.py:1125\tlane_str\tdone\tset_member",
+  "runtime/next/runtime_bridge_decision_mapping.py:416\tlane_attr\tLane.CANCELED\tcompare",
+  "runtime/next/runtime_bridge_decision_mapping.py:591\tstep\taccept\tcompare",
+  "runtime/next/runtime_bridge_decision_mapping.py:591\tlane_str\tdone\tcompare",
+  "runtime/next/runtime_bridge_guards.py:152\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge_guards.py:164\tlane_attr\tLane.UNINITIALIZED\tcompare",
+  "runtime/next/runtime_bridge_guards.py:164\tlane_attr\tLane.GENESIS\tcompare",
+  "runtime/next/runtime_bridge_guards.py:164\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "runtime/next/runtime_bridge_guards.py:164\tlane_attr\tLane.APPROVED\tcompare",
+  "runtime/next/runtime_bridge_guards.py:165\tstep\treview\tcompare",
+  "runtime/next/runtime_bridge_io.py:1129\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge_io.py:1129\tstep\treview\tcompare",
+  "runtime/next/runtime_bridge_query.py:139\tlane_str\tdone\tcompare",
+  "runtime/next/runtime_bridge_query.py:239\tstep\timplement\tcompare",
+  "runtime/next/runtime_bridge_query.py:252\tlane_str\tdone\tcompare",
+  "runtime/next/runtime_bridge_query.py:264\tstep\timplement\tcompare",
+  "specify_cli/acceptance/__init__.py:153\tlane_str\tin_review\tdict_key",
+  "specify_cli/acceptance/__init__.py:154\tlane_str\tblocked\tdict_key",
+  "specify_cli/acceptance/__init__.py:155\tlane_str\tcanceled\tdict_key",
+  "specify_cli/acceptance/__init__.py:689\tlane_str\tcanceled\tcompare",
+  "specify_cli/acceptance/matrix.py:1284\tlane_str\tapproved\tcompare",
+  "specify_cli/acceptance/matrix.py:1284\tlane_str\tdone\tcompare",
+  "specify_cli/acceptance/matrix.py:1291\tlane_str\tapproved\tcompare",
+  "specify_cli/acceptance/non_wp_runtime.py:80\tstep\treview\tcompare",
+  "specify_cli/acceptance/summary_core.py:36\tlane_str\tin_progress\tset_member",
+  "specify_cli/acceptance/summary_core.py:36\tlane_str\tfor_review\tset_member",
+  "specify_cli/acceptance/summary_core.py:112\tlane_str\tcanceled\tcompare",
+  "specify_cli/acceptance/summary_core.py:247\ttype_or_step\tresearch\tcompare",
+  "specify_cli/agent_utils/status.py:189\tlane_attr\tLane.PLANNED\tdict_key",
+  "specify_cli/agent_utils/status.py:189\tlane_attr\tLane.CLAIMED\tdict_key",
+  "specify_cli/agent_utils/status.py:189\tlane_attr\tLane.IN_PROGRESS\tdict_key",
+  "specify_cli/agent_utils/status.py:189\tlane_attr\tLane.IN_REVIEW\tdict_key",
+  "specify_cli/agent_utils/status.py:190\tlane_attr\tLane.FOR_REVIEW\tdict_key",
+  "specify_cli/agent_utils/status.py:190\tlane_attr\tLane.APPROVED\tdict_key",
+  "specify_cli/agent_utils/status.py:190\tlane_attr\tLane.DONE\tdict_key",
+  "specify_cli/agent_utils/status.py:190\tlane_attr\tLane.BLOCKED\tdict_key",
+  "specify_cli/agent_utils/status.py:190\tlane_attr\tLane.CANCELED\tdict_key",
+  "specify_cli/agent_utils/status.py:206\tstep\treview\tcompare",
+  "specify_cli/agent_utils/status.py:221\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/agent_utils/status.py:225\tstep\treview\tcompare",
+  "specify_cli/agent_utils/status.py:236\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/agent_utils/status.py:249\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/agent_utils/status.py:249\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/agent_utils/status.py:335\tstep\treview\tcompare",
+  "specify_cli/agent_utils/status.py:447\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/agent_utils/status.py:455\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/agent_utils/status.py:470\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/analysis_inputs.py:50\tstep\ttasks\tcompare",
+  "specify_cli/analysis_report.py:248\tstep\tcharter\tset_member",
+  "specify_cli/audit/classifiers/status_json.py:229\tlane_str\tdone\tcompare",
+  "specify_cli/cli/commands/__init__.py:501\tstep\taccept\tdict_key",
+  "specify_cli/cli/commands/__init__.py:505\tstep\tcharter\tdict_key",
+  "specify_cli/cli/commands/__init__.py:511\tstep\timplement\tdict_key",
+  "specify_cli/cli/commands/__init__.py:514\tstep\tspecify\tdict_key",
+  "specify_cli/cli/commands/__init__.py:515\ttype_or_step\tplan\tdict_key",
+  "specify_cli/cli/commands/__init__.py:516\tstep\ttasks\tdict_key",
+  "specify_cli/cli/commands/__init__.py:536\ttype_or_step\tresearch\tdict_key",
+  "specify_cli/cli/commands/__init__.py:537\tstep\treview\tdict_key",
+  "specify_cli/cli/commands/__init__.py:551\tstep\tretrospect\tdict_key",
+  "specify_cli/cli/commands/agent/context.py:47\tstep\tspecify\tset_member",
+  "specify_cli/cli/commands/agent/context.py:48\ttype_or_step\tplan\tset_member",
+  "specify_cli/cli/commands/agent/context.py:49\tstep\ttasks\tset_member",
+  "specify_cli/cli/commands/agent/context.py:50\tstep\ttasks_outline\tset_member",
+  "specify_cli/cli/commands/agent/context.py:51\tstep\ttasks_packages\tset_member",
+  "specify_cli/cli/commands/agent/context.py:52\tstep\ttasks_finalize\tset_member",
+  "specify_cli/cli/commands/agent/finalization_eligibility.py:57\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/cli/commands/agent/mission_feature_resolution.py:61\ttype_or_step\tplan\tdict_key",
+  "specify_cli/cli/commands/agent/mission_feature_resolution.py:62\tstep\ttasks\tdict_key",
+  "specify_cli/cli/commands/agent/mission_finalize_bootstrap.py:697\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/mission_finalize_bootstrap.py:697\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/cli/commands/agent/mission_finalize_planning_pin.py:133\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/mission_finalize_validation.py:83\ttype_or_step\tresearch\tcompare",
+  "specify_cli/cli/commands/agent/mission_setup_plan.py:430\ttype_or_step\tresearch\tcompare",
+  "specify_cli/cli/commands/agent/status.py:319\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/status.py:522\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/status.py:532\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks.py:1168\tstep\ttasks\tdict_key",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:80\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:80\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:238\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:331\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:331\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py:331\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/cli/commands/agent/tasks_mark_status.py:117\tlane_str\tdone\tcompare",
+  "specify_cli/cli/commands/agent/tasks_materialization.py:268\tlane_str\tdone\tcompare",
+  "specify_cli/cli/commands/agent/tasks_materialization.py:295\tlane_str\tdone\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:500\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:501\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:502\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:503\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:504\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:505\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:561\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:561\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:652\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:652\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:652\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:783\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:783\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:830\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1930\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1930\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1934\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1934\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1934\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1946\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1946\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:1946\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2007\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2085\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2123\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2123\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2147\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2147\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task.py:2275\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:148\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:148\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:211\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:252\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:272\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:286\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:286\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:290\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:290\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:291\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:291\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:589\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py:620\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_gates.py:646\tlane_str\tblocked\tdict_key",
+  "specify_cli/cli/commands/agent/tasks_move_task_gates.py:1132\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_gates.py:1132\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_gates.py:1646\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:83\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:88\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:88\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:120\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:120\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:179\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:179\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:181\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:310\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:316\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:318\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:318\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:320\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:320\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:340\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:361\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:363\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:363\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:363\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:386\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:386\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:395\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:395\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:395\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:421\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:434\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py:458\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:80\tlane_str\tapproved\tset_member",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:123\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:123\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:257\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:257\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:260\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:1019\tlane_str\tfor_review\tcompare",
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py:1036\tlane_str\tfor_review\tcompare",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:325\tstep\treview\tdict_key",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:339\tstep\treview\tdict_key",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:511\tlane_attr\tLane.UNINITIALIZED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:566\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:579\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py:621\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:123\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:123\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:123\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:128\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:128\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:342\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:342\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:342\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:364\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:364\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:374\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:584\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:754\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:771\tlane_attr\tLane.BLOCKED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:771\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:795\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:833\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:838\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:913\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:1016\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/tasks_transition_core.py:1029\tstep\treview\tdict_key",
+  "specify_cli/cli/commands/agent/workflow.py:2304\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow.py:2306\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow.py:2316\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow.py:2323\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow.py:2323\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:127\tstep\timplement\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:134\tstep\timplement\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:141\tstep\timplement\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:495\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:495\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:499\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:499\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:538\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_cores.py:539\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:797\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:797\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:913\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1265\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1267\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1290\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1993\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1998\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:1998\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2072\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2072\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2144\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2226\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2226\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2226\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/cli/commands/agent/workflow_executor.py:2379\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/cli/commands/consolidate.py:890\tlane_str\tblocked\tdict_key",
+  "specify_cli/cli/commands/implement_claim.py:92\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/cli/commands/implement_claim.py:92\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/cli/commands/implement_cores.py:66\tlane_str\tplanned\tset_member",
+  "specify_cli/cli/commands/implement_cores.py:66\tlane_str\tclaimed\tset_member",
+  "specify_cli/cli/commands/implement_cores.py:66\tlane_str\tclaimed\tset_member",
+  "specify_cli/cli/commands/implement_cores.py:66\tlane_str\tin_progress\tset_member",
+  "specify_cli/cli/commands/next_cmd.py:512\tlane_str\tblocked\tcompare",
+  "specify_cli/cli/commands/profile_invocation.py:165\tlane_str\tdone\tdict_key",
+  "specify_cli/cli/commands/review/_lane_gate.py:44\tlane_str\tdone\tcompare",
+  "specify_cli/cli/step_tracker.py:63\tlane_str\tdone\tcompare",
+  "specify_cli/compat/safety.py:151\tstep\ttasks\tdict_key",
+  "specify_cli/compat/safety.py:154\tstep\tcharter\tdict_key",
+  "specify_cli/compat/safety_modes.py:147\ttype_or_step\tplan\tset_member",
+  "specify_cli/compat/safety_modes.py:150\tstep\tspecify\tset_member",
+  "specify_cli/compat/safety_modes.py:153\tstep\ttasks\tset_member",
+  "specify_cli/consolidation/approved_attestation.py:266\tstep\treview\tdict_key",
+  "specify_cli/consolidation/canceled_attestation.py:92\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/consolidation/canceled_attestation.py:93\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/consolidation/done_bookkeeping.py:39\tlane_str\tplanned\tset_member",
+  "specify_cli/consolidation/done_bookkeeping.py:39\tlane_str\tclaimed\tset_member",
+  "specify_cli/consolidation/done_bookkeeping.py:39\tlane_str\tin_progress\tset_member",
+  "specify_cli/consolidation/done_bookkeeping.py:39\tlane_str\tfor_review\tset_member",
+  "specify_cli/consolidation/done_bookkeeping.py:494\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/consolidation/done_bookkeeping.py:656\tlane_str\tdone\tcompare",
+  "specify_cli/consolidation/done_bookkeeping.py:721\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/consolidation/done_bookkeeping.py:762\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/consolidation/forecast.py:193\tlane_str\tblocked\tdict_key",
+  "specify_cli/consolidation/forecast.py:243\tlane_str\tblocked\tdict_key",
+  "specify_cli/consolidation/no_implementation_attestation.py:202\tstep\treview\tdict_key",
+  "specify_cli/consolidation/planning_lane_scope.py:139\tlane_str\tclaimed\tdict_key",
+  "specify_cli/consolidation/planning_lane_scope.py:139\tlane_str\tapproved\tdict_key",
+  "specify_cli/consolidation/preflight.py:633\tlane_str\tin_review\tcompare",
+  "specify_cli/consolidation/preflight.py:633\tlane_str\tdone\tcompare",
+  "specify_cli/consolidation/preflight.py:634\tlane_str\tapproved\tcompare",
+  "specify_cli/consolidation/retention.py:30\tlane_str\tapproved\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:57\tlane_str\tclaimed\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:57\tlane_str\tin_progress\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:57\tlane_str\tblocked\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:58\tlane_str\tfor_review\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:58\tlane_str\tin_review\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:68\tlane_str\tplanned\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:68\tlane_str\tblocked\tset_member",
+  "specify_cli/consolidation/wp_attribution.py:315\tlane_str\tcanceled\tcompare",
+  "specify_cli/consolidation/wp_evidence.py:340\tlane_str\tapproved\tcompare",
+  "specify_cli/coordination/coherence.py:705\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/coordination/status_transition.py:1298\tlane_attr\tLane.UNINITIALIZED\tcompare",
+  "specify_cli/coordination/status_transition.py:1581\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/core/config.py:39\ttype\tsoftware-dev\tdict_key",
+  "specify_cli/core/config.py:40\ttype_or_step\tresearch\tdict_key",
+  "specify_cli/core/dependency_graph.py:151\tstep\ttasks\tcompare",
+  "specify_cli/core/dependency_graph.py:428\tlane_attr\tLane.GENESIS\tcompare",
+  "specify_cli/core/mission_creation_meta.py:264\ttype\tdocumentation\tcompare",
+  "specify_cli/core/worktree_topology.py:95\tlane_attr\tLane.UNINITIALIZED\tcompare",
+  "specify_cli/decisions/store.py:258\tlane_str\tcanceled\tcompare",
+  "specify_cli/design/authoring.py:29\ttype_or_step\tplan\tdict_key",
+  "specify_cli/design/authoring.py:32\ttype_or_step\tresearch\tdict_key",
+  "specify_cli/design/authoring.py:39\ttype_or_step\tplan\tdict_key",
+  "specify_cli/design/authoring.py:40\ttype_or_step\tresearch\tdict_key",
+  "specify_cli/design/authoring.py:63\ttype_or_step\tresearch\tcompare",
+  "specify_cli/design/authoring.py:81\tstep\ttasks\tcompare",
+  "specify_cli/design/authoring.py:159\ttype_or_step\tplan\tset_member",
+  "specify_cli/design/authoring.py:202\tstep\tspecify\tcompare",
+  "specify_cli/design/authoring.py:204\tstep\ttasks\tcompare",
+  "specify_cli/design/context.py:44\tstep\tspecify\tset_member",
+  "specify_cli/design/context.py:44\ttype_or_step\tplan\tset_member",
+  "specify_cli/design/context.py:44\tstep\ttasks\tset_member",
+  "specify_cli/design/context.py:80\tstep\tspecify\tcompare",
+  "specify_cli/design/context.py:80\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/context.py:204\tstep\ttasks\tcompare",
+  "specify_cli/design/context.py:220\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:97\tstep\tspecify\tcompare",
+  "specify_cli/design/validation.py:97\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:97\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:174\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:194\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:204\tstep\tspecify\tcompare",
+  "specify_cli/design/validation.py:204\tstep\tspecify\tcompare",
+  "specify_cli/design/validation.py:206\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:206\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:221\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:221\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:223\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:239\tstep\tspecify\tcompare",
+  "specify_cli/design/validation.py:239\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:239\tstep\ttasks\tcompare",
+  "specify_cli/design/validation.py:246\ttype_or_step\tplan\tcompare",
+  "specify_cli/design/validation.py:246\tstep\ttasks\tcompare",
+  "specify_cli/doc_analysis/doc_state.py:230\ttype\tdocumentation\tcompare",
+  "specify_cli/dossier/indexer.py:50\tstep\ttasks\tcompare",
+  "specify_cli/dossier/models.py:127\tstep\toutput\tset_member",
+  "specify_cli/invocation/record.py:195\tstep\tspecify\tset_member",
+  "specify_cli/invocation/record.py:196\ttype_or_step\tplan\tset_member",
+  "specify_cli/invocation/record.py:197\tstep\ttasks\tset_member",
+  "specify_cli/invocation/record.py:199\tstep\taccept\tset_member",
+  "specify_cli/lanes/checkout_occupancy.py:33\tlane_str\tin_progress\tset_member",
+  "specify_cli/lanes/checkout_occupancy.py:33\tlane_str\tin_review\tset_member",
+  "specify_cli/lanes/checkout_occupancy.py:34\tlane_str\tin_progress\tset_member",
+  "specify_cli/lanes/claim_base.py:188\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tclaimed\tset_member",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tin_progress\tset_member",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tfor_review\tset_member",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tin_review\tset_member",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tapproved\tset_member",
+  "specify_cli/lanes/frozen_membership.py:79\tlane_str\tdone\tset_member",
+  "specify_cli/lanes/implement_support.py:333\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/lanes/implement_support.py:971\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/lanes/implement_support.py:971\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/lanes/incorporate.py:72\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/lanes/incorporate.py:72\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/lanes/incorporate.py:74\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/lanes/incorporate.py:74\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/lanes/incorporate.py:74\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/lanes/incorporate.py:74\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/lanes/incorporate.py:140\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/lanes/incorporate.py:152\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/lanes/incorporate.py:231\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/lanes/persistence.py:221\tlane_str\tplanned\tset_member",
+  "specify_cli/lanes/persistence.py:221\tlane_str\tgenesis\tset_member",
+  "specify_cli/lanes/topology_settlement.py:374\tlane_str\tplanned\tcompare",
+  "specify_cli/lanes/worktree_allocator.py:358\tlane_str\tin_progress\tset_member",
+  "specify_cli/lanes/worktree_allocator.py:358\tlane_str\tblocked\tset_member",
+  "specify_cli/lanes/worktree_allocator.py:358\tlane_str\tfor_review\tset_member",
+  "specify_cli/lanes/worktree_allocator.py:358\tlane_str\tin_review\tset_member",
+  "specify_cli/lanes/worktree_allocator.py:1509\tstep\ttasks\tcompare",
+  "specify_cli/migration/backfill_runtime_state.py:642\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/migration/backfill_runtime_state.py:1719\tstep\treview\tcompare",
+  "specify_cli/migration/mission_state.py:937\tlane_str\tplanned\tcompare",
+  "specify_cli/migration/rebuild_state.py:142\tlane_str\tdone\tset_member",
+  "specify_cli/migration/rebuild_state.py:142\tlane_str\tcanceled\tset_member",
+  "specify_cli/migration/rebuild_state.py:142\tlane_str\tapproved\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tplanned\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tclaimed\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tin_progress\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tfor_review\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tdone\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tblocked\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tcanceled\tset_member",
+  "specify_cli/migration/rebuild_state.py:145\tlane_str\tapproved\tset_member",
+  "specify_cli/migration/rebuild_state.py:153\tstep\treview\tdict_key",
+  "specify_cli/migration/rebuild_state.py:316\tlane_str\tplanned\tcompare",
+  "specify_cli/migration/rebuild_state.py:323\tlane_str\tdone\tcompare",
+  "specify_cli/migration/rebuild_state.py:323\tlane_str\tapproved\tcompare",
+  "specify_cli/migration/rebuild_state.py:329\tlane_str\tplanned\tcompare",
+  "specify_cli/migration/rebuild_state.py:338\tlane_str\tdone\tcompare",
+  "specify_cli/migration/rebuild_state.py:338\tlane_str\tapproved\tcompare",
+  "specify_cli/migration/rebuild_state.py:338\tlane_str\tdone\tcompare",
+  "specify_cli/mission.py:38\ttype\tdocumentation\tset_member",
+  "specify_cli/mission.py:230\ttype_or_step\tresearch\tcompare",
+  "specify_cli/missions/_archive.py:242\tlane_str\tdone\tcompare",
+  "specify_cli/missions/_archive.py:244\tlane_str\tdone\tcompare",
+  "specify_cli/missions/_archive.py:244\tlane_str\tcanceled\tcompare",
+  "specify_cli/missions/_archive.py:245\tlane_str\tcanceled\tcompare",
+  "specify_cli/missions/_substantive.py:370\ttype_or_step\tplan\tcompare",
+  "specify_cli/missions/_substantive.py:377\ttype_or_step\tresearch\tcompare",
+  "specify_cli/orchestrator_api/design_phase.py:336\tlane_str\tblocked\tcompare",
+  "specify_cli/orchestrator_api/runtime_next.py:107\tlane_str\tblocked\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:707\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:749\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:749\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:1078\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:1081\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:1118\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/orchestrator_api/wp_lifecycle.py:1136\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/post_merge/stale_assertions.py:529\tstep\toutput\tcompare",
+  "specify_cli/release/changelog.py:16\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/release/changelog.py:16\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/release/changelog.py:237\tlane_str\tdone\tcompare",
+  "specify_cli/requirement_mapping/grammar.py:86\ttype_or_step\tresearch\tcompare",
+  "specify_cli/requirement_mapping/grammar.py:199\ttype_or_step\tresearch\tcompare",
+  "specify_cli/requirement_mapping/grammar.py:290\ttype_or_step\tresearch\tcompare",
+  "specify_cli/requirement_mapping/grammar.py:365\ttype_or_step\tresearch\tcompare",
+  "specify_cli/requirement_mapping/grammar.py:382\ttype_or_step\tresearch\tcompare",
+  "specify_cli/retrospective/generator.py:352\tlane_str\tdone\tcompare",
+  "specify_cli/retrospective/generator.py:352\tlane_str\tapproved\tcompare",
+  "specify_cli/retrospective/reader.py:111\tstep\tdesign\tset_member",
+  "specify_cli/retrospective/summary.py:191\tlane_str\tdone\tset_member",
+  "specify_cli/retrospective/summary.py:191\tlane_str\tcanceled\tset_member",
+  "specify_cli/review/arbiter.py:255\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/review/arbiter.py:255\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/review/arbiter.py:256\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/review/arbiter.py:256\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/review/arbiter.py:270\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/review/arbiter.py:296\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/review/wp_range.py:420\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/shims/registry.py:24\tstep\tspecify\tset_member",
+  "specify_cli/shims/registry.py:25\ttype_or_step\tplan\tset_member",
+  "specify_cli/shims/registry.py:26\tstep\ttasks\tset_member",
+  "specify_cli/shims/registry.py:27\tstep\ttasks-outline\tset_member",
+  "specify_cli/shims/registry.py:28\tstep\ttasks-packages\tset_member",
+  "specify_cli/shims/registry.py:29\tstep\ttasks-finalize\tset_member",
+  "specify_cli/shims/registry.py:30\tstep\timplement\tset_member",
+  "specify_cli/shims/registry.py:31\tstep\treview\tset_member",
+  "specify_cli/shims/registry.py:32\tstep\taccept\tset_member",
+  "specify_cli/shims/registry.py:35\tstep\tanalyze\tset_member",
+  "specify_cli/shims/registry.py:36\ttype_or_step\tresearch\tset_member",
+  "specify_cli/shims/registry.py:37\tstep\tcharter\tset_member",
+  "specify_cli/shims/registry.py:46\tstep\tspecify\tset_member",
+  "specify_cli/shims/registry.py:47\ttype_or_step\tplan\tset_member",
+  "specify_cli/shims/registry.py:48\tstep\ttasks\tset_member",
+  "specify_cli/shims/registry.py:49\tstep\ttasks-outline\tset_member",
+  "specify_cli/shims/registry.py:50\tstep\ttasks-packages\tset_member",
+  "specify_cli/shims/registry.py:51\tstep\tanalyze\tset_member",
+  "specify_cli/shims/registry.py:52\ttype_or_step\tresearch\tset_member",
+  "specify_cli/shims/registry.py:53\tstep\tcharter\tset_member",
+  "specify_cli/shims/registry.py:62\tstep\timplement\tset_member",
+  "specify_cli/shims/registry.py:63\tstep\treview\tset_member",
+  "specify_cli/shims/registry.py:64\tstep\taccept\tset_member",
+  "specify_cli/shims/registry.py:67\tstep\ttasks-finalize\tset_member",
+  "specify_cli/shims/registry.py:74\tstep\taccept\tdict_key",
+  "specify_cli/shims/registry.py:76\tstep\timplement\tdict_key",
+  "specify_cli/shims/registry.py:77\tstep\treview\tdict_key",
+  "specify_cli/shims/registry.py:79\tstep\ttasks-finalize\tdict_key",
+  "specify_cli/shims/registry.py:85\tstep\taccept\tdict_key",
+  "specify_cli/shims/registry.py:87\tstep\timplement\tdict_key",
+  "specify_cli/shims/registry.py:88\tstep\treview\tdict_key",
+  "specify_cli/shims/registry.py:90\tstep\ttasks-finalize\tdict_key",
+  "specify_cli/shims/registry.py:115\tstep\tcharter\tset_member",
+  "specify_cli/status/claim_release.py:35\tstep\treview\tdict_key",
+  "specify_cli/status/doctor.py:248\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/doctor.py:261\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/event_log_merge.py:32\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/event_log_merge.py:32\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/lifecycle.py:40\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/status/lifecycle.py:41\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/lifecycle.py:42\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/status/lifecycle.py:43\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/status/lifecycle.py:44\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/lifecycle.py:45\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/lifecycle.py:427\tstep\treview\tcompare",
+  "specify_cli/status/lifecycle_events.py:1163\tlane_str\tplanned\tcompare",
+  "specify_cli/status/lifecycle_events.py:1169\tlane_str\tplanned\tcompare",
+  "specify_cli/status/lifecycle_events.py:1192\tlane_str\tplanned\tcompare",
+  "specify_cli/status/models.py:94\tlane_attr\tLane.GENESIS\tset_member",
+  "specify_cli/status/models.py:94\tlane_attr\tLane.UNINITIALIZED\tset_member",
+  "specify_cli/status/progress.py:36\tlane_str\tgenesis\tdict_key",
+  "specify_cli/status/progress.py:37\tlane_str\tuninitialized\tdict_key",
+  "specify_cli/status/progress.py:38\tlane_str\tplanned\tdict_key",
+  "specify_cli/status/progress.py:39\tlane_str\tclaimed\tdict_key",
+  "specify_cli/status/progress.py:40\tlane_str\tin_progress\tdict_key",
+  "specify_cli/status/progress.py:41\tlane_str\tfor_review\tdict_key",
+  "specify_cli/status/progress.py:42\tlane_str\tin_review\tdict_key",
+  "specify_cli/status/progress.py:43\tlane_str\tapproved\tdict_key",
+  "specify_cli/status/progress.py:44\tlane_str\tdone\tdict_key",
+  "specify_cli/status/progress.py:45\tlane_str\tblocked\tdict_key",
+  "specify_cli/status/progress.py:46\tlane_str\tcanceled\tdict_key",
+  "specify_cli/status/progress.py:183\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/status/reducer.py:111\tlane_attr\tLane.CANCELED\tcompare",
+  "specify_cli/status/reducer.py:130\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/reducer.py:130\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/review_roles.py:201\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/status/review_roles.py:201\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/status/review_roles.py:424\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/transition_pipeline.py:155\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/transition_pipeline.py:155\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/status/transition_pipeline.py:261\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/status/transition_pipeline.py:261\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/validate.py:286\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:264\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/status/work_package_lifecycle.py:264\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/status/work_package_lifecycle.py:264\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/work_package_lifecycle.py:296\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:298\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:398\tlane_attr\tLane.GENESIS\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:403\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:440\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:469\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:565\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/status/work_package_lifecycle.py:591\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/status/wp_state.py:63\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/status/wp_state.py:63\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:64\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/status/wp_state.py:64\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:65\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/wp_state.py:65\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:192\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/wp_state.py:193\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/wp_state.py:194\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/wp_state.py:195\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/status/wp_state.py:196\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/status/wp_state.py:197\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/status/wp_state.py:258\tlane_attr\tLane.GENESIS\tcompare",
+  "specify_cli/status/wp_state.py:365\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/status/wp_state.py:365\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:422\tlane_attr\tLane.CLAIMED\tset_member",
+  "specify_cli/status/wp_state.py:422\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:422\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:425\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/wp_state.py:432\tlane_attr\tLane.CLAIMED\tcompare",
+  "specify_cli/status/wp_state.py:452\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:452\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:452\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:455\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/wp_state.py:459\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/wp_state.py:481\tlane_attr\tLane.FOR_REVIEW\tset_member",
+  "specify_cli/status/wp_state.py:482\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/wp_state.py:483\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/status/wp_state.py:484\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:485\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:496\tlane_attr\tLane.FOR_REVIEW\tcompare",
+  "specify_cli/status/wp_state.py:508\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/status/wp_state.py:510\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/wp_state.py:532\tlane_attr\tLane.IN_REVIEW\tset_member",
+  "specify_cli/status/wp_state.py:532\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:532\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:535\tlane_attr\tLane.IN_REVIEW\tcompare",
+  "specify_cli/status/wp_state.py:559\tlane_attr\tLane.APPROVED\tset_member",
+  "specify_cli/status/wp_state.py:560\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/status/wp_state.py:561\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:562\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/status/wp_state.py:563\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:564\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:573\tlane_attr\tLane.APPROVED\tcompare",
+  "specify_cli/status/wp_state.py:573\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/status/wp_state.py:597\tlane_attr\tLane.DONE\tset_member",
+  "specify_cli/status/wp_state.py:598\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:599\tlane_attr\tLane.PLANNED\tset_member",
+  "specify_cli/status/wp_state.py:600\tlane_attr\tLane.BLOCKED\tset_member",
+  "specify_cli/status/wp_state.py:601\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:606\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/status/wp_state.py:608\tlane_attr\tLane.IN_PROGRESS\tcompare",
+  "specify_cli/status/wp_state.py:608\tlane_attr\tLane.PLANNED\tcompare",
+  "specify_cli/status/wp_state.py:656\tlane_attr\tLane.IN_PROGRESS\tset_member",
+  "specify_cli/status/wp_state.py:656\tlane_attr\tLane.CANCELED\tset_member",
+  "specify_cli/status/wp_state.py:705\tlane_str\tapproved\tcompare",
+  "specify_cli/status/wp_state.py:717\tlane_str\tapproved\tcompare",
+  "specify_cli/status/wp_state.py:799\tlane_str\tgenesis\tdict_key",
+  "specify_cli/status/wp_state.py:800\tlane_str\tuninitialized\tdict_key",
+  "specify_cli/status/wp_state.py:801\tlane_str\tplanned\tdict_key",
+  "specify_cli/status/wp_state.py:802\tlane_str\tclaimed\tdict_key",
+  "specify_cli/status/wp_state.py:803\tlane_str\tin_progress\tdict_key",
+  "specify_cli/status/wp_state.py:804\tlane_str\tfor_review\tdict_key",
+  "specify_cli/status/wp_state.py:805\tlane_str\tin_review\tdict_key",
+  "specify_cli/status/wp_state.py:806\tlane_str\tapproved\tdict_key",
+  "specify_cli/status/wp_state.py:807\tlane_str\tdone\tdict_key",
+  "specify_cli/status/wp_state.py:808\tlane_str\tblocked\tdict_key",
+  "specify_cli/status/wp_state.py:809\tlane_str\tcanceled\tdict_key",
+  "specify_cli/status/wp_window.py:34\tlane_str\tclaimed\tset_member",
+  "specify_cli/status/wp_window.py:34\tlane_str\tin_progress\tset_member",
+  "specify_cli/status/wp_window_selector.py:67\tlane_str\tfor_review\tset_member",
+  "specify_cli/status/wp_window_selector.py:67\tlane_str\tin_review\tset_member",
+  "specify_cli/status/wp_window_selector.py:67\tlane_str\tapproved\tset_member",
+  "specify_cli/status/wp_window_selector.py:67\tlane_str\tdone\tset_member",
+  "specify_cli/status_lanes.py:35\tlane_str\tdone\tset_member",
+  "specify_cli/status_lanes.py:35\tlane_str\tcanceled\tset_member",
+  "specify_cli/status_lanes.py:44\tlane_str\tapproved\tset_member",
+  "specify_cli/status_lanes.py:44\tlane_str\tdone\tset_member",
+  "specify_cli/task_metadata_validation.py:137\tstep\ttasks\tcompare",
+  "specify_cli/tasks/issue_matrix_approval.py:399\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/tasks/issue_matrix_approval.py:409\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/tasks/issue_matrix_approval.py:422\tlane_attr\tLane.DONE\tcompare",
+  "specify_cli/tasks/issue_reference_discovery.py:337\tstep\ttasks\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:49\tlane_str\tclaimed\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:49\tlane_str\tin_progress\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:50\tlane_str\tfor_review\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:50\tlane_str\tin_review\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:51\tlane_str\tapproved\tset_member",
+  "specify_cli/upgrade/checkout_guard.py:51\tlane_str\tdone\tset_member",
+  "specify_cli/upgrade/in_flight.py:86\tlane_str\tapproved\tset_member",
+  "specify_cli/upgrade/in_flight.py:86\tlane_str\tdone\tset_member",
+  "specify_cli/upgrade/in_flight.py:86\tlane_str\tcanceled\tset_member",
+  "specify_cli/upgrade/in_flight.py:308\tlane_str\tcanceled\tcompare",
+  "specify_cli/upgrade/migrations/m_0_9_1_complete_lane_migration.py:511\tstep\ttasks\tcompare",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:108\tstep\taccept\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:109\tstep\tanalyze\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:110\tstep\tcharter\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:112\tstep\timplement\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:113\ttype_or_step\tplan\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:114\ttype_or_step\tresearch\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:115\tstep\treview\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:116\tstep\tspecify\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:118\tstep\ttasks\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:119\tstep\ttasks-finalize\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:120\tstep\ttasks-outline\tset_member",
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py:121\tstep\ttasks-packages\tset_member",
+  "specify_cli/workspace/context.py:628\tlane_attr\tLane.IN_PROGRESS\tcompare"
+ ],
+ "files": 961,
+ "parse_errors": 0,
+ "per_bucket": {
+  "kernel": {
+   "step:assign": 1,
+   "step:other": 1
+  },
+  "mission_runtime": {
+   "lane_attr:assign": 2,
+   "lane_attr:call_kwarg": 2,
+   "lane_attr:compare": 5,
+   "lane_attr:deciding": 5,
+   "lane_attr:other": 4,
+   "lane_attr:seq_member": 2,
+   "lane_attr:vocabulary": 2,
+   "lane_str:compare": 3,
+   "lane_str:deciding": 3,
+   "step:assign": 4,
+   "step:compare": 5,
+   "step:deciding": 13,
+   "step:dict_key": 1,
+   "step:literal_type": 9,
+   "step:other": 4,
+   "step:set_member": 7,
+   "step:vocabulary": 9,
+   "type_or_step:assign": 1,
+   "type_or_step:deciding": 2,
+   "type_or_step:dict_key": 1,
+   "type_or_step:literal_type": 1,
+   "type_or_step:other": 1,
+   "type_or_step:set_member": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "runtime/next": {
+   "lane_attr:call_arg": 11,
+   "lane_attr:compare": 11,
+   "lane_attr:deciding": 15,
+   "lane_attr:other": 11,
+   "lane_attr:set_member": 4,
+   "lane_str:assign": 4,
+   "lane_str:call_arg": 8,
+   "lane_str:call_kwarg": 8,
+   "lane_str:compare": 5,
+   "lane_str:deciding": 6,
+   "lane_str:literal_type": 2,
+   "lane_str:other": 25,
+   "lane_str:return": 1,
+   "lane_str:seq_member": 4,
+   "lane_str:set_member": 1,
+   "lane_str:vocabulary": 6,
+   "step:assign": 15,
+   "step:call_arg": 2,
+   "step:compare": 25,
+   "step:deciding": 61,
+   "step:default_arg": 1,
+   "step:dict_key": 28,
+   "step:other": 21,
+   "step:return": 1,
+   "step:seq_member": 4,
+   "step:set_member": 8,
+   "step:vocabulary": 4,
+   "type:assign": 2,
+   "type:default_arg": 6,
+   "type:other": 8,
+   "type_or_step:compare": 2,
+   "type_or_step:deciding": 6,
+   "type_or_step:dict_key": 4
+  },
+  "specify_cli/acceptance": {
+   "lane_str:assign": 2,
+   "lane_str:call_arg": 4,
+   "lane_str:compare": 5,
+   "lane_str:deciding": 10,
+   "lane_str:dict_key": 3,
+   "lane_str:other": 7,
+   "lane_str:seq_member": 4,
+   "lane_str:set_member": 2,
+   "lane_str:subscript": 1,
+   "lane_str:vocabulary": 4,
+   "step:assign": 2,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:other": 4,
+   "step:seq_member": 1,
+   "step:vocabulary": 1,
+   "type_or_step:compare": 1,
+   "type_or_step:deciding": 1,
+   "type_or_step:seq_member": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/agent_tasks_ports.py": {
+   "step:other": 1,
+   "step:return": 1
+  },
+  "specify_cli/agent_utils": {
+   "lane_attr:call_arg": 7,
+   "lane_attr:compare": 7,
+   "lane_attr:deciding": 16,
+   "lane_attr:dict_key": 9,
+   "lane_attr:other": 31,
+   "lane_attr:seq_member": 8,
+   "lane_attr:subscript": 24,
+   "lane_attr:vocabulary": 8,
+   "step:assign": 1,
+   "step:call_arg": 1,
+   "step:compare": 3,
+   "step:deciding": 3,
+   "step:other": 2
+  },
+  "specify_cli/analysis_inputs.py": {
+   "step:assign": 1,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/analysis_report.py": {
+   "lane_str:assign": 1,
+   "lane_str:other": 1,
+   "step:deciding": 1,
+   "step:set_member": 1
+  },
+  "specify_cli/audit": {
+   "lane_str:compare": 1,
+   "lane_str:deciding": 1,
+   "step:assign": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/(other)": {
+   "lane_str:call_kwarg": 1,
+   "lane_str:compare": 1,
+   "lane_str:deciding": 1,
+   "lane_str:other": 1
+  },
+  "specify_cli/cli/commands/(modules)": {
+   "lane_attr:deciding": 2,
+   "lane_attr:set_member": 2,
+   "lane_str:call_arg": 1,
+   "lane_str:call_kwarg": 4,
+   "lane_str:compare": 1,
+   "lane_str:deciding": 7,
+   "lane_str:dict_key": 2,
+   "lane_str:dict_value": 8,
+   "lane_str:literal_type": 1,
+   "lane_str:other": 13,
+   "lane_str:set_member": 4,
+   "lane_str:vocabulary": 1,
+   "step:assign": 5,
+   "step:call_arg": 11,
+   "step:call_kwarg": 7,
+   "step:deciding": 7,
+   "step:dict_key": 7,
+   "step:other": 24,
+   "step:return": 1,
+   "step:seq_member": 8,
+   "step:vocabulary": 8,
+   "type:assign": 1,
+   "type:other": 1,
+   "type_or_step:call_arg": 6,
+   "type_or_step:deciding": 2,
+   "type_or_step:dict_key": 2,
+   "type_or_step:other": 6,
+   "type_or_step:seq_member": 4,
+   "type_or_step:vocabulary": 4
+  },
+  "specify_cli/cli/commands/agent": {
+   "lane_attr:assign": 5,
+   "lane_attr:call_arg": 22,
+   "lane_attr:compare": 128,
+   "lane_attr:deciding": 141,
+   "lane_attr:dict_value": 1,
+   "lane_attr:other": 93,
+   "lane_attr:return": 4,
+   "lane_attr:seq_member": 28,
+   "lane_attr:set_member": 13,
+   "lane_attr:subscript": 37,
+   "lane_attr:vocabulary": 28,
+   "lane_str:assign": 1,
+   "lane_str:call_arg": 1,
+   "lane_str:call_kwarg": 1,
+   "lane_str:compare": 5,
+   "lane_str:deciding": 7,
+   "lane_str:default_arg": 2,
+   "lane_str:dict_key": 1,
+   "lane_str:dict_value": 2,
+   "lane_str:literal_type": 3,
+   "lane_str:other": 7,
+   "lane_str:seq_member": 3,
+   "lane_str:set_member": 1,
+   "lane_str:vocabulary": 6,
+   "step:assign": 13,
+   "step:call_arg": 13,
+   "step:call_kwarg": 24,
+   "step:compare": 3,
+   "step:deciding": 13,
+   "step:dict_key": 5,
+   "step:dict_value": 1,
+   "step:other": 64,
+   "step:return": 2,
+   "step:seq_member": 1,
+   "step:set_member": 5,
+   "step:subscript": 1,
+   "step:vocabulary": 1,
+   "type:assign": 5,
+   "type:default_arg": 12,
+   "type:other": 17,
+   "type_or_step:call_arg": 2,
+   "type_or_step:call_kwarg": 1,
+   "type_or_step:compare": 2,
+   "type_or_step:deciding": 4,
+   "type_or_step:dict_key": 1,
+   "type_or_step:other": 3,
+   "type_or_step:set_member": 1
+  },
+  "specify_cli/cli/commands/review": {
+   "lane_str:compare": 1,
+   "lane_str:deciding": 1
+  },
+  "specify_cli/compat": {
+   "lane_str:assign": 1,
+   "lane_str:other": 1,
+   "step:deciding": 4,
+   "step:dict_key": 2,
+   "step:set_member": 2,
+   "type_or_step:deciding": 1,
+   "type_or_step:seq_member": 2,
+   "type_or_step:set_member": 1,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/consolidation": {
+   "lane_attr:assign": 1,
+   "lane_attr:call_arg": 1,
+   "lane_attr:call_kwarg": 1,
+   "lane_attr:compare": 5,
+   "lane_attr:deciding": 5,
+   "lane_attr:other": 3,
+   "lane_str:assign": 8,
+   "lane_str:call_arg": 6,
+   "lane_str:call_kwarg": 3,
+   "lane_str:compare": 6,
+   "lane_str:deciding": 22,
+   "lane_str:dict_key": 4,
+   "lane_str:dict_value": 2,
+   "lane_str:other": 19,
+   "lane_str:set_member": 12,
+   "step:assign": 3,
+   "step:deciding": 2,
+   "step:dict_key": 2,
+   "step:other": 5
+  },
+  "specify_cli/context": {
+   "step:assign": 1,
+   "step:other": 1,
+   "step:seq_member": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/coordination": {
+   "lane_attr:assign": 1,
+   "lane_attr:call_arg": 5,
+   "lane_attr:call_kwarg": 4,
+   "lane_attr:compare": 3,
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 10,
+   "step:call_kwarg": 1,
+   "step:other": 1
+  },
+  "specify_cli/core": {
+   "lane_attr:call_arg": 3,
+   "lane_attr:compare": 2,
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 7,
+   "lane_str:assign": 1,
+   "lane_str:other": 4,
+   "lane_str:return": 3,
+   "step:assign": 5,
+   "step:call_kwarg": 1,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:dict_value": 1,
+   "step:other": 9,
+   "step:seq_member": 4,
+   "step:vocabulary": 4,
+   "type:assign": 5,
+   "type:call_arg": 1,
+   "type:compare": 1,
+   "type:deciding": 2,
+   "type:dict_key": 1,
+   "type:other": 16,
+   "type_or_step:assign": 1,
+   "type_or_step:deciding": 1,
+   "type_or_step:dict_key": 1,
+   "type_or_step:other": 3,
+   "type_or_step:seq_member": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/decisions": {
+   "lane_str:assign": 1,
+   "lane_str:call_kwarg": 1,
+   "lane_str:compare": 1,
+   "lane_str:deciding": 1,
+   "lane_str:other": 2,
+   "step:assign": 2,
+   "step:other": 2,
+   "type:assign": 1,
+   "type:other": 1,
+   "type_or_step:assign": 1,
+   "type_or_step:other": 1
+  },
+  "specify_cli/design": {
+   "step:call_arg": 1,
+   "step:compare": 16,
+   "step:deciding": 18,
+   "step:other": 3,
+   "step:return": 2,
+   "step:seq_member": 1,
+   "step:set_member": 2,
+   "step:vocabulary": 1,
+   "type_or_step:assign": 1,
+   "type_or_step:call_arg": 3,
+   "type_or_step:compare": 9,
+   "type_or_step:deciding": 15,
+   "type_or_step:dict_key": 4,
+   "type_or_step:literal_type": 1,
+   "type_or_step:other": 5,
+   "type_or_step:return": 1,
+   "type_or_step:seq_member": 1,
+   "type_or_step:set_member": 2,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/doc_analysis": {
+   "type:compare": 1,
+   "type:deciding": 1
+  },
+  "specify_cli/dossier": {
+   "step:assign": 2,
+   "step:compare": 1,
+   "step:deciding": 2,
+   "step:other": 4,
+   "step:return": 2,
+   "step:set_member": 1,
+   "type:assign": 1,
+   "type:other": 1
+  },
+  "specify_cli/git": {
+   "lane_str:assign": 1,
+   "lane_str:other": 1
+  },
+  "specify_cli/invocation": {
+   "lane_str:literal_type": 2,
+   "lane_str:seq_member": 1,
+   "lane_str:vocabulary": 3,
+   "step:deciding": 3,
+   "step:set_member": 3,
+   "type_or_step:deciding": 1,
+   "type_or_step:set_member": 1
+  },
+  "specify_cli/lanes": {
+   "lane_attr:assign": 3,
+   "lane_attr:call_arg": 3,
+   "lane_attr:compare": 7,
+   "lane_attr:deciding": 13,
+   "lane_attr:other": 18,
+   "lane_attr:seq_member": 3,
+   "lane_attr:set_member": 6,
+   "lane_attr:vocabulary": 3,
+   "lane_str:call_arg": 2,
+   "lane_str:compare": 1,
+   "lane_str:deciding": 16,
+   "lane_str:other": 2,
+   "lane_str:set_member": 15,
+   "step:assign": 3,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:other": 3
+  },
+  "specify_cli/migration": {
+   "lane_attr:assign": 2,
+   "lane_attr:call_arg": 2,
+   "lane_attr:call_kwarg": 7,
+   "lane_attr:compare": 1,
+   "lane_attr:deciding": 1,
+   "lane_attr:dict_value": 2,
+   "lane_attr:other": 13,
+   "lane_str:assign": 2,
+   "lane_str:call_arg": 2,
+   "lane_str:compare": 8,
+   "lane_str:deciding": 19,
+   "lane_str:dict_value": 5,
+   "lane_str:other": 11,
+   "lane_str:seq_member": 9,
+   "lane_str:set_member": 11,
+   "lane_str:vocabulary": 9,
+   "step:assign": 8,
+   "step:call_arg": 2,
+   "step:compare": 1,
+   "step:deciding": 2,
+   "step:dict_key": 1,
+   "step:other": 18,
+   "step:seq_member": 3,
+   "step:vocabulary": 3,
+   "type:assign": 1,
+   "type:other": 3
+  },
+  "specify_cli/mission.py": {
+   "type:deciding": 1,
+   "type:set_member": 1,
+   "type_or_step:compare": 1,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/missions": {
+   "lane_str:assign": 2,
+   "lane_str:compare": 4,
+   "lane_str:deciding": 4,
+   "lane_str:other": 2,
+   "step:call_kwarg": 1,
+   "step:other": 1,
+   "type:default_arg": 1,
+   "type:other": 1,
+   "type_or_step:call_arg": 2,
+   "type_or_step:call_kwarg": 1,
+   "type_or_step:compare": 2,
+   "type_or_step:deciding": 2,
+   "type_or_step:literal_type": 1,
+   "type_or_step:other": 3,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/orchestrator_api": {
+   "lane_attr:call_arg": 5,
+   "lane_attr:compare": 7,
+   "lane_attr:deciding": 7,
+   "lane_attr:dict_value": 2,
+   "lane_attr:other": 7,
+   "lane_str:call_arg": 2,
+   "lane_str:compare": 2,
+   "lane_str:deciding": 2,
+   "lane_str:other": 2,
+   "step:assign": 3,
+   "step:call_arg": 6,
+   "step:other": 9,
+   "step:seq_member": 8,
+   "step:vocabulary": 8,
+   "type_or_step:assign": 1,
+   "type_or_step:other": 1,
+   "type_or_step:seq_member": 3,
+   "type_or_step:vocabulary": 3
+  },
+  "specify_cli/post_merge": {
+   "step:call_arg": 1,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/release": {
+   "lane_attr:deciding": 2,
+   "lane_attr:set_member": 2,
+   "lane_str:compare": 1,
+   "lane_str:deciding": 1,
+   "step:assign": 1,
+   "step:other": 1
+  },
+  "specify_cli/requirement_mapping": {
+   "type:default_arg": 14,
+   "type:other": 14,
+   "type_or_step:compare": 5,
+   "type_or_step:deciding": 5
+  },
+  "specify_cli/retrospective": {
+   "lane_str:compare": 2,
+   "lane_str:deciding": 4,
+   "lane_str:set_member": 2,
+   "step:assign": 1,
+   "step:call_kwarg": 1,
+   "step:deciding": 1,
+   "step:literal_type": 2,
+   "step:other": 2,
+   "step:set_member": 1,
+   "step:vocabulary": 2
+  },
+  "specify_cli/review": {
+   "lane_attr:compare": 3,
+   "lane_attr:deciding": 7,
+   "lane_attr:other": 20,
+   "lane_attr:set_member": 4,
+   "lane_str:literal_type": 1,
+   "lane_str:vocabulary": 1,
+   "step:assign": 3,
+   "step:call_arg": 6,
+   "step:other": 14,
+   "step:return": 3
+  },
+  "specify_cli/session_presence": {
+   "step:assign": 1,
+   "step:other": 1
+  },
+  "specify_cli/shims": {
+   "step:deciding": 29,
+   "step:dict_key": 8,
+   "step:set_member": 21,
+   "type_or_step:deciding": 4,
+   "type_or_step:set_member": 4
+  },
+  "specify_cli/skills": {
+   "step:seq_member": 10,
+   "step:vocabulary": 10,
+   "type_or_step:seq_member": 2,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/status": {
+   "lane_attr:assign": 1,
+   "lane_attr:call_arg": 26,
+   "lane_attr:call_kwarg": 6,
+   "lane_attr:compare": 40,
+   "lane_attr:deciding": 90,
+   "lane_attr:other": 93,
+   "lane_attr:return": 14,
+   "lane_attr:seq_member": 2,
+   "lane_attr:set_member": 50,
+   "lane_attr:vocabulary": 2,
+   "lane_str:assign": 14,
+   "lane_str:call_kwarg": 1,
+   "lane_str:compare": 5,
+   "lane_str:deciding": 33,
+   "lane_str:dict_key": 22,
+   "lane_str:dict_value": 2,
+   "lane_str:literal_type": 3,
+   "lane_str:other": 17,
+   "lane_str:set_member": 6,
+   "lane_str:vocabulary": 3,
+   "step:assign": 4,
+   "step:call_arg": 9,
+   "step:compare": 1,
+   "step:deciding": 2,
+   "step:dict_key": 1,
+   "step:other": 19,
+   "step:return": 3,
+   "step:seq_member": 1,
+   "step:subscript": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/status_lanes.py": {
+   "lane_str:deciding": 4,
+   "lane_str:dict_value": 1,
+   "lane_str:other": 1,
+   "lane_str:set_member": 4
+  },
+  "specify_cli/task_metadata_validation.py": {
+   "lane_str:seq_member": 6,
+   "lane_str:vocabulary": 6,
+   "step:assign": 1,
+   "step:compare": 1,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/task_utils": {
+   "lane_str:dict_value": 1,
+   "lane_str:other": 4,
+   "lane_str:return": 1,
+   "step:assign": 1,
+   "step:other": 1
+  },
+  "specify_cli/tasks": {
+   "lane_attr:call_kwarg": 1,
+   "lane_attr:compare": 3,
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 1,
+   "step:deciding": 1,
+   "step:seq_member": 1,
+   "step:set_member": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/tool_surface": {
+   "step:seq_member": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/upgrade": {
+   "lane_str:compare": 1,
+   "lane_str:deciding": 10,
+   "lane_str:seq_member": 6,
+   "lane_str:set_member": 9,
+   "lane_str:vocabulary": 6,
+   "step:assign": 4,
+   "step:compare": 1,
+   "step:deciding": 11,
+   "step:other": 4,
+   "step:set_member": 10,
+   "type_or_step:deciding": 2,
+   "type_or_step:set_member": 2
+  },
+  "specify_cli/workspace": {
+   "lane_attr:call_arg": 1,
+   "lane_attr:compare": 1,
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1,
+   "step:assign": 1,
+   "step:call_arg": 1,
+   "step:other": 3,
+   "step:return": 1
+  }
+ },
+ "per_file": {
+  "kernel/mission_runtime_shape.py": {
+   "step:other": 1
+  },
+  "mission_runtime/artifacts.py": {
+   "step:deciding": 2,
+   "type_or_step:deciding": 1,
+   "type_or_step:other": 1
+  },
+  "mission_runtime/claim_commit.py": {
+   "lane_attr:deciding": 1
+  },
+  "mission_runtime/lifecycle_phase.py": {
+   "lane_str:deciding": 1
+  },
+  "mission_runtime/resolution.py": {
+   "lane_attr:deciding": 4,
+   "lane_attr:other": 4,
+   "lane_attr:vocabulary": 2,
+   "lane_str:deciding": 2,
+   "step:deciding": 11,
+   "step:other": 4,
+   "step:vocabulary": 9,
+   "type_or_step:deciding": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "runtime/next/_internal_runtime/engine.py": {
+   "lane_str:deciding": 1,
+   "lane_str:vocabulary": 1
+  },
+  "runtime/next/_internal_runtime/schema.py": {
+   "lane_str:vocabulary": 1
+  },
+  "runtime/next/board_status.py": {
+   "lane_attr:other": 1
+  },
+  "runtime/next/committed_authority.py": {
+   "lane_attr:other": 2
+  },
+  "runtime/next/decision.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 2,
+   "lane_str:deciding": 1,
+   "lane_str:other": 4,
+   "lane_str:vocabulary": 1,
+   "step:deciding": 3,
+   "step:other": 2,
+   "step:vocabulary": 4
+  },
+  "runtime/next/discovery.py": {
+   "lane_attr:deciding": 6,
+   "lane_attr:other": 2,
+   "step:other": 1
+  },
+  "runtime/next/next_invocation_lifecycle.py": {
+   "step:deciding": 2
+  },
+  "runtime/next/prompt_builder.py": {
+   "step:deciding": 5,
+   "step:other": 2,
+   "type:other": 1
+  },
+  "runtime/next/runtime_bridge.py": {
+   "lane_attr:deciding": 2,
+   "lane_str:other": 5,
+   "step:deciding": 2,
+   "step:other": 2
+  },
+  "runtime/next/runtime_bridge_cores.py": {
+   "lane_str:deciding": 1,
+   "step:deciding": 42,
+   "step:other": 1,
+   "type:other": 7,
+   "type_or_step:deciding": 6
+  },
+  "runtime/next/runtime_bridge_decision_mapping.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 3,
+   "lane_str:deciding": 1,
+   "lane_str:other": 9,
+   "lane_str:vocabulary": 3,
+   "step:deciding": 1,
+   "step:other": 6
+  },
+  "runtime/next/runtime_bridge_guards.py": {
+   "lane_attr:deciding": 4,
+   "step:deciding": 2,
+   "step:other": 2
+  },
+  "runtime/next/runtime_bridge_io.py": {
+   "lane_attr:other": 1,
+   "step:deciding": 2,
+   "step:other": 3
+  },
+  "runtime/next/runtime_bridge_query.py": {
+   "lane_str:deciding": 2,
+   "lane_str:other": 5,
+   "step:deciding": 2,
+   "step:other": 1
+  },
+  "specify_cli/acceptance/__init__.py": {
+   "lane_str:deciding": 4,
+   "lane_str:other": 6,
+   "lane_str:vocabulary": 4,
+   "step:other": 2,
+   "step:vocabulary": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/acceptance/matrix.py": {
+   "lane_str:deciding": 3
+  },
+  "specify_cli/acceptance/non_wp_runtime.py": {
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/acceptance/summary_core.py": {
+   "lane_str:deciding": 3,
+   "lane_str:other": 1,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/agent_tasks_ports.py": {
+   "step:other": 1
+  },
+  "specify_cli/agent_utils/status.py": {
+   "lane_attr:deciding": 16,
+   "lane_attr:other": 31,
+   "lane_attr:vocabulary": 8,
+   "step:deciding": 3,
+   "step:other": 2
+  },
+  "specify_cli/analysis_inputs.py": {
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/analysis_report.py": {
+   "lane_str:other": 1,
+   "step:deciding": 1
+  },
+  "specify_cli/audit/classifiers/status_json.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/audit/classifiers/wp_files.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/__init__.py": {
+   "step:deciding": 7,
+   "step:other": 3,
+   "type_or_step:deciding": 2
+  },
+  "specify_cli/cli/commands/_mission_state_doctor.py": {
+   "step:other": 2
+  },
+  "specify_cli/cli/commands/_review_cycle_reconcile_doctor.py": {
+   "step:other": 4
+  },
+  "specify_cli/cli/commands/accept.py": {
+   "step:vocabulary": 1
+  },
+  "specify_cli/cli/commands/agent/__init__.py": {
+   "step:other": 2
+  },
+  "specify_cli/cli/commands/agent/config.py": {
+   "type:other": 2
+  },
+  "specify_cli/cli/commands/agent/context.py": {
+   "step:deciding": 5,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/cli/commands/agent/finalization_eligibility.py": {
+   "lane_attr:deciding": 1
+  },
+  "specify_cli/cli/commands/agent/mission.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/mission_feature_resolution.py": {
+   "step:deciding": 1,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/cli/commands/agent/mission_finalize.py": {
+   "step:other": 2
+  },
+  "specify_cli/cli/commands/agent/mission_finalize_bootstrap.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/mission_finalize_pin_window.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/mission_finalize_planning_pin.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/mission_finalize_validation.py": {
+   "step:other": 1,
+   "type:other": 7,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/cli/commands/agent/mission_parsing.py": {
+   "type:other": 2
+  },
+  "specify_cli/cli/commands/agent/mission_setup_plan.py": {
+   "lane_str:other": 4,
+   "lane_str:vocabulary": 4,
+   "type_or_step:deciding": 1,
+   "type_or_step:other": 3
+  },
+  "specify_cli/cli/commands/agent/status.py": {
+   "lane_attr:deciding": 3,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks.py": {
+   "lane_attr:other": 5,
+   "step:deciding": 1,
+   "step:other": 3
+  },
+  "specify_cli/cli/commands/agent/tasks_dependency_graph.py": {
+   "lane_attr:deciding": 6,
+   "lane_attr:other": 3,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_finalize.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_finalize_validation.py": {
+   "lane_attr:other": 3,
+   "lane_attr:vocabulary": 7
+  },
+  "specify_cli/cli/commands/agent/tasks_map_requirements.py": {
+   "step:other": 1,
+   "type:other": 3
+  },
+  "specify_cli/cli/commands/agent/tasks_mapping_core.py": {
+   "type:other": 2
+  },
+  "specify_cli/cli/commands/agent/tasks_mark_status.py": {
+   "lane_attr:other": 2,
+   "lane_str:deciding": 1,
+   "lane_str:vocabulary": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_materialization.py": {
+   "lane_str:deciding": 2,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_move_task.py": {
+   "lane_attr:deciding": 29,
+   "lane_attr:other": 2,
+   "lane_attr:vocabulary": 6,
+   "step:other": 3
+  },
+  "specify_cli/cli/commands/agent/tasks_move_task_executor.py": {
+   "lane_attr:deciding": 13,
+   "lane_attr:other": 2,
+   "lane_attr:vocabulary": 5,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_move_task_gates.py": {
+   "lane_attr:deciding": 3,
+   "lane_str:deciding": 1,
+   "step:other": 2
+  },
+  "specify_cli/cli/commands/agent/tasks_move_task_hops.py": {
+   "lane_attr:deciding": 27,
+   "lane_attr:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_parsing_validation.py": {
+   "lane_attr:deciding": 5,
+   "lane_str:deciding": 3,
+   "lane_str:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_shared.py": {
+   "lane_str:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_status_cmd.py": {
+   "lane_attr:deciding": 4,
+   "lane_attr:other": 35,
+   "lane_attr:vocabulary": 5,
+   "step:deciding": 2,
+   "step:other": 3
+  },
+  "specify_cli/cli/commands/agent/tasks_status_view.py": {
+   "lane_attr:other": 6
+  },
+  "specify_cli/cli/commands/agent/tasks_transition_core.py": {
+   "lane_attr:deciding": 20,
+   "lane_attr:other": 12,
+   "lane_attr:vocabulary": 5,
+   "step:deciding": 1
+  },
+  "specify_cli/cli/commands/agent/tasks_verdict_persistence.py": {
+   "lane_str:other": 1,
+   "lane_str:vocabulary": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/cli/commands/agent/workflow.py": {
+   "lane_attr:deciding": 5,
+   "lane_attr:other": 3,
+   "step:other": 19
+  },
+  "specify_cli/cli/commands/agent/workflow_cores.py": {
+   "lane_attr:deciding": 6,
+   "step:deciding": 3,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/agent/workflow_executor.py": {
+   "lane_attr:deciding": 16,
+   "lane_attr:other": 5,
+   "step:other": 10,
+   "type:other": 1
+  },
+  "specify_cli/cli/commands/agent_retrospect.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/charter.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/consolidate.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/cli/commands/implement.py": {
+   "step:other": 5,
+   "step:vocabulary": 1
+  },
+  "specify_cli/cli/commands/implement_claim.py": {
+   "lane_attr:deciding": 2
+  },
+  "specify_cli/cli/commands/implement_cores.py": {
+   "lane_str:deciding": 4
+  },
+  "specify_cli/cli/commands/implement_phases.py": {
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/init.py": {
+   "lane_str:other": 1,
+   "step:other": 5,
+   "step:vocabulary": 4,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/cli/commands/lifecycle.py": {
+   "step:vocabulary": 2,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/cli/commands/next_cmd.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/cli/commands/profile_invocation.py": {
+   "lane_str:deciding": 1,
+   "lane_str:other": 1,
+   "lane_str:vocabulary": 1
+  },
+  "specify_cli/cli/commands/reconcile.py": {
+   "type:other": 1
+  },
+  "specify_cli/cli/commands/research.py": {
+   "type_or_step:other": 6,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/cli/commands/retrospect.py": {
+   "lane_str:other": 6,
+   "step:other": 1
+  },
+  "specify_cli/cli/commands/review/_lane_gate.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/cli/commands/upgrade.py": {
+   "lane_str:other": 5,
+   "step:other": 1
+  },
+  "specify_cli/cli/step_tracker.py": {
+   "lane_str:deciding": 1,
+   "lane_str:other": 1
+  },
+  "specify_cli/compat/__init__.py": {
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/compat/planner.py": {
+   "lane_str:other": 1,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/compat/safety.py": {
+   "step:deciding": 2
+  },
+  "specify_cli/compat/safety_modes.py": {
+   "step:deciding": 2,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/consolidation/approved_attestation.py": {
+   "lane_str:other": 1,
+   "step:deciding": 1
+  },
+  "specify_cli/consolidation/approved_bound.py": {
+   "lane_str:other": 4
+  },
+  "specify_cli/consolidation/canceled_attestation.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 1
+  },
+  "specify_cli/consolidation/done_bookkeeping.py": {
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 2,
+   "lane_str:deciding": 5,
+   "lane_str:other": 5,
+   "step:other": 1
+  },
+  "specify_cli/consolidation/forecast.py": {
+   "lane_str:deciding": 2
+  },
+  "specify_cli/consolidation/no_implementation_attestation.py": {
+   "lane_str:other": 1,
+   "step:deciding": 1
+  },
+  "specify_cli/consolidation/planning_lane_scope.py": {
+   "lane_str:deciding": 2,
+   "lane_str:other": 4
+  },
+  "specify_cli/consolidation/preflight.py": {
+   "lane_str:deciding": 3,
+   "lane_str:other": 3
+  },
+  "specify_cli/consolidation/reconciliation_bound.py": {
+   "lane_str:other": 1
+  },
+  "specify_cli/consolidation/retention.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/consolidation/wp_attribution.py": {
+   "lane_str:deciding": 8,
+   "step:other": 1
+  },
+  "specify_cli/consolidation/wp_evidence.py": {
+   "lane_str:deciding": 1,
+   "step:other": 2
+  },
+  "specify_cli/context/mission_resolver.py": {
+   "step:vocabulary": 1
+  },
+  "specify_cli/context/resolver.py": {
+   "step:other": 1
+  },
+  "specify_cli/coordination/coherence.py": {
+   "lane_attr:deciding": 1
+  },
+  "specify_cli/coordination/planning_commit.py": {
+   "step:other": 1
+  },
+  "specify_cli/coordination/status_service.py": {
+   "lane_attr:other": 4
+  },
+  "specify_cli/coordination/status_transition.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 6
+  },
+  "specify_cli/core/config.py": {
+   "type:deciding": 1,
+   "type:other": 1,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/core/constants.py": {
+   "type:other": 2,
+   "type_or_step:other": 1
+  },
+  "specify_cli/core/dependency_graph.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 3,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/core/governance_provider.py": {
+   "step:other": 1
+  },
+  "specify_cli/core/mission_creation.py": {
+   "step:other": 1,
+   "type:other": 1
+  },
+  "specify_cli/core/mission_creation_commit.py": {
+   "step:other": 1
+  },
+  "specify_cli/core/mission_creation_decisions.py": {
+   "type:other": 1
+  },
+  "specify_cli/core/mission_creation_duplicates.py": {
+   "lane_attr:other": 2,
+   "type:other": 1
+  },
+  "specify_cli/core/mission_creation_events.py": {
+   "type:other": 2
+  },
+  "specify_cli/core/mission_creation_meta.py": {
+   "type:deciding": 1,
+   "type:other": 2
+  },
+  "specify_cli/core/mission_creation_scaffold.py": {
+   "step:other": 1,
+   "step:vocabulary": 2,
+   "type_or_step:other": 1
+  },
+  "specify_cli/core/subtask_rows.py": {
+   "step:other": 2
+  },
+  "specify_cli/core/worktree.py": {
+   "step:vocabulary": 2,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/core/worktree_topology.py": {
+   "lane_attr:deciding": 1,
+   "lane_str:other": 4,
+   "type:other": 1
+  },
+  "specify_cli/core/wp_task_files.py": {
+   "step:other": 1
+  },
+  "specify_cli/decisions/emit.py": {
+   "type:other": 1
+  },
+  "specify_cli/decisions/models.py": {
+   "lane_str:other": 1,
+   "step:other": 2,
+   "type_or_step:other": 1
+  },
+  "specify_cli/decisions/service.py": {
+   "lane_str:other": 1
+  },
+  "specify_cli/decisions/store.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/design/authoring.py": {
+   "step:deciding": 3,
+   "step:other": 2,
+   "type_or_step:deciding": 6,
+   "type_or_step:other": 2
+  },
+  "specify_cli/design/context.py": {
+   "step:deciding": 5,
+   "step:vocabulary": 1,
+   "type_or_step:deciding": 2,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/design/validation.py": {
+   "step:deciding": 10,
+   "step:other": 1,
+   "type_or_step:deciding": 7,
+   "type_or_step:other": 3,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/doc_analysis/doc_state.py": {
+   "type:deciding": 1
+  },
+  "specify_cli/dossier/indexer.py": {
+   "step:deciding": 1,
+   "step:other": 3
+  },
+  "specify_cli/dossier/manifest.py": {
+   "step:other": 1
+  },
+  "specify_cli/dossier/models.py": {
+   "step:deciding": 1
+  },
+  "specify_cli/dossier/rebaseline.py": {
+   "type:other": 1
+  },
+  "specify_cli/git/origin_freshness.py": {
+   "lane_str:other": 1
+  },
+  "specify_cli/invocation/executor.py": {
+   "lane_str:vocabulary": 2
+  },
+  "specify_cli/invocation/record.py": {
+   "lane_str:vocabulary": 1,
+   "step:deciding": 3,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/lanes/checkout_occupancy.py": {
+   "lane_str:deciding": 3
+  },
+  "specify_cli/lanes/claim_base.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1
+  },
+  "specify_cli/lanes/frozen_membership.py": {
+   "lane_str:deciding": 6
+  },
+  "specify_cli/lanes/implement_support.py": {
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 2
+  },
+  "specify_cli/lanes/incorporate.py": {
+   "lane_attr:deciding": 9
+  },
+  "specify_cli/lanes/lane_checkout.py": {
+   "step:other": 1
+  },
+  "specify_cli/lanes/persistence.py": {
+   "lane_str:deciding": 2
+  },
+  "specify_cli/lanes/recovery.py": {
+   "lane_attr:other": 9,
+   "lane_attr:vocabulary": 3,
+   "lane_str:other": 2,
+   "step:other": 2
+  },
+  "specify_cli/lanes/topology_settlement.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/lanes/worktree_allocator.py": {
+   "lane_str:deciding": 4,
+   "step:deciding": 1
+  },
+  "specify_cli/migration/backfill_identity.py": {
+   "step:other": 1
+  },
+  "specify_cli/migration/backfill_ownership.py": {
+   "step:other": 1
+  },
+  "specify_cli/migration/backfill_runtime_state.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 4,
+   "step:deciding": 1,
+   "step:other": 4,
+   "step:vocabulary": 3
+  },
+  "specify_cli/migration/mission_state.py": {
+   "lane_str:deciding": 1,
+   "lane_str:other": 2,
+   "step:other": 1,
+   "type:other": 1
+  },
+  "specify_cli/migration/normalize_mission_lifecycle.py": {
+   "step:other": 2
+  },
+  "specify_cli/migration/rebuild_state.py": {
+   "lane_str:deciding": 18,
+   "lane_str:other": 8,
+   "lane_str:vocabulary": 9,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/migration/rewrite_shims.py": {
+   "type:other": 1
+  },
+  "specify_cli/migration/strip_frontmatter.py": {
+   "step:other": 1
+  },
+  "specify_cli/migration/verdict_provenance_backfill.py": {
+   "lane_attr:other": 3,
+   "step:other": 2
+  },
+  "specify_cli/migration/wp_status_backfill.py": {
+   "lane_attr:other": 6,
+   "step:other": 1
+  },
+  "specify_cli/mission.py": {
+   "type:deciding": 1,
+   "type_or_step:deciding": 1
+  },
+  "specify_cli/missions/_archive.py": {
+   "lane_str:deciding": 4,
+   "lane_str:other": 2
+  },
+  "specify_cli/missions/_read_path_resolver.py": {
+   "step:other": 1
+  },
+  "specify_cli/missions/_substantive.py": {
+   "type:other": 1,
+   "type_or_step:deciding": 2,
+   "type_or_step:other": 3,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/orchestrator_api/commands.py": {
+   "lane_attr:other": 3,
+   "step:other": 1,
+   "step:vocabulary": 2,
+   "type_or_step:vocabulary": 1
+  },
+  "specify_cli/orchestrator_api/consolidation.py": {
+   "lane_str:other": 2
+  },
+  "specify_cli/orchestrator_api/design_context.py": {
+   "step:other": 1
+  },
+  "specify_cli/orchestrator_api/design_phase.py": {
+   "lane_str:deciding": 1,
+   "step:other": 2,
+   "type_or_step:other": 1
+  },
+  "specify_cli/orchestrator_api/design_status.py": {
+   "step:vocabulary": 6,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/orchestrator_api/runtime_next.py": {
+   "lane_str:deciding": 1
+  },
+  "specify_cli/orchestrator_api/wp_lifecycle.py": {
+   "lane_attr:deciding": 7,
+   "lane_attr:other": 4,
+   "step:other": 5
+  },
+  "specify_cli/post_merge/review_artifact_consistency.py": {
+   "step:other": 1
+  },
+  "specify_cli/post_merge/stale_assertions.py": {
+   "step:deciding": 1
+  },
+  "specify_cli/release/changelog.py": {
+   "lane_attr:deciding": 2,
+   "lane_str:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/requirement_mapping/__init__.py": {
+   "type:other": 4
+  },
+  "specify_cli/requirement_mapping/grammar.py": {
+   "type:other": 8,
+   "type_or_step:deciding": 5
+  },
+  "specify_cli/requirement_mapping/lint.py": {
+   "type:other": 1
+  },
+  "specify_cli/requirement_mapping/text.py": {
+   "type:other": 1
+  },
+  "specify_cli/retrospective/cli.py": {
+   "step:other": 1
+  },
+  "specify_cli/retrospective/generator.py": {
+   "lane_str:deciding": 2,
+   "step:other": 1
+  },
+  "specify_cli/retrospective/policy.py": {
+   "step:vocabulary": 1
+  },
+  "specify_cli/retrospective/reader.py": {
+   "step:deciding": 1
+  },
+  "specify_cli/retrospective/schema.py": {
+   "step:vocabulary": 1
+  },
+  "specify_cli/retrospective/summary.py": {
+   "lane_str:deciding": 2
+  },
+  "specify_cli/review/arbiter.py": {
+   "lane_attr:deciding": 6,
+   "step:other": 1
+  },
+  "specify_cli/review/baseline.py": {
+   "step:other": 2
+  },
+  "specify_cli/review/cycle.py": {
+   "lane_str:vocabulary": 1,
+   "step:other": 7
+  },
+  "specify_cli/review/lock.py": {
+   "step:other": 1
+  },
+  "specify_cli/review/rejection_signal.py": {
+   "lane_attr:other": 10,
+   "step:other": 1
+  },
+  "specify_cli/review/test_timeout.py": {
+   "step:other": 1
+  },
+  "specify_cli/review/wp_range.py": {
+   "lane_attr:deciding": 1
+  },
+  "specify_cli/session_presence/invocation.py": {
+   "step:other": 1
+  },
+  "specify_cli/shims/registry.py": {
+   "step:deciding": 29,
+   "type_or_step:deciding": 4
+  },
+  "specify_cli/skills/command_installer.py": {
+   "step:vocabulary": 10,
+   "type_or_step:vocabulary": 2
+  },
+  "specify_cli/status/actor.py": {
+   "lane_attr:other": 5
+  },
+  "specify_cli/status/aggregate.py": {
+   "lane_attr:other": 1
+  },
+  "specify_cli/status/bootstrap.py": {
+   "lane_str:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/status/claim_release.py": {
+   "step:deciding": 1
+  },
+  "specify_cli/status/cutover_eligibility.py": {
+   "step:other": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/status/dependency_verdict.py": {
+   "lane_attr:other": 1
+  },
+  "specify_cli/status/doctor.py": {
+   "lane_attr:deciding": 2,
+   "step:other": 2
+  },
+  "specify_cli/status/emit.py": {
+   "lane_attr:other": 2,
+   "step:other": 2
+  },
+  "specify_cli/status/event_log_merge.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 1
+  },
+  "specify_cli/status/landing_evidence.py": {
+   "lane_str:other": 1
+  },
+  "specify_cli/status/lane_reader.py": {
+   "lane_attr:other": 5
+  },
+  "specify_cli/status/lifecycle.py": {
+   "lane_attr:deciding": 6,
+   "lane_attr:other": 2,
+   "step:deciding": 1
+  },
+  "specify_cli/status/lifecycle_events.py": {
+   "lane_str:deciding": 3
+  },
+  "specify_cli/status/models.py": {
+   "lane_attr:deciding": 2,
+   "lane_attr:other": 1,
+   "lane_str:other": 11,
+   "step:other": 2
+  },
+  "specify_cli/status/progress.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1,
+   "lane_str:deciding": 11
+  },
+  "specify_cli/status/reducer.py": {
+   "lane_attr:deciding": 3
+  },
+  "specify_cli/status/review_roles.py": {
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 16,
+   "lane_attr:vocabulary": 2
+  },
+  "specify_cli/status/transition_pipeline.py": {
+   "lane_attr:deciding": 4
+  },
+  "specify_cli/status/uninitialized_hint.py": {
+   "step:other": 1
+  },
+  "specify_cli/status/validate.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1,
+   "step:other": 1
+  },
+  "specify_cli/status/verdict_vocab.py": {
+   "lane_str:other": 1,
+   "lane_str:vocabulary": 3
+  },
+  "specify_cli/status/views.py": {
+   "lane_attr:other": 1
+  },
+  "specify_cli/status/work_package_lifecycle.py": {
+   "lane_attr:deciding": 11,
+   "lane_attr:other": 18,
+   "step:other": 1
+  },
+  "specify_cli/status/wp_metadata.py": {
+   "lane_str:other": 1
+  },
+  "specify_cli/status/wp_review.py": {
+   "step:other": 1
+  },
+  "specify_cli/status/wp_state.py": {
+   "lane_attr:deciding": 55,
+   "lane_attr:other": 15,
+   "lane_str:deciding": 13,
+   "lane_str:other": 1,
+   "step:other": 5
+  },
+  "specify_cli/status/wp_view.py": {
+   "step:other": 1
+  },
+  "specify_cli/status/wp_window.py": {
+   "lane_str:deciding": 2
+  },
+  "specify_cli/status/wp_window_selector.py": {
+   "lane_str:deciding": 4,
+   "lane_str:other": 1
+  },
+  "specify_cli/status_lanes.py": {
+   "lane_str:deciding": 4,
+   "lane_str:other": 1
+  },
+  "specify_cli/task_metadata_validation.py": {
+   "lane_str:vocabulary": 6,
+   "step:deciding": 1,
+   "step:other": 1
+  },
+  "specify_cli/task_utils/support.py": {
+   "lane_str:other": 3,
+   "step:other": 1
+  },
+  "specify_cli/tasks/issue_matrix_approval.py": {
+   "lane_attr:deciding": 3,
+   "lane_attr:other": 1
+  },
+  "specify_cli/tasks/issue_reference_discovery.py": {
+   "step:deciding": 1,
+   "step:vocabulary": 1
+  },
+  "specify_cli/tool_surface/bundles/claude.py": {
+   "step:vocabulary": 1
+  },
+  "specify_cli/upgrade/checkout_guard.py": {
+   "lane_str:deciding": 6
+  },
+  "specify_cli/upgrade/in_flight.py": {
+   "lane_str:deciding": 4
+  },
+  "specify_cli/upgrade/legacy_detector.py": {
+   "lane_str:vocabulary": 3,
+   "step:other": 1
+  },
+  "specify_cli/upgrade/migrations/m_0_9_1_complete_lane_migration.py": {
+   "lane_str:vocabulary": 3,
+   "step:deciding": 1,
+   "step:other": 2
+  },
+  "specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py": {
+   "step:deciding": 10,
+   "type_or_step:deciding": 2
+  },
+  "specify_cli/upgrade/pre30_guard.py": {
+   "step:other": 1
+  },
+  "specify_cli/workspace/context.py": {
+   "lane_attr:deciding": 1,
+   "lane_attr:other": 1,
+   "step:other": 3
+  }
+ },
+ "per_token": {
+  "Lane.APPROVED": {
+   "call_arg": 2,
+   "compare": 30,
+   "deciding": 42,
+   "dict_key": 1,
+   "dict_value": 2,
+   "other": 19,
+   "return": 1,
+   "seq_member": 8,
+   "set_member": 11,
+   "subscript": 8,
+   "vocabulary": 8
+  },
+  "Lane.BLOCKED": {
+   "compare": 1,
+   "deciding": 10,
+   "dict_key": 1,
+   "other": 3,
+   "return": 1,
+   "seq_member": 1,
+   "set_member": 8,
+   "subscript": 2,
+   "vocabulary": 1
+  },
+  "Lane.CANCELED": {
+   "call_kwarg": 1,
+   "compare": 10,
+   "deciding": 21,
+   "dict_key": 1,
+   "other": 8,
+   "return": 1,
+   "seq_member": 1,
+   "set_member": 10,
+   "vocabulary": 1
+  },
+  "Lane.CLAIMED": {
+   "assign": 1,
+   "call_arg": 1,
+   "call_kwarg": 2,
+   "compare": 17,
+   "deciding": 25,
+   "dict_key": 1,
+   "other": 28,
+   "return": 1,
+   "seq_member": 4,
+   "set_member": 7,
+   "subscript": 7,
+   "vocabulary": 4
+  },
+  "Lane.DONE": {
+   "assign": 1,
+   "call_arg": 6,
+   "call_kwarg": 2,
+   "compare": 39,
+   "deciding": 46,
+   "dict_key": 1,
+   "other": 26,
+   "return": 2,
+   "seq_member": 7,
+   "set_member": 6,
+   "subscript": 7,
+   "vocabulary": 7
+  },
+  "Lane.FOR_REVIEW": {
+   "call_arg": 1,
+   "call_kwarg": 1,
+   "compare": 28,
+   "deciding": 37,
+   "dict_key": 1,
+   "other": 27,
+   "return": 1,
+   "seq_member": 6,
+   "set_member": 8,
+   "subscript": 10,
+   "vocabulary": 6
+  },
+  "Lane.GENESIS": {
+   "assign": 2,
+   "call_arg": 29,
+   "call_kwarg": 2,
+   "compare": 6,
+   "deciding": 7,
+   "other": 40,
+   "return": 3,
+   "set_member": 1
+  },
+  "Lane.IN_PROGRESS": {
+   "assign": 2,
+   "call_arg": 8,
+   "call_kwarg": 3,
+   "compare": 31,
+   "deciding": 45,
+   "dict_key": 1,
+   "dict_value": 2,
+   "other": 42,
+   "return": 1,
+   "seq_member": 7,
+   "set_member": 13,
+   "subscript": 10,
+   "vocabulary": 7
+  },
+  "Lane.IN_REVIEW": {
+   "call_arg": 12,
+   "call_kwarg": 2,
+   "compare": 25,
+   "deciding": 35,
+   "dict_key": 1,
+   "dict_value": 1,
+   "other": 31,
+   "return": 1,
+   "seq_member": 3,
+   "set_member": 9,
+   "subscript": 3,
+   "vocabulary": 3
+  },
+  "Lane.PLANNED": {
+   "assign": 8,
+   "call_arg": 23,
+   "call_kwarg": 8,
+   "compare": 32,
+   "deciding": 40,
+   "dict_key": 1,
+   "other": 78,
+   "return": 3,
+   "seq_member": 6,
+   "set_member": 7,
+   "subscript": 14,
+   "vocabulary": 6
+  },
+  "Lane.UNINITIALIZED": {
+   "assign": 1,
+   "call_arg": 4,
+   "compare": 4,
+   "deciding": 5,
+   "other": 10,
+   "return": 3,
+   "set_member": 1
+  },
+  "accept": {
+   "assign": 2,
+   "call_kwarg": 1,
+   "compare": 1,
+   "deciding": 10,
+   "dict_key": 3,
+   "literal_type": 1,
+   "other": 4,
+   "return": 1,
+   "seq_member": 3,
+   "set_member": 6,
+   "vocabulary": 4
+  },
+  "analyze": {
+   "assign": 2,
+   "call_arg": 3,
+   "deciding": 4,
+   "literal_type": 1,
+   "other": 5,
+   "seq_member": 2,
+   "set_member": 4,
+   "vocabulary": 3
+  },
+  "approved": {
+   "assign": 4,
+   "call_arg": 6,
+   "call_kwarg": 2,
+   "compare": 9,
+   "deciding": 21,
+   "dict_key": 3,
+   "dict_value": 2,
+   "literal_type": 4,
+   "other": 14,
+   "seq_member": 1,
+   "set_member": 9,
+   "vocabulary": 5
+  },
+  "audit": {
+   "assign": 1,
+   "deciding": 2,
+   "dict_key": 2,
+   "other": 2,
+   "return": 1
+  },
+  "blocked": {
+   "assign": 5,
+   "call_arg": 1,
+   "call_kwarg": 8,
+   "compare": 4,
+   "deciding": 15,
+   "dict_key": 7,
+   "dict_value": 9,
+   "literal_type": 5,
+   "other": 27,
+   "seq_member": 2,
+   "set_member": 4,
+   "vocabulary": 7
+  },
+  "canceled": {
+   "assign": 8,
+   "call_kwarg": 1,
+   "compare": 7,
+   "deciding": 15,
+   "dict_key": 3,
+   "dict_value": 1,
+   "other": 10,
+   "set_member": 5
+  },
+  "charter": {
+   "assign": 2,
+   "call_arg": 1,
+   "call_kwarg": 2,
+   "deciding": 7,
+   "dict_key": 2,
+   "dict_value": 1,
+   "literal_type": 1,
+   "other": 6,
+   "seq_member": 1,
+   "set_member": 5,
+   "vocabulary": 2
+  },
+  "claimed": {
+   "assign": 1,
+   "call_arg": 3,
+   "deciding": 11,
+   "dict_key": 3,
+   "other": 4,
+   "seq_member": 4,
+   "set_member": 8,
+   "vocabulary": 4
+  },
+  "design": {
+   "deciding": 3,
+   "dict_key": 2,
+   "literal_type": 1,
+   "set_member": 1,
+   "vocabulary": 1
+  },
+  "discover": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "documentation": {
+   "assign": 1,
+   "call_arg": 1,
+   "compare": 2,
+   "deciding": 3,
+   "other": 2,
+   "set_member": 1
+  },
+  "done": {
+   "assign": 6,
+   "call_arg": 5,
+   "call_kwarg": 7,
+   "compare": 21,
+   "deciding": 34,
+   "dict_key": 3,
+   "dict_value": 2,
+   "literal_type": 3,
+   "other": 21,
+   "return": 1,
+   "seq_member": 7,
+   "set_member": 10,
+   "vocabulary": 10
+  },
+  "for_review": {
+   "assign": 1,
+   "call_arg": 4,
+   "compare": 2,
+   "deciding": 12,
+   "default_arg": 2,
+   "dict_key": 2,
+   "dict_value": 1,
+   "other": 8,
+   "seq_member": 7,
+   "set_member": 8,
+   "vocabulary": 7
+  },
+  "gathering": {
+   "deciding": 1,
+   "dict_key": 1
+  },
+  "generate": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "genesis": {
+   "assign": 1,
+   "deciding": 3,
+   "dict_key": 2,
+   "other": 1,
+   "set_member": 1
+  },
+  "implement": {
+   "assign": 4,
+   "call_arg": 4,
+   "call_kwarg": 13,
+   "compare": 16,
+   "deciding": 24,
+   "default_arg": 1,
+   "dict_key": 3,
+   "literal_type": 1,
+   "other": 22,
+   "seq_member": 3,
+   "set_member": 5,
+   "vocabulary": 4
+  },
+  "in_progress": {
+   "assign": 1,
+   "call_arg": 2,
+   "deciding": 13,
+   "dict_key": 2,
+   "dict_value": 6,
+   "other": 9,
+   "seq_member": 4,
+   "set_member": 11,
+   "vocabulary": 4
+  },
+  "in_review": {
+   "assign": 2,
+   "call_arg": 1,
+   "compare": 1,
+   "deciding": 10,
+   "dict_key": 3,
+   "other": 3,
+   "set_member": 6
+  },
+  "methodology": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "output": {
+   "assign": 2,
+   "compare": 1,
+   "deciding": 4,
+   "dict_key": 2,
+   "other": 4,
+   "return": 2,
+   "set_member": 1
+  },
+  "plan": {
+   "assign": 3,
+   "call_arg": 5,
+   "call_kwarg": 1,
+   "compare": 9,
+   "deciding": 24,
+   "dict_key": 6,
+   "literal_type": 3,
+   "other": 10,
+   "return": 1,
+   "seq_member": 10,
+   "set_member": 9,
+   "vocabulary": 13
+  },
+  "planned": {
+   "assign": 6,
+   "call_arg": 4,
+   "call_kwarg": 1,
+   "compare": 7,
+   "deciding": 14,
+   "dict_key": 2,
+   "other": 17,
+   "return": 3,
+   "seq_member": 8,
+   "set_member": 5,
+   "subscript": 1,
+   "vocabulary": 8
+  },
+  "publish": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "research": {
+   "assign": 2,
+   "call_arg": 8,
+   "call_kwarg": 1,
+   "compare": 13,
+   "deciding": 23,
+   "dict_key": 7,
+   "other": 13,
+   "seq_member": 4,
+   "set_member": 3,
+   "vocabulary": 4
+  },
+  "retrospect": {
+   "call_kwarg": 5,
+   "deciding": 1,
+   "dict_key": 1,
+   "other": 5
+  },
+  "review": {
+   "assign": 5,
+   "call_arg": 20,
+   "call_kwarg": 9,
+   "compare": 14,
+   "deciding": 29,
+   "dict_key": 10,
+   "literal_type": 1,
+   "other": 39,
+   "return": 3,
+   "seq_member": 7,
+   "set_member": 5,
+   "subscript": 2,
+   "vocabulary": 8
+  },
+  "scoping": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "software-dev": {
+   "assign": 15,
+   "deciding": 1,
+   "default_arg": 33,
+   "dict_key": 1,
+   "other": 60
+  },
+  "specify": {
+   "assign": 3,
+   "call_arg": 3,
+   "compare": 6,
+   "deciding": 17,
+   "dict_key": 3,
+   "literal_type": 1,
+   "other": 7,
+   "return": 1,
+   "seq_member": 9,
+   "set_member": 8,
+   "vocabulary": 10
+  },
+  "synthesis": {
+   "deciding": 2,
+   "dict_key": 2
+  },
+  "tasks": {
+   "assign": 66,
+   "call_arg": 16,
+   "call_kwarg": 5,
+   "compare": 18,
+   "deciding": 34,
+   "dict_key": 7,
+   "literal_type": 1,
+   "other": 125,
+   "return": 8,
+   "seq_member": 15,
+   "set_member": 9,
+   "vocabulary": 16
+  },
+  "tasks-finalize": {
+   "deciding": 5,
+   "dict_key": 2,
+   "seq_member": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "tasks-outline": {
+   "deciding": 3,
+   "dict_value": 1,
+   "other": 1,
+   "seq_member": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "tasks-packages": {
+   "deciding": 3,
+   "seq_member": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "tasks_finalize": {
+   "deciding": 4,
+   "dict_key": 1,
+   "literal_type": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "tasks_outline": {
+   "compare": 3,
+   "deciding": 7,
+   "dict_key": 1,
+   "literal_type": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "tasks_packages": {
+   "compare": 3,
+   "deciding": 7,
+   "dict_key": 1,
+   "literal_type": 1,
+   "set_member": 3,
+   "vocabulary": 1
+  },
+  "uninitialized": {
+   "assign": 3,
+   "compare": 2,
+   "deciding": 4,
+   "dict_key": 2,
+   "other": 6,
+   "return": 1
+  },
+  "validate": {
+   "call_arg": 6,
+   "deciding": 2,
+   "dict_key": 2,
+   "other": 6,
+   "seq_member": 1,
+   "vocabulary": 1
+  }
+ },
+ "refs_bucket": {
+  "mission_runtime": {
+   "lane_set_ref": 16
+  },
+  "runtime/next": {
+   "lane_set_ref": 10,
+   "type_const_ref": 2
+  },
+  "specify_cli/acceptance": {
+   "lane_set_ref": 10
+  },
+  "specify_cli/agent_utils": {
+   "lane_set_ref": 4
+  },
+  "specify_cli/audit": {
+   "lane_set_ref": 3
+  },
+  "specify_cli/cli/commands/(modules)": {
+   "lane_set_ref": 23,
+   "type_const_ref": 2
+  },
+  "specify_cli/cli/commands/agent": {
+   "lane_set_ref": 58,
+   "type_const_ref": 6
+  },
+  "specify_cli/consolidation": {
+   "lane_set_ref": 107
+  },
+  "specify_cli/context": {
+   "lane_set_ref": 1
+  },
+  "specify_cli/coordination": {
+   "lane_set_ref": 10
+  },
+  "specify_cli/core": {
+   "lane_set_ref": 7,
+   "type_const_ref": 12
+  },
+  "specify_cli/decisions": {
+   "type_const_ref": 4
+  },
+  "specify_cli/dossier": {
+   "type_const_ref": 2
+  },
+  "specify_cli/git": {
+   "lane_set_ref": 12
+  },
+  "specify_cli/lanes": {
+   "lane_set_ref": 109
+  },
+  "specify_cli/migration": {
+   "lane_set_ref": 40,
+   "type_const_ref": 4
+  },
+  "specify_cli/mission.py": {
+   "type_const_ref": 1
+  },
+  "specify_cli/missions": {
+   "lane_set_ref": 2
+  },
+  "specify_cli/orchestrator_api": {
+   "lane_set_ref": 2
+  },
+  "specify_cli/policy": {
+   "lane_set_ref": 5
+  },
+  "specify_cli/post_merge": {
+   "lane_set_ref": 1
+  },
+  "specify_cli/release": {
+   "lane_set_ref": 2
+  },
+  "specify_cli/review": {
+   "lane_set_ref": 15
+  },
+  "specify_cli/status": {
+   "lane_set_ref": 85
+  },
+  "specify_cli/status_lanes.py": {
+   "lane_set_ref": 14
+  },
+  "specify_cli/task_utils": {
+   "lane_set_ref": 6
+  },
+  "specify_cli/upgrade": {
+   "lane_set_ref": 18
+  },
+  "specify_cli/workspace": {
+   "lane_set_ref": 15
+  }
+ }
+}

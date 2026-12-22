@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: field-study
+title: Field Study
+description: Frame, investigate, challenge, publish. No software steps, no declared artifacts (Crossroads j5 field-study, served through Charter).
+steps:
+- id: frame
+  title: Frame the question
+  description: Frame the question.
+  role: researcher
+  prompt_path: steps/frame.prompt.md
+- id: investigate
+  title: Investigate
+  description: Investigate.
+  role: researcher
+  prompt_path: steps/investigate.prompt.md
+- id: challenge
+  title: Challenge the findings
+  description: Challenge the findings.
+  role: reviewer
+  prompt_path: steps/challenge.prompt.md
+- id: publish
+  title: Publish
+  description: Publish.
+  role: researcher
+  prompt_path: steps/publish.prompt.md

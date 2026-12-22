@@ -1,0 +1,77 @@
+No meta.json found for mission_slug 'probe-mission' (orphaned event); mission_id will be None for these events
+No meta.json found for mission_slug 'probe-mission' (orphaned event); mission_id will be None for these events
+No meta.json found for mission_slug 'probe-mission' (orphaned event); mission_id will be None for these events
+No meta.json found for mission_slug 'probe-mission' (orphaned event); mission_id will be None for these events
+No meta.json found for mission_slug 'probe-mission' (orphaned event); mission_id will be None for these events
+spec_kitty_events 13.0.0 from /home/user/open-kitty/spec-kitty-events/src/spec_kitty_events/__init__.py
+spec-kitty-cli 4.0.0rc10
+
+== 1. Events status.validate_transition (the 'wire' validator)
+  _ALLOWED_TRANSITIONS size: 30
+  S-b in_progress->done unforced, no evidence: RAISES ValidationError: 1 validation error for StatusTransitionPayload
+  Value error, to_lane in {'approved', 'done'} requires evidence [type=value_error, input_value={'mission_slug': 'm', 'mi...: None, 'summary': None}, input_type=dict]
+    Fo
+  S-b in_progress->done unforced, with full evidence: valid=False violations=['Transition Lane.IN_PROGRESS -> Lane.DONE is not allowed']
+  S-b done->in_progress unforced (authored reopen edge): valid=False violations=['done is terminal; requires force=True to exit', 'Transition Lane.DONE -> Lane.IN_PROGRESS is not allowed']
+  S-b planned->in_progress unforced (no claim state): valid=False violations=['Transition Lane.PLANNED -> Lane.IN_PROGRESS is not allowed']
+  S-a in_review->planned unforced + review_ref (an edge of the shipped lifecycle: 'reset'): valid=True violations=[]
+  S-a approved->planned unforced + review_ref: valid=True violations=[]
+  S-a in_progress->planned unforced + reason: valid=True violations=[]
+  S-c prepare->assess: RAISES ValueError: 'prepare' is not a valid Lane
+
+== 2. Events conformance.validate_event('WPStatusChanged') and JSON schema on S-c / S-b payloads
+  S-c prepare->assess: valid=False model=['ModelViolation(field=\'from_lane\', message="Input should be \'genesis\', \'planned\', \'claimed\', \'in_progress\', \'fo', 'ModelViolation(field=\'to_lane\', message="Input should be \'genesis\', \'planned\', \'claimed\', \'in_progress\', \'for_'] schema=['SchemaViolation(json_path=\'$.from_lane\', message="\'prepare\' is not valid under any of the given schemas", vali', 'SchemaViolation(json_path=\'$.to_lane\', message="\'assess\' is not one of [\'genesis\', \'planned\', \'claimed\', \'in_p']
+  S-b in_progress->done: valid=False model=['ModelViolation(field=\'\', message="Value error, to_lane in {\'approved\', \'done\'} requires evidence", violation_t'] schema=[]
+  incumbent planned->claimed: valid=True model=[] schema=[]
+
+== 3. Core: lane argument, FSM, wp_state_for
+  CANONICAL_LANES: ('planned', 'claimed', 'in_progress', 'for_review', 'in_review', 'approved', 'done', 'blocked', 'canceled')
+  core validate_transition('prepare','assess'): (False, 'Unknown lane: prepare')
+  core validate_transition('assess','publish', force): (False, 'Unknown lane: assess')
+  wp_state_for('assess'): RAISES ValueError: Unknown lane: 'assess'
+  core S-b in_progress->done unforced: (False, 'Illegal transition: in_progress -> done')
+  core S-b planned->in_progress unforced: (False, 'Illegal transition: planned -> in_progress')
+  core S-b done->in_progress unforced: (False, 'Illegal transition: done -> in_progress')
+  is_acceptable_ending('publish'): False
+  is_acceptable_ending('done'): True
+  TERMINAL_LANES ['canceled', 'done'] REVIEWED_LANES ['approved', 'done'] NEVER_STARTED_LANES ['blocked', 'canceled', 'planned']
+
+== 4. Core asks Events to set force: _wire_contract_allows_force_free over every backward pair of _FORWARD_ORDER
+  from -> to | core legal unforced (reason+review_ref) | events allows unforced | row written with force
+    ('in_progress', 'planned', True, True, False)
+    ('in_review', 'planned', False, True, True)
+    ('in_review', 'in_progress', False, True, True)
+    ('approved', 'planned', True, True, False)
+    ('approved', 'in_progress', True, True, False)
+  S-c: _wire_contract_allows_force_free('assess','prepare'): False
+  S-c: _is_backward_transition('assess','prepare'): False
+  plan in_review->planned (rejection) with feedback pointer: targets=['planned'] force=True reason='backward rewind: in_review -> planned: feedback://m/WP01/1' review_ref='feedback://m/WP01/1'
+  plan approved->planned with feedback pointer: targets=['planned'] force=False reason='backward rewind: approved -> planned: feedback://m/WP01/1' review_ref='feedback://m/WP01/1'
+  plan in_progress->planned with note: targets=['planned'] force=False reason='backward rewind: in_progress -> planned: abandon' review_ref=None
+  plan S-b in_progress->done (authored direct edge): hops move-task would emit: targets=['for_review', 'in_review', 'approved', 'done'] force=False reason='move-task: in_progress -> done' review_ref=None
+  plan S-b planned->in_progress (no claim state): targets=['claimed', 'in_progress'] force=False reason='move-task: planned -> in_progress' review_ref=None
+
+== 5. Core read path: typed parse, reducer.reduce (reduce_parsed) vs materialize (status.reduce on raw rows)
+  core read_event_stream_from_text on S-c rows: RAISES StoreError: Invalid event structure on line 1: 'prepare' is not a valid Lane
+  core reducer.reduce on Core row objects with S-c names: {'WP01': 'publish'}
+  core materialize_snapshot_from_text on S-c rows: RAISES StoreError: Invalid event structure on line 1: 'prepare' is not a valid Lane
+  core materialize on S-b (planned->in_progress->done, claimant in sidecar): lane=done agent=None implementer_of_record=None summary={'done': 1}
+  core status validate: legality replay on S-b log: ['Event 01HZZZZZZZZZZZZZZZZZZZ0005: illegal transition planned -> in_progress', 'Event 01HZZZZZZZZZZZZZZZZZZZ0006: illegal transition in_progress -> done']
+  core status validate: schema on S-c row: ['from_lane is not canonical: prepare', 'to_lane is not canonical: assess']
+  core status validate: legality replay on S-c log: ['Event 01HZZZZZZZZZZZZZZZZZZZ0001: illegal transition genesis -> prepare', 'Event 01HZZZZZZZZZZZZZZZZZZZ0002: illegal transition prepare -> assess', 'Event 01HZZZZZZZZZZZZZZZZZZZ0003: illegal transition assess -> publish']
+
+== 6. Rows that are not lane rows / rows with extra keys, through Core's reader
+  core reader: lane row with definition_ref + one event_type row with open names: transitions=1 annotations=0 to_dict_keeps_definition_ref=False
+  core materialize on the same text: {'WP01': 'planned'}
+  core is_non_lane_event(event_type row): True
+  doctor/repair _is_preserved_non_lane_row(event_type row): True
+
+== 7. Union merge and fork detection (git merge driver's check)
+  _FORWARD_RANK: {'planned': 0, 'claimed': 1, 'in_progress': 2, 'for_review': 3, 'in_review': 4, 'approved': 5, 'done': 6}
+  union of S-c logs (row count): 4
+  fork S-c: publish (terminal) vs rework from assess: None
+  fork S-c: two terminal states publish vs withdrawn: None
+  fork incumbent: approved vs planned from in_review: work package WP01: concurrent transitions from 'in_review' to ['approved', 'planned'] were
+  fork S-b: in_progress->done vs in_progress->blocked: None
+  fork S-b: in_progress->done vs in_progress->for_review (definition keeps an optional review): None
+  fork with the two event_type side-door rows only: None

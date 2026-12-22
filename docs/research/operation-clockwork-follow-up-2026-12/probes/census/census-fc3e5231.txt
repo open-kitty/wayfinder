@@ -1,0 +1,154 @@
+## Census fc3e5231: 961 files under src/, 0 unparsable
+
+| package | lane_str D/V/O | lane_attr D/V/O | step D/V/O | type D/V/O | type_or_step D/V/O | deciding total | lane-set refs | type-const refs |
+|---|---|---|---|---|---|---|---|---|
+| `specify_cli/cli/commands/agent` | 7/6/7 | 141/28/93 | 13/1/64 | 0/0/17 | 4/0/3 | 165 | 58 | 6 |
+| `specify_cli/status` | 33/3/17 | 90/2/93 | 2/1/19 | - | - | 125 | 85 | - |
+| `runtime/next` | 6/6/25 | 15/0/11 | 61/4/21 | 0/0/8 | 6/0/0 | 88 | 10 | 2 |
+| `specify_cli/design` | - | - | 18/1/3 | - | 15/2/5 | 33 | - | - |
+| `specify_cli/shims` | - | - | 29/0/0 | - | 4/0/0 | 33 | - | - |
+| `specify_cli/lanes` | 16/0/2 | 13/3/18 | 1/0/3 | - | - | 30 | 109 | - |
+| `specify_cli/consolidation` | 22/0/19 | 5/0/3 | 2/0/5 | - | - | 29 | 107 | - |
+| `mission_runtime` | 3/0/0 | 5/2/4 | 13/9/4 | - | 2/1/1 | 23 | 16 | - |
+| `specify_cli/upgrade` | 10/6/0 | - | 11/0/4 | - | 2/0/0 | 23 | 18 | - |
+| `specify_cli/migration` | 19/9/11 | 1/0/13 | 2/3/18 | 0/0/3 | - | 22 | 40 | 4 |
+| `specify_cli/agent_utils` | - | 16/8/31 | 3/0/2 | - | - | 19 | 4 | - |
+| `specify_cli/cli/commands/(modules)` | 7/1/13 | 2/0/0 | 7/8/24 | 0/0/1 | 2/4/6 | 18 | 23 | 2 |
+| `specify_cli/acceptance` | 10/4/7 | - | 1/1/4 | - | 1/1/0 | 12 | 10 | - |
+| `specify_cli/orchestrator_api` | 2/0/2 | 7/0/7 | 0/8/9 | - | 0/3/1 | 9 | 2 | - |
+| `specify_cli/review` | 0/1/0 | 7/0/20 | 0/0/14 | - | - | 7 | 15 | - |
+| `specify_cli/core` | 0/0/4 | 2/0/7 | 1/4/9 | 2/0/16 | 1/1/3 | 6 | 7 | 12 |
+| `specify_cli/missions` | 4/0/2 | - | 0/0/1 | 0/0/1 | 2/1/3 | 6 | 2 | - |
+| `specify_cli/compat` | 0/0/1 | - | 4/0/0 | - | 1/2/0 | 5 | - | - |
+| `specify_cli/requirement_mapping` | - | - | - | 0/0/14 | 5/0/0 | 5 | - | - |
+| `specify_cli/retrospective` | 4/0/0 | - | 1/2/2 | - | - | 5 | - | - |
+| `specify_cli/invocation` | 0/3/0 | - | 3/0/0 | - | 1/0/0 | 4 | - | - |
+| `specify_cli/status_lanes.py` | 4/0/1 | - | - | - | - | 4 | 14 | - |
+| `specify_cli/tasks` | - | 3/0/1 | 1/1/0 | - | - | 4 | - | - |
+| `specify_cli/coordination` | - | 3/0/10 | 0/0/1 | - | - | 3 | 10 | - |
+| `specify_cli/release` | 1/0/0 | 2/0/0 | 0/0/1 | - | - | 3 | 2 | - |
+| `specify_cli/dossier` | - | - | 2/0/4 | 0/0/1 | - | 2 | - | 2 |
+| `specify_cli/mission.py` | - | - | - | 1/0/0 | 1/0/0 | 2 | - | 1 |
+| `specify_cli/analysis_inputs.py` | - | - | 1/0/1 | - | - | 1 | - | - |
+| `specify_cli/analysis_report.py` | 0/0/1 | - | 1/0/0 | - | - | 1 | - | - |
+| `specify_cli/audit` | 1/0/0 | - | 0/0/1 | - | - | 1 | 3 | - |
+| `specify_cli/cli/(other)` | 1/0/1 | - | - | - | - | 1 | - | - |
+| `specify_cli/cli/commands/review` | 1/0/0 | - | - | - | - | 1 | - | - |
+| `specify_cli/decisions` | 1/0/2 | - | 0/0/2 | 0/0/1 | 0/0/1 | 1 | - | 4 |
+| `specify_cli/doc_analysis` | - | - | - | 1/0/0 | - | 1 | - | - |
+| `specify_cli/post_merge` | - | - | 1/0/1 | - | - | 1 | 1 | - |
+| `specify_cli/task_metadata_validation.py` | 0/6/0 | - | 1/0/1 | - | - | 1 | - | - |
+| `specify_cli/workspace` | - | 1/0/1 | 0/0/3 | - | - | 1 | 15 | - |
+| `kernel` | - | - | 0/0/1 | - | - | 0 | - | - |
+| `specify_cli/agent_tasks_ports.py` | - | - | 0/0/1 | - | - | 0 | - | - |
+| `specify_cli/context` | - | - | 0/1/1 | - | - | 0 | 1 | - |
+| `specify_cli/git` | 0/0/1 | - | - | - | - | 0 | 12 | - |
+| `specify_cli/policy` | - | - | - | - | - | 0 | 5 | - |
+| `specify_cli/session_presence` | - | - | 0/0/1 | - | - | 0 | - | - |
+| `specify_cli/skills` | - | - | 0/10/0 | - | 0/2/0 | 0 | - | - |
+| `specify_cli/task_utils` | 0/0/4 | - | 0/0/1 | - | - | 0 | 6 | - |
+| `specify_cli/tool_surface` | - | - | 0/1/0 | - | - | 0 | - | - |
+| **total** | 152/45/120 | 313/43/312 | 179/55/226 | 4/0/62 | 47/17/23 | 695 | 575 | 33 |
+
+### Per token (deciding / vocabulary / other; then deciding split compare, match, dict_key, set_member)
+
+| token | deciding | vocabulary | other | compare | match | dict_key | set_member |
+|---|---|---|---|---|---|---|---|
+| `Lane.APPROVED` | 42 | 8 | 19 | 30 | 0 | 1 | 11 |
+| `Lane.BLOCKED` | 10 | 1 | 3 | 1 | 0 | 1 | 8 |
+| `Lane.CANCELED` | 21 | 1 | 8 | 10 | 0 | 1 | 10 |
+| `Lane.CLAIMED` | 25 | 4 | 28 | 17 | 0 | 1 | 7 |
+| `Lane.DONE` | 46 | 7 | 26 | 39 | 0 | 1 | 6 |
+| `Lane.FOR_REVIEW` | 37 | 6 | 27 | 28 | 0 | 1 | 8 |
+| `Lane.GENESIS` | 7 | 0 | 40 | 6 | 0 | 0 | 1 |
+| `Lane.IN_PROGRESS` | 45 | 7 | 42 | 31 | 0 | 1 | 13 |
+| `Lane.IN_REVIEW` | 35 | 3 | 31 | 25 | 0 | 1 | 9 |
+| `Lane.PLANNED` | 40 | 6 | 78 | 32 | 0 | 1 | 7 |
+| `Lane.UNINITIALIZED` | 5 | 0 | 10 | 4 | 0 | 0 | 1 |
+| `accept` | 10 | 4 | 4 | 1 | 0 | 3 | 6 |
+| `analyze` | 4 | 3 | 5 | 0 | 0 | 0 | 4 |
+| `approved` | 21 | 5 | 14 | 9 | 0 | 3 | 9 |
+| `audit` | 2 | 0 | 2 | 0 | 0 | 2 | 0 |
+| `blocked` | 15 | 7 | 27 | 4 | 0 | 7 | 4 |
+| `canceled` | 15 | 0 | 10 | 7 | 0 | 3 | 5 |
+| `charter` | 7 | 2 | 6 | 0 | 0 | 2 | 5 |
+| `claimed` | 11 | 4 | 4 | 0 | 0 | 3 | 8 |
+| `design` | 3 | 1 | 0 | 0 | 0 | 2 | 1 |
+| `discover` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `documentation` | 3 | 0 | 2 | 2 | 0 | 0 | 1 |
+| `done` | 34 | 10 | 21 | 21 | 0 | 3 | 10 |
+| `for_review` | 12 | 7 | 8 | 2 | 0 | 2 | 8 |
+| `gathering` | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| `generate` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `genesis` | 3 | 0 | 1 | 0 | 0 | 2 | 1 |
+| `implement` | 24 | 4 | 22 | 16 | 0 | 3 | 5 |
+| `in_progress` | 13 | 4 | 9 | 0 | 0 | 2 | 11 |
+| `in_review` | 10 | 0 | 3 | 1 | 0 | 3 | 6 |
+| `methodology` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `output` | 4 | 0 | 4 | 1 | 0 | 2 | 1 |
+| `plan` | 24 | 13 | 10 | 9 | 0 | 6 | 9 |
+| `planned` | 14 | 8 | 17 | 7 | 0 | 2 | 5 |
+| `publish` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `research` | 23 | 4 | 13 | 13 | 0 | 7 | 3 |
+| `retrospect` | 1 | 0 | 5 | 0 | 0 | 1 | 0 |
+| `review` | 29 | 8 | 39 | 14 | 0 | 10 | 5 |
+| `scoping` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `software-dev` | 1 | 0 | 60 | 0 | 0 | 1 | 0 |
+| `specify` | 17 | 10 | 7 | 6 | 0 | 3 | 8 |
+| `synthesis` | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| `tasks` | 34 | 16 | 125 | 18 | 0 | 7 | 9 |
+| `tasks-finalize` | 5 | 1 | 0 | 0 | 0 | 2 | 3 |
+| `tasks-outline` | 3 | 1 | 1 | 0 | 0 | 0 | 3 |
+| `tasks-packages` | 3 | 1 | 0 | 0 | 0 | 0 | 3 |
+| `tasks_finalize` | 4 | 1 | 0 | 0 | 0 | 1 | 3 |
+| `tasks_outline` | 7 | 1 | 0 | 3 | 0 | 1 | 3 |
+| `tasks_packages` | 7 | 1 | 0 | 3 | 0 | 1 | 3 |
+| `uninitialized` | 4 | 0 | 6 | 2 | 0 | 2 | 0 |
+| `validate` | 2 | 1 | 6 | 0 | 0 | 2 | 0 |
+
+### Files with most deciding occurrences (all families)
+
+| file | deciding | lane_str | lane_attr | step | type | type_or_step |
+|---|---|---|---|---|---|---|
+| `specify_cli/status/wp_state.py` | 68 | 13 | 55 | 0 | 0 | 0 |
+| `runtime/next/runtime_bridge_cores.py` | 49 | 1 | 0 | 42 | 0 | 6 |
+| `specify_cli/shims/registry.py` | 33 | 0 | 0 | 29 | 0 | 4 |
+| `specify_cli/cli/commands/agent/tasks_move_task.py` | 29 | 0 | 29 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/agent/tasks_move_task_hops.py` | 27 | 0 | 27 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/agent/tasks_transition_core.py` | 21 | 0 | 20 | 1 | 0 | 0 |
+| `specify_cli/agent_utils/status.py` | 19 | 0 | 16 | 3 | 0 | 0 |
+| `specify_cli/migration/rebuild_state.py` | 19 | 18 | 0 | 1 | 0 | 0 |
+| `mission_runtime/resolution.py` | 18 | 2 | 4 | 11 | 0 | 1 |
+| `specify_cli/design/validation.py` | 17 | 0 | 0 | 10 | 0 | 7 |
+| `specify_cli/cli/commands/agent/workflow_executor.py` | 16 | 0 | 16 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/agent/tasks_move_task_executor.py` | 13 | 0 | 13 | 0 | 0 | 0 |
+| `specify_cli/status/progress.py` | 12 | 11 | 1 | 0 | 0 | 0 |
+| `specify_cli/upgrade/migrations/m_4_0_0rc8_retire_antigravity_workflows.py` | 12 | 0 | 0 | 10 | 0 | 2 |
+| `specify_cli/status/work_package_lifecycle.py` | 11 | 0 | 11 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/__init__.py` | 9 | 0 | 0 | 7 | 0 | 2 |
+| `specify_cli/cli/commands/agent/workflow_cores.py` | 9 | 0 | 6 | 3 | 0 | 0 |
+| `specify_cli/design/authoring.py` | 9 | 0 | 0 | 3 | 0 | 6 |
+| `specify_cli/lanes/incorporate.py` | 9 | 0 | 9 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/agent/tasks_parsing_validation.py` | 8 | 3 | 5 | 0 | 0 | 0 |
+| `specify_cli/consolidation/done_bookkeeping.py` | 8 | 5 | 3 | 0 | 0 | 0 |
+| `specify_cli/consolidation/wp_attribution.py` | 8 | 8 | 0 | 0 | 0 | 0 |
+| `specify_cli/design/context.py` | 7 | 0 | 0 | 5 | 0 | 2 |
+| `specify_cli/orchestrator_api/wp_lifecycle.py` | 7 | 0 | 7 | 0 | 0 | 0 |
+| `specify_cli/status/lifecycle.py` | 7 | 0 | 6 | 1 | 0 | 0 |
+| `runtime/next/decision.py` | 6 | 1 | 2 | 3 | 0 | 0 |
+| `runtime/next/discovery.py` | 6 | 0 | 6 | 0 | 0 | 0 |
+| `runtime/next/runtime_bridge_guards.py` | 6 | 0 | 4 | 2 | 0 | 0 |
+| `specify_cli/cli/commands/agent/context.py` | 6 | 0 | 0 | 5 | 0 | 1 |
+| `specify_cli/cli/commands/agent/tasks_dependency_graph.py` | 6 | 0 | 6 | 0 | 0 | 0 |
+| `specify_cli/cli/commands/agent/tasks_status_cmd.py` | 6 | 0 | 4 | 2 | 0 | 0 |
+| `specify_cli/lanes/frozen_membership.py` | 6 | 6 | 0 | 0 | 0 | 0 |
+| `specify_cli/review/arbiter.py` | 6 | 0 | 6 | 0 | 0 | 0 |
+| `specify_cli/upgrade/checkout_guard.py` | 6 | 6 | 0 | 0 | 0 | 0 |
+| `runtime/next/prompt_builder.py` | 5 | 0 | 0 | 5 | 0 | 0 |
+| `specify_cli/cli/commands/agent/workflow.py` | 5 | 0 | 5 | 0 | 0 | 0 |
+| `specify_cli/lanes/worktree_allocator.py` | 5 | 4 | 0 | 1 | 0 | 0 |
+| `specify_cli/requirement_mapping/grammar.py` | 5 | 0 | 0 | 0 | 0 | 5 |
+| `runtime/next/runtime_bridge.py` | 4 | 0 | 2 | 2 | 0 | 0 |
+| `runtime/next/runtime_bridge_query.py` | 4 | 2 | 0 | 2 | 0 | 0 |
+
+Files with at least one deciding occurrence: 129

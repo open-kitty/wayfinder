@@ -1,0 +1,290 @@
+
+$ curl -sS -o /dev/null -w %{http_code} -H Authorization: Bearer <token> -H If-None-Match: * -H Content-Type: application/json -X PUT http://127.0.0.1:18080/api/v1/activations/cw-flight -d {"schemaVersion": 2, "packs": [{"packId": "built-in"}]}
+201
+[exit=0]
+
+$ curl -sS -H Authorization: Bearer <token> -H If-Match: "sha256:8f6a31c7ef6e30e50d20053e6fdf843894f2973c5311bc562b374d7f5c9ece4e" -H Content-Type: application/json -X PUT http://127.0.0.1:18080/api/v1/activations/cw-flight/presets/minimal -d {}
+{"revision":"sha256:3bb27444d7b08ad498a84457b5f17f411d7ddf025e2f866c32d56f494f092555","applied":[{"kind":"directive","artifactId":"DIRECTIVE_001","change":"added"},{"kind":"directive","artifactId":"DIRECTIVE_010","change":"added"},{"kind":"directive","artifactId":"DIRECTIVE_024","change":"added"},{"kind":"directive","artifactId":"DIRECTIVE_028","change":"added"},{"kind":"directive","artifactId":"DIRECTIVE_030","change":"added"},{"kind":"mission_type","artifactId":"software-dev","change":"added"},{"kind":"tactic","artifactId":"acceptance-test-first","change":"added"}],"cleared":[],"skipped":{"skippedByScope":[],"skippedDeactivated":[],"unreachedBehindDeactivated":[],"skippedShared":[],"staleIds":[],"denyNotApplied":[],"overridden":[],"missionTypeNotInForce":[],"overrideNotApplied":[],"enhancedTargetNotInForce":[],"pinNotHeld":[],"requiredNotHeld":[],"requiredNotInForce":[]},"droppedPins":[],"warnings":[],"_links":{"up":{"href":"/api/v1/activations/cw-flight"}}}
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty init --ai claude --non-interactive
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Specify Project Setup                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│  Project         f9                                                                                                                                                                                  │
+│  Working Path    /tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9                                                                                                                         │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✓ git detected - will be used for version control
+
+Selected AI assistant(s): Claude Code
+Updated .gitignore to exclude Spec Kitty's generated agent files and runtime state:
+  • .kittify/.migration-backup/
+  • .kittify/derived/
+  • .kittify/dossiers/
+  • .kittify/encoding-provenance/
+  • .kittify/events/
+  • .kittify/lint-report.json
+  • .kittify/logs/
+  • .kittify/merge-state.json
+  • .kittify/migrations/
+  • .kittify/missions/__pycache__/
+  • .kittify/runtime/
+  • .kittify/skills-manifest.json
+  • .kittify/sync-state.json
+  • .kittify/workspaces/
+  • .worktrees/
+  • kitty-ops/ops-index.jsonl
+  • kitty-specs/*/.kittify/dossiers/
+  • .codex/auth.json
+  • .codex/history.jsonl
+  • .codex/sessions/
+  • .codex/archived_sessions/
+  • .codex/log/
+  • .codex/*.sqlite*
+  • .codex/models_cache.json
+  • .codex/version.json
+  • .codex/rules/default.rules
+  • .codex/tmp/
+  • .codex/shell_snapshots/
+  • .codex/memories/
+  • .codex/skills/.system/
+  • .claude/settings.local.json
+  • .gemini/.env
+  • .qwen/.env
+  • .llxprt/.env
+  • .vibe/
+  • .pi/
+  • .letta/
+  • .github/copilot/
+  • .agents/skills/spec-kitty-*/
+  • .agents/skills/spec-kitty.*/
+  • .agents/skills/spec-kitty/
+  • .agents/skills/spk-*/
+  • .claude/commands/spec-kitty.*
+  • .claude/skills/adversarial-squad/
+  • .claude/skills/spec-kitty-*/
+  • .claude/skills/spec-kitty.*/
+  • .claude/skills/spec-kitty/
+  • .claude/skills/spk-*/
+Initialize Specify Project
+├── ● Check required tools (ok)
+├── ● Select AI assistant(s) (Claude Code)
+├── ● Claude Code: fetch latest release (packaged data)
+├── ● Claude Code: download template (local files)
+├── ● Claude Code: extract template (agent configured (commands managed globally))
+├── ● Claude Code: archive contents (templates ready)
+├── ● Claude Code: extraction summary (commands ready)
+├── ● Claude Code: cleanup (done)
+├── ● Claude Code: install skill pack (36 skills installed)
+├── ○ Ensure scripts executable
+└── ● Finalize (project ready)
+
+Project ready.
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Agent Folder Security ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Some agents may store credentials, auth tokens, or other identifying and private artifacts in the agent folder within your project.                                                                 │
+│  Consider adding the following folders (or subsets) to .gitignore:                                                                                                                                   │
+│                                                                                                                                                                                                      │
+│  - Claude Code: .claude/                                                                                                                                                                             │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────────────────────── Next Steps ─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Project: /tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9                                                                                                                                │
+│  Agents: claude                                                                                                                                                                                      │
+│  Git: ready                                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│  1. Stay in this project directory.                                                                                                                                                                  │
+│  2. Required before creating a Mission: supply a Mission Type with spec-kitty mission-type add <path> (none is defined by default)                                                                   │
+│  3. Build with slash commands: /spec-kitty.specify (write the spec) -> /spec-kitty.plan (write the plan) -> /spec-kitty.tasks (create work packages)                                                 │
+│  4. Run the mission loop: spec-kitty next --agent <agent> --mission <slug>                                                                                                                           │
+│                                                                                                                                                                                                      │
+│  Optional                                                                                                                                                                                            │
+│  - /spec-kitty.charter - add project governance when needed                                                                                                                                          │
+│  - spec-kitty agent tasks status - show mission and work package status                                                                                                                              │
+│  - spec-kitty retrospect summary - review learning status after merge                                                                                                                                │
+│  - /spec-kitty.analyze - check artifact alignment                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│  Docs: https://open-kitty.github.io/spec-kitty/                                                                                                                                                      │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Optional Enhancements ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Optional quality checks.                                                                                                                                                                            │
+│                                                                                                                                                                                                      │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment report (after /spec-kitty.tasks)                                                                                          │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 10 spec-kitty project files (`chore: initialize spec-kitty project`; pass --no-commit to skip)
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty agent mission create flight --mission-type software-dev --json
+{"result": "success", "mission_slug": "flight-01MAFBHK", "mission_number": null, "mission_id": "01MAFBHKH7KM21GAEPEDX8CF9P", "mission_type": "software-dev", "slug": "flight-01MAFBHK", "friendly_name": "flight", "purpose_tldr": "flight", "purpose_context": "This mission advances flight on main so stakeholders can track the work from mission creation onward.", "mission_dir": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK", "feature_dir": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK", "spec_file": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/spec.md", "meta_file": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/meta.json", "created_at": "2026-12-22T17:07:21.305657+00:00", "created_files": ["/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/spec.md", "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/meta.json", "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/tasks/README.md"], "mission_branch": "kitty/mission-flight-01MAFBHK", "commit_to_target": null, "uncommitted_artifacts": [{"path": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/spec.md", "reason": "Scaffolded empty at create time; populated and committed with substantive content later (#846).", "responsible_command": "/spec-kitty.specify"}], "write_mode": "update_existing_files", "scaffold_only": true, "requires_agent_authoring": true, "plan_guard": "SPEC_NOT_SUBSTANTIVE_OR_UNCOMMITTED", "next_step": "Created scaffold only. Run `/spec-kitty.specify <intent>` in your agent or edit and commit spec_file before `spec-kitty plan`.", "coordination_branch": null, "coordination_branch_created": false, "topology": "single_branch", "topology_source": "default", "topology_provisional": true, "target_replacement": null, "current_branch": "kitty/mission-flight-01MAFBHK", "CURRENT_BRANCH": "kitty/mission-flight-01MAFBHK", "target_branch": "main", "base_branch": "main", "TARGET_BRANCH": "main", "BASE_BRANCH": "main", "planning_base_branch": "main", "PLANNING_BASE_BRANCH": "main", "merge_target_branch": "main", "MERGE_TARGET_BRANCH": "main", "EXPECTED_TARGET_BRANCH": "main", "EXPECTED_BASE_BRANCH": "main", "branch_matches_target": true, "BRANCH_MATCHES_TARGET": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-flight-01MAFBHK. Planning/base branch for this mission: main. Completed changes must merge into main.", "runtime_vars": {"now_utc_iso": "2026-12-22T17:07:21Z", "current_branch": "kitty/mission-flight-01MAFBHK", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "branch_matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-flight-01MAFBHK. Planning/base branch for this mission: main. Completed changes must merge into main."}, "NOW_UTC_ISO": "2026-12-22T17:07:21Z", "branch_context": {"current_branch": "kitty/mission-flight-01MAFBHK", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "expected_checkout_branch": "kitty/mission-flight-01MAFBHK", "matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-flight-01MAFBHK. Planning/base branch for this mission: main. Completed changes must merge into main."}, "spec_kitty_version": "4.0.0rc10"}
+[exit=0]
+
+$ cat kitty-specs/flight-01MAFBHK/mission-type/provenance.yaml
+id: software-dev
+sha256: 8b9f52d0ac439d0f98c95e6bbfae5d5ff712a031a8b22b040a0cf6f4aadf8054
+source: charter
+activation: cw-flight
+revision: sha256:3bb27444d7b08ad498a84457b5f17f411d7ddf025e2f866c32d56f494f092555
+governance_fingerprint: sha256:53d29c4ebb2fefa10900f24a9a91986f362e44b3d21b403d55c877982c6713b6
+source_fingerprint: sha256:002f97e837758bf2c0843f57cc964ae2f08ef32c7d41b73622a7d00480230e38
+pack: foundation
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty next --agent claude --mission flight-01MAFBHK --json
+{
+  "kind": "query",
+  "agent": "claude",
+  "mission_slug": "flight-01MAFBHK",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "not_started",
+  "timestamp": "2026-12-22T17:07:22.799130+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "discovery",
+  "next_command": "spec-kitty next --agent claude --mission flight-01MAFBHK --result success"
+}
+[exit=0]
+##### now the live activation stops putting software-dev in force (selection removed)
+
+$ curl -sS -w \n%{http_code} -H Authorization: Bearer <token> -H If-Match: "sha256:b7ad097e613ea954007062286a951a5b57d826a392bfc8594ab963b00adeccc0" -X DELETE http://127.0.0.1:18080/api/v1/activations/cw-flight/selections/mission_type/software-dev
+{"revision":"sha256:c909053714778933941ac60137f51a92c2ab4580ab5c9efc17ea615293ea2fe8","applied":[{"kind":"mission_type","artifactId":"software-dev","change":"removed"}],"cleared":[],"skipped":{"skippedByScope":[],"skippedDeactivated":[],"unreachedBehindDeactivated":[],"skippedShared":[],"staleIds":[],"denyNotApplied":[],"overridden":[],"missionTypeNotInForce":[],"overrideNotApplied":[],"enhancedTargetNotInForce":[],"pinNotHeld":[],"requiredNotHeld":[],"requiredNotInForce":[]},"droppedPins":[],"warnings":[],"_links":{"up":{"href":"/api/v1/activations/cw-flight"}}}
+200
+[exit=0]
+
+$ curl -sS -H Authorization: Bearer <token> http://127.0.0.1:18080/api/v1/activations/cw-flight/artifacts?kind=mission_type&state=active
+{"activationId":"cw-flight","revision":"sha256:c909053714778933941ac60137f51a92c2ab4580ab5c9efc17ea615293ea2fe8","governanceFingerprint":"sha256:53d29c4ebb2fefa10900f24a9a91986f362e44b3d21b403d55c877982c6713b6","summary":{"active":7,"inactive":438,"excluded":0,"required":1,"locked":1,"skipped":0},"items":[],"environment":[],"inapplicable":[],"pageInfo":{"hasNextPage":false,"nextPageCursor":null,"pageSize":50},"_links":{"self":{"href":"/api/v1/activations/cw-flight/artifacts?kind=mission_type&state=active"},"first":{"href":"/api/v1/activations/cw-flight/artifacts?kind=mission_type&state=active"}}}
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty next --agent claude --mission flight-01MAFBHK --json
+{
+  "kind": "query",
+  "agent": "claude",
+  "mission_slug": "flight-01MAFBHK",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "not_started",
+  "timestamp": "2026-12-22T17:07:24.721140+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "discovery",
+  "next_command": "spec-kitty next --agent claude --mission flight-01MAFBHK --result success"
+}
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty next --agent claude --mission flight-01MAFBHK --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude",
+  "mission_slug": "flight-01MAFBHK",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "unknown",
+  "timestamp": "2026-12-22T17:07:26.263219+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "spec-kitty next for flight-01MAFBHK (step discovery) refused: the governance provider (Charter activation cw-flight) refused: mission type 'software-dev' is not in force under activation cw-flight. The run was not advanced; this invocation of next is recorded, as every one is.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/mission-type"
+  },
+  "run_id": "1180263f8a524317b4c15243d1916310",
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null,
+  "error_code": "CHARTER_MISSION_TYPE_NOT_IN_FORCE"
+}
+[exit=1]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty agent tasks status --mission flight-01MAFBHK
+Branch: on 'kitty/mission-flight-01MAFBHK', mission targets 'main'
+No work packages found in /tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/tasks
+[exit=0]
+
+$ cat kitty-specs/flight-01MAFBHK/mission-type/provenance.yaml
+id: software-dev
+sha256: 8b9f52d0ac439d0f98c95e6bbfae5d5ff712a031a8b22b040a0cf6f4aadf8054
+source: charter
+activation: cw-flight
+revision: sha256:3bb27444d7b08ad498a84457b5f17f411d7ddf025e2f866c32d56f494f092555
+governance_fingerprint: sha256:53d29c4ebb2fefa10900f24a9a91986f362e44b3d21b403d55c877982c6713b6
+source_fingerprint: sha256:002f97e837758bf2c0843f57cc964ae2f08ef32c7d41b73622a7d00480230e38
+pack: foundation
+[exit=0]
+##### selection restored
+
+$ curl -sS -o /dev/null -w %{http_code} -H Authorization: Bearer <token> -H If-Match: "sha256:cadedcaa2858c7b97c1540324640916138747af2f147339af6f7ee9281db100c" -H Content-Type: application/json -X PUT http://127.0.0.1:18080/api/v1/activations/cw-flight/selections/mission_type/software-dev -d {}
+200
+[exit=0]
+
+$ /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/bin/spec-kitty next --agent claude --mission flight-01MAFBHK --result success --json
+{
+  "kind": "step",
+  "agent": "claude",
+  "mission_slug": "flight-01MAFBHK",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "discovery",
+  "timestamp": "2026-12-22T17:07:31.566751+00:00",
+  "action": "discovery",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/948274972839/scratchpad/trials/home-lead/.spec-kitty/spec-kitty-prompts/326607afc3a0ce34/spec-kitty-next-claude-flight-01MAFBHK-discovery.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/948274972839/scratchpad/trials/lead/work/f9/kitty-specs/flight-01MAFBHK/mission-type"
+  },
+  "run_id": "1180263f8a524317b4c15243d1916310",
+  "step_id": "discovery",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
