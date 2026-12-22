@@ -1,7 +1,7 @@
 name: Quality attribute and guarantee
 description: Propose or question a quality attribute, invariant or acceptance criterion.
 title: "[Guarantee] "
-labels: ["type:guarantee"]
+type: Feature
 body:
   - type: markdown
     attributes:

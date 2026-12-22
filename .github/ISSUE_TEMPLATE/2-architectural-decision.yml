@@ -1,7 +1,8 @@
 name: Architectural decision
 description: Ask for an architectural decision to be made.
 title: "[Decision] "
-labels: ["type:decision"]
+type: Task
+labels: ["triage:needs-decision"]
 body:
   - type: markdown
     attributes:

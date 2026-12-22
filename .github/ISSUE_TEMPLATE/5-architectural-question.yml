@@ -1,7 +1,7 @@
 name: Architectural question
 description: Ask about something unclear, unstated or contradictory in the architecture.
 title: "[Question] "
-labels: ["type:question"]
+type: Task
 body:
   - type: textarea
     id: question

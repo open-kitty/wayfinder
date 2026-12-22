@@ -9,28 +9,87 @@
 # Labels sort and find conversations. They are not a workflow and confer no
 # architectural authority (docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 #
+# Shared taxonomy. The status:, priority:, triage: and home: families and
+# `follow-up` are the label taxonomy shared by the ecosystem's repositories. Their
+# names, colours and descriptions here are Core's, and their meanings are defined
+# in Core's tracker guide, not here:
+# https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy
+# What an issue *is* (its kind) is its native GitHub issue type, set by the issue
+# forms; no label carries it. The area:, needs: and impact: families are
+# Wayfinder's own. See docs/operations/repository-governance.md#labels.
+#
 # Format: one label per entry, the three keys on their own lines, as below;
 # retired labels as `- retire: "<name>"` lines.
 
-# type: — set automatically by the issue forms (purple)
-- name: "type:proposal"
-  color: "7057FF"
-  description: "A proposed architectural direction or change"
-- name: "type:decision"
-  color: "7057FF"
-  description: "An architectural decision that needs to be made"
-- name: "type:guarantee"
-  color: "7057FF"
-  description: "A quality attribute, invariant or acceptance criterion"
-- name: "type:deviation"
-  color: "7057FF"
-  description: "Observed implementation differs from approved architecture; not automatically a defect"
-- name: "type:question"
-  color: "7057FF"
-  description: "Something unclear, unstated or contradictory in the architecture"
-- name: "type:maintenance"
-  color: "7057FF"
-  description: "A correction or upkeep of existing knowledge"
+# status: — workflow state, set by a person (shared)
+- name: "status:triage"
+  color: "FBCA04"
+  description: "New, untriaged work (human workflow state)"
+- name: "status:ready"
+  color: "0E8A16"
+  description: "Triaged, de-duplicated, no pending decision; ready to pick up"
+- name: "status:blocked"
+  color: "000000"
+  description: "Blocked on something a native blocked_by link cannot name (external or non-issue); prefer blocked_by"
+- name: "status:deferred"
+  color: "C2E0C6"
+  description: "Open, not scheduled; the body's 'Reopen when:' line names the trigger"
+
+# priority: — how urgent (shared)
+- name: "priority:P0"
+  color: "B60205"
+  description: "Bug: release-blocking defect (operator escalates only). Feature/Task: top-priority planned work"
+- name: "priority:P1"
+  color: "D93F0B"
+  description: "High: next-up stabilization / release-confidence work"
+- name: "priority:P2"
+  color: "FBCA04"
+  description: "Planned work; the provisional default (pair with triage:needs-revision when guessed)"
+- name: "priority:P3"
+  color: "6E7781"
+  description: "Backlog / needs reconfirmation"
+
+# triage: — transient hygiene state; at most one, removed once resolved (shared)
+- name: "triage:maybe-duplicate"
+  color: "FBCA04"
+  description: "Suspected duplicate pending confirmation (vs confirmed 'duplicate')"
+- name: "triage:needs-revision"
+  color: "FBCA04"
+  description: "Scope/spec needs rework before action"
+- name: "triage:stale"
+  color: "FBCA04"
+  description: "Reproduce and close if no longer valid"
+- name: "triage:repro-needed"
+  color: "FBCA04"
+  description: "Reported against behavior that may already be fixed; needs live re-reproduction before implementing"
+- name: "triage:needs-investigation"
+  color: "FBCA04"
+  description: "Root cause not yet adjudicated; needs an investigation pass before it can be homed"
+- name: "triage:needs-decision"
+  color: "FBCA04"
+  description: "A human must make a call before anyone implements; the body states the options"
+
+# home: — the issue's right home is another repository and a move is pending (shared)
+- name: "home:core"
+  color: "5319E7"
+  description: "Right home is open-kitty/spec-kitty; transfer pending. Remove once moved."
+- name: "home:charter"
+  color: "5319E7"
+  description: "Right home is open-kitty/spec-kitty-charter; transfer pending. Remove once moved."
+- name: "home:open-packs"
+  color: "5319E7"
+  description: "Right home is open-kitty/open-packs; transfer pending. Remove once moved."
+- name: "home:events"
+  color: "5319E7"
+  description: "Right home is open-kitty/spec-kitty-events; transfer pending. Remove once moved."
+- name: "home:wayfinder"
+  color: "5319E7"
+  description: "Right home is open-kitty/wayfinder; transfer pending. Remove once moved."
+
+# lifecycle (shared)
+- name: "follow-up"
+  color: "ededed"
+  description: "Filed by a mission or squad as follow-up to landed work; assessed individually, no auto-close"
 
 # area: — logical responsibility or scope (blue)
 - name: "area:mission-engine"
@@ -61,7 +120,8 @@
   color: "1D76DB"
   description: "Wayfinder itself: its knowledge, lifecycle and conventions"
 
-# needs: — what would move the conversation on (yellow: more input; orange: a ruling)
+# needs: — what would move the conversation on (yellow: more input; orange: reconciliation).
+# A pending decision is marked with the shared triage:needs-decision, not here.
 - name: "needs:clarification"
   color: "FBCA04"
   description: "The concern needs to be stated more clearly"
@@ -71,9 +131,6 @@
 - name: "needs:dialectic"
   color: "FBCA04"
   description: "Opposing positions should be argued before deciding"
-- name: "needs:decision"
-  color: "D93F0B"
-  description: "Waiting on a decision by the Architect"
 - name: "needs:reconciliation"
   color: "D93F0B"
   description: "Conflicting knowledge or authorities need reconciling"
@@ -89,13 +146,19 @@
   color: "F9D0C4"
   description: "Affects the architecture as a whole"
 
-# standalone
-- name: "blocked"
-  color: "B60205"
-  description: "Cannot proceed until something else is resolved"
-- name: "deferred"
-  color: "CFD3D7"
-  description: "Deliberately postponed"
+# Retired on 2026-12-22, superseded by the shared taxonomy: the type: family (kind is
+# the native issue type), the plain `blocked` and `deferred` (now status:blocked and
+# status:deferred) and needs:decision (now triage:needs-decision). Deleted only with
+# --prune, and only once no issue or pull request carries them.
+- retire: "type:proposal"
+- retire: "type:decision"
+- retire: "type:guarantee"
+- retire: "type:deviation"
+- retire: "type:question"
+- retire: "type:maintenance"
+- retire: "blocked"
+- retire: "deferred"
+- retire: "needs:decision"
 
 # Retired: GitHub's default labels, superseded by the families above
 # (operator's answer of 2026-11-29). Deleted only with --prune, only if unused.

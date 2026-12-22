@@ -217,22 +217,29 @@ in the page or ADR is.
 
 ## Labels
 
-Labels are orthogonal families; apply one per family as useful. This table
-summarises the manifest, [.github/labels.yml](.github/labels.yml), which is
-authoritative for names, colours and descriptions.
+Wayfinder follows the label taxonomy the ecosystem's repositories share. It is
+defined in Core's
+[tracker guide](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy);
+[repository governance](docs/operations/repository-governance.md#labels) says
+what Wayfinder takes from it and what is Wayfinder's own. The manifest,
+[.github/labels.yml](.github/labels.yml), is authoritative for names, colours
+and descriptions.
 
-| Family | Values |
+| | Values |
 |---|---|
-| `type:` | proposal, decision, guarantee, deviation, question, maintenance (set by the issue form) |
-| `area:` | mission-engine, charter, events, workspace, harness, execution, presentation, ecosystem, wayfinder |
-| `needs:` | clarification, evidence, dialectic, decision, reconciliation |
-| `impact:` | local, cross-boundary, systemic |
-| standalone | `blocked`, `deferred` |
+| Kind | The native issue type, set by the issue form: Feature or Task. The form's title prefix (`[Proposal]`, `[Decision]`, `[Guarantee]`, `[Deviation]`, `[Question]`, `[Maintenance]`) keeps the kind. No label carries it |
+| Shared families | `status:` (triage, ready, blocked, deferred), `priority:` (P0 to P3), `triage:` (one at a time), `home:` (a pending move), and `follow-up` |
+| `area:` (Wayfinder's own) | mission-engine, charter, events, workspace, harness, execution, presentation, ecosystem, wayfinder |
+| `needs:` (Wayfinder's own) | clarification, evidence, dialectic, reconciliation. A pending decision is `triage:needs-decision` |
+| `impact:` (Wayfinder's own) | local, cross-boundary, systemic |
+
+To defer an issue, add `status:deferred` and put a `**Reopen when:**` line at
+the top of its body.
 
 Labels help find and sort conversations. They are not a workflow and they
 approve nothing. A maintainer applies the manifest with [scripts/apply-labels.sh](scripts/apply-labels.sh)
-(dry run by default; `--apply`, and `--prune` to retire GitHub's unused default
-labels).
+(dry run by default; `--apply`, and `--prune` to delete retired labels that
+nothing carries).
 
 ## Licence
 
