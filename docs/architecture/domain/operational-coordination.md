@@ -334,10 +334,36 @@ declared completion conditions. One does not imply the other, and an
 undertaking without Work Packages is legitimate
 ([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)).
 
-**Not decided by any record yet:** the terminal outcomes that
-definitions share (Charter ADR-0089, question 3; the Architect is to
-write the design), how work units come into being, and an undertaking's
-own terminal outcomes. They are on the
+**Outcomes and capabilities.** **Decided** in direction
+([Architect's ruling of 22 December 2026](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md),
+given first-hand and relayed):
+
+- "Lifecycle definitions may declare optional, author-defined terminal
+  outcome identifiers. No universal outcome vocabulary is mandated." An
+  outcome describes a terminal result. Reaching a terminal state does not
+  by itself establish fulfilment or acceptance
+  ([endings and what follows](./work-packages-and-execution.md#endings-and-what-follows)).
+- What a definition needs to say is expressed with the artefact kinds
+  that exist: templates, assets and guards. "Recover these mechanisms
+  before proposing new ones." Pack authors may bundle checks, scripts and
+  references to capabilities of the execution environment.
+- Core may offer "reusable, methodology-neutral execution and
+  verification primitives", such as checking that an explicitly declared
+  artefact exists. They "are invoked by the applicable authored
+  definition. They must not become implicitly applied, hard-coded Mission
+  Type or step-specific governance." This is the same rule as no
+  hard-coded identifiers (D8, above), applied to what the executor can do.
+- "Existing trust, executable-asset integrity and execution-authority
+  decisions remain applicable"
+  ([executable assets](../logical-architecture.md#executable-assets-trust-and-authority)).
+  Registering or adopting a pack confers no authority to execute.
+
+Field names, identifiers and the invocation contract are left to
+solution design.
+
+**Not decided by any record yet:** how work units come into being, and
+an undertaking's own completion beyond the definition's declared
+conditions. They are on the
 [worklist](../../plans/open-decisions.md#questions-left-by-operation-crossroads).
 
 *Incumbent, as evidence.* At the revisions last read, neither link at the centre is built:
@@ -459,9 +485,15 @@ Crossroads left, with the handling given for each, are gathered on the
   definitions: answer 4 settles whose judgement completion is, not the
   minimal shared outcomes (Keystone research
   [Q10](https://github.com/open-kitty/wayfinder/blob/main/docs/research/keystone-dispositions-2026-12/README.md#16-questions-requiring-architectural-judgement-d5-to-d9)).
+  *Since 22 December 2026*, answered in direction: outcomes are optional
+  and author-defined, and no universal vocabulary is mandated
+  ([outcomes and capabilities](#supply-consumption-and-recording)).
 - Whether a definition's guards bind the arrangement that runs it, and
   whether a closed built-in guard list is part of Charter's contract
-  (research Q11).
+  (research Q11). *Since 22 December 2026*, in part: Core's generic
+  primitives are invoked by the definition and never applied implicitly;
+  whether they form a closed list in Charter's contract is not ruled
+  ([outcomes and capabilities](#supply-consumption-and-recording)).
 - Whether ADR-0008 is extended for D8 or D8 is recorded apart, which
   turns on the standing of stale and Proposed records (Keystone research
   question 17; KD11).

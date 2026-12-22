@@ -63,7 +63,7 @@ Charter supplies, coordination interprets, Events records.
 | Charter validates them | The same | Validated well: terminal, reachable, deterministic, guards resolve **[Run]** | Still so at Charter `203b78a`, within one pack. A guard from another pack is refused **[Read]** |
 | A Mission Type references its lifecycle | Charter [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md) decision 1 | No field in the closed schema **[Run]** | Still none **[Read]** |
 | Step transitions, action points, completion | ADR-0050 decisions 8 to 16; ADR-0089 decisions 4 to 6 | Not in the schema **[Run]** | Still not. Step transitions are being built under Charter issue 434 (below) |
-| Terminal outcomes | ADR-0089 decision 12, a favoured direction; its question 3 open | No field, and no decision on the vocabulary **[Read]** | Unchanged. The Architect is to write the design (below) |
+| Terminal outcomes | ADR-0089 decision 12, a favoured direction; its question 3 open | No field, and no decision on the vocabulary **[Read]** | Answered in direction by the Architect on 22 December: optional, author-defined outcome identifiers; no universal vocabulary ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)). Not yet in Charter's schema |
 | Charter serves the complete definition | ADR-0089 decision 11 | No read serves a lifecycle or a guard **[Read]** | Still none: the served kinds exclude both **[Read]** |
 | Core's executor interprets it | Keystone D8, **Decided** in Wayfinder | Core runs a list of steps, prompts and file checks. It executes no supplied lifecycle, guard or completion condition **[Run]** | Unchanged at Core `9d9cb7f1` **[Read]** |
 | Events records a progression fact | Wayfinder's agreed design of 17 December, **Decided** | Released Events refuses a state name it does not hold on every entry point that takes raw facts **[Run]** | Not rechecked |
@@ -79,7 +79,8 @@ decided in Charter and not built. A smaller part has no decision anywhere.
 The research lists that part as how work units come into being, an
 undertaking's own completion and terminal outcomes, execution kind, and
 constraints between performers
-([supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#decided-and-not-built-against-not-decided)).
+([supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#decided-and-not-built-against-not-decided)). Terminal outcomes have since been answered in direction (the table
+above).
 
 ## 2. Findings about Core after Saving Grace
 
