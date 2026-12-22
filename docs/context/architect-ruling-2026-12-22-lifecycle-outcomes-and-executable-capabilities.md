@@ -22,18 +22,18 @@ related:
 > **Source record.** The Architect gave this ruling first-hand in the
 > Custodian Lab dispatcher session on 22 December 2026. The dispatcher
 > relayed it verbatim to the session that wrote this record, and that
-> session did not receive it first-hand. The relayed text contains one
-> elision, marked "…", which is the dispatcher's. The omitted words were
-> not relayed. The text is copied unchanged below.
+> session did not receive it first-hand. The first relay elided one
+> sentence; the dispatcher supplied it in a second message the same day,
+> and it is restored in place below. Otherwise the text is copied
+> unchanged.
 >
 > **Its elaboration.** A three-page document, "Definition-driven lifecycle
 > execution", dated 22 December 2026, was staged with the ruling on the
 > branch `claude/adoring-davinci-90czab` of this repository, at commit
-> [`4319eba`](https://github.com/open-kitty/wayfinder/blob/4319eba5d590cf890646f4fa3d39df3e03101176/handover/2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf),
-> as `handover/2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf`
-> (SHA-256 `321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241`).
-> It is not copied into this repository, and the staging branch may not be
-> kept. It calls itself an "architectural relay". It describes the
+> `4319eba`. At the dispatcher's request it is kept with this record as
+> [`assets/lifecycle-outcomes-2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf`](https://github.com/open-kitty/wayfinder/blob/main/docs/context/assets/lifecycle-outcomes-2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf)
+> (SHA-256 `321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241`,
+> the same as the staged file). It calls itself an "architectural relay". It describes the
 > direction as endorsed under an informal designation which, by
 > Wayfinder's
 > [rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md),
@@ -69,7 +69,7 @@ Architectural ruling — Lifecycle outcomes and executable capabilities. The Arc
 - Core may provide reusable, methodology-neutral execution and verification primitives, such as checking the existence of an explicitly declared artefact.
 - Such capabilities are invoked by the applicable authored definition. They must not become implicitly applied, hard-coded Mission Type or step-specific governance.
 - Existing trust, executable-asset integrity and execution-authority decisions remain applicable.
-This answers ADR-0089 decision 12 / Q3 in direction. … This ruling does not broaden the current Mission into action execution, event emission or Core redesign. Those remain separately scoped. No additional release prerequisite is introduced.
+This answers ADR-0089 decision 12 / Q3 in direction. Reconcile the outcome semantics with the current Charter lifecycle-provision Mission. This ruling does not broaden the current Mission into action execution, event emission or Core redesign. Those remain separately scoped. No additional release prerequisite is introduced.
 ```
 
 ## From the elaboration
