@@ -393,6 +393,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-21 Operation Crossroads', 'changelog/2026-12-21-operation-crossroads'),
     page('2026-12-21 Doc Kitty 0.9.0', 'changelog/2026-12-21-doc-kitty-0-9-0'),
     page('2026-12-21 Operation Clockwork: working files kept', 'changelog/2026-12-21-operation-clockwork-working-files'),
     page('2026-12-21 Definitions, trust and API reconciled', 'changelog/2026-12-21-definition-continuity-execution-trust-api'),

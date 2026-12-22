@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-21 — Operation Crossroads: Core after Saving Grace, assessed](./2026-12-21-operation-crossroads.md)
 - [2026-12-21 — Doc Kitty 0.9.0](./2026-12-21-doc-kitty-0-9-0.md)
 - [2026-12-21 — Operation Clockwork: the working files kept](./2026-12-21-operation-clockwork-working-files.md)
 - [2026-12-21 — Definition continuity, execution trust and API semantics: the reference reconciled](./2026-12-21-definition-continuity-execution-trust-api.md)
