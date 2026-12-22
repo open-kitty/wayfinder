@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -25,6 +25,7 @@ related:
   - context/architect-handover-2026-12-21-keystone-consolidated
   - context/architect-rulings-2026-12-21-keystone-gaps
   - context/architect-answers-2026-12-21-keystone-reconciliation
+  - context/architect-disposition-2026-12-22-crossroads
 sidebar:
   order: 2
 ---
@@ -44,6 +45,7 @@ arise and are not tracked here.
 Where to look: open questions for the Architect are under
 [raised by the records of 16 to 19 December 2026](#raised-by-the-records-of-16-to-19-december-2026),
 [raised on 20 December 2026](#raised-on-20-december-2026),
+[raised on 22 December 2026](#raised-on-22-december-2026),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -926,6 +928,47 @@ prerequisite, and Charter #826 (requirement kinds) is a target for
 answer 3). No source answers the questions above. They stay open for the
 Architect, and the sentence stays as written, with a dated pointer to
 this question. *(Overtaken the same day by answer 7: decided, above.)*
+
+## Raised on 22 December 2026
+
+### Questions left by Operation Crossroads
+
+**Source.** Operation Crossroads left eleven questions for the Architect
+([comparison, section 15](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/comparison.md#15-decisions-for-the-architect),
+research evidence). On 22 December 2026 [the Architect's delegate] gave a
+disposition for each, relayed and endorsed by the Operator
+([source record](../context/architect-disposition-2026-12-22-crossroads.md)).
+Q1 and Q2 are explicit; Q3 to Q11 are "directions on handling the queue,
+not claims that all detailed semantics were newly decided". No separate
+first-hand confirmation by the Architect of each row was given. "Do not
+hold Charter work until every open question has been answered. Where
+existing direction is sufficient, use it; where a concrete user journey
+or contract exposes a gap, escalate that question."
+
+This entry adds no new question of its own. Each row says where the
+matter already lives.
+
+| | Question | Disposition, as relayed | Where it lives |
+|---|---|---|---|
+| Q1 | The route to definition-driven execution | **Disposed:** the destination stands; adaptation or selective reconstruction is chosen by concrete findings from tracing supply and consumption | [The next work](./roadmap.md#after-crossroads-the-next-work) |
+| Q2 | A bounded pilot beside the incumbent | **Disposed:** permissible in principle, "not warranted for this undertaking" | The same |
+| Q3 | "Key guards on step ids" beside D8 | Transitional, "not successor domain semantics"; reconcile the historical ruling with D8; "No additional method-name specialisations" | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution): no hard-coded identifiers. **Left:** where the historical ruling is recorded with its transitional standing; it is in Saving Grace's own records, not in Wayfinder |
+| Q4 | Who owns step position | Deferred until consumption work requires it; "A fresh clone must not silently imply a new undertaking history" | [Custody and the operational record](#custody-the-operational-record-and-the-coordination-destination) |
+| Q5 | What the recorded-definition guarantee is | Addressed when recording and adopting supplied definitions; truthful provenance; authorised change kept apart from silent mutation; "Exact guarantee and evolution mechanics remain to be established" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) |
+| Q6 | Where the operational record lives | Deferred; "Git is not established as universal storage" | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
+| Q7 | Executable definitions beyond software delivery | The general-purpose undertaking model stands; "Not all undertakings need executable definitions or work packages" | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md) |
+| Q8 | Confidentiality as a guarantee | Recover the applicable guarantees when implementing; "not a new unbounded requirement programme" | [Which existing guarantees are supported](#which-existing-guarantees-are-supported) |
+| Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | [Operational coordination](../architecture/domain/operational-coordination.md) |
+| Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); [reconciling diverging records](#reconciling-diverging-records-of-progression) |
+| Q11 | Moving running work; a guard that cannot run | Reuse Keystone's decisions; escalate actual cases; "No silent fallback governance or invention of a parallel engine" | [Who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result); [governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read) |
+
+**Also open, and not for this entry to answer.** Which terminal outcomes
+definitions share: Charter
+[ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
+question 3, and Keystone research Q10. On 22 December the Architect said
+that a terminal outcome token should be added, and that the Architect's
+own design for it would be written in Wayfinder ([as relayed](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)).
+Until that design exists, nothing here describes outcome semantics.
 
 ## Deferred until a stated condition
 

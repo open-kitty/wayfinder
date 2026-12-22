@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -16,6 +16,7 @@ related:
   - adr/0003-wayfinder-scope-authority-and-views
   - context/architect-direction-2026-12-18-event-horizon-reconciliation
   - context/architect-handover-2026-12-21-keystone-consolidated
+  - context/architect-disposition-2026-12-22-crossroads
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
     title: Consolidated writeup of the architecture recovery investigation
@@ -192,6 +193,40 @@ opposed reviewer challenged the yardsticks and untested reuse. The
 findings are not evidence of a current defect without checking current
 code.
 
+## Definition supply and consumption after Saving Grace
+
+*Evidence, not direction. The intended chain is on
+[supply, consumption and recording](./domain/operational-coordination.md#supply-consumption-and-recording).*
+
+[Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md)
+read and ran Core at `e7ad884e`, the merge of Saving Grace, and Charter's
+contract at `e36af03`. Its record was a draft in
+[pull request 136](https://github.com/open-kitty/wayfinder/pull/136) when
+this section was written, and is cited at that pull request's head. A
+curated reading is the
+[synthesis for implementors](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crossroads-synthesis-2026-12.md).
+The rows marked *rechecked* were read again on 22 December at Core
+`9d9cb7f1` and Charter `203b78a` and had not changed.
+
+| Observation | Evidence |
+|---|---|
+| A lifecycle and its guards are validated by Charter and consumed by nothing: a Mission Type cannot reference one, and no Charter read serves either. Charter's ADR-0089 records the same gap as its L-1 and L-6. *Rechecked* | [Supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#where-a-lifecycle-definition-stops-today) [Run] |
+| Core executes the supplied step list, prompts and file checks. It executes no supplied lifecycle, guard or completion condition, and refuses a definition that names a lifecycle. *Rechecked* | [Surviving implementation](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md) [Run] |
+| Behaviour is selected by step name: 19 names carry built-in checks, `implement` turns on the work-package mode, and acceptance without work packages needs a step named `review`. Some checks cannot be met by a legitimate definition. *Rechecked* | [The loop](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md#the-loop) [Run, Read] |
+| The recorded definition's digest is written and never compared, so an edit to the recorded copy takes effect silently. *Rechecked* | [Two guarantees](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md#two-guarantees-behind-these-observations) [Run] |
+| Step position without work packages lives in one clone and returns to the first step on a fresh clone; no committed work was lost in the run | The same [Run] |
+| Events' published transition contract would not accept 7,458 of 32,107 moves in Core's own 863 logs, mostly for one missing key; all 863 fold. Core uses Events' legality answer only to mark a move `force`, and never refuses on it | [Experiments, X-C](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md#x-c-the-core-side) [Run, Read] |
+| Of 90 sampled tests, one reader found 11 transferable with fixture changes, 37 worth rewriting and 42 not transferable | [X-D](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md#x-d-verification-assets) [Run] |
+
+These correct one earlier finding. Operation Clockwork's "a lifecycle
+file that nothing reads" (above) stands in substance and is better worded
+*validated by Charter, consumed by nothing*.
+
+**Limits.** One undertaking, one day, agents of one harness, single runs,
+editable builds and no Charter service. The experiments were scratch
+spikes and do not show production suitability or comparative effort. The
+findings describe the incumbent, not what is to be built.
+
 ## Obstacles by scenario
 
 The investigation's observations of obstacles to the behaviours the candidate
@@ -216,3 +251,5 @@ what becomes of them is on the
   `b77416b`, cited above as evidence.
 - [Operation Hidden Treasure](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md),
   research evidence.
+- [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md),
+  research evidence, cited at the head of Wayfinder pull request 136.
