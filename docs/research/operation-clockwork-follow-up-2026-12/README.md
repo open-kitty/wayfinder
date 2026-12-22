@@ -291,3 +291,38 @@ an answer for 4.0.0.
   and so outside it: cloning the six repositories, reading Wayfinder's and
   Open Packs' guidance, checking pull-request refs, and two fetches of
   GitHub pages that were refused.
+
+## 9. History supplied by Operation Ancestral Debt
+
+*Added after this record was pushed.* The parallel research answered five
+history questions this session had put to it. The answers are its own,
+traced by one of its delegates in about 25 minutes and spot-checked by its
+session on the dated commits only; they are
+[kept in its record](https://github.com/open-kitty/wayfinder/blob/d83b8598afb6b5074095091c0c13e854d705af9d/docs/research/operation-ancestral-debt-2026-12/evidence/boundary-questions.md),
+which was a draft pull request when this was written. They change no
+finding here. They say where four of them come from:
+
+- **The two research gates never had a writer.** The gates date from
+  February 2026. At no revision of Core's main did any code write the
+  `source_documented` or `gate_passed` rows they wait for, and Saving Grace
+  removed neither a writer nor an instruction. So the finding on
+  [the journeys page](./journeys.md#4-undertakings-without-work-packages-run-n)
+  is not a regression of the removal. It names Core issue 4221, open since
+  September, as tracking it.
+- **The rule that marks a review rejection `force`** was introduced on
+  15 August 2026 for rows the hosted ingestion endpoint had refused. The
+  endpoint left Core in August and October; the rule stayed and was extended
+  in November. Its removal was decided in principle on 13 December and is
+  not implemented.
+- **A Mission closure event existed only on the hosted path** and went with
+  it in August 2026. The local log never had one. The step-named Mission
+  facts date from May 2026.
+- **The fold was replaced by an import from the Events library on 31 August
+  2026.** The lane table never left Core. The origin of the library's mirror
+  of that table is in the Events repository, which that research did not
+  read.
+
+Its fifth answer, on the definition hash, led to one addition on
+[the seam page](./receiving-seam.md#5-identity-revision-and-continuity): an
+older drift check survives in the run engine and does not reach a recorded
+definition.
