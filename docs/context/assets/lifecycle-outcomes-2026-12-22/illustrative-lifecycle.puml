@@ -15,7 +15,6 @@ state "Publish" as Publish : Terminal\noutcome: publication-achieved
 Prepare --> Assess : G1
 Assess --> Publish : G2
 Assess --> Prepare : Rework (declared edge)
-Publish --> [*]
 
 legend bottom
   G1: artefact exists.  G2: assessment passes.

@@ -51,12 +51,19 @@ related:
   [Markdown rendering](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md#the-elaboration-rendered-from-the-original),
   not as a PDF. Its two illustrations are redrawn as PlantUML sources with
   their generated SVGs beside them.
-- **The site now draws diagrams at build time.** The `docs-build` job runs a
-  self-hosted PlantUML server, pinned by digest, and installs Playwright's
-  Chromium. Doc Kitty's build mode draws PlantUML and Mermaid as inline SVG.
-  Mermaid moves to build mode with it, because the toolkit has a single mode
-  for both. The job also checks that each committed SVG matches its `.puml`
-  source. Local instructions are in
+- **The site can now draw PlantUML.** The `docs-build` job runs a
+  self-hosted PlantUML server, pinned by digest and hardened as Doc Kitty
+  describes, with Doc Kitty's checks that it refuses remote includes and
+  that no diagram reaches the public server. It also installs Playwright's
+  Chromium and builds in Doc Kitty's build mode. There are two routes. A
+  ```` ```plantuml ```` block in a page is drawn at build. A `.puml` file
+  with its generated `.svg` beside it, embedded as an image, also displays
+  on GitHub; the job checks the SVG against its source. The two diagrams
+  above take the second route, and no page uses the first yet.
+- **The cost: Mermaid is now drawn at build too.** The toolkit has one
+  mode for both engines, so every Mermaid diagram on the site is now
+  inline SVG drawn at build, not drawn in the reader's browser. A new check
+  fails the build if any diagram was not drawn. Local instructions are in
   [CONTRIBUTING](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md#diagrams).
 
 ## Reference reconciled
