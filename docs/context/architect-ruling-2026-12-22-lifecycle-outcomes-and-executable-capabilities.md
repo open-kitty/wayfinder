@@ -80,8 +80,9 @@ is rendered "endorsed by the Architect", by Wayfinder's
 [rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md).
 The two illustrations are redrawn as diagrams from what the original
 shows. Their layout and colours are not kept, the outcome sits inside the
-Publish state, not in a box beside it, and the start marker is PlantUML's
-notation for the entry state. Each page's eyebrow label, such as "01 /
+Publish state, not in a box beside it, and the start and end markers are PlantUML's
+notation for the entry and terminal states: the arrow from Publish to the
+end marker says that Publish is terminal and is not a further transition. Each page's eyebrow label, such as "01 /
 RULING", is merged into its heading. The original's list of references was
 a list of links; the links are restored here, pinned where they point into
 a repository. Each page's running header,
