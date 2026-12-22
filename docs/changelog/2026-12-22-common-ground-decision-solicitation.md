@@ -31,9 +31,9 @@ the dispatcher of the lab of [the Architect's delegate].
   before it existed.
 - **Its evidence is reported, not read.** The specimens are three
   questions put to the Operator during Operation Shattered Glass (Core,
-  batch 8). The entry cites two accounts of them, the dispatcher's and
-  Open Packs', and says that neither the questions' text nor the issue's
-  text was within reach of the session that wrote it.
+  batch 8). The entry quotes the issue's account of them, as the
+  dispatcher relayed it, and says that the questions' own text was not
+  read by anyone it cites.
 - **It sits beside CG-PAT-001 Semantic Firewall**, which proposes a
   response to the same failure and already records earlier cases. The
   entry leaves open whether the two should be one.
