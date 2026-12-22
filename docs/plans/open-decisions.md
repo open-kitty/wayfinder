@@ -962,13 +962,19 @@ matter already lives.
 | Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). The write port and the append module have no entry |
 | Q11 | Moving running work; a guard that cannot run | Reuse Keystone's decisions; escalate actual cases; "No silent fallback governance or invention of a parallel engine" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) and [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result), for moving running work; [governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read), for a guard that cannot run |
 
-**Also open, and not for this entry to answer.** Which terminal outcomes
-definitions share: Charter
+**Terminal outcomes, answered in direction since.** Which terminal
+outcomes definitions share was open as Charter
 [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
-question 3, and Keystone research Q10. On 22 December the Architect said
-that a terminal outcome token should be added, and that the Architect's
-own design for it would be written in Wayfinder ([as relayed](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)).
-Until that design exists, nothing here describes outcome semantics.
+question 3 and Keystone research Q10. The Architect's
+[ruling of 22 December 2026](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)
+answers it in direction: "Lifecycle definitions may declare optional,
+author-defined terminal outcome identifiers. No universal outcome
+vocabulary is mandated." The elaboration adds "absent a concrete consumer
+need". **Left:** the field and its representation are Charter's to
+record, and are solution design. A shared vocabulary is not mandated;
+whether a concrete consumer later needs one is not decided. The same
+ruling says how executable capabilities are expressed and invoked
+([outcomes and capabilities](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)).
 
 ## Deferred until a stated condition
 

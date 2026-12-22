@@ -168,6 +168,34 @@ The dispatcher's account of what they refer to:
   [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
   decision 12 and its question 3 leave open.
 
+## The original, found later the same day
+
+*Added 22 December 2026.* The dispatcher later staged the Operator's
+original file on the branch `claude/adoring-davinci-90czab` of this
+repository, at commit
+[`4319eba`](https://github.com/open-kitty/wayfinder/blob/4319eba5d590cf890646f4fa3d39df3e03101176/handover/2026-12-22/crossroads-curation-and-architectural-handover-2026-12-22.md),
+as `handover/2026-12-22/crossroads-curation-and-architectural-handover-2026-12-22.md`
+(SHA-256 `67bba8b58eed6b7f190c4fd4e9b5940b0062fc6f3709073205dad243cd018a49`).
+The staging branch is not `main` and may not be kept. Compared with the
+text above, the original differs in blank lines and line-end spaces, and
+in section 5. There the original has the diagram that the relay reduced
+to a line. The diagram, as the original gives it:
+
+```mermaid
+flowchart TD
+  A[Curate Crossroads into Wayfinder] --> B[Current architectural reference and evidence links]
+  C[Charter lifecycle provision] --> D[Actual qualified supplying contract]
+  E[Open Packs representative definitions] --> D
+  B --> C
+  B --> F[Core receiving-path investigation]
+  D --> F
+  F --> G[Coherent execution remediation proposal]
+  G --> H[Qualify real representative journeys]
+  I[Current governed 4.0 qualification] --> J[Progressive dogfooding when demonstrated]
+```
+
+The text above is left as it was recorded.
+
 ## What this record does not do
 
 - It does not make any research recommendation of Operation Crossroads a

@@ -30,6 +30,21 @@ related:
   the Operator's authorisation of this curation, and the Architect's
   rulings of the same day on Charter issue 434, as relayed.
 
+## Ruling recorded, later the same day
+
+- **[Lifecycle outcomes and executable capabilities: the Architect's ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)**,
+  given first-hand to the Custodian Lab dispatcher and relayed. Terminal
+  outcomes are optional and author-defined, and no universal vocabulary
+  is mandated. Existing template, asset and guard kinds are recovered
+  before new ones. Core's methodology-neutral primitives are invoked only
+  by the authored definition. Trust and execution-authority decisions
+  still apply. It is reflected in
+  [supply, consumption and recording](../architecture/domain/operational-coordination.md#supply-consumption-and-recording),
+  the [worklist entry](../plans/open-decisions.md#questions-left-by-operation-crossroads)
+  and the [next work](../plans/roadmap.md#after-crossroads-the-next-work).
+  The Crossroads source record also notes the original handover file,
+  found later, with its diagram.
+
 ## Reference reconciled
 
 - **[Supply, consumption and recording](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)**:
