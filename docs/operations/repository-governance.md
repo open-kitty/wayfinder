@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -272,30 +272,98 @@ npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md
 
 ## Labels
 
-The label families, their colours and the retired defaults are in
-[`.github/labels.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/labels.yml), the only authoritative copy.
-Colours follow the [inception dossier](../context/inception-dossier.md#12-issue-templates-and-labels)
+**Wayfinder follows the label taxonomy the ecosystem's repositories share.**
+That taxonomy is defined in Core's tracker guide, not here:
+[Managing the Issue Tracker](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy) (evidence:
+open-kitty/spec-kitty, `docs/development/how-to/manage-issue-tracker.md`, at
+`fc3e5231`). The guide states Core's convention for each label; where its
+text is about Core's code or release train, it does not apply here.
+
+*Basis.* The Operator ruled on 22 December 2026 that the shared taxonomy
+covers all five repositories, Wayfinder included, and answered the same day
+how Wayfinder's kinds map onto it. Both reached the session that made this
+change by relay through the Custodian Lab dispatcher; Wayfinder holds no
+source record of either. This is repository upkeep. It decides no
+architectural question.
+
+What Wayfinder takes from the shared taxonomy:
+
+| | In Wayfinder | Defined in the guide under |
+|---|---|---|
+| Kind | The **native GitHub issue type**, set by the [issue forms](#issue-forms). No label carries kind; the `type:` family is retired | [Native type is the kind carrier](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#native-type-is-the-kind-carrier) |
+| Workflow state | `status:triage`, `status:ready`, `status:blocked`, `status:deferred` | [Issue workflow-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#issue-workflow-state-labels) |
+| Priority | `priority:P0` to `priority:P3`. Core's meaning of P0 on a `Bug`, a release-blocking defect, does not arise here: Wayfinder releases nothing | [Priority](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#priority-and-what-makes-a-p0) |
+| Triage state | The six `triage:*` labels, at most one at a time. A pending decision is `triage:needs-decision` | [Triage-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#triage-state-labels--transient-hygiene-state-not-classification) |
+| A pending move | `home:core`, `home:charter`, `home:open-packs`, `home:events`, `home:wayfinder` | [File an issue in the repository that owns the concern](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#file-an-issue-in-the-repository-that-owns-the-concern) |
+| Follow-up | `follow-up` | [Lifecycle and community labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#lifecycle--community-labels) |
+
+**Deferring an issue.** Add `status:deferred` and put a `**Reopen when:**`
+line at the top of the issue's body, above the original text, naming what
+would bring it back. The plain `deferred` and `blocked` labels are retired.
+
+What is Wayfinder's own, and stays:
+
+- **`area:`** is Wayfinder's routing family: the logical responsibility or
+  scope a conversation concerns. Wayfinder adopts none of the shared
+  `domain:*` labels, which name Core's code domains.
+- **`needs:`** (clarification, evidence, dialectic, reconciliation) says what
+  would move a conversation on. `needs:decision` is retired in favour of the
+  shared `triage:needs-decision`.
+- **`impact:`** (local, cross-boundary, systemic) says how far a concern
+  reaches.
+
+Labels sort and find conversations. They are not a workflow and confer no
+architectural authority
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+
+### The manifest and how it is applied
+
+The names, colours and descriptions are in
+[`.github/labels.yml`](https://github.com/open-kitty/wayfinder/blob/main/.github/labels.yml), the only authoritative copy for
+this repository. The shared labels there carry Core's names, colours and
+descriptions. Colours of Wayfinder's own families follow the
+[inception dossier](../context/inception-dossier.md#12-issue-templates-and-labels)
 (operator's answer to Q-03).
 
 [`scripts/apply-labels.sh`](https://github.com/open-kitty/wayfinder/blob/main/scripts/apply-labels.sh) applies the manifest
-with the GitHub CLI:
+with the GitHub CLI. No workflow runs it:
 
 ```sh
 scripts/apply-labels.sh                  # dry run
-scripts/apply-labels.sh --apply          # create or update the 25 labels
-scripts/apply-labels.sh --apply --prune  # also delete GitHub's nine default labels, if unused
+scripts/apply-labels.sh --apply          # create or update the manifest's labels
+scripts/apply-labels.sh --apply --prune  # also delete retired labels that nothing carries
 ```
 
 It is idempotent. It renames nothing, and `--prune` keeps any retired label that
 an issue or pull request still carries.
 
-**Applied.** Checked on 2026-11-29 through GitHub's public API: the repository
-has exactly the 25 labels of the manifest, with its colours, and none of
-GitHub's nine default labels. The issue forms therefore attach their `type:`
-label.
+**Not yet applied.** The manifest was last applied on 2026-11-29, when the
+repository had exactly the 25 labels of the manifest as it then stood. The
+change of 22 December 2026 altered the manifest and the issue forms only.
+Until someone with the rights sets the native type on the existing issues,
+relabels them and runs the script, the live repository still has the earlier
+labels and its issues still carry them. The order of that work is in the
+[changelog entry](../changelog/2026-12-22-shared-label-taxonomy.md).
 
 ## Issue forms
 
 Six forms under [`.github/ISSUE_TEMPLATE/`](https://github.com/open-kitty/wayfinder/tree/main/.github/ISSUE_TEMPLATE/), one per
-`type:` label; blank issues stay enabled. What an issue is, and is not, is set out
+kind of conversation; blank issues stay enabled. Each form sets the native
+issue type and keeps the kind as a prefix of the title:
+
+| Form | Title prefix | Native type | Label set by the form |
+|---|---|---|---|
+| Architectural proposal | `[Proposal]` | Feature | none |
+| Architectural decision | `[Decision]` | Task | `triage:needs-decision` |
+| Quality attribute and guarantee | `[Guarantee]` | Feature | none |
+| Architectural deviation | `[Deviation]` | Task | none |
+| Architectural question | `[Question]` | Task | none |
+| Knowledge maintenance | `[Maintenance]` | Task | none |
+
+The mapping is the Operator's answer of 22 December 2026, as relayed. It is
+coarser than Wayfinder's six kinds, so the title prefix is what tells them
+apart. `Feature` is GitHub's name for an issue type, not a term of the
+domain. A deviation is typed `Task`, not `Bug`: observed implementation that
+differs from approved architecture is not automatically a defect. What an
+issue is, and is not, is set out
 in [CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md).

@@ -1,7 +1,7 @@
 name: Architectural proposal
 description: Propose a direction or structural change for architectural consideration.
 title: "[Proposal] "
-labels: ["type:proposal"]
+type: Feature
 body:
   - type: markdown
     attributes:

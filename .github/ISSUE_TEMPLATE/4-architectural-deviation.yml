@@ -1,7 +1,7 @@
 name: Architectural deviation
 description: Report a difference between approved architecture and observed implementation.
 title: "[Deviation] "
-labels: ["type:deviation"]
+type: Task
 body:
   - type: markdown
     attributes:

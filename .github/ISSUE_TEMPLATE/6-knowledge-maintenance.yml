@@ -1,7 +1,7 @@
 name: Knowledge maintenance
 description: Report a page that is wrong, stale, duplicated, unclear or broken.
 title: "[Maintenance] "
-labels: ["type:maintenance"]
+type: Task
 body:
   - type: input
     id: item
