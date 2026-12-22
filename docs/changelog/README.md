@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-22 — Worklist homes for four questions left by Operation Crossroads](./2026-12-22-crossroads-worklist-homes.md)
 - [2026-12-22 — Operation Crossroads curated into the reference](./2026-12-22-crossroads-curation.md)
 - [2026-12-21 — Operation Crossroads: Core after Saving Grace, assessed](./2026-12-21-operation-crossroads.md)
 - [2026-12-21 — Doc Kitty 0.9.0](./2026-12-21-doc-kitty-0-9-0.md)

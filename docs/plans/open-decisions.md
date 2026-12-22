@@ -952,15 +952,54 @@ matter already lives.
 |---|---|---|---|
 | Q1 | The route to definition-driven execution | **Disposed, as relayed:** the destination stands; adaptation or selective reconstruction is chosen by concrete findings from tracing supply and consumption | [The next work](./roadmap.md#after-crossroads-the-next-work) |
 | Q2 | A bounded pilot beside the incumbent | **Disposed, as relayed:** permissible in principle, "not warranted for this undertaking" | The same |
-| Q3 | "Key guards on step ids" beside D8 | Transitional, "not successor domain semantics"; reconcile the historical ruling with D8; "No additional method-name specialisations" | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution): no hard-coded identifiers. **Left:** where the historical ruling is recorded with its transitional standing; it is in Saving Grace's own records, not in Wayfinder |
-| Q4 | Who owns step position | Deferred until consumption work requires it; "A fresh clone must not silently imply a new undertaking history" | No home yet. The nearest is [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination), which holds custody of results, not step position; Crossroads' U-1 asks the question |
+| Q3 | "Key guards on step ids" beside D8 | Transitional, "not successor domain semantics"; reconcile the historical ruling with D8; "No additional method-name specialisations" | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution): no hard-coded identifiers. The historical ruling and its standing are recorded [below](#the-ruling-key-guards-on-step-ids-and-its-standing). **Left:** the reconciliation with D8 itself |
+| Q4 | Who owns step position | Deferred until consumption work requires it; "A fresh clone must not silently imply a new undertaking history" | [Who owns step position](#who-owns-step-position), deferred. The nearest earlier entry, [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination), holds custody of results, not step position |
 | Q5 | What the recorded-definition guarantee is | Addressed when recording and adopting supplied definitions; truthful provenance; authorised change kept apart from silent mutation; "Exact guarantee and evolution mechanics remain to be established" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) |
 | Q6 | Where the operational record lives | Deferred; "Git is not established as universal storage" | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
 | Q7 | Executable definitions beyond software delivery | The general-purpose undertaking model stands; "Not all undertakings need executable definitions or work packages" | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md) |
 | Q8 | Confidentiality as a guarantee | Recover the applicable guarantees when implementing; "not a new unbounded requirement programme" | [Which existing guarantees are supported](#which-existing-guarantees-are-supported) |
-| Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | No home on the worklist. Clockwork's research and [operational coordination](../architecture/domain/operational-coordination.md) are the context |
-| Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). The write port and the append module have no entry |
+| Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | [How higher-level coordination is realised, and the Orchestrator](#how-higher-level-coordination-is-realised-and-the-orchestrator), deferred. Clockwork's research and [operational coordination](../architecture/domain/operational-coordination.md) are the context |
+| Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). For the write port and the append module: [the Events write port and Core's append module](#the-events-write-port-and-cores-append-module), deferred |
 | Q11 | Moving running work; a guard that cannot run | Reuse Keystone's decisions; escalate actual cases; "No silent fallback governance or invention of a parallel engine" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) and [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result), for moving running work; [governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read), for a guard that cannot run |
+
+#### The ruling "Key guards on step ids", and its standing
+
+**What it is.** An answer the Operator gave on 20 December 2026 in the
+session that coordinated Operation Saving Grace, when that Mission removed
+Core's table of guards keyed on the Mission Type's identifier. It is
+recorded in that Mission's own files, not in Wayfinder (evidence:
+open-kitty/spec-kitty,
+[`kitty-specs/core-consumes-only-01MA3P9W/tasks/WP07-closed-world-definitions-and-declared-capabilities.md`, lines 132 to 135](https://github.com/open-kitty/spec-kitty/blob/e7ad884e81fc68688d7131fc9a81c4669f154c2f/kitty-specs/core-consumes-only-01MA3P9W/tasks/WP07-closed-world-definitions-and-declared-capabilities.md#L132-L135),
+at `e7ad884e`, the commit at which Saving Grace merged). As recorded there:
+the step guards "apply when the recorded definition declares the step they
+belong to", and "the Mission Type id table goes". A confirmation of the same
+day ("Accept: both apply", relayed there) is recorded as meaning that
+declared blocking outputs are always checked in addition to any step guard. A note by the Mission's coordinator, not the Operator's
+words, states the consequence: "any definition declaring a step named
+`validate`, `publish`, `audit` or `design` gets those steps' guards."
+
+**Its standing.** Transitional, as relayed on 22 December 2026: "Existing
+concession is transitional, not successor domain semantics; reconcile the
+historical ruling with D8. No additional method-name specialisations"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q3). That row is a direction on handling the queue; no separate
+first-hand confirmation of it by the Architect was given. So the ruling
+describes how the incumbent executor behaves after Saving Grace. It is not
+intended architecture, and it does not qualify the reference's sentence
+that Core's executor "must not infer undertaking semantics from hard-coded
+Mission Type, step or state identifiers"
+([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+
+**Left.** The reconciliation itself: what replaces a guard that a step's
+name brings with it, once a definition can declare its own conditions.
+Crossroads observed one effect the Mission's notes do not mention: such a
+guard cannot be satisfied when the definition does not declare the file it
+asks for, so the Mission cannot finish
+([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md)). That is evidence
+about the incumbent. The Operator's instruction to that research was that
+such findings "must not prematurely commit us to repairing the surviving
+implementation"
+([as relayed](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/commission.md#the-operators-instruction-on-the-first-findings-as-relayed)).
 
 **Terminal outcomes, answered in direction since.** Which terminal
 outcomes definitions share was open as Charter
@@ -1035,6 +1074,105 @@ merely because it detects the conflict."
 deferred and add: distinguish "record consistency from lifecycle
 legality and decision authority; existing interim risk disposition is
 not the final design". Nothing here is decided by them.
+
+### Who owns step position
+
+**Deferred** until Core's receiving-side investigation
+([the next work](./roadmap.md#after-crossroads-the-next-work), Undertaking II)
+needs a decision on it. As relayed on 22 December 2026: "Defer until actual
+consumption work requires a decision. A fresh clone must not silently imply
+a new undertaking history. Do not choose a storage technology by inference"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q4; a direction on handling the queue, with no separate first-hand
+confirmation by the Architect).
+
+**The question kept for then.** Is the position reached in an undertaking's
+steps a fact of the undertaking, of each unit of work, or of both; and so
+whose record holds it? Crossroads put it as its unresolved requirement U-1
+([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/needs-and-definition-semantics.md#8-unresolved-requirements-in-one-place)).
+
+**What is known meanwhile**, as evidence about the incumbent and not as an
+answer. After Saving Grace, a Work Package's state is in the committed
+record, and the step an undertaking without Work Packages has reached is in
+a directory that git ignores. A fresh clone of such an undertaking answers
+that it has not started and issues its first step again; no committed work
+is lost ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#36-operational-state-and-continuity)).
+The one constraint the direction gives already applies: a fresh clone "must
+not silently imply a new undertaking history".
+
+**Not to be confused with** [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination),
+which decides custody of contributions and results, or
+[the default placement of coordination records](#the-default-placement-of-coordination-records),
+which is about where records are placed once it is known whose they are.
+
+### How higher-level coordination is realised, and the Orchestrator
+
+**Deferred** until a concrete consumer journey or contract shows a
+coordination need that performers working from guidance do not meet, or
+until a decision is needed on whether the incumbent's machine interface is
+a commitment of the 4.x line. As relayed on 22 December 2026: "Defer
+realisation choice; reuse Clockwork and higher-level coordination research,
+no presumption of existing loop retention or new service"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q9; a direction on handling the queue, with no separate first-hand
+confirmation by the Architect).
+
+**The question kept for then.** By what means higher-level coordination is
+realised, and what becomes of the existing external Orchestrator. The
+allocation of responsibilities is not reopened: it is on
+[operational coordination](../architecture/domain/operational-coordination.md),
+and the four external systems Clockwork compared stand as architectural
+reference
+([rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)).
+
+**What is known meanwhile**, as evidence. Core's guide calls the
+Orchestrator experimental and not a supported route for 4.0.0. Crossroads
+found that acceptance refuses the Missions it drives because one identity
+is recorded for implementer and reviewer, and that nine of its ten
+end-to-end tests pass against Core's machine interface with the suite
+unedited
+([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/orchestration.md)). Its candidate dispositions
+there are candidates. Nothing is retained or retired by this entry.
+
+### The Events write port and Core's append module
+
+**Deferred** until a boundary decision is actually taken on how operational
+facts reach Events, or until Core's own schedule for retiring its interim
+append module comes due, whichever is first. As relayed on 22 December 2026:
+"Reuse Event Horizon role split; preserve reusable append and continuity
+knowledge until actual boundary decisions. No competing legality authority.
+Investigate actual contract constraints when needed"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q10; a direction on handling the queue, with no separate first-hand
+confirmation by the Architect).
+
+**What is already decided, and stays where it is.** Who decides legality
+and what Events records:
+[who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing).
+This entry adds nothing to that. It gives a home to two things that entry
+does not name.
+
+**The two questions kept for then.**
+
+1. *The write port.* Core has a port through which a write service could
+   be bound, and none is bound
+   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#38-integration-with-the-events-ledger)). If one is bound, does the writer decide
+   anything from its own copy of the lifecycle's rules? The direction
+   already answers in principle: "No competing legality authority."
+2. *The append module.* Core's module for a locked, whole append to a
+   record is marked interim in its own source and scheduled for retirement
+   (evidence: open-kitty/spec-kitty,
+   [`src/kernel/event_log_append.py`](https://github.com/open-kitty/spec-kitty/blob/e7ad884e81fc68688d7131fc9a81c4669f154c2f/src/kernel/event_log_append.py),
+   line 1, at `e7ad884e`). Crossroads found it the one part of Core that a
+   different executor could use as it stands
+   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/capital-inventory.md#10-the-write-discipline)).
+   The direction asks that this knowledge be kept "until actual boundary
+   decisions". Whether the module itself is kept, moved or replaced is the
+   question.
+
+**Not a commission.** Nothing here asks for the port to be bound, for the
+module to be kept past its schedule, or for a new investigation. "Investigate
+actual contract constraints when needed."
 
 ## Candidate answer recorded
 
