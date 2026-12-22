@@ -1,0 +1,12 @@
+$ next --agent claude --mission <slug> --result success   (on_unavailable: report; SPEC_KITTY_CHARTER_URL pointed at a closed port; step specify)
+[stdout]
+[STEP] flight-01MAFBHK @ specify
+  Mission Type: software-dev
+  Action: specify
+  Run ID: 1180263f8a524317b4c15243d1916310
+
+  Next step: read the prompt file:
+    cat /tmp/claude-0/s/948274972839/scratchpad/trials/home-lead/.spec-kitty/spec-kitty-prompts/326607afc3a0ce34/spec-kitty-next-claude-flight-01MAFBHK-specify.md
+[stderr]
+Warning: CHARTER_NO_ANSWER: spec-kitty next for flight-01MAFBHK (step specify) continues WITHOUT the governance of Charter activation cw-flight: it could not be asked (NewConnectionError: HTTPConnection(host='127.0.0.1', port=18099): Failed to establish a new connection: [Errno 111] Connection refused). The performer's prompt states the gap. To refuse instead, set "on_unavailable": "refuse" in .kittify/charter/charter-service.json.
+[exit=0]

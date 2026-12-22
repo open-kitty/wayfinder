@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: fs-named
+title: Fs Named
+description: Frame, investigate, challenge, publish. No software steps, no declared artifacts (Crossroads j5 field-study, served through Charter).
+steps:
+- id: frame
+  title: Frame the question
+  description: Frame the question.
+  role: researcher
+  prompt_path: steps/frame.prompt.md
+- id: specify
+  title: Specify (name only)
+  description: Specify (name only).
+  role: researcher
+  prompt_path: steps/specify.prompt.md
+- id: plan
+  title: Plan (name only)
+  description: Plan (name only).
+  role: researcher
+  prompt_path: steps/plan.prompt.md
+- id: tasks
+  title: Tasks (name only)
+  description: Tasks (name only).
+  role: researcher
+  prompt_path: steps/tasks.prompt.md
+- id: conclude
+  title: Conclude
+  description: Conclude.
+  role: researcher
+  prompt_path: steps/conclude.prompt.md

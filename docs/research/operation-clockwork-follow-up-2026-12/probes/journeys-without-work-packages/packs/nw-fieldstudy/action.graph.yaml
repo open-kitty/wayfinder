@@ -1,0 +1,56 @@
+schema_version: '1.0'
+generated_at: STATIC
+generated_by: nw-trial
+nodes:
+- urn: action:field-study/frame
+  kind: action
+  label: frame
+- urn: action:field-study/investigate
+  kind: action
+  label: investigate
+- urn: action:field-study/challenge
+  kind: action
+  label: challenge
+- urn: action:field-study/publish
+  kind: action
+  label: publish
+- urn: action:field-study-implement/frame
+  kind: action
+  label: frame
+- urn: action:field-study-implement/implement
+  kind: action
+  label: implement
+- urn: action:field-study-implement/challenge
+  kind: action
+  label: challenge
+- urn: action:field-study-implement/publish
+  kind: action
+  label: publish
+- urn: action:field-study-review/frame
+  kind: action
+  label: frame
+- urn: action:field-study-review/investigate
+  kind: action
+  label: investigate
+- urn: action:field-study-review/review
+  kind: action
+  label: review
+- urn: action:field-study-review/publish
+  kind: action
+  label: publish
+- urn: action:field-study-named/frame
+  kind: action
+  label: frame
+- urn: action:field-study-named/specify
+  kind: action
+  label: specify
+- urn: action:field-study-named/plan
+  kind: action
+  label: plan
+- urn: action:field-study-named/tasks
+  kind: action
+  label: tasks
+- urn: action:field-study-named/publish
+  kind: action
+  label: publish
+edges: []

@@ -1,0 +1,47 @@
+spec_kitty_events 13.0.0 from /home/user/open-kitty/spec-kitty-events/src/spec_kitty_events/__init__.py
+
+== A. S-c names through the RAW entry point (diary.reduce / status.reduce; what materialize uses)
+  raw S-c normal: RAISES DiaryError: Invalid lane-transition row: 'prepare' is not a valid Lane
+
+== B. S-c names through reduce_parsed (inner fold), no enum coercion
+  parsed S-c normal prepare->assess->publish: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings=''
+  parsed S-c rework loop then publish: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings=''
+  parsed S-c rework loop, rows reversed in file order: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings=''
+
+== C. S-b same names, different edges: in_progress -> done unforced (no review step)
+  raw S-b in_progress->done unforced: lanes={'WP01': 'done'} summary_nonzero={'done': 1} warnings=''
+  raw S-b planned->in_progress (no claim), done->in_progress reopen unforced, done again: lanes={'WP01': 'done'} summary_nonzero={'done': 1} warnings=''
+
+== D. Two competing moves from one state (two clones), later-at loses unless a name rule intervenes
+  incumbent: approve@6 vs unforced reject@7 from in_review: lanes={'WP01': 'approved'} summary_nonzero={'approved': 1} warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0024 of WP01 (in_review -> planned): its from_lane does not continue the lane in force (approved)'
+  incumbent: approve@6 vs FORCED reject@7 (what move-task writes): lanes={'WP01': 'planned'} summary_nonzero={'planned': 1} warnings=''
+  S-c: assess->publish@3 vs assess->prepare(rework)@4: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0030 of WP01 (assess -> prepare): its from_lane does not continue the lane in force (publish)'
+  S-c: assess->prepare(rework)@3 vs assess->publish@4: lanes={'WP01': 'prepare'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0032 of WP01 (assess -> publish): its from_lane does not continue the lane in force (prepare)'
+  S-c: two competing TERMINAL states assess->publish@3 vs assess->withdrawn@4: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0034 of WP01 (assess -> withdrawn): its from_lane does not continue the lane in force (publish)'
+  S-c: same, withdrawn@3 vs publish@4: lanes={'WP01': 'withdrawn'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0036 of WP01 (assess -> publish): its from_lane does not continue the lane in force (withdrawn)'
+  S-c: same instant (equal at) publish vs withdrawn; tie broken by event_id: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ9999 of WP01 (assess -> withdrawn): its from_lane does not continue the lane in force (publish)'
+  S-b: in_progress->done@4 vs in_progress->planned(abandon)@5 unforced: lanes={'WP01': 'done'} summary_nonzero={'done': 1} warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0040 of WP01 (in_progress -> planned): its from_lane does not continue the lane in force (done)'
+
+== E. Stale 'rejection-shaped' row after a terminal state (name rule at 12: rollback exempt from continuity)
+  incumbent names: in_review->done@6 then stale unforced in_review->planned@7: lanes={'WP01': 'done'} summary_nonzero={'done': 1} warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0042 of WP01 (in_review -> planned): its from_lane does not continue the lane in force (done)'
+  S-c: terminal publish@3 then stale assess->prepare@4: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0044 of WP01 (assess -> prepare): its from_lane does not continue the lane in force (publish)'
+
+== F. Clock skew: the arrival carries a LATER at than the departure that causally followed it
+  incumbent: in_review->approved@20 (clock ahead), approved->done@10: lanes={'WP01': 'done'} summary_nonzero={'done': 1} warnings=''
+  S-b/incumbent edge w/o 'approved': for_review->in_review@20, in_review->done@10: lanes={'WP01': 'in_review'} summary_nonzero={'in_review': 1} warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0048 of WP01 (in_review -> done): its from_lane does not continue the lane in force (for_review)'
+  S-c: prepare->assess@20 (clock ahead), assess->publish@10: lanes={'WP01': 'assess'} summary_nonzero={} summary_keys=9 warnings='status diary: dropped 01HZZZZZZZZZZZZZZZZZZZ0051 of WP01 (assess -> publish): its from_lane does not continue the lane in force (prepare)'
+  S-c reusing the NAME 'approved' with another meaning: prepare->approved@20, approved->publish@10: lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 warnings=''
+
+== G. Slots written by name: claim triple (planned->claimed) and review_result (exit from in_review)
+  incumbent claim planned->claimed with sidecar: lanes={'WP01': 'claimed'} summary_nonzero={'claimed': 1} summary_keys=9 agent='claude' shell_pid=4242 warnings=''
+  S-b no claimed state: planned->in_progress with the same sidecar: lanes={'WP01': 'in_progress'} summary_nonzero={'in_progress': 1} summary_keys=9 agent=None shell_pid=None warnings=''
+  S-c prepare->assess with the same sidecar: lanes={'WP01': 'assess'} summary_nonzero={} summary_keys=9 agent=None shell_pid=None warnings=''
+  incumbent: reject with verdict, rework, then forced verdict-less exit from in_review: lanes={'WP01': 'done'} summary_nonzero={'done': 1} summary_keys=9 review_result=None warnings=''
+  S-c: same shape under assess (verdict on rework, then verdict-less exit): lanes={'WP01': 'publish'} summary_nonzero={} summary_keys=9 review_result={'reviewer': 'renata', 'verdict': 'changes_requested', 'reference': 'fb://1'} warnings=''
+
+== H. Unknown extra keys on a lane row (e.g. a definition reference) through the RAW parser
+  raw incumbent row + definition_ref/definition_digest keys: lanes={'WP01': 'claimed'} summary_nonzero={'claimed': 1} warnings=''
+
+== I. A non-lane row (top-level event_type) carrying open state names, in the same log
+  raw log with one event_type row naming prepare/assess: lanes={'WP01': 'planned'} summary_nonzero={'planned': 1} warnings=''
+  raw log with a lane-shaped row with unknown 'kind': RAISES DiaryError: Unknown event kind 'progression'

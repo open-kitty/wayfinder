@@ -1,0 +1,20 @@
+spec_kitty_events 12.0.0 from /tmp/claude-0/s/948274972839/scratchpad/trials/venv-core/lib/python3.13/site-packages/spec_kitty_events/__init__.py
+
+== 1. status.reduce_status_events (the strict 'reference reducer'; not called by Core) on an S-b history
+  S-b planned->claimed->in_progress->done(with evidence): lanes={'WP01': 'Lane.IN_PROGRESS'} anomalies=['Transition Lane.IN_PROGRESS -> Lane.DONE is not allowed']
+  incumbent planned->claimed->in_progress->for_review: lanes={'WP01': 'Lane.FOR_REVIEW'} anomalies=[]
+
+== 2. Claim identity without the planned->claimed name rule: an annotation row writes the same slots
+  S-b planned->in_progress + annotation{agent,shell_pid}: lane=in_progress agent='claude' shell_pid=7
+
+== 3. The keys Core actually writes on a status row at fc3e5231 (build_status_event -> to_dict)
+  row keys: ['actor', 'at', 'event_id', 'evidence', 'execution_mode', 'force', 'from_lane', 'mission_id', 'mission_slug', 'policy_metadata', 'reason', 'review_ref', 'to_lane', 'wp_id']
+  StatusEvent dataclass fields: ['event_id', 'mission_slug', 'wp_id', 'from_lane', 'to_lane', 'at', 'actor', 'force', 'execution_mode', 'reason', 'reason_source', 'review_ref', 'evidence', 'review_result', 'policy_metadata', 'mission_id', '_LANE_ALIASES']
+  any key naming a definition/lifecycle/revision/digest: []
+
+== 4. Clock skew on incumbent edges other than approved->X (one clone's clock ahead)
+  reviewer claims for_review->in_review@20 (clock ahead); approval in_review->approved written later on a correct clock @10: {'WP01': 'in_review'} warnings=''
+  same but the approval is FORCED: {'WP01': 'approved'} warnings=''
+  claim planned->claimed@20 (clock ahead), start claimed->in_progress@10: {'WP01': 'claimed'} warnings=''
+  control: approval@20 then approved->done@10 (the one protected shape): {'WP01': 'done'} warnings=''
+  core status validate timestamp finding for the dropped approval: ["Event 01HZZZZZZZZZZZZZZZZZZZ0018: from_lane 'in_review' is not the lane the preceding events produce ('for_review') -- events may be missing"]
