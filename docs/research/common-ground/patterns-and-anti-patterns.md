@@ -987,20 +987,30 @@ revision" (evidence: open-kitty/open-packs at `9e754b1`,
 `notes`). This is that entry, written afterwards.
 
 **Observed.**
-- [Observation, reported] Three architectural questions were put to the
-  Operator during Operation Shattered Glass (Core, batch 8), on metadata
-  readers, on event-log writes and on global-state and scanner gates. The
-  dispatcher's account: "Each described implementation details and
-  alternatives without the functional problem, the guarantee or the
-  consequences, so the Operator had to reconstruct the problem"
-  (commission to this catalogue, 22 December 2026). Open Packs describes
-  the same three as "each framed by incumbent implementation and test
-  mechanics" (evidence: open-kitty/open-packs at `9e754b1`,
+- [Observation, reported] Open Packs issue 490, section "Observed
+  problem": "During Operation Shattered Glass (Core, batch 8), the
+  performer put three architectural questions to the Operator: metadata
+  readers; event-log writes; global-state and scanner gates. Each question
+  described incumbent implementation details, test mechanics and proposed
+  alternatives. None communicated well enough the underlying functional
+  problem, the guarantee it was meant to protect, or the observable
+  consequences of each choice. The Operator had to reconstruct each
+  problem before they could assess the proposed solutions." The issue is
+  reported as filed by the root dispatcher on the Operator's instruction
+  of 22 December 2026. The session that wrote this entry could not reach
+  the issue; the passage is as the dispatcher of the lab of
+  [the Architect's delegate] relayed it on 22 December, stated as verbatim
+  and read by that dispatcher from the issue the same day.
+- [Observation, reported] Open Packs' tactic describes the same three as
+  "each framed by incumbent implementation and test mechanics" (evidence:
+  open-kitty/open-packs at `9e754b1`,
   `packs/foundation/tactics/autonomous-operation-protocol.tactic.yaml`,
-  `notes`). **Neither the questions' own text nor the text of issue 490
-  was read for this entry**: the session that wrote it could not reach
-  either. Shattered Glass has no research record on Wayfinder. What is
-  cited is two accounts of the questions, which may share one origin.
+  `notes`), a description that follows the issue.
+- **The three questions' own text was not read for this entry**, by its
+  author or by the dispatcher: they were asked in the Operator's own
+  Shattered Glass session, and Shattered Glass has no research record on
+  Wayfinder. Every account cited here traces to the issue, so they are one
+  account of the questions, not several.
 - [Observation, reported] The Operator gave guidance on 22 December 2026
   "on asking questions that enable informed decisions" (same file,
   `notes`). Its wording was not read here.
@@ -1020,9 +1030,10 @@ revision" (evidence: open-kitty/open-packs at `9e754b1`,
   ([CG-PAT-001](#cg-pat-001-semantic-firewall), Observed).
 
 **Interpretations.**
-- [Interpretation] Open Packs' wording of what is lost: "a well-formed
+- [Interpretation] Open Packs' wording of what is lost: "A well-formed
   question transfers the decision, not the work required to understand it"
-  (same file, escalation step).
+  (issue 490, as relayed; the tactic's escalation step carries the same
+  sentence).
 - [Hypothesis] The framing follows from where the asker stands. Having
   investigated in terms of the mechanism in front of it, the asker offers
   options that all modify that mechanism, and the question of whether the
@@ -1044,7 +1055,7 @@ revision" (evidence: open-kitty/open-packs at `9e754b1`,
 
 **Counterexamples and limits.**
 - Three questions, one undertaking, one batch, one recipient, known here
-  only by report. How many other questions the same undertaking put well
+  only by one report. How many other questions the same undertaking put well
   is not recorded, so this is a set of specimens, not a rate.
 - The asking sessions' own account is absent. They may have judged the
   detail necessary.
