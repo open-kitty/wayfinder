@@ -34,7 +34,14 @@ related:
 > ([below](#the-elaboration-rendered-from-the-original)), and not as the
 > PDF. The original is cited by its staging commit and SHA-256.
 >
-> **Standing.** The Architect's direction, given first-hand and relayed.
+> **Confirmed.** The Operator confirmed the ruling first-hand on
+> 22 December 2026, in the Custodian Lab lander's session, in answer to that
+> session's question, and asked for this pull request to be merged after
+> Wayfinder pull request 136. The lander's session recorded the answer on
+> the pull request ([comment](https://github.com/open-kitty/wayfinder/pull/137#issuecomment-7942276347)).
+>
+> **Standing.** The Architect's direction, given first-hand, relayed, and
+> confirmed first-hand by the Operator.
 > Under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
 > §2 it applies from the moment it is given. It accepts no decision record
 > and approves no page. In its own words, it "answers ADR-0089 decision 12
