@@ -624,7 +624,7 @@ flowchart LR
   K["II. Core receiving-side investigation"]
   P["A coherent execution<br/>remediation proposal"]
   Q["Real representative journeys<br/>qualified"]
-  R -.->|"information, not a gate"| C
+  R -.->|"information, not a gate (as relayed)"| C
   R -.-> K
   C --> S
   O --> S
@@ -635,8 +635,8 @@ flowchart LR
 |---|---|---|
 | **Starts** | Now, concurrently with this curation | Once Charter supplies an actual lifecycle contract |
 | **Does** | Recovers the current contract gaps and issues; builds the graph-provision capabilities already decided in Charter; qualifies the actual service and contract reads | Traces why the supplied semantics go unused; says which machinery is retained and which retired; proposes a coherent remediation |
-| **Already ruled** | By the Architect on 22 December, as relayed: build ADR-0050's step transitions (decisions 8 to 11), "guards but no actions"; join the Charter release candidate that carries S1 and S2 only "if ready"; a terminal outcome token is wanted ([source record](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)). Later the same day the Architect ruled on it: optional, author-defined outcome identifiers, no universal vocabulary; record the ruling and continue the existing scope ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)) | Q1 and Q2 above. Recover capital as guarantees, not as the incumbent's arrangement. By the ruling's elaboration, exercise "unfamiliar graphs, branches, rework and guard refusal", and prefer "recovering existing useful capabilities to building new compensating machinery" |
-| **Does not** | Execute actions or emit events: "Action points and emits remain outside the current #434 Mission" ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md#from-the-elaboration)) | Build a second executor or run comparative experiments |
+| **Already ruled** | By the Architect on 22 December, as relayed: build ADR-0050's step transitions (decisions 8 to 11), "guards but no actions"; join the Charter release candidate that carries S1 and S2 only "if ready"; a terminal outcome token is wanted ([source record](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)). Later the same day the Architect ruled on it: optional, author-defined outcome identifiers, no universal vocabulary. The ruling "does not broaden the current Mission into action execution, event emission or Core redesign" ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)) | Q1 and Q2 above. Recover capital as guarantees, not as the incumbent's arrangement. *The ruling's elaboration, not the ruling, adds:* exercise "unfamiliar graphs, branches, rework and guard refusal", and prefer "recovering existing useful capabilities to building new compensating machinery" |
+| **Does not** | Execute actions or emit events: the current Mission is not broadened "into action execution, event emission or Core redesign" ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)) | Build a second executor or run comparative experiments |
 
 The handover, as relayed, also says that Open Packs authors compatible
 material, and it is "not required to reproduce every old guarantee".

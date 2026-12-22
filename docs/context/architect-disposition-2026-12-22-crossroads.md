@@ -179,7 +179,10 @@ as `handover/2026-12-22/crossroads-curation-and-architectural-handover-2026-12-2
 The staging branch is not `main` and may not be kept. Compared with the
 text above, the original differs in blank lines and line-end spaces, and
 in section 5. There the original has the diagram that the relay reduced
-to a line. The diagram, as the original gives it:
+to a line. The relayed line also labels the edge from the reference to
+Charter's lifecycle provision "information, not a gate"; the original
+diagram has no such label, and the words come from the prose that
+follows it. The diagram, as the original gives it:
 
 ```mermaid
 flowchart TD

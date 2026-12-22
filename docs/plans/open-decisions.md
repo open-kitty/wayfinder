@@ -972,7 +972,10 @@ author-defined terminal outcome identifiers. No universal outcome
 vocabulary is mandated." The elaboration adds "absent a concrete consumer
 need". **Left:** the field and its representation are Charter's to
 record, and are solution design. A shared vocabulary is not mandated;
-whether a concrete consumer later needs one is not decided. The same
+whether a concrete consumer later needs one is not decided. ADR-0089
+decision 12 raises one candidate: knowing whether a Work Package ended
+complete or abandoned without reading its state's name. It is not ruled
+on. The same
 ruling says how executable capabilities are expressed and invoked
 ([outcomes and capabilities](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)).
 

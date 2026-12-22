@@ -34,8 +34,11 @@ related:
 > (SHA-256 `321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241`).
 > It is not copied into this repository, and the staging branch may not be
 > kept. It calls itself an "architectural relay". It describes the
-> direction as endorsed by the person Wayfinder calls the Operator; this
-> record uses Wayfinder's terms. It says of itself: "Illustrations are not
+> direction as endorsed under an informal designation which, by
+> Wayfinder's
+> [rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md),
+> reads "the Architect". Its prose is cited here as elaboration, not as
+> the ruling. It says of itself: "Illustrations are not
 > an accepted schema or an implementation claim." Passages from it are
 > quoted below where they make the ruling more precise.
 >
@@ -85,6 +88,10 @@ configuration it shows are left out: it marks them "not contract syntax".
 > Guards evaluate transition admissibility; they do not themselves advance
 > work.
 
+> Actions perform explicitly declared behaviour when supported and
+> authorised. Action points and emits remain outside the current #434
+> Mission.
+
 > Outcomes describe a terminal result. Terminality alone does not establish
 > fulfilment, authorised acceptance, integration or realised benefit.
 
@@ -131,9 +138,6 @@ agent profile.
 > Release qualification: Core #8410 requires an actual released Charter
 > composition and documented consumer journey. Crossroads standalone
 > probes do not count as this evidence. No new gate.
-
-It also names "Action points and emits" as "outside the current #434
-Mission".
 
 ## What this record does not do
 
