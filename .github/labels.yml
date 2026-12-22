@@ -16,7 +16,9 @@
 # https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy
 # What an issue *is* (its kind) is its native GitHub issue type, set by the issue
 # forms; no label carries it. The area:, needs: and impact: families are
-# Wayfinder's own. See docs/operations/repository-governance.md#labels.
+# Wayfinder's own. See docs/operations/repository-governance.md#labels; the
+# Operator's answers behind this manifest are recorded, as relayed, in
+# docs/context/operator-answers-2026-12-22-wayfinder-labels.md.
 #
 # Format: one label per entry, the three keys on their own lines, as below;
 # retired labels as `- retire: "<name>"` lines.
@@ -49,7 +51,10 @@
   color: "6E7781"
   description: "Backlog / needs reconfirmation"
 
-# triage: — transient hygiene state; at most one, removed once resolved (shared)
+# triage: — transient hygiene state; at most one, removed once resolved (shared).
+# Trimmed to the four that apply to Wayfinder (the Operator's decision of 2026-12-22).
+# The shared triage:repro-needed and triage:needs-investigation are about reproducing
+# a defect and adjudicating its root cause; they are not defined here.
 - name: "triage:maybe-duplicate"
   color: "FBCA04"
   description: "Suspected duplicate pending confirmation (vs confirmed 'duplicate')"
@@ -59,12 +64,6 @@
 - name: "triage:stale"
   color: "FBCA04"
   description: "Reproduce and close if no longer valid"
-- name: "triage:repro-needed"
-  color: "FBCA04"
-  description: "Reported against behavior that may already be fixed; needs live re-reproduction before implementing"
-- name: "triage:needs-investigation"
-  color: "FBCA04"
-  description: "Root cause not yet adjudicated; needs an investigation pass before it can be homed"
 - name: "triage:needs-decision"
   color: "FBCA04"
   description: "A human must make a call before anyone implements; the body states the options"
@@ -160,7 +159,9 @@
 - retire: "deferred"
 - retire: "needs:decision"
 
-# Retired: GitHub's default labels, superseded by the families above
+# Retired: GitHub's default labels, superseded by the families above. `duplicate`
+# stays retired here, though the shared taxonomy keeps it (the Operator's decision
+# of 2026-12-22): close a confirmed duplicate with the native "Close as duplicate".
 # (operator's answer of 2026-11-29). Deleted only with --prune, only if unused.
 - retire: "bug"
 - retire: "documentation"

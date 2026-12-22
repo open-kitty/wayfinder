@@ -228,7 +228,7 @@ and descriptions.
 | | Values |
 |---|---|
 | Kind | The native issue type, set by the issue form: Feature or Task. The form's title prefix (`[Proposal]`, `[Decision]`, `[Guarantee]`, `[Deviation]`, `[Question]`, `[Maintenance]`) keeps the kind. No label carries it |
-| Shared families | `status:` (triage, ready, blocked, deferred), `priority:` (P0 to P3), `triage:` (one at a time), `home:` (a pending move), and `follow-up` |
+| Shared families | `status:` (triage, ready, blocked, deferred), `priority:` (P0 to P3), `triage:` (needs-decision, maybe-duplicate, needs-revision, stale; one at a time), `home:` (a pending move), and `follow-up` |
 | `area:` (Wayfinder's own) | mission-engine, charter, events, workspace, harness, execution, presentation, ecosystem, wayfinder |
 | `needs:` (Wayfinder's own) | clarification, evidence, dialectic, reconciliation. A pending decision is `triage:needs-decision` |
 | `impact:` (Wayfinder's own) | local, cross-boundary, systemic |

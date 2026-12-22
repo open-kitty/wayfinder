@@ -8,6 +8,7 @@ kind: Changelog
 tags: [labels, issue-forms, repository-governance, tracker]
 related:
   - operations/repository-governance
+  - context/operator-answers-2026-12-22-wayfinder-labels
 ---
 
 # 2026-12-22 — Wayfinder follows the shared label taxonomy
@@ -19,9 +20,10 @@ related:
 
 The Operator ruled on 22 December 2026 that the label taxonomy shared by the
 ecosystem's repositories covers all five, Wayfinder included, and answered the
-same day how Wayfinder's kinds of issue map onto it. Both are recorded here as
-relayed by the Custodian Lab dispatcher; Wayfinder holds no source record of
-either. The taxonomy itself is defined in Core's tracker guide
+same day how it applies here. The ruling and the answers are kept, as relayed,
+in a new source record,
+[Wayfinder's labels: the Operator's answers of 22 December 2026](../context/operator-answers-2026-12-22-wayfinder-labels.md).
+The taxonomy itself is defined in Core's tracker guide
 (evidence: open-kitty/spec-kitty,
 [`docs/development/how-to/manage-issue-tracker.md`](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy),
 at `fc3e5231`) and is referenced, not restated.
@@ -30,10 +32,13 @@ at `fc3e5231`) and is referenced, not restated.
 
 - **[The label manifest](https://github.com/open-kitty/wayfinder/blob/main/.github/labels.yml)**
   adds the shared `status:`, `priority:`, `triage:` and `home:` families and
-  `follow-up`, with Core's names, colours and descriptions. It retires the
+  `follow-up`, with Core's names, colours and descriptions. Of the six shared
+  `triage:` labels it defines the four that apply to Wayfinder
+  (`needs-decision`, `maybe-duplicate`, `needs-revision`, `stale`) and leaves
+  out `repro-needed` and `needs-investigation`. It retires the
   `type:` family, the plain `blocked` and `deferred`, and `needs:decision`.
   `area:`, `impact:` and four `needs:` labels stay as Wayfinder's own. No
-  `domain:*` label is adopted.
+  `domain:*` label is adopted, and `duplicate` stays retired.
 - **The six issue forms** set the native issue type in place of a `type:`
   label: proposal and guarantee become Feature; decision, question,
   maintenance and deviation become Task; the decision form also sets
@@ -42,6 +47,8 @@ at `fc3e5231`) and is referenced, not restated.
   and `CONTRIBUTING.md` say what Wayfinder takes from the shared taxonomy,
   what is its own, and how an issue is deferred (`status:deferred` with a
   "Reopen when:" line).
+- **A source record** of the Operator's answers, as relayed, under
+  [context](../context/operator-answers-2026-12-22-wayfinder-labels.md).
 
 ## What did not change: the live repository
 

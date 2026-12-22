@@ -10,6 +10,7 @@ related:
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: Repository mechanics carry the approval act; they never replace it.
   - plans/open-decisions
+  - context/operator-answers-2026-12-22-wayfinder-labels
 ---
 
 # Repository governance
@@ -281,10 +282,10 @@ text is about Core's code or release train, it does not apply here.
 
 *Basis.* The Operator ruled on 22 December 2026 that the shared taxonomy
 covers all five repositories, Wayfinder included, and answered the same day
-how Wayfinder's kinds map onto it. Both reached the session that made this
-change by relay through the Custodian Lab dispatcher; Wayfinder holds no
-source record of either. This is repository upkeep. It decides no
-architectural question.
+how it applies here. The ruling and the answers are kept, as relayed, in the
+source record
+[Wayfinder's labels: the Operator's answers of 22 December 2026](../context/operator-answers-2026-12-22-wayfinder-labels.md).
+This is repository upkeep. It decides no architectural question.
 
 What Wayfinder takes from the shared taxonomy:
 
@@ -293,9 +294,27 @@ What Wayfinder takes from the shared taxonomy:
 | Kind | The **native GitHub issue type**, set by the [issue forms](#issue-forms). No label carries kind; the `type:` family is retired | [Native type is the kind carrier](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#native-type-is-the-kind-carrier) |
 | Workflow state | `status:triage`, `status:ready`, `status:blocked`, `status:deferred` | [Issue workflow-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#issue-workflow-state-labels) |
 | Priority | `priority:P0` to `priority:P3`. Core's meaning of P0 on a `Bug`, a release-blocking defect, does not arise here: Wayfinder releases nothing | [Priority](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#priority-and-what-makes-a-p0) |
-| Triage state | The six `triage:*` labels, at most one at a time. A pending decision is `triage:needs-decision` | [Triage-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#triage-state-labels--transient-hygiene-state-not-classification) |
+| Triage state | Four of the shared `triage:*` labels, at most one at a time: `triage:needs-decision`, `triage:maybe-duplicate`, `triage:needs-revision`, `triage:stale` | [Triage-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#triage-state-labels--transient-hygiene-state-not-classification) |
 | A pending move | `home:core`, `home:charter`, `home:open-packs`, `home:events`, `home:wayfinder` | [File an issue in the repository that owns the concern](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#file-an-issue-in-the-repository-that-owns-the-concern) |
 | Follow-up | `follow-up` | [Lifecycle and community labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#lifecycle--community-labels) |
+
+**The `triage:` set is trimmed.** By the Operator's decision, Wayfinder keeps
+only the `triage:*` labels that apply to it. Which those are was left to the
+author of the change:
+
+- **Kept.** `triage:needs-decision`, which the decision form sets and which
+  replaces `needs:decision`. `triage:maybe-duplicate`. `triage:needs-revision`,
+  which the shared `priority:P2` pairs with a guessed priority.
+  `triage:stale`, read here as: check the issue against the current knowledge
+  and close it if it no longer holds.
+- **Not defined here.** `triage:repro-needed` and
+  `triage:needs-investigation`. They are about reproducing reported behaviour
+  and adjudicating a defect's root cause, and Wayfinder holds no running
+  code. Where evidence is missing, use Wayfinder's `needs:evidence`.
+
+**`duplicate` stays retired.** The shared taxonomy keeps a `duplicate` label;
+Wayfinder does not, by the Operator's decision. Close a confirmed duplicate
+with GitHub's "Close as duplicate".
 
 **Deferring an issue.** Add `status:deferred` and put a `**Reopen when:**`
 line at the top of the issue's body, above the original text, naming what
@@ -360,7 +379,8 @@ issue type and keeps the kind as a prefix of the title:
 | Architectural question | `[Question]` | Task | none |
 | Knowledge maintenance | `[Maintenance]` | Task | none |
 
-The mapping is the Operator's answer of 22 December 2026, as relayed. It is
+The mapping is the Operator's answer of 22 December 2026
+([source record, as relayed](../context/operator-answers-2026-12-22-wayfinder-labels.md#2-the-answers-on-kinds-and-on-area)). It is
 coarser than Wayfinder's six kinds, so the title prefix is what tells them
 apart. `Feature` is GitHub's name for an issue type, not a term of the
 domain. A deviation is typed `Task`, not `Bug`: observed implementation that
