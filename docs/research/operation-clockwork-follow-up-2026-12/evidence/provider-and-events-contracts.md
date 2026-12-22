@@ -19,7 +19,7 @@ related:
 > family and brief, not its context or conclusions. It is not independent corroboration,
 > and nothing in it is decided.
 >
-> One change was made on publication: a personal name is replaced by a role.
+> Changed on publication: a personal name and an informal designation, each inside a quotation of another repository's text, are replaced by the role in Wayfinder's form.
 >
 > Paths that begin `/tmp/claude-0/s/948274972839/scratchpad/` are the research session's
 > scratch space, which no longer exists. What was kept from it is under
@@ -635,7 +635,7 @@ MissionStarted", "Event after terminal state", "MissionReopened before completio
 - **[OBS] What 12.0.0 (Core's pin) still does:** `validate_transition` at `v12.0.0` requires `force` for *every*
   review-rejection family member ("review-rejection rollback … requires force=True"); `diary.py` at `v12.0.0` has
   `_is_rollback_event`, `_REJECTION_ROLLBACK_TARGETS`, `_Arbitration.LOST_TO_ROLLBACK` ("Rollback beats forward").
-- **[DOC] Migration notes for Core in COMPATIBILITY.md:** "Core keeps forcing rejections for now (the Captain,
+- **[DOC] Migration notes for Core in COMPATIBILITY.md:** "Core keeps forcing rejections for now ([the Architect],
   2026-12-18)"; adopting 13.0.0 needs "a pin across the second major (`>=13.0.0,<14`)"; measured 16 Core test
   failures if Core stopped forcing (reviewer's delegate; not re-run here). The text "Core `main` pins
   `spec-kitty-events>=11.5.0,<12`; core #8319 (open) moves it to `>=12.0.0,<13`" is **stale** — Core main already

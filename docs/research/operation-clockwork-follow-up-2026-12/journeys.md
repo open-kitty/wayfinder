@@ -55,14 +55,34 @@ release that carries the read.
 
 ## 2. Method and limits
 
-Two delegates of the research session drove the journeys with adapted copies
-of [Crossroads' journey scripts](../operation-crossroads-2026-12/probes/journeys/README.txt);
-the only adaptation is that a project is connected to Charter where the
-originals supplied a definition locally. The session lead ran two further
-probes and read the event logs, the Charter access log and the decisive
-transcript lines. Labels: **[Run-W]** the work-package runner; **[Run-N]**
-the runner for Missions without work packages; **[Lead]** run or re-read by
-the lead.
+Two delegates of the research session drove the journeys. The work-package
+runner used [Crossroads' journey scripts](../operation-crossroads-2026-12/probes/journeys/README.txt)
+with the local supply of a definition replaced by a connection to Charter, a
+logging pass-through and wider snapshots, and added scripts of its own. The
+other runner wrote its own scripts and two probe packs. The research session ran
+two further probes and read the event logs, the Charter access log and the
+decisive transcript lines. Labels: **[Run-W]** the work-package runner;
+**[Run-N]** the runner for Missions without work packages; **[Lead]** run or
+re-read by the lead.
+
+The journey ids (G1, G1n, N1 and so on) are this record's and are not
+Crossroads' contract gaps G1 to G15. A *work-package step* is `implement` or
+`review`; every other step of a definition is a *definition step*. *The run*
+is Core's record of which definition step a Mission has reached, kept in
+`.kittify/runtime/`; *the board* is the status view derived from the work
+packages' lanes.
+
+**The journeys are reported unclassified.** Where an observation is classed,
+it is on the page that uses it. Five observations here are material and
+have no class elsewhere; each is a single run: the missing notice at a
+work-package step ([section 10](#10-provider-unavailable-run-w-lead)), a
+step named `implement` recorded complete with no prompt issued
+([section 5](#5-unfamiliar-definitions-through-the-real-provider-run-n)),
+the terminal `next` leaving the log uncommitted
+([section 3](#3-a-work-package-software-undertaking-run-w)), the traceback
+of the machine interface ([section 11](#11-the-machine-interface-run-w)),
+and the run that stays blocked after a failed result
+([section 6](#6-refusal-failure-retry-cancellation-run-w-run-n)).
 
 - Single runs. Nothing was repeated to check stability.
 - The performer is a script that writes fixed text. No model followed a
@@ -75,6 +95,10 @@ the lead.
 - Registration of packs is switched off on the shared instance; the two
   journeys that register a pack ran against a second instance of the same
   jar started with registration enabled.
+- Counts of `next` calls are the script's, not a property of Core: the
+  script writes one missing file per call.
+- Absence claims ("no command writes", "none ended it") are searches by one
+  scripted runner over the commands it tried.
 - The runners' own script errors are listed in their records and not
   repeated here.
 
@@ -87,12 +111,17 @@ the lead.
 | G2c: lanes with a coordination branch on protected `main` | Not established: the adapted script did not fit and `finalize-tasks` refused |
 | G1n: the same type driven only by `next` | Does not carry the Mission: see below |
 
-**When Charter is asked.** At create: the handshake, the in-force list, the
-type, each step and skeleton, and a closing list read, 21 requests. Then only
-at `agent action implement` and `agent action review`: the handshake and the
-action's governance context, two requests each. Moves, acceptance,
-consolidation and close ask nothing [Run-W] [Lead: access log]. Governance
-reaches the performer's prompt; it does not reach a transition.
+**When Charter is asked.** In G1, at create: the handshake, the in-force
+list, the type, each step and skeleton, and a closing list read, 21
+requests; then at each `agent action implement` and `agent action review`:
+the handshake and the action's governance context, two requests each
+[Run-W] [Lead: access log]. Where `next` hands a step on, it asks as well:
+in G1n, two requests at each of 14 calls. Moves, acceptance, consolidation
+and close ask nothing. That is the design: Charter does not execute the
+lifecycle or evaluate guards, and Core's guide says every other command
+works without asking. What the journeys add is the other half: no guard
+supplied by the definition reaches a transition either, because the
+definition carries none.
 
 **What the record holds.** Step-named Mission facts (`MissionCreated`,
 `SpecifyStarted`, `SpecifyCompleted`, `PlanStarted`, `TasksStarted`,
@@ -119,13 +148,13 @@ Types from the released packs, each through its own activation:
 
 | Type | `next` | Acceptance |
 |---|---|---|
-| `research` | terminal after 13 calls, **only with two hand-appended events** (three `source_documented`, one `gate_passed`): no command found writes them | refused: "The recorded runtime declares no review step" |
-| `plan` (has a `review` step) | terminal after 7 calls, fixed-text files only | no review refusal |
+| `research` | terminal after 13 calls, **only with four hand-appended lines of two kinds** (three `source_documented`, one `gate_passed`): the runner found no command that writes them, as Crossroads had | refused: "The recorded runtime declares no review step" |
+| `plan` (has a `review` step) | terminal after 7 calls, fixed-text files only | no review refusal; refused in the run for an uncommitted tree and path conventions. Whether it can be accepted was not tried |
 | `documentation` | terminal after 13 calls | refused for the missing review step |
 
 "Finished", for `research`, consists of a `terminal` line in the Mission's
-event file, an uncommitted retrospective, and a completion event in
-clone-local run state. The status log holds `MissionCreated`,
+tracked event file, written by the `next` call, an uncommitted
+retrospective, and a completion event in clone-local run state. The status log holds `MissionCreated`,
 `SpecifyStarted` and the retrospective; the lifecycle view answers
 `recoverable`, 0 %. No acceptance, terminal state or outcome is recorded.
 
@@ -146,7 +175,9 @@ blocking outputs alone. Acceptance then refused for the missing `review`
 step.
 
 **A minimal type, and the effect of names.** Four steps, `frame`,
-`investigate`, `challenge` and a last step. Variants differ in one step name:
+`investigate`, `challenge` and a last step. Variants differ in one step
+name, except the `specify` variant, which is `frame`, `specify`, `plan`,
+`tasks` and a last step:
 
 | Variant | Result |
 |---|---|
@@ -162,11 +193,12 @@ it** (`ok: true`, an accept commit, `accepted_at` written). The code is one
 comparison: `if "review" not in facts.step_ids`
 (`acceptance/non_wp_runtime.py:80-81`) [Lead].
 
-**After that acceptance there is no way on.** `consolidate` refuses for a
-missing `lanes.json`, with and without `--skip-lanes`; `mission close`
-refuses because the Mission is not merged; `archive create` refuses because
-it "is not terminal (must be merged or canceled)"; `next` keeps naming
-`consolidate`; the lifecycle view says `recoverable`, 0 % [Run-N].
+**After that acceptance, none of the commands tried led on.** `consolidate`
+(a dry run) refuses for a missing `lanes.json`, with and without
+`--skip-lanes`; `mission close` refuses because the Mission is not merged;
+`archive create` refuses because it "is not terminal (must be merged or
+canceled)"; `next` keeps naming `consolidate`; the lifecycle view says
+`recoverable`, 0 % [Run-N]. `mission close --discard` would delete it.
 
 ## 6. Refusal, failure, retry, cancellation [Run-W, Run-N]
 
@@ -178,7 +210,7 @@ it "is not terminal (must be merged or canceled)"; `next` keeps naming
 | Cancel with no reason | recorded `reason_source: synthetic`; acceptance then demands "operator-authored cancellation provenance" and the unit cannot leave `canceled` |
 | Cancel with a note | recorded `reason_source: operator` **whichever identity asserts it** |
 | `next --result failed` or `blocked` at a work-package step | changes nothing |
-| `next --result failed` at a definition step | the run is blocked, "manual intervention required"; a later `--result success` stays blocked; no command was found that clears it; the block is in clone-local state |
+| `next --result failed` at a definition step | the run is blocked, "manual intervention required"; a later `--result success` stays blocked; no later `next` call cleared it and no other command was looked for; the block is in clone-local state |
 | Cancelling a Mission without work packages | no cancel or abandon command exists. `mission close --discard --force` deletes the Mission branch, keeps its tip under a local ref and records no event |
 
 ## 7. Completion, integration, acceptance, fulfilment, terminality
@@ -192,12 +224,13 @@ names and two `meta.json` fields.
 | One unit approved, one canceled with a note | accepted, merged, closed; `next` and the lifecycle view call it done; the post-merge review fails on the canceled unit |
 | **Every unit canceled, with notes** | acceptance refuses ("delivered nothing"); no merge; no close. The lifecycle view says `recently_completed`; `next` says it awaits acceptance. The only records of an end are an untracked archive file (`terminal_state_at_archive: canceled`) or, after discard, a ref holding the deleted branch |
 | A Mission without work packages, all steps complete | `next` says done; acceptance depends on a step name; nothing is terminal afterwards [Run-N] |
-| Accepted with the provider unreachable | accepted, merged and closed; nothing in the record says so |
+| Accepted with the provider unreachable | accepted, merged and closed. The commands that did this ask the provider nothing, so there is no gap for them to record; a search of the tracked Mission files of that copy found no trace of the outage [Lead] |
 
-Three readers answer "is this undertaking over" from different rules:
-acceptance asks whether something was delivered, the lifecycle view asks
-whether every unit is in a terminal lane, and archiving asks for a merge or
-a cancellation. They disagreed on the all-canceled Mission and on the
+Three readers answer "is this undertaking over" from different rules
+[Read by the claims check: `acceptance/__init__.py:713`,
+`status/lifecycle.py:346`, `missions/_archive.py:190`]: acceptance asks
+whether something was delivered, the lifecycle view asks whether every unit
+is in a terminal lane, and archiving asks for a merge or a cancellation. They disagreed on the all-canceled Mission and on the
 accepted Mission without work packages. Core records no completion or
 closure event; "merged" is the only fulfilment it knows. The direction's
 distinctions (terminality is not fulfilment; acceptance is the accountable
@@ -221,11 +254,13 @@ identically from the log.
   the frozen copy in run state and text from the recorded directory, and a
   mismatch was refused by name lookup. Flipping every `blocking` flag did not
   lift the `plan.md` guard, which belongs to the step's name.
-- **A live change of the activation stops work in flight** [Lead]. With the
-  recorded definition intact, removing the type from the activation's
-  selections made the next advancing `next` refuse with
-  `CHARTER_MISSION_TYPE_NOT_IN_FORCE`, under `on_unavailable: report` too;
-  re-selecting restored it.
+- **One advancing `next` was refused after a live change of the
+  activation** [Lead, one run, at a definition step]. With the recorded
+  definition intact, removing the type from the activation's selections made
+  the next advancing `next` refuse with `CHARTER_MISSION_TYPE_NOT_IN_FORCE`,
+  under `on_unavailable: report` too; re-selecting restored it. This is what
+  Core's guide says a provider refusal does. Moves, acceptance and
+  consolidation would not have asked.
 
 ## 10. Provider unavailable [Run-W] [Lead]
 
@@ -241,8 +276,9 @@ Under `report`: the performer's prompt states the gap. The guide also says
 `next` prints a `Warning:` line. **It does at a definition step and does not
 at a work-package step**: at step `specify` the line appeared on standard
 error [Lead]; at `implement WP01` standard error was empty [Run-W, captured
-separately]. The notice is produced only where the engine has a plan step
-(`runtime/next/runtime_bridge.py`, `_dn_governance_gate`) [Lead: source].
+separately]. The notice is produced only where the engine has a definition
+step to preview (`runtime/next/runtime_bridge.py`, `_dn_governance_gate`,
+in `open-kitty/spec-kitty` at `fc3e5231`) [Lead: source].
 `agent action implement` and `review` print it. The gap leaves no trace in
 the status log or the Mission's event file.
 
@@ -250,9 +286,10 @@ the status log or the Mission's event file.
 
 `orchestrator-api` answers contract 2.0.0. `start-implementation` and
 `start-review` did not ask Charter. An unknown lane given to `transition`
-produced a Python traceback and no envelope, as on RC9. `accept-mission` has
+produced a Python traceback and no envelope. `accept-mission` has
 no waiver for path conventions, so the fixture could not be accepted through
-the interface.
+the interface. Crossroads saw the same traceback at `e7ad884e`; RC9 was not
+compared here.
 
 ## 12. Against Crossroads' runs on `e7ad884e` without a provider
 
@@ -262,7 +299,7 @@ the journeys: `next` finishes an unfamiliar type without a `review` step and
 it is acceptance that refuses, so the finding is sharper than "cannot
 finish"; a waiver alone no longer passes acceptance where Crossroads' run
 passed it; `design`, for which Crossroads had no transcript, was reproduced
-by the delta delegate. Governed and ungoverned runs behave the same after
+by the delta delegate, ungoverned and with no Charter service. Governed and ungoverned runs behave the same after
 create, because nothing after create depends on where the definition came
 from.
 

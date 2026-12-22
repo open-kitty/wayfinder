@@ -25,12 +25,16 @@ audience:
 
 *Research evidence, 22 December 2026. Not architecture and not a decision.
 It bears on the worklist entry
-[how higher-level coordination is realised, and the Orchestrator](../../plans/open-decisions.md),
+[how higher-level coordination is realised, and the Orchestrator](../../plans/open-decisions.md#how-higher-level-coordination-is-realised-and-the-orchestrator),
 which is deferred, and answers none of it.*
+
+Most of what this page says of the Orchestrator's contract surface is
+Crossroads' and is marked prior. New here: its release state, findings O2
+and O5, the reading against Core at `fc3e5231`, and the hazard note.
 
 ## 1. What was read, and what was already known
 
-| | |
+| What | State |
 |---|---|
 | Orchestrator | `open-kitty/spec-kitty-orchestrator` at `55df93b1` (declares 0.1.3), source and tests read in full by one delegate |
 | Core | `open-kitty/spec-kitty` at `fc3e5231`; `src/specify_cli/orchestrator_api/` is byte-identical to `e7ad884e` (`git diff` empty) |
@@ -39,7 +43,9 @@ which is deferred, and answers none of it.*
 
 Labels: **[Prior]** recovered from Crossroads or Clockwork; **[Read]** source
 reading by the delegate in this follow-up; **[Lead]** re-read at source or
-re-checked by the session lead; **[Run]** executed in this follow-up.
+re-checked by the research session itself; **[Run]** executed in this
+follow-up. Paths without a repository are in the Orchestrator at `55df93b1`,
+under `src/spec_kitty_orchestrator/`.
 
 Crossroads' corrections stand and are not repeated as findings: acceptance
 refuses for one cause, a single identity recorded for implementer and
@@ -94,10 +100,10 @@ and `e7ad884e` [Prior].
 | # | What happens | Whose | Class |
 |---|---|---|---|
 | O1 | Acceptance refuses the Mission with `REVIEW_NOT_INDEPENDENT`: the process records one `--actor` for both roles [Prior] | The Orchestrator's. Core's refusal is the guarantee working | Confirmed limitation |
-| O2 | It writes `done` when a review passes. Core's meaning of `done` is integrated into the Mission's target; `approved` is review passed. A work package another actor moved to `approved` is neither finished nor resumable for it, and the run ends stalled [Read] | The Orchestrator's copy of the lane vocabulary is older than Core's | Confirmed limitation |
+| O2 | It writes `done` when a review passes. Core's meaning of `done` is integrated into the Mission's target; `approved` is review passed. A work package another actor moved to `approved` is neither finished nor resumable for it, and the run ends stalled [Read] | The Orchestrator's: its copy of the lane vocabulary is older than Core's | Confirmed limitation, by reading |
 | O3 | The policy it declares to Core is a constant: `dangerous_flags=[]`, `sandbox_mode="workspace_write"`. Its Claude launcher passes a flag that turns the agent's permission checks off [Prior] [Lead: `cli/main.py:37-46`, `agents/claude.py:26`] | The Orchestrator's. The record Core keeps of it is untrue | Demonstrated defect (integrity of the record) |
 | O4 | A restart with a work package in review stalls: recovery matches on `last_actor`, which Core's `mission-state` always returns empty [Prior] [Read: read once, written nowhere in Core] | Undetermined: the field is in the contract and unpopulated | Demonstrated defect |
-| O5 | 9 of Core's 78 registered error codes are mapped; several call sites would not catch the rest [Read, not run] | The Orchestrator's | Design uncertainty |
+| O5 | 9 of Core's 78 registered error codes are mapped; several call sites would not catch the rest [Read, not run] | The Orchestrator's | Unverified: source reading, not run |
 | O6 | The handshake passes any contract at or above 1.3.0. Core `main` is at contract 2.0.0, and Core pull request 8446 raises it to 2.1.0 [Prior] [Lead: `orchestrator_api/envelope.py`] | Both: a floor without a ceiling | Confirmed limitation |
 
 A demonstrated inability to finish a journey here does not make Core's
@@ -114,28 +120,36 @@ package loop behaves the same with or without a recorded definition [Prior].
 
 ## 5. What is released
 
-**0.1.3 has never been released.** The remote's tags are `v0.1.0`, `v0.1.1`
-and `v0.1.2` [Lead: `git ls-remote --tags`]. The README and Core's guide
-describe 0.1.3 and send readers to an index that serves 0.1.0 to 0.1.2
-[Read]. By the delegate's sampling, 0.1.2 is a materially different program
-(contract floor 1.0.0, forced moves); it was not read in full. *Class:
-demonstrated defect of documentation, in both repositories.*
+**No release of 0.1.3 was found.** The remote's tags are `v0.1.0`, `v0.1.1`
+and `v0.1.2` [Lead: `git ls-remote --tags`]. The public package index, as
+the delegate read it, serves 0.1.0 to 0.1.2. The Orchestrator's README
+points readers to its GitHub Releases page and says "0.1.3 and earlier
+remain on PyPI". Core's guide names 0.1.3, with its commit, as the build
+that was checked, beside an install command for the index, and says no
+published version is verified as compatible. GitHub Release objects could
+not be listed from this session. By the delegate's sampling, 0.1.2 differs
+from 0.1.3 in at least two ways (contract floor 1.0.0, forced moves); it was
+not read in full. *Class: a documentation statement contradicted by the tags
+and the index, in the Orchestrator's README.*
 
 Its standing is unchanged by this research: "not a 4.x commitment yet", as
-relayed in Clockwork's record, and Core's guide calls it experimental and not
-a supported route for 4.0.0.
+relayed in Clockwork's record
+([implementation archaeology](../operation-clockwork-2026-12/implementation-archaeology.md)),
+and Core's guide calls it experimental and not a supported route for
+4.0.0.
 
 ## 6. Reusable, restated, inert
 
-| | |
+| Kind | Parts |
 |---|---|
 | Holds no methodology and could be called by any coordinator | The launch table and supervision of agent tools; the concurrency cap; the one-coordinator lock; the subprocess client with typed envelopes; the stall report; the end-to-end harness (seed project, fake agents, real Core, read the status log) |
 | Restates a rule Core owns | The lane vocabulary and order of moves; the terminal set and the completion test, both divergent; the subtask parser; worktree creation; lane commits |
 | Declared and never used | The accept and merge client methods; `workspaces.py`; fallback strategies; timing fields; installed-agent detection; reviewer fallback |
 | Is the higher-level decision itself | `loop.py::execute_and_advance` and the two review-verdict functions: the order of moves, the verdict and the decision to give up |
 
-The last row is what guided actors would replace. Core already ships the
-guidance form of the same loop as a skill
+The last row is the part that performers working from guidance would do
+themselves. Core already ships the guidance form of the same loop as a
+skill
 (`src/specify_cli/assets/skills/spec-kitty-implement-review/SKILL.md` at
 `fc3e5231`), with a distinct identity per role. No run of that form was
 observed in this follow-up or in the prior record, so nothing here compares
@@ -158,17 +172,20 @@ through its own end-to-end harness, or with a fake first on the path.
 ## 8. External systems
 
 Kestra, Garrison, Muster and Studio were not re-examined. Their standing is
-the Architect's ruling of 20 December on Wayfinder issue 109: architectural
-reference for all four, no officially supported integration
+the Architect's [ruling of 20 December](../../context/architect-rulings-2026-12-20-outstanding-decisions.md)
+on Wayfinder pull request 109: architectural reference for all four, no
+officially supported integration
 ([Clockwork's candidate relationships](../operation-clockwork-2026-12/candidate-relationships.md)).
-Under the same three-way distinction, the Orchestrator is the only one of
-the five that depends on a Core contract. It is independent contractual
-interoperability in form, with the limits of sections 4 and 5, and it is not
-an officially supported integration.
+That ruling covers the four systems and not the Orchestrator. On this page's
+reading, and not as a ruling: the Orchestrator is the only one of the five
+that depends on a Core contract; in form that is independent contractual
+interoperability, with the limits of sections 4 and 5; and it is not an
+officially supported integration.
 
 ## 9. What this adds to the deferred question
 
-Evidence only. The worklist defers the question "until a concrete consumer
+Evidence only. [The worklist](../../plans/open-decisions.md#how-higher-level-coordination-is-realised-and-the-orchestrator)
+defers the question "until a concrete consumer
 journey or contract shows a coordination need that performers working from
 guidance do not meet, or until a decision is needed on whether the
 incumbent's machine interface is a commitment of the 4.x line".
@@ -178,11 +195,15 @@ incumbent's machine interface is a commitment of the 4.x line".
 - Its central loop is the incumbent software-delivery order of moves, frozen
   into control flow. A definition-driven executor in Core would not change
   it, and it could not follow a lifecycle with other state names.
-- It can remain unchanged while coordination is done by guided actors: it
-  shares no code with Core, and nothing in Core depends on it. Core's
-  `orchestrator_api` package, 6,230 lines, is what a decision on the machine
-  interface would bear on. Whether other clients use the 18 verbs the
-  Orchestrator does not call was not established.
+- Leaving it alone breaks nothing in Core: it shares no code with Core and
+  Core imports nothing of it. As a documented route it carries findings O2,
+  O3 and O6. Core keeps 6,230 lines of interface and a guide for it; that
+  package is what a decision on the machine interface would bear on. Whether
+  other clients use the 18 verbs the Orchestrator does not call was not
+  established.
+- Whether performers working from guidance meet the coordination needs was
+  not observed: no run of the guidance form exists in this record or the
+  prior one.
 
 ## 10. Limits
 
@@ -190,7 +211,7 @@ incumbent's machine interface is a commitment of the 4.x line".
   `fc3e5231` is an expectation from identical code.
 - Items O5 and the release comparison with 0.1.2 are source reading or
   sampling.
-- GitHub Release objects could not be listed from this session; "never
-  released" rests on the tags and on the delegate's reading of the index.
+- GitHub Release objects could not be listed from this session; "no release
+  found" rests on the tags and on the delegate's reading of the index.
 - The delegate's full record, with file and line for every row, is
   [kept as returned](./evidence/orchestrator-source-reading.md).

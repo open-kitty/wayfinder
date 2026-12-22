@@ -1,12 +1,12 @@
 ---
 okf_version: "0.2"
-title: "Clockwork follow-up: options, dependencies, sequencing and questions"
-description: "What can stay, what is small to change, what would need rebuilding; a candidate sequence; questions for the Architect; corrections. Not a decision."
+title: "Clockwork follow-up: options, dependencies and open points"
+description: "What this evidence does not show to need change, where a hard-coded name could give way to a declared input, what binds what, and the points left for decision. Not a decision."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Context
 kind: Reference
-tags: [research, clockwork, core, events, charter, definition-driven, options, sequencing, recommendation]
+tags: [research, clockwork, core, events, charter, definition-driven, options, dependencies, open-points]
 related:
   - research/operation-clockwork-follow-up-2026-12
   - research/operation-crossroads-2026-12/comparison
@@ -17,19 +17,22 @@ related:
   - plans/roadmap
 audience:
   - profile: architect
-    guidance_text: Start with sections 6 and 7. Everything here is the research's recommendation or question; nothing is decided, and no release prerequisite is proposed.
+    guidance_text: Start with sections 6 and 7. Everything here is the research's reading; nothing is decided, and no release prerequisite is proposed. Section 9 says what an opposed review removed.
   - profile: kitty-maintainer
-    guidance_text: Sections 2 to 5 sort the findings by how little would have to change; section 8 lists texts in other repositories that the evidence contradicts.
+    guidance_text: Sections 2 to 5 sort the findings by what they would touch; section 8 lists texts the evidence contradicts.
 ---
 
-# Clockwork follow-up: options, dependencies, sequencing and questions
+# Clockwork follow-up: options, dependencies and open points
 
-*A research recommendation, 22 December 2026. It decides nothing, authorises
-no implementation, proposes no release prerequisite and selects no
-technology. It stays inside the dispositions of 22 December: the destination
-is definition-driven execution; no second executor and no further
-comparative experiments; the route is chosen from concrete findings on
-supply and consumption.*
+*A research reading, 22 December 2026. It decides nothing, authorises no
+implementation, proposes no release prerequisite and selects no technology.
+It chooses neither retention nor reconstruction, and neither of the two
+routes Crossroads left open, converting the incumbent in place or building
+beside it and switching. No trial in which Core receives a lifecycle could
+run, so nothing here discriminates between them.*
+
+*This page was rewritten after the opposed review. What that review removed
+is in [section 9](#9-what-the-opposed-review-removed-from-this-page).*
 
 Evidence for each statement is on the page linked in its row:
 [the seam](./receiving-seam.md), [the map](./responsibility-map.md),
@@ -38,216 +41,253 @@ Evidence for each statement is on the page linked in its row:
 
 ## 1. What the surviving machinery is, in four sentences
 
-Core after Saving Grace executes a **recorded list of steps** from a
-supplied definition and, for one family of definitions, a **work-package
+Core after Saving Grace executes a **recorded run of steps** from a
+supplied definition (their order, prompts, declared outputs and path
+conventions) and, for one family of definitions, a **work-package
 machine whose states, edges, guards, roles and endings are in code**. The
-definition reaches the first and not the second. Governance reaches the
-prompt a performer is handed and no transition. Everything that says an
-undertaking is over is derived from lane names and a merge.
+definition reaches the first and not the second: no guard supplied by a
+definition reaches a transition. Live governance is asked where a prompt is
+handed to a performer, which is what Core's guide describes and what the
+commission states of Charter: it "does not execute the lifecycle or evaluate
+the guards". Everything that says an undertaking is over is derived from
+lane names and a merge.
 
-The parts that both of Crossroads' advocates kept are the parts this
-follow-up found generic too: the frozen record, the closed-world loader, the
-step planner, the one locked write door, the union merge, the rollback and
-git-safety of landing, the Op record and the provider seam. "Make the
-surviving executor earn its place" is therefore a question about the
-work-package machine and the readers built on its vocabulary, not about
-those.
+## 2. What this evidence does not show to need change
 
-## 2. What can remain unchanged
+"Not shown to need change" is weaker than "generic". Each row names no step,
+lane or Mission Type. None was exercised by a definition that departs from
+a linear list of steps or from the incumbent's lane names, because none
+could be supplied.
 
-| What | Why |
-|---|---|
-| The write door, the locked append and the read-back | lifecycle-neutral in mechanism; the vocabulary it carries is the only method content |
-| The union merge of status logs | neutral; no row is lost |
-| The landing: rollback authority, approval bound, origin freshness | they protect any landing of reviewed commits. Their inputs are lane names and review-window stamps, which is a reader question (section 4), not a reason to rebuild them |
-| The closed-world loader's rule, "available means executed" | it is the honest rule; the governed door should meet it, not the other way round |
-| The step planner | it names no step |
-| The provider seam's three answers | they already separate not established, refused and unavailable |
-| The Events library at 12.0.0, and Core's pin | for a supplied lifecycle with the incumbent's names (steps A and B of [the Events page](./events-coupling.md#3-three-steps-and-what-each-needs-from-events)) |
-| The Orchestrator | it shares no code with Core and nothing in Core depends on it |
-| Both Events services | unbound; nothing here asks for either |
-
-## 3. What a small, coherent adaptation or removal would make generic
-
-Each row is a candidate, sized by what it touches. None was tried.
-
-| # | Candidate | Touches | Removes or protects |
-|---|---|---|---|
-| S1 | **The governed door refuses, or states, a served member it does not carry** | `charter_provider.py` | the silent loss of lifecycle members at the next contract adoption; independent of any lifecycle design |
-| S2 | Compare the recorded digest on read and report a difference | `mission_definition.py::frozen_definition` | the unchecked-digest finding; a report meets Crossroads' objection to a refusal |
-| S3 | Record the effective read's `ETag` beside the fingerprints once the contract has it | provenance | a revision identity per read |
-| S4 | **Declare in the pack the file a named step demands, then retire the guard keyed on its name** | Open Packs definitions; `STEP_GUARDS` | 12 of the 19 named guards demand one fixed file. The generic mechanism (declared blocking outputs) already exists and is the one check the definition selects |
-| S5 | Replace "a step named `review`" by a declared completion condition | Charter's `completes_when`, when served; `non_wp_runtime.py` | acceptance decided by a name |
-| S6 | Write step-named Mission facts only for steps the definition has | `mission_creation_events.py` | `SpecifyStarted` for types that never specify |
-| S7 | Name the inline guards of the work-package machine after the built-in ids the guard schema already has, in the existing gate registry | `wp_state.py`, `review/gate_registry.py` | makes a guard reference resolvable for the incumbent lifecycle; five of six ids have no handle today |
-| S8 | Core computes `force` from its own decision and stops asking Events | `tasks_transition_core.py` | the legality answer leaking into continuity. On 12.0.0 it changes which rows survive one fork, so it belongs with the Events 13 question (section 7, B2) |
-| S9 | Print the unavailable-governance notice on the work-package path of `next` too | `runtime_bridge.py` | the gap between the guide and the behaviour |
-
-S1 is the one the research would press: it is small, it has no design
-content, and without it the first adoption of a lifecycle-bearing contract
-records definitions that look complete and are not.
-
-## 4. What needs decoupling
-
-**From Events.**
-
-| Coupling | Decoupled by | When it matters |
+| What | What was shown | What was not |
 |---|---|---|
-| `force` taken from Events' table | Core alone (S8) | as soon as a definition allows a backward edge the table lacks |
-| The fold ranks by lane name | adopting 13.0.0 | for continuity that does not depend on what a move means |
-| Claim and verdict slots written by lane name | the writer stating its own slots; the annotation seam exists | when a lifecycle claims or reviews in another state |
-| The lane vocabulary, Core's taken from the library's enum | a contract decision (section 7, B1) | only for state names outside the ten |
-| The fork check ranked by the enum's order | the definition saying what is a stop or an undo | with the vocabulary |
+| The locked append and the union merge of status logs | no row is lost; neither reads a state name | how they behave for other state names end to end: Core's typed read-back refuses such a row |
+| The landing's rollback authority, approval bound and origin freshness | they protect a landing of reviewed commits | any landing that is not of work packages: `consolidate` refuses a Mission without them |
+| The loader's rule, "available means executed" | it refuses what Core does not execute, by name | — |
+| The provider seam's three answers | not established, refused and unavailable are kept apart | — |
+| The Events library at 12.0.0 and Core's pin | sufficient for a supplied lifecycle that restates the incumbent ([step A](./events-coupling.md#3-three-steps-and-what-each-needs-from-events)) | anything that changes a recorded row |
+| Both Events services | unbound | — |
 
-**From the provider's live answer.** `next` asks the live activation about a
-recorded step id. Recorded execution semantics and live applicable guidance
-share that one key, so a change of the activation can stop work in flight
-whose recorded definition is intact (section 7, A3).
+The step planner, the frozen record and the write door are **not** in this
+table. The planner turns a definition into a strict sequence and has no
+place for an event, a guard, a back edge or an end. The record holds only files
+the definition names, and its digest is compared with nothing. The write
+door's vocabulary is closed, and under clock skew it returns success for a
+move that does not apply. Each contains no method literal; each would need
+change for a definition unlike software delivery.
+
+Crossroads' two advocates kept many of the same parts. That agreement is, in
+the words of the [handover of 22 December](../../context/architect-disposition-2026-12-22-crossroads.md),
+as relayed, Crossroads' lead's "unconfirmed classification" and "not a
+mandate to retain".
+
+## 3. Places where a hard-coded name could give way to a declared input
+
+Listed because the commission asks what a small, coherent adaptation or
+removal would make generic. They are places, not work orders. None was
+tried. Several touch a matter the worklist holds open or deferred, and the
+column says so. Core's tracker could not be read from this session, so any
+row may already be an issue there.
+
+| # | Place | What stands there today | Bears on |
+|---|---|---|---|
+| 1 | The governed door (`core/charter_provider.py`) | it writes named members of the served definition; a member it does not name is not written and nothing says so | the next contract adoption. Relayed to the dispatcher for the session that owns it. Which members would count, and whether to refuse or to state, is design |
+| 2 | The recorded digest | written, compared with nothing | row Q5 of the [dispositions of 22 December](../../context/architect-disposition-2026-12-22-crossroads.md), as relayed: the guarantee is to be established before any mechanism. The Operator's [instruction on that finding](../operation-crossroads-2026-12/commission.md), as relayed, was to investigate it as a guarantee and not to propose enforcement at once |
+| 3 | Twelve of the nineteen step-name guards | each demands one fixed file, which Core looks at only if the definition declares it | the [worklist's](../../plans/open-decisions.md#the-ruling-key-guards-on-step-ids-and-its-standing) "what replaces a guard that a step's name brings with it", left open. The mechanism the Architect's [ruling of 22 December](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md) describes, a declared artefact checked because the definition says so, already exists as the declared blocking output |
+| 4 | Acceptance without work packages | decided by a step named `review` | a declared completion condition, which exists on Charter's side only on a pull request |
+| 5 | Step-named Mission facts at create | `SpecifyStarted` for every type | a tracker item |
+| 6 | The work-package machine's inline guards | only one of the guard schema's six built-in ids has a handle in Core; two ids name different checks on different edges | whether the built-in guards are a closed list in Charter's contract, which is not ruled. Giving the inline checks those names would be a decision about their meaning |
+| 7 | `force` on a backward move | taken from Events' table | the deferred entry on [reconciling diverging records](../../plans/open-decisions.md#reconciling-diverging-records-of-progression): the Architect's selection there was to accept the interim risk, with no new work, until Core adopts Events 13 |
+| 8 | The unavailable-governance notice of `next` | printed at a definition step, not at a work-package step | a tracker item: the guide says it is printed |
+
+## 4. Where the coupling binds
+
+**With Events.** From [the Events page](./events-coupling.md):
+
+| Coupling | Sits in | Binds when |
+|---|---|---|
+| `force` taken from Events' table | Core's call into the library | as soon as a definition allows a backward edge the table lacks; on 12.0.0 already for two edges the shipped lifecycle file declares as ordinary |
+| The fold ranks a rejection by lane name | Events 12.0.0; removed in unreleased 13.0.0 | for continuity that does not depend on what a move means |
+| Claim and verdict slots written by lane name | Events, both versions | when a lifecycle claims or reviews in another state. An annotation can carry the claim; nothing was shown for the verdict |
+| Departures other than from `approved` dropped under clock skew | Events, both versions | always. Core's decision record on ordering names it as what that decision leaves unrepaired |
+| The lane vocabulary | Events' enum, from which Core derives its own | for any state name outside the ten of that enum |
+| The fork check ranked by the enum's order | Core | with the vocabulary |
 
 **Inside Core, between two answers to "where are we".** The run answers for
-definition steps; the board, by lane counts, answers for work-package steps
-and pre-empts the run. A definition-driven executor needs one.
+definition steps. The board, by lane counts, answers for work-package steps
+and pre-empts the run.
 
-## 5. What would warrant selective reconstruction, and what guided actors already cover
+## 5. What is absent, and what guided actors do
 
-**Reconstruction is warranted where adaptation has nothing to adapt.**
+**Absent capabilities.** These are not faults of something that exists; the
+evidence found nothing in their place.
 
-| Capability | Why adaptation does not reach it |
+| Capability | What the evidence shows |
 |---|---|
-| An undertaking's own completion, closure and outcome | there is no record of it. Three readers derive it from different rules and disagree; a Mission without work packages has no terminal state at all. The direction's distinctions (terminality, fulfilment, acceptance, outcome) have no place to be written |
-| The record of a refusal, a guard evaluation and an override | no row kind; one boolean carries five meanings |
-| Progression of an undertaking as a graph with guards | the definition becomes a strict sequence; there is no slot for an event, a guard, a back edge or an end |
-| The role of an actor | derived from lane names; identity is an asserted string |
-| Resolving and running a pack-supplied guard under trust | absent, in Core and in the contract's trust members |
+| A record of an undertaking's completion, closure and outcome | none. Three readers derive "over" from different rules and disagreed in two runs. A Mission without work packages reached no terminal state through the four commands tried; `mission close --discard` deletes it |
+| A record of a refusal, of a guard evaluation, of an override as distinct from a tool's mark | no row kind; one boolean carries five meanings |
+| Progression of an undertaking as a graph with guards | the definition becomes a strict sequence |
+| A role for an actor that is not derived from lane names | identity is an asserted string |
+| Resolving and running a pack-supplied guard under trust | absent in Core; the rc.7 contract has no member for the trust mark |
 
-These are the places where "selective reconstruction" in the sense of the
-Q1 disposition would apply. They are missing capabilities more than faulty
-ones. Each waits on a decision that is already listed as open.
+Whether any of them is met by changing what exists or by building anew is
+not something this evidence can say. Trust for pack-supplied guards is
+decided in direction with a solution-design residue; the others touch
+entries the worklist holds.
 
-**The work-package machine itself is a candidate for adaptation first.**
-Crossroads' adaptation experiment ran a supplied lifecycle through the one
-validation site after 19 changed hunks. This follow-up adds that step A
-needs nothing from Events, and that the supplied lifecycle file is 27 of the
-machine's 29 edges with guards named on 10 of 15. What the experiment left
-standing, the readers keyed on names, is the larger part and is where a
-choice between adapting and rebuilding would be made, reader by reader.
+**The work-package machine.** Crossroads' adaptation experiment ran a
+supplied lifecycle through the one validation site after 19 changed hunks
+and left the name-keyed readers standing. This follow-up adds three facts,
+which bear on either route: a restatement of the incumbent needs nothing
+from Events; the supplied lifecycle file has 27 of the machine's 29 edges
+and names guards on 10 of the 15 edges the machine guards; and the readers
+keyed on names are where most of the names decide
+([the census](./responsibility-map.md#4-where-the-names-decide)).
 
-**Guided actors already cover higher-level coordination.** `next` does not
-carry a Mission by itself: it issues prompts, and every move comes from an
-actor running a command. The guided form of the implement and review loop
-ships with Core as a skill with a distinct identity per role. The
-Orchestrator's one capability that Core lacks, assigning performers and
-bounding parallel attempts for one Mission, is not needed by any journey
-run here. No dedicated coordination machinery is indicated by this evidence,
-which is what the worklist's deferral already says.
+**Coordination.** `next` does not carry a Mission: it issues prompts, and
+every move comes from an actor running a command. Core ships the guidance
+form of the implement and review loop as a skill, with a distinct identity
+per role. **No run of that form was observed**, here or in the prior record,
+and in the journeys no model followed a prompt. So this evidence says
+neither that guidance suffices nor that dedicated coordination machinery is
+needed. It says only that the journeys run here did not use the
+Orchestrator. The worklist's deferral stands as written.
 
-## 6. A candidate sequence
+## 6. Dependencies, in the order they bind
 
-The decided order is: Charter's provision; Core's receiving end; real
-undertakings qualify the composition; retention or reconstruction decided
-from the evidence. Within the second step the findings suggest this order,
-each stage useful when it stops there.
+The commission gives the order of the work as: Charter's provision; Core's
+receiving end; real undertakings qualify the composition; retention or
+reconstruction decided from the evidence. That is the commission's text, as
+relayed. What the findings add is which thing waits for which. It holds for
+either route and is not a plan.
 
-| Stage | Content | Needs from elsewhere | Events |
+| # | What | Waits for | Events |
 |---|---|---|---|
-| 0. Before the first lifecycle-bearing contract is adopted | S1, so that nothing is lost in silence. S9 and the documentation corrections of section 8 are independent of everything | nothing | none |
-| 1. **Connect** | Core carries and records the lifecycle Charter serves, with its revision identity, and accepts it **only when it equals the lifecycle Core executes**; otherwise it refuses, by name. Software delivery stated as a definition is thereby checked against the incumbent in the product, not in a spike | a released read; an Open Packs Mission Type that references the lifecycle; the file reconciled with the machine (it has no `genesis` edges and names no guard on five guarded edges); a decision on the recorded form (A1) | none |
-| 2. **Interpret, same names** | the edge decision and the named guards come from the recorded lifecycle (S7); the machine's table goes | stage 1 | none (step A) |
-| 3. **Let the definition differ** | readers take meanings from the definition: terminal, reviewed, started, stop and undo; `force` from Core's own decision (S8) | stage 2; terminal flags and outcome in the served shape | adopt 13.0.0 if neutral continuity is wanted (B2) |
-| 4. **Other state names** | the vocabulary decision and whatever it implies for every reader | stage 3 | a contract change (B1) |
-| Beside 1 to 4: the undertaking's own progression | step transitions with guards replace the named-step guards (S4, S5); an undertaking's completion and outcome get a record | Charter issue 434's step transitions; the decision on where completion is recorded (A2) | a new record kind at most |
+| 1 | A lifecycle can be obtained | a Charter release that serves the read (today: an unmerged branch); an Open Packs Mission Type that references a lifecycle (today: none does) | — |
+| 2 | Core can talk to that release | a deliberate change of Core's client pin: the exact-version rule makes every adoption one. At the one adoption so far, the new member was carried in the same change | — |
+| 3 | Core can record a lifecycle | the recorded form of a resolved definition ([section 7](#7-open-points), point 1); a place in the record and its digest for referenced files | — |
+| 4 | Core can refuse a lifecycle it does not execute | nothing: it is the loader's existing rule, and what Charter ADR-0089 decision 11 asks of an executor, to check when it obtains the definition and fail closed | — |
+| 5 | Core executes a supplied lifecycle that restates the incumbent | 1 to 3; the difference between the file and the machine settled on the pack's side or on Core's, which is not this research's to say | none |
+| 6 | Core executes a lifecycle with other edges or guards | 5; Core's name-keyed readers; where `force` comes from | 13.0.0 if continuity is to be free of lane-named ranking; slots and ordering are in no version |
+| 7 | Core executes a lifecycle with other state names | 6; a decision on how such states are recorded | a contract change; the two forms and their bump classes are on [the Events page](./events-coupling.md#7-compatibility) |
+| 8 | An undertaking's own progression and completion are driven by its definition | Charter's step transitions (issue 434); a record for completion and outcome | at most a new record kind |
 
-Why stage 1 as drawn. It is the smallest change that makes the provider's
-capability and its consumer meet, it keeps "available means executed" true
-(Core executes exactly the lifecycle it accepted), and it turns the first
-qualifying journey with a lifecycle into a comparison of two statements of
-the same method. It commits to nothing about stages 2 to 4. Its cost is
-that it adds a comparison that stage 2 removes; whether that is worth doing
-or stage 2 should be the first consumption is question A4.
+Rows 5 to 7 are the grading of [the Events page](./events-coupling.md#3-three-steps-and-what-each-needs-from-events).
+Row 8 is independent of rows 5 to 7: the reference keeps work-package
+lifecycles apart from an undertaking's own progression.
 
-**For 4.0.0.** Nothing in stages 1 to 4 is needed for it, and the research
-proposes no addition to its conditions. The observations that bear on the
-governed path as it will ship are listed for the release's owners in
-section 8 and on [the journeys page](./journeys.md#10-provider-unavailable-run-w-lead).
+**For 4.0.0.** Nothing above is needed for it, and this research proposes no
+addition to its conditions. If the lifecycle read were to join the release
+candidate that 4.0.0 is qualified on, row 2 would be the point at which
+Core's intake meets lifecycle members for the first time. Wayfinder records
+that composition as relayed and not yet on the issue
+([roadmap](../../plans/roadmap.md)); this page draws no consequence from
+it.
 
-## 7. Questions for the Architect
+## 7. Open points
 
-Each is asked because a stage above cannot be designed without it. Where a
-worklist entry already holds the question, it is named and nothing new is
-opened.
+One observation is new and has no home. The rest add evidence to entries the
+worklist already holds, and are listed so that whoever reconciles the
+reference can place them.
 
-**A. On supply, recording and governance in flight**
+**New.**
 
-| # | Question | What turns on it |
+1. **The provider answers a resolved definition; the packs contract and
+   Core's ungoverned door have the authored form.** The branch read expands
+   transitions, attaches each guard's source and names packs. The authored
+   form is a Mission Type file that names a lifecycle by reference, a
+   lifecycle file and guard files, which may cross packs. Core's record is,
+   in its own docstring, "the packs-contract layout Core's executor reads"
+   (`core/charter_provider.py` at `fc3e5231`). So a record of what was served and a record
+   in the layout explicit supply provides are two different things, and
+   nothing resolves a reference without Charter. The reference leaves field
+   names and representation to solution design, and Crossroads Q5, as
+   relayed, says to address integrity "when recording and adopting supplied
+   definitions". The point is raised because it spans Charter's contract,
+   Open Packs' layout and Core's record, and the first consumption work
+   meets it at its first step.
+
+**Evidence for entries that exist.**
+
+| Entry | What this record adds |
+|---|---|
+| [How work units come into being, and an undertaking's own completion](../../architecture/domain/operational-coordination.md#supply-consumption-and-recording) (not decided by any record); [who owns step position](../../plans/open-decisions.md#who-owns-step-position); [what operational history is authoritative for](../../plans/open-decisions.md#what-operational-history-is-authoritative-for) | Core has no completion or closure event. Acceptance, the lifecycle view and archiving answer "over" from different rules; they disagreed on an all-canceled Mission and on an accepted Mission without work packages ([journeys](./journeys.md#7-completion-integration-acceptance-fulfilment-terminality)) |
+| [Whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition): who holds the authority to move running work | one advancing `next` was refused, as Core's guide says a provider refusal is, once the live activation no longer selected the Mission's type; the recorded definition was intact; moves, acceptance and consolidation ask the provider nothing. Whether a live activation that drops a type is meant to hold work in flight is not stated in any record read |
+| [Who holds the legality of a change of standing](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing): the representation of a progression fact, of an override and of a refusal | the list of what the present record cannot represent ([Events](./events-coupling.md#5-what-the-record-holds-for-each-kind-of-history)); the bump class of each form for state names outside the ten. Crossroads left the form to Events' owners |
+| [Reconciling diverging records of progression](../../plans/open-decisions.md#reconciling-diverging-records-of-progression), deferred until Core adopts Events 13 | which rows 13.0.0 changes, what it leaves keyed on names, and that `force` decides which rows can never be dropped |
+| Who describes the Events contract ([the contracts Core adapts to](../../plans/open-decisions.md#the-contracts-core-adapts-to)) | the library's vocabulary contract states one canonical lane vocabulary owned by the package; the reference's [transition authority](../../architecture/domain/operational-coordination.md#transition-authority) says state names are open identifiers. No status row carries a reference to its definition, which the same passage says the record includes |
+| [The ruling "Key guards on step ids", and its standing](../../plans/open-decisions.md#the-ruling-key-guards-on-step-ids-and-its-standing) | the nineteen names with what each demands; acceptance granted and refused on the name `review` alone |
+| [How higher-level coordination is realised, and the Orchestrator](../../plans/open-decisions.md#how-higher-level-coordination-is-realised-and-the-orchestrator) | [the Orchestrator page](./orchestrator.md#9-what-this-adds-to-the-deferred-question) |
+| [Whether, and how, pack-supplied executable code is trusted](../../plans/open-decisions.md#whether-and-how-pack-supplied-executable-code-is-trusted) | the trust semantics named in the records against what Core and the rc.7 contract hold ([the seam](./receiving-seam.md#6-guards-and-executable-assets)) |
+
+**For the release's owners, relayed and not put as a question.** Core's 4.0
+upgrade guide already has a section on the limitations of supplied Mission
+Types, which states the step-name guards and the `research` limitations. It
+does not state that a Mission without work packages is accepted only if a
+step is named `review`, or that such a Mission reached no end in the runs
+here.
+
+## 8. Corrections of fact offered to current descriptions
+
+Statements of fact in current documents that the evidence contradicts. This
+research changed none of them. Completions and readings are kept apart in
+the second table.
+
+| Where | Text | Evidence |
 |---|---|---|
-| A1 | **In what form is a resolved definition recorded?** Charter's read answers a resolved form; the packs contract and the ungoverned door have the authored form; a lifecycle and its guards are separate files that may cross packs. Is the record the resolved answer, the authored files, or both, and what does explicit supply hand over when no Charter resolves the reference? | Stage 1 cannot record a lifecycle without it. It also fixes what the digest covers |
-| A2 | **Where is an undertaking's completion, closure and outcome recorded, and which reader is authoritative for "over"?** Today: two `meta.json` fields, derived lane sets, and clone-local run state. Adds evidence to "how work units come into being, and an undertaking's own completion", which the reference lists as not decided by any record | every type without work packages; the outcome token of the ruling of 22 December |
-| A3 | **Does a live activation that no longer puts a Mission's type in force stop that Mission?** It does today, by refusal, under `report` too. Adds a case to "who holds the authority to move running work" | whether Core's consultation should be keyed on the recorded definition or on the live one |
-| A4 | Is a first consumption that **accepts a supplied lifecycle only when it equals the built-in one** wanted as a stage, or should the first consumption already interpret? | the shape of the receiving-side commission |
+| Wayfinder, [observed implementation](../../architecture/observed-implementation.md), "Definition supply and consumption after Saving Grace" | "no such Mission has been shown accepted" | one has, in one scripted pair of runs on an unreleased build: with a step named `review`, a declared blocking output and every step complete; its twin without the name was refused |
+| The same section, "Limits" | "no Charter service" | true of Crossroads. A governed run now exists, on an unreleased Core build with the released service rc.7, with its own limits |
+| Core, the Charter connection guide | under `report`, `next` prints a `Warning:` line | not at a work-package step: two runs and the source |
+| Charter, `README.md` | Core does not call the service yet | Core's governed create does |
+| Events, `COMPATIBILITY.md` | Core pins `>=11.5.0,<12` | Core pins `>=12.0.0,<13` |
+| The Orchestrator, `README.md` | "0.1.3 and earlier remain on PyPI" | no `v0.1.3` tag exists, and by the delegate's reading the index serves 0.1.0 to 0.1.2 |
 
-**B. On Events, for an explicit decision when one is wanted. None is needed
-for 4.0.0.**
+Completions and readings, offered as such:
 
-| # | Question | Evidence |
-|---|---|---|
-| B1 | For state names outside the ten: **open the lane fields**, a major change by Events' own contract under which one such row makes a Mission unreadable to every older reader, **or a new record family**, a minor change under which older readers skip and keep the rows and see no units? | [compatibility](./events-coupling.md#7-compatibility). Not needed before stage 4. Adds to "who describes the Events contract" |
-| B2 | When does Core adopt Events 13.0.0, and does it stop forcing rejections at the same time? Neutral continuity needs the first; the second changes which rows survive a fork | [release allocation](./events-coupling.md#9-release-allocation-evidence-for-an-explicit-decision-if-one-is-wanted). This is the event the deferred entry "reconciling diverging records of progression" waits on |
-| B3 | Should a recorded fact name the definition and revision it was decided under? Room exists in `policy_metadata` with no contract change | needed by any reader that holds only the log; and by A3 if a definition may change in flight |
+- Wayfinder's row "Core uses Events' legality answer only to mark a move
+  `force`" is true; the mark also has an effect in the record, since the
+  fold never drops a forced row.
+- Wayfinder's row on step names: `next` finishes an unfamiliar type, and it
+  is acceptance that refuses.
+- The commission's "Crossroads' U1 and materially different probe
+  definitions" was read here as two things: the needs recovered from
+  journeys, and the three probe definitions.
+- Core's `dispatch` help says "governed Op"; the Op it writes records
+  `governance_context_available: false`. Whether that is a contradiction
+  depends on what the tool means by the word.
+- Events' `contracts/lane-vocabulary.md` describes the library correctly and
+  differs from the reference's [transition authority](../../architecture/domain/operational-coordination.md#transition-authority).
+- Wayfinder's worklist entry on reconciling diverging records says the
+  research "found Core pinned to `spec-kitty-events>=11.5.0,<12`". That is a
+  dated report and was true then; Core now pins `>=12.0.0,<13`.
 
-**C. For the Operator, on release content. Not a gate.**
+## 9. What the opposed review removed from this page
 
-| # | Question |
+The first draft of this page (commit `85b5a7f`) went further. An opposed
+reviewer, briefed to argue against it, showed with sources that it
+overstepped. Its record is [kept as returned](./evidence/opposed-review.md).
+Withdrawn on its showing:
+
+| In the draft | Why it was withdrawn |
 |---|---|
-| C1 | Open Packs v0.3.0 ships `research`, `plan` and `documentation`. On the composition run here, `research` needs two events no command writes, two of the three cannot be accepted, and none reaches a terminal state. Should 4.0.0 say so, or is one of them to work? The disposition of 22 December (Q7) keeps the general model; the Operator's earlier instruction is that such findings must not commit us to repairing the incumbent |
+| A first stage in which Core "accepts a supplied lifecycle only when it equals the lifecycle Core executes" | a compensating mechanism: two statements of the lifecycle and an equality gate. The worklist records as decided that generating synchronised copies of the transition table is rejected ([who holds the legality of a change of standing](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)), and the Operator's clarification in the [handover of 20 December](../../context/architect-handover-2026-12-20-keystone-clockwork.md) asks that current Core not take over the successor design. The stage would have had the pack conform to the incumbent; it was incoherent on guards, 10 named against 15 checked; and it was not shown to be smaller than interpreting |
+| A staged sequence from that stage to open state names | it was Crossroads' in-place route, presented without saying so. The commission forbids choosing retention or replacement in advance |
+| "What can remain unchanged" and "generic today" | overclaimed for the planner, the record and the write door, which this record's own pages show would refuse or misread a definition unlike software delivery |
+| "What is missing is larger than what is wrong" | unmeasured, and a framing that favours keeping the machine |
+| Nine "small adaptations", one of them pressed | several pre-empted open or deferred matters; one was said to have no design content and has some; pressing it before the next contract adoption could have amounted to a condition on a release |
+| Eight questions for the Architect | all but one were already answered in direction, already on the worklist, or solution design; one put a release requirement as a question |
+| Five of nine "corrections" | they were completions or readings |
 
-## 8. Corrections to current descriptions, kept apart from interpretation
+The reviewer's dissent, written against that draft, would hold even the
+dependency table and the list of places until a released contract serves a
+lifecycle and one undertaking has run on it. The lead keeps both, as
+dependencies and places and not as a plan, because the commission asks for
+options, dependencies and sequencing. That difference is not resolved here.
 
-These are statements of fact in current documents that the evidence
-contradicts or completes. They are listed for the documents' owners; this
-research changed none of them.
+## 10. What this page does not do
 
-**Wayfinder, [observed implementation](../../architecture/observed-implementation.md), "Definition supply and consumption after Saving Grace".**
-
-| Text | Correction offered |
-|---|---|
-| "no such Mission has been shown accepted" | One has: a Mission without work packages, with a step named `review`, a declared blocking output and every step complete, was accepted at `fc3e5231`, governed and ungoverned. Its twin without the name was refused. Nothing after acceptance leads to an end |
-| the row on step names | `next` finishes an unfamiliar type; it is acceptance that refuses. The 19 names are tabled with the file each demands in [the delta record](./evidence/delta-and-decision-points.md) |
-| "Limits ... no Charter service" | still true of Crossroads. A governed run now exists on an unreleased Core build with the released service rc.7, with its own limits |
-| "Core uses Events' legality answer only to mark a move `force`" | true, and the mark has an effect in the record: the fold never drops a forced row |
-| "Charter validates a lifecycle but cannot bind or serve it" (the incumbent note under the supply chain) | observed by run against the released rc.7; binding exists on Charter pull request 845 and the read on an unmerged branch |
-
-**Wayfinder, the commission's and the record's use of "U1".** Crossroads'
-"U1" is the recovery of needs from journeys, the yardstick, not a probe
-definition; its probe definitions are `software-delivery`,
-`architectural-research` and `retirement`.
-
-**Core.**
-
-| Text | Evidence |
-|---|---|
-| The connection guide: under `report`, `next` prints a `Warning:` line | not at a work-package step |
-| The command help of `dispatch`: "governed Op" | the Op records `governance_context_available: false` and no provider is asked |
-| The Orchestrator guide: install 0.1.3 from the index | 0.1.3 is not released; the index serves 0.1.0 to 0.1.2 |
-
-**Charter.** Its README says Core does not call the service yet; Core's
-governed create does. ADR-0089 decision 11 on `main` still lists actions;
-"guards but no actions" is recorded on the branch of pull request 845.
-
-**Events.** `COMPATIBILITY.md` says Core pins `>=11.5.0,<12`; Core pins
-`>=12.0.0,<13`. `contracts/lane-vocabulary.md` states one canonical
-vocabulary owned by the package, which the direction of 18 December and
-Charter ADR-0089 decision 9 no longer hold as intended; it is correct as a
-description of the library.
-
-**The Orchestrator.** Its README states seven things its code does not do;
-they are listed in [the delegate's record](./evidence/orchestrator-source-reading.md).
-
-## 9. What this page does not do
-
-- It chooses neither retention nor reconstruction. Section 5 says where each
-  would apply; the choice follows the evidence of a real lifecycle-bearing
-  composition, which does not exist yet.
+- It chooses neither retention nor reconstruction, and neither route.
 - It designs no state machine, record kind, contract member or trust
-  mechanism. Candidates are named by what they touch.
+  mechanism.
 - It proposes nothing for the Orchestrator or for the Events services.
 - It adds no condition to 4.0.0.
