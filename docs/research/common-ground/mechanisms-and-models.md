@@ -1,9 +1,9 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: behavioural observations, failure mechanisms and causal models"
-description: "Failure mechanisms, behavioural observations and causal models recorded by Operation Common Ground, 11 to 21 December 2026, beyond the research programme. Research evidence."
+description: "Failure mechanisms, behavioural observations and causal models recorded by Operation Common Ground, 11 to 22 December 2026, beyond the research programme. Research evidence."
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, common-ground, mechanisms, causal-models, liability-production, behaviour]
@@ -37,7 +37,7 @@ treadmill](../../plans/research-programme.md#mechanisms), the
 [enforcement interaction vocabulary](../../context/glossary.md#enforcement-interaction),
 and the [proxy, enforcement and architectural debt loops](../../plans/research-programme.md#causal-models)
 (definitions in the [glossary](../../context/glossary.md#research-vocabulary)).
-This page adds the mechanisms and models recorded later, from 11 to 21
+This page adds the mechanisms and models recorded later, from 11 to 22
 December, and new evidence for the earlier ones
 ([below](#later-evidence-for-entries-defined-elsewhere)).
 
@@ -66,7 +66,8 @@ Labels follow the source wherever it gives them.
 ## Index
 
 Every identifier on this page was assigned by this catalogue on 21 December
-2026; none is the register's
+2026, except CG-MEC-019, which was added on 22 December 2026 on the
+Operator's ask; none is the register's
 ([whose identifiers](./README.md#how-to-read-an-entry)). The kind says what the evidence
 supports: a *hypothesis* has no observed instance of its outcome cited.
 
@@ -90,6 +91,7 @@ supports: a *hypothesis* has no observed instance of its outcome cited.
 | [CG-MEC-016](#cg-mec-016-overbroad-restriction-loop-and-refusal-that-performs-the-refused-action) | Overbroad restriction loop and refusal that performs the refused action | Mechanism | Candidate | 13 Dec | CG-MOD-005 |
 | [CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance) | Incidental-verification rigidity and refactoring tolerance | Mechanism | Candidate | 11 Dec | CG-MOD-006 |
 | [CG-MEC-018](#cg-mec-018-capability-attrition-through-migration) | Capability attrition through migration | Hypothesis | Candidate | 17 Dec |  |
+| [CG-MEC-019](#cg-mec-019-assurance-induced-retention) | Assurance-induced retention | Hypothesis | Candidate (Operator asked for capture) | 22 Dec |  |
 
 ---
 
@@ -1226,6 +1228,98 @@ chain". The evidence is
 
 **Sources.** Register § Historical recovery — the bootstrap capability
 predated the current ecosystem.
+
+---
+
+### CG-MEC-019 Assurance-induced retention
+
+*Hypothesis · Candidate (Operator asked for capture) · first recorded 22 December 2026*
+
+**In brief.** The arrangements that give assurance about a thing can raise
+the cost of shrinking or removing it, so that the thing is kept because of
+its assurance and not because of its purpose. Its kind is a hypothesis: the
+conditions for it are observed, and its outcome, something retained for
+that reason, is not observed in the case that prompted it.
+
+**Where the name comes from.** The commission of
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/commission.md)
+of 22 December 2026 lists "Assurance-Induced Retention" among Common Ground
+phenomena. The catalogue did not hold it. The Operator asked for it to be
+captured ("Add a catalogue entry"), as relayed by the Custodian Lab
+dispatcher to that research session on 22 December. The ask was made on the
+research's first draft. An opposed review then weakened the evidence, and
+the entry records it as it stood after that review.
+
+**Observed.** All from
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/README.md),
+which read Core's history and ran nothing.
+- [Observation] A recipe for gates, first committed in Core on 1 July 2026
+  and at Open Packs `c29d6da` in
+  `packs/foundation/tactics/architectural-gate-non-vacuity.tactic.yaml`,
+  says "The gate must fail if the live count drops below this floor" and
+  lists as a failure "all relevant calls are removed". Under it, eliminating
+  a counted subject fails a gate by design
+  ([chain 3](../operation-ancestral-debt-2026-12/chains.md#3-the-assurance-footprint)).
+- [Observation] In the removal of Core's governance implementation (Core
+  pull request 8393), eight numeric floors in surviving gates were edited by
+  hand, lists of permitted exceptions failed on entries naming deleted
+  files, and removing one row of a registry made about 90 tests fail (the
+  Mission's own notes). 37 of the 81 landed commits were upkeep of gates,
+  tests, records and continuous integration (one delegate's
+  classification).
+- [Observation] One part of what was removed had persisted for months
+  beside tests that kept passing: a glossary pipeline with no production
+  caller, with 8,132 lines of tests of modules nothing reached, and tests
+  pinning the wording of the note that said it was unwired
+  ([chain 6](../operation-ancestral-debt-2026-12/chains.md#6-the-glossary)).
+- [Decision] The Operator ruled on 21 December 2026 that Purpose before
+  proxy overrides the requirement of a "concrete floor", and noted that the
+  gate tactics are to be revisited with the amendment of Core's charter
+  (Core issue 8399, comments of 21 December). This is Core's record, not a
+  Wayfinder source record.
+
+**Interpretations.**
+- [Hypothesis] Where assurance is keyed to the size or membership of what it
+  guards, every reduction is a failure to be answered, and keeping the thing
+  becomes the path of least resistance.
+- [Interpretation] It differs from
+  [CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance),
+  which concerns behaviour-preserving change read as regression. Here the
+  change is a removal, and what is at issue is whether it is deterred.
+
+**Counterexamples and limits.**
+- In the case that prompted the entry, nothing was shown to have been
+  retained because of its assurance. The governance implementation was
+  removed in about three and a half days once a decision asked for it, and
+  the removal took 28% of Core's production Python against 24% of its test
+  Python and 16% of its gate code: less test- and gate-bound than the tree's
+  average. What was observed is friction when deleting, not retention
+  ([premises](../operation-ancestral-debt-2026-12/explanations.md#the-questions-three-premises)).
+- The count floor the commission names was written by the removal itself
+  and retained nothing
+  ([chain 4](../operation-ancestral-debt-2026-12/chains.md#4-the-count-floor)).
+- 13 of the 49 gates deleted with the package carried a count; 157 of 278
+  gate files were neither deleted nor edited.
+- For the glossary pipeline, that its tests caused its retention is not
+  shown: the record gives a decision to accept it as it was, and a
+  retirement sequenced behind a prerequisite that did not ship.
+- The gates answered filed defects and found real ones; their benefit was
+  not measured, so the cost has no denominator.
+- One repository and one removal. The research's reviewers shared its
+  session's model family: not independent validation.
+
+**Related, not synonyms.**
+[CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance);
+[CG-PAT-013 Inverted assurance](./patterns-and-anti-patterns.md#cg-pat-013-inverted-assurance);
+[CG-PRA-001 Responsibility-based retirement](./remediations.md#cg-pra-001-responsibility-based-retirement);
+[structural ossification and assurance debt](../../plans/research-programme.md#mechanisms);
+Purpose before proxy
+([source record](../../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
+
+**Sources.** Operation Ancestral Debt: its commission as relayed, chains 3,
+4 and 6, and its page of explanations, at the revisions given in its
+[reproduction notes](../operation-ancestral-debt-2026-12/evidence/reproduction.md).
+Not from the register.
 
 ---
 

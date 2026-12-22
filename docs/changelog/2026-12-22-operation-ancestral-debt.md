@@ -52,3 +52,8 @@ related:
 
 - The [research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)
   hub lists the new body.
+- The [Common Ground catalogue](https://github.com/open-kitty/wayfinder/blob/main/docs/research/common-ground/mechanisms-and-models.md#cg-mec-019-assurance-induced-retention)
+  gains one entry, CG-MEC-019 Assurance-induced retention, on the Operator's
+  ask as relayed by the dispatcher. It is a hypothesis, recorded with the
+  evidence against it: in the case that prompted it, nothing was shown to
+  have been retained because of its assurance.
