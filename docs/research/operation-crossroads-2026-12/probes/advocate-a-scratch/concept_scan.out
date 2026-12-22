@@ -1,0 +1,32 @@
+Lane.<MEMBER> references by bucket (path rule), total 615
+  A vocabulary+table (becomes data)                         73 refs    2 files  in-comparison   20
+  G generic path: machine interface                         14 refs    2 files  in-comparison    7
+  G generic path: move commands                            206 refs   18 files  in-comparison  129
+  G generic path: next loop                                 37 refs   10 files  in-comparison   18
+  G generic path: status record+pipeline                    97 refs   15 files  in-comparison   34
+  H history readers (migration, upgrade, compat)            14 refs    3 files  in-comparison    1
+  O other                                                   17 refs    7 files  in-comparison    6
+  P presentation (board, status views, doctor, shims)      104 refs    5 files  in-comparison   16
+  S specialised: landing/consolidation                       8 refs    2 files  in-comparison    5
+  S specialised: lanes/places                               28 refs    4 files  in-comparison   11
+  S specialised: review                                     17 refs    3 files  in-comparison    3
+
+Existing concept indirections (attribute or name loads, whole tree):
+  wp_state_for                   22 sites  11 files
+  is_acceptable_ending           16 sites   9 files
+  NON_DISPLAY_LANES              12 sites   7 files
+  progress_bucket                11 sites   5 files
+  TERMINAL_LANES                  9 sites   6 files
+  REVIEWED_LANES                  7 sites   6 files
+  allowed_targets                 7 sites   4 files
+  is_blocked                      4 sites   4 files
+  guard_for                       4 sites   2 files
+  may_transition_to               4 sites   3 files
+  NEVER_STARTED_LANES             3 sites   3 files
+  CANONICAL_LANES                 3 sites   3 files
+  NEVER_STARTED_FROM_LANES        2 sites   2 files
+  is_run_affecting                1 sites   1 files
+  is_terminal                     1 sites   1 files
+  DEFAULT_LANE_WEIGHTS            1 sites   1 files
+  check_transition                1 sites   1 files
+  PACKAGE_LANES                   1 sites   1 files

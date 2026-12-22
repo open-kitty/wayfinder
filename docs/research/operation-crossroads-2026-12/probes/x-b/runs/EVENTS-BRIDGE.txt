@@ -1,0 +1,7 @@
+spec_kitty_events 12.0.0
+1 envelope: 26 of this spike's facts wrapped in models.Event with unregistered types ['xb.fact.established', 'xb.fact.guard_evaluated', 'xb.fact.outcome', 'xb.fact.performed', 'xb.fact.transition']
+2 ordering + dedup: 32 shuffled with 6 repeats -> 26 unique; same order as the ledger: True
+3 causation sort over the ledger's prev-chain: same order: True
+4 in-memory store: 26 loaded; folding them with the spike's continuity rule gives the ledger's states: True
+5 the two raced writes ('left', 'right'; same clock 14==14, nodes writer:one/writer:two): is_concurrent = True
+6 durable append of a spike fact: REFUSED by LedgerValidationError: unknown or unregistered event type 'xb.fact.transition'

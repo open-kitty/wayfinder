@@ -1,0 +1,71 @@
+## mission inquiry-01MADB5H (spec-kitty-cli version 4.0.0rc10)
+$ next 
+    {'kind': 'query', 'mission_state': 'blocked', 'reason': 'no actionable wp'}
+$ next --result success
+    {'kind': 'blocked', 'mission_state': 'blocked', 'reason': 'No actionable work package (no actionable wp). Inspect the board: `spec-kitty agent tasks status --mission inquiry-01MADB5H`.'}
+# step frame-question: write the question, open two lines of inquiry
+$ finalize-tasks
+    {'result': 'success'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step investigate
+$ move-task WP01 --to investigating
+    {'error': "Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to investigating
+    {'error': "Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to challenged
+    {'error': "Invalid lane 'challenged'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to challenged
+    {'error': "Invalid lane 'challenged'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to challenged
+    {'error': "Invalid lane 'challenged'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step challenge-findings: WP01 sent back once, then accepted; WP02 refuted
+$ move-task WP01 --to accepted
+    {'error': "Invalid lane 'accepted'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to investigating
+    {'error': "Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to challenged
+    {'error': "Invalid lane 'challenged'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to accepted
+    {'error': "Invalid lane 'accepted'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to rejected
+    {'error': "Invalid lane 'rejected'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to investigating
+    {'error': "Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to planned
+    {'error': "❌ Cannot move WP02 from 'planned' to 'planned': 'planned' is not reachable from 'planned'.\n\nLegal targets from 'planned': --to blocked, --to canceled, --to claimed."}
+$ move-task WP02 --to done
+    {'error': "WP02 cannot move into review: no implementation commit touching its owned_files on the single_branch mission branch (window 7896bb2078b37465438c2a602ab5fedb037a0057..kitty/mission-inquiry-01MADB5H). Commit the work package's implementation to its owned_files, then retry (ticked subtask checkboxes are not shipped code). If the work is committed: when the mission branch was rebased after its planning commit was recorded (#7793), run `spec-kitty agent mission finalize-tasks --mission inquiry-01MADB5H --refresh-planning-commit --allow-orphaned`, which follows the planning commit to its rebased copy. If both ends of the window are the same commit, an earlier finalize moved the pin to the branch tip and no command can recover it: set planning_commit_sha in lanes.json by hand to the commit just before the Mission's first implementation commit, commit lanes.json on the mission branch, then retry."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step publish-findings
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+$ next 
+    {'kind': 'query', 'mission_state': 'implement', 'wp_id': 'WP01', 'preview_step': 'implement'}
+# record: lane rows in status.events.jsonl
+    WP01 genesis -> planned | by finalize-tasks
+    WP02 genesis -> planned | by finalize-tasks
+# snapshot
+    lanes {'WP01': 'planned', 'WP02': 'planned'}
+    summary {'approved': 0, 'blocked': 0, 'canceled': 0, 'claimed': 0, 'done': 0, 'for_review': 0, 'in_progress': 0, 'in_review': 0, 'planned': 2}
+# board
+                                  Kanban Board                                  
+┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ 📋 Planned    ┃ 🔄 Doing      ┃ 👀 For Review ┃ 👍 Approved   ┃ ✅ Done      ┃
+┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ WP01          │               │               │               │              │
+│ Line of       │               │               │               │              │
+│ inquiry 1     │               │               │               │              │
+│ WP02          │               │               │               │              │
+│ Line of       │               │               │               │              │
+│ inquiry 2     │               │               │               │              │
+│ 2 WPs         │ 0 WPs         │ 0 WPs         │ 0 WPs         │ 0 WPs        │
+└───────────────┴───────────────┴───────────────┴───────────────┴──────────────┘
+# agent status validate
+Status Validation: inquiry-01MADB5H
+--------------------------------------------------
+
+Result: PASS

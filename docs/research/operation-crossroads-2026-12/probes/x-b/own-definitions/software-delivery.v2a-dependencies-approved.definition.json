@@ -1,0 +1,909 @@
+{
+ "x_schema": "crossroads-resolved-definition/0",
+ "id": "software-delivery",
+ "provenance": {
+  "contract": "Charter contract-packs 0.1.0-rc.4 pack format; validated with pack-doctor 0.1.0-rc.7",
+  "open_packs_source_revision": "d62f6a7"
+ },
+ "contract": {
+  "mission_type": {
+   "schema_version": "1.0",
+   "id": "software-delivery",
+   "title": "Software delivery (control)",
+   "description": "The shipped software-dev shape, as the control of the Crossroads executor experiments.",
+   "requires_substantive_spec": true,
+   "path_conventions": {
+    "workspace": "src/",
+    "tests": "tests/",
+    "deliverables": "contracts/",
+    "documentation": "docs/"
+   },
+   "expected_output_artifacts": [
+    {
+     "artifact_key": "evidence.research",
+     "artifact_class": "evidence",
+     "path_pattern": "research.md"
+    },
+    {
+     "artifact_key": "evidence.gap-analysis",
+     "artifact_class": "evidence",
+     "path_pattern": "gap-analysis.md"
+    },
+    {
+     "artifact_key": "evidence.quickstart",
+     "artifact_class": "evidence",
+     "path_pattern": "quickstart.md"
+    },
+    {
+     "artifact_key": "evidence.data-model",
+     "artifact_class": "evidence",
+     "path_pattern": "data-model.md"
+    },
+    {
+     "artifact_key": "runtime.charter-lint.decay",
+     "artifact_class": "runtime",
+     "path_pattern": "lint-report.json"
+    }
+   ],
+   "steps": [
+    {
+     "id": "discovery",
+     "title": "Discovery & Research",
+     "description": "Research technologies and best practices",
+     "prompt_path": "steps/discovery.prompt.md"
+    },
+    {
+     "id": "specify",
+     "title": "Specification",
+     "description": "Define user scenarios and acceptance criteria",
+     "prompt_path": "steps/specify.prompt.md",
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "input.spec.main",
+       "artifact_class": "input",
+       "path_pattern": "spec.md",
+       "blocking": true
+      }
+     ],
+     "substeps": [
+      {
+       "id": "bootstrap",
+       "description": "Load charter context for this action",
+       "command": "spec-kitty charter context --action specify --json"
+      },
+      {
+       "id": "capture-intent",
+       "description": "Conduct or verify the human discovery interview, then capture confirmed user intent"
+      },
+      {
+       "id": "map-examples",
+       "description": "Capture concrete rules, examples, and open questions for the behavior slice"
+      },
+      {
+       "id": "validate-requirements",
+       "description": "Validate requirements against spec fidelity rules"
+      },
+      {
+       "id": "document-decisions",
+       "description": "Record any design decisions made during specification"
+      },
+      {
+       "id": "write-spec",
+       "description": "Write spec.md to kitty-specs/{mission_slug}/",
+       "command": "Write spec.md in kitty-specs/{mission_slug}/"
+      },
+      {
+       "id": "commit-spec",
+       "description": "Commit the specification to the planning branch the CLI reports"
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "Implementation Planning",
+     "description": "Design technical architecture",
+     "prompt_path": "steps/plan.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "input.spec.main",
+       "path_pattern": "spec.md",
+       "blocking": true
+      }
+     ],
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "output.plan.main",
+       "artifact_class": "output",
+       "path_pattern": "plan.md",
+       "blocking": true
+      }
+     ],
+     "substeps": [
+      {
+       "id": "bootstrap",
+       "description": "Load charter context for this action",
+       "command": "spec-kitty charter context --action plan --json"
+      },
+      {
+       "id": "read-spec",
+       "description": "Read and understand the mission specification"
+      },
+      {
+       "id": "design-architecture",
+       "description": "Design the implementation architecture and component breakdown"
+      },
+      {
+       "id": "document-decisions",
+       "description": "Record architectural decisions as ADRs"
+      },
+      {
+       "id": "supply-chain-security-check",
+       "description": "Surface install-time and dependency supply-chain risk, per DIRECTIVE_051 and the supply-chain-install-safety tactic, for any dependency the plan introduces or upgrades. Visibility and evidence are required: an unexamined default is a gap, not a pass."
+      },
+      {
+       "id": "write-plan",
+       "description": "Write plan.md to kitty-specs/{mission_slug}/",
+       "command": "Write plan.md in kitty-specs/{mission_slug}/"
+      },
+      {
+       "id": "commit-plan",
+       "description": "Commit the plan to the planning branch the CLI reports"
+      }
+     ]
+    },
+    {
+     "id": "tasks",
+     "title": "Task Breakdown",
+     "description": "Create task breakdown, work package prompts, and finalized dependencies",
+     "prompt_path": "steps/tasks.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "input.spec.main",
+       "path_pattern": "spec.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.plan.main",
+       "path_pattern": "plan.md",
+       "blocking": true
+      }
+     ],
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "output.tasks.list",
+       "artifact_class": "output",
+       "path_pattern": "tasks.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "artifact_class": "output",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      }
+     ],
+     "substeps": [
+      {
+       "id": "bootstrap",
+       "description": "Load charter context for this action",
+       "command": "spec-kitty charter context --action tasks --json"
+      },
+      {
+       "id": "outline",
+       "description": "Produce tasks.md with the work packages translated from implementation concerns in the plan"
+      },
+      {
+       "id": "packages",
+       "description": "Generate individual tasks/WP##.md prompt files"
+      },
+      {
+       "id": "finalize",
+       "description": "Validate dependencies and finalize WP metadata",
+       "command": "spec-kitty agent mission finalize-tasks"
+      }
+     ]
+    },
+    {
+     "id": "analyze",
+     "title": "Analysis",
+     "description": "Cross-artifact consistency analysis, recorded as a current analysis report",
+     "prompt_path": "steps/analyze.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "input.spec.main",
+       "path_pattern": "spec.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.plan.main",
+       "path_pattern": "plan.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.tasks.list",
+       "path_pattern": "tasks.md",
+       "blocking": true
+      }
+     ]
+    },
+    {
+     "id": "implement",
+     "title": "Implementation",
+     "description": "Execute implementation",
+     "role": "implementer",
+     "prompt_path": "steps/implement.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      }
+     ],
+     "substeps": [
+      {
+       "id": "bootstrap",
+       "description": "Load charter context for this action",
+       "command": "spec-kitty charter context --action implement --json"
+      },
+      {
+       "id": "workspace",
+       "description": "Create or enter the work package workspace",
+       "guidance": "The execution-lanes toolguide describes the only supported git worktree mechanism. Spec Kitty chooses the topology at `finalize-tasks` by Mission size: small Missions run `single_branch` in the write checkout, and lane topologies use the lane worktrees that `spec-kitty agent action implement` allocates. Do not create or reuse a lane worktree by hand."
+      },
+      {
+       "id": "branching-paradigm",
+       "description": "Apply trunk-based development when selected by the project charter",
+       "guidance": "Use this branch-management paradigm for trunk-based and shared-branch CI workflows. Skip it when the charter selects the Git Flow procedure instead."
+      },
+      {
+       "id": "branching-procedure",
+       "description": "Apply Git Flow when the project charter selects that branching workflow",
+       "guidance": "Skip this step unless the project charter selects Git Flow. Follow its feature, release, and hotfix branch workflow instead of trunk-based branching."
+      },
+      {
+       "id": "execute",
+       "description": "Implement the work package according to the prompt file"
+      },
+      {
+       "id": "supply-chain-security-check",
+       "description": "Run the supply-chain-install-safety tactic's checklist, per DIRECTIVE_051, for any dependency added or changed during implementation, before the standard quality gate. Record the evidence for every control the directive names."
+      },
+      {
+       "id": "quality-gate",
+       "description": "Run tests and type checks"
+      },
+      {
+       "id": "commit",
+       "description": "Commit changes with co-author attribution",
+       "guidance": "Use conventional commit format. Scope the subject with the mission slug."
+      },
+      {
+       "id": "status-transition",
+       "description": "Move WP to for_review",
+       "command": "spec-kitty agent tasks move-task {wp_id} --to for_review --mission {mission_slug}"
+      }
+     ]
+    },
+    {
+     "id": "review",
+     "title": "Code Review",
+     "description": "Review and validate",
+     "role": "reviewer",
+     "prompt_path": "steps/review.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      }
+     ],
+     "substeps": [
+      {
+       "id": "bootstrap",
+       "description": "Load charter context for this action",
+       "command": "spec-kitty charter context --action review --json"
+      },
+      {
+       "id": "verify-spec-fidelity",
+       "description": "Verify implementation matches specification intent"
+      },
+      {
+       "id": "verify-example-sync",
+       "description": "Verify canonical examples, acceptance checks, and docs stayed in sync"
+      },
+      {
+       "id": "assess-intent-and-risk",
+       "description": "Evaluate changes for intent alignment and risk"
+      },
+      {
+       "id": "supply-chain-security-review",
+       "description": "Require explicit supply-chain evidence, per DIRECTIVE_051 and the supply-chain-install-safety tactic, before recommending approval for any change that touches the dependency tree. Silence or an unexamined default is a gap in evidence, not a pass."
+      },
+      {
+       "id": "quality-gate",
+       "description": "Verify tests pass and type checks succeed"
+      },
+      {
+       "id": "verify-stopping-conditions",
+       "description": "Check that work has reached completion criteria"
+      },
+      {
+       "id": "status-transition",
+       "description": "Move WP to approved or request changes",
+       "command": "spec-kitty agent tasks move-task {wp_id} --to approved --mission {mission_slug}",
+       "guidance": "If changes are needed, move to in_progress with a reason. If review passes, move to approved with evidence. Consolidate later records done."
+      }
+     ]
+    },
+    {
+     "id": "accept",
+     "title": "Acceptance",
+     "description": "Validate mission completeness",
+     "prompt_path": "steps/accept.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "output.tasks.list",
+       "path_pattern": "tasks.md",
+       "blocking": true
+      }
+     ]
+    }
+   ],
+   "on_demand_steps": [
+    {
+     "id": "charter",
+     "title": "Charter",
+     "description": "Interview the operator and compile the project charter that governs every mission.",
+     "prompt_path": "steps/charter.prompt.md"
+    },
+    {
+     "id": "tasks-finalize",
+     "title": "Finalize Tasks",
+     "description": "Validate WP dependencies, finalize WP frontmatter, generate tasks.md and commit the task artifacts.",
+     "prompt_path": "steps/tasks-finalize.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "output.tasks.index",
+       "path_pattern": "wps.yaml",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      }
+     ],
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "artifact_class": "output",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.tasks.list",
+       "artifact_class": "output",
+       "path_pattern": "tasks.md",
+       "blocking": true
+      }
+     ]
+    },
+    {
+     "id": "tasks-outline",
+     "title": "Task Outline",
+     "description": "Write the work package manifest, wps.yaml: each WP's scope, dependencies and owned files.",
+     "prompt_path": "steps/tasks-outline.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "input.spec.main",
+       "path_pattern": "spec.md",
+       "blocking": true
+      },
+      {
+       "artifact_key": "output.plan.main",
+       "path_pattern": "plan.md",
+       "blocking": true
+      }
+     ],
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "output.tasks.index",
+       "artifact_class": "output",
+       "path_pattern": "wps.yaml",
+       "blocking": true
+      }
+     ]
+    },
+    {
+     "id": "tasks-packages",
+     "title": "Task Packages",
+     "description": "Generate one tasks/WP*.md prompt file per work package from the wps.yaml manifest.",
+     "prompt_path": "steps/tasks-packages.prompt.md",
+     "expected_input_artifacts": [
+      {
+       "artifact_key": "output.tasks.index",
+       "path_pattern": "wps.yaml",
+       "blocking": true
+      }
+     ],
+     "expected_output_artifacts": [
+      {
+       "artifact_key": "output.tasks.per_wp",
+       "artifact_class": "output",
+       "path_pattern": "tasks/WP*.md",
+       "blocking": true
+      }
+     ]
+    },
+    {
+     "id": "retrospect",
+     "title": "Retrospective",
+     "description": "Capture what helped, what did not and the governance gaps of a finished mission as a retrospective record.",
+     "role": "facilitator",
+     "prompt_path": "steps/retrospect.prompt.md"
+    }
+   ]
+  },
+  "lifecycles": {
+   "work-package": {
+    "schema_version": "1.0",
+    "id": "work-package",
+    "title": "Work package",
+    "description": "The lanes a work package moves through, as core's status model names them. A guarded move names the built-in checks core runs on it, apart from the actor, workspace and reason checks (transition-context-complete), which this lifecycle does not declare. Core also requires a structured review result on every move out of in_review, which no built-in guard checks on its own, so the moves out of in_review other than approve and complete name no review-result check.",
+    "initial": "planned",
+    "states": [
+     {
+      "id": "planned",
+      "title": "Planned"
+     },
+     {
+      "id": "claimed",
+      "title": "Claimed",
+      "description": "An agent has taken the work package and has not started it."
+     },
+     {
+      "id": "in_progress",
+      "title": "In progress",
+      "description": "Someone is implementing it."
+     },
+     {
+      "id": "for_review",
+      "title": "For review"
+     },
+     {
+      "id": "in_review",
+      "title": "In review",
+      "description": "A reviewer is reviewing it."
+     },
+     {
+      "id": "approved",
+      "title": "Approved",
+      "description": "The review passed; consolidation records it done."
+     },
+     {
+      "id": "blocked",
+      "title": "Blocked"
+     },
+     {
+      "id": "done",
+      "title": "Done",
+      "terminal": true
+     },
+     {
+      "id": "canceled",
+      "title": "Canceled",
+      "terminal": true
+     }
+    ],
+    "transitions": [
+     {
+      "from": "planned",
+      "to": "claimed",
+      "event": "claim",
+      "guard": [
+       {
+        "ref": "dependency-ready"
+       }
+      ]
+     },
+     {
+      "from": "claimed",
+      "to": "in_progress",
+      "event": "start",
+      "guard": [
+       {
+        "ref": "dependency-ready"
+       }
+      ]
+     },
+     {
+      "from": "blocked",
+      "to": "in_progress",
+      "event": "start"
+     },
+     {
+      "from": "in_progress",
+      "to": "for_review",
+      "guard": [
+       {
+        "ref": "implementation-ready"
+       },
+       {
+        "ref": "spec-kitty-pre-review"
+       }
+      ]
+     },
+     {
+      "from": "for_review",
+      "to": "in_review",
+      "event": "start_review"
+     },
+     {
+      "from": [
+       "in_progress",
+       "in_review"
+      ],
+      "to": "approved",
+      "event": "approve",
+      "guard": [
+       {
+        "ref": "review-approved"
+       }
+      ]
+     },
+     {
+      "from": [
+       "in_review",
+       "approved"
+      ],
+      "to": "done",
+      "event": "complete",
+      "guard": [
+       {
+        "ref": "review-approved"
+       }
+      ]
+     },
+     {
+      "from": [
+       "in_review",
+       "approved"
+      ],
+      "to": "in_progress",
+      "event": "changes_requested",
+      "guard": [
+       {
+        "ref": "review-ref"
+       }
+      ]
+     },
+     {
+      "from": "in_progress",
+      "to": "planned",
+      "event": "reset"
+     },
+     {
+      "from": "in_review",
+      "to": "planned",
+      "event": "reset"
+     },
+     {
+      "from": "approved",
+      "to": "planned",
+      "event": "reset",
+      "guard": [
+       {
+        "ref": "review-ref"
+       }
+      ]
+     },
+     {
+      "from": [
+       "planned",
+       "claimed",
+       "in_progress",
+       "for_review",
+       "in_review",
+       "approved"
+      ],
+      "to": "blocked",
+      "event": "block"
+     },
+     {
+      "from": [
+       "planned",
+       "claimed",
+       "in_progress",
+       "for_review",
+       "in_review",
+       "approved",
+       "blocked"
+      ],
+      "to": "canceled",
+      "event": "cancel"
+     }
+    ]
+   }
+  },
+  "guards": {
+   "dependency-ready": {
+    "schema_version": "1.0",
+    "id": "dependency-ready",
+    "title": "The work package's dependencies are satisfied",
+    "description": "Every work package this one depends on is approved or done, or was canceled with a reason an operator recorded. Approved counts because done is recorded only when the whole mission is consolidated. It guards the claim (planned to claimed) and the start from claimed (claimed to in_progress). When the declared dependencies cannot be read, the move is refused (charter ADR-0054 decisions 6 and 7).",
+    "interface": "guard/1",
+    "implemented_by": "builtin:dependency-ready"
+   },
+   "implementation-ready": {
+    "schema_version": "1.0",
+    "id": "implementation-ready",
+    "title": "The implementation is ready for review",
+    "description": "The work package's subtasks are complete and implementation evidence is present. It guards the move from in_progress to for_review, beside the pre-review checks (charter ADR-0054 decision 6).",
+    "interface": "guard/1",
+    "implemented_by": "builtin:implementation-ready"
+   },
+   "review-approved": {
+    "schema_version": "1.0",
+    "id": "review-approved",
+    "title": "A reviewer approved the work package",
+    "description": "The reviewer's identity and an approving verdict with its reference are recorded and, on a move out of in_review, the review result is present and consistent with the approval. It guards every move to approved and to done (charter ADR-0054 decision 6).",
+    "interface": "guard/1",
+    "implemented_by": "builtin:review-approved"
+   },
+   "review-ref": {
+    "schema_version": "1.0",
+    "id": "review-ref",
+    "title": "The move cites its review feedback",
+    "description": "The move carries a review reference, the pointer to the feedback that sends the work package back. It guards the rewinds from in_review and from approved to in_progress, and the reset from approved to planned (charter ADR-0054 decision 6).",
+    "interface": "guard/1",
+    "implemented_by": "builtin:review-ref"
+   },
+   "spec-kitty-pre-review": {
+    "schema_version": "1.0",
+    "id": "spec-kitty-pre-review",
+    "title": "The pre-review checks pass",
+    "description": "The checks a work package runs before it moves to review. It guards the work package's move from in_progress to for_review (charter ADR-0054 decision 12, ADR-0077 decision 3).",
+    "interface": "guard/1",
+    "implemented_by": "builtin:spec-kitty-pre-review",
+    "on_indeterminate": "pass"
+   }
+  },
+  "assets": {}
+ },
+ "extension": {
+  "x_schema": "crossroads-d8-extension/0",
+  "extends": "mission_type:software-delivery",
+  "note": "Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.",
+  "work_unit_lifecycle": {
+   "standing": "ADR-0089 decision 1 (accepted, not built): work_package_lifecycle",
+   "unit_noun": "work package",
+   "lifecycle": "work-package"
+  },
+  "decomposition": {
+   "standing": "no Charter decision",
+   "created_by_step": "tasks",
+   "one_unit_per": {
+    "artifact_key": "output.tasks.per_wp",
+    "path_pattern": "tasks/WP*.md"
+   },
+   "initial_state_recorded_by": "tasks-finalize",
+   "dependencies": {
+    "unit_field": "dependencies",
+    "satisfied_in": [
+     "approved",
+     "done"
+    ]
+   }
+  },
+  "progression": {
+   "standing": "ADR-0050 decisions 8-11 (accepted, not built); list order alone is contract-valid",
+   "initial": "discovery",
+   "transitions": [
+    {
+     "from": "discovery",
+     "to": "specify"
+    },
+    {
+     "from": "specify",
+     "to": "plan"
+    },
+    {
+     "from": "plan",
+     "to": "tasks"
+    },
+    {
+     "from": "tasks",
+     "to": "analyze"
+    },
+    {
+     "from": "analyze",
+     "to": "implement"
+    },
+    {
+     "from": "implement",
+     "to": "review"
+    },
+    {
+     "from": "review",
+     "to": "accept",
+     "when": {
+      "work_units_in_or_waiting": [
+       "approved",
+       "done",
+       "canceled"
+      ]
+     }
+    },
+    {
+     "from": "accept",
+     "to": "end",
+     "event": "accepted",
+     "when": {
+      "work_units_in": [
+       "done",
+       "canceled"
+      ]
+     }
+    },
+    {
+     "from": "review",
+     "to": "implement",
+     "event": "changes_requested",
+     "when": {
+      "any_ready_work_unit_in": [
+       "planned",
+       "claimed",
+       "in_progress",
+       "blocked"
+      ]
+     }
+    },
+    {
+     "from": "accept",
+     "to": "implement",
+     "event": "next_wave",
+     "when": {
+      "any_work_unit_in": [
+       "planned"
+      ]
+     }
+    }
+   ]
+  },
+  "steps": {
+   "implement": {
+    "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+    "work_unit_moves": [
+     {
+      "from": "planned",
+      "to": "claimed"
+     },
+     {
+      "from": "claimed",
+      "to": "in_progress"
+     },
+     {
+      "from": "blocked",
+      "to": "in_progress"
+     },
+     {
+      "from": "in_progress",
+      "to": "for_review"
+     }
+    ],
+    "completes_when": {
+     "work_units_in_or_waiting": [
+      "for_review",
+      "in_review",
+      "approved",
+      "done",
+      "canceled"
+     ]
+    },
+    "action": {
+     "standing": "no Charter decision",
+     "kind": "agent-prompt",
+     "per": "work_unit",
+     "needs_capability": [
+      "isolated-workspace"
+     ]
+    }
+   },
+   "review": {
+    "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+    "work_unit_moves": [
+     {
+      "from": "for_review",
+      "to": "in_review"
+     },
+     {
+      "from": "in_review",
+      "to": "approved"
+     },
+     {
+      "from": "in_review",
+      "to": "in_progress"
+     },
+     {
+      "from": "in_review",
+      "to": "planned"
+     }
+    ],
+    "completes_when": {
+     "work_units_in": [
+      "approved",
+      "done",
+      "canceled",
+      "in_progress",
+      "planned"
+     ]
+    },
+    "action": {
+     "standing": "no Charter decision",
+     "kind": "agent-prompt",
+     "per": "work_unit"
+    }
+   },
+   "accept": {
+    "work_unit_moves": [
+     {
+      "from": "approved",
+      "to": "done"
+     }
+    ],
+    "completes_when": {
+     "work_units_in": [
+      "done",
+      "canceled",
+      "planned"
+     ]
+    },
+    "action": {
+     "standing": "no Charter decision",
+     "kind": "agent-prompt",
+     "per": "mission",
+     "needs_capability": [
+      "consolidation"
+     ]
+    }
+   }
+  },
+  "terminal_outcomes": {
+   "standing": "ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling",
+   "work_unit": {
+    "done": "complete",
+    "canceled": "abandoned"
+   },
+   "undertaking": [
+    {
+     "id": "merged",
+     "meaning": "the accepted contribution is consolidated into the target line"
+    },
+    {
+     "id": "cancelled",
+     "meaning": "abandoned before acceptance"
+    }
+   ]
+  },
+  "completion": {
+   "standing": "no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)",
+   "all_of": [
+    {
+     "work_units_in": [
+      "done",
+      "canceled"
+     ]
+    },
+    {
+     "at_least_one_work_unit_in": [
+      "done"
+     ]
+    },
+    {
+     "step_reached": "end"
+    }
+   ],
+   "outcome_when_met": "merged"
+  }
+ }
+}

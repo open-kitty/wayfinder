@@ -1,0 +1,52 @@
+## mission run-01MAD80M (spec-kitty-cli version 4.0.0rc10)
+$ next --result success
+    {'kind': 'step', 'mission_state': 'inventory', 'action': 'inventory', 'step_id': 'inventory'}
+# step inventory: two liabilities
+$ finalize-tasks
+    {'result': 'success'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'characterise-guarantees', 'action': 'characterise-guarantees', 'step_id': 'characterise-guarantees'}
+# step characterise-guarantees
+$ move-task WP01 --to characterised
+    {'result': 'success', 'old_lane': 'identified', 'new_lane': 'characterised'}
+$ move-task WP02 --to characterised
+    {'result': 'success', 'old_lane': 'identified', 'new_lane': 'characterised'}
+$ move-task WP01 --to absent
+    {'result': 'error', 'error': "lifecycle 'liability' declares no move characterised -> absent (from characterised: removed, retained)"}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'remove', 'action': 'remove', 'step_id': 'remove'}
+# step remove: WP01 has a kept guarantee without a check; WP02 is retained on purpose
+$ move-task WP01 --to removed
+    {'result': 'error', 'error': "guard 'kept-guarantees-covered' failed for characterised -> removed: WP01: kept guarantee(s) without a check: ['guarantee: output order, keep']"}
+$ move-task WP01 --to removed
+    {'result': 'success', 'old_lane': 'characterised', 'new_lane': 'removed'}
+$ move-task WP02 --to retained
+    {'result': 'success', 'old_lane': 'characterised', 'new_lane': 'retained'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'qualify-absence', 'action': 'qualify-absence', 'step_id': 'qualify-absence'}
+# step qualify-absence: residue is found once, then removed
+$ move-task WP01 --to absent
+    {'result': 'error', 'error': "guard 'absence-demonstrated' failed for removed -> absent: WP01 is still present: ['code/a.py: legacy_shim_call']"}
+$ move-task WP01 --to characterised
+    {'result': 'success', 'old_lane': 'removed', 'new_lane': 'characterised'}
+$ move-task WP01 --to removed
+    {'result': 'success', 'old_lane': 'characterised', 'new_lane': 'removed'}
+$ move-task WP01 --to absent
+    {'result': 'success', 'old_lane': 'removed', 'new_lane': 'absent'}
+$ move-task WP02 --to removed
+    {'result': 'error', 'error': "'retained' is terminal in lifecycle 'liability'; nothing leaves it"}
+$ next --result success
+    {'kind': 'terminal', 'mission_state': 'done', 'reason': 'All mission steps completed'}
+$ next 
+    {'kind': 'query', 'mission_state': 'done'}
+# record
+    WP01 genesis -> identified
+    WP02 genesis -> identified
+    WP01 identified -> characterised
+    WP02 identified -> characterised
+    WP01 characterised -> removed
+    WP02 characterised -> retained
+    WP01 removed -> characterised
+    WP01 characterised -> removed
+    WP01 removed -> absent
+exit 0

@@ -1,0 +1,105 @@
+x_schema: crossroads-d8-extension/0
+extends: mission_type:architectural-research
+note: Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.
+work_unit_lifecycle:
+  standing: 'ADR-0089 decision 1 (accepted, not built): work_package_lifecycle'
+  unit_noun: line of inquiry
+  lifecycle: research-inquiry
+decomposition:
+  standing: no Charter decision
+  created_by_step: frame-question
+  one_unit_per:
+    artifact_key: output.inquiries.per_line
+    path_pattern: research/inquiries/*.md
+  units_may_be_added_by_steps:
+  - challenge-findings
+progression:
+  standing: ADR-0050 decisions 8-11 (accepted, not built); the back-edge and the branch cannot be written in the
+    pack format, whose only order is the list order
+  initial: frame-question
+  transitions:
+  - from: frame-question
+    to: investigate
+  - from: investigate
+    to: challenge-findings
+  - from: challenge-findings
+    to: investigate
+    event: more_evidence
+    when:
+      any_work_unit_in:
+      - proposed
+      - investigating
+  - from: challenge-findings
+    to: publish-findings
+    event: sufficient
+    when:
+      work_units_in:
+      - accepted
+      - rejected
+  - from: publish-findings
+    to: end
+    event: published
+steps:
+  investigate:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: proposed
+      to: investigating
+    - from: proposed
+      to: rejected
+    - from: investigating
+      to: challenged
+    completes_when:
+      work_units_in:
+      - challenged
+      - accepted
+      - rejected
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+  challenge-findings:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: challenged
+      to: investigating
+    - from: challenged
+      to: accepted
+    - from: challenged
+      to: rejected
+    completes_when:
+      work_units_in:
+      - investigating
+      - accepted
+      - rejected
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+      performer_must_differ_from_step: investigate
+  publish-findings:
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: mission
+terminal_outcomes:
+  standing: ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling
+  work_unit:
+    accepted: complete
+    rejected: complete-negative
+  undertaking:
+  - id: published
+    meaning: the findings, held and refuted, are published
+  - id: inconclusive
+    meaning: closed without an answer; what was learnt is recorded
+completion:
+  standing: no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)
+  all_of:
+  - work_units_in:
+    - accepted
+    - rejected
+  - artifact_present: output.findings.published
+  - step_reached: end
+  outcome_when_met: published
+  note: 'A research undertaking whose every line is rejected still completes as published: a refuted hypothesis
+    is a finding. No work unit is required to be accepted.'

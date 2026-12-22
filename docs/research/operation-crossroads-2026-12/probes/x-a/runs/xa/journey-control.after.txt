@@ -1,0 +1,35 @@
+$ next 
+    {'kind': 'query', 'mission_state': 'blocked', 'reason': 'no actionable wp'}
+$ finalize-tasks
+    {'result': 'success'}
+$ next 
+    {'kind': 'query', 'mission_state': 'analyze', 'guard_failures': ['Analysis report missing: analysis-report.md has not been recorded'], 'preview_step': 'analyze'}
+$ move-task WP01 --to investigating 
+    {'error': "Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to in_progress 
+    {'result': 'success', 'old_lane': 'planned', 'new_lane': 'in_progress'}
+$ move-task WP01 --to claimed 
+    {'result': 'success', 'old_lane': 'in_progress', 'new_lane': 'claimed'}
+$ move-task WP01 --to in_progress 
+    {'result': 'success', 'old_lane': 'claimed', 'new_lane': 'in_progress'}
+$ move-task WP01 --to for_review 
+    {'error': "WP01 cannot move into review: no implementation commit touching its owned_files on the single_branch mission branch (window 8f72e49feb55dec4b1bb530a4863dcc5bb5405d8..kitty/mission-run-<id>). Commit the work package's implementation to its owned_files, then retry (ticked subtask checkboxes are not shipped code). If the work is committed: when the mission branch was rebased after its planning commit was recorded (#7793), run `spec-kitty agent mission finalize-tasks --mission run-<id> --refresh-planning-commit --allow-orphaned`, which follows the planning commit to its rebased copy. If both ends of the window are the same commit, an earlier finalize moved the pin to the branch tip and no command can recover it: set planning_commit_sha in lanes.json by hand to the commit just before the Mission's first implementation commit, commit lanes.json on the mission branch, then retry."}
+$ move-task WP01 --to approved 
+    {'error': "WP01 cannot move into review: no implementation commit touching its owned_files on the single_branch mission branch (window 8f72e49feb55dec4b1bb530a4863dcc5bb5405d8..kitty/mission-run-<id>). Commit the work package's implementation to its owned_files, then retry (ticked subtask checkboxes are not shipped code). If the work is committed: when the mission branch was rebased after its planning commit was recorded (#7793), run `spec-kitty agent mission finalize-tasks --mission run-<id> --refresh-planning-commit --allow-orphaned`, which follows the planning commit to its rebased copy. If both ends of the window are the same commit, an earlier finalize moved the pin to the branch tip and no command can recover it: set planning_commit_sha in lanes.json by hand to the commit just before the Mission's first implementation commit, commit lanes.json on the mission branch, then retry."}
+$ move-task WP02 --to claimed 
+    {'result': 'success', 'old_lane': 'planned', 'new_lane': 'claimed'}
+$ move-task WP02 --to in_progress 
+    {'error': "Agent mismatch: WP02 is assigned to 'codex', not 'claude'. Use --force to override."}
+$ move-task WP02 --to canceled 
+    {'result': 'success', 'old_lane': 'claimed', 'new_lane': 'canceled'}
+$ next 
+    {'kind': 'query', 'mission_state': 'analyze', 'guard_failures': ['Analysis report missing: analysis-report.md has not been recorded'], 'preview_step': 'analyze'}
+    WP01 genesis -> planned
+    WP02 genesis -> planned
+    WP01 planned -> claimed
+    WP01 claimed -> in_progress
+    WP01 in_progress -> claimed
+    WP01 claimed -> in_progress
+    WP02 planned -> claimed
+    WP02 claimed -> canceled
+exit 0

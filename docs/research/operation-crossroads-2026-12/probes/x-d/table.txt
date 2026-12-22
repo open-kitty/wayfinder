@@ -1,0 +1,150 @@
+
+#### S. status and lifecycle (10 of 2,426)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| S1 | `status/test_mission_lock_key.py::test_write_lock_on_a_bare_directory_coordination_mission_takes_the_transaction_lock_file` | INT | structure: two lock helpers give the same lock path | - | N | legacy bare-directory coordination Missions have two names, so two locks |
+| S2 | `missions/test_planning_branch_holder.py::test_the_lookup_can_opt_out_of_root_less_discovery` | MOCK | call not made (spy raises) | - | N | - |
+| S3 | `status/test_reducer.py::test_realistic_log_produces_expected_summary` | INT | outcome: event list reduces to the expected standing per package | - | R | - |
+| S4 | `status/test_actor_boundary_normalize.py::test_parse_agent_boundary_string_partial_segments_stay_none` | INT | outcome: a missing part of `--agent a:b:c:d` stays absent, not invented | R2 (who made the attempt) | R | #2861: a made-up default was recorded as fact |
+| S5 | `missions/test_planning_branch_holder.py::test_root_less_unheld_mission_refuses_at_the_primary_read` | INT | structure: placement seam raises its typed error | - | N | - |
+| S6 | `status/test_locking_key.py::test_transaction_lock_key_equals_its_mission_dir_name` | INT | structure: private name composer | - | N | - |
+| S7 | `status/test_window_opener.py::test_no_wp_window_key_is_not_recorded_gap` | INT | outcome: a claim with no window is reported "not recorded", not guessed | R3, R4 | R | - |
+| S8 | `specify_cli/missions/test_bare_modern_slug_ambiguity.py::test_bare_slug_matching_one_mission_still_resolves` | FILE | outcome: a bare slug naming one Mission resolves | - | R (thin) | #4723: ambiguity collapsed into "not found" |
+| S9 | `specify_cli/status/test_reconstruct_wp_view.py::test_never_reclaimed_wp_has_empty_resolved_and_populated_authored` | FILE | outcome: the planned performer is never shown as the actual one | R2, R3 | R (thin) | - |
+| S10 | `status/test_status_readers_cross_cwd_parity.py::test_status_readers_agree_across_cwd_and_coord_state` | INT | outcome: seven status readers agree from every directory and checkout state | - | R | readers diverged by current directory |
+
+#### L. lanes and worktrees (10 of 2,152)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| L1 | `lanes/test_compute.py::test_diamond_dag_keeps_middle_parallel` | INT | outcome: a diamond of dependencies keeps the middle two parallel | R8 | R | - |
+| L2 | `lanes/test_lane_tip.py::test_record_tip_for_wp_planning_lane_never_resolves_a_branch_name` | MOCK | call not made (spy) and no private ref | - | N | a broad except hid the call |
+| L3 | `lanes/test_issue_1860_branch_identity_dual_era.py::test_mid8_branch_discovered` | MOCK | structure: private parser over faked git output | - | N | #1860: modern branches silently excluded |
+| L4 | `lanes/test_lane_checkout_helper.py::test_a_sparse_pattern_list_without_the_exclusion_stays_refused` | INT | outcome: a landing is refused when a checkout hides files | R4 | R | sparse checkout hides files from a landing |
+| L5 | `lanes/test_auto_rebase_record.py::test_record_write_failure_halts_and_leaves_no_unrecorded_merge` | MOCK | outcome: if the record cannot be written, the merge is undone | R1 | R | POSIX post-commit hook has already moved the ref |
+| L6 | `specify_cli/workspace/test_process_probe.py::test_no_paths_needs_no_scan` | INT | structure: helper edge case | - | N | - |
+| L7 | `lanes/test_issue_1860_branch_identity_dual_era.py::test_modern_meta_drives_mid8_branch` | INT | structure: private branch-name composer | - | N | - |
+| L8 | `lanes/test_collapse_report.py::test_to_dict_includes_all_keys` | INT | structure: dictionary keys of an internal class | - | N | - |
+| L9 | `lanes/test_lane_tip_record_points.py::test_status_emit_for_review_records_tip_despite_foreign_hook` | CLI | outcome: the commit handed to review is recorded | R4 | R | a foreign git hook occupies the slot |
+| L10 | `lanes/test_branch_naming_seam.py::test_lane_branch_name_nnn_plus_mid8_golden_is_idempotent` | INT | structure: golden branch name | - | N | #1949 |
+
+#### C. consolidation and acceptance (10 of 4,040)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| C1 | `specify_cli/acceptance/test_acceptance_cores.py::test_target_branch_mismatch_stops` | MOCK | outcome: acceptance blocks when the target branch differs | R4 | R | - |
+| C2 | `specify_cli/acceptance/test_acceptance_cores.py::test_without_provenance_the_lane_view_is_unchanged` | INT | structure: list from a private helper is unchanged | - | N | - |
+| C3 | `consolidation/test_merge_target_resolution.py::test_resolve_merge_target_branch_explicit_target_wins` | FILE | outcome: an explicit target wins over the recorded one | - | R (thin) | merge once landed on the wrong branch |
+| C4 | `consolidation/test_step_window_intent_proof_8030.py::test_pending_heal_branch` | INT | structure: private field reader | - | N | - |
+| C5 | `consolidation/test_late_window_base_resume.py::test_first_run_that_integrated_nothing_starts_where_a_resume_would` | INT | structure: private window base | - | N | #7300 |
+| C6 | `consolidation/test_executor_coverage.py::test_render_stale_findings_all_grades` | INT | outcome: findings keep their grade label when printed | - | R | Rich silently drops `[high]` as markup |
+| C7 | `consolidation/test_refused_seed_commit_backstop.py::test_refused_twice_still_names_both_files` | CLI | outcome: a refused bookkeeping commit stops the landing with its cause and files | R1 | F | #5651: a user's commit-msg hook refuses the tool's own commit |
+| C8 | `consolidation/test_in_span_intent_gate_8030.py::test_retarget_record_commit_is_reported` | INT | structure: every internal ref move was reported to an internal gate | - | N | - |
+| C9 | `consolidation/test_rollback_authority.py::test_own_move_on_a_settled_branch_re_anchors` | INT | structure: private restore-target map | - | N | an operator commits between two attempts |
+| C10 | `consolidation/test_wp_attribution.py::test_approval_window_open_stamp_unchanged_first_claim_rule` | INT | outcome: which commit opened the work an approval covers | R4 | R | migration seeds must not count as a claim |
+
+#### N. next runtime and definition intake (10 of 1,976)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| N1 | `runtime/test_bridge_no_compat_delegates.py::test_scan_bridge_imports_ignores_seam_and_unrelated_imports` | REPO | structure: scanner self-test on imports | - | N | - |
+| N2 | `runtime/test_analyze_step.py::test_frozen_run_without_analyze_still_walks_tasks_to_implement` | FILE | outcome: a run in flight keeps the definition it started with | E8, R1 | R (thin) | - |
+| N3 | `next/test_mission_definition.py::test_a_project_supplies_a_definition_only_by_its_own_directory` | FILE | outcome: a project supplies a definition only from its own directory | R10 | R (thin) | - |
+| N4 | `runtime/test_doctor_command_file_health.py::test_globalized_project_with_empty_local_dir_is_healthy` | MOCK | outcome: health check reports nothing missing after commands went global | - | R | #1794: the empty directory stays behind |
+| N5 | `mission_runtime/test_placement_seam_owned.py::test_tolerate_flag_none_state_still_fails_closed` | MOCK | structure: placement seam with a faked state | - | N | - |
+| N6 | `next/test_engine_plan_advance.py::test_plan_advance_is_exactly_what_next_step_then_issues` | INT | structure: two engine functions agree | - | N | - |
+| N7 | `specify_cli/runtime/test_agent_commands_scope.py::test_schema_one_stamp_forces_one_build` | MOCK | structure: number of constructor calls | - | N | - |
+| N8 | `mission_runtime/test_package_cold_import.py::test_core_constants_reexports_the_kernel_owned_name` | INT | structure: a constant is re-exported by identity | - | N | - |
+| N9 | `mission_runtime/test_coord_remedy.py::test_tracking_ref_present_skips_the_fetch_step` | INT | structure: exact snapshot of remedy text | - | N | - |
+| N10 | `next/test_runtime_bridge_unit.py::test_offline_no_network` | INT | none useful: "no network" in the name, only `kind in (...)` asserted | (names R12, does not assert it) | N | - |
+
+#### U. upgrade and migration (10 of 2,323)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| U1 | `specify_cli/migration/test_backfill_identity.py::test_no_tasks_dir` | INT | structure: helper edge case | - | N | - |
+| U2 | `upgrade/test_version_stamp_boundary.py::test_boundary_restores_when_the_settled_outcome_failed` | INT | outcome: a failed upgrade puts the version stamp back | E9 | R | #4275: a failed upgrade looked done |
+| U3 | `integration/migration/test_doctor_rebuild_derived_pin_7210.py::test_fix_rebuilds_lanes_with_the_derived_planning_commit` | CLI | outcome: repair records the base before the work, not the live tip | R4, E9 | F | #7210: the live tip empties the evidence window |
+| U4 | `upgrade/test_upgrade_auto_commit_unit.py::test_commit_skipped_on_detached_head` | MOCK | outcome: no commit on a detached HEAD | - | R | `git branch --show-current` prints an empty line |
+| U5 | `specify_cli/compat/test_install_method.py::test_source_detected_when_package_file_under_cwd_and_pyproject_exists` | MOCK | outcome: a source install is recognised | - | R | - |
+| U6 | `specify_cli/compat/test_detect_runtime.py::test_executable_is_sys_executable_for_non_uv_tool` | MOCK | structure: field equals sys.executable | - | N | - |
+| U7 | `upgrade/test_upgrade_worktree_selection.py::test_unknown_worktree_is_refused_before_any_write` | CLI | outcome: unknown worktree refused, exit 2, nothing written in four checkouts | E9 | F | - |
+| U8 | `integration/migration/test_wp03_advance_to_approval.py::test_owned_review_base_refuses_on_orphaned_pin` | INT | outcome: a base commit no longer reachable is refused, with the way out | R4 | R | present-but-unreachable git object |
+| U9 | `specify_cli/upgrade/test_upgrade_refuses_mission_checkout.py::test_upgrade_is_refused_where_no_review_window_would_cover_it` | CLI | outcome: upgrade refused where no review would cover its commit; nothing written; recovery named | R4, review of record | F | approvals staled by an upgrade commit |
+| U10 | `upgrade/test_upgrade_carries_migration_untracks_5443.py::test_only_ignored_present_non_baseline_deletions_are_the_migrations_untracks` | INT | outcome: only the migration's own deletions are committed, not the operator's | E9 | R | #5443 |
+
+#### X. CLI contract and command tree (10 of 6,752)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| X1 | `specify_cli/cli/commands/agent/test_tasks_transition_core.py::test_arbiter_persist_signal_true_ignores_issue_matrix_blocker` | INT | structure: private signal | - | N | - |
+| X2 | `specify_cli/cli/commands/test_upgrade_command.py::test_existing_force_flag_preserved` | CLI | outcome (weak): `--force` is still accepted | - | F | - |
+| X3 | `specify_cli/cli/commands/test_decision_fresh_coord_5113.py::test_list_and_verify_never_materialize` | CLI | outcome: two read commands create nothing | - | F | #5113 |
+| X4 | `specify_cli/cli/commands/test_doctor_workspaces_prune.py::test_unproven_only_for_the_process_probe_prints_the_manual_commands` | CLI | outcome: refuses to prune without proof; the printed commands work when run, and keep the tip | R3 | R | paths with a space; no /proc |
+| X5 | `contract/test_next_no_implicit_success.py::test_bare_next_does_not_emit_mission_next_invoked` | MOCK | call not made (four internals patched) | R1 (claimed) | R | - |
+| X6 | `cli/test_init_backup_then_proceed.py::test_remove_init_scratch_removes_a_plain_resolver_scratch_dir` | INT | structure: private cleanup helper | - | N | - |
+| X7 | `specify_cli/cli/commands/test_cutover_guard.py::test_cli_surfaces_guard_error_as_exit_one` | MOCK | outcome: guard error reaches the user as exit 1 | - | R | - |
+| X8 | `specify_cli/cli/commands/agent/test_move_task_evidence_gate.py::test_single_branch_self_approval_uses_its_alias_code` | MOCK | outcome: implementer cannot approve own work | review of record, R3 | R | - |
+| X9 | `agent/test_context_resolve_unit.py::test_context_resolve_json_envelope_on_unresolvable_mission` | CLI | outcome: error envelope on stdout, empty stderr | - | F | #160 |
+| X10 | `specify_cli/cli/commands/agent/test_verdict_attribution_4670.py::test_render_helper_bakes_agent_into_both_approve_and_reject` | INT | outcome: printed verdict commands carry the reviewer's identity | review of record | R | #4670: agent verdicts recorded as the human's |
+
+#### O. machine interface (10 of 355)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| O1 | `specify_cli/orchestrator_api/test_check_prerequisites_record_analysis.py::test_record_analysis_sc005a_swallowed_exception_but_written_reports_success` | API | outcome: an error after the write is reported as done, since it was | R1, R3 | R | SK-93 swallowed exception but written |
+| O2 | `specify_cli/orchestrator_api/test_single_branch_repo_root_workspace.py::test_lanes_topology_planning_wp_read_only_resolver_reports_target_branch` | INT | outcome: the workspace reported is the target branch | - | R | - |
+| O3 | `orchestrator_api/test_consolidate_mission_protected_target.py::test_control_unprotected_target_consolidates` | API | outcome: consolidation lands the file on the target | - | F | - |
+| O4 | `specify_cli/orchestrator_api/test_bookkeeping_error_envelope.py::test_transition_surfaces_a_bookkeeping_error_as_a_json_envelope` | API | outcome: a lock timeout becomes an envelope with a code | - | R | #5642 |
+| O5 | `specify_cli/orchestrator_api/test_single_branch_repo_root_workspace.py::test_repo_root_refusal_path_maps_invalid_wp_metadata_to_the_error_envelope` | INT | outcome: bad package metadata becomes an envelope | - | R | - |
+| O6 | `orchestrator_api/test_issue_4889_caller_independence.py::test_destroyed_lane_refuses_via_orchestrator` | INT | outcome: a destroyed branch refuses and is not silently recreated | R1 | R | #4889 (P0): lost work restarted empty; second caller bypassed the guard |
+| O7 | `specify_cli/orchestrator_api/test_consolidate_mission_other_mission_status.py::test_mission_branch_changing_another_missions_status_is_refused` | INT | outcome: landing that changes another Mission's records is refused | R1 | R | #7930 |
+| O8 | `orchestrator_api/test_origin_freshness_envelopes.py::test_consolidate_mission_refuses_stale_status_evidence` | API | outcome: consolidation refuses on out-of-date review evidence | R5 | F | a teammate's rejection was already on the remote |
+| O9 | `specify_cli/orchestrator_api/test_typed_error_fail_closed.py::test_record_analysis_empty_body_is_structured_not_bare` | API | outcome: empty body gives its own error code | - | F | - |
+| O10 | `contract/test_orchestrator_api.py::test_response_contains_mission_slug` | API | outcome: response names the Mission | - | F | - |
+
+#### E. events and store (10 of 1,653)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| E1 | `specify_cli/coordination/test_phantom_fanout.py::test_coord_fallback_holds_lock_through_commit_and_restore_but_not_fanout` | MOCK | structure: lock held at each internal step | - | N | announced events that were rolled back |
+| E2 | `specify_cli/events/test_sanitizer.py::test_pii_and_timestamps_stripped_together` | INT | outcome: personal data and session times never reach the log | (none in the yardstick) | R | machine name, home path |
+| E3 | `status/test_read_events_tolerates_decision_events.py::test_read_events_still_raises_on_malformed_lane_event` | FILE | outcome: a damaged lane event is refused, not skipped | E9 | R (thin) | two writers share one log; skipping by missing field would hide damage |
+| E4 | `status/test_emit.py::test_lane_mirror_disabled_on_invalid_meta` | INT | structure: retired mirror switch | - | N | - |
+| E5 | `coordination/test_event_prefix.py::test_carry_tail_appends_root_tail_byte_faithful` | INT | outcome: merging two logs loses no line and changes no byte | R1 | R | - |
+| E6 | `specify_cli/events/test_decision_log.py::test_next_step_auto_completed_delegated` | MOCK | call made on a mock | - | N | - |
+| E7 | `coordination/test_coord_seed.py::test_lock_reentrancy_no_deadlock` | INT | structure: re-entrant lock and internal enum | - | N | - |
+| E8 | `status/test_emit.py::test_in_progress_to_planned_requires_reason` | INT | outcome: work cannot be sent back without a reason | R5, S9 | R | - |
+| E9 | `coordination/test_commit_outcome_consumer_pin.py::test_every_helper_consumer_still_calls_its_surface_helper` | REPO | structure: named functions still call a named helper | - | N | #5513 |
+| E10 | `coordination/test_disposable_residue.py::test_checkout_role_with_an_unreadable_registry_is_the_strictest` | INT | structure: private role classifier | - | N | - |
+
+#### A. architectural (10 of 2,326)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| A1 | `architectural/test_no_legacy_terminology.py::test_docs_adr_exemption_is_narrow` | REPO | structure: exemption list of a term scanner | - | N | - |
+| A2 | `architectural/test_no_dead_symbols.py::test_no_false_negative_call_accessor_detector_direct_chain` | REPO | structure: dead-code scanner self-test | - | N | - |
+| A3 | `architectural/test_universe_store.py::test_invalid_record_is_replaced_by_a_fresh_collection` | REPO | structure: cache of the test collection | - | N | - |
+| A4 | `architectural/test_egress_consent_boundary.py::test_allowlist_and_worklist_are_disjoint` | REPO | structure: two allow lists are disjoint | - | N | #3030: 1,322 events of five projects sent without consent |
+| A5 | `architectural/test_kernel_no_charter_offering_import.py::test_kernel_holds_no_charter_or_specify_cli_vocabulary` | REPO | structure: kernel names no upper layer | - | N | - |
+| A6 | `architectural/test_ci_quality_path_filters.py::test_ci_router_unmatched_src_forces_run_all_not_silent_skip` | REPO | structure: CI routing | - | N | - |
+| A7 | `architectural/test_ci_quality_path_filters.py::test_ci_router_docs_only_selects_zero_code_shards` | REPO | structure: CI routing | - | N | - |
+| A8 | `architectural/test_dead_symbol_allowlist_loader.py::test_m12_duplicate_mapping_key_is_rejected` | REPO | structure: loader of an allow list | - | N | - |
+| A9 | `architectural/test_makefile_tier_topology.py::test_parallel_unsafe_markers_negates_exactly_stress_and_timing_live` | REPO | structure: Makefile expression | - | N | - |
+| A10 | `architectural/test_write_surface_placement_guard.py::test_two_ref_partition_per_write_path` | INT | structure: four internal write paths give the same ref | - | N | - |
+
+#### Z. outside the nine strata (10 of 13,654)
+
+| # | Test | Entry | What it asserts | Yardstick | Transfer | Knowledge written only here |
+|---|---|---|---|---|---|---|
+| Z1 | `specify_cli/config/test_path_conventions_reader.py::test_section_not_a_mapping_raises` | FILE | outcome: a malformed setting is refused by name | - | R (thin) | - |
+| Z2 | `docs/test_check_spelling.py::test_us_pass_reports_prose_and_exempts_span_fence_and_anchor` | REPO | structure: docs spelling tool | - | N | - |
+| Z3 | `review/test_artifacts.py::test_terminal_lane_rejected_artifact_helper_flags_approved_or_done` | FILE | outcome: an approved package whose last verdict is "changes requested" is flagged | R3, R4 | R (thin) | - |
+| Z4 | `kernel/test_git_read_cache.py::test_a_compare_and_swap_update_ref_invalidates_that_ref` | INT | structure: git read cache | - | N | travels with the module `kernel.git` |
+| Z5 | `kernel/test_git_listing.py::test_parse_index` | INT | structure: parser of git output | - | N | bytes captured from git 2.43; travels with `kernel.git` |
+| Z6 | `ci/test_release_github_distribution.py::test_the_release_is_a_draft_until_every_asset_verified` | REPO | structure: release workflow order | - | N | - |
+| Z7 | `kernel/git/test_tracking_branch.py::test_owner_without_a_tracking_ref_is_none` | INT | structure: tracking-branch helper | - | N | travels with `kernel.git` |
+| Z8 | `integration/test_mission_close_discard_coord_teardown.py::test_verify_flags_stale_coordination_worktree_registration` | INT | outcome: discard does not claim success while a registration is left | R3 | R | directory gone, git registration left |
+| Z9 | `release/test_sonar_workflow.py::test_execution_condition_reports_every_unmet_conjunct_not_merely_the_first` | REPO | structure: CI gate script | - | N | - |
+| Z10 | `ci/test_nightly_escalation.py::test_created_issue_body_carries_the_exact_stable_dedup_marker` | REPO | structure: marker text of an issue | - | N | - |

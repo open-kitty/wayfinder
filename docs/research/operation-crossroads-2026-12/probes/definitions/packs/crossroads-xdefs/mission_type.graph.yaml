@@ -1,0 +1,77 @@
+schema_version: '1.0'
+generated_at: STATIC
+generated_by: crossroads-build
+nodes:
+- urn: mission_type:software-delivery
+  kind: mission_type
+  label: Software delivery (control)
+- urn: mission_type:architectural-research
+  kind: mission_type
+  label: Architectural research
+- urn: mission_type:retirement
+  kind: mission_type
+  label: Retirement of a liability
+edges:
+- source: mission_type:software-delivery
+  target: action:software-delivery/discovery
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/specify
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/plan
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/tasks
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/analyze
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/implement
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/review
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/accept
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/charter
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/tasks-finalize
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/tasks-outline
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/tasks-packages
+  relation: requires
+- source: mission_type:software-delivery
+  target: action:software-delivery/retrospect
+  relation: requires
+- source: mission_type:architectural-research
+  target: action:architectural-research/frame-question
+  relation: requires
+- source: mission_type:architectural-research
+  target: action:architectural-research/investigate
+  relation: requires
+- source: mission_type:architectural-research
+  target: action:architectural-research/challenge-findings
+  relation: requires
+- source: mission_type:architectural-research
+  target: action:architectural-research/publish-findings
+  relation: requires
+- source: mission_type:retirement
+  target: action:retirement/inventory
+  relation: requires
+- source: mission_type:retirement
+  target: action:retirement/characterise-guarantees
+  relation: requires
+- source: mission_type:retirement
+  target: action:retirement/remove
+  relation: requires
+- source: mission_type:retirement
+  target: action:retirement/qualify-absence
+  relation: requires

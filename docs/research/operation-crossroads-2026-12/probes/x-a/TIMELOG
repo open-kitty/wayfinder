@@ -1,0 +1,19 @@
+X-A time log (container clock, date -u, 21 December 2026). Budget: 2 hours, hard stop 23:01:43Z.
+
+21:01:43  start; briefs read; worktree of e7ad884e and virtualenv made
+21:02-21:10  step 1 by hand on unmodified B1 (research with and without units), field-survey test
+21:10-21:12  step 2: enumeration written and run
+21:12:38  first edit of Core (new module)
+21:16:30  finalize-tasks seeds genesis -> proposed on the changed copy (Events patched in process)
+21:19:08  first unit completes research-inquiry through move-task (17 min from start)
+21:24:18  ownership gate skipped; patch at 11 files
+21:27     retirement journey end to end (no further change)
+21:24-21:33  test run 1 (status, next, tasks, missions)
+21:34-21:40  measurement mode written; its test run
+21:33-22:02  test run 2, first attempt: cut by my own 1,700 s cap at 98% with no summary
+21:35-21:55  B1 scripted journeys, control on both builds, step-name probe, integrity probes, record drafted
+22:05     test run 2 repeated alone (quiet machine, private temp directory)
+22:19:39  test run 2 complete (13 min 55 s): 6,028 passed, 1 failed (the change's), 366 errors (B1's, environment)
+22:20:29  record, README, patch and classification finalised; STOP (2026-12-21T22:20:29Z)
+X-E start 2026-12-21T22:39:00Z (budget 45 min, hard stop)
+X-E stop 2026-12-21T22:59:45Z (journeys: J1, J1L no conflict, J1L conflict, J2 refusals, J6 on B1; research extended on the changed copy; then J1 and J1L no conflict again with expression-level recording)

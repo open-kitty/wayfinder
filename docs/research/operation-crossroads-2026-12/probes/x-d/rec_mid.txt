@@ -1,0 +1,27 @@
+
+**What each stratum shows** (ten tests each; read as pointers, not rates).
+
+- **Status and lifecycle.** No sampled test uses the CLI, although most assert something about the record. S4, S7 and S9 share
+  one idea that is worth stating as a rule: *an unknown is recorded as unknown, never filled in*. That is R3 in practice.
+- **Lanes and worktrees.** Six of ten assert the mechanism (private refs, branch names, dictionary keys). The outcomes that
+  survive are about not landing hidden, unrecorded or lost work (L4, L5, L9).
+- **Consolidation and acceptance.** Large (4,040) and mostly internal: phase functions, private state fields, intent gates. The
+  same guarantees are asserted from outside in `tests/terminus`.
+- **`next` and definition intake.** N2 is the one sampled test of E8. N3 is one of a good family (`tests/next/test_mission_definition.py`,
+  about 25 tests: an unexecutable definition is refused by name). N10 is a finding of its own: see the breaks.
+- **Upgrade and migration.** The best stratum for guarantees: six of ten bear on E9 or R4, three transfer as they are. The shape to
+  copy is "snapshot every checkout, run, compare": U7 and U9 prove *nothing was written*, not just that an error was printed.
+- **CLI contract.** Being about the CLI is not the same as testing it: of ten, three reach the CLI without patched internals, and X5 patches four
+  internal functions. X4 is the best single test in the sample: it runs the commands the tool prints and checks they work.
+- **Machine interface.** Every one of ten asserts an outcome; four transfer. Two sampled guards (O6, O7) are tested below the command.
+- **Events and store.** E2 asserts that personal data never reaches the log. **The yardstick names no confidentiality guarantee**; this one is
+  supported today and could be dropped without anybody deciding to.
+- **Architectural.** Ten of ten are about this repository's source layout, CI or test tooling. None transfers. Some guard a real purpose
+  (A4's parent gate exists because 1,322 events of five projects were sent without consent), and there the purpose, not the scan, is the capital.
+- **Outside the strata (Z, not counted).** Three of ten survive. Three more test `kernel.git`: they do not transfer to a rewrite but travel with the
+  module if it is extracted. That is a fourth class my scheme lacks: *capital if the module is*.
+- **Knowledge.** 37 of 90 carry something written nowhere else that I met, usually an incident number and the circumstance that caused it. Nine of
+  those are tests that do not transfer, so discarding by transfer class alone would lose them.
+
+## Planted breaks
+

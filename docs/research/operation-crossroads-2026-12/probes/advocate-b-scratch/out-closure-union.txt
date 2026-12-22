@@ -1,0 +1,67 @@
+kernel.event_log_append                                    7 modules    2005 lines
+kernel.locks                                               5 modules    1363 lines
+runtime.next.mission_definition                            5 modules    1386 lines
+specify_cli.core.governance_provider                       3 modules     539 lines
+specify_cli.core.charter_provider                          7 modules    2255 lines
+specify_cli.core.dependency_graph                        128 modules   50128 lines
+specify_cli.git.destructive_guard                         16 modules    5653 lines
+specify_cli.git.ref_advance                               14 modules    4115 lines
+specify_cli.invocation.writer                             13 modules    3380 lines
+specify_cli.status.event_log_merge                        52 modules   18622 lines
+UNION                                                    137 modules   53445 lines
+   specify_cli.status                        50  20980
+   mission_runtime.resolution                 1   4369
+   specify_cli.core                          14   3986
+   specify_cli.git                            3   2777
+   kernel.git                                 8   2259
+   specify_cli.missions                       1   2217
+   specify_cli.workspace                      3   1913
+   specify_cli.mission_metadata               1   1418
+   runtime.next                               2   1199
+   specify_cli.lanes                          1   1091
+   specify_cli.invocation                     3    894
+   kernel.locks                               1    752
+   specify_cli.retrospective                  1    737
+   mission_runtime.lifecycle_phase            1    587
+   mission_runtime.artifacts                  1    572
+   mission_runtime.context                    1    497
+   specify_cli.ownership                      3    495
+   specify_cli.requirement_mapping            1    486
+   specify_cli.frontmatter                    1    460
+   mission_runtime.write_target_degrade       1    397
+   kernel.event_log_append                    1    336
+   kernel.git_topology                        1    306
+   mission_runtime                            1    298
+   mission_runtime.owned_checkout             1    246
+   kernel.clock                               1    242
+   kernel.git_anchor                          1    240
+   specify_cli.events                         3    225
+   kernel.ancestor_walk                       1    223
+   kernel._safe_re                            1    214
+   kernel.paths                               1    197
+   mission_runtime.claim_commit               1    191
+   specify_cli.paths                          2    184
+   mission_runtime.checkout_identity          1    182
+   specify_cli.status_lanes                   1    165
+   kernel.no_follow                           1    150
+   kernel.meta_decode                         1    149
+   mission_runtime.coord_remedy               1    147
+   mission_runtime.identity                   1    135
+   mission_runtime.refusals                   1    135
+   kernel.atomic                              1    130
+   kernel.resolution                          1    123
+   kernel.vcs_lock                            1    116
+   mission_runtime.landing                    1    115
+   mission_runtime.write_location             1    110
+   mission_runtime.mission_resolver_port      1    107
+   kernel.tree_removal                        1    107
+   mission_runtime.issue_matrix_partition     1    107
+   kernel.guarded_read                        1     97
+   mission_runtime.read_dir_degrade           1     97
+   kernel.mission_type_key                    1     91
+   kernel.errors                              1     58
+   specify_cli.meta_keys                      1     52
+   specify_cli.identity                       1     24
+   kernel.content_digest                      1     22
+   kernel.project_layout                      1     19
+   kernel.mission_runtime_shape               1     19

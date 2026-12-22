@@ -1,0 +1,8 @@
+id: absence-probe-guard
+mime: text/x-python
+path: absence_probe_guard.py
+title: Absence probe (guard/1)
+executable:
+  runtime: python
+  min_version: '3.11'
+  entry: absence_probe_guard.py

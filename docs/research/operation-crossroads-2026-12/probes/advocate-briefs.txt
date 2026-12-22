@@ -1,0 +1,107 @@
+# Operation Crossroads — briefs for the two advocates and the opposed lens
+
+Written before the merge. The advocates run after the four code traces and the
+experiments have returned, and before the lead writes any comparison. Method: Open Packs
+`foundation/tactics/analysis/dialectic-research.tactic.yaml` (one investigator per
+position on the same falsifiable claims) and `premortem-risk-identification.tactic.yaml`.
+
+## Both advocates read the same evidence pack, and nothing else from the lead
+
+(Updated after the merge, before either advocate ran. `S` is
+`/tmp/claude-0/s/766853066813/scratchpad/crossroads`; `W` is
+`/home/user/wayfinder/docs/research/operation-crossroads-2026-12`.)
+
+- The commission, the addendum, the Architect's dispositions, the Root Dispatcher's note,
+  the extension and **the Operator's instruction on the first findings**: all on
+  `S/draft/operation-crossroads-2026-12/commission.md`. Read the last section first: it
+  bounds what a recommendation may be.
+- The yardstick: `W/needs-and-definition-semantics.md` (requirements R1–R14; what a
+  definition must say S0–S25 and S17a; what the carrier must provide E1–E9; guarantees;
+  unresolved U-1 to U-11). Its opposed review and verification: `W/evidence/`.
+- The preparation records: `S/prep/01` to `05` (05 now has Part B, the journeys re-run on
+  the merged Core), `S/u1/01`, `S/u1/02`; the drafted pages
+  `S/draft/operation-crossroads-2026-12/{supplying-side,orchestration}.md`.
+- The baseline: `S/post-merge/b1.md`. The four code traces of the merged Core:
+  `S/post-merge/trace-lane1.md` to `trace-lane4.md`, with their cards.
+- Two drafted syntheses of those traces, by delegates, not by the lead:
+  `S/draft/operation-crossroads-2026-12/surviving-implementation.md` and
+  `capital-inventory.md` (37 numbered assets; its column "depends on the option" is its
+  author's inference, made before experiment X-A returned; you may disagree with it).
+- The experiment designs with their criteria, written before the runs:
+  `S/experiments/designs.md`. The records: X-A `S/x-a/RECORD.md`; X-B
+  `S/x-b/RECORD.md` (phases 1, 1b, 2); X-C in `S/prep/04-supplying-side.md` and section 4
+  of `trace-lane3.md`; X-D `S/x-d/RECORD.md`.
+- The lead's own checks on the merged Core: `S/post-merge/lead-check-*/transcript.txt`.
+- Wayfinder's guidance: `/home/user/wayfinder/docs/handbook/evolutionary-assessment.md`
+  (seven alternatives; five biases checked symmetrically; "Spent cost is not future
+  value"; the Rewrite Death Spiral as a candidate anti-pattern, whose counterexample is
+  "replacement that removes the generating constraint"), and the reference page
+  `/home/user/wayfinder/docs/architecture/domain/operational-coordination.md`.
+- Checkouts, read-only: the merged Core at `/home/user/open-kitty/core-b1` (`e7ad884e`);
+  RC9 at `/home/user/open-kitty/core-rc9`. Run nothing that writes outside your own
+  scratch directory `S/post-merge/advocate-<a|b>-scratch/`; set `HOME` to a directory of
+  your own for any CLI run (RC9 and the build share user-level files).
+
+The advocates do not see each other's work, the lead's reading, or any lean. The lead has
+written no comparison yet.
+
+## What "the options" are
+
+The commission names two paths. The Architect has since said: "the system is not the
+asset; it is the current arrangement of assets … Apply the existing evolutionary
+dispositions to individual capabilities and assets … Compare coherent prospective
+arrangements rather than treating preservation and replacement as mutually exclusive
+choices." So each advocate proposes a **coherent arrangement**: for every significant
+capability and asset in the traces' cards, one of retain, adapt, compose, extract,
+replace, introduce, retire, and where the surviving executor sits in it.
+
+- **Advocate A — evolution.** The strongest arrangement in which the surviving Core
+  implementation is adapted, in place, toward the definition-driven executor and the
+  coordination allocation the reference describes.
+- **Advocate B — selective reconstruction.** The strongest arrangement in which a
+  substantially smaller executor is built against the established domain and
+  collaboration contracts, recovering what is worth recovering from Core.
+
+Each may borrow from the other path where its own case is stronger for doing so, and must
+say where it did. Neither designs the successor state machine ("Do not redesign or
+implement the successor FSM during this assessment"): the arrangement is stated as
+dispositions and a sequence, not as a design.
+
+## What each advocate delivers (`advocate-a.md`, `advocate-b.md`)
+
+1. **The arrangement**: the disposition table, and a first sequence of bounded steps, each
+   with what it would show and how it could be reversed.
+2. **The case**, against the ten considerations of commission §6, each argued from cited
+   evidence: architectural coherence and domain autonomy; implementation effort and
+   remaining uncertainty; migration and data continuity; behavioural assurance;
+   maintenance and operational cost; time to usable capability; compatibility and
+   adoption needs; risk of reproducing historical implementation assumptions; opportunity
+   cost of maintaining transitional arrangements; reversibility and incremental delivery.
+3. **How the arrangement meets the yardstick**: for each requirement, guarantee and
+   unresolved item, met / met after a named step / not met and why that is acceptable.
+   For each unresolved requirement (U-1 to U-11): what the arrangement must assume, and
+   what happens to it if the Architect answers the other way.
+4. **The three strongest objections to your own case**, stated as the other advocate would
+   put them, and your honest answer to each. An advocate that concedes nothing is noise.
+5. **A premortem**: it is a year later and your arrangement failed. The three most likely
+   reasons, and the earliest observable sign of each.
+6. **What evidence would change your mind**: the observation that would make you
+   recommend the other path.
+
+Use only what the evidence supports. Where you estimate (effort, time, risk), say it is
+an estimate and what it rests on. No arbitrary numerical weights. Check your case
+against the five biases, in the direction each would push *your* side: sunk cost and
+status quo push toward A; novelty pushes toward B; recency and confirmation push either
+way.
+
+## The opposed lens (after the lead states a lean)
+
+Reads both advocates, the evidence pack and the lead's draft comparison. Argues for the
+path the lead leans against, and attacks:
+- the yardstick's use (was either option held to a bar the other was not?);
+- the experiments (did X-A show progress toward the intended architecture or only that
+  Core can be edited? did X-B's spike hide the cost of what it left out?);
+- the dispositions (is any "retain" a sunk-cost retain, any "replace" a novelty replace?);
+- the sequencing (does the first step commit to the path before its evidence exists?).
+It returns structured findings with severity and a verdict, and states the dissent it
+would keep even if the lead does not change the recommendation.

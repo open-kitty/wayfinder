@@ -1,0 +1,433 @@
+
+######## S1 tests/status/test_mission_lock_key.py::::test_write_lock_on_a_bare_directory_coordination_mission_takes_the_transaction_lock_file
+DOC: One canonical Mission lock key (mission-writer-followups WP01, plan D1 and A1-A4).
+
+Every per-Mission lock door resolves the same lock file for a Mission, including a
+legacy bare-directory coordination Mission: a primary directory ``060-test`` whose
+``meta.json`` records a coordination branch and mid8 ``01COORD0``, with its
+coordination surface in ``060-test-01COORD0``.
+  I from pathlib import Path
+  I import specify_cli.coordination.transaction as transaction_module
+  I from specify_cli.coordination.legacy_resolution import _mission_specs_dir_name
+  I from specify_cli.status.locking import feature_status_lock, feature_status_lock_path
+  I from specify_cli.status.mission_write import capture_rollback_point, mission_write_lock
+  H def repo(tmp_path: Path) -> Path:
+        subprocess.run(["git", "init", "-q", "-b", "main"], cwd=tmp_path, check=True, capture_output=True)
+        (tmp_path / "kitty-specs").mkdir()
+        return tmp_path
+  H def bare_coord_mission(repo: Path) -> tuple[Path, Path, Path]:
+        """``(repo, primary_dir, coord_dir)`` for a legacy bare-directory coordination Mission."""
+        primary = _write_meta(
+            repo / "kitty-specs" / SLUG,
+            {"mission_slug": SLUG, "mission_id": f"{MID8}XXXXXXXXXXXXXXXXXX", "mid8": MID8, "coordination_branch": f"kitty/mission-{COORD_NAME}"},
+        )
+        coord = repo / ".worktrees" / f"{COORD_NAME}-coord" / "kitty-specs" / COORD_NAME
+        coord.mkdir(parents=True)
+        return repo, primary, coord
+def test_write_lock_on_a_bare_directory_coordination_mission_takes_the_transaction_lock_file(
+    bare_coord_mission: tuple[Path, Path, Path],
+) -> None:
+    """The write door on the primary dir resolves the lock file the bookkeeping transaction takes (A1)."""
+    repo, primary, _coord = bare_coord_mission
+    transaction_lock = feature_status_lock_path(repo, _mission_specs_dir_name(SLUG, MID8))
+    with mission_write_lock(primary, repo_root=repo) as held:
+        assert held == transaction_lock
+
+######## S2 tests/missions/test_planning_branch_holder.py::::test_the_lookup_can_opt_out_of_root_less_discovery
+DOC: Unit tests for the explicit planning-branch holder (#7980, ADR 2026-11-06-3 Amendment 2026-12-03).
+
+Built from plain git fixtures (no CLI): a repository root checkout on ``main``, an explicit
+``lanes_with_coord`` Mission whose ``meta.json`` is committed on ``mission/example``, and its
+coordination worktree carrying the ``MissionCreated`` event. The end-to-end behaviour is pinned
+in ``tests/integration/test_explicit_mission_primary_placement_7980.
+  I import pytest
+  I from specify_cli.missions import planning_branch_holder as holder
+  I from specify_cli.missions.planning_branch_holder import HolderKind, PlanningMetaNotCheckedOutError, explicit_planning_verdict, explicit_primary_dir, held_dir, root_less_candidates, root_less_match
+  H class Layout:
+        root: Path
+        tmp: Path
+    
+        @property
+        def composed(self) -> Path:
+            return self.root / "kitty-specs" / _DIR
+    
+        def hold(self) -> Path:
+            path = self.tmp / "holder"
+            _git(self.root, "worktree", "add", "-q", str(path), _TARGET)
+            return path
+  H def _coord_worktree(root: Path, events: str | None) -> None:
+        branch = f"kitty/mission-{_DIR}"
+        _git(root, "branch", branch, "main")
+        coord = root / ".worktrees" / f"{_DIR}-coord"
+        _git(root, "worktree", "add", "-q", str(coord), branch)
+        if events is not None:
+            mission = coord / "kitty-specs" / _DIR
+            mission.mkdir(parents=True)
+            (mission / "status.events.jsonl").write_text(events, encoding="utf-8")
+  H def _created_event(target: str = _TARGET, mission_id: str = _MISSION_ID) -> str:
+        event = {"event_type": "MissionCreated", "payload": {"target_branch": target, "mission_id": mission_id}}
+        return json.dumps({"event_type": "SpecifyStarted", "payload": {}}) + "\n" + json.dumps(event) + "\n"
+  H def layout(tmp_path: Path) -> Iterator[Layout]:
+        root = tmp_path / "repo"
+        root.mkdir()
+        subprocess.run(["git", "init", "-q", "-b", "main"], cwd=root, check=True)
+        _git(root, "config", "user.email", "t@t")
+        _git(root, "config", "user.name", "t")
+        (root / ".gitignore").write_text(".worktrees/\n", encoding="utf-8")
+        _git(root, "add", "-A")
+        _git(root, "commit", "-qm", "init")
+        _git(root, "branch", _TARGET)
+        _commit_meta_on(root, _TARGET, _meta())
+        yield Layout(root=root, tmp=tmp_path)
+def test_the_lookup_can_opt_out_of_root_less_discovery(layout: Layout, monkeypatch: pytest.MonkeyPatch) -> None:
+    """The owned-checkout probe skips the #7980 discovery: a plain miss, and no git call for it."""
+    from specify_cli.context.mission_resolver import MissionNotFoundError, resolve_mission
+    from specify_cli.missions.planning_branch_holder import PlanningBranchNotCheckedOutError
+
+    _coord_worktree(layout.root, _created_event())
+    layout.hold()
+
+    def _no_discovery(*_a: object, **_k: object) -> object:
+        raise AssertionError("root-less discovery ran")
+
+    monkeypatch.setattr(holder, "root_less_match", _no_discovery)
+    with pytest.raises(MissionNotFoundError) as caught:
+        resolve_mission("01ABCDEF", layout.root, discover_root_less=False)
+    assert not isinstance(caught.value, PlanningBranchNotCheckedOutError)
+
+######## S3 tests/status/test_reducer.py::TestRealisticEventLog::test_realistic_log_produces_expected_summary
+DOC: Tests for the deterministic status reducer.
+  I from specify_cli.status.reducer import SNAPSHOT_FILENAME, ReviewResultLookup, event_sourced_review_result, materialize, materialize_to_json, reduce, review_result_from_state
+    def test_realistic_log_produces_expected_summary(self) -> None:
+        """A realistic event log produces the expected lane summary."""
+        events = self._build_realistic_event_log()
+
+        snap = reduce(events)
+
+        assert snap.event_count == 8
+        assert snap.work_packages["WP01"]["lane"] == "done"
+        assert snap.work_packages["WP02"]["lane"] == "blocked"
+        assert snap.work_packages["WP03"]["lane"] == "canceled"
+        # WP04 has no events so it's not in the snapshot
+        assert "WP04" not in snap.work_packages
+
+        assert snap.summary["done"] == 1
+        assert snap.summary["blocked"] == 1
+        assert snap.summary["canceled"] == 1
+        assert snap.summary["planned"] == 0
+        assert snap.summary["claimed"] == 0
+        assert snap.summary["in_progress"] == 0
+        assert snap.summary["for_review"] == 0
+
+######## S4 tests/status/test_actor_boundary_normalize.py::::test_parse_agent_boundary_string_partial_segments_stay_none
+DOC: Actor boundary-normalize (WP02 / FR-005/FR-006, #2861).
+
+Pins the two surviving seams of the emit-side actor identity fix:
+
+* :func:`~specify_cli.status.emit.parse_agent_boundary_string` — a THIN,
+  non-synthesizing boundary parser for the compact ``--agent
+  tool:model:profile:role`` CLI value. Unlike the persisted-frontmatter
+  parser (``wp_metadata._resolve_agent_from_colon_string``), an absent
+  segment stays ``None`` rather than falling back
+  I from specify_cli.status.emit import build_resolved_actor, build_self_asserting_actor, parse_agent_boundary_string
+def test_parse_agent_boundary_string_partial_segments_stay_none() -> None:
+    """Empty interior segments (``tool::profile:``) normalize to None on
+    both the missing model and the missing trailing role — NOT a
+    tool-derived synthetic default."""
+    tool, model, profile, role = parse_agent_boundary_string("codex::planner-priti:")
+    assert tool == "codex"
+    assert model is None
+    assert profile == "planner-priti"
+    assert role is None
+
+######## S5 tests/missions/test_planning_branch_holder.py::::test_root_less_unheld_mission_refuses_at_the_primary_read
+DOC: Unit tests for the explicit planning-branch holder (#7980, ADR 2026-11-06-3 Amendment 2026-12-03).
+
+Built from plain git fixtures (no CLI): a repository root checkout on ``main``, an explicit
+``lanes_with_coord`` Mission whose ``meta.json`` is committed on ``mission/example``, and its
+coordination worktree carrying the ``MissionCreated`` event. The end-to-end behaviour is pinned
+in ``tests/integration/test_explicit_mission_primary_placement_7980.
+  I import pytest
+  I from specify_cli.missions.planning_branch_holder import HolderKind, PlanningMetaNotCheckedOutError, explicit_planning_verdict, explicit_primary_dir, held_dir, root_less_candidates, root_less_match
+  H class Layout:
+        root: Path
+        tmp: Path
+    
+        @property
+        def composed(self) -> Path:
+            return self.root / "kitty-specs" / _DIR
+    
+        def hold(self) -> Path:
+            path = self.tmp / "holder"
+            _git(self.root, "worktree", "add", "-q", str(path), _TARGET)
+            return path
+  H def _coord_worktree(root: Path, events: str | None) -> None:
+        branch = f"kitty/mission-{_DIR}"
+        _git(root, "branch", branch, "main")
+        coord = root / ".worktrees" / f"{_DIR}-coord"
+        _git(root, "worktree", "add", "-q", str(coord), branch)
+        if events is not None:
+            mission = coord / "kitty-specs" / _DIR
+            mission.mkdir(parents=True)
+            (mission / "status.events.jsonl").write_text(events, encoding="utf-8")
+  H def _created_event(target: str = _TARGET, mission_id: str = _MISSION_ID) -> str:
+        event = {"event_type": "MissionCreated", "payload": {"target_branch": target, "mission_id": mission_id}}
+        return json.dumps({"event_type": "SpecifyStarted", "payload": {}}) + "\n" + json.dumps(event) + "\n"
+  H def layout(tmp_path: Path) -> Iterator[Layout]:
+        root = tmp_path / "repo"
+        root.mkdir()
+        subprocess.run(["git", "init", "-q", "-b", "main"], cwd=root, check=True)
+        _git(root, "config", "user.email", "t@t")
+        _git(root, "config", "user.name", "t")
+        (root / ".gitignore").write_text(".worktrees/\n", encoding="utf-8")
+        _git(root, "add", "-A")
+        _git(root, "commit", "-qm", "init")
+        _git(root, "branch", _TARGET)
+        _commit_meta_on(root, _TARGET, _meta())
+        yield Layout(root=root, tmp=tmp_path)
+def test_root_less_unheld_mission_refuses_at_the_primary_read(layout: Layout) -> None:
+    _coord_worktree(layout.root, _created_event())
+    with pytest.raises(PlanningMetaNotCheckedOutError):
+        explicit_primary_dir(layout.root, layout.composed)
+    assert held_dir(layout.root, layout.composed) is None
+
+######## S6 tests/status/test_locking_key.py::::test_transaction_lock_key_equals_its_mission_dir_name
+DOC: Lock-key and bounded-timeout pins for ``status/locking.py`` (WP01 T006/T007).
+
+FR-004 / C-003 (rule c): the mission status lock is keyed on the mission
+directory name (``feature_dir.name``), never on the slug. NFR-003 (rules a/b):
+a finite-timeout take that loses surfaces a structured error naming the lock
+file and the recorded holder.
+  I from specify_cli.coordination.legacy_resolution import _mission_specs_dir_name
+def test_transaction_lock_key_equals_its_mission_dir_name() -> None:
+    """The transaction's key is the ``<slug>-<mid8>`` dir it writes into."""
+    assert _mission_specs_dir_name("foo", "01AAAAAA") == "foo-01AAAAAA"
+    # Idempotent on an already-embedded suffix (the T001 fixture shape).
+    assert _mission_specs_dir_name("foo-01AAAAAA", "01AAAAAA") == "foo-01AAAAAA"
+
+######## S7 tests/status/test_window_opener.py::::test_no_wp_window_key_is_not_recorded_gap
+DOC: The window opener reader.
+
+``window_opener_events`` picks the events that may open a work package's window;
+``window_open_of`` binds one of them to ``WindowOpen`` or a typed ``WindowGap``
+(data-model section 3, contract ``status-event-wp-window.md`` R-1..R-5, FR-004,
+FR-021, FR-022). Every test is pure: events are built in memory and the two
+predicates are fakes over a hand-drawn commit graph, so no git is read.
+  I from specify_cli.status import Lane, OpenerSelection, StatusEvent, WindowGap, WindowGapReason, WindowOpen, window_open_of, window_opener_events
+  H class _Counter:
+        def __init__(self) -> None:
+            self.next = 0
+    
+        def __call__(self) -> str:
+            self.next += 1
+            return f"01M6Y84D{self.next:018d}"
+  H def _event(
+        ids: Callable[[], str],
+        wp_id: str,
+        from_lane: Lane,
+        to_lane: Lane,
+        *,
+        window: Any = None,
+        at: str = "2026-11-09T10:00:00+00:00",
+        actor: str = "claude",
+        force: bool = False,
+    ) -> StatusEvent:
+        metadata: dict[str, Any] | None = None if window is None else {"wp_window": window}
+        return StatusEvent(
+            event_id=ids(),
+            mission_slug=_SLUG,
+            wp_id=wp_id,
+            from_lane=from_lane,
+            to_lane=to_lane,
+            at=at,
+            actor=actor,
+            force=force,
+            execution_mode="worktree",
+            policy_metadata=metadata,
+        )
+  H def _open(events: Iterable[StatusEvent], wp_id: str = "WP01") -> WindowOpen | WindowGap:
+        return window_open_of(list(events), wp_id, on_lane=on_lane, is_ancestor=is_ancestor)
+  H def ids() -> _Counter:
+        return _Counter()
+def test_no_wp_window_key_is_not_recorded_gap(ids: _Counter) -> None:
+    events = [_event(ids, "WP01", Lane.PLANNED, Lane.CLAIMED)]
+    assert _open(events) == WindowGap(WindowGapReason.NOT_RECORDED)
+
+######## S8 tests/specify_cli/missions/test_bare_modern_slug_ambiguity.py::::test_bare_slug_matching_one_mission_still_resolves
+DOC: Regression coverage for #4723: a bare human slug matching >1 mission must
+raise :class:`MissionSelectorAmbiguous`, never collapse to ``MISSION_NOT_FOUND``.
+
+``resolve_bare_modern_mission_dir_name`` globs ``kitty-specs/<slug>-*/meta.json``
+for the composed ``<slug>-<mid8>`` primary directory a bare human slug names.
+Before this fix, ``len(matches) != 1`` covered BOTH the zero-match (genuinely
+unknown handle) and the multi-match (ambiguous handle) 
+  I from pathlib import Path
+  I from specify_cli.missions._read_path_resolver import MissionSelectorAmbiguous, resolve_bare_modern_mission_dir_name
+  H def _seed_composed_mission(tmp_path: Path, *, slug: str, mid8: str, mission_id: str) -> Path:
+        """Create ``kitty-specs/<slug>-<mid8>/meta.json`` (composed primary dir)."""
+        dir_name = f"{slug}-{mid8}"
+        mission_dir = tmp_path / "kitty-specs" / dir_name
+        mission_dir.mkdir(parents=True)
+        (mission_dir / "meta.json").write_text(
+            json.dumps({"mission_id": mission_id, "mission_slug": dir_name}),
+            encoding="utf-8",
+        )
+        return mission_dir
+def test_bare_slug_matching_one_mission_still_resolves(tmp_path: Path) -> None:
+    """The single-match leg is unchanged: an unambiguous bare slug resolves to
+    the composed dir name exactly as before."""
+    _seed_composed_mission(
+        tmp_path,
+        slug="invoicing",
+        mid8="01M2TM7A",
+        mission_id="01M2TM7AABCDEFGHJKMNPQRSTV",
+    )
+
+    assert resolve_bare_modern_mission_dir_name(tmp_path, "invoicing") == "invoicing-01M2TM7A"
+
+######## S9 tests/specify_cli/status/test_reconstruct_wp_view.py::::test_never_reclaimed_wp_has_empty_resolved_and_populated_authored
+DOC: Canonical WP-view reconstruction reader (WP11 / IC-07 / FR-012).
+
+Pins the load-bearing contract for :func:`specify_cli.status.reconstruct_wp_view`
+and the reroute of the three hand-rolled snapshot gates onto it:
+
+* **SC-007 parity** — the ``agent tasks status`` board runtime fields and
+  :class:`~specify_cli.task_utils.support.WorkPackage` return the SAME resolved runtime state for one WP, because they share one
+  reconstruction path.
+* **SC-008
+  I from pathlib import Path
+  I from specify_cli.status import ResolvedBinding, WPInnerStateDelta, emit_inner_state_changed, emit_resolved_binding, reconstruct_wp_view
+  H def _make_feature_dir(root: Path, *, status_phase: int | None = None) -> Path:
+        """Minimal ``kitty-specs/<slug>`` feature dir; ``status_phase`` turns the
+        consumer flag ON when set (the reader itself is unconditional)."""
+        feature_dir = root / "kitty-specs" / _MISSION_SLUG
+        feature_dir.mkdir(parents=True, exist_ok=True)
+        meta: dict[str, object] = {
+            "mission_id": _MISSION_ID,
+            "mission_slug": _MISSION_SLUG,
+            "mission_type": "software-dev",
+        }
+        if status_phase is not None:
+            meta["status_phase"] = str(status_phase)
+        (feature_dir / "meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+        return feature_dir
+  H def _write_wp_file(feature_dir: Path) -> Path:
+        """WP file whose frontmatter authors a recommendation distinct from any
+        resolved value, plus static planning fields for the authored group."""
+        tasks_dir = feature_dir / "tasks"
+        tasks_dir.mkdir(parents=True, exist_ok=True)
+        wp_file = tasks_dir / f"{_WP_ID}-core.md"
+        wp_file.write_text(
+            "\n".join(
+                [
+                    "---",
+                    f"work_package_id: {_WP_ID}",
+                    "title: Core WP",
+                    "execution_mode: code_change",
+                    f"role: {_AUTHORED_ROLE}",
+                    f"agent_profile: {_AUTHORED_PROFILE}",
+                    f"model: {_AUTHORED_MODEL}",
+                    f"agent: {_AUTHORED_AGENT}",
+                    "subtasks:",
+                    "- T001",
+                    "- T002",
+                    "owned_files:",
+                    "- src/a.py",
+                    "- src/b.py",
+                    "dependencies:",
+                    "- WP00",
+                    "requirement_refs:",
+                    "- FR-012",
+                    "---",
+def test_never_reclaimed_wp_has_empty_resolved_and_populated_authored(tmp_path: Path) -> None:
+    """A WP with no event log: resolved is EMPTY, authored is populated, and the
+    authored value NEVER appears in the resolved group (INV-7, no masquerade)."""
+    feature_dir = _make_feature_dir(tmp_path)
+    _write_wp_file(feature_dir)
+
+    view = reconstruct_wp_view(feature_dir, _WP_ID)
+
+    assert view.resolved.is_empty
+    assert view.resolved.role is None
+    assert view.resolved.agent_profile is None
+    assert view.resolved.model is None
+    assert view.resolved.agent is None
+    assert view.resolved.lane is None
+    assert view.resolved.subtasks == {}
+
+    # authored intact
+    assert view.authored.role == _AUTHORED_ROLE
+    assert view.authored.agent_profile == _AUTHORED_PROFILE
+    assert view.authored.model == _AUTHORED_MODEL
+
+    # No masquerade: the authored recommendation is not in the resolved group.
+    assert view.resolved.role != _AUTHORED_ROLE
+    assert view.resolved.agent_profile != _AUTHORED_PROFILE
+    assert view.resolved.model != _AUTHORED_MODEL
+
+######## S10 tests/status/test_status_readers_cross_cwd_parity.py::::test_status_readers_agree_across_cwd_and_coord_state
+DOC: Every migrated status reader agrees, from every cwd, in every coordination state (WP06, SC-001).
+
+Mission lane-worktree-model-hardening, FR-005, FR-043, SC-001; ADR
+``2026-11-06-2-one-status-read-contract``. One ``lanes_with_coord`` Mission (WP04's matrix
+builder, real git, nothing patched in the resolution path) whose coordination branch commits
+three events ending ``in_progress``, while the repository root checkout and the registered lane
+workt
+  I from pathlib import Path
+  I import pytest
+  H def build_mission(base: Path, coord_state: str) -> MatrixMission:
+        """The parity Mission in *coord_state* (``present`` / ``empty`` / ``absent``)."""
+        if coord_state == PRESENT:
+            return build_matrix_mission(base, LANES_WITH_COORD, MATERIALIZED)
+        mission = build_matrix_mission(base, LANES_WITH_COORD, UNMATERIALIZED)
+        if coord_state == EMPTY_POST_FIX:
+            coord_worktree = mission.repo / ".worktrees" / f"{SLUG}-coord"
+            git(mission.repo, "worktree", "add", "-q", str(coord_worktree), COORD_BRANCH)
+            shutil.rmtree(coord_worktree / KITTY_SPECS / SLUG)
+            return MatrixMission(
+                repo=mission.repo,
+                topology=mission.topology,
+                coord_state=coord_state,
+                lane_worktree=mission.lane_worktree,
+                coord_worktree=coord_worktree,
+            )
+        return mission
+  H def cwd_root(mission: MatrixMission, cwd: str) -> Path:
+        if cwd == CWD_LANE:
+            assert mission.lane_worktree is not None
+            return mission.lane_worktree
+        if cwd == CWD_COORD:
+            assert mission.coord_worktree is not None
+            return mission.coord_worktree
+        return mission.repo
+  H def expected(reader: str, coord_state: str) -> str:
+        if reader in REFUSE_ON_REF and coord_state != PRESENT:
+            return REFUSED_ON_REF
+        return AUTHORITY
+  H def _observe(reader: str, root: Path, monkeypatch: pytest.MonkeyPatch) -> str:
+        fn = READERS[reader]
+        try:
+            if reader == "implement claim_preflight":
+                return fn(root, monkeypatch)
+            return fn(root)
+        except Exception as exc:  # a reader that raises is a divergent cell, named by its type
+            return f"!{type(exc).__name__}"
+def test_status_readers_agree_across_cwd_and_coord_state(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """SC-001: 0 divergent cells across (coordination state x cwd x reader)."""
+    missions = {state: build_mission(tmp_path / state, state) for state in (PRESENT, EMPTY_POST_FIX, ABSENT)}
+    divergent: list[str] = []
+    matrix_lines: list[str] = []
+    for coord_state, cwd in CELLS:
+        mission = missions[coord_state]
+        root = cwd_root(mission, cwd)
+        for reader in READERS:
+            with monkeypatch.context() as patch:
+                patch.chdir(root)
+                observed = _observe(reader, root, patch)
+            want = expected(reader, coord_state)
+            mark = "ok" if observed == want else "DIVERGENT"
+            matrix_lines.append(f"{coord_state:8} {cwd:6} {reader:30} {observed:40} want={want} {mark}")
+            if observed != want:
+                divergent.append(f"{coord_state}/{cwd}/{reader}")
+
+    assert not divergent, "divergent cells:\n" + "\n".join(matrix_lines)

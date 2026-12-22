@@ -1,0 +1,235 @@
+# Operation Crossroads — experiment designs, written before any is run
+
+Written 21 December 2026, before Saving Grace merged and before any experiment ran.
+Format follows Open Packs `planning-analysis/procedures/spike-timebox-policy`
+(`open-kitty/open-packs@d62f6a7`): hypothesis, budget, exit criteria fixed in advance,
+decide-or-abandon, finding recorded whatever the outcome. All experiments run in scratch
+copies; none touches Core main, Saving Grace's branches or another session's work.
+
+Shared inputs: the three undertaking definitions in `../definitions/` (software-delivery,
+architectural-research, retirement). Both X-A and X-B use the same definitions, and X-A
+and X-B get the same budget, so that effort spent does not favour either path.
+
+## X-A — adaptation: one real step of the surviving Core toward the D8 model
+
+- **Uncertainty retired.** Whether the surviving executor can be evolved economically
+  toward a non-preconfigured loop, or whether its assumptions permeate too far
+  (commission §5A). Clockwork read coupling but never attempted a change; its opposed
+  reviewer's standing dissent is that "reusable" was read, not tried.
+- **Hypothesis (falsifiable).** "In the merged post-Saving Grace Core, the work-package
+  lifecycle's states, moves and guards can be supplied by a definition instead of by code,
+  with a change confined to the lifecycle module and its direct callers (on the order of
+  tens of touch points, not hundreds), such that the architectural-research definition's
+  work units run through the existing `next`/move machinery without a step named
+  `implement`."
+- **Baseline.** The merged revision of Core main, copied to scratch. Not `feat/core-consumes-only`.
+- **Method.** (1) Run the architectural-research and retirement definitions through the
+  unmodified executor; record what it does with them. (2) Enumerate every place that keys
+  on a state name, lane name, step id or Mission Type id (grep + AST, counted by module).
+  (3) Make the smallest change that lets the lifecycle table come from the definition, and
+  follow the breakage outward for the budget. (4) Run the affected tests; classify each
+  failure as "guarantee broken" or "structure assumed".
+- **Budget.** One delegate, 2 hours wall-clock of work, hard stop.
+- **Exit criteria, fixed now.**
+  - *Confirms:* the research definition's work unit completes its own lifecycle through
+    Core's machinery; touch points are local (≤ ~40 sites in ≤ ~10 modules); failing tests
+    are mostly structure-assuming.
+  - *Refutes:* state/step identifiers are load-bearing across many modules (hundreds of
+    sites, or behaviour in CLI, lanes, review, consolidation, Events and status all keyed
+    on them), so that the change does not converge within the budget; or the loop itself
+    (not just the table) encodes the software-development sequence.
+  - *Inconclusive:* the change converges for states and moves but guards/actions remain
+    code-bound, or the count sits between the two bounds.
+- **Not shown even if confirmed.** That the whole executor is definition-driven; that
+  Charter can supply the definition (see the supplying-side record); production readiness.
+
+## X-B — selective reconstruction: a minimal executor, then actual reuse of Core capital
+
+- **Uncertainty retired.** How small a D8-shaped executor is, what it needs that only the
+  incumbent has, and whether the incumbent's valuable parts actually extract (commission
+  §4 "feasibility of extracting or independently reusing", §6).
+- **Hypothesis.** "A generic loop that interprets a supplied definition (steps,
+  progression, lifecycle, guards as declared conditions, completion) and records facts
+  through Events can run all three definitions in under ~1,500 lines of new code; and at
+  least three of these incumbent capabilities can be used by it through import or a thin
+  adapter, without importing the CLI package: definition freeze and digest, the dependency
+  graph, worktree/workspace allocation, the status/event store."
+- **Method.** Phase 1 (baseline-independent, may start before the merge): build the loop
+  in scratch against the definitions and the Charter contract shape; record facts to an
+  append-only log through the Events package if X-C shows it can carry them, otherwise
+  through a stand-in with the gap recorded. Phase 2 (after the merge): attempt the four
+  reuses against the merged Core by importing the modules in a clean virtualenv; record
+  the transitive import closure and what each drags in; adapt or abandon each.
+- **Budget.** One delegate, 2 hours wall-clock of work in total across both phases, hard stop.
+- **Exit criteria, fixed now.**
+  - *Confirms:* all three definitions run to their own terminal outcomes; ≥3 of 4 reuses
+    work with an adapter of < ~100 lines each and an import closure that excludes
+    `specify_cli.cli`.
+  - *Refutes:* the loop needs incumbent-specific concepts to be useful (it cannot express
+    one of the definitions without them), or ≤1 of 4 reuses works without pulling in most
+    of the package.
+  - *Inconclusive:* the loop works but reuse is mixed (2 of 4).
+- **Not shown even if confirmed.** That a successor reaches the incumbent's operational
+  maturity (recovery, concurrency, migration, agent surfaces); an experimental successor
+  "need not reproduce the incumbent system's complete feature set" (commission §6), and
+  the gap between spike and product is exactly what the comparison must estimate, not
+  what the spike measures. Novelty bias applies here: unknown problems are not absent
+  problems.
+
+## X-C — the Events seam
+
+- **Hypothesis.** "Released Events can record progression facts for a lifecycle whose
+  states and moves are not the incumbent's, with its record-level guarantees intact."
+- **Method.** Events side now (delegate 4): append and read back facts for the
+  architectural-research lifecycle; record what is accepted and refused, and by which
+  code. Core side after the merge: where Core asks Events' validator anything, and what
+  Core would stop calling.
+- **Budget.** 1 hour (Events side); 45 minutes (Core side).
+- **Exit criteria.** *Confirms:* facts with foreign state names append, read back and
+  reduce without a legality refusal on at least one supported entry point. *Refutes:*
+  every write path validates against the closed state list. *Inconclusive:* a path exists
+  but loses a record-level guarantee.
+
+## X-D — verification assets: guarantee or structure?
+
+- **Uncertainty retired.** How much of Core's test estate is recoverable capital
+  (commission §4: "distinguish valuable verification assets from assertions that merely
+  preserve incumbent implementation structures").
+- **Hypothesis.** "In a stratified sample of the merged Core's tests, at least a third
+  assert behaviour observable at a boundary a successor would also have (CLI contract,
+  record contents, lifecycle guarantees), and would transfer with fixture changes only."
+- **Method.** Stratify by area (status/lifecycle, lanes/worktrees, consolidation, CLI
+  contract, orchestrator-api, migration, events). Sample ~10 tests per stratum. Classify
+  each by what it asserts and through which entry point (public CLI/API, internal symbol,
+  mock). For a handful, plant a break in the guarantee and see whether the test fails
+  (Canary's signal), using Open Packs `internal/procedures/test-suite-quality-assessment`.
+- **Budget.** One delegate, 90 minutes.
+- **Exit criteria.** *Confirms:* ≥ 1/3 boundary-behavioural and transferable.
+  *Refutes:* < 1/10. *Inconclusive:* between. Report per stratum; the aggregate hides
+  the useful part.
+- **Recency caution.** A sample of ~70 tests out of several thousand files is indicative.
+
+## Orchestration — no technology experiment
+
+ADR-0009 puts capability discovery before software realisation, and the commission says a
+dedicated orchestration service is not predetermined. The only run planned is a contract
+check of the Orchestrator (`55df93b`) against the merged Core's `orchestrator-api`, to
+see whether the one existing consumer of that interface still works after Saving Grace.
+Budget 30 minutes; it is a compatibility observation, not a design probe.
+
+---
+
+## Notes added after runs (the designs above are kept as first written)
+
+- **21 Dec, after X-B phase 1.** The size criterion "under ~1,500 lines of new code" did not
+  say what it counts. That is a flaw in the criterion as written. Phase 1 measured 1,006
+  lines (executor, ledger, capabilities), 1,248 with the definition-specific hosts, 2,410
+  with scenarios and tests. All three are reported; the criterion is not called met or
+  failed without this note.
+- **21 Dec, after X-B phase 1.** Phase 2 adds a fifth reuse, "the meaning of the built-in
+  guards", because the control cannot run without it. It is reported apart from the four
+  pre-registered reuses, so the exit criterion still counts four.
+- **21 Dec, X-B phase 1b** (25 of the unspent phase-1 minutes): the control's rework and
+  dependency journey, on the delegate's own copy of the control definition, in two
+  variants of the step position. The supplied definitions are not edited.
+- **21 Dec.** Both X-A and X-B read the lifecycle and guards from pack files, because no
+  Charter read serves them (prep 04, gap G15). Both therefore test the executor, not the
+  Charter seam. This limit applies to both equally.
+- **21 Dec.** X-B phase 1 was timed by the delegate's container clock (22 minutes). X-A is
+  to be timed the same way, or the two are not compared on time.
+- **21 Dec, after X-B phase 2.** The reuse criterion was badly posed in a second way. As
+  written ("an import closure that excludes `specify_cli.cli`") one reuse of four meets
+  it, so X-B is **not confirmed as written**; it is not refuted either (all four reuses
+  work, none takes most of the package), and it is not the "2 of 4" inconclusive case.
+  What loads from `specify_cli.cli` is four helper modules (a console, a step tracker),
+  456 lines, and no command module; read by its purpose (no command surface) the count
+  is four of four. That reading was not fixed in advance, so it is reported beside the
+  literal one and not substituted for it. The lead re-measured the five import closures
+  in the delegate's installed-wheel environment and got the same figures.
+
+---
+
+## X-E: how many name-keyed sites a journey actually reaches (added 21 December, saved 22:38:40 UTC; the run started 22:39:00)
+
+Written after both advocates reported and before the lead read either advocate's document
+or wrote any comparison. Neither advocate saw the other's work. Each named the same
+measurement as evidence that would change its mind, in opposite directions:
+
+- Advocate B (selective reconstruction) would move toward evolution on "a reachability count
+  showing a supplied-lifecycle Mission reaches tens, not hundreds, of the 835 name-keyed
+  sites".
+- Advocate A (evolution) would move toward reconstruction on "a reachability count showing
+  most of the 835 sites on a supplied Mission's path".
+
+X-A counted 835 strict identifier-keyed decision sites by reading the source. Nobody
+measured how many a journey executes.
+
+**Question.** Of X-A's strict sites, how many lie on the path of (1) a complete
+software-delivery journey on the unmodified merged Core, and (2) the research journey of
+X-A on its changed copy, including the commands that X-A found refusing or silently wrong
+for supplied states (board, `status validate`, `accept`, `consolidate --dry-run`,
+`orchestrator-api mission-state`)?
+
+**Method.** Line coverage of every CLI process in the journey. A strict site counts as
+reached when it lies inside a function body and its line executed in at least one command.
+Sites at module or class level (tables and definitions executed at import) are counted
+apart and are in neither figure. Per-journey figures and their union are reported, split
+by kind of key (state, step, Mission Type) and by module.
+
+**What decides, fixed now.** The figure that bears on the advocates' conditions is (1), the
+state-keyed function-body sites reached by complete journeys, because a supplied lifecycle
+that is to complete the whole path has to be understood wherever a complete path asks about
+a state. Figure (2) is secondary: the research journey is refused at acceptance and
+consolidation, so it under-counts for a reason that is itself the finding.
+
+- *"Tens, not hundreds"* (Advocate B's condition, toward evolution): fewer than 100
+  state-keyed function-body sites reached by the union of the complete journeys run.
+- *"Most"* (Advocate A's condition, toward reconstruction): more than half of all
+  state-keyed function-body sites reached by that union.
+- *Neither:* anything between. Reported as neither condition met.
+
+**Known ways to misread this, stated before the run.**
+1. A reached site is a line that executed, not a decision that turned on the name. The
+   count is an upper bound on dependence along the path.
+2. The journeys run are few (one happy path, and as many of refusals, lanes and
+   interruption as the budget allows). The union is a lower bound on what full parity
+   touches. Which journeys ran is stated with the figure.
+3. "Hundreds" and "tens" are about sites, not about work. One site may be an afternoon or a
+   redesign. The count cannot settle effort.
+4. The thresholds are the lead's reading of two phrases the advocates wrote without
+   numbers. Each advocate's own sentence is quoted above so a reader can apply another
+   threshold.
+5. The two conditions are not exhaustive and were not written to be: a result can satisfy
+   neither, and with a small denominator could in principle satisfy both. If it does, that
+   is reported as such.
+
+**Budget.** 45 minutes, one delegate (the author of X-A, who holds the enumeration tool
+and the changed copy). This is inside X-A's unspent budget (41 of 120 minutes) plus four.
+X-B is not extended. *Not shown whatever the result:* the effort to make a reached site
+lifecycle-aware; reach under concurrency, upgrade or the coordination topologies.
+
+### Notes added after X-E was commissioned (the design above is kept as first written)
+
+- **21 Dec, 22:55 UTC, before the finished result was read** (an interim figure for one
+  journey had reached the lead inside the opposed review; see the last note). The heading first gave the time as
+  "22:45 UTC", an estimate. The file was saved at 22:38:40 and the run started at 22:39:00,
+  so the criteria predate the run by twenty seconds. The heading now says so.
+- **The two "quotations" are from the advocates' hand-back messages to the lead, not from
+  their documents, and each is half a condition.** Advocate A's document adds "and not
+  concentrated as my scan suggests". Advocate B's adds "together with an adapted copy in
+  which `accept` and `consolidate` complete for a supplied lifecycle". The lead had not yet
+  read either document when the design was written. The design measures the first half of
+  each condition only.
+- **The base differs from the advocates'.** Both speak of a supplied-lifecycle Mission. The
+  deciding figure is for the incumbent's own journeys. A figure under 100 would meet the
+  design's threshold without meeting Advocate B's condition as written.
+- **The lower threshold could not be reached.** The opposed reviewer, before any figure
+  existed, estimated about 200 reached sites (140 to 270) from the enumeration and judged
+  "fewer than 100" unattainable. The lead did not make that estimate before fixing the
+  threshold. So the design could only ever fail to support one side. This is the fourth
+  experiment of five with a criterion the lead posed badly, and the first where a second
+  reader was asked to misread the criteria: the request went to the experiment's author
+  after the thresholds were fixed, which was too late to change them.
+- **Consequence, fixed before the finished result was read:** whatever X-E returns, the lead does
+  not use it to firm or to drop a leaning. It is reported as a description of where the
+  names are exercised.

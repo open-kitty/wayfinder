@@ -1,0 +1,456 @@
+
+######## U1 tests/specify_cli/migration/test_backfill_identity.py::TestBackfillWpIds::test_no_tasks_dir
+DOC: Tests for migration/backfill_identity.py — Subtask T060.
+
+Covers:
+- T060-1: backfill_project_uuid assigns a ULID to metadata.yaml
+- T060-2: backfill_project_uuid is idempotent (existing UUID not overwritten)
+- T060-3: backfill_mission_ids assigns ULIDs to feature meta.json files
+- T060-4: backfill_mission_ids is idempotent (existing IDs not overwritten)
+- T060-5: backfill_wp_ids assigns work_package_id, wp_code, mission_id
+- T060-6: backfill_wp_i
+  I from pathlib import Path
+  I from specify_cli.migration.backfill_identity import backfill_mission_ids, backfill_project_uuid, backfill_wp_ids
+    def test_no_tasks_dir(self, tmp_path: Path) -> None:
+        """Returns empty dict when tasks/ does not exist."""
+        feature_dir = tmp_path / "kitty-specs" / "001-alpha"
+        feature_dir.mkdir(parents=True)
+        mapping = backfill_wp_ids(feature_dir, "01MISSION000000000000000000")
+        assert mapping == {}
+
+######## U2 tests/upgrade/test_version_stamp_boundary.py::::test_boundary_restores_when_the_settled_outcome_failed
+DOC: #4275 (second finding): the version-stamp boundary. A failed ``spec-kitty upgrade`` must not leave the new version stamped.
+
+The runner (or the no-migrations stamp) writes ``version`` / ``last_upgraded_at`` /
+``schema_version`` before the CLI's final surface repair runs. When that repair fails the
+project must read exactly as it did before the run, so the next ``upgrade`` re-drives it.
+  I from pathlib import Path
+  I from specify_cli.cli.commands import upgrade as upgrade_module
+  I from specify_cli.upgrade.version_stamp_boundary import version_stamp_boundary
+  H def _kittify(tmp_path: Path, text: str | None) -> Path:
+        kittify = tmp_path / ".kittify"
+        kittify.mkdir()
+        if text is not None:
+            (kittify / "metadata.yaml").write_text(text, encoding="utf-8")
+        return kittify
+  H def _outcome(*, success: bool, drift: bool = False) -> UpgradeOutcome:
+        result = UpgradeResult(success=success, from_version="1.0.0", to_version="2.0.0", dry_run=False)
+        return UpgradeOutcome(result=result, drifted_paths=[Path("x")] if drift else [])
+  H def _bump(kittify: Path) -> None:
+        (kittify / "metadata.yaml").write_text(_BASE.replace("1.0.0", "2.0.0"), encoding="utf-8")
+def test_boundary_restores_when_the_settled_outcome_failed(tmp_path: Path) -> None:
+    kittify = _kittify(tmp_path, _BASE)
+    with version_stamp_boundary(kittify, dry_run=False) as settle:
+        _bump(kittify)
+        settle(_outcome(success=False))
+    assert (kittify / "metadata.yaml").read_text(encoding="utf-8") == _BASE
+
+######## U3 tests/integration/migration/test_doctor_rebuild_derived_pin_7210.py::::test_fix_rebuilds_lanes_with_the_derived_planning_commit
+DOC: #7210: ``doctor mission-state --fix`` rebuilds ``lanes.json`` with a derived planning commit.
+
+When the rebuild runs (the #4758 wedge: execution has begun and ``lanes.json`` is absent), no
+planning commit was ever recorded. Before #7210 the rebuild recorded the live target tip, which
+leaves the #6715 evidence window ``planning_commit..<tip>`` empty for every work package already
+committed. It now records the same base ``finalize-tasks`` derives: 
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.lanes.persistence import read_lanes_json
+  I from specify_cli.migration.mission_state import LANES_REBUILT_ACTION, LANES_REBUILT_PIN_UNSET_ACTION, LANES_REBUILT_WITH_TARGET_TIP_ACTION
+  H def _git(repo: Path, *args: str) -> str:
+        return subprocess.run(["git", *args], cwd=repo, check=True, capture_output=True, text=True).stdout.strip()
+  H def _wedged_mission(root: Path, *, commit_tasks: bool) -> tuple[Path, str]:
+        """A wedged ``lanes`` Mission; returns its directory and the commit before its WP task files."""
+        base = _init_repo(root)
+        feature_dir = root / "kitty-specs" / _SLUG
+        _write_meta(feature_dir, _SLUG)
+        _write_owned_wp_files(root, feature_dir / "tasks", ("WP01", "WP02"))
+        if commit_tasks:
+            _git(root, "add", "-A")
+            _git(root, "commit", "-q", "-m", "plan: add WP task files")
+            (root / "src" / "wp01" / "mod.py").write_text("x = 2\n", encoding="utf-8")
+            _git(root, "add", "-A")
+            _git(root, "commit", "-q", "-m", "WP01 implementation on the target")
+        _seed_wedged_events(feature_dir, _SLUG)
+        assert read_lanes_json(feature_dir) is None, "fixture precondition: no lanes.json before repair"
+        return feature_dir, base
+  H def _run_fix(root: Path, monkeypatch: pytest.MonkeyPatch) -> str:
+        monkeypatch.chdir(root)
+        result = CliRunner().invoke(app, ["mission-state", "--fix", "--allow-dirty", "--mission", _SLUG])
+        assert result.exit_code == 0, result.output
+        return result.output
+def test_fix_rebuilds_lanes_with_the_derived_planning_commit(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    root = tmp_path / "proj"
+    feature_dir, base = _wedged_mission(root, commit_tasks=True)
+    tip = _git(root, "rev-parse", "main")
+
+    output = _run_fix(root, monkeypatch)
+
+    lanes = read_lanes_json(feature_dir)
+    assert lanes is not None, output
+    assert lanes.planning_commit_sha == base, (
+        f"the rebuild must record the commit before the WP task files ({base}), not the live tip ({tip}); got {lanes.planning_commit_sha}"
+    )
+    assert LANES_REBUILT_WITH_TARGET_TIP_ACTION not in output
+    # #7297 item 1 / review N1: a pin the rebuild derived is marked, so a later plain finalize keeps it.
+    assert lanes.planning_commit_derived is True
+
+######## U4 tests/upgrade/test_upgrade_auto_commit_unit.py::::test_commit_skipped_on_detached_head
+DOC: Tests for upgrade auto-commit path filtering and commit wiring.
+  I import subprocess
+  I from pathlib import Path
+  I from specify_cli.upgrade import autocommit
+def test_commit_skipped_on_detached_head(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    """A detached-HEAD checkout has no branch to land the bookkeeping commit
+    on — never guess a ref; skip with a warning instead."""
+    monkeypatch.setattr(
+        autocommit,
+        "prepare_upgrade_commit_files",
+        lambda _checkout, baseline_paths: [Path(".kittify/metadata.yaml")],
+    )
+    monkeypatch.setattr(
+        autocommit,
+        "safe_commit",
+        lambda **_kw: (_ for _ in ()).throw(AssertionError("safe_commit must not run on detached HEAD")),
+    )
+    # `git branch --show-current` prints an empty line on detached HEAD.
+    monkeypatch.setattr(subprocess, "check_output", lambda *_a, **_kw: "\n")
+
+    committed, committed_paths, warning = autocommit.commit_touched_checkout(
+        checkout=tmp_path,
+        baseline_paths=set(),
+        from_version="3.2.3",
+        to_version="3.2.4",
+    )
+
+    assert committed is False
+    assert committed_paths == [".kittify/metadata.yaml"]
+    assert warning == autocommit.DETACHED_HEAD_WARNING
+
+######## U5 tests/specify_cli/compat/test_install_method.py::TestSourceBranch::test_source_detected_when_package_file_under_cwd_and_pyproject_exists
+DOC: Unit tests for detect_install_method (T013 — install-method branch coverage).
+
+Each test forces exactly one branch of the detection chain and asserts that
+the correct InstallMethod is returned.  All I/O is faked via injectable
+*executable* and *distribution_loader* arguments so no OS state is required.
+  I import sys
+  I from pathlib import Path
+  I from unittest.mock import MagicMock, patch
+  I import pytest
+  I from specify_cli.compat._detect.install_method import InstallMethod, detect_install_method
+  H def _loader_returning(installer: str | None, location: str | None = None):
+        """Return a distribution_loader callable that yields a mock dist."""
+    
+        def _load(package_name: str) -> Any:  # noqa: ARG001
+            return _make_dist(installer=installer, location=location)
+    
+        return _load
+    def test_source_detected_when_package_file_under_cwd_and_pyproject_exists(self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+        """If specify_cli.__file__ is under cwd and pyproject.toml exists → SOURCE."""
+        pkg_dir = tmp_path / "src" / "specify_cli"
+        pkg_dir.mkdir(parents=True)
+        (tmp_path / "pyproject.toml").write_text("[build-system]\n")
+
+        fake_module = MagicMock()
+        fake_module.__file__ = str(pkg_dir / "__init__.py")
+
+        # Single-key setitem: teardown restores only this entry, so modules
+        # first-imported in the window are not evicted from sys.modules (#89/#99).
+        monkeypatch.setitem(sys.modules, "specify_cli", fake_module)
+        with patch("specify_cli.compat._detect.install_method.Path.cwd", return_value=tmp_path):
+            result = detect_install_method(
+                executable="/usr/local/bin/python3",
+                distribution_loader=_loader_returning(None),
+            )
+        assert result == InstallMethod.SOURCE
+
+######## U6 tests/specify_cli/compat/test_detect_runtime.py::TestDetectRuntimeNonUvToolBranch::test_executable_is_sys_executable_for_non_uv_tool
+DOC: Direct tests for detect_runtime() (FR-017, FR-022).
+
+Covers:
+- CHK032 / NFR-001: detect_runtime() never raises even when internal probes fail.
+- SC-001: UV_TOOL install triggers exactly one UvReceiptReader.read_for_executable call.
+- Non-UV_TOOL branch: no receipt read; receipt/dir/python fields are None/empty.
+- safe_for_auto_upgrade derivation matches _SAFE_AUTO_UPGRADE_METHODS.
+- FR-022 retirement parity: detect_runtime().install_method equals
+  I import sys
+  I from unittest.mock import MagicMock
+  I import pytest
+  I import specify_cli.compat._adapters.uv_receipt as uv_mod
+  I import specify_cli.compat._detect.install_method as im_mod
+  I from specify_cli.compat._detect.install_method import InstallMethod, _SAFE_AUTO_UPGRADE_METHODS
+  I from specify_cli.compat._detect.runtime import InstalledCliRuntime, PackageSource, UvRequirement, detect_runtime
+    @pytest.mark.parametrize("method", _NON_UV_TOOL_METHODS)
+    def test_executable_is_sys_executable_for_non_uv_tool(
+        self, method: InstallMethod, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        monkeypatch.setattr(im_mod, "detect_install_method", lambda: method)
+        monkeypatch.setattr(
+            uv_mod.UvReceiptReader, "read_for_executable", MagicMock()
+        )
+
+        result = detect_runtime()
+        assert result.executable == sys.executable
+
+######## U7 tests/upgrade/test_upgrade_worktree_selection.py::::test_unknown_worktree_is_refused_before_any_write
+DOC: ``spec-kitty upgrade`` writes into a non-Mission worktree only when asked to (#7173).
+
+FR-007: a plain ``upgrade`` writes and commits into **no** non-Mission
+worktree under ``.worktrees/``. FR-008: ``--include-worktree PATH`` (repeatable)
+and ``--all-worktrees`` opt worktrees in; an unknown path, or ``--no-worktrees``
+combined with an opt-in flag, is refused with exit 2 before any write. FR-009:
+the normal preview and the normal output name every
+  H def _state(checkout: Path) -> tuple[str, bytes | None, str]:
+        return _head(checkout), _metadata_bytes(checkout), _git(checkout, "status", "--porcelain")
+  H def _output(result: subprocess.CompletedProcess[str]) -> str:
+        return (result.stdout or "") + (result.stderr or "")
+  H class _Fixture:
+        project: LanesProject
+        wip_a: Path
+        wip_b: Path
+    
+        @property
+        def lane(self) -> Path:
+            return next(iter(self.project.lane_worktrees.values()))
+    
+        def rel(self, worktree: Path) -> str:
+            return worktree.relative_to(self.project.repo).as_posix()
+    
+        def all_checkouts(self) -> list[Path]:
+            return [self.project.repo, self.lane, self.wip_a, self.wip_b]
+  H def fixture(tmp_path: Path) -> _Fixture:
+        project = build_older_version_lanes_project(tmp_path, topology="lanes", lanes=1)
+        wip_a = project.extra_worktree(branch=WIP_A)
+        wip_b = project.extra_worktree(branch=WIP_B)
+        return _Fixture(project=project, wip_a=wip_a, wip_b=wip_b)
+)
+def test_unknown_worktree_is_refused_before_any_write(fixture: _Fixture, opt_in: tuple[str, ...]) -> None:
+    fx = fixture
+    before = {checkout: _state(checkout) for checkout in fx.all_checkouts()}
+
+    result = fx.project.run("upgrade", "--yes", "--in-flight", "salvage", *opt_in)
+
+    assert result.returncode == 2, _output(result)
+    assert NOT_FOUND_CODE in _output(result)
+    assert {checkout: _state(checkout) for checkout in fx.all_checkouts()} == before
+
+######## U8 tests/integration/migration/test_wp03_advance_to_approval.py::::test_owned_review_base_refuses_on_orphaned_pin
+DOC: WP03 review rework — BLOCKER 1: recovered mission is CLI-advanceable.
+
+Mission ``canonical-state-recovery-01M2ZE3D`` / WP03.
+
+``spec.md``'s own acceptance test (the "Independent Test" for this mission):
+"Reproduce the #4758 wedge (finalize-tasks then move-task, no ``lanes.json``),
+run the repair command, then successfully advance the WP through approval --
+end to end, CLI only." The WP03 review (reviewer-renata, commit
+``66cfc08af3``) REJECTED th
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.cli.commands.agent.tasks import app as tasks_app
+  I from specify_cli.lanes.persistence import read_lanes_json
+  I from specify_cli.migration.mission_state import LANES_REBUILT_ACTION, repair_repo
+  H def _git(cwd: Path, *args: str) -> None:
+        subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True)
+  H def _build_wedged_repo(tmp_path: Path) -> tuple[Path, Path]:
+        """A real, committed git repo carrying the #4758 wedge.
+    
+        WP01's canonical event log is past ``planned`` (``claimed``) while
+        ``lanes.json`` is absent from disk -- the exact shape
+        ``specify_cli.lanes.persistence.is_execution_wedged`` detects and this
+        WP's ``doctor mission-state --fix`` repairs.
+        """
+        repo = tmp_path / "repo"
+        repo.mkdir()
+        _git(repo, "init", "-q", "-b", "main")
+        _git(repo, "config", "user.email", "wp03-e2e@spec-kitty.test")
+        _git(repo, "config", "user.name", "wp03 e2e")
+        (repo / ".kittify").mkdir()
+        (repo / ".kittify" / "config.yaml").write_text("agents:\n  available: [codex]\n", encoding="utf-8")
+        _git(repo, "add", ".")
+        _git(repo, "commit", "-qm", "seed repo")
+    
+        feature_dir = repo / "kitty-specs" / _MISSION_SLUG
+        tasks_dir = feature_dir / "tasks"
+        tasks_dir.mkdir(parents=True)
+        (feature_dir / "meta.json").write_text(
+            json.dumps(
+                {
+                    "mission_type": "software-dev",
+                    "mission_id": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+                    "mission_slug": _MISSION_SLUG,
+                    "target_branch": "main",
+  H def _rev_parse(repo: Path, ref: str) -> str:
+        return subprocess.run(
+            ["git", "rev-parse", ref],
+            cwd=repo,
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout.strip()
+def test_owned_review_base_refuses_on_orphaned_pin(tmp_path: Path) -> None:
+    """``_mt_resolve_owned_review_base`` raises ``OWNED_REVIEW_BASE_ORPHANED``
+    for a recorded pin that is present-but-unreachable from the target-branch
+    tip, and never reaches the ``resolve_commit``/merge-base diff logic below
+    that check (a dead base is never computed).
+    """
+    from types import SimpleNamespace
+
+    from mission_runtime import ActionContextError
+
+    from specify_cli.cli.commands.agent.tasks_move_task import (
+        _mt_resolve_owned_review_base,
+    )
+    from specify_cli.lanes.persistence import write_lanes_json
+
+    repo, feature_dir = _build_wedged_repo(tmp_path)
+    report = repair_repo(repo, mission=_MISSION_SLUG)
+    result = next(m for m in report.missions if m.mission_slug == _MISSION_SLUG)
+    assert result.status != "error", result.validation_errors
+
+    lanes = read_lanes_json(feature_dir)
+    assert lanes is not None
+
+    # Produce a commit object that still exists in the object store but is
+    # NOT an ancestor of main's tip: commit on a throwaway branch, capture
+    # its sha, then delete the branch. The loose object survives (no gc
+    # runs in this fixture), so `git cat-file -e` still finds it while
+    # `git merge-base --is-ancestor` correctly reports "not an ancestor" --
+    # exactly the ORPHANED shape (present, unreachable).
+    _git(repo, "checkout", "-qb", "throwaway")
+    (repo / "orphan.txt").write_text("orphaned content\n", encoding="utf-8")
+    _git(repo, "add", "orphan.txt")
+    _git(repo, "commit", "-qm", "orphaned planning commit candidate")
+    orphaned_sha = _rev_parse(repo, "HEAD")
+    _git(repo, "checkout", "-q", "main")
+    _git(repo, "branch", "-D", "throwaway")
+
+    # A real implementation commit ahead of HEAD, so a healthy pin would
+    # otherwise have something to diff -- proves the refusal is about
+    # classification, not merely "nothing to diff".
+    (repo / "src" / "wp01" / "mod.py").write_text("x = 2\n", encoding="utf-8")
+    _git(repo, "add", ".")
+    _git(repo, "commit", "-qm", "implement WP01")
+
+    lanes.planning_commit_sha = orphaned_sha
+    write_lanes_json(feature_dir, lanes)
+
+    st = SimpleNamespace(
+        owned=SimpleNamespace(owned_root=repo),
+        feature_dir=feature_dir,
+        main_repo_root=repo,
+        target_branch="main",
+    )
+
+    with pytest.raises(ActionContextError) as excinfo:
+        _mt_resolve_owned_review_base(st)
+    assert excinfo.value.code == "OWNED_REVIEW_BASE_ORPHANED"
+    assert orphaned_sha in str(excinfo.value)
+    assert "orphaned" in str(excinfo.value)
+    # The recovery hint -- not a generic re-run -- must be present.
+    assert "finalize-tasks --refresh-planning-commit --allow-orphaned" in str(excinfo.value)
+
+######## U9 tests/specify_cli/upgrade/test_upgrade_refuses_mission_checkout.py::::test_upgrade_is_refused_where_no_review_window_would_cover_it
+DOC: Where ``spec-kitty upgrade`` may commit (R-3; operator decision 2026-12-11 on #8041).
+
+An upgrade commits its migration churn onto the branch it runs on. The
+guarantee is contribution integrity and approval evidence: the commit must not
+land where no review covers it. #5457 already keeps upgrade out of the Mission
+worktrees it visits; this pins the rule for the checkout upgrade runs in.
+
+Scenario: a project a real ``init`` wrote, turned into one 
+  I from pathlib import Path
+  I from specify_cli.cli.commands.upgrade import upgrade
+  H def _upgrade(cwd: Path) -> Any:
+        app = typer.Typer(add_completion=False)
+        app.command()(upgrade)
+        with contextlib.chdir(cwd):
+            return CliRunner().invoke(app, ["--yes"], catch_exceptions=False)
+  H def _snapshot(checkout: Path) -> tuple[str, str]:
+        """HEAD and the working-tree status, ignored files included."""
+        return _git(checkout, "rev-parse", "HEAD"), _git(checkout, "status", "--porcelain", "--ignored", "--untracked-files=all")
+  H def _set_lanes(root: Path, slug: str, *lanes: tuple[str, str]) -> None:
+        """Record each work package's lane history (``planned`` up to the named lane) and commit it."""
+        from specify_cli.status.models import Lane, StatusEvent
+        from specify_cli.status.store import append_events_atomic
+    
+        chain = ["planned", "claimed", "in_progress", "for_review", "in_review", "approved"]
+        events: list[StatusEvent] = []
+        clock = 0
+        for wp_id, lane in lanes:
+            previous = "genesis"
+            for step in chain[: chain.index(lane) + 1]:
+                clock += 1
+                events.append(
+                    StatusEvent(
+                        event_id=f"01KZ{clock:022d}",
+                        mission_slug=slug,
+                        wp_id=wp_id,
+                        from_lane=Lane(previous),
+                        to_lane=Lane(step),
+                        at=f"2026-12-01T00:{clock // 60:02d}:{clock % 60:02d}+00:00",
+                        actor="test",
+                        force=False,
+                        execution_mode="direct_repo",
+                    )
+                )
+                previous = step
+        append_events_atomic(root / "kitty-specs" / slug, events)
+        _git(root, "add", "-A")
+  H def mission(project: Path) -> tuple[Path, str, str]:
+        """``project`` with a single_branch Mission whose branch is checked out in the root checkout."""
+        slug, branch = _create_mission(project)
+        _git(project, "add", "-A")
+        _git(project, "commit", "-q", "-m", "mission scaffold")
+        return project, slug, branch
+)
+def test_upgrade_is_refused_where_no_review_window_would_cover_it(
+    mission: tuple[Path, str, str], lanes: tuple[tuple[str, str], ...], named: str | None, reason: str
+) -> None:
+    root, slug, branch = mission
+    if lanes:
+        _set_lanes(root, slug, *lanes)
+    before = _snapshot(root)
+
+    result = _upgrade(root)
+
+    output = " ".join(result.output.split())
+    assert result.exit_code == 1, result.output
+    assert "UPGRADE_ON_MISSION_BRANCH" in output
+    assert reason in output
+    if named:
+        assert named in output
+    if reason != "LANE_MOVED_AFTER_APPROVAL":
+        assert "LANE_MOVED_AFTER_APPROVAL" not in output, "no approval applies, so the reason does not name it"
+    # The recovery consolidation accepts: upgrade on the primary branch, then merge it in.
+    for step in ("git switch main", "spec-kitty upgrade", f"git switch {branch}", "git merge main"):
+        assert step in output
+    assert _snapshot(root) == before, "a refused upgrade writes and commits nothing"
+
+######## U10 tests/upgrade/test_upgrade_carries_migration_untracks_5443.py::::test_only_ignored_present_non_baseline_deletions_are_the_migrations_untracks
+DOC: #5443 / FR-022 -- the upgrade commit carries the migration's own ``git rm --cached``.
+
+The collector (``migration_index_untracks``) and the commit it feeds must record a
+migration's own untrack of a committed, now-ignored file, or the file stays tracked
+and ignored at once. The end-to-end tests that drove this through ``spec-kitty
+upgrade --yes`` rode ``3.2.0rc35_kittify_runtime_git_hygiene``, removed with the
+migrations below the 3.2.7 upgrade f
+  I from pathlib import Path
+  I from tests.upgrade._legacy_upgrade_fixture import MARKED_COMMAND_FILE, build_legacy, git
+  H def _legacy(tmp_path: Path) -> tuple[Path, dict[str, str]]:
+        return build_legacy(tmp_path, agents=["claude"], gitignore=".kittify/workspaces/\n", home="warm", extra_files=_EXTRA)
+def test_only_ignored_present_non_baseline_deletions_are_the_migrations_untracks(tmp_path: Path) -> None:
+    """The collector keeps a staged deletion only when the file is on disk, now ignored, and was clean at baseline."""
+    from specify_cli.upgrade.autocommit import capture_upgrade_baseline, migration_index_untracks
+
+    project, env = _legacy(tmp_path)
+    git(project, env, "rm", "--cached", "-q", "--", "docs/old.md")  # operator's, before the run
+    baseline = capture_upgrade_baseline(project)
+    assert baseline is not None
+    # what a migration then does: untrack one ignored file, one not-ignored file, one file that is gone
+    (project / ".gitignore").write_text(".kittify/workspaces/\n.agents/skills/\n", encoding="utf-8")
+    git(project, env, "rm", "--cached", "-q", "--", _SKILL, "src/app.py")
+    git(project, env, "rm", "-q", "--", "kitty-specs/001-demo/meta.json")
+    assert migration_index_untracks(project, baseline) == [Path(_SKILL)]
+    assert migration_index_untracks(project, None) == []

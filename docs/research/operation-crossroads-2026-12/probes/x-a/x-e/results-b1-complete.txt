@@ -1,0 +1,75 @@
+
+=== j1
+  state                    function-body reached  272 /  525   distinct statements reached  175   | import-time sites  199 (their line executed: 190)
+  step                     function-body reached    7 /   30   distinct statements reached    7   | import-time sites   67 (their line executed: 66)
+  mission_type             function-body reached    1 /    2   distinct statements reached    1   | import-time sites   12 (their line executed: 11)
+  ALL strict               function-body reached  280 /  557   distinct statements reached  183   | import-time sites  278 (their line executed: 267)
+  state_wide (R1 extra)    function-body reached   16 /   49   distinct statements reached   15   | import-time sites   67 (their line executed: 59)
+  R2 alternative (the site's own line listed as executed): 210 / 525
+  R4 bound: reached and not behind and/or, a conditional expression, a comprehension, a lambda or a match pattern: 214 / 525
+  reached by every command but at most one (function bodies run at import): 29; commands tagged: 20
+  R6 denominators: state sites in files with any executed line 457; in files with a reached site 388
+  state, by module (reached/total): specify_cli/cli/commands 152/210, specify_cli/status 78/129, specify_cli/agent_utils 0/55, runtime/next 19/26, specify_cli/lanes 3/21, specify_cli/migration 3/14, specify_cli/orchestrator_api 0/14, specify_cli/coordination 6/13, mission_runtime/resolution.py 0/10, specify_cli/consolidation 4/10, specify_cli/core 2/7, specify_cli/tasks 2/4, specify_cli/review 1/3, specify_cli/acceptance 1/2, specify_cli/missions 0/2, specify_cli/workspace 0/2, mission_runtime/claim_commit.py 1/1, specify_cli/decisions 0/1, specify_cli/upgrade 0/1
+  ten files with most reached state sites:
+     45/ 64  specify_cli/status/wp_state.py
+     36/ 44  specify_cli/cli/commands/agent/tasks_status_cmd.py
+     21/ 23  specify_cli/cli/commands/agent/tasks_move_task.py
+     19/ 21  specify_cli/cli/commands/agent/workflow_executor.py
+     18/ 20  specify_cli/cli/commands/agent/tasks_move_task_executor.py
+     17/ 24  specify_cli/cli/commands/agent/tasks_move_task_hops.py
+     15/ 23  specify_cli/cli/commands/agent/tasks_transition_core.py
+     10/ 14  specify_cli/status/review_roles.py
+     10/ 26  specify_cli/status/work_package_lifecycle.py
+      7/  8  runtime/next/runtime_bridge_decision_mapping.py
+  state sites reached, per command (a site counts once per command that executed it):
+    agent tasks move-task 136; agent tasks status 80; agent action review 67; agent action implement 66; agent mission consolidate 66; next 59; accept 48; agent mission finalize-tasks 48; agent tasks mark-status 38; agent status lifecycle 35; review 32; mission-type add 29; bare 29; safe-commit 29; agent mission create 29; mission-type close 29; agent mission setup-plan 29; agent mission record-analysis 29; init 29; agent mission acceptance-verdict 29
+
+=== j1l_clean
+  state                    function-body reached  255 /  525   distinct statements reached  157   | import-time sites  199 (their line executed: 186)
+  step                     function-body reached    7 /   30   distinct statements reached    7   | import-time sites   67 (their line executed: 65)
+  mission_type             function-body reached    1 /    2   distinct statements reached    1   | import-time sites   12 (their line executed: 10)
+  ALL strict               function-body reached  263 /  557   distinct statements reached  165   | import-time sites  278 (their line executed: 261)
+  state_wide (R1 extra)    function-body reached   13 /   49   distinct statements reached   12   | import-time sites   67 (their line executed: 59)
+  R2 alternative (the site's own line listed as executed): 192 / 525
+  R4 bound: reached and not behind and/or, a conditional expression, a comprehension, a lambda or a match pattern: 201 / 525
+  reached by every command but at most one (function bodies run at import): 29; commands tagged: 16
+  R6 denominators: state sites in files with any executed line 450; in files with a reached site 368
+  state, by module (reached/total): specify_cli/cli/commands 152/210, specify_cli/status 76/129, specify_cli/agent_utils 0/55, runtime/next 0/26, specify_cli/lanes 5/21, specify_cli/migration 3/14, specify_cli/orchestrator_api 0/14, specify_cli/coordination 5/13, mission_runtime/resolution.py 1/10, specify_cli/consolidation 4/10, specify_cli/core 5/7, specify_cli/tasks 2/4, specify_cli/review 1/3, specify_cli/acceptance 1/2, specify_cli/missions 0/2, specify_cli/workspace 0/2, mission_runtime/claim_commit.py 0/1, specify_cli/decisions 0/1, specify_cli/upgrade 0/1
+  ten files with most reached state sites:
+     39/ 64  specify_cli/status/wp_state.py
+     35/ 44  specify_cli/cli/commands/agent/tasks_status_cmd.py
+     21/ 23  specify_cli/cli/commands/agent/tasks_move_task.py
+     19/ 21  specify_cli/cli/commands/agent/workflow_executor.py
+     18/ 20  specify_cli/cli/commands/agent/tasks_move_task_executor.py
+     17/ 24  specify_cli/cli/commands/agent/tasks_move_task_hops.py
+     15/ 23  specify_cli/cli/commands/agent/tasks_transition_core.py
+     14/ 26  specify_cli/status/work_package_lifecycle.py
+     10/ 14  specify_cli/status/review_roles.py
+      6/  6  specify_cli/cli/commands/agent/tasks_dependency_graph.py
+  state sites reached, per command (a site counts once per command that executed it):
+    agent tasks move-task 137; agent tasks status 79; agent action implement 73; agent mission consolidate 67; agent action review 66; accept 48; agent mission finalize-tasks 48; agent tasks mark-status 38; mission-type add 29; init 29; consolidate 29; agent mission acceptance-verdict 29; agent mission create 29; agent mission record-analysis 29; agent mission setup-plan 29; bare 29
+
+=== UNION(j1+j1l_clean)
+  state                    function-body reached  286 /  525   distinct statements reached  186   | import-time sites  199 (their line executed: 190)
+  step                     function-body reached    9 /   30   distinct statements reached    9   | import-time sites   67 (their line executed: 66)
+  mission_type             function-body reached    1 /    2   distinct statements reached    1   | import-time sites   12 (their line executed: 11)
+  ALL strict               function-body reached  296 /  557   distinct statements reached  196   | import-time sites  278 (their line executed: 267)
+  state_wide (R1 extra)    function-body reached   16 /   49   distinct statements reached   15   | import-time sites   67 (their line executed: 59)
+  R2 alternative (the site's own line listed as executed): 223 / 525
+  R4 bound: reached and not behind and/or, a conditional expression, a comprehension, a lambda or a match pattern: 223 / 525
+  reached by every command but at most one (function bodies run at import): 29; commands tagged: 21
+  R6 denominators: state sites in files with any executed line 457; in files with a reached site 390
+  state, by module (reached/total): specify_cli/cli/commands 154/210, specify_cli/status 82/129, specify_cli/agent_utils 0/55, runtime/next 19/26, specify_cli/lanes 7/21, specify_cli/migration 3/14, specify_cli/orchestrator_api 0/14, specify_cli/coordination 6/13, mission_runtime/resolution.py 1/10, specify_cli/consolidation 4/10, specify_cli/core 5/7, specify_cli/tasks 2/4, specify_cli/review 1/3, specify_cli/acceptance 1/2, specify_cli/missions 0/2, specify_cli/workspace 0/2, mission_runtime/claim_commit.py 1/1, specify_cli/decisions 0/1, specify_cli/upgrade 0/1
+  ten files with most reached state sites:
+     45/ 64  specify_cli/status/wp_state.py
+     36/ 44  specify_cli/cli/commands/agent/tasks_status_cmd.py
+     21/ 23  specify_cli/cli/commands/agent/tasks_move_task.py
+     19/ 21  specify_cli/cli/commands/agent/workflow_executor.py
+     18/ 20  specify_cli/cli/commands/agent/tasks_move_task_executor.py
+     17/ 24  specify_cli/cli/commands/agent/tasks_move_task_hops.py
+     15/ 23  specify_cli/cli/commands/agent/tasks_transition_core.py
+     14/ 26  specify_cli/status/work_package_lifecycle.py
+     10/ 14  specify_cli/status/review_roles.py
+      7/  8  runtime/next/runtime_bridge_decision_mapping.py
+  state sites reached, per command (a site counts once per command that executed it):
+    agent tasks move-task 138; agent tasks status 80; agent action implement 76; agent mission consolidate 68; agent action review 67; next 59; accept 48; agent mission finalize-tasks 48; agent tasks mark-status 38; agent status lifecycle 35; review 32; mission-type add 29; consolidate 29; agent mission record-analysis 29; bare 29; safe-commit 29; init 29; agent mission create 29; agent mission acceptance-verdict 29; mission-type close 29; agent mission setup-plan 29

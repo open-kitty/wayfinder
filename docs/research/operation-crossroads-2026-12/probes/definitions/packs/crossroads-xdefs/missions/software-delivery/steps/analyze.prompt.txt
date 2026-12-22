@@ -1,0 +1,5 @@
+# Analysis
+
+Cross-artifact consistency analysis, recorded as a current analysis report
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

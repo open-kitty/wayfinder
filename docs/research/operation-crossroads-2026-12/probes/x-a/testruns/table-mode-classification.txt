@@ -1,0 +1,72 @@
+# X-A measurement mode: classification of the 50 failing status tests
+
+Run: `XA_TABLE_FROM_DEFINITION=<pack work-package.lifecycle.yaml> pytest tests/status tests/specify_cli/status` on the changed copy.
+Result: 2,832 passed, 46 failed, 4 errors, 7 skipped. All 50 pass with the variable unset (they are in the first and second test runs).
+
+Classes: *refusal not declared* = the code refuses, the lifecycle file names no guard on that edge. *different condition named* = the file names
+`review-approved` or `review-ref` on a move out of `in_review`, where the code requires a structured review result; a legitimate verdict is refused,
+or refused for another stated reason, or a fixture that seeds such a verdict fails. *structure assumed* = the test asserts the implementing class.
+*aggregate* = a matrix over all rows, or a meta-test on that matrix.
+
+Assignment by test name and failing assertion line unless marked; nine were assertion read in the test source. Two assignments are the least certain:
+`TestBatchEmit::test_batch_infers_review_readiness_and_builds_evidence` and `test_t013_…[in_progress]`.
+
+| Class | Count |
+|---|---|
+| aggregate | 2 |
+| guarantee broken: different condition named | 23 |
+| guarantee broken: refusal not declared | 23 |
+| structure assumed | 2 |
+
+| Class | Test | Basis |
+|---|---|---|
+| aggregate | `tests/status/test_transitions.py::TestBehaviorPreservationParity::test_collapsed_matrix_catches_planted_row` | by name and assertion line |
+| aggregate | `tests/status/test_transitions.py::TestBehaviorPreservationParity::test_validate_transition_matches_baseline` | assertion read in the test source |
+| guarantee broken: different condition named | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[approved]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[done]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[in_progress]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/specify_cli/status/test_wp_state.py::TestTransitionMatrixEquivalence::test_all_allowed_pairs` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit.py::TestBatchEmit::test_batch_infers_review_readiness_and_builds_evidence` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit.py::TestReviewRefGuard::test_in_review_to_in_progress_requires_review_result` | assertion read in the test source |
+| guarantee broken: different condition named | `tests/status/test_emit_durability.py::TestT013EventAppendIsAuthoritative::test_durability_depends_on_the_append_not_on_a_tautology` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit_durability.py::TestT013EventAppendIsAuthoritative::test_review_result_transition_persists_via_event_append` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit_durability.py::TestT014DurabilityStructuralGuarantees::test_exactly_one_authoritative_append_per_recorded_verdict` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit_durability.py::TestT014DurabilityStructuralGuarantees::test_no_subprocess_call_is_made_while_the_durability_lock_is_held` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_emit_durability.py::test_two_concurrent_distinct_verdicts_are_both_durable` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_forced_rewind_requires_review_ref.py::test_blank_review_ref_is_refused_on_the_gated_family[approved-   ]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_forced_rewind_requires_review_ref.py::test_blank_review_ref_is_refused_on_the_gated_family[approved-]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_forced_rewind_requires_review_ref.py::test_pointer_carrying_gated_rewind_still_appends[approved]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_forced_rewind_requires_review_ref.py::test_pointerless_gated_rewind_is_refused_before_append[approved]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transition_pipeline.py::TestEventConstruction::test_build_receives_provenance_policy_review_result_and_identity` | assertion read in the test source |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_approved` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_approved_with_result` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_in_progress` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestLegalTransitions::test_legal_transition_accepted[in_review-approved-kwargs4]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestLegalTransitions::test_legal_transition_accepted[in_review-done-kwargs5]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_transitions.py::TestLegalTransitions::test_legal_transition_accepted[in_review-in_progress-kwargs6]` | by name and assertion line |
+| guarantee broken: different condition named | `tests/status/test_wp_state_force_free_contract.py::test_t013_in_review_rejection_needs_review_evidence_not_force[in_progress]` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_claimed_to_in_progress_workspace_required` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_for_review_to_in_review_actor_required` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_progress_to_planned_reason_required` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[blocked]` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[canceled]` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_in_review_outbound_requires_review_result[planned]` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestGuardEquivalence::test_planned_to_claimed_actor_required` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/specify_cli/status/test_wp_state.py::TestInReviewPromotion::test_in_review_outbound_all_require_review_result` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_emit.py::TestBatchShellLock::test_batch_claimed_to_in_progress_without_workspace_context_is_refused` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_emit.py::TestReasonGuard::test_in_progress_to_planned_requires_reason` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_review_claim_role_aware.py::test_validate_transition_still_requires_actor` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transition_pipeline.py::TestDefaultWorkspaceContextKnob::test_false_refuses_claimed_to_in_progress_without_a_context` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transition_pipeline.py::TestWireReviewRefDerivation::test_a_disagreeing_supplied_pointer_still_fails_the_consistency_rule` | assertion read in the test source |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_actor_required_for_claim` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_actor_required_for_claim_empty_string` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_in_review_evidence_must_match_result` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_in_review_review_ref_must_match_result` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_reason_required_for_abandon` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_planned` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_planned_empty_reference_rejected` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_review_result_for_in_review_to_planned_empty_reviewer_rejected` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_transitions.py::TestGuardConditions::test_workspace_context_required_for_claimed_to_in_progress` | by name and assertion line |
+| guarantee broken: refusal not declared | `tests/status/test_wp_state_force_free_contract.py::test_t013_in_review_rejection_needs_review_evidence_not_force[planned]` | by name and assertion line |
+| structure assumed | `tests/specify_cli/status/test_wp_state.py::TestInReviewPromotion::test_doing_alias_resolves_to_in_progress` | assertion read in the test source |
+| structure assumed | `tests/specify_cli/status/test_wp_state.py::TestInReviewPromotion::test_in_review_is_first_class_lane` | assertion read in the test source |

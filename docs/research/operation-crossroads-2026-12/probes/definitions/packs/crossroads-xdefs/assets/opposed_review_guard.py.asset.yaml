@@ -1,0 +1,8 @@
+id: opposed-review-guard
+mime: text/x-python
+path: opposed_review_guard.py
+title: Opposed review recorded (guard/1)
+executable:
+  runtime: python
+  min_version: '3.11'
+  entry: opposed_review_guard.py

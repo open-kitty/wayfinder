@@ -1,0 +1,12 @@
+kernel.event_log_append                                    7 modules    2005 lines
+kernel.locks                                               5 modules    1363 lines
+runtime.next.mission_definition                            5 modules    1386 lines
+specify_cli.core.governance_provider                       3 modules     539 lines
+specify_cli.core.charter_provider                          7 modules    2255 lines
+specify_cli.git.destructive_guard                         16 modules    5653 lines
+specify_cli.git.ref_advance                               14 modules    4115 lines
+specify_cli.invocation.writer                             13 modules    3380 lines
+UNION                                                     34 modules   10984 lines
+   specify_cli.git                            3   2777
+   kernel.git                                 8   2259
+   runtime.next                               2   1199

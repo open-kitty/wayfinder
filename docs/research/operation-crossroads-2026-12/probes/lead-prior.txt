@@ -1,0 +1,59 @@
+# The lead's leaning before reading either advocate
+
+Written 21 December 2026, about 22:30 UTC, after all four traces and all four experiments
+returned and before either advocate reported. Kept so the comparison can say whether the
+advocates moved the lead, and in which direction. It is not a conclusion.
+
+## What I think the evidence shows, before argument
+
+1. The choice is narrower than "evolve Core or rebuild it". By the inventory, most assets get
+   the same disposition either way. The choice is about where the *executor of a supplied
+   lifecycle* lives: inside the incumbent's status and `next` machinery, or beside it.
+2. X-A and X-B met the same three walls: released Events refuses open state names on every
+   durable path; Charter's contract cannot bind a lifecycle to a Mission Type; the control
+   (software delivery as a definition) is incomplete, and 46 tests say what it must add.
+   Those three are prior to either option and belong to neither.
+3. X-A's result reads to me as: the *seam* is narrow, the *dependence* is wide. A supplied
+   lifecycle ran beside the nine-lane machine, with 835 sites still deciding by name. X-A's
+   own author calls it "a parallel path, not an evolved one". So the cheapest "evolution"
+   is, in structure, a second executor inside the first one's process.
+4. X-B's result reads to me as: a generic executor is small, and the lifecycle-bearing parts
+   of Core's capital come across as tests and knowledge, not as code. The parts that do come
+   across as code are low (locked append, git safety, the definition reader, the governance
+   seam) and do not need the executor.
+5. What is strong in Core is strong for software delivery in git: consolidation's
+   refuse-before-change and verify-before-delete, the write discipline, recovery. Nothing in
+   the evidence says a successor should redo those; nothing says they must be touched to
+   introduce a definition-driven executor either.
+
+## My leaning, and how firm
+
+A third arrangement, not A or B as the commission words them: keep the incumbent as the
+software-delivery executor it is, change it as little as possible, and introduce the
+definition-driven executor beside it as a separate small component over recovered low-level
+parts, proving itself on undertakings the incumbent cannot run (research, retirement, Ops
+with a place) before software delivery is ever moved onto it. In the commission's terms that
+is nearer B for the executor and nearer A for everything else.
+
+Firmness: moderate. I hold it mainly on X-A's "parallel path" observation and the inventory's
+"ten assets" observation, both from delegates of this session.
+
+## Where I expect to be wrong, and what would show it
+
+- **Novelty.** I ran X-B first and it worked; a scratch executor that handles three happy
+  paths says little about year two. Advocate A should press this.
+- **Two executors is a cost I may be underweighting**: two status stores, two boards, two
+  machine interfaces, users asked which one runs their work. If Advocate A shows the
+  incumbent's record, board and interface can carry a supplied lifecycle with a bounded
+  change, the "beside" arrangement loses its main reason.
+- **I may be reading X-A's 835 as a wall when it is a list.** If most of those sites are
+  presentation and can be made lifecycle-aware mechanically, evolution is cheaper than it looks.
+- **Continuity.** 59 open Missions and every user are on the incumbent. An arrangement that
+  never moves software delivery leaves D8 unmet for the only undertaking type in real use
+  (97.3% of recorded Missions).
+- **The Architect's rulings.** D8 says Core is to be "a non-preconfigured FSM loop". A second
+  component may or may not be "Core". That is the Architect's to say, not mine.
+
+The Operator's instruction (21 Dec, 21:28 UTC) bears on this: "must not prematurely commit us
+to repairing the surviving implementation"; "establish what is worth keeping". I read it as
+neutral between the options and as ruling out one shape of A (repair as the plan).

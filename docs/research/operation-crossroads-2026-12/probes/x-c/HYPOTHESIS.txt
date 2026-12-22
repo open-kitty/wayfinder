@@ -1,0 +1,31 @@
+# X-C (Events side) — written before the first run
+
+Start: 2026-12-21 13:39 UTC. Budget: 60 minutes, hard stop 14:39 UTC.
+
+Hypothesis: "Released Events can record progression facts for a lifecycle whose states and
+moves are not the incumbent's, with its record-level guarantees intact."
+
+Uncertainty retired: whether an executor that runs a non-incumbent lifecycle (the
+architectural-research one: proposed -> investigating -> challenged -> accepted | rejected,
+with a challenged -> investigating loop) can use the released Events package as its ledger,
+or whether Events' closed lane list and edge table refuse or distort such facts.
+
+Exit criteria, fixed in advance:
+- CONFIRMED if, through a public Events API of the released package (12.0.0, what Core main
+  and the Saving Grace branch lock), every fact of a research work unit's progression can be
+  (a) appended, (b) read back unchanged, (c) folded to the current state by an Events
+  reducer or by a trivial fold over an Events ordering primitive, and (d) duplicates, a
+  missing predecessor and two competing writes are handled by Events' own code in the way it
+  handles them for incumbent lanes.
+- REFUTED if every public append/validate/reduce entry point that carries state names refuses
+  the non-incumbent names or silently rewrites them, and no lifecycle-neutral entry point
+  carries a state transition.
+- PARTIAL (reported as such) if facts can be appended and read through a lifecycle-neutral
+  path but some record-level guarantees (continuity, duplicate handling) are only implemented
+  inside the lane-typed path.
+- INCONCLUSIVE if the budget ends before (a)-(d) are each observed.
+
+Safe-to-fail: own virtualenvs under this directory; nothing installed over the instrument;
+no repository touched. Secondary run, labelled separately: the unreleased checkout
+(174aec1, pyproject 13.0.0) copied to scratch, to see whether the interim correction changes
+the answer.

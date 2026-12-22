@@ -1,0 +1,12 @@
+Own copy of ../definitions/resolved/software-delivery.definition.json. Changes, all in the extension layer:
+- progression.transitions: ADDED {from: review, to: implement, event: changes_requested, when: {any_work_unit_in: ['planned', 'claimed', 'in_progress', 'blocked']}}
+- progression.transitions[review -> accept]: ADDED when: {work_units_in: [approved, done, canceled]}
+- steps.review.completes_when.work_units_in: ADDED in_progress, planned
+- decomposition.dependencies_from (prose): REMOVED
+- decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}
+- steps.implement.completes_when: work_units_in RENAMED work_units_in_or_waiting (same states)
+- steps.accept.completes_when.work_units_in: ADDED planned
+- progression.transitions[review -> implement].when: any_work_unit_in RENAMED any_ready_work_unit_in
+- progression.transitions[review -> accept].when: work_units_in RENAMED work_units_in_or_waiting
+- progression.transitions[accept -> end]: ADDED when: {work_units_in: [done, canceled]}
+- progression.transitions: ADDED {from: accept, to: implement, event: next_wave, when: {any_work_unit_in: [planned]}}

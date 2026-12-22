@@ -1,0 +1,137 @@
+[
+ {
+  "file": "tests/acceptance/charter_pack_cutover/_effective_set.py",
+  "kind": "subject_deleted",
+  "subject": "charter-pack cutover (Mission charter-pack-cutover-01M491G6): charter.activation, the charter packs and their CLI",
+  "reason": "measured a project's effective charter set (NFR-001) through the deleted activation engine; no charter set is resolved in Core",
+  "work_package": "landing review"
+ },
+ {
+  "file": "tests/charter/__init__.py",
+  "kind": "subject_deleted",
+  "subject": "charter",
+  "reason": "tests of the deleted governance package src/charter (test package support)"
+ },
+ {
+  "file": "tests/retrospective/test_policy.py",
+  "test": "TestMalformedInput::test_non_utf8_charter_md_raises_policy_resolution_error",
+  "kind": "retired",
+  "subject": "retrospective policy overrides from charter and config",
+  "reason": "Core applies its default retrospective policy and reads no governance file for it until a provider answers (Mission core-consumes-only R-11, WP02); the charter/config override, precedence-delegation and malformed-governance-input cases have no behaviour left.",
+  "work_package": "WP03"
+ },
+ {
+  "file": "tests/charter_offering/mission_step_contracts/test_repository.py",
+  "kind": "subject_deleted",
+  "subject": "charter.offering.missions",
+  "reason": "tests of the deleted doctrine offering src/charter/offering"
+ },
+ {
+  "file": "tests/charter/activation/test_load_requirement_kinds.py",
+  "kind": "subject_deleted",
+  "subject": "charter.activation.manifest_loader, charter.offering.missions, kernel.charter_pack_paths",
+  "reason": "tests of the deleted governance package src/charter"
+ },
+ {
+  "file": "tests/specify_cli/tool_surface/providers/test_managed_skills.py",
+  "test": "test_managed_provisioning_shared_update_preserves_unknown_and_unselected",
+  "kind": "retired",
+  "subject": "mission-type activation provisioning in the paired skill/command owners",
+  "reason": "mission-type provisioning (charter.activation.compiler) ended with the governance package; the command owner admits no projected input. The shared-parent composition guarantees stay tested without it",
+  "work_package": "WP03"
+ },
+ {
+  "file": "tests/charter_offering/fixtures/mission/invalid/invalid-agent-profile-pattern.yaml",
+  "kind": "subject_deleted",
+  "subject": "charter.offering",
+  "reason": "tests of the deleted doctrine offering src/charter/offering (fixture or data file of those tests)"
+ },
+ {
+  "file": "tests/charter_offering/fixtures/org_pack_template_asset/duplicate_asset_pack_b/drg/fragment.yaml",
+  "kind": "subject_deleted",
+  "subject": "charter.offering",
+  "reason": "tests of the deleted doctrine offering src/charter/offering (fixture or data file of those tests)"
+ },
+ {
+  "file": "tests/charter/test_section_selector_graceful_degrade.py",
+  "kind": "subject_deleted",
+  "subject": "charter.activation.context, charter.activation.context_renderers",
+  "reason": "tests of the deleted governance package src/charter"
+ },
+ {
+  "file": "tests/charter/fixtures/synthesizer/tactic/biased-generic-tactic/f1b5d4c7f2d3.tactic.yaml",
+  "kind": "subject_deleted",
+  "subject": "charter",
+  "reason": "tests of the deleted governance package src/charter (fixture or data file of those tests)"
+ },
+ {
+  "file": "tests/cli/test_charter_list_required_in_force_6417.py",
+  "kind": "retired",
+  "subject": "charter CLI subcommands other than context (removed_commands.json)",
+  "reason": "covered a charter subcommand pinned as removed (activate/deactivate/interview/generate/synthesize/status/pack/org/mission-type/bundle/lint/...); the group keeps only the provider-backed context (FR-012, WP08)",
+  "work_package": "WP03"
+ },
+ {
+  "file": "tests/specify_cli/upgrade/migrations/test_heal_provenance.py",
+  "kind": "retired",
+  "subject": "specify_cli.upgrade.migrations.m_3_2_7_heal_provenance_paths",
+  "reason": "pinned the heal of charter.yaml / agent-profile manifest source paths; retired (governance-only effect, WP04 census) with doctor provenance",
+  "work_package": "WP04"
+ },
+ {
+  "file": "tests/architectural/test_issue_matrix_json_migration_completeness.py",
+  "test": "test_glossary_pack_names_the_json_artifact",
+  "kind": "subject_deleted",
+  "subject": "packs/built-in/glossary_packs/spec-kitty-core.glossary-pack.yaml",
+  "reason": "Guarantee: the built-in glossary pack named issue-matrix.json. Consumers: none; Core no longer pins or ships the built-in pack (core-consumes-only-01MA3P9W), so the file is gone and the test read a missing path. Consequence: retired; glossary content is Open Packs' concern.",
+  "work_package": "pre-PR review"
+ },
+ {
+  "file": "tests/next/test_next_command_integration.py",
+  "kind": "retired",
+  "reason": "Ruling (c), 20 December 2026: the runtime decision-input mechanism is retired for 4.0.0. The --answer option, the requires_inputs step and the decision_required kind are deleted; one of the 21 known reds.",
+  "subject": "spec-kitty next --answer and the decision_required result of a requires_inputs step",
+  "test": "TestNextCommandAnswerJSON::test_answer_json_single_document",
+  "work_package": "WP05"
+ },
+ {
+  "file": "tests/charter/test_directive_003_implement_to_review.py",
+  "kind": "subject_deleted",
+  "subject": "charter.activation._drg_helpers, charter.activation.context, charter.offering.drg",
+  "reason": "tests of the deleted governance package src/charter"
+ },
+ {
+  "file": "tests/next/test_internal_runtime_units.py",
+  "kind": "retired",
+  "reason": "Ruling (c), 20 December 2026: the runtime decision-input mechanism is retired for 4.0.0. Deleted with the runtime decision-input mechanism (audit steps, requires_inputs, significance and RACI evaluation).",
+  "subject": "runtime.next._internal_runtime.significance (audit significance bands, hard triggers, overrides)",
+  "test": "test_validate_dimension_scores_rejects_unknown_dim",
+  "work_package": "WP05"
+ },
+ {
+  "file": "tests/charter/test_context_token_budget.py",
+  "kind": "subject_deleted",
+  "subject": "charter.activation.context, charter.activation.context_renderers, charter.activation.profile_resolution, charter.offering.agent_profiles",
+  "reason": "tests of the deleted governance package src/charter"
+ },
+ {
+  "file": "tests/unit/mission_loader/test_command.py",
+  "kind": "retired",
+  "subject": "discovery-based custom mission loader (validator, registry, contract synthesis, retrospective marker)",
+  "reason": "mission run starts only from the definition the Mission recorded at create (FR-003); discovery by key across tiers, its validator, registry and contract synthesis are deleted (tests/unit/mission_loader/test_command.py covers the new command)",
+  "work_package": "WP02"
+ },
+ {
+  "file": "tests/scenarios/charter/governance-in-force/governance-in-force.feature",
+  "kind": "retired",
+  "subject": "charter offering: the governance in force is what I chose (PR-CHARTER-GOVERNANCE-001..003, 3 scenarios)",
+  "reason": "FR-001 (retired functionality): the Background drives `charter interview`/`generate`/`synthesize`, and the Acts drive `charter list` and `doctor charter-packs`, all removed with Core's local governance (removed_commands.json). The promises (PROMISES.md, deleted with the suite) state Charter-offering guarantees whose code (src/charter) left Core; they belong to the Charter offering now. No absorption-ledger row names this file.",
+  "work_package": "WP05"
+ },
+ {
+  "file": "tests/charter/packs/test_pack_validator.py",
+  "kind": "subject_deleted",
+  "subject": "charter.offering.artifact_kinds, charter.offering.drg, charter.offering.pack_paths, charter.offering.packs",
+  "reason": "tests of the deleted governance package src/charter"
+ }
+]

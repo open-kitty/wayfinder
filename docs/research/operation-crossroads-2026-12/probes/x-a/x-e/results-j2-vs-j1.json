@@ -1,0 +1,10 @@
+{
+"j2_reached":187,
+"j2_total":527,
+"j1_reached":272,
+"both":176,
+"missed":96,
+"extra":9,
+"missed_per_command":{"next":19,"agent tasks move-task":19,"agent action implement":26,"agent mission consolidate":21,"accept":9,"agent action review":21,"agent tasks mark-status":2,"agent tasks status":5,"agent mission finalize-tasks":2},
+"missed_by_file":{"specify_cli/status/wp_state.py":16,"specify_cli/cli/commands/agent/tasks_move_task_hops.py":2,"specify_cli/status/work_package_lifecycle.py":10,"specify_cli/migration/backfill_runtime_state.py":3,"runtime/next/committed_authority.py":2,"specify_cli/cli/commands/agent/workflow_executor.py":16,"specify_cli/core/worktree_topology.py":1,"runtime/next/runtime_bridge_decision_mapping.py":6,"specify_cli/cli/commands/agent/tasks_mark_status.py":2,"specify_cli/cli/commands/agent/tasks_move_task_gates.py":2,"specify_cli/lanes/implement_support.py":3,"specify_cli/cli/commands/agent/tasks_move_task_executor.py":1,"specify_cli/cli/commands/agent/tasks_status_cmd.py":4,"specify_cli/consolidation/done_bookkeeping.py":3,"specify_cli/status/review_roles.py":5,"specify_cli/cli/commands/agent/tasks_dependency_graph.py":3,"runtime/next/discovery.py":4,"specify_cli/tasks/issue_matrix_approval.py":2,"specify_cli/consolidation/preflight.py":1,"specify_cli/review/wp_range.py":1,"specify_cli/coordination/status_transition.py":2,"specify_cli/cli/commands/agent/tasks_transition_core.py":1,"specify_cli/core/dependency_graph.py":1,"specify_cli/coordination/coherence.py":1,"runtime/next/decision.py":1,"mission_runtime/claim_commit.py":1,"specify_cli/cli/commands/agent/tasks_parsing_validation.py":1,"specify_cli/coordination/status_service.py":1}
+}

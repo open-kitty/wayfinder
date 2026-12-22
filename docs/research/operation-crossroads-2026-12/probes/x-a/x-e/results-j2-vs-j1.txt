@@ -1,0 +1,48 @@
+journey 2 (research, changed copy): state function-body reached 187 / 527
+  sites present only in the changed copy: 2 (reached: 2); only in B1: 0
+journey 1 reached 272; of those journey 2 also reached 176, did not reach 96; journey 2 reached 9 that journey 1 did not
+journey 2 commands: ['accept', 'agent action review', 'agent mission accept', 'agent mission create', 'agent mission finalize-tasks', 'agent status validate', 'agent tasks move-task', 'agent tasks status', 'bare', 'consolidate', 'init', 'next', 'orchestrator-api list-ready', 'orchestrator-api mission-state', 'review']
+
+missed sites by the journey-1 command that executed them (a site counts under each such command):
+    26  agent action implement             (journey 2 never ran it)
+    21  agent mission consolidate          (journey 2 never ran it)
+    21  agent action review                (journey 2 ran this command)
+    19  next                               (journey 2 ran this command)
+    19  agent tasks move-task              (journey 2 ran this command)
+     9  accept                             (journey 2 ran this command)
+     5  agent tasks status                 (journey 2 ran this command)
+     2  agent tasks mark-status            (journey 2 never ran it)
+     2  agent mission finalize-tasks       (journey 2 ran this command)
+
+missed sites by the exact set of journey-1 commands:
+    20  agent action implement
+    19  next
+    15  agent action review
+    13  agent tasks move-task
+     7  agent mission consolidate
+     6  accept + agent mission consolidate
+     5  3 commands
+     4  agent tasks status
+     2  agent action implement + agent action review
+     2  agent tasks mark-status
+     1  6 commands
+     1  5 commands
+     1  agent mission consolidate + agent tasks move-task
+
+missed sites by file:
+    16  specify_cli/status/wp_state.py
+    16  specify_cli/cli/commands/agent/workflow_executor.py
+    10  specify_cli/status/work_package_lifecycle.py
+     6  runtime/next/runtime_bridge_decision_mapping.py
+     5  specify_cli/status/review_roles.py
+     4  specify_cli/cli/commands/agent/tasks_status_cmd.py
+     4  runtime/next/discovery.py
+     3  specify_cli/migration/backfill_runtime_state.py
+     3  specify_cli/lanes/implement_support.py
+     3  specify_cli/consolidation/done_bookkeeping.py
+     3  specify_cli/cli/commands/agent/tasks_dependency_graph.py
+     2  specify_cli/cli/commands/agent/tasks_move_task_hops.py
+     2  runtime/next/committed_authority.py
+     2  specify_cli/cli/commands/agent/tasks_mark_status.py
+
+journey 2: state sites reached per command: agent tasks move-task 121; agent tasks status 77; agent mission finalize-tasks 47; next 41; agent mission accept 39; accept 39; agent action review 38; agent status validate 34; orchestrator-api list-ready 34; orchestrator-api mission-state 33; review 32; init 29; consolidate 29; agent mission create 29; bare 29

@@ -1,0 +1,115 @@
+x_schema: crossroads-d8-extension/0
+extends: mission_type:software-delivery
+note: Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.
+work_unit_lifecycle:
+  standing: 'ADR-0089 decision 1 (accepted, not built): work_package_lifecycle'
+  unit_noun: work package
+  lifecycle: work-package
+decomposition:
+  standing: no Charter decision
+  created_by_step: tasks
+  one_unit_per:
+    artifact_key: output.tasks.per_wp
+    path_pattern: tasks/WP*.md
+  dependencies_from: unit front matter key 'dependencies' (a list of unit ids)
+  initial_state_recorded_by: tasks-finalize
+progression:
+  standing: ADR-0050 decisions 8-11 (accepted, not built); list order alone is contract-valid
+  initial: discovery
+  transitions:
+  - from: discovery
+    to: specify
+  - from: specify
+    to: plan
+  - from: plan
+    to: tasks
+  - from: tasks
+    to: analyze
+  - from: analyze
+    to: implement
+  - from: implement
+    to: review
+  - from: review
+    to: accept
+  - from: accept
+    to: end
+    event: accepted
+steps:
+  implement:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: planned
+      to: claimed
+    - from: claimed
+      to: in_progress
+    - from: blocked
+      to: in_progress
+    - from: in_progress
+      to: for_review
+    completes_when:
+      work_units_in:
+      - for_review
+      - in_review
+      - approved
+      - done
+      - canceled
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+      needs_capability:
+      - isolated-workspace
+  review:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: for_review
+      to: in_review
+    - from: in_review
+      to: approved
+    - from: in_review
+      to: in_progress
+    - from: in_review
+      to: planned
+    completes_when:
+      work_units_in:
+      - approved
+      - done
+      - canceled
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+  accept:
+    work_unit_moves:
+    - from: approved
+      to: done
+    completes_when:
+      work_units_in:
+      - done
+      - canceled
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: mission
+      needs_capability:
+      - consolidation
+terminal_outcomes:
+  standing: ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling
+  work_unit:
+    done: complete
+    canceled: abandoned
+  undertaking:
+  - id: merged
+    meaning: the accepted contribution is consolidated into the target line
+  - id: cancelled
+    meaning: abandoned before acceptance
+completion:
+  standing: no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)
+  all_of:
+  - work_units_in:
+    - done
+    - canceled
+  - at_least_one_work_unit_in:
+    - done
+  - step_reached: end
+  outcome_when_met: merged

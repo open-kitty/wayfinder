@@ -1,0 +1,5 @@
+# Specification
+
+Define user scenarios and acceptance criteria
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

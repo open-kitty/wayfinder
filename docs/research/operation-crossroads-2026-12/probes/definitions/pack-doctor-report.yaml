@@ -1,0 +1,26 @@
+tool:
+  name: pack-doctor
+  version: 0.1.0-rc.7
+inputs:
+  packs:
+    - definitions/packs/crossroads-xdefs
+  options:
+    full: true
+    round_trip: true
+checks:
+  - PACK
+  - CLOSURE
+  - REFERENCES
+  - RELATIONS
+  - ROUND_TRIP
+packs:
+  - name: crossroads-xdefs
+    level: project
+    path: definitions/packs/crossroads-xdefs
+problems: []
+summary:
+  packs: 1
+  violations: 0
+  warnings: 0
+  notices: 0
+  exit_code: 0

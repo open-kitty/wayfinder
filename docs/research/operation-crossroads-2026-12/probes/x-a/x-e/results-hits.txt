@@ -1,0 +1,10 @@
+processes with hit files: 124; commands: 22
+state function-body sites: 525 = Lane.X 509 + string literals 16
+Lane.X sites: statement executed (line coverage) 279; expression EVALUATED (instrumented) 264
+  evaluated but statement not listed by coverage: 2; statement executed but never evaluated: 17
+  evaluated by every command but at most one (import-time): 29
+string-literal sites (not instrumented): statement executed 7; own line listed 7
+BEST FIGURE: evaluated Lane.X + literal sites by statement = 271 / 525  (51.6%);  with literal sites by own line = 271
+  without the import-time ones: 242
+module/class-level Lane.X sites: 106; evaluated: 105
+evaluated Lane.X by module: {'specify_cli/cli/commands': 140, 'specify_cli/status': 82, 'runtime/next': 14, 'specify_cli/lanes': 7, 'specify_cli/coordination': 6, 'specify_cli/core': 5, 'specify_cli/consolidation': 2, 'specify_cli/migration': 2, 'specify_cli/tasks': 2, 'mission_runtime/claim_commit.py': 1, 'mission_runtime/resolution.py': 1, 'specify_cli/review': 1, 'specify_cli/workspace': 1}

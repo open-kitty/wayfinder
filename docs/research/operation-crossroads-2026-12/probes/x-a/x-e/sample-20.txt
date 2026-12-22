@@ -1,0 +1,57 @@
+specify_cli/cli/commands/agent/mission_finalize_planning_pin.py:133 [_execution_has_begun] GENESIS sure=False cmds=1:agent mission finalize-tasks
+      if any(Lane(state.get("lane", Lane.GENESIS)) != Lane.PLANNED for state in work_packages.values()):
+specify_cli/cli/commands/agent/tasks_move_task.py:561 [_mt_guard_planned_boundary_lanes] PLANNED sure=False cmds=1:agent tasks move-task
+      if st.old_lane != Lane.PLANNED or st.target_lane == Lane.PLANNED:
+specify_cli/status/work_package_lifecycle.py:409 [start_implementation_status] IN_PROGRESS sure=True cmds=1:agent action implement
+      events = emit_status_transition_batch_transactional(
+      [
+      TransitionRequest(
+      feature_dir=feature_dir,
+specify_cli/cli/commands/agent/tasks_mark_status.py:117 [_requested_subtask_value] PLANNED sure=False cmds=1:agent tasks mark-status
+      return Lane.DONE if resolved == "done" else Lane.PLANNED
+specify_cli/cli/commands/agent/tasks_status_cmd.py:708 [_st_render_board] FOR_REVIEW sure=True cmds=1:agent tasks status
+      table.add_row(
+      f"[bold]{len(by_lane[Lane.PLANNED])} WPs[/bold]",
+      f"[bold]{len(display_in_progress)} WPs[/bold]",
+      f"[bold]{len(by_lane[Lane.FOR_REVIEW])} WPs[/bold]",
+specify_cli/cli/commands/agent/tasks_status_cmd.py:709 [_st_render_board] APPROVED sure=True cmds=1:agent tasks status
+      table.add_row(
+      f"[bold]{len(by_lane[Lane.PLANNED])} WPs[/bold]",
+      f"[bold]{len(display_in_progress)} WPs[/bold]",
+      f"[bold]{len(by_lane[Lane.FOR_REVIEW])} WPs[/bold]",
+specify_cli/cli/commands/agent/tasks_move_task_executor.py:589 [_mt_emit_runtime_state] PLANNED sure=False cmds=1:agent tasks move-task
+      if ownership.get("agent") and _mt_hands_back_work(st) and st.target_lane != Lane.PLANNED:
+specify_cli/cli/commands/agent/tasks_dependency_graph.py:80 [_refresh_route] DONE sure=True cmds=1:agent tasks move-task
+      if resolve_lane_alias(lane_state) in (Lane.APPROVED, Lane.DONE):
+specify_cli/cli/commands/agent/tasks_status_cmd.py:511 [_st_load_work_packages] GENESIS sure=False cmds=1:agent tasks status
+      lane_source = (row_lane if row_lane and row_lane != Lane.UNINITIALIZED else str(Lane.GENESIS)) if committed_authoritative else row_lane or str(Lane.GE
+specify_cli/cli/commands/agent/tasks_status_view.py:212 [build_status_view] CLAIMED sure=True cmds=1:agent tasks status
+      in_progress_count = (
+      len(lanes[Lane.CLAIMED])
+specify_cli/status/wp_state.py:483 [InProgressState.allowed_targets] PLANNED sure=True cmds=21:accept,agent action implement,agent action review
+      return frozenset(
+      {
+      Lane.FOR_REVIEW,
+      Lane.APPROVED,
+specify_cli/status/wp_state.py:559 [InReviewState.allowed_targets] APPROVED sure=True cmds=21:accept,agent action implement,agent action review
+      return frozenset(
+      {
+      Lane.APPROVED,
+specify_cli/cli/commands/agent/tasks_status_cmd.py:690 [_st_render_board] IN_PROGRESS sure=True cmds=1:agent tasks status
+      display_columns = [
+      (Lane.PLANNED, by_lane[Lane.PLANNED]),
+      (Lane.IN_PROGRESS, display_in_progress),
+specify_cli/cli/commands/agent/tasks_move_task.py:2147 [_mt_approval_facts] APPROVED sure=True cmds=1:agent tasks move-task
+      if st.target_lane not in (Lane.APPROVED, Lane.DONE):
+specify_cli/cli/commands/agent/tasks_move_task_gates.py:1646 [_mt_run_transition_gates] FOR_REVIEW sure=True cmds=1:agent tasks move-task
+      if st.target_lane != Lane.FOR_REVIEW:
+specify_cli/status/wp_state.py:529 [ForReviewState.lane] FOR_REVIEW sure=True cmds=1:next
+      return Lane.FOR_REVIEW
+specify_cli/status/transition_pipeline.py:155 [_infer_review_gates] FOR_REVIEW sure=False cmds=5:agent action implement,agent action review,agent mission consolidate
+      review_handoff = from_lane == Lane.IN_PROGRESS and resolved_lane == Lane.FOR_REVIEW
+runtime/next/discovery.py:126 [_wp_lanes_from_states] GENESIS sure=False cmds=1:next
+      return {wp_id: Lane(state.get("lane", Lane.GENESIS)) for wp_id, state in states.items()}
+specify_cli/migration/backfill_runtime_state.py:642 [_claim_anchors] CLAIMED sure=True cmds=2:accept,agent mission consolidate
+      if ev.to_lane == Lane.CLAIMED and (ev.wp_id not in claimed or ev.at < claimed[ev.wp_id]):
+specify_cli/status/wp_state.py:496 [InProgressState.guard_for] FOR_REVIEW sure=True cmds=1:agent tasks move-task
+      if target == Lane.FOR_REVIEW:

@@ -1,0 +1,36 @@
+# B1 (e7ad884e, spec-kitty-cli version 4.0.0rc10) given Open Packs software-dev definitions, 21 Dec 21:15 UTC
+
+## Open Packs v0.3.0
+$ spec-kitty init --ai claude --mission-type /home/user/open-kitty/open-packs-v030/packs/foundation/missions/software-dev  (non-interactive)
+Refused (MISSION_DEFINITION_UNSUPPORTED_FIELD): software-dev.mission-type.yaml: 
+the definition: 'requirement_kinds' is not a field this Core executes; the 
+accepted fields are content, description, expected_output_artifacts, id, 
+on_demand_steps, path_conventions, requires_substantive_spec, schema_version, 
+steps, title
+[exit=1]
+$ spec-kitty mission-type list
+This project supplies no Mission Type. Place a definition in 
+.kittify/mission-types/<id>/.
+[exit=0]
+
+## Open Packs d62f6a7
+$ spec-kitty init --ai claude --mission-type /home/user/open-kitty/open-packs/packs/foundation/missions/software-dev  (non-interactive)
+│                                                                              │
+│  Optional quality checks.                                                    │
+│                                                                              │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment   │
+│  report (after /spec-kitty.tasks)                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 42 spec-kitty project files (`chore: initialize spec-kitty project`; 
+pass --no-commit to skip)
+[exit=0]
+$ spec-kitty mission-type list
+  • software-dev – Software Development
+[exit=0]

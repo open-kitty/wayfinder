@@ -1,0 +1,5 @@
+# Task Packages
+
+Generate one tasks/WP*.md prompt file per work package from the wps.yaml manifest.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

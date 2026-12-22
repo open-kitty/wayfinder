@@ -1,0 +1,386 @@
+architectural-research.mission-type.yaml steps work-unit 
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty init --ai claude --non-interactive --mission-type /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/supplied/architectural-research
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Specify Project Setup                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│  Project         p                                                                                                                                                                                   │
+│  Working Path    /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p                                                                                                │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✓ git detected - will be used for version control
+
+Selected AI assistant(s): Claude Code
+Updated .gitignore to exclude Spec Kitty's generated agent files and runtime state:
+  • .kittify/.migration-backup/
+  • .kittify/derived/
+  • .kittify/dossiers/
+  • .kittify/encoding-provenance/
+  • .kittify/events/
+  • .kittify/lint-report.json
+  • .kittify/logs/
+  • .kittify/merge-state.json
+  • .kittify/migrations/
+  • .kittify/missions/__pycache__/
+  • .kittify/runtime/
+  • .kittify/skills-manifest.json
+  • .kittify/sync-state.json
+  • .kittify/workspaces/
+  • .worktrees/
+  • kitty-ops/ops-index.jsonl
+  • kitty-specs/*/.kittify/dossiers/
+  • .codex/auth.json
+  • .codex/history.jsonl
+  • .codex/sessions/
+  • .codex/archived_sessions/
+  • .codex/log/
+  • .codex/*.sqlite*
+  • .codex/models_cache.json
+  • .codex/version.json
+  • .codex/rules/default.rules
+  • .codex/tmp/
+  • .codex/shell_snapshots/
+  • .codex/memories/
+  • .codex/skills/.system/
+  • .claude/settings.local.json
+  • .gemini/.env
+  • .qwen/.env
+  • .llxprt/.env
+  • .vibe/
+  • .pi/
+  • .letta/
+  • .github/copilot/
+  • .agents/skills/spec-kitty-*/
+  • .agents/skills/spec-kitty.*/
+  • .agents/skills/spec-kitty/
+  • .agents/skills/spk-*/
+  • .claude/commands/spec-kitty.*
+  • .claude/skills/adversarial-squad/
+  • .claude/skills/spec-kitty-*/
+  • .claude/skills/spec-kitty.*/
+  • .claude/skills/spec-kitty/
+  • .claude/skills/spk-*/
+Initialize Specify Project
+├── ● Check required tools (ok)
+├── ● Select AI assistant(s) (Claude Code)
+├── ● Claude Code: fetch latest release (local checkout)
+├── ● Claude Code: download template (local files)
+├── ● Claude Code: extract template (agent configured (commands managed globally))
+├── ● Claude Code: archive contents (templates ready)
+├── ● Claude Code: extraction summary (commands ready)
+├── ● Claude Code: cleanup (done)
+├── ● Claude Code: install skill pack (36 skills installed)
+├── ○ Ensure scripts executable
+└── ● Finalize (project ready)
+
+Project ready.
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Agent Folder Security ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Some agents may store credentials, auth tokens, or other identifying and private artifacts in the agent folder within your project.                                                                 │
+│  Consider adding the following folders (or subsets) to .gitignore:                                                                                                                                   │
+│                                                                                                                                                                                                      │
+│  - Claude Code: .claude/                                                                                                                                                                             │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────────────────────── Next Steps ─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Project: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p                                                                                                       │
+│  Agents: claude                                                                                                                                                                                      │
+│  Git: ready                                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│  1. Stay in this project directory.                                                                                                                                                                  │
+│  2. Mission Types supplied: architectural-research (.kittify/mission-types/)                                                                                                                         │
+│  3. Build with slash commands: /spec-kitty.specify (write the spec) -> /spec-kitty.plan (write the plan) -> /spec-kitty.tasks (create work packages)                                                 │
+│  4. Run the mission loop: spec-kitty next --agent <agent> --mission <slug>                                                                                                                           │
+│                                                                                                                                                                                                      │
+│  Optional                                                                                                                                                                                            │
+│  - /spec-kitty.charter - add project governance when needed                                                                                                                                          │
+│  - spec-kitty agent tasks status - show mission and work package status                                                                                                                              │
+│  - spec-kitty retrospect summary - review learning status after merge                                                                                                                                │
+│  - /spec-kitty.analyze - check artifact alignment                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│  Docs: https://open-kitty.github.io/spec-kitty/                                                                                                                                                      │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Optional Enhancements ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Optional quality checks.                                                                                                                                                                            │
+│                                                                                                                                                                                                      │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment report (after /spec-kitty.tasks)                                                                                          │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 29 spec-kitty project files (`chore: initialize spec-kitty project`; pass --no-commit to skip)
+[exit=0]
+init exit 0
+
+### 1. create: what it reports as created, and what exists
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission create seam --mission-type architectural-research --json
+{"result": "success", "mission_slug": "seam-01MADBHC", "mission_number": null, "mission_id": "01MADBHC7QTNAJG05STBNJBJ99", "mission_type": "architectural-research", "slug": "seam-01MADBHC", "friendly_name": "seam", "purpose_tldr": "seam", "purpose_context": "This mission advances seam on main so stakeholders can track the work from mission creation onward.", "mission_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC", "feature_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC", "spec_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/spec.md", "meta_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/meta.json", "created_at": "2026-12-21T22:28:44.969916+00:00", "created_files": ["/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/spec.md", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/meta.json", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/tasks/README.md"], "mission_branch": "kitty/mission-seam-01MADBHC", "commit_to_target": null, "uncommitted_artifacts": [{"path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/spec.md", "reason": "Scaffolded empty at create time; populated and committed with substantive content later (#846).", "responsible_command": "/spec-kitty.specify"}], "write_mode": "update_existing_files", "scaffold_only": true, "requires_agent_authoring": true, "plan_guard": "SPEC_NOT_SUBSTANTIVE_OR_UNCOMMITTED", "next_step": "Created scaffold only. Run `/spec-kitty.specify <intent>` in your agent or edit and commit spec_file before `spec-kitty plan`.", "coordination_branch": null, "coordination_branch_created": false, "topology": "single_branch", "topology_source": "default", "topology_provisional": true, "target_replacement": null, "current_branch": "kitty/mission-seam-01MADBHC", "CURRENT_BRANCH": "kitty/mission-seam-01MADBHC", "target_branch": "main", "base_branch": "main", "TARGET_BRANCH": "main", "BASE_BRANCH": "main", "planning_base_branch": "main", "PLANNING_BASE_BRANCH": "main", "merge_target_branch": "main", "MERGE_TARGET_BRANCH": "main", "EXPECTED_TARGET_BRANCH": "main", "EXPECTED_BASE_BRANCH": "main", "branch_matches_target": true, "BRANCH_MATCHES_TARGET": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-seam-01MADBHC. Planning/base branch for this mission: main. Completed changes must merge into main.", "runtime_vars": {"now_utc_iso": "2026-12-21T22:28:45Z", "current_branch": "kitty/mission-seam-01MADBHC", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "branch_matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-seam-01MADBHC. Planning/base branch for this mission: main. Completed changes must merge into main."}, "NOW_UTC_ISO": "2026-12-21T22:28:45Z", "branch_context": {"current_branch": "kitty/mission-seam-01MADBHC", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "expected_checkout_branch": "kitty/mission-seam-01MADBHC", "matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-seam-01MADBHC. Planning/base branch for this mission: main. Completed changes must merge into main."}, "spec_kitty_version": "4.0.0rc10"}
+[exit=0]
+   result = success
+   mission_slug = seam-01MADBHC
+   created_files = ['/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/spec.md', '/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/meta.json', '/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/tasks/README.md']
+   plan_guard = SPEC_NOT_SUBSTANTIVE_OR_UNCOMMITTED
+   next_step = Created scaffold only. Run `/spec-kitty.specify <intent>` in your agent or edit and commit spec_file before `spec-kitty plan`.
+  files under kitty-specs/seam-01MADBHC:
+    ./meta.json
+    ./mission-type/architectural-research.mission-type.yaml
+    ./mission-type/provenance.yaml
+    ./mission-type/steps/challenge-findings.prompt.md
+    ./mission-type/steps/frame-question.prompt.md
+    ./mission-type/steps/investigate.prompt.md
+    ./mission-type/steps/publish-findings.prompt.md
+    ./status.events.jsonl
+    ./tasks/.gitkeep
+    ./tasks/README.md
+  steps declared: ['frame-question', 'investigate', 'challenge-findings', 'publish-findings']
+2:{"aggregate_id": "seam-01MADBHC", "aggregate_type": "Mission", "event_id": "01MADBHCB0TF761DQTGVCE3ZYE", "event_type": "SpecifyStarted", "payload": {"actor": "spec-kitty mission create", "artifact_path": "kitty-specs/seam-01MADBHC/spec.md", "at": "2026-12-21T22:28:45.024281Z", "mission_number": nu
+
+### 2. drive the four steps, writing each declared output under the Mission directory
+frame-question	research/question.md|research/inquiries/*.md
+investigate	research/evidence/*.md
+challenge-findings	research/challenges/*/*.review.md
+publish-findings	research/findings/README.md
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission seam-01MADBHC --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": "",
+  "mission_type": "architectural-research",
+  "mission": "architectural-research",
+  "mission_state": "frame-question",
+  "timestamp": "2026-12-21T22:28:46.734741+00:00",
+  "action": "frame-question",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/home/.spec-kitty/spec-kitty-prompts/b62256b4099ef121/spec-kitty-next-claude:m:p-seam-01MADBHC-frame-question.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/mission-type"
+  },
+  "run_id": "ee0f15599b104a60bb804139113488e4",
+  "step_id": "frame-question",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 1: step frame-question 
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission seam-01MADBHC --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": "",
+  "mission_type": "architectural-research",
+  "mission": "architectural-research",
+  "mission_state": "investigate",
+  "timestamp": "2026-12-21T22:28:48.610823+00:00",
+  "action": "investigate",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/home/.spec-kitty/spec-kitty-prompts/b62256b4099ef121/spec-kitty-next-claude:m:p-seam-01MADBHC-investigate.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/mission-type"
+  },
+  "run_id": "ee0f15599b104a60bb804139113488e4",
+  "step_id": "investigate",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 2: step investigate 
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission seam-01MADBHC --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": "",
+  "mission_type": "architectural-research",
+  "mission": "architectural-research",
+  "mission_state": "challenge-findings",
+  "timestamp": "2026-12-21T22:28:50.668307+00:00",
+  "action": "challenge-findings",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/home/.spec-kitty/spec-kitty-prompts/b62256b4099ef121/spec-kitty-next-claude:m:p-seam-01MADBHC-challenge-findings.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/mission-type"
+  },
+  "run_id": "ee0f15599b104a60bb804139113488e4",
+  "step_id": "challenge-findings",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 3: step challenge-findings 
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission seam-01MADBHC --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": "",
+  "mission_type": "architectural-research",
+  "mission": "architectural-research",
+  "mission_state": "publish-findings",
+  "timestamp": "2026-12-21T22:28:53.186212+00:00",
+  "action": "publish-findings",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/home/.spec-kitty/spec-kitty-prompts/b62256b4099ef121/spec-kitty-next-claude:m:p-seam-01MADBHC-publish-findings.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/mission-type"
+  },
+  "run_id": "ee0f15599b104a60bb804139113488e4",
+  "step_id": "publish-findings",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 4: step publish-findings 
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission seam-01MADBHC --result success --json
+{
+  "kind": "terminal",
+  "agent": "claude:m:p",
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": "",
+  "mission_type": "architectural-research",
+  "mission": "architectural-research",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T22:28:55.064613+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "All mission steps completed",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/mission-type"
+  },
+  "run_id": "ee0f15599b104a60bb804139113488e4",
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 5: terminal done 
+
+### 3. accept: where it looks for the declared paths
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty accept --mission seam-01MADBHC --actor codex:gpt:reviewer-renata --mode local --json
+{
+  "mission_slug": "seam-01MADBHC",
+  "mission_number": null,
+  "mission_type": "architectural-research",
+  "branch": "kitty/mission-seam-01MADBHC",
+  "repo_root": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p",
+  "feature_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC",
+  "tasks_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p/kitty-specs/seam-01MADBHC/tasks",
+  "worktree_root": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p",
+  "primary_repo_root": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-xa-claims/p",
+  "lanes": {
+    "planned": [],
+    "claimed": [],
+    "in_progress": [],
+    "for_review": [],
+    "in_review": [],
+    "approved": [],
+    "done": [],
+    "blocked": [],
+    "canceled": []
+  },
+  "work_packages": [],
+  "metadata_issues": [],
+  "activity_issues": [
+    "The recorded runtime declares no review step; acceptance refused"
+  ],
+  "unchecked_tasks": [],
+  "needs_clarification": [],
+  "missing_artifacts": [],
+  "optional_missing": [],
+  "git_dirty": [
+    " M kitty-specs/seam-01MADBHC/status.events.jsonl",
+    "?? kitty-specs/seam-01MADBHC/retrospective.yaml"
+  ],
+  "path_violations": [
+    "Path Convention Errors:\n  - architectural-research expects workspace path: research/ (not found)\n  - architectural-research expects deliverables path: research/findings/ (not found)\n\nIf this project's real layout differs, remap these paths for architectural-research Missions under `project.path_conventions` in `.kittify/config.yaml` (other mission types keep their own conventions; see ADR project-path-convention-override-precedes-doctrine):\n\n  project:\n    path_conventions:\n      architectural-research:\n        workspace: <real-directory>/  # where this project keeps its workspace\n\nTo accept this Mission without the path check while keeping metadata validation strict:\n  - for this run: `accept --waive-path-conventions --waive-reason \"<why>\"`\n  - for every run: set \"path_conventions\": \"waived\" and a \"path_conventions_rationale\" in the Mission's meta.json\n`accept --lenient` also turns these into warnings, but skips strict metadata validation too.\n\nRequired Actions:\n  - mkdir -p research/findings/"
+  ],
+  "warnings": [
+    "Path conventions not satisfied."
+  ],
+  "failed_checks": [
+    {
+      "check": "activity",
+      "detail": "The recorded runtime declares no review step; acceptance refused"
+    },
+    {
+      "check": "git_dirty",
+      "detail": " M kitty-specs/seam-01MADBHC/status.events.jsonl"
+    },
+    {
+      "check": "git_dirty",
+      "detail": "?? kitty-specs/seam-01MADBHC/retrospective.yaml"
+    },
+    {
+      "check": "path_violations",
+      "detail": "Path Convention Errors:\n  - architectural-research expects workspace path: research/ (not found)\n  - architectural-research expects deliverables path: research/findings/ (not found)\n\nIf this project's real layout differs, remap these paths for architectural-research Missions under `project.path_conventions` in `.kittify/config.yaml` (other mission types keep their own conventions; see ADR project-path-convention-override-precedes-doctrine):\n\n  project:\n    path_conventions:\n      architectural-research:\n        workspace: <real-directory>/  # where this project keeps its workspace\n\nTo accept this Mission without the path check while keeping metadata validation strict:\n  - for this run: `accept --waive-path-conventions --waive-reason \"<why>\"`\n  - for every run: set \"path_conventions\": \"waived\" and a \"path_conventions_rationale\" in the Mission's meta.json\n`accept --lenient` also turns these into warnings, but skips strict metadata validation too.\n\nRequired Actions:\n  - mkdir -p research/findings/"
+    }
+  ],
+  "skipped_checks": [],
+  "blocked_checks": [],
+  "recommended_fix_order": [
+    "Commit, stash, or discard working tree changes before acceptance.",
+    "Fix mission path convention violations."
+  ],
+  "canceled_wps": [],
+  "all_done": true,
+  "ok": false,
+  "advisories": []
+}
+[exit=1]
+  error_code: None
+  - Fix mission path convention violations.
+  - Path Convention Errors:\n  - architectural-research expects workspace path: research/ (not found)\n  - architectural-research expects deliverables path: research/findings/ (not found)\n\nIf this project's real layout differs, remap these paths for architectural-research Missions under `project.path_
+  - The recorded runtime declares no review step; acceptance refused
+  where the files are:
+    ls: cannot access 'research': No such file or directory
+    kitty-specs/seam-01MADBHC/research

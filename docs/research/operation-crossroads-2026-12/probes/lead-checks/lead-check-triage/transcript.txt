@@ -1,0 +1,445 @@
+
+### A. dispatch in a project whose pointer says on_unavailable: refuse (no Charter service is running)
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty init --ai claude --non-interactive --mission-type /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lane2-scratch/defs/field-survey
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Specify Project Setup                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│  Project         a                                                                                                                                                                                   │
+│  Working Path    /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/a                                                                                                   │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✓ git detected - will be used for version control
+
+Selected AI assistant(s): Claude Code
+Updated .gitignore to exclude Spec Kitty's generated agent files and runtime state:
+  • .kittify/.migration-backup/
+  • .kittify/derived/
+  • .kittify/dossiers/
+  • .kittify/encoding-provenance/
+  • .kittify/events/
+  • .kittify/lint-report.json
+  • .kittify/logs/
+  • .kittify/merge-state.json
+  • .kittify/migrations/
+  • .kittify/missions/__pycache__/
+  • .kittify/runtime/
+  • .kittify/skills-manifest.json
+  • .kittify/sync-state.json
+  • .kittify/workspaces/
+  • .worktrees/
+  • kitty-ops/ops-index.jsonl
+  • kitty-specs/*/.kittify/dossiers/
+  • .codex/auth.json
+  • .codex/history.jsonl
+  • .codex/sessions/
+  • .codex/archived_sessions/
+  • .codex/log/
+  • .codex/*.sqlite*
+  • .codex/models_cache.json
+  • .codex/version.json
+  • .codex/rules/default.rules
+  • .codex/tmp/
+  • .codex/shell_snapshots/
+  • .codex/memories/
+  • .codex/skills/.system/
+  • .claude/settings.local.json
+  • .gemini/.env
+  • .qwen/.env
+  • .llxprt/.env
+  • .vibe/
+  • .pi/
+  • .letta/
+  • .github/copilot/
+  • .agents/skills/spec-kitty-*/
+  • .agents/skills/spec-kitty.*/
+  • .agents/skills/spec-kitty/
+  • .agents/skills/spk-*/
+  • .claude/commands/spec-kitty.*
+  • .claude/skills/adversarial-squad/
+  • .claude/skills/spec-kitty-*/
+  • .claude/skills/spec-kitty.*/
+  • .claude/skills/spec-kitty/
+  • .claude/skills/spk-*/
+Initialize Specify Project
+├── ● Check required tools (ok)
+├── ● Select AI assistant(s) (Claude Code)
+├── ● Claude Code: fetch latest release (local checkout)
+├── ● Claude Code: download template (local files)
+├── ● Claude Code: extract template (agent configured (commands managed globally))
+├── ● Claude Code: archive contents (templates ready)
+├── ● Claude Code: extraction summary (commands ready)
+├── ● Claude Code: cleanup (done)
+├── ● Claude Code: install skill pack (36 skills installed)
+├── ○ Ensure scripts executable
+└── ● Finalize (project ready)
+
+Project ready.
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Agent Folder Security ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Some agents may store credentials, auth tokens, or other identifying and private artifacts in the agent folder within your project.                                                                 │
+│  Consider adding the following folders (or subsets) to .gitignore:                                                                                                                                   │
+│                                                                                                                                                                                                      │
+│  - Claude Code: .claude/                                                                                                                                                                             │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────────────────────── Next Steps ─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Project: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/a                                                                                                          │
+│  Agents: claude                                                                                                                                                                                      │
+│  Git: ready                                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│  1. Stay in this project directory.                                                                                                                                                                  │
+│  2. Mission Types supplied: field-survey (.kittify/mission-types/)                                                                                                                                   │
+│  3. Build with slash commands: /spec-kitty.specify (write the spec) -> /spec-kitty.plan (write the plan) -> /spec-kitty.tasks (create work packages)                                                 │
+│  4. Run the mission loop: spec-kitty next --agent <agent> --mission <slug>                                                                                                                           │
+│                                                                                                                                                                                                      │
+│  Optional                                                                                                                                                                                            │
+│  - /spec-kitty.charter - add project governance when needed                                                                                                                                          │
+│  - spec-kitty agent tasks status - show mission and work package status                                                                                                                              │
+│  - spec-kitty retrospect summary - review learning status after merge                                                                                                                                │
+│  - /spec-kitty.analyze - check artifact alignment                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│  Docs: https://open-kitty.github.io/spec-kitty/                                                                                                                                                      │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Optional Enhancements ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Optional quality checks.                                                                                                                                                                            │
+│                                                                                                                                                                                                      │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment report (after /spec-kitty.tasks)                                                                                          │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 24 spec-kitty project files (`chore: initialize spec-kitty project`; pass --no-commit to skip)
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission create study --mission-type field-survey --json
+{"error_code": "CHARTER_CLIENT_MISSING", "error": "agent mission create refused: this project is governed through Charter activation proj, which must supply the field-survey Mission Type definition, and it did not (CHARTER_CLIENT_MISSING: the Charter client (openkitty-charter-client) is not installed). A local definition is not used in its place. Nothing was changed.", "spec_kitty_version": "4.0.0rc10"}
+[exit=1]
+mission create:   {'error_code': 'CHARTER_CLIENT_MISSING', 'error': 'agent mission create refused: this project is governed through Charter activation proj, which must supply the field-survey Mission Type definition, and it did not (CHARTER_CLIENT_MISSING: the Charter client (openkitty-ch'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty dispatch summarise the README --profile researcher-robbie --json
+{
+  "invocation_id": "01MAD9KPJEDVSBK076SZV02ACP",
+  "profile_id": "researcher-robbie",
+  "profile_verified": false,
+  "action": "dispatch",
+  "governance_context_available": false,
+  "status": "open",
+  "close_contract": {
+    "command": "spec-kitty profile-invocation complete --invocation-id 01MAD9KPJEDVSBK076SZV02ACP --outcome <done|failed|abandoned>",
+    "outcomes": [
+      "done",
+      "failed",
+      "abandoned"
+    ],
+    "evidence_flag": "--evidence",
+    "artifact_flag": "--artifact",
+    "commit_flag": "--commit"
+  }
+}
+[exit=0]
+dispatch:         {'invocation_id': '01MAD9KPJEDVSBK076SZV02ACP', 'profile_id': 'researcher-robbie', 'profile_verified': 'False', 'action': 'dispatch', 'status': 'open'}
+01MAD9KPJEDVSBK076SZV02ACP.jsonl
+ops-index.jsonl
+{"event": "started", "invocation_id": "01MAD9KPJEDVSBK076SZV02ACP", "profile_id": "researcher-robbie", "profile_verified": false, "action": "dispatch", "request_text": "summarise the README", "actor": "claude", "mode_of_work": "task_execution", "governance_context_available": false, "started_at": "2026-12-21T21:55:03.886913+00:00"}
+
+{"invocation_id": "01MAD9KPJEDVSBK076SZV02ACP", "profile_id": "researcher-robbie", "started_at": "2026-12-21T21:55:03.886913+00:00"}
+
+
+### B. the recorded definition edited after recording (ungoverned project)
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty init --ai claude --non-interactive --mission-type /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lane2-scratch/defs/field-survey
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Specify Project Setup                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│  Project         b                                                                                                                                                                                   │
+│  Working Path    /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b                                                                                                   │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✓ git detected - will be used for version control
+
+Selected AI assistant(s): Claude Code
+Updated .gitignore to exclude Spec Kitty's generated agent files and runtime state:
+  • .kittify/.migration-backup/
+  • .kittify/derived/
+  • .kittify/dossiers/
+  • .kittify/encoding-provenance/
+  • .kittify/events/
+  • .kittify/lint-report.json
+  • .kittify/logs/
+  • .kittify/merge-state.json
+  • .kittify/migrations/
+  • .kittify/missions/__pycache__/
+  • .kittify/runtime/
+  • .kittify/skills-manifest.json
+  • .kittify/sync-state.json
+  • .kittify/workspaces/
+  • .worktrees/
+  • kitty-ops/ops-index.jsonl
+  • kitty-specs/*/.kittify/dossiers/
+  • .codex/auth.json
+  • .codex/history.jsonl
+  • .codex/sessions/
+  • .codex/archived_sessions/
+  • .codex/log/
+  • .codex/*.sqlite*
+  • .codex/models_cache.json
+  • .codex/version.json
+  • .codex/rules/default.rules
+  • .codex/tmp/
+  • .codex/shell_snapshots/
+  • .codex/memories/
+  • .codex/skills/.system/
+  • .claude/settings.local.json
+  • .gemini/.env
+  • .qwen/.env
+  • .llxprt/.env
+  • .vibe/
+  • .pi/
+  • .letta/
+  • .github/copilot/
+  • .agents/skills/spec-kitty-*/
+  • .agents/skills/spec-kitty.*/
+  • .agents/skills/spec-kitty/
+  • .agents/skills/spk-*/
+  • .claude/commands/spec-kitty.*
+  • .claude/skills/adversarial-squad/
+  • .claude/skills/spec-kitty-*/
+  • .claude/skills/spec-kitty.*/
+  • .claude/skills/spec-kitty/
+  • .claude/skills/spk-*/
+Initialize Specify Project
+├── ● Check required tools (ok)
+├── ● Select AI assistant(s) (Claude Code)
+├── ● Claude Code: fetch latest release (local checkout)
+├── ● Claude Code: download template (local files)
+├── ● Claude Code: extract template (agent configured (commands managed globally))
+├── ● Claude Code: archive contents (templates ready)
+├── ● Claude Code: extraction summary (commands ready)
+├── ● Claude Code: cleanup (done)
+├── ● Claude Code: install skill pack (36 skills installed)
+├── ○ Ensure scripts executable
+└── ● Finalize (project ready)
+
+Project ready.
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Agent Folder Security ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Some agents may store credentials, auth tokens, or other identifying and private artifacts in the agent folder within your project.                                                                 │
+│  Consider adding the following folders (or subsets) to .gitignore:                                                                                                                                   │
+│                                                                                                                                                                                                      │
+│  - Claude Code: .claude/                                                                                                                                                                             │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────────────────────── Next Steps ─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Project: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b                                                                                                          │
+│  Agents: claude                                                                                                                                                                                      │
+│  Git: ready                                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│  1. Stay in this project directory.                                                                                                                                                                  │
+│  2. Mission Types supplied: field-survey (.kittify/mission-types/)                                                                                                                                   │
+│  3. Build with slash commands: /spec-kitty.specify (write the spec) -> /spec-kitty.plan (write the plan) -> /spec-kitty.tasks (create work packages)                                                 │
+│  4. Run the mission loop: spec-kitty next --agent <agent> --mission <slug>                                                                                                                           │
+│                                                                                                                                                                                                      │
+│  Optional                                                                                                                                                                                            │
+│  - /spec-kitty.charter - add project governance when needed                                                                                                                                          │
+│  - spec-kitty agent tasks status - show mission and work package status                                                                                                                              │
+│  - spec-kitty retrospect summary - review learning status after merge                                                                                                                                │
+│  - /spec-kitty.analyze - check artifact alignment                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│  Docs: https://open-kitty.github.io/spec-kitty/                                                                                                                                                      │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Optional Enhancements ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Optional quality checks.                                                                                                                                                                            │
+│                                                                                                                                                                                                      │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment report (after /spec-kitty.tasks)                                                                                          │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 24 spec-kitty project files (`chore: initialize spec-kitty project`; pass --no-commit to skip)
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission create study --mission-type field-survey --json
+{"result": "success", "mission_slug": "study-01MAD9KX", "mission_number": null, "mission_id": "01MAD9KX074K7X0YX4H2BJ66JP", "mission_type": "field-survey", "slug": "study-01MAD9KX", "friendly_name": "study", "purpose_tldr": "study", "purpose_context": "This mission advances study on main so stakeholders can track the work from mission creation onward.", "mission_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX", "feature_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX", "spec_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/spec.md", "meta_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/meta.json", "created_at": "2026-12-21T21:55:10.554539+00:00", "created_files": ["/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/spec.md", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/meta.json", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/tasks/README.md"], "mission_branch": "kitty/mission-study-01MAD9KX", "commit_to_target": null, "uncommitted_artifacts": [{"path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/spec.md", "reason": "Scaffolded empty at create time; populated and committed with substantive content later (#846).", "responsible_command": "/spec-kitty.specify"}], "write_mode": "update_existing_files", "scaffold_only": true, "requires_agent_authoring": true, "plan_guard": "SPEC_NOT_SUBSTANTIVE_OR_UNCOMMITTED", "next_step": "Created scaffold only. Run `/spec-kitty.specify <intent>` in your agent or edit and commit spec_file before `spec-kitty plan`.", "coordination_branch": null, "coordination_branch_created": false, "topology": "single_branch", "topology_source": "default", "topology_provisional": true, "target_replacement": null, "current_branch": "kitty/mission-study-01MAD9KX", "CURRENT_BRANCH": "kitty/mission-study-01MAD9KX", "target_branch": "main", "base_branch": "main", "TARGET_BRANCH": "main", "BASE_BRANCH": "main", "planning_base_branch": "main", "PLANNING_BASE_BRANCH": "main", "merge_target_branch": "main", "MERGE_TARGET_BRANCH": "main", "EXPECTED_TARGET_BRANCH": "main", "EXPECTED_BASE_BRANCH": "main", "branch_matches_target": true, "BRANCH_MATCHES_TARGET": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD9KX. Planning/base branch for this mission: main. Completed changes must merge into main.", "runtime_vars": {"now_utc_iso": "2026-12-21T21:55:10Z", "current_branch": "kitty/mission-study-01MAD9KX", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "branch_matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD9KX. Planning/base branch for this mission: main. Completed changes must merge into main."}, "NOW_UTC_ISO": "2026-12-21T21:55:10Z", "branch_context": {"current_branch": "kitty/mission-study-01MAD9KX", "target_branch": "main", "base_branch": "main", "planning_base_branch": "main", "merge_target_branch": "main", "expected_checkout_branch": "kitty/mission-study-01MAD9KX", "matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD9KX. Planning/base branch for this mission: main. Completed changes must merge into main."}, "spec_kitty_version": "4.0.0rc10"}
+[exit=0]
+recorded digest kept with the Mission:
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD9KX --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD9KX",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:55:12.472530+00:00",
+  "action": "brief",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/home/.spec-kitty/spec-kitty-prompts/ef53f6939c315b07/spec-kitty-next-claude:m:p-study-01MAD9KX-brief.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/mission-type"
+  },
+  "run_id": "c1c50c39b73540409bac8f2610533ff7",
+  "step_id": "brief",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance 1:   {'kind': 'step', 'mission_state': 'brief', 'step_id': 'brief', 'action': 'brief'}
+ kitty-specs/study-01MAD9KX/mission-type/field-survey.mission-type.yaml | 23 ++---------------------
+ kitty-specs/study-01MAD9KX/spec.md                                     |  5 +++++
+ 3 files changed, 8 insertions(+), 21 deletions(-)
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD9KX --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD9KX",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:55:14.600993+00:00",
+  "action": "design",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "prompt resolution failed for action 'design': MissionDefinitionNotFoundError: Mission 'study-01MAD9KX' (field-survey) has no recorded definition declaring step 'design'; no prompt is resolved from anywhere else.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/mission-type"
+  },
+  "run_id": "c1c50c39b73540409bac8f2610533ff7",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=1]
+advance 2:   {'kind': 'blocked', 'mission_state': 'design', 'step_id': 'design', 'reason': "prompt resolution failed for action 'design': MissionDefinitionNotFoundError: Mission 'study-01MAD9KX' (field-survey) has no recorded definition declaring step 'design'; no prompt is resolved from anywhere else.", 'action': 'design'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD9KX --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD9KX",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:55:16.622840+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "no action mapped for step 'design'; cannot resolve prompt",
+  "guard_failures": [
+    "Required artifact missing: plan.md"
+  ],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/mission-type"
+  },
+  "run_id": "c1c50c39b73540409bac8f2610533ff7",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=1]
+advance 3:   {'kind': 'blocked', 'mission_state': 'design', 'step_id': 'design', 'reason': "no action mapped for step 'design'; cannot resolve prompt", 'guard_failures': "['Required artifact missing: plan.md']"}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD9KX --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD9KX",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:55:19.103755+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "no action mapped for step 'design'; cannot resolve prompt",
+  "guard_failures": [
+    "Required artifact missing: plan.md"
+  ],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-triage/b/kitty-specs/study-01MAD9KX/mission-type"
+  },
+  "run_id": "c1c50c39b73540409bac8f2610533ff7",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=1]
+advance 4:   {'kind': 'blocked', 'mission_state': 'design', 'step_id': 'design', 'reason': "no action mapped for step 'design'; cannot resolve prompt", 'guard_failures': "['Required artifact missing: plan.md']"}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD9KX --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD9KX",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:55:21.231257+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "No eligible steps: remaining steps have unmet dependencies.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "c1c50c39b73540409bac8f2610533ff7",
+  "step_id": "design",
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD9KX --result success"
+}
+[exit=0]
+query:       {'kind': 'query', 'mission_state': 'design', 'step_id': 'design', 'reason': 'No eligible steps: remaining steps have unmet dependencies.'}
+checklists meta.json mission-events.jsonl mission-type research spec.md status.events.jsonl tasks 
