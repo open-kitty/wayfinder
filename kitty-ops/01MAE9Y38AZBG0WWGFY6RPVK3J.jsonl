@@ -1,0 +1,3 @@
+{"event": "started", "invocation_id": "01MAE9Y38AZBG0WWGFY6RPVK3J", "profile_id": "curator-carla", "action": "classify", "request_text": "Fill the elision in the Architect's 22 Dec ruling record and commit its elaboration PDF as a source-record attachment in PR #137.", "actor": "claude", "mode_of_work": "task_execution", "governance_context_hash": "5990c5a07ba8626d", "governance_context_available": true, "started_at": "2026-12-22T07:20:00.024761+00:00"}
+{"event": "completed", "invocation_id": "01MAE9Y38AZBG0WWGFY6RPVK3J", "completed_at": "2026-12-22T07:22:07.789017+00:00", "outcome": "done", "closed_by": "agent"}
+{"event": "commit_link", "invocation_id": "01MAE9Y38AZBG0WWGFY6RPVK3J", "at": "2026-12-22T07:22:07.795552+00:00", "sha": "6f271bd"}
