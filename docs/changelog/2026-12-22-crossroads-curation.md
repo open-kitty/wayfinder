@@ -94,10 +94,8 @@ related:
   kept with the research evidence and not published on the site. One page
   covers the findings, their strength and limits, recoverable capital,
   the experiments, the corrections and dissent, and the bearing on Common
-  Ground. It links into the Crossroads record at the head of
-  [pull request 136](https://github.com/open-kitty/wayfinder/pull/136),
-  which was still a draft. Once that pull request merges, the pinned links
-  can be switched to `main`.
+  Ground. It links into the Crossroads record, which came in with
+  [pull request 136](https://github.com/open-kitty/wayfinder/pull/136).
 
 ## What did not change
 

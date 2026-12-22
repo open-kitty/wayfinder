@@ -610,7 +610,7 @@ endorsed by the Operator. The Architect's disposition earlier the same
 day, relayed by the dispatcher to the research session and not read at
 source, sets the same order: Charter's lifecycle provision first, Core's
 receiving side once there is an actual lifecycle contract
-([as the research recorded it](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/commission.md#the-architects-disposition-after-crossroads-as-relayed)).
+([as the research recorded it](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/commission.md#the-architects-disposition-after-crossroads-as-relayed)).
 Each undertaking keeps its own authorisation and qualification.
 *Wayfinder's reading:* together they are step 4 of the
 [candidate sequence](../architecture/domain/operational-coordination.md#definition-driven-execution).
@@ -669,7 +669,7 @@ milestone M2, A2 above).
   the Custodian Lab dispatcher, not yet on the issue, and held by no
   source record here:* the only written account is the Crossroads
   record's
-  ([operational viability](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/operational-viability.md#1-preconditions-checked-at-source),
+  ([operational viability](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/operational-viability.md#1-preconditions-checked-at-source),
   "not yet read at source"). By that account the Operator has since
   chosen a release candidate carrying both of Charter's next
   changes, S1 (the built-in pack registers like any other,

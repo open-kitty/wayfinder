@@ -28,13 +28,13 @@ audience:
 guidance and not a decision.*
 
 This page is for people evolving Charter, Open Packs or Core. It says what
-[Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md)
+[Operation Crossroads](operation-crossroads-2026-12/README.md)
 found, how far each finding reaches, and where its evidence is. The record
-itself is about 20,000 lines of pages and evidence, with some 400 probe
-files. This page does not replace it. Links to it are pinned to `2e57a94`, the head of
-[Wayfinder pull request 136](https://github.com/open-kitty/wayfinder/pull/136)
-when this page was written. That pull request was still a draft and had
-not been merged.
+itself is about 20,000 lines of pages and evidence, with some 290 probe
+files. This page does not replace it. The record came in with
+[Wayfinder pull request 136](https://github.com/open-kitty/wayfinder/pull/136),
+merged on 22 December 2026. This page was written against its draft head
+`2e57a94`; the links were rechecked against the merged record.
 
 The **intended** design is not here. It is on
 [definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)
@@ -79,13 +79,13 @@ decided in Charter and not built. A smaller part has no decision anywhere.
 The research lists that part as how work units come into being, an
 undertaking's own completion and terminal outcomes, execution kind, and
 constraints between performers
-([supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#decided-and-not-built-against-not-decided)). Terminal outcomes have since been answered in direction (the table
+([supplying side](operation-crossroads-2026-12/supplying-side.md#decided-and-not-built-against-not-decided)). Terminal outcomes have since been answered in direction (the table
 above).
 
 ## 2. Findings about Core after Saving Grace
 
 Core was studied at `e7ad884e`, the merge of Saving Grace
-([surviving implementation](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md)).
+([surviving implementation](operation-crossroads-2026-12/surviving-implementation.md)).
 Findings 1 to 3 were rechecked at `9d9cb7f1` on 22 December. The
 behaviour concerned had not changed. The definition reader has since
 gained one field, `requirement_kinds` (Charter ADR-0092), which Core
@@ -135,7 +135,7 @@ records and does not yet act on.
 
 The research rated 41 assets (code, algorithms, contracts, knowledge,
 journeys, tests, data) for retention, adaptation, extraction or retirement
-([capital inventory](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/capital-inventory.md)).
+([capital inventory](operation-crossroads-2026-12/capital-inventory.md)).
 What it shows for an implementor:
 
 - **The carrier is worth keeping in some form, whichever route is taken.**
@@ -151,32 +151,33 @@ What it shows for an implementor:
   guarantee: locked append, a landing that cannot destroy work, recovery
   after interruption. Each can be recovered separately from where it sits
   today.
-- **Tests are worth more as knowledge than as code.** One reader classified
+- **Tests may be worth more as knowledge than as code.** The experiment
+  was inconclusive by its own criterion. One reader classified
   90 sampled tests: 11 would transfer to another implementation with
   fixture changes, 37 keep an assertion worth having but must be written
   again, and 42 would not transfer. That is a sample, not an estimate for
   the whole suite. Its best find is Core's 72 plain-language scenarios in
   `tests/scenarios`, with their ledger: behaviour stated at the command
-  level ([X-D](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md#x-d-verification-assets)).
+  level ([X-D](operation-crossroads-2026-12/experiments.md#x-d-verification-assets)).
   The incumbent transition table, and every historical test, are not
   normative methodology.
 - **Knowledge that exists only in the code is listed**, so that it can be
   read before anything is retired
-  ([inventory, section 3](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/capital-inventory.md#3-knowledge-that-exists-only-in-the-code)).
+  ([inventory, section 3](operation-crossroads-2026-12/capital-inventory.md#3-knowledge-that-exists-only-in-the-code)).
 - **Events needs little to record a supplied lifecycle**, by the research's
   reading: one lifecycle-neutral transition fact type, and its existing
   continuity fold exposed over string states
-  ([supplying side, X-C](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#the-smallest-surface-an-executor-needs-from-events)).
+  ([supplying side, X-C](operation-crossroads-2026-12/supplying-side.md#the-smallest-surface-an-executor-needs-from-events)).
   It is a candidate, not a decided boundary.
 - **What a definition must be able to say** was recovered from journeys
   and recorded use before Core was assessed, as the Architect asked
-  ([the yardstick](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/needs-and-definition-semantics.md)).
+  ([the yardstick](operation-crossroads-2026-12/needs-and-definition-semantics.md)).
   Eleven requirements in it are unresolved, U-1 to U-11.
 
 ## 4. What the experiments show, and what they do not
 
 Five bounded experiments ran in scratch copies
-([experiments](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md)).
+([experiments](operation-crossroads-2026-12/experiments.md)).
 Each shows something about the problem. None settles the route.
 
 - **Adaptation (X-A)** ran a supplied lifecycle through Core's move
@@ -203,7 +204,7 @@ Each shows something about the problem. None settles the route.
 ## 5. The research's questions and the dispositions of 22 December
 
 The research left eleven questions for the Architect
-([comparison, section 15](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/comparison.md#15-decisions-for-the-architect)).
+([comparison, section 15](operation-crossroads-2026-12/comparison.md#15-decisions-for-the-architect)).
 On 22 December [the Architect's delegate] gave a disposition for each,
 relayed and endorsed by the Operator
 ([source record](../context/architect-disposition-2026-12-22-crossroads.md)).
@@ -230,7 +231,7 @@ The Architect had already disposed of the main question earlier the same
 day, as relayed to the research session: no further comparative executor
 experiments; Charter's provision of a lifecycle first; Core's receiving
 side once an actual lifecycle contract exists
-([as the research recorded it](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/commission.md#the-architects-disposition-after-crossroads-as-relayed)).
+([as the research recorded it](operation-crossroads-2026-12/commission.md#the-architects-disposition-after-crossroads-as-relayed)).
 
 **What it means for the 4.0.0 qualification.** Crossroads has no evidence
 that counts for the governed consumer journey, because it ran no Charter
@@ -248,13 +249,13 @@ of statements made during the day, several of them already passed on.
 Some were found by the session, others by the opposed reviewer or by
 delegates. Two verifiers found eight errors that would have changed a
 reader's conclusion, one of them also among the nine
-([hub, section 5](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md#5-corrections-made-during-the-work)).
+([hub, section 5](operation-crossroads-2026-12/README.md#5-corrections-made-during-the-work)).
 Three corrections matter for anyone reading the earlier record:
 
 - The Orchestrator's Missions are refused at acceptance for **one** cause:
   a single identity recorded for implementer and reviewer. The Orchestrator
   does **not** recover interrupted reviews on restart
-  ([orchestration, correction](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/orchestration.md#correction-of-21-december-2026)).
+  ([orchestration, correction](operation-crossroads-2026-12/orchestration.md#correction-of-21-december-2026)).
 - Operation Clockwork's "a lifecycle file that nothing reads" is better
   worded as *validated by Charter, consumed by nothing*.
 - What is **Decided** is that the hard-coded machinery is retired and the
@@ -268,7 +269,7 @@ advocates and fell to an opposed reviewer, who showed that it rested on
 three wrong claims. A verifier then showed that the revised position had
 over-corrected in its reading of the decision records. The reviewer's
 dissent is printed in full
-([comparison, section 12](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/comparison.md#the-dissent-i-would-keep-even-if-nothing-changes)).
+([comparison, section 12](operation-crossroads-2026-12/comparison.md#the-dissent-i-would-keep-even-if-nothing-changes)).
 
 **Limits.** One undertaking, one day, agents of one harness and one model
 family, and single runs. The delegates are separate from the lead and not
@@ -296,30 +297,30 @@ that new guidance had an effect.
 
 What the research says about the practices it used, and the candidate
 remediations, is on its
-[remediation-practices page](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/remediation-practices.md).
+[remediation-practices page](operation-crossroads-2026-12/remediation-practices.md).
 They are proposals, not obligations.
 
 ## 8. Where the evidence is
 
 | For | Read |
 |---|---|
-| The question, method, corrections and limits | [The hub](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md) |
-| The argument, the dissent and the decisions asked for | [Comparison](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/comparison.md) |
-| The contract gaps G1 to G15, and the Events seam | [Supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md) |
-| What a definition must say | [Needs and definition semantics](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/needs-and-definition-semantics.md) |
-| What Core does, area by area | [Surviving implementation](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md) |
-| The 41 assets | [Capital inventory](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/capital-inventory.md) |
-| Coordination and the Orchestrator | [Orchestration](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/orchestration.md) |
-| The plan for qualifying the latest components together | [Operational viability](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/operational-viability.md) |
-| Each delegate's record, and the scripts and transcripts | [Evidence](https://github.com/open-kitty/wayfinder/tree/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/evidence) and [probes](https://github.com/open-kitty/wayfinder/tree/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/probes) |
+| The question, method, corrections and limits | [The hub](operation-crossroads-2026-12/README.md) |
+| The argument, the dissent and the decisions asked for | [Comparison](operation-crossroads-2026-12/comparison.md) |
+| The contract gaps G1 to G15, and the Events seam | [Supplying side](operation-crossroads-2026-12/supplying-side.md) |
+| What a definition must say | [Needs and definition semantics](operation-crossroads-2026-12/needs-and-definition-semantics.md) |
+| What Core does, area by area | [Surviving implementation](operation-crossroads-2026-12/surviving-implementation.md) |
+| The 41 assets | [Capital inventory](operation-crossroads-2026-12/capital-inventory.md) |
+| Coordination and the Orchestrator | [Orchestration](operation-crossroads-2026-12/orchestration.md) |
+| The plan for qualifying the latest components together | [Operational viability](operation-crossroads-2026-12/operational-viability.md) |
+| Each delegate's record, and the scripts and transcripts | [Evidence](operation-crossroads-2026-12/evidence) and [probes](operation-crossroads-2026-12/probes) |
 
-The probe tree, some 400 files and about 4 MB, stays in the repository as
+The probe tree, some 290 files and about 4 MB, stays in the repository as
 evidence. It is outside the site, as all research is. This curation proposes
 no other placement for it.
 
 ## Sources
 
-- The Crossroads record at `2e57a94`, linked above throughout.
+- [The Crossroads record](operation-crossroads-2026-12/README.md), linked above throughout.
 - [Dispositions of 22 December 2026](../context/architect-disposition-2026-12-22-crossroads.md),
   as relayed.
 - Rechecks made for this page on 22 December 2026, by delegates of the
