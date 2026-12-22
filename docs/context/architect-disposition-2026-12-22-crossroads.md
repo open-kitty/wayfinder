@@ -165,7 +165,7 @@ The dispatcher's account of what they refer to:
 - Q2: a terminal outcome token. The design is the Architect's to write in
   Wayfinder, and no draft of it exists yet. This record does not describe
   outcome semantics. The question is the one that Charter
-  [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
+  [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
   decision 12 and its question 3 leave open.
 
 ## The original, found later the same day

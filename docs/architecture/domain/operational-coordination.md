@@ -321,7 +321,7 @@ flowchart LR
 
 | Link | Holder | What it promises | Settled by |
 |---|---|---|---|
-| Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter's own record, evidence of its contract: [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
+| Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter's own record, evidence of its contract: [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
 | Supply it | The Charter domain | "The charter serves the complete definition a governed executor interprets": steps, their transitions, the referenced lifecycle and its guards. Ungoverned operation supplies a definition explicitly, through the same executor boundary | The allocation: [D-1b](#transition-authority). The fields: Charter's own records, evidence of its contract: ADR-0089 decision 11; ADR-0050 decisions 8 to 17 |
 | Record and interpret it | Operational coordination | Records the definition it consumed, with truthful provenance; interprets steps, progression, lifecycle, guards, actions and completion; decides legality; infers nothing from hard-coded names | D8 (above); [work in flight](#work-in-flight-keeps-its-recorded-definition) |
 | Record what happened | Events | An attributable progression fact that references the definition. State names are open identifiers. Continuity and integrity, not legality | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
@@ -334,7 +334,8 @@ declared completion conditions. One does not imply the other, and an
 undertaking without Work Packages is legitimate
 ([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)).
 
-**Outcomes and capabilities.** **Decided** in direction
+**Outcomes and capabilities.** **Ruled in direction**, as relayed; not
+yet confirmed first-hand in a Wayfinder session
 ([Architect's ruling of 22 December 2026](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md),
 given first-hand and relayed):
 

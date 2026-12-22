@@ -47,7 +47,7 @@ related:
 > §2 it applies from the moment it is given. It accepts no decision record
 > and approves no page. In its own words, it "answers ADR-0089 decision 12
 > / Q3 in direction". Charter's
-> [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
+> [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
 > is Charter's own record, and Charter records the answer there. Not
 > edited to track later decisions.
 >

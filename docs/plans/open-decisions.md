@@ -964,7 +964,7 @@ matter already lives.
 
 **Terminal outcomes, answered in direction since.** Which terminal
 outcomes definitions share was open as Charter
-[ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
+[ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
 question 3 and Keystone research Q10. The Architect's
 [ruling of 22 December 2026](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)
 answers it in direction: "Lifecycle definitions may declare optional,

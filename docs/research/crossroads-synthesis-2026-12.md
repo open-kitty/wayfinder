@@ -19,7 +19,7 @@ audience:
   - profile: kitty-maintainer
     guidance_text: Read the table in section 1 and section 3 before changing how Core reads or runs a definition; follow the links into the evidence for anything you rely on.
   - profile: architect
-    guidance_text: Section 5 maps the research's eleven questions to your dispositions of 22 December; section 6 lists what the curation could not settle.
+    guidance_text: Section 5 maps the research's eleven questions to the dispositions of 22 December; what remains open is on the worklist entry it links.
 ---
 
 # Operation Crossroads: a synthesis for implementors
@@ -61,7 +61,7 @@ Charter supplies, coordination interprets, Events records.
 |---|---|---|---|
 | A lifecycle and its guards authored in a pack | Charter ADR-0050 decision 17; ADR-0054 | Open Packs ships one lifecycle, the incumbent nine lanes **[Read]** | — |
 | Charter validates them | The same | Validated well: terminal, reachable, deterministic, guards resolve **[Run]** | Still so at Charter `203b78a`, within one pack. A guard from another pack is refused **[Read]** |
-| A Mission Type references its lifecycle | Charter [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md) decision 1 | No field in the closed schema **[Run]** | Still none **[Read]** |
+| A Mission Type references its lifecycle | Charter [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md) decision 1 | No field in the closed schema **[Run]** | Still none **[Read]** |
 | Step transitions, action points, completion | ADR-0050 decisions 8 to 16; ADR-0089 decisions 4 to 6 | Not in the schema **[Run]** | Still not. Step transitions are being built under Charter issue 434 (below) |
 | Terminal outcomes | ADR-0089 decision 12, a favoured direction; its question 3 open | No field, and no decision on the vocabulary **[Read]** | Answered in direction by the Architect on 22 December: optional, author-defined outcome identifiers; no universal vocabulary ([ruling](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md)). Not yet in Charter's schema |
 | Charter serves the complete definition | ADR-0089 decision 11 | No read serves a lifecycle or a guard **[Read]** | Still none: the served kinds exclude both **[Read]** |
@@ -329,7 +329,7 @@ no other placement for it.
   `src/runtime/next/runtime_bridge_cores.py`,
   `src/specify_cli/acceptance/non_wp_runtime.py`,
   `src/specify_cli/status/wp_state.py`); Charter
-  [`203b78a`](https://github.com/open-kitty/spec-kitty-charter/tree/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f)
+  [`203b78a`](https://github.com/open-kitty/spec-kitty-charter/tree/203b78a47f273fd8202450c03e621db70af07ee4)
   (`contracts/packs/schemas/mission-type.schema.json`,
   `contracts/charter/schemas/ArtifactKindToken.yaml`, ADR-0050, ADR-0054,
   ADR-0089); and [Core issue 8410](https://github.com/open-kitty/spec-kitty/issues/8410)
