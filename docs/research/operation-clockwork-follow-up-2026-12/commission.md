@@ -47,6 +47,12 @@ decision record and changes no page of the reference.
 
 ## The Operator's instructions of 22 December, as relayed
 
+The instructions are addressed to two research sessions. The other,
+Operation Ancestral Debt, keeps the same text in its own record
+([Wayfinder pull request 141](https://github.com/open-kitty/wayfinder/pull/141),
+a draft when this was written). Neither copy has been compared with the
+other.
+
 > Saving Grace has landed. You are authorised to commission the two attached research undertakings: Operation Ancestral Debt; Operation Clockwork — Follow-up. Launch separate research sessions. They may proceed in parallel, coordinating their findings with one another and drawing upon the existing Wayfinder, Keystone, Crossroads, Canary and Shattered Glass research.
 >
 > Before undertaking new research, recover the relevant existing findings and establish what genuinely remains to be investigated. Avoid duplication.
