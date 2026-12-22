@@ -334,10 +334,10 @@ declared completion conditions. One does not imply the other, and an
 undertaking without Work Packages is legitimate
 ([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)).
 
-**Outcomes and capabilities.** **Ruled in direction**, as relayed; not
-yet confirmed first-hand in a Wayfinder session
+**Outcomes and capabilities.** **Decided** in direction
 ([Architect's ruling of 22 December 2026](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md),
-given first-hand and relayed):
+given first-hand and relayed, and confirmed first-hand by the Operator
+the same day):
 
 - "Lifecycle definitions may declare optional, author-defined terminal
   outcome identifiers. No universal outcome vocabulary is mandated." The
