@@ -162,7 +162,20 @@ today; its effect on a lifecycle is projected, not run.*
 the directory without comparing (`:545-556`) [Lead]. An edited prompt, 22
 flipped `blocking` flags, a deleted step and a zeroed digest all took effect
 or passed unreported [Run]. No reader of any provenance field exists in
-`src/` [Lead]. No tracked fix was found in the tree. Wayfinder holds a
+`src/` [Lead].
+
+A second hash exists and is checked, and it does not cover this case. The
+run engine compares a "live template" with the hash it froze when the run
+started (`runtime/next/_internal_runtime/planner.py`,
+`_check_template_drift`) and blocks on a difference. For a run started from
+a recorded definition the path it holds is the definition's directory with
+the digest appended, which names no file, so the check is skipped
+(`_internal_runtime/engine.py`, `existing_template_path`) [Lead: source].
+Crossroads read the same, and the integrity journey produced no drift
+message for any edit. By Operation Ancestral Debt's tracing, that drift
+check is the older one, in Core since April 2026, and the `sha256` in
+`provenance.yaml` is a second, Mission-level record added on 20 December
+beside it ([its answers](https://github.com/open-kitty/wayfinder/blob/d83b8598afb6b5074095091c0c13e854d705af9d/docs/research/operation-ancestral-debt-2026-12/evidence/boundary-questions.md)). No tracked fix was found in the tree. Wayfinder holds a
 direction on how to handle it: row Q5 of the [dispositions of 22 December](../../context/architect-disposition-2026-12-22-crossroads.md), as relayed.
 
 **Live consultation and recorded semantics share one key.** With the
