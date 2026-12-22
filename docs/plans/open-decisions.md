@@ -934,7 +934,7 @@ this question. *(Overtaken the same day by answer 7: decided, above.)*
 ### Questions left by Operation Crossroads
 
 **Source.** Operation Crossroads left eleven questions for the Architect
-([comparison, section 15](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/comparison.md#15-decisions-for-the-architect),
+([comparison, section 15](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/comparison.md#15-decisions-for-the-architect),
 research evidence). On 22 December 2026 [the Architect's delegate] gave a
 disposition for each, relayed and endorsed by the Operator
 ([source record](../context/architect-disposition-2026-12-22-crossroads.md)).
