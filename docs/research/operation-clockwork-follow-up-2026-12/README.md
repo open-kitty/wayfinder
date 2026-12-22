@@ -298,7 +298,7 @@ an answer for 4.0.0.
 history questions this session had put to it. The answers are its own,
 traced by one of its delegates in about 25 minutes and spot-checked by its
 session on the dated commits only; they are
-[kept in its record](https://github.com/open-kitty/wayfinder/blob/d83b8598afb6b5074095091c0c13e854d705af9d/docs/research/operation-ancestral-debt-2026-12/evidence/boundary-questions.md),
+[kept in its record](../operation-ancestral-debt-2026-12/evidence/boundary-questions.md),
 which was a draft pull request when this was written. They change no
 finding here. They say where four of them come from:
 

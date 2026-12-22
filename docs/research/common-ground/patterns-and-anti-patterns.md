@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Common Ground catalogue: patterns and anti-patterns"
 description: "Candidate patterns and anti-patterns of Operation Common Ground, CG-PAT-001 to 014, with evidence, counterexamples and standing. Research evidence, not guidance."
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, common-ground, patterns, anti-patterns, candidate, counterexamples]
@@ -798,6 +798,24 @@ authorities are in [mechanisms and models](./mechanisms-and-models.md);
 [CG-PAT-013](#cg-pat-013-inverted-assurance);
 [CG-PAT-011](#cg-pat-011-content-duplication-as-capability-compensation);
 abstraction fidelity ([Clockwork](../operation-clockwork-2026-12/README.md)).
+
+**Later evidence (22 December 2026).** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/chains.md#5-mission-types), research evidence
+read from Core's history, nothing run; one research session; its delegates and reviewers shared its model family, so not independent validation.
+- [Observation] The history the entry lacked. Fields of the first Mission
+  Type definition language (`workflow.phases`, `validation.checks`) had no
+  reader at any sampled release from October 2025 to the base of Saving
+  Grace. Comparisons against a type identifier rose from 0 to 29 and fell at
+  no sampled release before the removal. The cycle the entry describes is
+  seen four times (January, April, September and October 2026).
+- [Observation] Two tests may be the specimen this entry lists as not
+  located: `test_workflow_software_dev_default_is_byte_stable.py` and
+  `test_softwaredev_roundtrip.py`. Neither is confirmed as the one the
+  Operator meant.
+- [Observation] Against the entry: each turn of the cycle also had a
+  proportionate local reason on record; configurability was an externally
+  stated need from April 2026; and 19 of the 29 comparisons survive the
+  removal, so most of this evidence is about code that was not removed.
 
 **Sources.** As cited.
 

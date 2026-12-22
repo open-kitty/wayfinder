@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Common Ground catalogue: remediation approaches and their trade-offs"
 description: "Remediation approaches proposed in Operation Common Ground, each with what it answers, its trade-offs and how it can itself become a proxy. Research evidence, not guidance."
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, common-ground, remediation, liability-production, purpose-before-proxy, assurance]
@@ -142,6 +142,19 @@ failure-patterns page.
 (I-04: incorporation does not by itself permit it);
 [CG-PRA-009](#cg-pra-009-evidence-availability-not-session-status-before-retirement);
 [CG-PRA-007](#cg-pra-007-the-need-preserved-the-obligation-retired).
+
+**Later evidence (22 December 2026).** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/chains.md#7-a-retirement-with-a-stated-ending-condition),
+research evidence read from Core's history, nothing run; one research session; its delegates and reviewers shared its model family, so not independent validation.
+- [Observation] The migration pruning, read at source. On 12 December 2026
+  one change made the tool refuse projects below a stated upgrade floor and
+  the next removed 102 migrations below it, keeping twelve "each for a live
+  responsibility named on a comment line".
+- [Observation] What it does not show. The follow-up commit removed 23,923
+  lines, almost all tests, and a further one re-pinned a count. A stated
+  condition made the decision simple; it did not make the tests and lists
+  cheap to bring back into agreement. One case, of a unit with few
+  dependants.
 
 **Sources.** Transfer archive, CG § Historical Calcification — failure
 pattern (Responsibility-based retirement — transferable insight); LEG §

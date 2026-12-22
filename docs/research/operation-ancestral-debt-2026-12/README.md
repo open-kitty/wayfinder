@@ -181,9 +181,11 @@ None blocks anything.
    answer was "Add it anyway", as a candidate, which is how it stands.
 3. **The catalogue.** *Answered, as relayed: "Yes, small follow-up PR".*
    Should this history be entered as evidence on the existing Common Ground
-   entries it bears on ([list](./explanations.md#proposals))? It is to be
-   done after this body lands, as a separate small change, and is not done
-   here.
+   entries it bears on ([list](./explanations.md#proposals))? Done after this
+   body landed, as a separate small change
+   ([changelog](../../changelog/2026-12-22-ancestral-debt-follow-up.md)):
+   each of the five entries carries a paragraph of later evidence with what
+   counts against it.
 4. **Two guarantees.** *Answered, as relayed.* Two deleted behavioural
    gates held guarantees that were not looked for in Charter. The dispatcher
    relays that the Operator asked for a question to be filed with Charter,
