@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Research evidence
 description: Historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance - not architecture and not decisions.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -98,6 +98,7 @@ decision.
 | Operation Excavation, 8 December 2026 | Reconstruct intent, responsibility migration and complexity genealogy. Execution and results unconfirmed; no report located. | Nothing to keep yet. See the [research programme](../plans/research-programme.md#operation-excavation) |
 | Operation First Light, 6 December 2026 | Does Charter let an undertaking select, adapt, extend and consume shared guidance? A reconnaissance and two delivery mappings; the Architect retained the second as consolidated consumer evidence. | Not in this repository. See the [research programme](../plans/research-programme.md#operation-first-light) |
 | [Operation Common Ground: research catalogue](./common-ground/README.md), from 7 December 2026, catalogued 21 December 2026 | Which architectural patterns and anti-patterns, behavioural observations and failure mechanisms, candidate explanations and causal models, remediation approaches and experiments have the engineering undertakings recorded, and how do they relate to Wayfinder's own investigations? Called Emerging Patterns & Experiments in the research programme. Research, not guidance: nothing in it is accepted direction or commissions remediation. | Here: a hub with the standing of every entry, four catalogue pages, the sources and their discrepancies, and selected source excerpts. The register moved here from the [research programme](../plans/research-programme.md#emerging-patterns--experiments) on 21 December 2026; the full export it rests on is not in this repository |
+| [Operation Crossroads: a synthesis for implementors](./crossroads-synthesis-2026-12.md), 22 December 2026 | What did Operation Crossroads find about supplying and consuming lifecycle definitions after Saving Grace, how far does each finding reach, what capital is recoverable, and what has the Architect disposed? A curation of the Crossroads record, not new research. Evidence, not guidance. | Here: one page, with links into the Crossroads record pinned to a commit |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
 
 ## Dated reports, not current facts

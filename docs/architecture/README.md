@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -167,6 +167,12 @@ component and to solution design, and are said to be so.
 - [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md)
   is the research collection. It is kept in the repository and is not
   published on the site, so the link leaves the site.
+- For the definition chain (Charter supplies, Core interprets, Events
+  records), the intended design is
+  [supply, consumption and recording](./domain/operational-coordination.md#supply-consumption-and-recording),
+  and what Operation Crossroads found is curated in a
+  [synthesis for implementors](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crossroads-synthesis-2026-12.md)
+  (research, off the site).
 - Earlier descriptions of the architecture, and the records of the reviews
   and reconciliations that led here, are kept as written in the research
   collection. They are listed under [sources](#sources). They explain; they

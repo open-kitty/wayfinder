@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('22 Dec · Crossroads: dispositions and curation', 'context/architect-disposition-2026-12-22-crossroads'),
         page('21 Dec · Reconciliation: commission', 'context/architect-commission-2026-12-21-wayfinder-reconciliation'),
         page('21 Dec · Crossroads and Saving Grace: context', 'context/architect-handover-2026-12-21-crossroads-saving-grace'),
         page('21 Dec · Definitions, trust and API: rulings', 'context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api'),
@@ -393,6 +394,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-22 Crossroads curated', 'changelog/2026-12-22-crossroads-curation'),
     page('2026-12-21 Operation Crossroads', 'changelog/2026-12-21-operation-crossroads'),
     page('2026-12-21 Doc Kitty 0.9.0', 'changelog/2026-12-21-doc-kitty-0-9-0'),
     page('2026-12-21 Operation Clockwork: working files kept', 'changelog/2026-12-21-operation-clockwork-working-files'),

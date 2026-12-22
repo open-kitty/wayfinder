@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-22T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-22 — Operation Crossroads curated into the reference](./2026-12-22-crossroads-curation.md)
 - [2026-12-21 — Operation Crossroads: Core after Saving Grace, assessed](./2026-12-21-operation-crossroads.md)
 - [2026-12-21 — Doc Kitty 0.9.0](./2026-12-21-doc-kitty-0-9-0.md)
 - [2026-12-21 — Operation Clockwork: the working files kept](./2026-12-21-operation-clockwork-working-files.md)
