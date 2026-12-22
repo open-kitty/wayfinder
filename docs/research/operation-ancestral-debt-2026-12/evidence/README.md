@@ -28,6 +28,7 @@ related:
 | [core-records.md](./core-records.md) | Delegate recovery of Core-side records: the Mission record, the removal records, the 61 closed issues, the lane history, Core's 65 decision records on the machinery, Operation Shattered Glass |
 | [reviews.md](./reviews.md) | The four reviews: their independence, the disposition of each finding, and the opposed reviewer's dissent in full |
 | [review-opposed.md](./review-opposed.md), [review-verify-census-chronology.md](./review-verify-census-chronology.md), [review-verify-chains-explanations.md](./review-verify-chains-explanations.md), [review-standing.md](./review-standing.md) | The reviews as returned. They describe the first draft |
+| [boundary-questions.md](./boundary-questions.md) | A delegate's answers to five history questions from Operation Clockwork's follow-up about mechanisms that survive in Core. Added after the draft; spot-checked only |
 | [classify.py](./classify.py) | The path rules that define the census categories |
 | [line-series.txt](./line-series.txt) | Lines and files per tree at thirteen dates |
 | [deleted-gates-intro.txt](./deleted-gates-intro.txt) | The 49 deleted architectural gates with their introduction |
