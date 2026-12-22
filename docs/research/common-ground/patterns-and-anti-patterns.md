@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Common Ground catalogue: patterns and anti-patterns"
-description: "Candidate patterns and anti-patterns of Operation Common Ground, CG-PAT-001 to 014, with evidence, counterexamples and standing. Research evidence, not guidance."
+description: "Candidate patterns and anti-patterns of Operation Common Ground, CG-PAT-001 to 015, with evidence, counterexamples and standing. Research evidence, not guidance."
 doc_status: draft
 updated: 2026-12-22T00:00:00Z
 type: Context
@@ -34,7 +34,8 @@ Content Duplication as Capability Compensation moved here on 21 December 2026
 from the [research programme](../../plans/research-programme.md), which listed
 them by name and status. CG-PAT-001 to CG-PAT-009 are the register's
 identifiers; CG-PAT-010 to CG-PAT-014 were assigned by this catalogue to
-entries the register named but did not number
+entries the register named but did not number, and CG-PAT-015 was added on
+22 December 2026 and is not the register's
 ([whose identifiers](./README.md#how-to-read-an-entry)). Every entry keeps
 the counterexample or open question the register recorded beside it.
 
@@ -62,6 +63,7 @@ here; they are listed under [Defined elsewhere](#defined-elsewhere).
 | [CG-PAT-012](#cg-pat-012-the-configurable-monolith) | The Configurable Monolith (apparent versus actual configurability) | Anti-pattern | Candidate (Operator asked for capture) |
 | [CG-PAT-013](#cg-pat-013-inverted-assurance) | Inverted assurance | Anti-pattern | Candidate (Operator asked for capture) |
 | [CG-PAT-014](#cg-pat-014-release-scope-entanglement) | Release-scope entanglement | Anti-pattern | Candidate; its maxim adopted elsewhere |
+| [CG-PAT-015](#cg-pat-015-implementation-framed-decision-solicitation) | Implementation-framed decision solicitation | Anti-pattern | Candidate (Operator asked for capture) |
 
 The page also holds one causal model,
 [CG-MOD-001](#cg-mod-001-the-configurable-monoliths-reinforcing-loop), because
@@ -956,6 +958,140 @@ architectural entanglement and methodological entanglement, which are
 different mechanisms.
 
 **Sources.** As cited.
+
+### CG-PAT-015 Implementation-framed decision solicitation
+
+*Anti-pattern · Candidate (Operator asked for capture) · first recorded
+22 December 2026*
+
+**In brief.** A decision is put to the person who owns it as a choice
+between changes to the incumbent implementation: which function to keep,
+which file to write, which test or gate to alter. The functional problem,
+the guarantee at stake and what each option would change for a user are
+left out, so the person deciding has to reconstruct the problem before
+they can decide it.
+
+It is the failure that
+[CG-PAT-001 Semantic Firewall](#cg-pat-001-semantic-firewall) proposes a
+response to. That entry already records earlier reported cases; this one
+names the failure and adds a later set of specimens.
+
+**How it came here.** Entered on the Operator's yes of 22 December 2026,
+given in a question dialog of the dispatcher of the lab of
+[the Architect's delegate] and relayed by that dispatcher as a commission
+to a research session. This catalogue did not see the dialog. Open Packs
+records that its issue 490 "names a Common Ground entry on
+implementation-framed decision solicitation; there is none at that
+revision" (evidence: open-kitty/open-packs at `9e754b1`,
+`packs/foundation/tactics/autonomous-operation-protocol.tactic.yaml`,
+`notes`). This is that entry, written afterwards.
+
+**Observed.**
+- [Observation, reported] Three architectural questions were put to the
+  Operator during Operation Shattered Glass (Core, batch 8), on metadata
+  readers, on event-log writes and on global-state and scanner gates. The
+  dispatcher's account: "Each described implementation details and
+  alternatives without the functional problem, the guarantee or the
+  consequences, so the Operator had to reconstruct the problem"
+  (commission to this catalogue, 22 December 2026). Open Packs describes
+  the same three as "each framed by incumbent implementation and test
+  mechanics" (evidence: open-kitty/open-packs at `9e754b1`,
+  `packs/foundation/tactics/autonomous-operation-protocol.tactic.yaml`,
+  `notes`). **Neither the questions' own text nor the text of issue 490
+  was read for this entry**: the session that wrote it could not reach
+  either. Shattered Glass has no research record on Wayfinder. What is
+  cited is two accounts of the questions, which may share one origin.
+- [Observation, reported] The Operator gave guidance on 22 December 2026
+  "on asking questions that enable informed decisions" (same file,
+  `notes`). Its wording was not read here.
+- [Observation] Open Packs changed its operational guidance in response,
+  the same day: the escalation step of the foundation tactic
+  `autonomous-operation-protocol` was extended, and "Implementation-framed
+  questions" is now one of the tactic's named failure modes (evidence:
+  open-kitty/open-packs, commits `46189f6` and `ae38229`, read at
+  `9e754b1`). The tactic's paired examples, one of them about metadata
+  readers, are "an illustration written for this tactic, not those
+  specimens".
+- [Observation] Earlier cases of the same kind are already in the record.
+  Operation Legacy reported escalations in which incidental machinery
+  obscured the decision, and the architectural-coherence synthesis found
+  escalations loaded with machinery, several of which someone else
+  restated without it
+  ([CG-PAT-001](#cg-pat-001-semantic-firewall), Observed).
+
+**Interpretations.**
+- [Interpretation] Open Packs' wording of what is lost: "a well-formed
+  question transfers the decision, not the work required to understand it"
+  (same file, escalation step).
+- [Hypothesis] The framing follows from where the asker stands. Having
+  investigated in terms of the mechanism in front of it, the asker offers
+  options that all modify that mechanism, and the question of whether the
+  guarantee needs the mechanism is never put. This is the direction of
+  reasoning of [CG-PAT-013](#cg-pat-013-inverted-assurance), from the
+  mechanism outwards, applied to a question instead of to a test. Not
+  tested against these specimens.
+- [Hypothesis] It is one more appearance of what
+  [Operation False Dawn](../operation-false-dawn-2026-12/evidence/source-false-dawn-report.md#1-short-answer)
+  found in section 1, finding 4: local optimisation shows most clearly "at
+  the boundary between an architectural objective and an unblocking task",
+  and sessions reasoned well where commissions "asked 'what is it for'
+  first". A decision request is such a boundary. Not tested either.
+- [Hypothesis] Where the vocabulary of one way of working has come to
+  stand for the domain
+  ([CG-MEC-002](./mechanisms-and-models.md#cg-mec-002-methodological-entanglement)),
+  the implementation's terms may be the only ones the asker has for the
+  problem. That would make the framing a symptom, not a lapse.
+
+**Counterexamples and limits.**
+- Three questions, one undertaking, one batch, one recipient, known here
+  only by report. How many other questions the same undertaking put well
+  is not recorded, so this is a set of specimens, not a rate.
+- The asking sessions' own account is absent. They may have judged the
+  detail necessary.
+- Some decisions are about the implementation. The register's open
+  question on CG-PAT-001 applies unchanged: "Some legitimate decisions
+  concern infrastructure directly. When does a filter omit information the
+  decision-maker needs?" The synthesis found two dilemmas that could not be
+  stated without the implementation, and judged that the signal, used
+  alone, would misread relay effects, writing habit and legitimate
+  infrastructure decisions (both as CG-PAT-001 records them).
+  Implementation detail in a question is not the fault; its standing in
+  for the problem is.
+- The response has failure modes of its own, which Open Packs names beside
+  this one: "Performative completeness", every element spelt out whatever
+  the decision's size, and "Escalating what you could settle". The
+  register's coverage review advises against making the Semantic Firewall
+  a new approval ritual (as CG-PAT-001 records it), and the Op that made
+  the Open Packs change records its request as "no template, gate,
+  workflow or new artefact kind" (evidence: open-kitty/open-packs at
+  `9e754b1`, `kitty-ops/01MAFJC6NW4HBYFBKTA6KDYQZV.jsonl`).
+- Adoption is not efficacy. The guidance was adopted on 22 December 2026.
+  No later decision request has been compared with the specimens.
+
+**Remediation and trade-offs.** Operational guidance, which belongs to its
+owner and not to this catalogue: the escalation step of Open Packs'
+foundation tactic
+[`autonomous-operation-protocol`](https://github.com/open-kitty/open-packs/blob/9e754b158e816c3f21d59826dfa74ecc48af4667/packs/foundation/tactics/autonomous-operation-protocol.tactic.yaml).
+It is not restated here. No remediation entry is added for it.
+
+**Constructive practice (research implication, not guidance).** The one
+[CG-PAT-001](#cg-pat-001-semantic-firewall) points to: stating a decision
+in the terms of the guarantee it affects, while keeping the implementation
+detail available to anyone who asks for it.
+
+**Related, not synonyms.**
+[CG-PAT-001](#cg-pat-001-semantic-firewall), a proposed response, where
+this is the failure;
+[CG-PAT-013](#cg-pat-013-inverted-assurance), which concerns assurance
+built from the mechanism outwards, not questions;
+[CG-MEC-002](./mechanisms-and-models.md#cg-mec-002-methodological-entanglement),
+a candidate cause, not the same thing; False Dawn section 1, finding 4, a
+finding about commissions, of which a decision request is one small case.
+Whether this entry and CG-PAT-001 should be one entry is open; they are
+kept apart because the capture was asked for under this name.
+
+**Sources.** As cited. Evidence from Open Packs is evidence of what that
+repository says, not intended architecture.
 
 ## Defined elsewhere
 

@@ -8,6 +8,7 @@ Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
   in proportion to the risk of the work; it is available guidance, not a gate.
   Without web access, read it in a clone of open-kitty/open-packs at `71814e0`,
   under `packs/foundation/procedures/`.
+- When you put a decision to the Operator or the Architect, see the escalation step of Open Packs' foundation tactic [`autonomous-operation-protocol`](https://github.com/open-kitty/open-packs/blob/9e754b158e816c3f21d59826dfa74ecc48af4667/packs/foundation/tactics/autonomous-operation-protocol.tactic.yaml); available guidance, not a gate.
 - Work by the [ways of working](docs/operations/ways-of-working.md): who
   decides what, proposing and merging changes, evidence, decisions, challenge,
   language, writing, traceability and attribution.
