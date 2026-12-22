@@ -476,7 +476,7 @@ gate".
 | **What it is for** | Operational coordination decides Work Package transitions from the executable definition it was given, and the hard-coded machinery and its copies are retired ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)). *Since 21 December 2026:* the executor interprets the whole definition an arrangement runs, and must not infer its semantics from hard-coded Mission Type, step or state identifiers (Keystone D8) |
 | **Qualification** | **Decided**: materially different lifecycles are demonstrated. Reproducing the nine-lane software-development machine from a definition is not enough. [AS-11](../architecture/acceptance-scenarios.md) is the illustrative case. Keystone D8 adds: qualify meaningfully different undertaking definitions through the same generic mechanism, and remove obsolete special cases and assurance machinery |
 | **Sequencing** | **Decided**: with Operation Saving Grace. How is not stated. *Since 21 December 2026*, qualified by Keystone D8 ([answer 2](../context/architect-answers-2026-12-21-keystone-reconciliation.md#2-pointer-notes-on-adr-0005-adr-0007-adr-0008-and-adr-0011)): **after** Saving Grace, in a *candidate* sequence that is "not a production commission" and "not a new 4.0.0 gate": complete Saving Grace and the 4.0.0 Charter qualification; recover minimum definition semantics from contrasting real journeys; assess surviving Core capabilities; reconcile Open Packs and Charter's contract, then retire hard-coded progression; qualify different definitions through one mechanism ([the sequence](../architecture/domain/operational-coordination.md#definition-driven-execution)) |
-| **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2). *Since 22 December 2026:* the representation is decided in Charter, by [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md) (accepted 18 December), decisions 1 and 11. It is not built at Charter `203b78a`, and Charter's lifecycle provision undertaking now carries it ([below](#after-crossroads-the-next-work)) |
+| **Depends on** | A Mission Type being able to name its Work Package lifecycle: "Establish the appropriate contract representation with Charter and Open Packs" (disposition 1). **Open**; relayed as being worked in Open Packs issue 412, item 5, with Charter (not verified by this page). And coordination obtaining "a sufficiently complete executable definition", for which "Amend SG-3's provisioning proposal accordingly" (disposition 2). *Since 22 December 2026:* Charter has decided its representation in its own records, as evidence of its contract, by [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md) (accepted 18 December), decisions 1 and 11. It is not built at Charter `203b78a`, and Charter's lifecycle provision undertaking now carries it ([below](#after-crossroads-the-next-work)). The worklist's standing of the question is [unchanged](./open-decisions.md#who-holds-the-legality-of-a-change-of-standing) |
 | **Meanwhile** | "Freeze proposed work that would extend Events' operational lifecycle semantics. Classify the outstanding issues according to their underlying needs and intended responsibility allocation. Do not discard legitimate problems merely because their proposed solutions belong in the wrong component" (disposition 5). The interim correction continues and is not extended into Java (disposition 6; [observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)). On 18 December 2026 it was reshaped around removing the rollback exemption, with the same removal in both Java folds, "not as the completed realisation of Event Horizon" |
 | **If the capability leaves Core** | "prefer a dedicated operational module. This is not a decision to create another service". *Since 21 December 2026* this preference is qualified by Keystone D8: "If a separate transition management capability is later useful, consider it on its own merits"; do not import the incumbent design into new services |
 | **Engineering capital to keep** | Configurable Mission step sequences; freezing and hashing of the consumed definition; the record's lifecycle-neutral integrity checks ([research disposition](../context/architect-disposition-2026-12-17-event-horizon.md)). *Since 21 December 2026, read as guarantees, not mechanisms* (Keystone D8): "Preserve operational integrity, recorded-definition continuity and relevant governance obligations." "Do not presume restoration of RC9's partial definition-driven layers or preservation of current Core"; what survives is assessed for retention, adaptation, replacement or retirement |
@@ -605,10 +605,15 @@ detailed semantics were newly decided". They are on the
 [worklist](./open-decisions.md#questions-left-by-operation-crossroads).
 "Do not hold Charter work until every open question has been answered."
 
-**The order of the work.** This turns step 4 of the
-[candidate sequence](../architecture/domain/operational-coordination.md#definition-driven-execution)
-into two undertakings, one after the other. Each keeps its own
-authorisation and qualification.
+**The order of the work**, as relayed in the handover's section 5 and
+endorsed by the Operator. The Architect's disposition earlier the same
+day, relayed by the dispatcher to the research session and not read at
+source, sets the same order: Charter's lifecycle provision first, Core's
+receiving side once there is an actual lifecycle contract
+([as the research recorded it](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/commission.md#the-architects-disposition-after-crossroads-as-relayed)).
+Each undertaking keeps its own authorisation and qualification.
+*Wayfinder's reading:* together they are step 4 of the
+[candidate sequence](../architecture/domain/operational-coordination.md#definition-driven-execution).
 
 ```mermaid
 flowchart LR
@@ -630,11 +635,11 @@ flowchart LR
 |---|---|---|
 | **Starts** | Now, concurrently with this curation | Once Charter supplies an actual lifecycle contract |
 | **Does** | Recovers the current contract gaps and issues; builds the graph-provision capabilities already decided in Charter; qualifies the actual service and contract reads | Traces why the supplied semantics go unused; says which machinery is retained and which retired; proposes a coherent remediation |
-| **Already ruled** | By the Architect on 22 December, as relayed: build ADR-0050's step transitions (decisions 8 to 11), "guards but no actions"; join the release candidate carrying S1 and S2 only "if ready"; a terminal outcome token is wanted, and its design is the Architect's own to write in Wayfinder ([source record](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)) | Q1 and Q2 above. Recover capital as guarantees, not as the incumbent's arrangement |
+| **Already ruled** | By the Architect on 22 December, as relayed: build ADR-0050's step transitions (decisions 8 to 11), "guards but no actions"; join the Charter release candidate that carries S1 and S2 only "if ready"; a terminal outcome token is wanted, and its design is the Architect's own to write in Wayfinder ([source record](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)) | Q1 and Q2 above. Recover capital as guarantees, not as the incumbent's arrangement |
 | **Does not** | Author outcome semantics ahead of the Architect's design | Build a second executor or run comparative experiments |
 
-Open Packs authors compatible definitions. It is "not required to
-reproduce every old guarantee". Events must support truthful recording.
+In the handover's words, as relayed: Open Packs authors compatible
+definitions, and it is "not required to reproduce every old guarantee". Events must support truthful recording.
 Its ownership and later integration stay distinct from Core's execution
 and from the 4.0.0 release allocation
 ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)).
@@ -650,16 +655,22 @@ milestone M2, A2 above).
   run on any composition
   ([its comment](https://github.com/open-kitty/spec-kitty/issues/8410#issuecomment-7939225640)).
   It names five related pieces, each with the composition it ran on.
+  The second, Core refusing five of Open Packs v0.3.0's Mission Types for
+  `requirement_kinds`, has since been addressed by Core pull request 8406.
   Its own earlier proposal not to wait for Charter's next change is
   superseded.
 - **The composition.** Read at source on 22 December, the issue names the
   Charter release candidate that carries spec-kitty-charter#773, paired
   with Open Packs v0.3.0, and says "rc.7 is not the baseline". *Relayed by
   the Custodian Lab dispatcher, not yet on the issue:* the Operator has
-  since chosen a release candidate carrying both S1 and S2, followed by a
-  later Open Packs release. Until the issue says so, the issue is the
+  since chosen a release candidate carrying both of Charter's next
+  changes, S1 (the built-in pack registers like any other,
+  spec-kitty-charter#773) and S2 (composition without levels), followed by
+  a later Open Packs release. Until the issue says so, the issue is the
   record.
-- **How it is run.** One coherent composition of the latest applicable
+- **How it is run**, by the handover's qualification correction, as
+  relayed. It applies to the existing qualification of the issue and adds
+  no criterion to it until the issue carries it: one coherent composition of the latest applicable
   landed Core, Charter and Open Packs, with the required provisioning
   done by real registration. No mix of snapshots, and no contract double
   in place of the live service. It is kept apart from the later

@@ -303,10 +303,11 @@ the accountable party (answer 4).
 
 ### Supply, consumption and recording
 
-**Decided** in its allocation (above, and
-[transition authority](#transition-authority)). This is the one place
-the whole chain is drawn. It is read left to right, and each link has
-one holder.
+The chain in one picture, for a reader who needs all of it at once. The
+allocation is **Decided** and is stated under
+[transition authority](#transition-authority); what the executor does
+with the definition is stated under D8 (above). This subsection adds no
+decision of its own. Each link has one holder.
 
 ```mermaid
 flowchart LR
@@ -318,10 +319,10 @@ flowchart LR
   A --> C --> X --> E --> P
 ```
 
-| Link | Holder | What it promises | Where it is decided |
+| Link | Holder | What it promises | Settled by |
 |---|---|---|---|
-| Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
-| Supply it | The Charter domain | "The charter serves the complete definition a governed executor interprets": steps, their transitions, the referenced lifecycle and its guards. Ungoverned operation supplies a definition explicitly, through the same executor boundary | ADR-0089 decision 11; ADR-0050 decisions 8 to 17; [D-1b](#transition-authority) |
+| Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter's own record, evidence of its contract: [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a7c3bc6a48e1d64fbe82d6a1ac26b6b20f/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
+| Supply it | The Charter domain | "The charter serves the complete definition a governed executor interprets": steps, their transitions, the referenced lifecycle and its guards. Ungoverned operation supplies a definition explicitly, through the same executor boundary | The allocation: [D-1b](#transition-authority). The fields: Charter's own records, evidence of its contract: ADR-0089 decision 11; ADR-0050 decisions 8 to 17 |
 | Record and interpret it | Operational coordination | Records the definition it consumed, with truthful provenance; interprets steps, progression, lifecycle, guards, actions and completion; decides legality; infers nothing from hard-coded names | D8 (above); [work in flight](#work-in-flight-keeps-its-recorded-definition) |
 | Record what happened | Events | An attributable progression fact that references the definition. State names are open identifiers. Continuity and integrity, not legality | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
 | Interpret history | Readers | Reconstruct from recorded facts and definition references; do not adjudicate moves afresh | The same |
@@ -339,7 +340,7 @@ write the design), how work units come into being, and an undertaking's
 own terminal outcomes. They are on the
 [worklist](../../plans/open-decisions.md#questions-left-by-operation-crossroads).
 
-**Where it stands.** Neither link at the centre is built today:
+*Incumbent, as evidence.* Neither link at the centre is built today:
 Charter validates a lifecycle but cannot bind or serve it, and Core runs
 step lists without a supplied lifecycle. The evidence is on
 [historical implementation evidence](../observed-implementation.md#definition-supply-and-consumption-after-saving-grace).
@@ -429,14 +430,16 @@ undertaking is held on the
 So is [Operation Crossroads](../../plans/roadmap.md#operation-crossroads-the-yardstick-first),
 which recovers the yardstick before the assessment.
 
-*Since 22 December 2026*, by the dispositions after Crossroads, relayed
+*Since 22 December 2026*, as relayed in the handover after Crossroads
 and endorsed by the Operator
-([source record](../../context/architect-disposition-2026-12-22-crossroads.md)):
-Crossroads has carried out steps 2 and 3. Step 4 proceeds as Charter's
-lifecycle provision, then Core's receiving side once a lifecycle
-contract exists. The route is chosen by what those find. There is no
-second executor or comparative experiment
-([the next work](../../plans/roadmap.md#after-crossroads-the-next-work)).
+([source record](../../context/architect-disposition-2026-12-22-crossroads.md),
+sections 4 and 5): Charter's lifecycle provision comes first, and Core's
+receiving side follows once there is a usable supplying contract. The
+route is chosen by what those find, with no second executor or
+comparative experiment (Q1, Q2;
+[the next work](../../plans/roadmap.md#after-crossroads-the-next-work)).
+*Wayfinder's reading:* Crossroads carried out steps 2 and 3, and the two
+undertakings are step 4.
 
 **Incumbent, as evidence.** Operation Clockwork read Core at three pins:
 the released RC9 (`5876f31f`), `main` (`0a610f50`) and the Saving Grace

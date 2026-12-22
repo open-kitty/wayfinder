@@ -30,7 +30,8 @@ guidance and not a decision.*
 This page is for people evolving Charter, Open Packs or Core. It says what
 [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md)
 found, how far each finding reaches, and where its evidence is. The record
-itself is about 8,000 lines of pages and 600 probe files. This page does
+itself is about 20,000 lines of pages and evidence, with some 400 probe
+files. This page does
 not replace it. Links to it are pinned to `2e57a94`, the head of
 [Wayfinder pull request 136](https://github.com/open-kitty/wayfinder/pull/136)
 when this page was written. That pull request was still a draft and had
@@ -85,8 +86,10 @@ constraints between performers
 
 Core was studied at `e7ad884e`, the merge of Saving Grace
 ([surviving implementation](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md)).
-Findings 1 to 3 were rechecked at `9d9cb7f1` on 22 December. The code
-concerned had not changed.
+Findings 1 to 3 were rechecked at `9d9cb7f1` on 22 December. The
+behaviour concerned had not changed. The definition reader has since
+gained one field, `requirement_kinds` (Charter ADR-0092), which Core
+records and does not yet act on.
 
 1. **Methodology is keyed by step name.** It used to be keyed by Mission
    Type id. 19 step names have built-in checks. Twelve of them ask for a
@@ -95,16 +98,18 @@ concerned had not changed.
    be held indefinitely **[Run]** for `publish`; for `design`, by one
    runner's account, with no transcript kept. A step named `implement`
    turns on the whole work-package mode. Without work packages, acceptance
-   is refused unless a step is named `review` **[Read]**. This is the
+   is refused unless a step is named `review`, a blocking output is
+   declared and every step is complete. No such Mission has been shown
+   accepted **[Run, Read]**. This is the
    incumbent's behaviour. It is not intended general-purpose semantics.
 2. **The recorded definition's digest is written and never compared.** An
    edit to the recorded prompt or to a blocking output takes effect with no
-   notice **[Run]**. That is different from an authorised change of
+   notice **[Run]**; nothing compares the digest **[Read]**. That is different from an authorised change of
    definition, which the
    [rulings of 21 December](../architecture/domain/operational-coordination.md#work-in-flight-keeps-its-recorded-definition)
    allow.
 3. **The work-package lifecycle is fixed in code.** A definition that names
-   one is refused by name **[Read]**.
+   one is refused by name **[Run]**.
 4. **Step position without work packages lives in one clone.** On a fresh
    clone it returns to the first step, and the record shows steps issued
    twice. No committed work was lost in the run **[Run]**. Execution and
@@ -117,8 +122,9 @@ concerned had not changed.
    reached with nothing landed on a shared checkout **[Run]**.
 6. **Events and Core disagree about legality, and Events never decides
    it.** Of 32,107 moves in Core's own 863 logs, Events' published
-   transition contract would not accept 7,458. Most of those (6,743) only
-   lack one key of evidence. All 863 logs fold all the same **[Run]**. Core
+   transition contract would not accept 7,458. Of those, 7,181 are moves
+   Events cannot represent, 6,743 of them lacking only one key, and 277
+   are refused by Events' rules. All 863 logs fold all the same **[Run]**. Core
    asks Events' legality check one thing: whether to mark a backward move
    as `force`. It never refuses a move on that answer **[Read]**. So the
    7,458 are not shown to be illegal. And `force` mixes "an override was
@@ -135,10 +141,12 @@ What it shows for an implementor:
 - **The carrier is worth keeping in some form, whichever route is taken.**
   Two advocates, briefed for opposite routes and blind to each other, gave
   25 of the 41 assets the same disposition or one that differs only in
-  form. That classing is the lead's, and neither advocate checked it. It is
-  not a mandate to keep 25 implementations. Among the 25 are the write
-  discipline, the record of the definition, the governance seam, the Op
-  record, git safety, upgrade and landing.
+  form. That classing is one reader's, made for the record, and neither
+  advocate checked it. It is not a mandate to keep 25 implementations.
+  Among the 25 are the write discipline, the governance seam, the Op
+  record, git safety, upgrade and landing. The record of the definition is
+  kept either way. Whether its digest is compared is one of the 16 points
+  on which they differ in substance.
 - **Guarantees first, mechanisms second.** What is recoverable is a
   guarantee: locked append, a landing that cannot destroy work, recovery
   after interruption. Each can be recovered separately from where it sits
@@ -174,15 +182,18 @@ Each shows something about the problem. None settles the route.
 - **Adaptation (X-A)** ran a supplied lifecycle through Core's move
   command, beside the built-in machine, with Events patched in memory. None
   of the 835 places that decide or refer by name was removed.
-- **Reconstruction (X-B)** ran a generic executor of about 1,100 lines over
-  three definitions, with scripted performers and few real-world
-  capabilities. Its author puts it at a few per cent of a successor.
+- **Reconstruction (X-B)** ran a generic executor over three definitions:
+  1,130 lines with its ledger and registry, 1,469 with the
+  definition-specific hosts. It used scripted performers and few
+  real-world capabilities. Its author's estimate that this is a few per
+  cent of a successor is marked in the record as an unsourced hypothesis.
 - **Neither proves production suitability or comparative effort.** The
   counts and timings are evidence, not decision thresholds.
 - **Served from the pack's file, the incumbent lifecycle fails 50 of its
-  own status tests.** The causes are mixed: 23 are gaps in the definition,
-  and for 23 the experiment's own binding is partly responsible. Not all of
-  them are missing requirements.
+  own status tests.** The causes are mixed. Of the 46 failures that bear on
+  guarantees, 23 are gaps in the definition, and for 23 the experiment's
+  own binding is partly responsible. The other four concern structure and
+  totals. Not all of them are missing requirements.
 - **X-E**, which counted how many name-keyed places a journey reaches,
   describes. It does not discriminate between the routes.
 - **Four of the five experiments had a criterion that was posed or handed
@@ -232,10 +243,11 @@ qualification is set out on the
 
 ## 6. Corrections, dissent and the limits of the method
 
-**Corrections are part of the finding.** The session corrected nine
-statements it made during the day, several after passing them on. Two
-verifiers then found eight more errors that would have changed a reader's
-conclusion
+**Corrections are part of the finding.** The hub lists nine corrections
+of statements made during the day, several of them already passed on.
+Some were found by the session, others by the opposed reviewer or by
+delegates. Two verifiers found eight errors that would have changed a
+reader's conclusion, one of them also among the nine
 ([hub, section 5](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/README.md#5-corrections-made-during-the-work)).
 Three of them matter for anyone reading the earlier record:
 
@@ -278,7 +290,7 @@ that new guidance had an effect.
 | [CG-PAT-012 The Configurable Monolith](./common-ground/patterns-and-anti-patterns.md#cg-pat-012-the-configurable-monolith) and [CG-PRA-013 Recognition test for configurability](./common-ground/remediations.md#cg-pra-013-recognition-test-for-configurability) | Definitions supplied from outside, with behaviour still selected by step name: apparent configurability **[Run]** |
 | [CG-MEC-002 Methodological entanglement](./common-ground/mechanisms-and-models.md#cg-mec-002-methodological-entanglement) | Saving Grace moved the key from Mission Type id to step name and kept the arrangement **[Read]** |
 | [CG-MEC-001 Competing semantic authorities](./common-ground/mechanisms-and-models.md#cg-mec-001-competing-semantic-authorities) | Events' legality check and Core's disagree on 7,458 recorded moves, and neither refuses on the other **[Run]** |
-| [CG-PAT-013 Inverted assurance](./common-ground/patterns-and-anti-patterns.md#cg-pat-013-inverted-assurance) | A digest recorded for integrity and never compared **[Run]** |
+| [CG-PAT-013 Inverted assurance](./common-ground/patterns-and-anti-patterns.md#cg-pat-013-inverted-assurance) | A digest recorded for integrity and never compared **[Run, Read]** |
 | [CG-MEC-013 Persuasive reversal under challenge](./common-ground/mechanisms-and-models.md#cg-mec-013-persuasive-reversal-under-challenge) | The lead's position reversed under an opposed review, then was corrected by a verifier. The record keeps all three texts **[Read]** |
 | [CG-PRA-012 Epistemic context separation](./common-ground/remediations.md#cg-pra-012-epistemic-context-separation) | The useful separation was of context and brief. A shared model family limited it without making the review worthless **[Interpretation]** |
 
@@ -301,7 +313,7 @@ They are proposals, not obligations.
 | The plan for qualifying the latest components together | [Operational viability](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/operational-viability.md) |
 | Each delegate's record, and the scripts and transcripts | [Evidence](https://github.com/open-kitty/wayfinder/tree/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/evidence) and [probes](https://github.com/open-kitty/wayfinder/tree/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/probes) |
 
-The probe tree, about 600 files and 10 MB, stays in the repository as
+The probe tree, some 400 files and about 4 MB, stays in the repository as
 evidence. It is outside the site, as all research is. This curation proposes
 no other placement for it.
 
