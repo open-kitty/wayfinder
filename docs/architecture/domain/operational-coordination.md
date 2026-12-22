@@ -327,7 +327,7 @@ flowchart LR
 | Record what happened | Events | An attributable progression fact that references the definition. State names are open identifiers. Continuity and integrity, not legality | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
 | Interpret history | Readers | Reconstruct from recorded facts and definition references; do not adjudicate moves afresh | The same |
 
-Two things are kept apart in it. A **work-package lifecycle** governs the
+The chain keeps two things apart. A **work-package lifecycle** governs the
 standing of each Work Package. An undertaking's own **progression and
 completion** are the definition's steps, their transitions and its
 declared completion conditions. One does not imply the other, and an
@@ -340,11 +340,11 @@ write the design), how work units come into being, and an undertaking's
 own terminal outcomes. They are on the
 [worklist](../../plans/open-decisions.md#questions-left-by-operation-crossroads).
 
-*Incumbent, as evidence.* Neither link at the centre is built today:
+*Incumbent, as evidence.* At the revisions last read, neither link at the centre is built:
 Charter validates a lifecycle but cannot bind or serve it, and Core runs
 step lists without a supplied lifecycle. The evidence is on
 [historical implementation evidence](../observed-implementation.md#definition-supply-and-consumption-after-saving-grace).
-The work that closes it, Charter's provision first and Core's receiving
+The work that closes the gap, Charter's provision first and Core's receiving
 side after, is on the
 [roadmap](../../plans/roadmap.md#after-crossroads-the-next-work).
 

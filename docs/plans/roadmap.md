@@ -638,9 +638,10 @@ flowchart LR
 | **Already ruled** | By the Architect on 22 December, as relayed: build ADR-0050's step transitions (decisions 8 to 11), "guards but no actions"; join the Charter release candidate that carries S1 and S2 only "if ready"; a terminal outcome token is wanted, and its design is the Architect's own to write in Wayfinder ([source record](../context/architect-disposition-2026-12-22-crossroads.md#the-architects-rulings-on-charter-issue-434-as-relayed)) | Q1 and Q2 above. Recover capital as guarantees, not as the incumbent's arrangement |
 | **Does not** | Author outcome semantics ahead of the Architect's design | Build a second executor or run comparative experiments |
 
-In the handover's words, as relayed: Open Packs authors compatible
-definitions, and it is "not required to reproduce every old guarantee". Events must support truthful recording.
-Its ownership and later integration stay distinct from Core's execution
+The handover, as relayed, also says that Open Packs authors compatible
+material, and it is "not required to reproduce every old guarantee".
+Events must support truthful recording. Events' ownership and later
+integration stay distinct from Core's execution
 and from the 4.0.0 release allocation
 ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)).
 **No new release prerequisite** follows from any of this, and this
@@ -657,8 +658,8 @@ milestone M2, A2 above).
   It names five related pieces, each with the composition it ran on.
   The second, Core refusing five of Open Packs v0.3.0's Mission Types for
   `requirement_kinds`, has since been addressed by Core pull request 8406.
-  Its own earlier proposal not to wait for Charter's next change is
-  superseded.
+  Crossroads' own earlier proposal not to wait for Charter's next change
+  is superseded.
 - **The composition.** Read at source on 22 December, the issue names the
   Charter release candidate that carries spec-kitty-charter#773, paired
   with Open Packs v0.3.0, and says "rc.7 is not the baseline". *Relayed by
@@ -669,12 +670,13 @@ milestone M2, A2 above).
   a later Open Packs release. Until the issue says so, the issue is the
   record.
 - **How it is run**, by the handover's qualification correction, as
-  relayed. It applies to the existing qualification of the issue and adds
-  no criterion to it until the issue carries it: one coherent composition of the latest applicable
-  landed Core, Charter and Open Packs, with the required provisioning
-  done by real registration. No mix of snapshots, and no contract double
-  in place of the live service. It is kept apart from the later
-  definition-driven work, and current `main` is not claimed ready.
+  relayed: one coherent composition of the latest applicable landed Core,
+  Charter and Open Packs, with the required provisioning done by real
+  registration. No mix of snapshots, and no contract double in place of
+  the live service. It is kept apart from the later definition-driven
+  work, and current `main` is not claimed ready. The correction applies
+  to the issue's existing qualification and adds no criterion to it until
+  the issue carries it.
 
 ## The six rulings
 

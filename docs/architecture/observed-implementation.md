@@ -203,7 +203,7 @@ read and ran Core at `e7ad884e`, the merge of Saving Grace, and Charter's
 contract at `e36af03`. Its record was a draft in
 [pull request 136](https://github.com/open-kitty/wayfinder/pull/136) when
 this section was written, and is cited at that pull request's head,
-`2e57a94`, on purpose a later head than the one the handover named. A
+`2e57a94`: deliberately a later head than the one the handover named. A
 curated reading is the
 [synthesis for implementors](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crossroads-synthesis-2026-12.md).
 The rows marked *rechecked* were read again on 22 December at Core
@@ -214,13 +214,13 @@ definition reader has since gained the `requirement_kinds` field.
 |---|---|
 | A lifecycle and its guards are validated by Charter and consumed by nothing: a Mission Type cannot reference one, and no Charter read serves either. Charter's ADR-0089 records the same gap as its L-1 and L-6. *Rechecked* | [Supplying side](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/supplying-side.md#where-a-lifecycle-definition-stops-today) [Run, Read] |
 | Core executes the supplied step list, prompts and file checks. It executes no supplied lifecycle, guard or completion condition, and refuses a definition that names a lifecycle. *Rechecked* | [Surviving implementation](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md) [Run] |
-| Behaviour is selected by step name: 19 names carry built-in checks, `implement` turns on the work-package mode, and acceptance without work packages needs a step named `review` as well as a declared blocking output and every step complete; none has been shown accepted. Some checks cannot be met by a legitimate definition. *Rechecked* | [The loop](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md#the-loop) [Run, Read] |
+| Behaviour is selected by step name: 19 names carry built-in checks, `implement` turns on the work-package mode, and acceptance without work packages needs a step named `review` as well as a declared blocking output and every step complete; no such Mission has been shown accepted. Some checks cannot be met by a legitimate definition. *Rechecked* | [The loop](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md#the-loop) [Run, Read] |
 | The recorded definition's digest is written and never compared, so an edit to the recorded copy takes effect silently. *Rechecked* | [Two guarantees](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/surviving-implementation.md#two-guarantees-behind-these-observations) [Run, Read] |
 | Step position without work packages lives in one clone and returns to the first step on a fresh clone; no committed work was lost in the run | The same [Run] |
 | Events' published transition contract would not accept 7,458 of 32,107 moves in Core's own 863 logs, mostly for one missing key; all 863 fold. Core uses Events' legality answer only to mark a move `force`, and never refuses on it | [Experiments, X-C](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md#x-c-the-core-side) [Run, Read] |
 | Of 90 sampled tests, one reader classified 11 as transferable with fixture changes, 37 as worth rewriting and 42 as not transferable; indicative, and inconclusive by its own criterion | [X-D](https://github.com/open-kitty/wayfinder/blob/2e57a94bfadf88bc3895ed2d4e838156be8bbeca/docs/research/operation-crossroads-2026-12/experiments.md#x-d-verification-assets) [Read] |
 
-These correct one earlier finding. Operation Clockwork's "a lifecycle
+These observations correct one earlier finding. Operation Clockwork's "a lifecycle
 file that nothing reads" (above) stands in substance and is better worded
 *validated by Charter, consumed by nothing*.
 

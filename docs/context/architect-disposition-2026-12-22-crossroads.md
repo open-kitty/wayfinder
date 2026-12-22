@@ -144,7 +144,8 @@ Return a draft Wayfinder PR, concise change map (published pages and research/de
 
 Given by the Architect in answer to the dispatcher's questions on
 22 December 2026, and relayed by the dispatcher as follows. The
-questions themselves were not relayed. The dispatcher's account is that
+questions themselves were not relayed. Their numbers, Q1 to Q3, are the
+dispatcher's own and are not Crossroads' Q1 to Q11. The dispatcher's account is that
 they concern the Mission that the Charter lifecycle provision session runs
 under Charter issue 434.
 
