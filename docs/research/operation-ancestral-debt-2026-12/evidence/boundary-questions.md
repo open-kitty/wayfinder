@@ -38,7 +38,7 @@ related:
 > skipped and no drift is reported. "Still verified at main" therefore
 > holds for the mechanism and for the frozen copy on the query path, and
 > not, in practice, for a recorded definition. That is that session's
-> finding ([its record](https://github.com/open-kitty/wayfinder/pull/142))
+> finding ([its record](../../operation-clockwork-follow-up-2026-12/README.md))
 > and was not re-checked here.
 >
 > Paths that begin

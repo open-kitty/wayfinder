@@ -211,8 +211,7 @@ None blocks anything.
   files.
 - **Coordination.** Operation Clockwork's follow-up, a parallel session,
   investigates the execution arrangements that survive
-  ([its record](https://github.com/open-kitty/wayfinder/pull/142), a draft
-  when this was written). This body stops at the removal, handed over the
+  ([its record](../operation-clockwork-follow-up-2026-12/README.md)). This body stops at the removal, handed over the
   residues it met, and answered five history questions that record asked
   ([evidence](./evidence/boundary-questions.md)). It reconciles with
   Operation Shattered Glass by supplying history and reopening nothing.
