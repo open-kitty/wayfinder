@@ -28,19 +28,11 @@ related:
 > unchanged.
 >
 > **Its elaboration.** A three-page document, "Definition-driven lifecycle
-> execution", dated 22 December 2026, was staged with the ruling on the
-> branch `claude/adoring-davinci-90czab` of this repository, at commit
-> `4319eba`. At the dispatcher's request it is kept with this record as
-> [`assets/lifecycle-outcomes-2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf`](https://github.com/open-kitty/wayfinder/blob/main/docs/context/assets/lifecycle-outcomes-2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf)
-> (SHA-256 `321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241`,
-> the same as the staged file). It calls itself an "architectural relay". It describes the
-> direction as endorsed under an informal designation which, by
-> Wayfinder's
-> [rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md),
-> reads "the Architect". Its prose is cited here as elaboration, not as
-> the ruling. It says of itself: "Illustrations are not
-> an accepted schema or an implementation claim." Passages from it are
-> quoted below where they make the ruling more precise.
+> execution", dated 22 December 2026, was staged with the ruling. At the
+> Operator's request it is kept here as a Markdown rendering, with its two
+> illustrations redrawn in PlantUML
+> ([below](#the-elaboration-rendered-from-the-original)), and not as the
+> PDF. The original is cited by its staging commit and SHA-256.
 >
 > **Standing.** The Architect's direction, given first-hand and relayed.
 > Under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
@@ -72,72 +64,142 @@ Architectural ruling — Lifecycle outcomes and executable capabilities. The Arc
 This answers ADR-0089 decision 12 / Q3 in direction. Reconcile the outcome semantics with the current Charter lifecycle-provision Mission. This ruling does not broaden the current Mission into action execution, event emission or Core redesign. Those remain separately scoped. No additional release prerequisite is introduced.
 ```
 
-## From the elaboration
+## The elaboration, rendered from the original
 
-Quoted from the document, by page. Its illustrations and the
-configuration it shows are left out: it marks them "not contract syntax".
+A Markdown rendering of the three-page document "Definition-driven
+lifecycle execution", dated 22 December 2026. It replaces the PDF at the
+Operator's request, relayed by the dispatcher. The original was staged on
+the branch `claude/adoring-davinci-90czab` at commit
+[`4319eba`](https://github.com/open-kitty/wayfinder/blob/4319eba5d590cf890646f4fa3d39df3e03101176/handover/2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf),
+as `handover/2026-12-22/definition-driven-lifecycle-execution-2026-12-22.pdf`,
+SHA-256 `321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241`.
 
-**Page 1, the decision.**
+**How it was rendered.** The text is the original's, with its emphasis.
+One change: the original's informal designation "Captain-endorsed"
+is rendered "endorsed by the Architect", by Wayfinder's
+[rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md).
+The two illustrations are redrawn as diagrams from what the original
+shows; their layout and colours are not kept. Each page's running header,
+"OPEN KITTY / ARCHITECTURAL RELAY", and its footer, "22 December 2026 |
+Crossroads / Keystone" with the page number, are left out.
 
-> A lifecycle is an authored executable graph. Its formal representation
-> identifies entry and terminal states, transitions, guards, and, once
-> supported, declared actions. Terminal states may carry an optional
-> author-defined outcome identifier. No universal state or outcome
-> vocabulary is mandated absent a concrete consumer need.
+**Standing.** Elaboration of the ruling above, not the ruling. In its own
+words: "Illustrations are not an accepted schema or an implementation
+claim."
 
-> Guards evaluate transition admissibility; they do not themselves advance
-> work.
+### Page 1. Ruling: definition-driven lifecycle execution
 
-> Actions perform explicitly declared behaviour when supported and
-> authorised. Action points and emits remain outside the current #434
-> Mission.
+*Direction endorsed by the Architect for Charter lifecycle provision and the
+subsequent Core interpretation work. Illustrations are not an accepted
+schema or an implementation claim.*
 
-> Outcomes describe a terminal result. Terminality alone does not establish
-> fulfilment, authorised acceptance, integration or realised benefit.
+#### The architectural decision
 
-> Boundary: retain existing structural checks, including explicit initial
-> state, valid transitions and terminal states. No universal liveness
-> requirement; no added release gate.
+A lifecycle is an authored executable graph. Its formal representation
+identifies entry and terminal states, transitions, guards, and, once
+supported, declared actions. Terminal states may carry an **optional
+author-defined outcome identifier**. No universal state or outcome
+vocabulary is mandated absent a concrete consumer need.
 
-**Page 2, reusable material and capabilities.** It lists the building
-blocks to recover: Mission Type, lifecycle, guard, asset ("Executable
-script or described invocation/capability reference"), template
-("Reusable artefact structure; not implicitly executable"), procedure and
-agent profile.
+![Illustrative lifecycle: Prepare (entry state) to Assess (intermediate) under guard G1, Assess to Publish (terminal, outcome publication-achieved) under guard G2, and a declared rework edge from Assess back to Prepare](./assets/lifecycle-outcomes-2026-12-22/illustrative-lifecycle.svg)
 
-> Core may expose a small set of reusable methodology-neutral primitives.
-> Candidate examples: artefact existence, schema conformance,
-> command-result assessment, state matching and output existence. The
-> available capability is explicitly selected by the authored definition;
-> it is never silently applied because a step is called "specify" or a
-> type is called "software-dev".
+*Redrawn with PlantUML from the original's illustration, headed "Illustrative
+lifecycle". Source: [`illustrative-lifecycle.puml`](https://github.com/open-kitty/wayfinder/blob/main/docs/context/assets/lifecycle-outcomes-2026-12-22/illustrative-lifecycle.puml);
+the SVG is generated from it.*
 
-> Exact identifiers, parameter shape and invocation contract remain
-> solution design. An artefact existing is evidence of existence, not
-> adequacy.
+**G1:** artefact exists. **G2:** assessment passes. State names and guards
+are authored; this graph has no standard lane names.
 
-> Trust: pack registration and adoption do not confer execution
-> authority. Existing asset identity, integrity, trusted provenance,
-> authorisation and execution-environment constraints still apply. Do not
-> execute arbitrary template content or ambient shell commands merely
-> because a pack names them.
+- **Guards** evaluate transition admissibility; they do not themselves
+  advance work.
+- **Actions** perform explicitly declared behaviour when supported and
+  authorised. Action points and emits remain outside the current #434
+  Mission.
+- **Outcomes** describe a terminal result. Terminality alone does not
+  establish fulfilment, authorised acceptance, integration or realised
+  benefit.
 
-**Page 3, responsibilities and sequencing.**
+**Boundary:** retain existing structural checks, including explicit
+initial state, valid transitions and terminal states. No universal
+liveness requirement; no added release gate.
 
-> The provider supplies applicable definitions. The consumer executes
-> them. The ledger records what happened.
+### Page 2. Authoring: reusable material and capabilities
 
-> Charter #434: record the outcome ruling and continue the existing
-> provision scope. Coordinate effective reads with Keystone S2; include
-> provision in the S1+S2 RC only if ready.
+*Use the existing Charter artefact kinds and guard/asset model rather than
+introducing a new representation for each working method.*
 
-> Core receiving side: investigate after actual provision. Exercise
-> unfamiliar graphs, branches, rework and guard refusal. Prefer recovering
-> existing useful capabilities to building new compensating machinery.
+#### Recover the existing building blocks
 
-> Release qualification: Core #8410 requires an actual released Charter
-> composition and documented consumer journey. Crossroads standalone
-> probes do not count as this evidence. No new gate.
+| Kind | |
+|---|---|
+| Mission Type | Operational arrangement and its applicable lifecycle. |
+| Lifecycle | States and legitimate transitions. |
+| Guard | Condition governing a transition. |
+| Asset | Executable script or described invocation/capability reference. |
+| Template | Reusable artefact structure; not implicitly executable. |
+| Procedure | Guidance on how work may be performed. |
+| Agent profile | Operational role and applicable guidance. |
+
+#### Generic capabilities, not default governance
+
+Core may expose a small set of reusable methodology-neutral primitives.
+Candidate examples: artefact existence, schema conformance, command-result
+assessment, state matching and output existence. The available capability
+is explicitly selected by the authored definition; it is never silently
+applied because a step is called "specify" or a type is called
+"software-dev".
+
+*Illustrative configuration, not contract syntax*, as the original labels
+it:
+
+```yaml
+transitions:
+  - from: drafting
+    to: assessment
+    guards:
+      - ref: artifact.exists
+        config: {path: deliverables/report.md}
+      - ref: guard:validate-research-report
+```
+
+The first guard could be a generic Core primitive; the second could
+resolve to an author-provided guard implemented by a pack asset. Exact
+identifiers, parameter shape and invocation contract remain solution
+design. An artefact existing is evidence of existence, not adequacy.
+
+**Trust:** pack registration and adoption do not confer execution
+authority. Existing asset identity, integrity, trusted provenance,
+authorisation and execution-environment constraints still apply. Do not
+execute arbitrary template content or ambient shell commands merely
+because a pack names them.
+
+### Page 3. Implementation relay: responsibilities and sequencing
+
+*The provider supplies applicable definitions. The consumer executes them.
+The ledger records what happened.*
+
+![Responsibility chain: Open Packs and other authors, then Charter, then Core and operational coordination, then Events](./assets/lifecycle-outcomes-2026-12-22/responsibility-chain.svg)
+
+*Redrawn with PlantUML from the original's figure. Source:
+[`responsibility-chain.puml`](https://github.com/open-kitty/wayfinder/blob/main/docs/context/assets/lifecycle-outcomes-2026-12-22/responsibility-chain.puml); the SVG is
+generated from it.*
+
+#### Implementation and qualification
+
+- **Charter #434:** record the outcome ruling and continue the existing
+  provision scope. Coordinate effective reads with Keystone S2; include
+  provision in the S1+S2 RC only if ready.
+- **Core receiving side:** investigate after actual provision. Exercise
+  unfamiliar graphs, branches, rework and guard refusal. Prefer recovering
+  existing useful capabilities to building new compensating machinery.
+- **Release qualification:** Core #8410 requires an actual released
+  Charter composition and documented consumer journey. Crossroads
+  standalone probes do not count as this evidence. No new gate.
+
+**References**, as the original lists them: ADR-0089 - mission type /
+work-package lifecycle; ADR-0054 - guards and executable assets; Charter
+#434 - lifecycle provision; Core #8379 - lifecycle execution; Core #8410 -
+governed qualification; Wayfinder #136 - Crossroads research.
 
 ## What this record does not do
 

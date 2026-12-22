@@ -1,0 +1,24 @@
+@startuml illustrative-lifecycle
+' Authoritative source of illustrative-lifecycle.svg, which is generated from this
+' file by the pinned PlantUML server (see the docs-site workflow).
+' Redrawn from page 1 of "Definition-driven lifecycle execution", 22 December 2026
+' (original SHA-256 321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241).
+' An illustration, not an accepted schema: state names and guards are authored.
+hide empty description
+left to right direction
+
+state "Prepare" as Prepare : Entry state
+state "Assess" as Assess : Intermediate
+state "Publish" as Publish : Terminal\noutcome: publication-achieved
+
+[*] --> Prepare
+Prepare --> Assess : G1
+Assess --> Publish : G2
+Assess --> Prepare : Rework (declared edge)
+Publish --> [*]
+
+legend bottom
+  G1: artefact exists.  G2: assessment passes.
+  State names and guards are authored; this graph has no standard lane names.
+endlegend
+@enduml

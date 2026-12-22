@@ -135,6 +135,32 @@ Markdown. The `site/` project only renders it for GitHub Pages
 ([publication](docs/operations/repository-governance.md#publication)); to preview
 locally, run `npm run build` in `site/` after the install above.
 
+### Diagrams
+
+Mermaid and PlantUML diagrams are drawn at build time, as inline SVG
+(Doc Kitty's build mode). PlantUML goes to a self-hosted PlantUML server, never
+to `plantuml.com`, which the toolkit refuses. The `docs-build` job runs the server
+as a service container pinned by digest. To build locally, start the same image
+and install Playwright's Chromium, from `site/`:
+
+```sh
+docker run -d --name plantuml -p 127.0.0.1:8091:8080 \
+  -e PLANTUML_SECURITY_PROFILE=SANDBOX \
+  plantuml/plantuml-server:jetty-v1.2026.9@sha256:065c66adc6728ba6dd353a29d4ada73f8358b68549a0f710c4bf46b43c103618
+npx playwright install --with-deps chromium
+DK_DIAGRAM_BUILD_RENDER=build DK_PLANTUML_SERVER_URL=http://localhost:8091/svg/ npm run build
+```
+
+Without Chromium or the server, set `DK_DIAGRAM_BUILD_RENDER=client` instead.
+Mermaid then renders in the browser, and a PlantUML block shows as code.
+
+A diagram kept as a file is a `.puml` source with its generated `.svg` beside it,
+under the page's `assets/` folder, and the page embeds the SVG. The `.puml` is the
+authoritative source. `docs-build` renders every `.puml` with the pinned server and
+fails when the committed `.svg` differs. The fresh renders are uploaded as the
+`rendered-diagrams` artifact, so a changed source can be re-rendered without a
+local server.
+
 ### Reading the knowledge base from an assistant
 
 An assistant working in another repository can read the published site

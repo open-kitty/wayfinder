@@ -29,6 +29,16 @@ jobs:
       contents: read
       # @open-kitty/doc-toolkit is installed from GitHub Packages.
       packages: read
+    # A self-hosted PlantUML server for build-time diagrams, as Doc Kitty's consumer
+    # setup describes it: pinned by digest, SANDBOX profile (no URL reads, so no remote
+    # !include), reached on localhost:8091. Never plantuml.com; the toolkit refuses it.
+    services:
+      plantuml:
+        image: plantuml/plantuml-server:jetty-v1.2026.9@sha256:065c66adc6728ba6dd353a29d4ada73f8358b68549a0f710c4bf46b43c103618
+        ports:
+          - 8091:8080
+        env:
+          PLANTUML_SECURITY_PROFILE: SANDBOX
     defaults:
       run:
         working-directory: site
@@ -50,11 +60,49 @@ jobs:
       - name: Install
         # Exactly what site/package-lock.json records, so a build on main uses the same
         # dependencies as the pull request check did. --ignore-scripts because no
-        # dependency of the site needs an install script: native packages ship prebuilt,
-        # and Mermaid renders in the reader's browser.
+        # dependency of the site needs an install script: native packages ship prebuilt.
+        # Playwright comes in as the toolkit's pinned peer; its Chromium is installed
+        # in the next step.
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Install Chromium for build-time diagrams
+        # Doc Kitty draws PlantUML only in build mode, and build mode also draws Mermaid
+        # at build, with Playwright's Chromium.
+        run: npx playwright install --with-deps chromium
+
+      - name: Wait for the PlantUML server
+        run: |
+          for i in $(seq 1 30); do
+            if curl -sf -o /dev/null http://localhost:8091/; then echo "PlantUML ready"; exit 0; fi
+            echo "waiting for PlantUML ($i/30)"; sleep 2
+          done
+          echo "PlantUML did not become ready on :8091" >&2; exit 1
+
+      - name: Check the committed diagram SVGs against their sources
+        # Each docs/**/*.puml is the authoritative source of the .svg beside it. Render
+        # every source with the pinned server and fail if the committed SVG differs or
+        # is missing. The fresh renders are uploaded, so a changed source can be
+        # re-rendered without a local PlantUML server.
+        run: |
+          out="$RUNNER_TEMP/diagrams"; mkdir -p "$out"; status=0
+          while IFS= read -r src; do
+            svg="${src%.puml}.svg"
+            curl -sf --data-binary @"$src" http://localhost:8091/svg -o "$out/$(basename "$svg")"
+            if ! cmp -s "$out/$(basename "$svg")" "$svg"; then
+              echo "::error file=${svg#../}::does not match its source ${src#../}"; status=1
+            fi
+          done < <(find ../docs -name '*.puml' -not -path '*/research/*' | sort)
+          exit $status
+
+      - name: Upload the rendered diagrams
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: rendered-diagrams
+          path: ${{ runner.temp }}/diagrams
+          if-no-files-found: ignore
 
       - name: Validate frontmatter and source links
         run: npm run validate
@@ -64,8 +112,11 @@ jobs:
           # Almost every page is a draft awaiting approval, so drafts are published,
           # marked as drafts and kept out of search engines, rather than dropped.
           DK_PUBLISH_DRAFTS: 'on'
-          # Mermaid renders in the reader's browser; the build needs no Chromium.
-          DK_DIAGRAM_BUILD_RENDER: client
+          # Build mode: PlantUML and Mermaid are drawn as inline SVG at build, PlantUML
+          # by the service above. Pinned, so a missing Chromium fails instead of
+          # silently falling back to client mode.
+          DK_DIAGRAM_BUILD_RENDER: build
+          DK_PLANTUML_SERVER_URL: http://localhost:8091/svg/
         run: npm run build
 
       - name: Check links in the built site
