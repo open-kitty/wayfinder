@@ -154,10 +154,20 @@ DK_DIAGRAM_BUILD_RENDER=build DK_PLANTUML_SERVER_URL=http://localhost:8091/svg/ 
 Without Chromium or the server, set `DK_DIAGRAM_BUILD_RENDER=client` instead.
 Mermaid then renders in the browser, and a PlantUML block shows as code.
 
-A diagram kept as a file is a `.puml` source with its generated `.svg` beside it,
-under the page's `assets/` folder, and the page embeds the SVG. The `.puml` is the
-authoritative source. `docs-build` renders every `.puml` with the pinned server and
-fails when the committed `.svg` differs. The fresh renders are uploaded as the
+There are two routes for a PlantUML diagram. A ```` ```plantuml ```` block in a
+page is drawn at build, and GitHub shows it as code. A diagram that should also
+display on GitHub is kept as a file: a `.puml` source with its generated `.svg`
+beside it, under the page's `assets/` folder. The page embeds the SVG and links
+the source on GitHub. The site does not publish the `.puml` file. The `.puml` is
+the authoritative source. To regenerate its SVG with the server above:
+
+```sh
+curl -sf --data-binary @diagram.puml http://localhost:8091/svg -o diagram.svg
+```
+
+Mermaid has no such pair: its blocks stay in the page. `docs-build` renders every `.puml` with the pinned server and
+fails when the committed `.svg` differs, or when a generated `.svg` has no
+source. The fresh renders are uploaded as the
 `rendered-diagrams` artifact, so a changed source can be re-rendered without a
 local server.
 

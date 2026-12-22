@@ -80,20 +80,43 @@ jobs:
           done
           echo "PlantUML did not become ready on :8091" >&2; exit 1
 
+      - name: Assert PlantUML refuses remote includes
+        # Doc Kitty's check that the hardening holds: a canary on the runner must get
+        # no request when diagrams try !includeurl / !include of a URL, and the service
+        # must be able to reach the canary, so a refusal is not just a closed network.
+        run: |
+          GATEWAY=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.Gateway}}{{end}}' "${{ job.services.plantuml.id }}")
+          npx dockitty-assert-plantuml-no-remote-include \
+            --server http://localhost:8091/svg/ \
+            --canary-host "$GATEWAY" \
+            --service-container "${{ job.services.plantuml.id }}"
+
+      - name: Assert no diagram can reach the public PlantUML server
+        env:
+          DK_PLANTUML_SERVER_URL: http://localhost:8091/svg/
+        run: npx dockitty-plantuml-guard --astro-config astro.config.mjs
+
       - name: Check the committed diagram SVGs against their sources
         # Each docs/**/*.puml is the authoritative source of the .svg beside it. Render
         # every source with the pinned server and fail if the committed SVG differs or
         # is missing. The fresh renders are uploaded, so a changed source can be
         # re-rendered without a local PlantUML server.
         run: |
-          out="$RUNNER_TEMP/diagrams"; mkdir -p "$out"; status=0
+          out="$RUNNER_TEMP/diagrams"; status=0
           while IFS= read -r src; do
-            svg="${src%.puml}.svg"
-            curl -sf --data-binary @"$src" http://localhost:8091/svg -o "$out/$(basename "$svg")"
-            if ! cmp -s "$out/$(basename "$svg")" "$svg"; then
+            svg="${src%.puml}.svg"; rendered="$out/${svg#../}"
+            mkdir -p "$(dirname "$rendered")"
+            curl -sf --data-binary @"$src" http://localhost:8091/svg -o "$rendered"
+            if ! cmp -s "$rendered" "$svg"; then
               echo "::error file=${svg#../}::does not match its source ${src#../}"; status=1
             fi
           done < <(find ../docs -name '*.puml' -not -path '*/research/*' | sort)
+          # A generated SVG must keep its source beside it.
+          while IFS= read -r svg; do
+            if [ ! -f "${svg%.svg}.puml" ]; then
+              echo "::error file=${svg#../}::has no .puml source beside it"; status=1
+            fi
+          done < <(find ../docs -path '*/assets/*' -name '*.svg' -not -path '*/research/*' | while read -r f; do grep -q '<?plantuml ' "$f" && echo "$f"; done)
           exit $status
 
       - name: Upload the rendered diagrams
@@ -118,6 +141,11 @@ jobs:
           DK_DIAGRAM_BUILD_RENDER: build
           DK_PLANTUML_SERVER_URL: http://localhost:8091/svg/
         run: npm run build
+
+      - name: Assert every diagram was drawn at build time
+        # No diagram left as a code block, a client-mode <pre class="mermaid">, a
+        # PlantUML error or a plantuml.com URL in the built pages.
+        run: npx dockitty-assert-diagrams dist
 
       - name: Check links in the built site
         run: npm run check:built-links

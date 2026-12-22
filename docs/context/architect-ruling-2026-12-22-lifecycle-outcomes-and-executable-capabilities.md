@@ -79,7 +79,12 @@ One change: the original's informal designation "Captain-endorsed"
 is rendered "endorsed by the Architect", by Wayfinder's
 [rule of 14 December 2026](../changelog/2026-12-14-designations-and-drawbridge.md).
 The two illustrations are redrawn as diagrams from what the original
-shows; their layout and colours are not kept. Each page's running header,
+shows. Their layout and colours are not kept, the outcome sits inside the
+Publish state, not in a box beside it, and the start marker is PlantUML's
+notation for the entry state. Each page's eyebrow label, such as "01 /
+RULING", is merged into its heading. The original's list of references was
+a list of links; the links are restored here, pinned where they point into
+a repository. Each page's running header,
 "OPEN KITTY / ARCHITECTURAL RELAY", and its footer, "22 December 2026 |
 Crossroads / Keystone" with the page number, are left out.
 
@@ -145,7 +150,7 @@ introducing a new representation for each working method.*
 Core may expose a small set of reusable methodology-neutral primitives.
 Candidate examples: artefact existence, schema conformance, command-result
 assessment, state matching and output existence. The available capability
-is explicitly selected by the authored definition; it is never silently
+is **explicitly selected by the authored definition**; it is never silently
 applied because a step is called "specify" or a type is called
 "software-dev".
 
@@ -196,10 +201,13 @@ generated from it.*
   Charter composition and documented consumer journey. Crossroads
   standalone probes do not count as this evidence. No new gate.
 
-**References**, as the original lists them: ADR-0089 - mission type /
-work-package lifecycle; ADR-0054 - guards and executable assets; Charter
-#434 - lifecycle provision; Core #8379 - lifecycle execution; Core #8410 -
-governed qualification; Wayfinder #136 - Crossroads research.
+**References**, as the original lists them:
+[ADR-0089 - mission type / work-package lifecycle](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md);
+[ADR-0054 - guards and executable assets](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0054-guards-are-enforced-checks-implemented-by-executable-assets.md);
+[Charter #434 - lifecycle provision](https://github.com/open-kitty/spec-kitty-charter/issues/434);
+[Core #8379 - lifecycle execution](https://github.com/open-kitty/spec-kitty/issues/8379);
+[Core #8410 - governed qualification](https://github.com/open-kitty/spec-kitty/issues/8410);
+[Wayfinder #136 - Crossroads research](https://github.com/open-kitty/wayfinder/pull/136).
 
 ## What this record does not do
 
