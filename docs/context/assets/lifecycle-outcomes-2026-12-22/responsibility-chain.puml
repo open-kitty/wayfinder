@@ -1,0 +1,17 @@
+@startuml responsibility-chain
+' Authoritative source of responsibility-chain.svg, which is generated from this
+' file by the pinned PlantUML server (see the docs-site workflow).
+' Redrawn from page 3 of "Definition-driven lifecycle execution", 22 December 2026
+' (original SHA-256 321a3f986d9832eb7f2ca8849048210730356b172ee0b6e26708f217e9dc7241).
+skinparam rectangleRoundCorner 8
+skinparam defaultTextAlignment left
+
+rectangle "**Open Packs / other authors**\nMission Types, lifecycle graphs, guards, templates, scripts\nand environment capability references." as Authors
+rectangle "**Charter**\nValidate and resolve the effective executable graph and\nreferenced material. Supply it through the consumer contract." as Charter
+rectangle "**Core / operational coordination**\nInterpret the supplied graph. Invoke authorised guards and\nactions through reusable primitives or pack assets.\nNo prior knowledge of the methodology." as Core
+rectangle "**Events**\nRecord occurrences and preserve record continuity;\ndo not adjudicate lifecycle legality." as Events
+
+Authors -down-> Charter
+Charter -down-> Core
+Core -down-> Events
+@enduml

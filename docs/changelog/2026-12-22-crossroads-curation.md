@@ -45,6 +45,20 @@ related:
   The Crossroads source record also notes the original handover file,
   found later, with its diagram.
 
+## Diagrams drawn with PlantUML, at the Operator's request
+
+- The ruling's elaboration is kept as a
+  [Markdown rendering](../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md#the-elaboration-rendered-from-the-original),
+  not as a PDF. Its two illustrations are redrawn as PlantUML sources with
+  their generated SVGs beside them.
+- **The site now draws diagrams at build time.** The `docs-build` job runs a
+  self-hosted PlantUML server, pinned by digest, and installs Playwright's
+  Chromium. Doc Kitty's build mode draws PlantUML and Mermaid as inline SVG.
+  Mermaid moves to build mode with it, because the toolkit has a single mode
+  for both. The job also checks that each committed SVG matches its `.puml`
+  source. Local instructions are in
+  [CONTRIBUTING](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md#diagrams).
+
 ## Reference reconciled
 
 - **[Supply, consumption and recording](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)**:
