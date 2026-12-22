@@ -685,6 +685,16 @@ it. One question stays open for the Architect: who holds the authority
 to move running work, which belongs with
 [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
+*Direction of 22 December 2026, recorded and not yet reconciled.* On the
+open point raised by Operation Clockwork's follow-up, that the provider
+answers a resolved definition while Core's record holds the authored form,
+the Architect's direction, stated as intuitive, is that Core's copy is to
+be removed and Charter supplies the Mission Type definition under the
+published contract
+([source record](../context/architect-direction-2026-12-22-charter-supplies-the-definition.md)).
+What Core then records of a definition it was served, and what this means
+for the first consumption work, is not settled here.
+
 ### What a qualified JVM journey promises
 
 **Decided:**

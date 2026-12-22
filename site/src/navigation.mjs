@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('22 Dec · Charter supplies the definition: direction', 'context/architect-direction-2026-12-22-charter-supplies-the-definition'),
         page('22 Dec · Wayfinder labels: Operator answers', 'context/operator-answers-2026-12-22-wayfinder-labels'),
         page('22 Dec · Lifecycle outcomes and capabilities: ruling', 'context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities'),
         page('22 Dec · Crossroads: dispositions and curation', 'context/architect-disposition-2026-12-22-crossroads'),
@@ -396,6 +397,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-22 After Ancestral Debt: catalogue and record', 'changelog/2026-12-22-ancestral-debt-follow-up'),
     page('2026-12-22 Operation Ancestral Debt', 'changelog/2026-12-22-operation-ancestral-debt'),
     page('2026-12-22 Clockwork follow-up', 'changelog/2026-12-22-operation-clockwork-follow-up'),
     page('2026-12-22 Shared label taxonomy', 'changelog/2026-12-22-shared-label-taxonomy'),

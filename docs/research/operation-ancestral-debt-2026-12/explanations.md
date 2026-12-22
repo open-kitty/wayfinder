@@ -379,8 +379,10 @@ enforcement.
 
 1. **For the Common Ground catalogue's keepers.** This history could be
    added as evidence to existing entries, with its counterexamples. The
-   dispatcher relays the Operator's answer, "Yes, small follow-up PR",
-   after this body lands; it is not done here. The entries:
+   dispatcher relays the Operator's answer, "Yes, small follow-up PR";
+   it was done after this body landed
+   ([changelog](../../changelog/2026-12-22-ancestral-debt-follow-up.md)).
+   The entries:
    CG-PAT-012 (the cycle seen four times in chain 5, and two tests that may
    be the one the catalogue could not locate); CG-MEC-017 (the surviving
    gates of chain 3, with its limit); CG-MEC-005 (the glossary repairs fit;

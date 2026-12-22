@@ -175,7 +175,7 @@ Crossroads read the same, and the integrity journey produced no drift
 message for any edit. By Operation Ancestral Debt's tracing, that drift
 check is the older one, in Core since April 2026, and the `sha256` in
 `provenance.yaml` is a second, Mission-level record added on 20 December
-beside it ([its answers](https://github.com/open-kitty/wayfinder/blob/d83b8598afb6b5074095091c0c13e854d705af9d/docs/research/operation-ancestral-debt-2026-12/evidence/boundary-questions.md)). No tracked fix was found in the tree. Wayfinder holds a
+beside it ([its answers](../operation-ancestral-debt-2026-12/evidence/boundary-questions.md)). No tracked fix was found in the tree. Wayfinder holds a
 direction on how to handle it: row Q5 of the [dispositions of 22 December](../../context/architect-disposition-2026-12-22-crossroads.md), as relayed.
 
 **Live consultation and recorded semantics share one key.** With the

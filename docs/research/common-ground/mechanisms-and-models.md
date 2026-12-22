@@ -66,8 +66,8 @@ Labels follow the source wherever it gives them.
 ## Index
 
 Every identifier on this page was assigned by this catalogue on 21 December
-2026, except CG-MEC-019, which was added on 22 December 2026 on the
-Operator's ask; none is the register's
+2026, except CG-MEC-019 and CG-MEC-020, which were added on 22 December
+2026 on the Operator's ask; none is the register's
 ([whose identifiers](./README.md#how-to-read-an-entry)). The kind says what the evidence
 supports: a *hypothesis* has no observed instance of its outcome cited.
 
@@ -92,6 +92,7 @@ supports: a *hypothesis* has no observed instance of its outcome cited.
 | [CG-MEC-017](#cg-mec-017-incidental-verification-rigidity-and-refactoring-tolerance) | Incidental-verification rigidity and refactoring tolerance | Mechanism | Candidate | 11 Dec | CG-MOD-006 |
 | [CG-MEC-018](#cg-mec-018-capability-attrition-through-migration) | Capability attrition through migration | Hypothesis | Candidate | 17 Dec |  |
 | [CG-MEC-019](#cg-mec-019-assurance-induced-retention) | Assurance-induced retention | Hypothesis | Candidate (Operator asked for capture) | 22 Dec |  |
+| [CG-MEC-020](#cg-mec-020-obligation-inertia) | Obligation inertia | Observation | Candidate (Operator asked for capture) | 22 Dec |  |
 
 ---
 
@@ -175,6 +176,25 @@ is headed "Correct the authoritative provider; do not rebuild it in a
 consumer", and its D8 directs a definition-driven executor. The remedy for
 Core's copy of the lifecycle is decided in direction; the mechanism stays a
 candidate explanation.
+
+**Later evidence (22 December 2026).** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/chains.md#6-the-glossary), research evidence
+read from Core's history, nothing run; one research session; its delegates and reviewers shared its model family, so not independent validation. The cases are inside one
+component, where this entry is defined across components, so the fit is by
+analogy.
+- [Observation] What a term means had eight dated homes between February
+  and November 2026 (authored pages, a seed file, an event log, generated
+  files, graph nodes, a bundled pack, Open Packs, Charter's glossary kind).
+  Two were held together by a parity gate; a Core issue records that it
+  keeps one file "byte-identical to the pack, so neither copy can change on
+  its own here".
+- [Observation] A reference graph and the generator that derived it from
+  the fields it was meant to replace: Core's own decision record of 26 July
+  2026 calls this "two authorities for one concept"
+  ([chain 2](../operation-ancestral-debt-2026-12/chains.md#2-relocation-compatibility-and-the-reference-graph)).
+- [Observation] Against a simple reading: of twenty gate families traced (not
+  a random sample), the fix removed the duplicate in nine and kept both
+  copies behind a gate in six.
 
 **Sources.** Register § 17 December — Candidate liability-production
 mechanism: competing semantic authorities; § Event Horizon — observed
@@ -543,6 +563,20 @@ preserved. The same practice answers
 
 **Related, not synonyms.** CG-MEC-001; CG-MEC-003;
 [Constraint Removal Before Compensation](../../context/glossary.md#patterns-and-anti-patterns).
+
+**Later evidence (22 December 2026).** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/chains.md#6-the-glossary), research evidence
+read from Core's history, nothing run; one research session; its delegates and reviewers shared its model family, so not independent validation.
+- [Observation] Fits: in November 2026 two defects were fixed, with
+  regression tests, in functions that only an uncalled entry point reaches,
+  fifteen and seventeen weeks after an accepted Core decision record had
+  called that code "provably dead" and decided its retirement.
+- [Observation] Does not fit: the growth of Core's Python charter package in
+  the fortnight after its replacement was ruled (19 October to 3 November
+  2026). The incumbent was then the only working provider and, by recorded
+  decision, the reference its replacement was to be tested against; repairing
+  it was the course of record
+  ([chain 1](../operation-ancestral-debt-2026-12/chains.md#1-constitution-doctrine-charter)).
 
 **Sources.** Register § 17 December — Further case: repairing a
 responsibility scheduled for retirement; § 17 December (the exchange on
@@ -1207,6 +1241,21 @@ debt](../../plans/research-programme.md#mechanisms);
 decided in direction on Wayfinder's assurance page (its working rule is a
 candidate).
 
+**Later evidence (22 December 2026).** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/chains.md#3-the-assurance-footprint), research
+evidence read from Core's history, nothing run; one research session; its delegates and reviewers shared its model family, so not independent validation.
+- [Observation] In the removal of Core's governance implementation, eight
+  numeric floors in surviving gates were edited by hand, and lists of
+  permitted exceptions failed on entries naming deleted files, although the
+  behaviour those gates guard was unchanged. Earlier, each relocation of the
+  same code rewrote several hundred tests that named module paths as strings
+  ([chain 2](../operation-ancestral-debt-2026-12/chains.md#2-relocation-compatibility-and-the-reference-graph)).
+- [Observation] Its limit. The entry does not fit the 49 gates deleted with
+  their subject: that removal changed behaviour on purpose. And the removal
+  as a whole took a smaller share of Core's tests and gates than of its
+  production code, so this is friction of a kind, not evidence that the
+  package was unusually rigid.
+
 **Sources.** Register § 11 December — Clear Deck / Decalcification:
 transferable observations; § 12 December — expressive fidelity and
 verification ownership.
@@ -1321,6 +1370,90 @@ Purpose before proxy
 4 and 6, and its page of explanations, at the revisions given in its
 [reproduction notes](../operation-ancestral-debt-2026-12/evidence/reproduction.md).
 Not from the register.
+
+---
+
+### CG-MEC-020 Obligation inertia
+
+*Observation · Candidate (Operator asked for capture) · first recorded 22 December 2026*
+
+**In brief.** "the persistence or continued generation of operational
+obligations after the circumstances or rationale that originally justified
+them have changed". The definition is an adviser's, endorsed by the
+Operator, as relayed by the dispatcher of the lab of [the Architect's
+delegate] on 22 December 2026. It is said to show in backlogs, charters,
+architectural records, templates, continuous-integration gates and
+automated workflows.
+
+**What is not asked for.** The Operator's instruction, as relayed, is that
+this is recorded as a candidate research observation with no mandatory
+classification, tracking mechanism or procedure: "The irony would be
+unbearable". Nothing here is a practice, and no inventory of obligations is
+proposed.
+
+**Observed.** From
+[Operation Ancestral Debt](../operation-ancestral-debt-2026-12/README.md), where it fits; research evidence
+read from Core's history, nothing run.
+- [Observation] Obligations that went on being generated after a decision
+  against their subject: two defects fixed in November 2026, with regression
+  tests, in code an accepted decision record had called dead in July
+  ([chain 6](../operation-ancestral-debt-2026-12/chains.md#6-the-glossary)); a freshness check that for seven
+  weeks compared an unchanged generator with an unchanged snapshot
+  ([chain 2](../operation-ancestral-debt-2026-12/chains.md#2-relocation-compatibility-and-the-reference-graph)).
+- [Observation] Obligations that outlived their subject: a guard for a
+  transition that was retired a day after the package it guarded; gates
+  asserting the absence of removed names; parity gates announced as standing
+  until a Mission that did not happen.
+- [Observation] An obligation re-created in the act of removal: a stored
+  count re-pinned to the measured count during the removal itself, false
+  within the hour ([chain 4](../operation-ancestral-debt-2026-12/chains.md#4-the-count-floor)); a
+  13,787-line record of removed tests of which the Mission's notes say
+  "nothing reads that file".
+- [Observation] In the backlog: the pull request that removed the
+  implementation closed 61 issues against it, with a median age of 82 days
+  ([Core-side records](../operation-ancestral-debt-2026-12/evidence/core-records.md); one delegate's count).
+
+**Interpretations.**
+- [Interpretation] It names the work that a retained arrangement keeps
+  asking for, where
+  [Historical Calcification](../../handbook/failure-patterns.md#historical-calcification)
+  names the arrangement's acquiring authority by being retained. The two are
+  close, and whether they are one observation seen from two sides is not
+  settled here.
+- [Hypothesis] Three retirements in that history were decided without a
+  date or a condition, and their obligations continued for months
+  ([explanations](../operation-ancestral-debt-2026-12/explanations.md#3-three-retirements-were-decided-without-an-ending-condition)).
+  That a stated condition would have ended them sooner is not shown: one
+  comparison case, of a simpler unit.
+
+**Counterexamples and limits.**
+- Obligations did end on time where an end was recorded: two compatibility
+  shims registered with a removal target left within about a month; four
+  alias layers were removed 38 days after they were introduced, by ruling;
+  migrations below a stated floor were removed the day the floor was
+  enforced.
+- Continuing to repair what is about to be released is ordinary care. In the
+  largest case of that history the incumbent was the only working provider,
+  and its obligations were kept by recorded decision until a replacement was
+  usable.
+- An obligation that persists may still be owed: several of the kept gates
+  found real defects.
+- One repository; the examples were gathered by a research session whose
+  reviewers shared its model family, and they were collected for another
+  question. No instance was sought outside that record.
+
+**Related, not synonyms.**
+[Historical Calcification](../../handbook/failure-patterns.md#historical-calcification);
+[CG-MEC-004](#cg-mec-004-backlog-induced-architectural-regression-and-decision-debt);
+[CG-MEC-005](#cg-mec-005-repair-of-a-superseded-responsibility);
+[CG-MEC-019](#cg-mec-019-assurance-induced-retention);
+[CG-PRA-001 Responsibility-based retirement](./remediations.md#cg-pra-001-responsibility-based-retirement);
+[CG-PRA-007 The need preserved, the obligation retired](./remediations.md#cg-pra-007-the-need-preserved-the-obligation-retired);
+[vestigial complexity](../../context/glossary.md#complexity-and-assurance).
+
+**Sources.** The Operator's instruction of 22 December 2026, as relayed by
+the dispatcher; the definition as relayed with it. Evidence from Operation
+Ancestral Debt as linked. Not from the register.
 
 ---
 

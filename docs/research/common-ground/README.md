@@ -88,7 +88,7 @@ owners of that guidance to decide.
 | Page | What it holds |
 |---|---|
 | [Patterns and anti-patterns](./patterns-and-anti-patterns.md) | The capture convention, CG-PAT-001 to CG-PAT-014, and the patterns whose home is elsewhere |
-| [Behavioural observations, failure mechanisms and causal models](./mechanisms-and-models.md) | CG-MEC-001 to CG-MEC-019 (mechanisms, behavioural observations and hypotheses) with their causal models, and later evidence for mechanisms defined elsewhere |
+| [Behavioural observations, failure mechanisms and causal models](./mechanisms-and-models.md) | CG-MEC-001 to CG-MEC-020 (mechanisms, behavioural observations and hypotheses) with their causal models, and later evidence for mechanisms defined elsewhere |
 | [Remediation approaches and their trade-offs](./remediations.md) | CG-PRA-001 to CG-PRA-013, and the practices the research points to for agent behaviour, described, not prescribed |
 | [Experiments, findings and open hypotheses](./experiments-and-hypotheses.md) | CG-EXP-001 to CG-EXP-010, findings of related investigations, CG-HYP-001 to CG-HYP-005, open questions and the claims still to be validated |
 | [Sources, discrepancies and exclusions](./sources.md) | Where the catalogue comes from, how it cites, where sources disagree and what was left out |
@@ -109,10 +109,10 @@ CG-EXP-007 come from the register. Every other identifier (CG-PAT-010 to
 CG-PAT-014, CG-EXP-008 to CG-EXP-010, and every CG-MEC, CG-MOD, CG-PRA and
 CG-HYP identifier) was assigned by this catalogue on 21 December 2026 and is
 not the register's. If the register assigns identifiers of its own, the two
-are different registers. CG-MEC-019 was added on 22 December 2026 on the
-Operator's ask, relayed to the research session of
+are different registers. CG-MEC-019 and CG-MEC-020 were added on
+22 December 2026 on the Operator's ask, relayed to the research session of
 [Operation Ancestral Debt](../operation-ancestral-debt-2026-12/README.md);
-it is not the register's either.
+they are not the register's either.
 
 **Standing.** Each entry has one of these:
 
@@ -184,6 +184,7 @@ causal model is a candidate: seeing each link once does not show the loop.
 | CG-MEC-017 | Incidental-verification rigidity and refactoring tolerance | Mechanism | Candidate |
 | CG-MEC-018 | Capability attrition through migration | Hypothesis | Candidate |
 | CG-MEC-019 | Assurance-induced retention | Hypothesis | Candidate (Operator asked for capture) |
+| CG-MEC-020 | Obligation inertia | Observation | Candidate (Operator asked for capture) |
 
 ### Causal models
 
