@@ -378,7 +378,9 @@ commission no implementation, add no release prerequisite and ask for no new
 enforcement.
 
 1. **For the Common Ground catalogue's keepers.** This history could be
-   added as evidence to existing entries, with its counterexamples:
+   added as evidence to existing entries, with its counterexamples. The
+   dispatcher relays the Operator's answer, "Yes, small follow-up PR",
+   after this body lands; it is not done here. The entries:
    CG-PAT-012 (the cycle seen four times in chain 5, and two tests that may
    be the one the catalogue could not locate); CG-MEC-017 (the surviving
    gates of chain 3, with its limit); CG-MEC-005 (the glossary repairs fit;
@@ -397,7 +399,8 @@ enforcement.
    deleting (explanation 4). The entry says so.
 3. **The two guarantees** in the open points were not looked for in Charter.
    That check is small and was outside this commission. The dispatcher
-   relays that the Operator asked for a question to be filed with Charter.
+   relays that the Operator asked for a question to be filed with Charter,
+   and that it is `open-kitty/spec-kitty-charter` issue 847.
 4. **For the lifecycle provision and definition-driven execution work**,
    relayed through the dispatcher and not sent to implementing sessions, as
    history and not as criteria. In chain 5, fields of the first definition
@@ -410,8 +413,9 @@ enforcement.
    of 21 December on Core issue 8399 already says "the referenced tactics"
    are to be "revisited alongside" the charter amendment. The same recipe text is in Open
    Packs' foundation pack at `c29d6da`; the dispatcher relays that the
-   Operator asked for it to be fixed there now, and that the residues of
-   chain 2 go to Core issue 8399.
+   Operator asked for it to be fixed there now (`open-kitty/open-packs`
+   issue 485), and that the residues of chain 2 are noted on Core issue
+   8399.
 
 ## Relation to existing research
 

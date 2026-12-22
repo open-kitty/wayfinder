@@ -32,8 +32,8 @@ audience:
 *Research evidence and advice, 22 December 2026. Not architecture, not
 guidance and not a decision. One research session, working as a governed Op
 on the released Spec Kitty 4.0.0rc9, commissioned by the Operator as relayed
-through the Custodian Lab dispatcher, with delegates and reviewers it
-started. They were separate from it but not independent of it (same
+through the dispatcher of the lab of [the Architect's delegate], with
+delegates and reviewers it started. They were separate from it but not independent of it (same
 dispatcher's commission, same harness, same model family). Core was read
 from its history and through the GitHub API. Nothing in Core was run or
 changed.*
@@ -162,11 +162,14 @@ use longer forms of the same labels.
 
 None blocks anything.
 
-1. **The real subject.** The opposed review holds that the package was not
-   unusual and that the subject worth study is Core's norm and rate: 2.7
-   lines of test for each line of source, 278 gate files, commits rising
-   sixfold in six months. This research did not study it. Is that a question
-   you want asked?
+1. **The real subject.** *Answered, as relayed: "Not now".* The opposed
+   review holds that the package was not unusual and that the subject worth
+   study is Core's norm and rate: 2.7 lines of test for each line of source,
+   278 gate files, commits rising sixfold in six months. This research did
+   not study it. The dispatcher relays the Operator's answer of 22 December:
+   it stays an open question for later, after Operation Crossroads and the
+   undertaking that follows it. It is recorded here so that it is not lost,
+   and nothing is commissioned.
 2. **A term.** *Answered.* The commission lists "Assurance-Induced
    Retention" among Common Ground phenomena, and it was not in Wayfinder.
    The Operator asked for a catalogue entry, as relayed by the dispatcher on
@@ -174,13 +177,17 @@ None blocks anything.
    [CG-MEC-019](../common-ground/mechanisms-and-models.md#cg-mec-019-assurance-induced-retention),
    a hypothesis: the ask preceded the opposed review, after which nothing
    here shows retention caused by assurance, and the entry carries that
-   counter-evidence. Whether it should stay a hypothesis is yours.
-3. **The catalogue.** Should this history be entered as evidence on the
-   existing Common Ground entries it bears on
-   ([list](./explanations.md#proposals))?
+   counter-evidence. Shown that counter-evidence, the Operator's relayed
+   answer was "Add it anyway", as a candidate, which is how it stands.
+3. **The catalogue.** *Answered, as relayed: "Yes, small follow-up PR".*
+   Should this history be entered as evidence on the existing Common Ground
+   entries it bears on ([list](./explanations.md#proposals))? It is to be
+   done after this body lands, as a separate small change, and is not done
+   here.
 4. **Two guarantees.** *Answered, as relayed.* Two deleted behavioural
    gates held guarantees that were not looked for in Charter. The dispatcher
-   relays that the Operator asked for a question to be filed with Charter.
+   relays that the Operator asked for a question to be filed with Charter,
+   and that it is `open-kitty/spec-kitty-charter` issue 847.
 
 ## How the work was done and checked
 
@@ -203,8 +210,11 @@ None blocks anything.
   documents the categories; it does not run without the session's working
   files.
 - **Coordination.** Operation Clockwork's follow-up, a parallel session,
-  investigates the execution arrangements that survive. This body stops at
-  the removal and handed over the residues it met. It reconciles with
+  investigates the execution arrangements that survive
+  ([its record](https://github.com/open-kitty/wayfinder/pull/142), a draft
+  when this was written). This body stops at the removal, handed over the
+  residues it met, and answered five history questions that record asked
+  ([evidence](./evidence/boundary-questions.md)). It reconciles with
   Operation Shattered Glass by supplying history and reopening nothing.
 
 ### Independence of the reviews

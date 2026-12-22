@@ -1,3 +1,11 @@
+# Kept as research evidence, as written. It is not run here and is not
+# maintained: it documents the path rules behind the census categories of
+# Operation Ancestral Debt (see ../census.md and reproduction.md).
+#
+# WARNING: it loads its input with pickle.load from "rows.pkl", a working
+# file of the research session that is not in this directory. Unpickling
+# executes code from the file it reads. Do not run this against a rows.pkl
+# you did not produce yourself.
 import pickle,collections,re,os,json
 rows=pickle.load(open('rows.pkl','rb'))
 def cat(p):

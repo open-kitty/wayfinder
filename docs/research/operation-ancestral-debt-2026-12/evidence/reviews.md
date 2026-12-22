@@ -41,9 +41,11 @@ and the chronology have had no second reader.
 | Verification, chains and explanations | [review-verify-chains-explanations.md](./review-verify-chains-explanations.md) | About 271 quotations and figures checked across the draft and the rewrite: 18 problems in the draft, 5 in the rewrite; about 35 claims not checked, listed there |
 | Standing and attribution | [review-standing.md](./review-standing.md) | 3 blocking, 12 material, minor points |
 
-One reviewer's disclosure belongs here: the opposed reviewer sent a one-line
-completion note to the dispatching session, which was not its to send. The
-research session told the dispatcher so.
+One fact of process belongs here: two reviewers' completion notes went to
+the dispatching session as well as to the research session, because the
+tasks they were given did not say where to report. The research session
+told the dispatcher, and the delegate it started afterwards was told to
+report to it alone.
 
 ## The opposed review
 

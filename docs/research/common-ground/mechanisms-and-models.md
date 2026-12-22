@@ -1245,10 +1245,11 @@ that reason, is not observed in the case that prompted it.
 [Operation Ancestral Debt](../operation-ancestral-debt-2026-12/commission.md)
 of 22 December 2026 lists "Assurance-Induced Retention" among Common Ground
 phenomena. The catalogue did not hold it. The Operator asked for it to be
-captured ("Add a catalogue entry"), as relayed by the Custodian Lab
-dispatcher to that research session on 22 December. The ask was made on the
-research's first draft. An opposed review then weakened the evidence, and
-the entry records it as it stood after that review.
+captured ("Add a catalogue entry"), as relayed to that research session by
+its dispatcher on 22 December. The ask was made on the research's first
+draft. An opposed review then weakened the evidence, and the entry records
+it as it stood after that review. Shown that, the Operator's relayed answer
+was "Add it anyway", as a candidate, with the counter-evidence recorded.
 
 **Observed.** All from
 [Operation Ancestral Debt](../operation-ancestral-debt-2026-12/README.md),
