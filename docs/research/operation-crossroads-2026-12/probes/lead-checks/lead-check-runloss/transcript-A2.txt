@@ -1,0 +1,120 @@
+
+### A (re-done by hand: the Mission lives on its own branch). Fresh clone of kitty/mission-study-01MAD8K9
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "not_started",
+  "timestamp": "2026-12-21T21:38:31.023973+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "brief",
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:32.926085+00:00",
+  "action": "brief",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-brief.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "brief",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:35.142273+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "No eligible steps: remaining steps have unmet dependencies.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "brief",
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+
+$ git status --short; git log --oneline | head -3
+?? kitty-ops/lifecycle/01MAD8NFA14BPSWA1SWMX1SEF5.json
+?? kitty-ops/lifecycle/01MAD8NFJ9QG6GR1TJFRYVDVEG.json
+47a3239 chore(next): record next invocation for study-01MAD8K9
+3b176a3 chore(next): record next invocation for study-01MAD8K9
+ad75b1e chore(next): record next invocation for study-01MAD8K9
+
+$ tail -3 kitty-specs/study-01MAD8K9/mission-events.jsonl
+{"mission": "field-survey", "payload": {"action": null, "agent": "claude:m:p", "decision_kind": "blocked", "mission_state": "unknown", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:37:56.348948+00:00", "type": "MissionNextInvoked"}
+{"mission": "field-survey", "payload": {"action": "brief", "agent": "claude:m:p", "decision_kind": "step", "mission_state": "brief", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:38:02.802595+00:00", "type": "MissionNextInvoked"}
+{"mission": "field-survey", "payload": {"action": "brief", "agent": "claude:m:p", "decision_kind": "step", "mission_state": "brief", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:38:33.457255+00:00", "type": "MissionNextInvoked"}
+
+$ head -3 of each first-pass output
+== kitty-specs/study-01MAD8K9/observations.md
+# fieldwork
+
+Content for observations.md written at step fieldwork on the first pass.
+== kitty-specs/study-01MAD8K9/plan.md
+# design
+
+Content for plan.md written at step design on the first pass.
+== kitty-specs/study-01MAD8K9/report.md
+# report
+
+Content for report.md written at step report on the first pass.
+== kitty-specs/study-01MAD8K9/spec.md
+# Survey Brief: [Survey name]
+
+## Functional Requirements
+== kitty-specs/study-01MAD8K9/tasks/.gitkeep
+== kitty-specs/study-01MAD8K9/tasks/README.md
+# Tasks Directory
+
+This directory contains work package (WP) prompt files.

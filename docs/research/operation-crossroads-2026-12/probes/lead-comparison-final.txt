@@ -1,0 +1,290 @@
+# The lead's position after the opposed review
+
+> **Corrected after it was written (the scribe's check against sources; the lead agrees).**
+> (1) "The order already decided" is too strong. The end state is Decided (roadmap
+> section 8; D8). The contract-first *order* is D8's candidate sequence, which Wayfinder
+> marks Candidate and "not a production commission". (2) "The only path in real use" should
+> read "the path nearly all recorded Missions use" (97.3%). (3) Two findings, not three, are
+> accepted with a qualification (F16, F25). (4) "Before X-E was read" is not quite true: an
+> interim figure for one journey had reached the lead inside the opposed review. (5) C4 needs
+> Q2, which runs only after a decision, so when Q1 returns one of the two separating
+> criteria is missing; the Architect could decide on C3 alone or allow Q2 first. The
+> comparison page carries the corrected wording. The text below is kept as written.
+>
+> **Corrected a second time, after verification (21 December, late).** Three statements
+> below are superseded. (6) Sections A.1 and B.3 present "one generic mechanism" as
+> Decided. Decided in terms: the incumbent's hard-coded lifecycle machinery is retired, and
+> Core's executor takes its lifecycle from the supplied definition. "Through the same
+> generic mechanism" is step 5 of the candidate sequence and the lead's reading. (7) A.1
+> leaves out a decided text that cuts the other way: "If a separate transition management
+> capability is later useful, consider it on its own merits." So recorded direction rules
+> out leaving the hard-coded machinery in service with no retirement; it does not rule out a
+> component beside the incumbent that later replaces it. B.3's last sentence should read:
+> "The lead does not recommend an arrangement in which the hard-coded machinery stays in
+> service with no retirement in view." (8) B.2 says "the order already decided"; the
+> candidate sequence gives one ordering, contract then retirement, and what comes first
+> inside that step is this research's proposal. Also: E.3 should say such a Mission is
+> refused unless a step is named `review`, with no run showing one accepted even then; and
+> E.6 should say state-move rows carry no schema version while 6,487 other rows in the same
+> logs do.
+
+Written 21 December 2026, about 23:00 UTC, after the opposed review
+(`opposed-review.md`) and before the reachability measurement (X-E) was read. It replaces
+sections 3 to 7 of `lead-comparison-notes.md`, which is kept as first written. The lead
+checked the review's five blocking findings at source before accepting them.
+
+## A. What changed, and why
+
+The first statement leaned, at moderate firmness, toward introducing an interpreter beside
+the incumbent and moving software delivery last "or never". The opposed review showed
+that this leaning rested on three wrong claims and ignored direction already decided. The
+lead read each at source:
+
+1. **Decided direction bears on the fork and was not cited** (review F1, F13).
+   - Wayfinder roadmap, section 8, Decided: "definition-driven state-transition execution
+     and retirement of the incumbent hard-coded machinery", whose qualification "must
+     demonstrate materially different lifecycles, not merely reproduce the existing
+     nine-lane software-development state machine".
+   - ADR-0007, section 4, active: "one evolving product line … with coherent capability
+     replacement and no long-lived successor branch".
+   - The reference page's sequence for D8, step 4: "Reconcile Open Packs and Charter's
+     contract, then retire hard-coded progression in favour of definition interpretation";
+     step 5: "Qualify meaningfully different undertaking definitions through the same
+     generic mechanism; remove obsolete special cases and assurance machinery."
+   - The Operator, on D8: "ensure that current Core does not accidentally take over the
+     successor design"; and step 3: "Do not presume … preservation of current Core."
+   So "software delivery left on its built-in lifecycle" is not an open option, and a
+   second executor kept indefinitely is hard to square with one product line. The same
+   texts cut against in-place conversion as well: they warn against the incumbent's shape
+   taking over the design. And they give an order: the contract first.
+2. **The argument from Saving Grace is void** (F2). Saving Grace left the reach of state
+   names unchanged because its own specification put the lifecycle out of scope
+   (constraint C-005, "Lifecycle untouched"; R-1, "no lifecycle transfer in 4.0"). It says
+   nothing about how hard that layer is to change.
+3. **"Every recorded research undertaking ran as an Op" is wrong** (F3). Core's own history
+   holds 12 Missions typed `research` and 8 typed `documentation`; one documentation
+   Mission with work packages was accepted and merged on 16 November 2026. What the runs
+   show is narrower: on RC9 and on the merged Core, a Mission *without work packages* is
+   refused at acceptance unless a step is named `review`. No named person or undertaking
+   waiting for a supplied lifecycle was found.
+4. **The pre-commitment on X-E could only fire one way** (F4). The lower threshold was
+   never attainable. X-E is reported as description and moves no leaning.
+5. **"Not decided now" had no end, owner or default** (F5), which made it a decision for
+   two executors taken by nobody.
+
+Also corrected: the move door has four call sites in two files, not five in three; the
+phrase "a parallel path, not an evolved one" is the X-A author's hand-back to the lead, not
+its record, whose sentence is "Calling this 'confirms' would count a parallel path, with a
+patched dependency and a disabled gate, as an adaptation. Calling it 'refutes' would ignore
+that the lifecycle seam itself is narrow and was crossed in 17 minutes"; "A is blocked by
+Events more tightly than B" is Advocate A's concession, which Advocate B contradicts ("A
+new executor is bound exactly as the old one is"); and "34 modules, 10,984 lines" is a
+floor (182 modules and 64,323 lines when package front doors are followed).
+
+## B. The recommendation
+
+**B.1 Commission neither option as the commission words it.** On this evidence neither can
+start, in either place, because the thing an executor would execute does not exist yet:
+the contract cannot bind a lifecycle to a Mission Type, Events cannot durably record a
+state it does not hold, and software delivery is not complete as a statement. Both
+experiments had to invent notation to run at all. An executor built now would harden the
+invention.
+
+**B.2 Follow the order already decided, and fill it with what this research found.** The
+next work is authored material and contracts, not an executor:
+
+1. *The control, stated.* Complete the software-delivery lifecycle as a definition, over
+   both its halves: the state-level predicates and the command-level guards (23 conditions
+   by the opposed reviewer's count). Check it against the incumbent's status tests and the
+   2,057-row transition table. This is the experiment Q1 below.
+2. *One materially different lifecycle, stated.* The research and retirement definitions
+   written for this assessment are a start; their gaps are listed
+   (`definitions/README`, G1 to G15).
+3. *The contract.* The fields already decided and not built: a lifecycle bound to a
+   Mission Type, which step performs which move, when a step is complete, and a read that
+   serves a lifecycle. And the ones not yet settled: what an ending means, completion, the
+   facts a guard receives, how units arise.
+4. *Events.* State names it does not hold, and a reference to the lifecycle a row was
+   written under. The advocates asked for different forms (open the existing parser and
+   summary; or one new neutral fact type). The form is for Events' owners.
+5. *Knowledge that exists only in code, written down:* the safe-landing method, the guard
+   meanings, the readiness rule.
+
+**B.3 The end state is one mechanism.** Per the decided texts: one generic mechanism;
+software delivery qualified through it beside a materially different lifecycle; the
+incumbent's hard-coded lifecycle machinery retired. The lead does not recommend an
+arrangement in which a second executor persists.
+
+**B.4 The route to that end state is the Architect's to decide when Q1 returns, on criteria
+fixed beforehand by someone who is not an advocate.** Two routes remain: convert the
+incumbent in place at the move door and delete as content moves out; or build the
+interpreter beside the incumbent's lifecycle code, on the shared carrier, then switch
+software delivery and delete. Neither experiment tried the first as Advocate A proposes it
+(X-A added a branch because it was asked for the smallest change in a time-box). The second
+is evidenced by a scratch spike its author puts at "a few per cent". The criteria the
+opposed reviewer drafted are adopted here as a proposal (table C). *Until that decision the
+default is: no interpreter is built in either place, the incumbent is unchanged, and 4.x is
+described as a software-delivery tool with Ops and supplied step lists.*
+
+**B.5 A pilot, only on three conditions.** A contract designed with no running consumer is
+guesswork: the spikes found gaps that reading had not. If a running consumer is wanted
+while the contract is reconciled, a pilot beside the incumbent is the lower-risk form (no
+change on the path in use; its records are plain files). It should not start without one
+named undertaking, one named person who would run it in place of an Op, and an end date,
+all fixed before it starts. None of the three exists today.
+
+**B.6 What the lead still leans to, and how firmly.** On the route (B.4): no leaning the
+evidence supports. On the form of a pilot (B.5): beside, at low firmness, on two grounds
+the opposed reviewer accepted: the reversibility of records, and the risk that an in-place
+conversion stops half done on the only path in real use.
+
+**B.7 Where this position is weakest.**
+- It is a recommendation to wait for two other components' owners. If the contract and
+  Events do not move, nothing here moves.
+- The lead's first leaning predated the advocates and survived them; it took a reviewer
+  cast against it to dislodge it. The revised position may over-correct toward that
+  reviewer, whose findings ran nine toward evolution and three toward reconstruction, by
+  its own count.
+- The convergence of the two advocates is an observation about the method (one evidence
+  pack, permission to borrow, the Operator's sentence against repair), not evidence about
+  the options.
+- The two options were not held to one bar. Evolution was measured on the real system with
+  2,882 real tests; reconstruction by a scratch executor with scripted performers and by
+  "after step N". Nine of X-B's 24 capabilities were not attempted.
+- Whether undertakings other than software delivery need an executable definition at all
+  (U-10) is unanswered. If they do not, the programme's value is architectural integrity
+  alone.
+
+## C. Proposed criteria for Q1 (the opposed reviewer's draft; figures to be fixed by a non-advocate before any run)
+
+Population: 11 state-level predicates and 12 command-level guards, 23 conditions.
+
+| | Measure | One way | The other way |
+|---|---|---|---|
+| C1 closure | X-A's 46 failures and the 151 divergent table rows closed by amending the definition | At least 44 of 46, every remaining row explained: the control can be stated | Fewer than 35 of 46: it cannot yet. Neither route; the list goes to the contract's owners |
+| C2 rename | Rename every state in the definition and data; count capabilities that then decide differently, take a state's name, or are bound to one edge because they encode it | At most 2 of 23: meaning is in names a definition binds | 6 or more: the vocabulary is short. Neither route |
+| C3 facts | Conditions whose facts cannot be had from the record and repository without the incumbent's pipeline or command modules | At most 5 of 23: a component beside is viable for delivery too | 12 or more: a second executor would be a shell round the first. In place, for delivery |
+| C4 deletion (after a decision only) | Files changed outside `specify_cli/status` and direct callers of `wp_state_for` before the classes can go | At most 10: in place is practicable | The closed type must first be replaced in presentation, acceptance and landing: beside, or wait |
+| C5 demand | A named undertaking, with a named person, that would run from a definition with a back-edge in place of an Op | One exists: a pilot has a user | None by the time Q1 returns: no pilot |
+
+C1 or C2 failing means neither route. C3 and C4 separate the routes. C5 can veto a pilot
+alone. Results between the bounds are reported as undecided, with no lean. The shared
+stop condition both advocates wrote ("guard capabilities still need state or edge names as
+keys"; "refusals remain that can only be reproduced by executor code that names a state or
+an edge") is C2, and means neither route. The advocates' other stop conditions do
+discriminate: Advocate A's (the tests stay green only with the state classes kept; the
+closed type must be replaced through presentation, acceptance and consolidation first) are
+C4; Advocate B's ("most of the conditions need facts that only the incumbent's pipeline and
+landing code can establish") is C3.
+
+## D. Bounded experiments (none authorised)
+
+| # | Experiment | Shows | Standing |
+|---|---|---|---|
+| Q1 | State the control, over both halves, against the incumbent's tests and transition table; report C1, C2, C3 | Whether software delivery is a definition plus a short list of capabilities, and which route its conditions favour | A measurement of the incumbent and an authored statement. Inside this assessment's bounds; needs commissioning |
+| Q3 | Events: the smallest surface for open names and a lifecycle reference, in a scratch build, with Core's 863 logs as regression | Whether released Events can carry any supplied lifecycle | For Events' owners |
+| Q5 | Shared assets importable without the package's front door; measured closure | What sharing costs the incumbent | An ordinary refactor; useful on either route |
+| Q6 | The commission extension's consumer journeys on the latest landed components | Whether the ecosystem is usable for dogfooding | Already commissioned; on hold for Core pull request 8406 and issue 8389 |
+| Q2 | Q1 continued in a scratch copy: delete the state classes; run the renamed control; report C4 | Whether in-place conversion is practicable at the narrowest seam | **Only after a decision.** It approaches "Do not redesign or implement the successor FSM during this assessment" |
+| Q4 | Run the 72 scenarios and portable fixtures against a second implementation of one journey | Turns "would transfer" into an observation | **Only after a decision.** It needs a second implementation |
+
+## E. Core, Events and 4.0.0 readiness (recommendations to the Operator; no gate)
+
+Kept apart from the agreed 4.0.0 conditions. In order of bearing on whether the
+composition is usable:
+
+1. *Composition.* The merged Core refuses five of six Mission Types of Open Packs v0.3.0
+   (`requirement_kinds`). Core pull request 8406 addresses it, by its session's account;
+   it was open and unmerged at 22:28 UTC on 21 December. This is the one item here that
+   bears on whether the latest components work together. It is already in hand.
+2. *The coupling does not stop 4.0.0 doing what it offers.* No Events service is bound;
+   all 863 logs fold under Events 12 and under the unreleased 13.
+3. *Say in the release what is executed:* supplied step lists with declared blocking
+   outputs, and one built-in work-package lifecycle. State which step names carry built-in
+   checks, since that is decided behaviour an author meets, and that a Mission without
+   work packages is accepted only with a step named `review`.
+4. *Write down the rule* "a log with no lifecycle reference was written under the built-in
+   lifecycle". It costs nothing now and keeps 4.0.0's logs readable later.
+5. *`force` in the record* is set by Events' legality answer on backward moves, not only
+   by a person's override. It should not be read as evidence of an override.
+6. *For the Operator to weigh:* a 4.0.0 CLI finds a whole Mission unreadable on one row
+   with a state it does not know. If a later 4.x writes such rows into a shared
+   repository, every 4.0.0 install there meets it. The lead found a schema version on the
+   snapshot and none on log rows, without an exhaustive check.
+7. *For experimental dogfooding:* nothing seen is an immediate data-loss risk. A Mission
+   without work packages loses its step position in a fresh clone; no committed work is
+   lost. The working rule is to read its committed events and outputs before following
+   `next` in a new session.
+
+Two items of the first statement were constraints on the 4.x line, not readiness findings,
+and move to the Architect's list: do not bind the write port to a writer that decides
+legality from its own copy; keep `kernel/event_log_append.py` until the write-service
+question is settled.
+
+## F. Decisions for the Architect
+
+1. **The route to one mechanism** (B.4): in place at the move door, or beside and then
+   switched. To be decided when Q1 returns, on criteria fixed beforehand. The decided
+   texts give the end state and the order; they leave "through the appropriate
+   realisation" open.
+2. **Whether ADR-0007's "no long-lived successor branch" admits a bounded pilot beside the
+   incumbent in the same product**, and whether such a component is "Core" for D8.
+3. **"Key guards on step ids" beside D8.** A recorded Operator decision of 20 December
+   with its consequence stated. Transitional or standing? And what of a guard that cannot
+   be satisfied because the definition does not declare its file?
+4. **Who owns step position** (U-1), and so where it lives. Today the unit's state is in
+   the committed log and the undertaking's step is in a git-ignored directory.
+5. **What the recorded-definition guarantee is.** Who relies on the recorded copy being the
+   one that runs, and what should follow when it changes.
+6. **Where the operational record lives** (inventory asset 21).
+7. **Whether undertakings other than software delivery need an executable definition**
+   (U-10). If the answer is no, the option "retire the generic ambition: a
+   software-delivery tool with Ops for everything else" has to be named; it contradicts D8
+   and R13, so only the Architect could choose it.
+8. **Confidentiality** as a guarantee on the yardstick. Core tests one; the yardstick names
+   none.
+9. **The Orchestrator's future role.** Candidate: retire the loop, keep the end-to-end
+   suite as the check of the machine interface if that interface stays.
+10. **Two constraints on the 4.x line:** do not bind the write port to a writer that
+    decides legality from its own copy of the rules; keep `kernel/event_log_append.py`
+    until the write-service question is settled.
+11. Already open and unchanged: who authorises moving running work to another definition,
+    and where the consequences of a guard that cannot run are declared (Keystone Q11).
+
+## G. Disposition of the opposed review's findings
+
+All 25 are accepted. None is rejected; three are accepted with a qualification.
+
+| Finding | Disposition |
+|---|---|
+| F1 decided direction omitted | Accepted. Read at source. Section A.1; B.3; decisions 1 and 2 reworded |
+| F2 Saving Grace argument void | Accepted. Read at source (C-005, R-1). Removed |
+| F3 research undertakings and acceptance | Accepted. Counted at source (12 `research`, 8 `documentation`; one accepted with work packages). Claims corrected; no named user is recorded as found |
+| F4 X-E pre-commitment | Accepted. Withdrawn; X-E reported as description |
+| F5 deferral without end, owner, default | Accepted. B.4 gives all three |
+| F6 Events binds both | Accepted. Both advocates' statements shown |
+| F7 quotation not in the record | Accepted. The record's sentence is quoted in full; the shorter phrase is attributed to the hand-back |
+| F8 a smallest-change spike adds a branch by design | Accepted. B.4 says the route Advocate A proposes was tried by neither experiment |
+| F9 the other stop conditions discriminate | Accepted. Section C maps each to a criterion |
+| F10 the common step tested the easier half | Accepted. Q1 covers the command-level guards |
+| F11 the shared closure is a floor | Accepted. Both figures given |
+| F12 not held to one bar | Accepted. B.7; the comparison's table says what was run and what was promised for each |
+| F13 the strongest objection to evolution omitted | Accepted. Section A.1 |
+| F14 a third arrangement, contract first | Accepted, and it is now the recommendation (B.2) |
+| F15 convergence is about the method | Accepted. B.7 |
+| F16 Q2 and Q4 cross the Architect's line | Accepted with a qualification: both stay in the table, marked "only after a decision", because the commission asks for proposed experiments |
+| F17 four considerations not compared | Accepted. The comparison's table covers all ten and says "not evidenced" where it is |
+| F18 46 of 50 | Accepted. "23 are gaps in the file; for the other 23 the experiment's own binding is partly responsible" |
+| F19 reversibility is of records | Accepted. B.6 says "reversibility of records" |
+| F20 "benefit is nil" | Accepted. Removed; maintenance was not compared |
+| F21 X-E conditions clipped | Accepted. Recorded in the design's post-run notes |
+| F22 "replaced, not adapted" rests on one function | Accepted. Stated as Advocate A's borrowed disposition, untested |
+| F23 cost Advocate A conceded | Accepted. Both carry the same mass; evolution shrinks only at its last step |
+| F24 the tests are an oracle for the incumbent only | Accepted |
+| F25 section E order and two constraints | Accepted with a qualification: the dogfooding line is added, since the Operator asked for it |
+
+The review's dissent is printed in full in the comparison, under the reviewer's role.
+Where the revised recommendation still differs from it: the reviewer would have "one
+interpreter, introduced once, with the incumbent's table deleted in the same undertaking",
+which is the in-place route. The lead leaves the route to the Architect on criteria C3 and
+C4.

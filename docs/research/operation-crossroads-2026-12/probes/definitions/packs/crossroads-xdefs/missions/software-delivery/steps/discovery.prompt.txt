@@ -1,0 +1,5 @@
+# Discovery & Research
+
+Research technologies and best practices
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

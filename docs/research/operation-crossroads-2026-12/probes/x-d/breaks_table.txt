@@ -1,0 +1,18 @@
+Eight sampled tests, nine breaks (X5 twice), in my worktree of `e7ad884e`. Each break is one edit, reverted after. "Others" ran in a hand-picked neighbour set of five to twenty files; every neighbour failure
+listed passed again on the unbroken tree. Exact edits and commands: `breaks.py`; results: `breaks.log`. (`breaks.run1.log` is a first run whose wide neighbour sets for P3 to P5 hit an 8-minute limit; its P1 and P2 results stand, and are copied at the top of `breaks.log`.)
+
+| Break | What was broken | Sampled test | Others | Reading |
+|---|---|---|---|---|
+| P1 / E8 | `status/wp_state.py`: work may be sent back with no reason | **fails** | 4 more of 568 | Protected, all below the CLI |
+| P2 / E3 | `status/store.py`: a damaged lane event is skipped | **fails** | 18 more of 337, four of them through the CLI | Well protected |
+| P3 / N2 | `_internal_runtime/engine.py`: a run in flight re-plans from the Mission's recorded definition, not the copy taken at start | **fails** | **none of 129** | One test stands between this and silence. Definition continuity (E8) has two layers; the run's own copy is thinly held |
+| P4 / U2 | `version_stamp_boundary.py`: a failed upgrade keeps the new version | **fails** | 4 more of 198; one of those (`test_preview_oracle`) looks unrelated | Protected |
+| P5 / X8 | `tasks_move_task.py`: the implementer approves own work | **fails** | 16 more of 119, including real-CLI integration tests on `lanes` and `coord` | The best-protected guarantee tried |
+| P6 / N10 | `runtime_bridge.py`: `next` opens a network socket | **passes** | none of 172, including the two network architecture gates | **Vacuous.** `test_offline_no_network` asserts only that a decision has one of three kinds. The gates look for HTTP and websocket senders, not a raw socket, so this break is outside their stated vocabulary |
+| P7a / X5 | `next_cmd.py`: bare `next` calls the advance recorder | **fails** | none of 185 | Caught only by a mock assertion on a private name. I did not check that a row reaches the record |
+| P7b / X5 | `next_cmd.py`: bare `next` really advances the run, quietly | **passes** | 2 of 186, both on a real project (`test_query_mode_does_not_advance_state` and a sibling) | The mock test, in `tests/contract/`, does not protect the guarantee it is named for. Two ordinary tests elsewhere do |
+| P8 / O8 | `git/origin_freshness.py`: out-of-date review evidence is accepted | **fails** | 34 more of 119 | Protected at the CLI, the machine interface and below |
+
+**Of eight tests, six failed on the break of what they claim, one is vacuous (N10), and one (X5) failed on a break of the call it watches and passed on a break of the guarantee.** All eight were chosen because I read them as guarantee-asserting
+or as claiming one; they are not a random subset, and N10 and X5 were chosen partly on suspicion. The strictly transferable test tried (O8) held. The two that failed me were not
+strictly transferable. That is consistent with "a test at the boundary is also the better test", and is far too few to show it.

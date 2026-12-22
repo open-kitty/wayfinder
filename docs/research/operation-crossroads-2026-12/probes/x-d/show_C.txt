@@ -1,0 +1,437 @@
+
+######## C1 tests/specify_cli/acceptance/test_acceptance_cores.py::TestEvaluateBranchGate::test_target_branch_mismatch_stops
+DOC: Unit tests for the WP04 (coord-authority-trio-degod-01KX7094) extraction seams.
+
+Direct in->out characterization of the NEW pure helpers extracted from
+``acceptance/__init__.py`` in T021 (``summary_core``) and T022 (``gates_core``):
+
+* ``summary_core.build_work_package_state`` -- the per-WP bucketing/metadata-issue
+  computation ``collect_feature_summary``'s loop body used to run inline.
+* ``summary_core.evaluate_path_conventions`` / ``build_warn
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.acceptance.gates_core import PLANNING_ARTIFACT_ONLY_SKIP_REASON, AcceptanceCheckDiagnostic, _check_lane_gates, _evaluate_acceptance_matrix, _evaluate_branch_gate, _resolve_lanes_manif
+    def test_target_branch_mismatch_stops(self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+        monkeypatch.setattr("specify_cli.acceptance._target_branch_for_feature", lambda _fd: "main")
+        activity_issues: list[str] = []
+        blocked: list[AcceptanceCheckDiagnostic] = []
+
+        should_continue = _evaluate_branch_gate(tmp_path, self._manifest(), tmp_path, "feat/target", activity_issues, [], blocked)
+
+        assert should_continue is False
+        assert len(blocked) == 1 and blocked[0].check == "mission_branch"
+        assert "target branch mismatch" in activity_issues[0]
+
+######## C2 tests/specify_cli/acceptance/test_acceptance_cores.py::TestFixOrderMoveAllStep::test_without_provenance_the_lane_view_is_unchanged
+DOC: Unit tests for the WP04 (coord-authority-trio-degod-01KX7094) extraction seams.
+
+Direct in->out characterization of the NEW pure helpers extracted from
+``acceptance/__init__.py`` in T021 (``summary_core``) and T022 (``gates_core``):
+
+* ``summary_core.build_work_package_state`` -- the per-WP bucketing/metadata-issue
+  computation ``collect_feature_summary``'s loop body used to run inline.
+* ``summary_core.evaluate_path_conventions`` / ``build_warn
+  H def _fix_order(lanes: dict[str, list[str]], *, all_packages_acceptable: bool | None) -> list[str]:
+        return _build_recommended_fix_order(
+            lanes=lanes,
+            metadata_issues=[],
+            activity_issues=[],
+            unchecked_tasks=[],
+            needs_clarification=[],
+            missing_artifacts=[],
+            git_dirty=[],
+            path_violations=[],
+            blocked_checks=[],
+            all_packages_acceptable=all_packages_acceptable,
+        )
+    def test_without_provenance_the_lane_view_is_unchanged(self) -> None:
+        assert _MOVE_ALL in _fix_order({"approved": ["WP01"], "canceled": ["WP02"]}, all_packages_acceptable=None)
+
+######## C3 tests/consolidation/test_merge_target_resolution.py::::test_resolve_merge_target_branch_explicit_target_wins
+DOC: Regression: `spec-kitty merge` resolves its target from the PRIMARY meta.json.
+
+The CLI merge command and ``orchestrator-api merge-mission`` now share one
+resolver (``core.paths.resolve_merge_target_branch``). Under coordination
+topology the coord-aware read surface (the coord worktree mission dir) has no
+meta.json, so the old resolver fell back to the repo default (main) and
+``spec-kitty merge`` integrated the mission into the wrong branch. The 
+  I from pathlib import Path
+  I from specify_cli.core.paths import resolve_merge_target_branch
+  H def coord_repo(tmp_path: Path) -> Path:
+        """Coord-topology mission: primary meta sets target_branch; coord worktree has no meta."""
+        repo = tmp_path / "repo"
+        repo.mkdir()
+        _git(repo, "init", "-q", "-b", "main")
+        _git(repo, "config", "user.email", "t@example.invalid")
+        _git(repo, "config", "user.name", "Test")
+        _git(repo, "config", "commit.gpgsign", "false")
+    
+        feature_dir = repo / "kitty-specs" / MISSION_DIRNAME
+        feature_dir.mkdir(parents=True)
+        (feature_dir / "meta.json").write_text(
+            json.dumps(
+                {
+                    "mission_slug": MISSION_SLUG,
+                    "mission_id": MISSION_ID,
+                    "mid8": MID8,
+                    "coordination_branch": COORD_BRANCH,
+                    "target_branch": TARGET,
+                    "merge_target_branch": None,
+                }
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+        _git(repo, "add", "kitty-specs")
+        _git(repo, "commit", "-q", "-m", "seed mission")
+    
+def test_resolve_merge_target_branch_explicit_target_wins(coord_repo: Path) -> None:
+    branch, source = resolve_merge_target_branch(coord_repo, MISSION_DIRNAME, "release/x")
+    assert (branch, source) == ("release/x", "flag")
+
+######## C4 tests/consolidation/test_step_window_intent_proof_8030.py::::test_pending_heal_branch
+DOC: #8030 WP04: the pre-claim step windows fail closed (FR-005, FR-006, SC-002; squad S9, S10).
+
+The operator attestations run inside a step-scoped advance-intent collector
+(``executor._chains_from_reports``), and ``executor._own_moves_after_step`` adopts a branch's
+move as this process's own only when the step's chain proves it
+(``rollback.intent_chain_proves``). The coordination heal is never folded into the own moves:
+a heal that cleared its marke
+  I from pathlib import Path
+  I from specify_cli.consolidation import executor, phase_advance, phase_claim, rollback
+  I from specify_cli.consolidation.state import ConsolidationState, load_state, save_state
+)
+def test_pending_heal_branch(tmp_path: Path, marker: dict[str, str] | None, expected: str | None) -> None:
+    state = ConsolidationState(mission_id="M1", mission_slug="m", target_branch="main", wp_order=[], strategy="merge")
+    state.pending_coord_reconcile = marker
+    assert phase_claim._pending_heal_branch(state) == expected
+
+######## C5 tests/consolidation/test_late_window_base_resume.py::::test_first_run_that_integrated_nothing_starts_where_a_resume_would
+DOC: Where a resumed teardown's late window starts, and the landed-coordination ref (#7491, #4041, #4380 item 2).
+
+Mission coord-closeout-leftovers WP02. The coordination tip a verified landing covered is persisted
+with the reconciliation PASS anchor (``ConsolidationState.coord_tip_after_projection``) and recorded
+as ``refs/spec-kitty/landed-coordination/<branch>``. A ``--resume`` starts its late window there only
+when the landing is verified and the 
+  I from specify_cli.consolidation import phase_claim, phase_gate, phase_teardown, rollback
+  H class _Repo:
+        """A target branch and a coordination branch cut from it, each with its own commits."""
+    
+        def __init__(self, root: Path) -> None:
+            self.root = root
+            root.mkdir()
+            _git(root, "init", "-q", "-b", _TARGET)
+            _git(root, "config", "user.email", "t@example.com")
+            _git(root, "config", "user.name", "t")
+            _git(root, "config", "commit.gpgsign", "false")
+            self.base = _commit(root, "base.txt")
+            _git(root, "checkout", "-qb", _COORD)
+            self.pre_mutation = _commit(root, "coord-1.txt")
+            self.projected = _commit(root, "coord-2.txt")
+            self.late = _commit(root, "coord-late.txt")
+            _git(root, "checkout", "-q", _TARGET)
+            self.landing = _commit(root, "landing.txt")
+    
+        def rewrite_coordination_branch(self) -> None:
+            """Point the coordination branch at an unrelated history: the persisted tip is no longer on it."""
+            _git(self.root, "checkout", "-q", "-b", "rewritten", self.base)
+            rewritten = _commit(self.root, "rewritten.txt")
+            _git(self.root, "checkout", "-q", _TARGET)
+            _git(self.root, "branch", "-f", _COORD, rewritten)
+  H def repo(tmp_path: Path) -> _Repo:
+        return _Repo(tmp_path / "repo")
+  H def _state(repo: _Repo, *, anchor: str | None, coord_tip: str | None) -> ConsolidationState:
+        return ConsolidationState(
+            mission_id="01M7491B00000000000000000",
+            mission_slug="demo-01M7491B",
+            target_branch=_TARGET,
+            wp_order=["WP01"],
+            pre_mutation_coord_sha=repo.pre_mutation,
+            pre_mutation_coord_ref=_COORD,
+            reconciliation_passed_target_sha=anchor,
+            coord_tip_after_projection=coord_tip,
+        )
+  H def _run(
+        repo: _Repo, *, is_resume: bool, state: ConsolidationState, in_memory_tip: str | None = None, landing_tip: str | None = None, rebaselined: bool = False
+    ) -> Any:
+        return SimpleNamespace(
+            main_repo=repo.root,
+            is_resume=is_resume,
+            rebaselined_record=rebaselined,
+            state=state,
+            coord_tip_after_projection=in_memory_tip,
+            coord_landing_tip=landing_tip,
+            own_ref_advances=[],
+            coord_checkpoint=_CoordCheckpoint(ref=_COORD, sha=repo.pre_mutation),
+            lanes_manifest=SimpleNamespace(mission_branch=_COORD, target_branch=_TARGET),
+            mission_slug=state.mission_slug,
+        )
+def test_first_run_that_integrated_nothing_starts_where_a_resume_would(repo: _Repo) -> None:
+    """#7300: without a landing tip the first run takes the resume's pre-mutation base, never the live read."""
+    run = _run(repo, is_resume=False, state=_state(repo, anchor=None, coord_tip=None), in_memory_tip=repo.late)
+
+    assert phase_teardown._late_window_base(run) == repo.pre_mutation
+
+######## C6 tests/consolidation/test_executor_coverage.py::::test_render_stale_findings_all_grades
+DOC: Focused coverage for the merge executor phase helpers (mission #2057, NFR-002).
+
+Post-review note: the executor seam fell below the NFR-002 >=90% line-coverage
+bar — its error-recovery / cleanup / banner branches were exercised only through
+broad integration tests, not directly. These tests drive each phase helper with
+a real ``_MergeRunState`` and mocked git/IO boundaries so every restore-on-error,
+skip, and fail-loud branch is hit (each test fa
+  I from pathlib import Path
+  I from specify_cli.consolidation import executor as ex
+  I from specify_cli.post_merge.stale_assertions import Confidence, StaleAssertionFinding, StaleAssertionReport
+  I from specify_cli.consolidation import coord_strand, lane_cleanup, phase_advance, phase_bookkeeping, phase_claim, phase_finalize, phase_gate, phase_teardown, run_state
+  H def _finding(confidence: Confidence, *, test_line: int = 10) -> StaleAssertionFinding:
+        return StaleAssertionFinding(
+            test_file=Path("tests/test_x.py"),
+            test_line=test_line,
+            source_file=Path("src/x.py"),
+            source_line=5,
+            changed_symbol="foo",
+            confidence=confidence,
+            hint="symbol foo changed",
+        )
+def test_render_stale_findings_all_grades(tmp_path: Path) -> None:
+    """Every finding line carries its literal grade label, actionable first.
+
+    The grade is the operator's only cue to tell actionable findings from
+    noise, so ``[high]`` / ``[medium]`` / ``[low]`` / ``[info]`` must survive
+    Rich rendering verbatim (Rich parses a bare ``[high]`` as a markup tag and
+    silently drops it). Order: actionable, then the info block, then low.
+    """
+    report = StaleAssertionReport(
+        base_ref="a",
+        head_ref="HEAD",
+        repo_root=tmp_path,
+        findings=[
+            _finding("low", test_line=12),
+            _finding("info", test_line=13),
+            _finding("medium", test_line=11),
+            _finding("high", test_line=10),
+        ],
+        elapsed_seconds=0.1,
+        files_scanned=2,
+        findings_per_100_loc=1.0,
+    )
+
+    with ex.console.capture() as captured:
+        phase_finalize._render_stale_findings(report)
+    output = captured.get()
+
+    for line in ("[high] test_x.py:10", "[medium] test_x.py:11", "[info] test_x.py:13", "[low] test_x.py:12"):
+        assert line in output
+    last_actionable = max(output.index("[high] test_x.py:10"), output.index("[medium] test_x.py:11"))
+    assert last_actionable < output.index("Message-content assertions")
+    assert output.index("[info] test_x.py:13") < output.index("[low] test_x.py:12")
+
+######## C7 tests/consolidation/test_refused_seed_commit_backstop.py::TestRefusedSeedCommitBackstop::test_refused_twice_still_names_both_files
+DOC: A refused coordination seed commit stops ``consolidate`` with its real cause (#5651, FR-006).
+
+The seed commit is built at ``coordination/coord_seed.py::_commit_seed`` and runs through
+the real ``safe_commit`` door (``git commit --only`` without ``--no-verify``), so a
+``commit-msg`` hook that rejects the seed subject refuses it for real. Before the
+backstop, ``consolidate`` carried on past the refused seed and ended in the misleading
+``MERGE_UNSA
+  I import re
+  H class _Fixture:
+        repo: Path
+        coord_worktree: Path
+        hooks_dir: Path
+    
+        def install_hook(self, script: str = _REJECTING_HOOK) -> Path:
+            self.hooks_dir.mkdir(parents=True, exist_ok=True)
+            hook = self.hooks_dir / "commit-msg"
+            hook.write_text(script, encoding="utf-8")
+            hook.chmod(hook.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
+            return hook
+    
+        def remove_hook(self) -> None:
+            (self.hooks_dir / "commit-msg").unlink()
+    
+        def head(self, ref: str) -> str:
+            return _git(self.repo, "rev-parse", ref).stdout.strip()
+    
+        def refs(self) -> dict[str, str]:
+            return {ref: self.head(ref) for ref in ("main", _MISSION_BRANCH, f"kitty/mission-{_SLUG}-lane-a")}
+  H def fixture(tmp_path: Path) -> Iterator[_Fixture]:
+        yield _build_fixture(tmp_path)
+  H def _consolidate(fx: _Fixture) -> Any:
+        return _invoke_merge_cli(fx.repo, ["--mission", _SLUG, "--yes", "--allow-sparse-checkout"])
+  H def _seed_files_in_coord_worktree(fx: _Fixture) -> list[str]:
+        return [rel for rel in _SEEDED_STATUS_FILES if (fx.coord_worktree / rel).is_file()]
+    def test_refused_twice_still_names_both_files(self, fixture: _Fixture) -> None:
+        fixture.install_hook()
+        first = _consolidate(fixture)
+        second = _consolidate(fixture)
+
+        for result in (first, second):
+            output = re.sub(r"\s+", " ", result.output).strip()
+            assert result.exit_code == 1, output
+            assert f"Error code: {_REFUSED_CODE}." in output, output
+            for rel in _SEEDED_STATUS_FILES:
+                assert rel in output.replace(" ", ""), output
+        assert _seed_files_in_coord_worktree(fixture) == list(_SEEDED_STATUS_FILES)
+
+######## C8 tests/consolidation/test_in_span_intent_gate_8030.py::::test_retarget_record_commit_is_reported
+DOC: #8030 in-span intent gate: every in-span move of a run-movable branch was first reported (FR-003, FR-004, SC-003).
+
+Inside the consolidation rollback span (``executor._run_lane_based_consolidation_locked``,
+``with reporting_advance_intents(functools.partial(_note_advance_intent, run))``) every advance
+of a run-movable branch (``rollback.run_movable_branches``: the target, the Mission branch or the
+coordination branch, never a lane branch) must re
+  I from collections.abc import Callable
+  I from pathlib import Path
+  I import pytest
+  I from tests.terminus import ref_transaction_log as rtl
+  I from tests.terminus.conftest import CoordMission, blob_present_at, build_coord_mission
+  I from tests.terminus.test_target_override_recorded_target_unwritable import _check_out_override, _coord, _lanes
+  H def _consolidate(mission: CoordMission, monkeypatch: pytest.MonkeyPatch, **flags: Any) -> None:
+        monkeypatch.setenv("HOME", str(mission.home))
+        monkeypatch.chdir(mission.repo)
+        executor._run_lane_based_consolidation(mission.repo, mission.slug, push=False, delete_branch=None, remove_worktree=None, assume_yes=True, **flags)
+  H def _hooked(mission: CoordMission, tmp_path: Path) -> Path:
+        log = tmp_path / "ref-transactions.log"
+        rtl.install_ref_transaction_log(mission.repo, log)
+        return log
+  H def _assert_gate_with_floors(obs: rtl.SpanObservation, mission: CoordMission, scenario: str) -> None:
+        rtl.assert_gate(obs)
+        counts = _proven_counts(obs, mission)
+        floors = _FLOORS[scenario]
+        assert all(counts[kind] >= floor for kind, floor in floors.items()), f"{scenario}: proven moves {counts} under the floors {floors}"
+        assert all(floor >= 1 for floor in floors.values()), "every kind needs a floor of at least one proven move"
+@pytest.mark.parametrize("topology", _TOPOLOGIES)
+def test_retarget_record_commit_is_reported(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, topology: str) -> None:
+    """``--retarget`` commits the new record on the new target as the span's first mutation (#7692)."""
+    build: Callable[..., CoordMission] = _lanes if topology == "lanes" else _coord
+    mission = build(tmp_path, f"01M8030{'TU'[_TOPOLOGIES.index(topology)]}")
+    _check_out_override(mission)
+    log = _hooked(mission, tmp_path)
+    obs = rtl.observe_run(monkeypatch, log)
+
+    _consolidate(mission, monkeypatch, target_override="develop", retarget=True, retarget_reason="e2e")
+
+    mission.target_branch = "develop"
+    assert blob_present_at(mission.repo, "develop", "src/pkg/wp01.py"), "precondition: the retargeted run landed on develop"
+    (record_start, record_end) = obs.phase_windows["_phase_retarget_record"][0]
+    assert any(u.branch == "develop" and u.moves for u in rtl.read_log(log)[record_start:record_end]), "precondition: the record commit moved develop"
+    _assert_gate_with_floors(obs, mission, f"{topology}-retarget")
+
+######## C9 tests/consolidation/test_rollback_authority.py::::test_own_move_on_a_settled_branch_re_anchors
+DOC: The single rollback authority on REAL temp git repos (WP02 / T010).
+
+No git mocking. Contract guarantees (``contracts/rollback-authority.md``) covered:
+
+* G1 (never moves an unsnapshotted branch): ``test_branch_outside_snapshot_is_never_touched``
+* G2 (CAS on recorded post tip; UNCHANGED_BY_RUN; per-attempt targets):
+  ``test_cas_conflict_*``, ``test_operator_fix_between_attempts_*``,
+  ``test_restore_target_truth_table``, ``test_moved_without_re
+  I from pathlib import Path
+  I from specify_cli.consolidation.rollback import _LANE_REPORT_ONLY_REASON, BranchOutcome, BranchOutcomeKind, OwnMove, RollbackReport, _classify, begin_attempt, capture_pre_mutation_snapshot, clear_advan
+  H def _commit_on(repo: Path, branch: str, name: str) -> str:
+        """Commit on ``branch`` without disturbing the primary checkout (uses a temp worktree if needed)."""
+        if _git(repo, "rev-parse", "--abbrev-ref", "HEAD") == branch:
+            return _commit(repo, name)
+        wt = repo.parent / f"wt-{name}"
+        _git(repo, "worktree", "add", "-q", str(wt), branch)
+        try:
+            return _commit(wt, name)
+        finally:
+            _git(repo, "worktree", "remove", "--force", str(wt))
+  H def make_env(tmp_path: Path, lane_ids: list[str] | None = None, *, planning: bool = False) -> Env:
+        repo = tmp_path / "repo"
+        repo.mkdir(parents=True)
+        subprocess.run(["git", "init", "-qb", _TARGET, str(repo)], check=True)
+        for key, value in (("user.email", "t@t.com"), ("user.name", "T"), ("commit.gpgsign", "false")):
+            _git(repo, "config", key, value)
+        (repo / ".gitignore").write_text(".kittify/runtime/\n")  # as in real projects: merge state is never tracked
+        _commit(repo, "base")
+        manifest = _manifest(lane_ids or ["lane-a", "lane-b"], planning=planning)
+        _git(repo, "branch", _MISSION_BRANCH)
+        lane_branches = []
+        for lane in manifest.lanes:
+            branch = lane_created_branch(manifest, lane.lane_id)
+            if branch != _TARGET:
+                _git(repo, "branch", branch, _MISSION_BRANCH)
+                lane_branches.append(branch)
+        state = ConsolidationState(mission_id="M1", mission_slug=_SLUG, target_branch=_TARGET, wp_order=["WP01"])
+        return Env(repo, manifest, state, lane_branches)
+  H def _advance_run(env: Env) -> dict[str, str]:
+        """Simulate a consolidation attempt: advance target + mission branch, record post tips."""
+        _commit_on(env.repo, _MISSION_BRANCH, "mission-advance")
+        _commit_on(env.repo, _TARGET, "target-advance")
+        record_post_mutation_tips(env.repo, env.state)
+        return dict(env.state.post_mutation_refs)
+  H def _snapshot_and_begin(env: Env, coord_ref: str | None = None) -> dict[str, str]:
+        snap = capture_pre_mutation_snapshot(env.repo, env.state, env.manifest, coord_ref=coord_ref)
+        begin_attempt(env.repo, env.state)
+        return snap
+def test_own_move_on_a_settled_branch_re_anchors(tmp_path: Path) -> None:
+    """A settled branch's between-attempts move is the operator's (A2); this process's own move on top re-anchors."""
+    env = make_env(tmp_path)
+    _snapshot_and_begin(env)
+    _advance_run(env)
+    assert rollback_to_snapshot(env.repo, env.state, target_branch=_TARGET).fully_restored
+    operator = _commit_on(env.repo, _MISSION_BRANCH, "operator")
+    healed = _commit_on(env.repo, _MISSION_BRANCH, "heal")
+
+    assert begin_attempt(env.repo, env.state, own_moves={_MISSION_BRANCH: OwnMove(operator, healed)}) == []
+
+    assert env.state.restore_targets[_MISSION_BRANCH] == healed
+
+######## C10 tests/consolidation/test_wp_attribution.py::::test_approval_window_open_stamp_unchanged_first_claim_rule
+DOC: Tests for ``specify_cli.consolidation.wp_attribution`` (WP04, #5046).
+
+Core domain logic — tiered rigour, exhaustive git-backed tests (plan.md D-2/
+D-3; data-model.md; contracts/attribution-and-verdicts.md; research.md R-1..
+R-10). Builds throwaway repos in ``tmp_path`` with real commits; synthetic
+``StatusEvent``s use the canonical event shape with real SHAs as stamps.
+
+Window/stamp tests that need no git repo exercise ``wp_windows`` directly
+(m
+  I from specify_cli.consolidation import wp_attribution as wpa
+  I from specify_cli.status import LANE_HEAD_KEY, MIGRATION_ACTOR_PREFIX, Lane, StatusEvent, window_opener_events
+  H def _stamped(
+        counter: list[int], from_lane: Lane, to_lane: Lane, stamp: str | None, *, window: dict[str, object] | None = None, actor: str = "claude"
+    ) -> StatusEvent:
+        counter[0] += 1
+        metadata: dict[str, object] = {}
+        if stamp is not None:
+            metadata[LANE_HEAD_KEY] = stamp
+        if window is not None:
+            metadata["wp_window"] = window
+        return StatusEvent(
+            event_id=f"01M6Y84D{counter[0]:018d}",
+            mission_slug=_MISSION_SLUG,
+            wp_id="WP01",
+            from_lane=from_lane,
+            to_lane=to_lane,
+            at="2026-11-09T10:00:00+00:00",
+            actor=actor,
+            force=False,
+            execution_mode="worktree",
+            policy_metadata=metadata or None,
+        )
+def test_approval_window_open_stamp_unchanged_first_claim_rule() -> None:
+    ids = [0]
+    branch_missing = {"schema_version": 1, "gap": {"reason": "lane_branch_missing", "detail": "refs/heads/x not found"}}
+    rewound = [
+        _stamped(ids, Lane.PLANNED, Lane.BLOCKED, _OPEN_SHA_X),
+        _stamped(ids, Lane.BLOCKED, Lane.CLAIMED, _OPEN_SHA_A, window=branch_missing),
+        _stamped(ids, Lane.CLAIMED, Lane.PLANNED, _OPEN_SHA_A),
+        _stamped(ids, Lane.PLANNED, Lane.CLAIMED, _OPEN_SHA_C),
+    ]
+    # cycle=False: the first claim ever, even after a rewind, and no lane_branch_missing skip
+    assert wpa.approval_window_open_stamp(rewound, "WP01") == _OPEN_SHA_A
+    selection = window_opener_events(rewound, "WP01", cycle=False)
+    assert selection.skipped_branch_missing == 0
+    assert [event.to_lane for event in selection.candidates] == [Lane.CLAIMED, Lane.CLAIMED]
+    # an unstamped first claim is never stood in for by a later stamped one
+    unstamped_first = [_stamped(ids, Lane.PLANNED, Lane.CLAIMED, None), _stamped(ids, Lane.CLAIMED, Lane.IN_PROGRESS, _OPEN_SHA_B)]
+    assert wpa.approval_window_open_stamp(unstamped_first, "WP01") is None
+    # migration seeds and other work packages never count; no entry at all is None
+    migrated = [_stamped(ids, Lane.PLANNED, Lane.CLAIMED, _OPEN_SHA_X, actor="migration:seed"), _stamped(ids, Lane.CLAIMED, Lane.IN_PROGRESS, _OPEN_SHA_B)]
+    assert wpa.approval_window_open_stamp(migrated, "WP01") == _OPEN_SHA_B
+    assert wpa.approval_window_open_stamp(migrated, "WP02") is None

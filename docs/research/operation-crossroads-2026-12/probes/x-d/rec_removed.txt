@@ -1,0 +1,101 @@
+
+## The removed-tests record
+
+`tests/architectural/data/removed_tests.json` at `e7ad884e`.
+
+**Shape.** 1,973 records (the pull request's body says 1,939). 817 `subject_deleted`, 1,156 `retired`. Every record has `file`, `kind`, `subject`,
+`reason`; 745 name one test, 1,228 a whole file; 1,195 name the work package. 144 records are fixtures, data or package support, not tests; 9 are
+feature files. There are 547 distinct reasons, and 1,157 records share a reason with at least ten others: two sentences ("tests of the deleted governance
+package `src/charter`", "tests of the deleted doctrine offering") cover 569.
+
+**The claim made for it does not hold.** The pull request says each record names "the guarantee, its consumers and the consequence of removal". A search of the reasons for
+all three words finds **51 of 1,973 (3%)**, 42 of them from the last pre-PR review; 95 (5%) use the word "guarantee" at all. The schema has no such fields.
+A word search can miss a guarantee stated in other words; the sample of 20 below was read for that and changes the picture little.
+
+**Sample of 20** (`random.Random("20261221:removed")`, `removed_sample.json`). The removed files were read on pre-remediation `main` (`eacde182`).
+
+| # | Removed | Does the record state a guarantee? | Was one there? | Asserted now? |
+|---|---|---|---|---|
+| 1 | `charter_pack_cutover/_effective_set.py` | no | no: a measuring helper | n/a |
+| 2 | `tests/charter/__init__.py` | no | no | n/a |
+| 3 | `retrospective/test_policy.py`, non-UTF-8 charter | in part ("malformed-governance-input cases") | yes: bad bytes give a typed refusal, not a crash | not for this input; Core no longer reads it |
+| 4 | `mission_step_contracts/test_repository.py` (10 tests) | no | yes: malformed contract skipped with a warning; project override merges | replaced by a stricter rule on B1: a malformed definition is refused (`tests/next/test_mission_definition.py`) |
+| 5 | `test_load_requirement_kinds.py` (10) | no | yes: an invalid file is refused, never fallen through | not on B1; Charter has `RequirementKindsStorageTest`, which covers format, not that rule (titles read only) |
+| 6 | `test_managed_skills.py`, shared update | yes, briefly | yes: files the user wrote survive an update | yes: `tests/specify_cli/skills/test_installer.py` (`..._preserves_unknown_canonical_content` and siblings) |
+| 7, 8, 10 | three YAML fixtures | no | no | n/a |
+| 9 | `test_section_selector_graceful_degrade.py` (9) | no | yes: missing guidance is reported honestly, never invented (#3095) | not found on B1 or in Charter |
+| 11 | `test_charter_list_required_in_force_6417.py` (5) | the command, not the promise | yes: a rule the organisation requires is shown as in force | not on B1; Charter's journey 4 scenarios cover a neighbouring promise |
+| 12 | `test_heal_provenance.py` (13) | in part | yes, small: no absolute paths left in project files | no; the migration is retired |
+| 13 | architectural glossary-pack name | **yes, with consumers and consequence** | trivial | n/a |
+| 14 | `next --answer` prints one JSON document | the mechanism only | two: answering (retired by ruling) and one clean JSON document on stdout | the second, yes, elsewhere in the same file; the record does not say so |
+| 15 | `test_directive_003_implement_to_review.py` | no | no: pack content | n/a in Core |
+| 16 | RACI dimension scores | yes, that the mechanism is retired by ruling | no | n/a |
+| 17 | `test_context_token_budget.py` (22) | no | yes: over-long context is shortened predictably, with a warning | not found on B1 or in Charter |
+| 18 | `mission_loader/test_command.py` | yes, by behaviour, naming its replacement | yes: a run starts only from the recorded definition | yes: same path, six new tests |
+| 19 | `governance-in-force.feature` (3 scenarios) | **yes**, naming the promise and its new owner | yes: "the governance in force is what I chose" | not on B1; belongs to Charter |
+| 20 | `test_pack_validator.py` (44) | no | yes: schema, duplicate and dangling references are reported | not on B1; neighbouring tests exist in Charter |
+
+Reading the 20: five are support files. Of the 15 that are tests, 11 held a real guarantee (3, 4, 5, 6, 9, 11, 14, 17, 18, 19, 20) and one a small one (12); three did not (13, 15, 16).
+The record says so in usable words for 3 of those 12 (6, 18, 19) and in part for 3 more (3, 11, 12). Of the 12, three are still asserted on B1 (6, 14, 18), one by a stricter rule (4), and
+eight are not, all because the subject left Core. For two of those (9 and 17) I found no home at all.
+
+**Is it capital a successor could use as a specification?** No. It is a good *index*: complete at file level as far as I sampled, honest about kind, tied to
+work packages, and it points at `git show eacde182:<file>`, where the specification really is. As a statement of guarantees it is mostly module names. The 51
+fuller records show what it could have been. If guarantees are to be recovered, the 1,973 rows can be cut quickly: drop support files and the two mass reasons' code-shaped
+tests, then read the files that name an issue number.
+
+## Residual uncertainty
+
+- One reader, no second rating. The R/N line is the softest: C1, C6, C10, L4, O2, U5 and X7 could be argued down; C9, E1 and E10 up. Moving
+  all of them leaves the strict count at 11, because none is F.
+- "Would transfer" is a judgement. No second implementation was available to run a test against, so no transfer was demonstrated. X-B's executor would allow it: port U9, O8 and
+  a scenario feature and time it.
+- Path-based strata overlap. `tests/integration` and most of `tests/terminus`'s reach into acceptance are split between L, N, U and Z; the richest directory
+  (`tests/terminus`) fell in L, where it is 267 of 2,152 and the draw missed it. The strict share for L is therefore probably understated.
+- Test functions, not cases or run time. A parametrised table of 100 rows counts once.
+- The scenarios were read in part and counted, not run (they need a Java 25 toolchain and the pinned Gradle).
+- Neighbour sets for the breaks are selected by text search. "Caught by others" is a lower bound; "caught by nothing" holds only for the set run.
+- **Bias.** The yardstick was in my hands while classifying, so I may have found its guarantees where a test merely sits near one (toward keeping). Reading many internal tests in a row pushes the
+  other way. The removed-tests claim was checked because it was prominent; other claims in that body were not.
+
+## Reusable as they are
+
+No import of the product, checked by search; each needs at most the command name changed:
+
+| Asset | What it gives |
+|---|---|
+| `tests/scenarios/**/*.feature` and the step list in its README | 72 scenarios in the user's words; only the driver (`acceptance-jvm/.../driver`, `environment`) knows the technology. This is `assurance.md`'s separation of intent from binding, already built |
+| `tests/_support/default_mission_journey.py` | A whole Mission from `init` to a finished plan, through the CLI, nothing mocked, no `--force` |
+| `tests/integration/cli_mission_fixture_7545.py` | The same idea, smaller; checks that the tool leaves no uncommitted file |
+| `tests/_support/two_clone.py`, `git_env.py` | Two people and a remote; a clean git environment. O8's "a teammate rejected it meanwhile" rests on this |
+| `tests/terminus/kill_point_support.py` | Kills the process at a named git ref move, through a git hook the product does not know about: a real R1 probe. It imports the mission builder below |
+| `tests/_support/legacy_mission.py`, and the 13 recorded `status.events.jsonl` fixtures | Old and damaged records for E9 |
+| `tests/fixtures/mission_definitions/checks/` | A small contract-valid definition with prompts |
+| `tests/status/fsm_parity_baseline.jsonl` | 2,057 rows: from, to, circumstances, allowed, reason. Not a guarantee (nine states are not), but a ready table for a *software-delivery definition* |
+
+Reusable after replacing imports: `tests/terminus/conftest.py` and `lanes_fixture.py` (accepted, mixed and cancelled Missions on real git; `run_terminus` already runs the real CLI);
+`tests/terminus/rollback_harness.py` (ref snapshots before and after). `tests/_factories/coord_mission.py` is tied to the coordination worktree and is not worth carrying.
+
+## The three Open Packs artefacts, as applied
+
+**`test-suite-quality-assessment` (internal procedure).** What it did: "cheapest first" and "static flags are candidates, never verdicts" shaped the work, and the static scan became
+the cross-check that tightened the result. "Verify with a planted break" is its best step. I did not run its scan asset. Where it falls short for this question: it ranks the *worst* files,
+which is right for repair and wrong for an estimate, where a random draw is needed; its verdicts (KEEP, FIX, RETIRE, SPLIT-BY-KIND) ask whether a test is good for *this* code, and a test can be an excellent KEEP and worth
+nothing to a successor (all ten architectural tests). It has no verdict for "keep the sentence, rewrite the act", which was the commonest useful outcome (37 of 90), and none for "travels with the module". It covers pytest and
+JUnit but not feature files, so it would have passed over the best asset.
+
+**`delete-the-assertion-not-the-test` (tactic).** The most useful of the three. "Mine the non-obvious coverage first" is why there is a knowledge column, and that column is where most of the capital is. Where it falls short: the tactic
+keeps the *setup* and replaces the assertion. Transfer needs the reverse: keep the *assertion and the circumstance*, and discard the setup and the act. Followed literally
+it would steer someone to port fixtures. It could also have been applied to the removed-tests record: its gate asks for "a written contract-level reason", which most of the 1,973 rows do not give.
+
+**`041-tests-as-scaffold-not-friction` (directive).** Its first rule (a test that stays green when the code regresses gives no coverage) is what exposed @@041@@. The rest governs changes to living tests and gave little here. It treats red on a behaviour-neutral
+change as friction; for transfer, a replaced implementation is the largest neutral change there is, and the directive does not say that whole classes of test then end with their mechanism. Wayfinder's `assurance.md` ("Guarantees outlive
+mechanisms") does say it, and was the better guide.
+
+**Canary's finding** ("producing an assurance signal is not using it") applied directly: the removed-tests record was produced completely and described as something it is not; no test I found checks what its reasons say, only that rows exist.
+
+**Missing from all of them:** a unit for the thing worth keeping. It is a line of the form *guarantee, circumstance that broke it, boundary where it can be seen, how to break it on purpose*. A short procedure "assess a test estate for transfer" would need: a seeded draw; the F/R/N/travels-with-module verdicts; that line as its output; and a planted break per guarantee claimed.
+This is a suggestion from one use, not a tested practice.
+
+**Profiles.** `reviewer-renata` loaded from the instrument and was applied. `qa-test-designer-tessa` is not served by the released instrument without activation (`Error: profile 'qa-test-designer-tessa' is not activated`); it was read at source. It covers
+authoring linked test cases, not assessing existing ones; its one useful idea here is the link from each test to a requirement, which became the yardstick column.

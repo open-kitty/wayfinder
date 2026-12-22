@@ -1,0 +1,1358 @@
+{
+ "seed": 20261221,
+ "strata": {
+  "A architectural": {
+   "population": 2326,
+   "files": 214,
+   "mock": 166,
+   "runner": 66,
+   "sample": [
+    {
+     "file": "tests/architectural/test_no_legacy_terminology.py",
+     "cls": null,
+     "name": "test_docs_adr_exemption_is_narrow",
+     "line": 273,
+     "end": 302,
+     "marks": [
+      "architectural",
+      "docs_scoped",
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_no_dead_symbols.py",
+     "cls": null,
+     "name": "test_no_false_negative_call_accessor_detector_direct_chain",
+     "line": 1916,
+     "end": 1940,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_universe_store.py",
+     "cls": null,
+     "name": "test_invalid_record_is_replaced_by_a_fresh_collection",
+     "line": 427,
+     "end": 453,
+     "marks": [
+      "architectural",
+      "fast",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_egress_consent_boundary.py",
+     "cls": "TestAllowlistIntegrity",
+     "name": "test_allowlist_and_worklist_are_disjoint",
+     "line": 723,
+     "end": 730,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_kernel_no_charter_offering_import.py",
+     "cls": null,
+     "name": "test_kernel_holds_no_charter_or_specify_cli_vocabulary",
+     "line": 203,
+     "end": 227,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_ci_quality_path_filters.py",
+     "cls": null,
+     "name": "test_ci_router_unmatched_src_forces_run_all_not_silent_skip",
+     "line": 181,
+     "end": 194,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_ci_quality_path_filters.py",
+     "cls": null,
+     "name": "test_ci_router_docs_only_selects_zero_code_shards",
+     "line": 175,
+     "end": 178,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_dead_symbol_allowlist_loader.py",
+     "cls": null,
+     "name": "test_m12_duplicate_mapping_key_is_rejected",
+     "line": 323,
+     "end": 334,
+     "marks": [
+      "architectural",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_makefile_tier_topology.py",
+     "cls": null,
+     "name": "test_parallel_unsafe_markers_negates_exactly_stress_and_timing_live",
+     "line": 173,
+     "end": 176,
+     "marks": [
+      "architectural"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/architectural/test_write_surface_placement_guard.py",
+     "cls": null,
+     "name": "test_two_ref_partition_per_write_path",
+     "line": 297,
+     "end": 320,
+     "marks": [
+      "architectural",
+      "git_repo",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "O machine interface": {
+   "population": 355,
+   "files": 50,
+   "mock": 100,
+   "runner": 69,
+   "sample": [
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_check_prerequisites_record_analysis.py",
+     "cls": null,
+     "name": "test_record_analysis_sc005a_swallowed_exception_but_written_reports_success",
+     "line": 731,
+     "end": 752,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_single_branch_repo_root_workspace.py",
+     "cls": null,
+     "name": "test_lanes_topology_planning_wp_read_only_resolver_reports_target_branch",
+     "line": 160,
+     "end": 166,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/orchestrator_api/test_consolidate_mission_protected_target.py",
+     "cls": null,
+     "name": "test_control_unprotected_target_consolidates",
+     "line": 81,
+     "end": 90,
+     "marks": [
+      "git_repo",
+      "integration",
+      "usefixtures"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_bookkeeping_error_envelope.py",
+     "cls": null,
+     "name": "test_transition_surfaces_a_bookkeeping_error_as_a_json_envelope",
+     "line": 89,
+     "end": 119,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_single_branch_repo_root_workspace.py",
+     "cls": null,
+     "name": "test_repo_root_refusal_path_maps_invalid_wp_metadata_to_the_error_envelope",
+     "line": 178,
+     "end": 193,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/orchestrator_api/test_issue_4889_caller_independence.py",
+     "cls": "TestOrchestratorApiCallerIndependence",
+     "name": "test_destroyed_lane_refuses_via_orchestrator",
+     "line": 234,
+     "end": 270,
+     "marks": [
+      "git_repo",
+      "regression"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_consolidate_mission_other_mission_status.py",
+     "cls": null,
+     "name": "test_mission_branch_changing_another_missions_status_is_refused",
+     "line": 74,
+     "end": 84,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/orchestrator_api/test_origin_freshness_envelopes.py",
+     "cls": null,
+     "name": "test_consolidate_mission_refuses_stale_status_evidence",
+     "line": 173,
+     "end": 185,
+     "marks": [
+      "git_repo",
+      "integration",
+      "usefixtures"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/orchestrator_api/test_typed_error_fail_closed.py",
+     "cls": null,
+     "name": "test_record_analysis_empty_body_is_structured_not_bare",
+     "line": 473,
+     "end": 507,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/contract/test_orchestrator_api.py",
+     "cls": "TestMissionStateResponse",
+     "name": "test_response_contains_mission_slug",
+     "line": 88,
+     "end": 95,
+     "marks": [
+      "contract",
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "E events and store": {
+   "population": 1653,
+   "files": 135,
+   "mock": 400,
+   "runner": 99,
+   "sample": [
+    {
+     "file": "tests/specify_cli/coordination/test_phantom_fanout.py",
+     "cls": null,
+     "name": "test_coord_fallback_holds_lock_through_commit_and_restore_but_not_fanout",
+     "line": 154,
+     "end": 193,
+     "marks": [
+      "git_repo",
+      "parametrize",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/events/test_sanitizer.py",
+     "cls": null,
+     "name": "test_pii_and_timestamps_stripped_together",
+     "line": 309,
+     "end": 329,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_read_events_tolerates_decision_events.py",
+     "cls": null,
+     "name": "test_read_events_still_raises_on_malformed_lane_event",
+     "line": 169,
+     "end": 185,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_emit.py",
+     "cls": "TestPhase1CompatibilityBridge",
+     "name": "test_lane_mirror_disabled_on_invalid_meta",
+     "line": 989,
+     "end": 1001,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/coordination/test_event_prefix.py",
+     "cls": "TestMergedLogBytes",
+     "name": "test_carry_tail_appends_root_tail_byte_faithful",
+     "line": 104,
+     "end": 109,
+     "marks": [],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/events/test_decision_log.py",
+     "cls": "TestDelegation",
+     "name": "test_next_step_auto_completed_delegated",
+     "line": 71,
+     "end": 76,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/coordination/test_coord_seed.py",
+     "cls": null,
+     "name": "test_lock_reentrancy_no_deadlock",
+     "line": 391,
+     "end": 397,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_emit.py",
+     "cls": "TestReasonGuard",
+     "name": "test_in_progress_to_planned_requires_reason",
+     "line": 1531,
+     "end": 1562,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/coordination/test_commit_outcome_consumer_pin.py",
+     "cls": null,
+     "name": "test_every_helper_consumer_still_calls_its_surface_helper",
+     "line": 289,
+     "end": 291,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/coordination/test_disposable_residue.py",
+     "cls": null,
+     "name": "test_checkout_role_with_an_unreadable_registry_is_the_strictest",
+     "line": 192,
+     "end": 196,
+     "marks": [
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "S status and lifecycle": {
+   "population": 2426,
+   "files": 200,
+   "mock": 312,
+   "runner": 84,
+   "sample": [
+    {
+     "file": "tests/status/test_mission_lock_key.py",
+     "cls": null,
+     "name": "test_write_lock_on_a_bare_directory_coordination_mission_takes_the_transaction_lock_file",
+     "line": 88,
+     "end": 95,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/missions/test_planning_branch_holder.py",
+     "cls": null,
+     "name": "test_the_lookup_can_opt_out_of_root_less_discovery",
+     "line": 371,
+     "end": 385,
+     "marks": [
+      "git_repo"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_reducer.py",
+     "cls": "TestRealisticEventLog",
+     "name": "test_realistic_log_produces_expected_summary",
+     "line": 617,
+     "end": 636,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_actor_boundary_normalize.py",
+     "cls": null,
+     "name": "test_parse_agent_boundary_string_partial_segments_stay_none",
+     "line": 60,
+     "end": 68,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/missions/test_planning_branch_holder.py",
+     "cls": null,
+     "name": "test_root_less_unheld_mission_refuses_at_the_primary_read",
+     "line": 273,
+     "end": 277,
+     "marks": [
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_locking_key.py",
+     "cls": null,
+     "name": "test_transaction_lock_key_equals_its_mission_dir_name",
+     "line": 113,
+     "end": 117,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_window_opener.py",
+     "cls": null,
+     "name": "test_no_wp_window_key_is_not_recorded_gap",
+     "line": 145,
+     "end": 147,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/missions/test_bare_modern_slug_ambiguity.py",
+     "cls": null,
+     "name": "test_bare_slug_matching_one_mission_still_resolves",
+     "line": 77,
+     "end": 87,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/status/test_reconstruct_wp_view.py",
+     "cls": null,
+     "name": "test_never_reclaimed_wp_has_empty_resolved_and_populated_authored",
+     "line": 265,
+     "end": 289,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/status/test_status_readers_cross_cwd_parity.py",
+     "cls": null,
+     "name": "test_status_readers_agree_across_cwd_and_coord_state",
+     "line": 230,
+     "end": 248,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": true,
+     "runner": false
+    }
+   ]
+  },
+  "L lanes and worktrees": {
+   "population": 2152,
+   "files": 246,
+   "mock": 266,
+   "runner": 176,
+   "sample": [
+    {
+     "file": "tests/lanes/test_compute.py",
+     "cls": "TestDependenciesGrouping",
+     "name": "test_diamond_dag_keeps_middle_parallel",
+     "line": 66,
+     "end": 91,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_lane_tip.py",
+     "cls": null,
+     "name": "test_record_tip_for_wp_planning_lane_never_resolves_a_branch_name",
+     "line": 405,
+     "end": 437,
+     "marks": [
+      "git_repo",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_issue_1860_branch_identity_dual_era.py",
+     "cls": "TestManifestDiscoveryDualEra",
+     "name": "test_mid8_branch_discovered",
+     "line": 156,
+     "end": 180,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/lanes/test_lane_checkout_helper.py",
+     "cls": null,
+     "name": "test_a_sparse_pattern_list_without_the_exclusion_stays_refused",
+     "line": 371,
+     "end": 389,
+     "marks": [
+      "git_repo",
+      "integration",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_auto_rebase_record.py",
+     "cls": null,
+     "name": "test_record_write_failure_halts_and_leaves_no_unrecorded_merge",
+     "line": 210,
+     "end": 231,
+     "marks": [
+      "git_repo",
+      "parametrize"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/workspace/test_process_probe.py",
+     "cls": null,
+     "name": "test_no_paths_needs_no_scan",
+     "line": 166,
+     "end": 167,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_issue_1860_branch_identity_dual_era.py",
+     "cls": "TestRecoveryComposeDualEra",
+     "name": "test_modern_meta_drives_mid8_branch",
+     "line": 118,
+     "end": 132,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_collapse_report.py",
+     "cls": "TestCollapseReport",
+     "name": "test_to_dict_includes_all_keys",
+     "line": 99,
+     "end": 109,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/lanes/test_lane_tip_record_points.py",
+     "cls": null,
+     "name": "test_status_emit_for_review_records_tip_despite_foreign_hook",
+     "line": 481,
+     "end": 508,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/lanes/test_branch_naming_seam.py",
+     "cls": null,
+     "name": "test_lane_branch_name_nnn_plus_mid8_golden_is_idempotent",
+     "line": 444,
+     "end": 446,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "C consolidation and acceptance": {
+   "population": 4040,
+   "files": 307,
+   "mock": 1007,
+   "runner": 139,
+   "sample": [
+    {
+     "file": "tests/specify_cli/acceptance/test_acceptance_cores.py",
+     "cls": "TestEvaluateBranchGate",
+     "name": "test_target_branch_mismatch_stops",
+     "line": 595,
+     "end": 604,
+     "marks": [
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/acceptance/test_acceptance_cores.py",
+     "cls": "TestFixOrderMoveAllStep",
+     "name": "test_without_provenance_the_lane_view_is_unchanged",
+     "line": 532,
+     "end": 533,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_merge_target_resolution.py",
+     "cls": null,
+     "name": "test_resolve_merge_target_branch_explicit_target_wins",
+     "line": 96,
+     "end": 98,
+     "marks": [
+      "git_repo",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_step_window_intent_proof_8030.py",
+     "cls": null,
+     "name": "test_pending_heal_branch",
+     "line": 416,
+     "end": 419,
+     "marks": [
+      "fast",
+      "git_repo",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_late_window_base_resume.py",
+     "cls": null,
+     "name": "test_first_run_that_integrated_nothing_starts_where_a_resume_would",
+     "line": 114,
+     "end": 118,
+     "marks": [
+      "fast",
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_executor_coverage.py",
+     "cls": null,
+     "name": "test_render_stale_findings_all_grades",
+     "line": 1083,
+     "end": 1114,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_refused_seed_commit_backstop.py",
+     "cls": "TestRefusedSeedCommitBackstop",
+     "name": "test_refused_twice_still_names_both_files",
+     "line": 217,
+     "end": 228,
+     "marks": [
+      "git_repo",
+      "non_sandbox",
+      "regression",
+      "skipif"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_in_span_intent_gate_8030.py",
+     "cls": null,
+     "name": "test_retarget_record_commit_is_reported",
+     "line": 174,
+     "end": 188,
+     "marks": [
+      "git_repo",
+      "integration",
+      "parametrize",
+      "skipif",
+      "slow"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_rollback_authority.py",
+     "cls": null,
+     "name": "test_own_move_on_a_settled_branch_re_anchors",
+     "line": 1129,
+     "end": 1140,
+     "marks": [
+      "fast",
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/consolidation/test_wp_attribution.py",
+     "cls": null,
+     "name": "test_approval_window_open_stamp_unchanged_first_claim_rule",
+     "line": 1409,
+     "end": 1429,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "N next runtime and definition intake": {
+   "population": 1976,
+   "files": 198,
+   "mock": 610,
+   "runner": 110,
+   "sample": [
+    {
+     "file": "tests/runtime/test_bridge_no_compat_delegates.py",
+     "cls": null,
+     "name": "test_scan_bridge_imports_ignores_seam_and_unrelated_imports",
+     "line": 132,
+     "end": 134,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/runtime/test_analyze_step.py",
+     "cls": "TestRunOrderIsFrozen",
+     "name": "test_frozen_run_without_analyze_still_walks_tasks_to_implement",
+     "line": 420,
+     "end": 440,
+     "marks": [
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/next/test_mission_definition.py",
+     "cls": null,
+     "name": "test_a_project_supplies_a_definition_only_by_its_own_directory",
+     "line": 129,
+     "end": 134,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/runtime/test_doctor_command_file_health.py",
+     "cls": null,
+     "name": "test_globalized_project_with_empty_local_dir_is_healthy",
+     "line": 266,
+     "end": 282,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/mission_runtime/test_placement_seam_owned.py",
+     "cls": null,
+     "name": "test_tolerate_flag_none_state_still_fails_closed",
+     "line": 473,
+     "end": 483,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/next/test_engine_plan_advance.py",
+     "cls": null,
+     "name": "test_plan_advance_is_exactly_what_next_step_then_issues",
+     "line": 69,
+     "end": 76,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/runtime/test_agent_commands_scope.py",
+     "cls": null,
+     "name": "test_schema_one_stamp_forces_one_build",
+     "line": 223,
+     "end": 239,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/mission_runtime/test_package_cold_import.py",
+     "cls": null,
+     "name": "test_core_constants_reexports_the_kernel_owned_name",
+     "line": 42,
+     "end": 47,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/mission_runtime/test_coord_remedy.py",
+     "cls": null,
+     "name": "test_tracking_ref_present_skips_the_fetch_step",
+     "line": 28,
+     "end": 35,
+     "marks": [
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/next/test_runtime_bridge_unit.py",
+     "cls": "TestFullLoop",
+     "name": "test_offline_no_network",
+     "line": 647,
+     "end": 655,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "U upgrade and migration": {
+   "population": 2323,
+   "files": 207,
+   "mock": 462,
+   "runner": 136,
+   "sample": [
+    {
+     "file": "tests/specify_cli/migration/test_backfill_identity.py",
+     "cls": "TestBackfillWpIds",
+     "name": "test_no_tasks_dir",
+     "line": 226,
+     "end": 231,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/upgrade/test_version_stamp_boundary.py",
+     "cls": null,
+     "name": "test_boundary_restores_when_the_settled_outcome_failed",
+     "line": 191,
+     "end": 196,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/integration/migration/test_doctor_rebuild_derived_pin_7210.py",
+     "cls": null,
+     "name": "test_fix_rebuilds_lanes_with_the_derived_planning_commit",
+     "line": 74,
+     "end": 88,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/upgrade/test_upgrade_auto_commit_unit.py",
+     "cls": null,
+     "name": "test_commit_skipped_on_detached_head",
+     "line": 562,
+     "end": 590,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/specify_cli/compat/test_install_method.py",
+     "cls": "TestSourceBranch",
+     "name": "test_source_detected_when_package_file_under_cwd_and_pyproject_exists",
+     "line": 83,
+     "end": 100,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/compat/test_detect_runtime.py",
+     "cls": "TestDetectRuntimeNonUvToolBranch",
+     "name": "test_executable_is_sys_executable_for_non_uv_tool",
+     "line": 243,
+     "end": 252,
+     "marks": [
+      "fast",
+      "parametrize"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/upgrade/test_upgrade_worktree_selection.py",
+     "cls": null,
+     "name": "test_unknown_worktree_is_refused_before_any_write",
+     "line": 211,
+     "end": 219,
+     "marks": [
+      "git_repo",
+      "integration",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/integration/migration/test_wp03_advance_to_approval.py",
+     "cls": null,
+     "name": "test_owned_review_base_refuses_on_orphaned_pin",
+     "line": 298,
+     "end": 358,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/upgrade/test_upgrade_refuses_mission_checkout.py",
+     "cls": null,
+     "name": "test_upgrade_is_refused_where_no_review_window_would_cover_it",
+     "line": 315,
+     "end": 336,
+     "marks": [
+      "git_repo",
+      "integration",
+      "parametrize"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/upgrade/test_upgrade_carries_migration_untracks_5443.py",
+     "cls": null,
+     "name": "test_only_ignored_present_non_baseline_deletions_are_the_migrations_untracks",
+     "line": 38,
+     "end": 51,
+     "marks": [
+      "git_repo",
+      "non_sandbox",
+      "regression"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "X CLI contract and command tree": {
+   "population": 6752,
+   "files": 595,
+   "mock": 2539,
+   "runner": 1363,
+   "sample": [
+    {
+     "file": "tests/specify_cli/cli/commands/agent/test_tasks_transition_core.py",
+     "cls": null,
+     "name": "test_arbiter_persist_signal_true_ignores_issue_matrix_blocker",
+     "line": 1485,
+     "end": 1489,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/test_upgrade_command.py",
+     "cls": null,
+     "name": "test_existing_force_flag_preserved",
+     "line": 967,
+     "end": 971,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/test_decision_fresh_coord_5113.py",
+     "cls": null,
+     "name": "test_list_and_verify_never_materialize",
+     "line": 376,
+     "end": 388,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/test_doctor_workspaces_prune.py",
+     "cls": null,
+     "name": "test_unproven_only_for_the_process_probe_prints_the_manual_commands",
+     "line": 491,
+     "end": 515,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/contract/test_next_no_implicit_success.py",
+     "cls": "TestBareNextDoesNotAdvance",
+     "name": "test_bare_next_does_not_emit_mission_next_invoked",
+     "line": 79,
+     "end": 102,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/cli/test_init_backup_then_proceed.py",
+     "cls": null,
+     "name": "test_remove_init_scratch_removes_a_plain_resolver_scratch_dir",
+     "line": 289,
+     "end": 297,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/test_cutover_guard.py",
+     "cls": null,
+     "name": "test_cli_surfaces_guard_error_as_exit_one",
+     "line": 430,
+     "end": 441,
+     "marks": [
+      "fast"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/agent/test_move_task_evidence_gate.py",
+     "cls": null,
+     "name": "test_single_branch_self_approval_uses_its_alias_code",
+     "line": 303,
+     "end": 310,
+     "marks": [
+      "unit"
+     ],
+     "mock": true,
+     "runner": false
+    },
+    {
+     "file": "tests/agent/test_context_resolve_unit.py",
+     "cls": null,
+     "name": "test_context_resolve_json_envelope_on_unresolvable_mission",
+     "line": 225,
+     "end": 248,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": true,
+     "runner": true
+    },
+    {
+     "file": "tests/specify_cli/cli/commands/agent/test_verdict_attribution_4670.py",
+     "cls": null,
+     "name": "test_render_helper_bakes_agent_into_both_approve_and_reject",
+     "line": 411,
+     "end": 431,
+     "marks": [
+      "git_repo",
+      "integration",
+      "regression"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  },
+  "Z outside the nine strata": {
+   "population": 13654,
+   "files": 1082,
+   "mock": 2649,
+   "runner": 721,
+   "sample": [
+    {
+     "file": "tests/specify_cli/config/test_path_conventions_reader.py",
+     "cls": null,
+     "name": "test_section_not_a_mapping_raises",
+     "line": 69,
+     "end": 72,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/docs/test_check_spelling.py",
+     "cls": null,
+     "name": "test_us_pass_reports_prose_and_exempts_span_fence_and_anchor",
+     "line": 378,
+     "end": 380,
+     "marks": [
+      "fast",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/review/test_artifacts.py",
+     "cls": null,
+     "name": "test_terminal_lane_rejected_artifact_helper_flags_approved_or_done",
+     "line": 417,
+     "end": 436,
+     "marks": [
+      "git_repo"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/kernel/test_git_read_cache.py",
+     "cls": null,
+     "name": "test_a_compare_and_swap_update_ref_invalidates_that_ref",
+     "line": 152,
+     "end": 161,
+     "marks": [
+      "git_repo",
+      "non_sandbox"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/kernel/test_git_listing.py",
+     "cls": null,
+     "name": "test_parse_index",
+     "line": 131,
+     "end": 134,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/ci/test_release_github_distribution.py",
+     "cls": null,
+     "name": "test_the_release_is_a_draft_until_every_asset_verified",
+     "line": 83,
+     "end": 98,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/kernel/git/test_tracking_branch.py",
+     "cls": null,
+     "name": "test_owner_without_a_tracking_ref_is_none",
+     "line": 84,
+     "end": 86,
+     "marks": [
+      "git_repo",
+      "unit"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/integration/test_mission_close_discard_coord_teardown.py",
+     "cls": null,
+     "name": "test_verify_flags_stale_coordination_worktree_registration",
+     "line": 411,
+     "end": 434,
+     "marks": [
+      "git_repo",
+      "integration"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/release/test_sonar_workflow.py",
+     "cls": null,
+     "name": "test_execution_condition_reports_every_unmet_conjunct_not_merely_the_first",
+     "line": 600,
+     "end": 620,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    },
+    {
+     "file": "tests/ci/test_nightly_escalation.py",
+     "cls": null,
+     "name": "test_created_issue_body_carries_the_exact_stable_dedup_marker",
+     "line": 275,
+     "end": 278,
+     "marks": [
+      "fast"
+     ],
+     "mock": false,
+     "runner": false
+    }
+   ]
+  }
+ }
+}

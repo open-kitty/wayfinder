@@ -1,0 +1,75 @@
+## mission inquiry-01MADB3S (spec-kitty-cli version 4.0.0rc10)
+$ next 
+    {'kind': 'query', 'mission_state': 'not_started', 'preview_step': 'frame-question'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'frame-question', 'action': 'frame-question', 'step_id': 'frame-question'}
+# step frame-question: write the question, open two lines of inquiry
+$ finalize-tasks
+    {'result': 'success'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'investigate', 'action': 'investigate', 'step_id': 'investigate'}
+# step investigate
+$ move-task WP01 --to investigating
+    {'result': 'success', 'old_lane': 'proposed', 'new_lane': 'investigating'}
+$ move-task WP02 --to investigating
+    {'result': 'success', 'old_lane': 'proposed', 'new_lane': 'investigating'}
+$ move-task WP01 --to challenged
+    {'result': 'error', 'error': "guard 'evidence-cited' failed for investigating -> challenged: no evidence note for WP01"}
+$ move-task WP01 --to challenged
+    {'result': 'success', 'old_lane': 'investigating', 'new_lane': 'challenged'}
+$ move-task WP02 --to challenged
+    {'result': 'success', 'old_lane': 'investigating', 'new_lane': 'challenged'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'challenge-findings', 'action': 'challenge-findings', 'step_id': 'challenge-findings'}
+# step challenge-findings: WP01 sent back once, then accepted; WP02 refuted
+$ move-task WP01 --to accepted
+    {'result': 'error', 'error': "guard 'opposed-review-recorded' failed for challenged -> accepted: 0 opposed review(s) recorded for WP01; 1 needed"}
+$ move-task WP01 --to investigating
+    {'result': 'success', 'old_lane': 'challenged', 'new_lane': 'investigating'}
+$ move-task WP01 --to challenged
+    {'result': 'success', 'old_lane': 'investigating', 'new_lane': 'challenged'}
+$ move-task WP01 --to accepted
+    {'result': 'success', 'old_lane': 'challenged', 'new_lane': 'accepted'}
+$ move-task WP02 --to rejected
+    {'result': 'success', 'old_lane': 'challenged', 'new_lane': 'rejected'}
+$ move-task WP01 --to investigating
+    {'result': 'error', 'error': "'accepted' is terminal in lifecycle 'research-inquiry'; nothing leaves it"}
+$ move-task WP02 --to planned
+    {'error': "Invalid state 'planned'. Lifecycle 'research-inquiry' declares: proposed, investigating, challenged, accepted, rejected."}
+$ move-task WP02 --to done
+    {'error': "Invalid state 'done'. Lifecycle 'research-inquiry' declares: proposed, investigating, challenged, accepted, rejected."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'publish-findings', 'action': 'publish-findings', 'step_id': 'publish-findings'}
+# step publish-findings
+$ next --result success
+    {'kind': 'terminal', 'mission_state': 'done', 'reason': 'All mission steps completed'}
+$ next 
+    {'kind': 'query', 'mission_state': 'done'}
+# record: lane rows in status.events.jsonl
+    WP01 genesis -> proposed | by finalize-tasks
+    WP02 genesis -> proposed | by finalize-tasks
+    WP01 proposed -> investigating | by claude
+    WP02 proposed -> investigating | by claude
+    WP01 investigating -> challenged | by claude
+    WP02 investigating -> challenged | by claude
+    WP01 challenged -> investigating | by claude
+    WP01 investigating -> challenged | by claude
+    WP01 challenged -> accepted | by codex
+    WP02 challenged -> rejected | by codex
+# snapshot
+    lanes {'WP01': 'accepted', 'WP02': 'rejected'}
+    summary {'approved': 0, 'blocked': 0, 'canceled': 0, 'claimed': 0, 'done': 0, 'for_review': 0, 'in_progress': 0, 'in_review': 0, 'planned': 0}
+# board
+                                  Kanban Board                                  
+┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ 📋 Planned    ┃ 🔄 Doing      ┃ 👀 For Review ┃ 👍 Approved   ┃ ✅ Done      ┃
+┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ 0 WPs         │ 0 WPs         │ 0 WPs         │ 0 WPs         │ 0 WPs        │
+└───────────────┴───────────────┴───────────────┴───────────────┴──────────────┘
+
+╭────────────────────────────────── Summary ───────────────────────────────────╮
+# agent status validate
+  - Event 01MADB41E8H6QQFTC04PG62J2Y: illegal transition genesis -> proposed
+  - Event 01MADB41N5GT206NSRTSH7A4D3: illegal transition genesis -> proposed
+
+Result: FAIL

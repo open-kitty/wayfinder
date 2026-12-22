@@ -1,0 +1,5 @@
+# Inventory the liability
+
+List every place the mechanism lives and every party that relies on it.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

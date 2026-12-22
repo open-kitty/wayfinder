@@ -1,0 +1,22 @@
+$ spec-kitty orchestrator-api start-implementation --mission 099-orchestrator-e2e --wp WP01 --actor spec-kitty-orchestrator --policy {"orchestrator_id": "probe", "orchestra 
+  rc 0 {"contract_version": "1.40.0", "command": "orchestrator-api.start-implementation", "timestamp": "2026-12-21T21:35:24.706117+00:00", "correlation_id": "corr-69829cbfdd384ac9bf1f96e493f5066e", "success": true, "error_code": null, "data": {"mission_slug": "099-orchestrator-e2e", "mission_number": 99, "mission_type": "software-dev", "wp_id": "WP01", "from_lane": "planned", "to_lane": "in_progress", "workspace_path": "/tm
+$ spec-kitty agent tasks mark-status T001 --status done --mission 099-orchestrator-e2e --json 
+  rc 0 {"results": [{"id": "T001", "outcome": "updated", "format": "checkbox", "message": "Recorded done for T001 in WP01."}], 
+$ spec-kitty orchestrator-api transition --mission 099-orchestrator-e2e --wp WP01 --actor spec-kitty-orchestrator --policy {"orchestrator_id": "probe", "orchestrator_versio 
+  rc 0 {"contract_version": "1.40.0", "command": "orchestrator-api.transition", "timestamp": "2026-12-21T21:35:42.037483+00:00", "correlation_id": "corr-da9649742b3e49eebe08d55f0110cec6", "success": true, "error_code": null, "data": {"mission_slug": "099-orchestrator-e2e", "mission_number": 99, "mission_type": "software-dev", "wp_id": "WP01", "from_lane": "in_progress", "to_lane": "for_review", "policy_metadata_recorded": t
+$ spec-kitty orchestrator-api start-review --mission 099-orchestrator-e2e --wp WP01 --actor spec-kitty-orchestrator --policy {"orchestrator_id": "probe", "orchestrator_vers 
+  rc 0 {"contract_version": "1.40.0", "command": "orchestrator-api.start-review", "timestamp": "2026-12-21T21:35:48.478735+00:00", "correlation_id": "corr-a484b63c96144d53a57f652614efc60d", "success": true, "error_code": null, "data": {"mission_slug": "099-orchestrator-e2e", "mission_number": 99, "mission_type": "software-dev", "wp_id": "WP01", "from_lane": "for_review", "to_lane": "in_review", "prompt_path": "/tmp/claude-0
+$ spec-kitty orchestrator-api mission-state --mission 099-orchestrator-e2e 
+  rc 0 {"contract_version": "1.40.0", "command": "orchestrator-api.mission-state", "timestamp": "2026-12-21T21:35:55.903888+00:00", "correlation_id": "corr-63cbdcc6f6804b60afadc6fd770b98db", "success": true, "error_code": null, "data": {"mission_slug": "099-orchestrator-e2e", "mission_number": 99, "mission_type": "software-dev", "summary": {"planned": 0, "claimed": 0, "in_progress": 0, "for_review": 0, "in_review": 1, "approved": 0, "done": 0, "blocked": 0, "canceled": 0}, "work_packages": [{"wp_id": "WP01", "lane": "in_review", "dependencies": [], "last_actor": null}]}}
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/prep/orch-scratch/b1/../venv/bin/python -m spec_kitty_orchestrator.cli.main orchestrate --mission 099-orchestrator-e2e  
+  rc 1 Host contract version: 1.40.0 Starting orchestration for mis
+  tail: Host contract version: 1.40.0
+Starting orchestration for mission 099-orchestrator-e2e
+  Run ID: 1448fd42b59348d9bd4f716a8481040b
+  Impl agents: ['claude-code']
+  Max concurrent: 1
+Orchestration error: Orchestration stalled: no schedulable or resumable work 
+packages and nothing in flight. Stuck WPs: WP01(lane=in_review)
+2026-12-21 21:36:02,509 INFO spec_kitty_orchestrator.loop: Orchestration loop started for mission '099-orchestrator-e2e'
+
+LANE in_review

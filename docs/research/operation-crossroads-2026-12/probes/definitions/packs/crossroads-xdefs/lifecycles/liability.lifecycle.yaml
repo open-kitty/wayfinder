@@ -1,0 +1,43 @@
+schema_version: '1.0'
+id: liability
+title: Liability under retirement
+description: A liability is identified, its guarantees are characterised, and it is then removed and its absence
+  verified, or deliberately retained with a recorded reason.
+initial: identified
+states:
+- id: identified
+  title: Identified
+- id: characterised
+  title: Characterised
+  description: Its guarantees are stated, each kept or dropped.
+- id: removed
+  title: Removed
+  description: Removed; its absence is not yet demonstrated.
+- id: absent
+  title: Absent
+  description: Its absence is demonstrated.
+  terminal: true
+- id: retained
+  title: Retained
+  description: Kept on purpose, with a reason.
+  terminal: true
+transitions:
+- from: identified
+  to: characterised
+  event: characterise
+- from: characterised
+  to: removed
+  event: remove
+  guard:
+  - ref: kept-guarantees-covered
+- from: characterised
+  to: retained
+  event: retain
+- from: removed
+  to: absent
+  event: verify_absent
+  guard:
+  - ref: absence-demonstrated
+- from: removed
+  to: characterised
+  event: residue_found

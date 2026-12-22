@@ -1,0 +1,193 @@
+# Operation Crossroads — briefs for the post-merge code traces (commission §3 and §4)
+
+Written before the merge, so the traces can start as soon as the baseline exists. Each
+tracer reads the common brief (`../delegate-common.md`), this page's "For every lane", and
+its own lane. The baseline path and revision are given in the launch message.
+
+## For every lane
+
+**The baseline** is Core `main` at the revision that contains Saving Grace, checked out
+read-only at the path the launch message names. `core-rc9` (released RC9, `5876f31f`) and
+`spec-kitty` (pre-remediation main, `eacde182`) are there for comparison: say where
+behaviour differs between the three "wherever consequential" (commission §2), and do not
+describe RC9 or pre-remediation behaviour as if it were the surviving implementation.
+
+**Method.** Trace journeys through the code, from the entry point a user or agent actually
+calls to the effect on disk, "rather than relying exclusively on documentation, directory
+names, class names or test counts" (commission §3). For each capability in your lane:
+
+1. Name the journey step that exercises it. The journeys are the eight recovered from
+   recorded instances in `../u1/01-journeys.md`; the scripted RC9 runs are in
+   `../prep/05-rc9-journeys.md` and `../journeys/` (their own J-numbers; say which you mean).
+2. Follow the call path and cite it: `path::qualified_name` plus a short quoted string,
+   line number as a convenience, at the baseline revision.
+3. State the guarantee the code actually provides, and to whom. Distinguish what is enforced
+   (a refusal, a lock, an atomic write) from what is advised (a message, a doc).
+4. Classify each element under the Architect's five headings (read
+   `../dispositions-2026-12-21.md` and `../u1/03-needs-and-minimum-semantics.md` first; the
+   latter is the yardstick, with its review beside it in `../u1/04-opposed-review.md`):
+   **intended domain semantics** (which need S0–S22 or E1–E8 it meets), **legitimate
+   specialised behaviour** (real for software delivery or another kind of undertaking; a
+   definition or a capability could carry it), **incidental implementation assumption**
+   (give the literal: a step id, a lane name, a Mission Type id, a branch arrangement),
+   **actual contractual or operational guarantee** (who relies on it, and what keeps it
+   true), or it touches an **unresolved requirement** (U-1 to U-10: say which answer the
+   code has silently chosen). Ask the yardstick's four questions (its section 8) of each.
+5. Run it where running is cheap and decides something: the journey scripts take the CLI
+   from `SK=`; a build of the baseline is installed in its own virtualenv at the path the
+   launch message names. Label every claim [Run], [Read] or [Inferred].
+
+**For each significant capability or asset, fill the commission's §4 card**, briefly and
+with evidence, not adjectives:
+
+| Field | What to write |
+|---|---|
+| Purpose | What it is for, in one sentence that does not name a module |
+| Guarantees still relevant | Which guarantee of `../u1/03-needs-and-minimum-semantics.md` section 6 it serves, or another you can source (the provisional list G1–G12 in `../prep/01-prior-art.md` §3(c) is a cross-check) |
+| Evidence of actual utility | A journey that needs it, a failure it prevented, a test that proves it, or recorded use: `../u1/02-recorded-use.md` counts what 1,062 Missions and 749 requested Ops actually used (moves, forces and their reasons, rework, dependencies, evidence attached). "None found" is an answer |
+| Architectural fit | Against the intended model (Keystone D8; ADR-0007; ADR-0008's substance): fits, fits after change, contradicts |
+| Dependencies and coupling | What it imports and what imports it (measure the import closure; do not guess from directory names) |
+| Retention and adaptation cost | What would have to change for it to serve a definition-driven executor; size the change by sites touched |
+| Extraction feasibility | Could it be used outside this package? What would come with it? Say "not tried" unless you tried |
+| Consequence of retirement | What a user loses; which guarantee lapses; what would have to exist instead |
+
+Consider capital of every kind the commission lists: production code, algorithms,
+contracts, domain knowledge (including knowledge that exists only as a comment, a test
+name or a refusal message), user journeys, fixtures, behavioural tests, documentation and
+operational experience (what the code learned the hard way: look at the issue numbers and
+incident notes cited in comments and test names).
+
+**Do not assign final dispositions.** Give a candidate disposition per asset in
+Wayfinder's vocabulary (retain, adapt, compose, extract, replace, introduce, retire) with
+the strongest argument against it. The synthesis assigns them after both advocates have
+argued.
+
+**Traps** (read `../prep/01-prior-art.md` §5 before you start): "lane" means both a
+work-package state and a worktree group; Clockwork's statements about the Saving Grace
+lane are about `059b20c3` and several are stale; restate mechanisms as guarantees before
+judging them (T12); naming a step `implement` is not a declaration (T17).
+
+**Output**: `../post-merge/trace-<lane>.md`, with: the journeys traced; the capability
+map (generic / specialised, with literals); the §4 cards; the checklist items from
+`../prep/01-prior-art.md` §4 and `../prep/04-supplying-side.md` (checklist for the
+post-merge tracers) that fall in your lane, each marked confirmed / changed / not checked
+at the baseline; what you did not cover; your Open Packs note.
+
+## Lane 1 — interaction surface and definition intake
+
+Commission §3 items: CLI and native agent interaction capabilities; Undertaking and
+Mission Type interpretation; Charter consumption.
+
+- The command surface as an agent meets it: the CLI tree, generated per-harness commands
+  and skills, `dispatch` and the Op record, `next`, the prompts a step emits, what is
+  delivered natively to which harness. What of it is a general way to put work and
+  guidance in front of a performer, and what is the software-development script.
+- How a definition gets in: explicit supply when ungoverned, the Charter client when
+  governed; validation and refusal (the closed-world reader; duplicates; unsupported
+  fields); what is recorded at creation (identity, digest, provenance); what is re-read
+  later from mutable files; drift.
+- The three provider situations (none established / responds / unavailable) traced through
+  one creating operation and one progressing operation; what `on_unavailable` does.
+- Every literal Mission Type id and step id in the surviving source, classified by what it
+  triggers (supplying-side checklist items 1, 2, 3, 8, 9, 10, 11).
+- Requirement kinds: where keyed on the type id (Core issue #8389).
+
+## Lane 2 — progression, lifecycle and decomposition
+
+Commission §3 items: execution and progression machinery; work-package lifecycles; work
+decomposition and dependency management. This lane carries §5A.
+
+- The `next` loop end to end: planner, decision mapping, guards, what makes a step
+  "iterate work packages", how the run advances and ends. Is the loop generic and the
+  table specific, or is the sequence in the loop?
+- The work-package state machine: where states, moves and guards live; whether reachable
+  as data; the built-in guard checks and whether they are a registry; the one gate
+  binding; force and override recording; review, rework and approval; the
+  review-independence rule (it refused an Orchestrator-driven Mission on RC9: see
+  `../prep/03-orchestration.md`).
+- Count, by module, every site that names a state, a lane, a step id or a type id (grep
+  and AST). This count is the input to experiment X-A; make it reproducible (keep the
+  script).
+- Decomposition: how work packages come to exist, the dependency graph, readiness, the
+  #8382 path through `blocked`, subtasks, requirement mapping.
+- Apply Common Ground's four separations (`../prep/01-prior-art.md` §1.10): accepting a
+  new definition vs executing it; configuring steps vs deriving progression; exposing
+  lifecycle abstractions vs interpreting transitions; accepting state names vs using them
+  throughout the journey.
+- Supplying-side checklist items 4, 5, 6, 7, 18.
+
+## Lane 3 — operational state, Events, continuity and recovery
+
+Commission §3 items: operational state and continuity; integration with the Events
+ledger; recovery, salvage and migration. This lane carries §5C.
+
+- Where state lives and which copy is authoritative: the status event log, derived views,
+  the Op store, the run state of `next`, metadata files. Who writes each, under what lock,
+  with what atomicity; what is reconstructable from the record alone and whether
+  reconstruction needs the definition.
+- Each `spec_kitty_events` import classified (vocabulary, legality, fold, step-named
+  events, neutral, decisions); where legality is decided twice; who sets `force`; whether
+  the JVM write or read service is bound on any surviving path; offline operation.
+- Reconciliation and exceptional corrections: doctor, repair, rematerialise, dup-key
+  repair, event-log merge on consolidation, fork detection.
+- Recovery after interruption (journey J6 on the baseline), salvage of an in-flight
+  Mission without a recorded definition (J7), the upgrade and migration runners: what
+  each guarantees, and what knowledge of past formats they hold that exists nowhere else.
+- Supplying-side checklist items 12–17, 19, 20.
+
+## Lane 4 — places to work, incorporation, composition and verification
+
+Commission §3 items: repository, workspace and worktree management; product composition
+and distribution; useful verification and qualification infrastructure.
+
+- Workspaces: lanes as worktree groups, allocation, ownership, the coordination branch and
+  write seams, commit routing, custody of a contribution, teardown. Which of this serves
+  "a place to work, isolation available not default" for any undertaking, and which
+  assumes a code branch per work package.
+- Incorporation: accept, consolidate, merge, post-merge, archive and reclaim; the
+  gate-before-mutate and rollback behaviour; what is checked before anything is changed.
+  The consolidation package is the largest survivor (about 40,000 lines): say what it
+  knows.
+- Product composition and distribution: packaging, the Charter service pin and vendoring,
+  the JVM journey, what the spec-kitty repository does as aggregator as distinct from
+  Core's executor (ADR-0011, proposed).
+- Verification assets: this lane only maps the estate (what kinds of tests exist, at which
+  boundary, with which fixtures, how long they take, what the architecture and contract
+  tests pin). The sampled classification is experiment X-D, run separately.
+
+## Added 21 December, after the Architect's dispositions
+
+- The assessment is made against the journey-derived needs (`../u1/`), not against the
+  incumbent's own categories and not against the provisional yardstick alone.
+- "Do not redesign or implement the successor FSM during this assessment": a tracer
+  describes and classifies. It proposes no design. Candidate dispositions are per
+  capability and asset; "the system is not the asset; it is the current arrangement of
+  assets".
+- The unavailable-provider behaviour is decided for 4.0 (`on_unavailable: report` stays,
+  explicitly transitional; the discrepancy with Keystone D7 is recorded). Describe what
+  the code does; do not list it as an open defect.
+- The Orchestrator guide is corrected by Saving Grace in closeout; check what the merged
+  guide says.
+- Lanes and worktrees: on released RC9 a two-package Mission settled to one branch with no
+  worktree; `../prep/05-rc9-journeys.md` has a lanes-topology variant (J1L, J6L) if its
+  sections exist. Say what makes the difference on the baseline.
+
+## Added 21 December (later), after the Root Dispatcher's note
+
+Read the note in `../dispositions-2026-12-21.md` (its last section).
+
+- **Lane 3 carries a further question** (the note's item 4): "Assess the FSM–Events
+  entanglement and what it means for 4.0 readiness, as recommendations to the Operator."
+  Describe exactly where Core's state machine and Events' vocabulary, edge tables and
+  folds depend on each other on the merged baseline (who imports what, who validates
+  what, what breaks on either side if the other changes its lane list), what a user of
+  4.0.0 can and cannot do because of it (a Mission Type with its own lifecycle; reading
+  an existing log after either side moves), and what would have to be true for it not to
+  bind later work. State observations; the lead writes any recommendation. This adds no
+  release condition and the tracer proposes none.
+- **All lanes:** direction relayed on 21 December, to check the code against: work in
+  flight keeps its recorded definition and the lifecycles it references, and an
+  authorised move to another definition is possible if integrity is preserved; for
+  executable assets, registration, adoption, trust, authorisation and execution are
+  distinct, and the outcomes unavailable, unauthorised, failed and passed are kept
+  apart. Say what the code does today for each (yardstick rows E8, S21, S17a).

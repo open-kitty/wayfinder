@@ -1,0 +1,19 @@
+Personal names are replaced by labels in these files
+
+Wayfinder records name roles, not people. Four people appear by name in the committed
+history these scripts read, as the actor who accepted or overrode something. In this
+published copy they are "maintainer-1" to "maintainer-4", in the order of how often each
+accepted a Mission.
+
+Where the replacement was made:
+- trans.py: the set HUMAN, which lists the actor strings counted as a person. It held the
+  four names (one in two spellings, one also in a short form).
+- guards.py and forcecode.py: one alternative in a regular expression each, matching a
+  maintainer's name in the free-text reason of a forced move.
+- q123.out: the list of top `accepted_by` values.
+
+The figures in the record came from runs that used the names as they stand in the
+repositories. Run as published against those repositories, the three scripts would no
+longer match those names, so the counts that depend on them (moves by a person; forces
+that cite a person's authority) would come out lower. No other output file lists a name.
+The repositories themselves are public and unchanged.

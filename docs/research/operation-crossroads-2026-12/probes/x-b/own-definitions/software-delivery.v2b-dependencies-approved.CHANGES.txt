@@ -1,0 +1,4 @@
+Own copy of ../definitions/resolved/software-delivery.definition.json. Changes, all in the extension layer:
+- progression.unit_paced: ADDED [[implement, review]]
+- decomposition.dependencies_from (prose): REMOVED
+- decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}

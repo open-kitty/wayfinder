@@ -1,0 +1,1374 @@
+=== a-straight:software-delivery
+as written, the definition is REFUSED at establishment:
+  ! extension content this executor cannot interpret: decomposition.dependencies_from, decomposition.initial_state_recorded_by
+the operator accepts those keys explicitly as uninterpreted: ['decomposition.dependencies_from', 'decomposition.initial_state_recorded_by']
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+contract content this spike does not read: ['mission_type.on_demand_steps', 'mission_type.path_conventions', 'mission_type.requires_substantive_spec', 'steps[].substeps']
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+facts by kind: {'established': 1, 'guard_evaluated': 12, 'outcome': 1, 'performed': 6, 'transition': 23}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/a-straight__software-delivery/record.jsonl
+
+=== a-straight:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+contract content this spike does not read: ['mission_type.path_conventions']
+  [frame-question] agent:rita: framed the question and opened L1, L2
+  [frame-question] recorded line of inquiry(s): L1, L2
+  [frame-question] fulfilled and quiet -> investigate
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+facts by kind: {'established': 1, 'guard_evaluated': 4, 'outcome': 1, 'performed': 2, 'transition': 13}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/a-straight__architectural-research/record.jsonl
+
+=== a-straight:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+contract content this spike does not read: ['mission_type.path_conventions']
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+facts by kind: {'established': 1, 'guard_evaluated': 4, 'outcome': 1, 'performed': 1, 'transition': 13}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/a-straight__retirement/record.jsonl
+
+=== b-loop:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+  [frame-question] agent:rita: framed the question and opened L1, L2
+  [frame-question] recorded line of inquiry(s): L1, L2
+  [frame-question] fulfilled and quiet -> investigate
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1 needs more evidence
+  [challenge-findings]   move L1 -> investigating: ok unit=L1, from=challenged, to=investigating, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> investigate
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+steps entered, in order: ['frame-question', 'investigate', 'challenge-findings', 'investigate', 'challenge-findings', 'publish-findings', 'end']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/b-loop__architectural-research/record.jsonl
+
+=== b-loop:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: fail (L1 is still present: ['src/shared.py: LEGACY_L1'])
+  [qualify-absence]   move L1 -> characterised: ok unit=L1, from=removed, to=characterised, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+steps entered, in order: ['inventory', 'characterise-guarantees', 'remove', 'qualify-absence', 'characterise-guarantees', 'remove', 'qualify-absence', 'end']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/b-loop__retirement/record.jsonl
+
+=== b2-residue-adds-a-unit:retirement
+the absence check finds residue AND a liability nobody inventoried (L3), as the definition's
+'units_may_be_added_by_steps' allows. As written:
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: fail (L1 is still present: ['src/shared.py: LEGACY_L1'])
+  [qualify-absence]   move L1 -> characterised: ok unit=L1, from=removed, to=characterised, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] recorded liability(s): L3
+stopped: stuck
+  ! REFUSED [step_unfulfilled] step 'qualify-absence': not every liability is in ['absent', 'retained', 'characterised']: {'L3': 'identified'}
+  ! L1 is 'characterised'; step 'qualify-absence' declares no move from it
+  ! L3 is 'identified'; step 'qualify-absence' declares no move from it
+state from the record: step='qualify-absence' units={'L1': 'characterised', 'L2': 'absent', 'L3': 'identified'} outcome=None unit_outcomes={'L2': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/b2-residue-adds-a-unit__retirement/record.jsonl
+=== b2-residue-adds-a-unit:retirement-amended
+own copy, one change: 'identified' added to qualify-absence.completes_when.work_units_in
+established xb-retirement on definition retirement digest 4ab5dfb5f74e; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: fail (L1 is still present: ['src/shared.py: LEGACY_L1'])
+  [qualify-absence]   move L1 -> characterised: ok unit=L1, from=removed, to=characterised, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] recorded liability(s): L3
+  [qualify-absence] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L3 -> characterised: ok unit=L3, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L3 in (stub) .places/L3
+  [remove]   move L3 -> removed: ok unit=L3, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L3: pass (L3: none of 1 pattern(s) found)
+  [qualify-absence]   move L3 -> absent: ok unit=L3, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent', 'L3': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete', 'L3': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/b2-residue-adds-a-unit__retirement-amended/record.jsonl
+
+=== c-guard:software-delivery
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: REFUSED [guard_fail] guard 'spec-kitty-pre-review': WP01.ok missing or lacks ''
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: REFUSED [guard_fail] guard 'spec-kitty-pre-review': WP02.ok missing or lacks ''
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+guard evaluations in the record that did not pass, and the next evaluation of the same guard:
+  unit:WP01 spec-kitty-pre-review: fail (WP01.ok missing or lacks '') -> then pass
+  unit:WP02 spec-kitty-pre-review: fail (WP02.ok missing or lacks '') -> then pass
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/c-guard__software-delivery/record.jsonl
+
+=== c-guard:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+  [frame-question] agent:rita: framed the question and opened L1, L2
+  [frame-question] recorded line of inquiry(s): L1, L2
+  [frame-question] fulfilled and quiet -> investigate
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 WITHOUT a source
+  [investigate]   move L1 -> challenged: REFUSED [guard_fail] guard 'evidence-cited': evidence note for L1 cites no source
+  [investigate] agent:rita: evidence note for L2 WITHOUT a source
+  [investigate]   move L2 -> challenged: REFUSED [guard_fail] guard 'evidence-cited': evidence note for L2 cites no source
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+guard evaluations in the record that did not pass, and the next evaluation of the same guard:
+  unit:L1 evidence-cited: fail (evidence note for L1 cites no source) -> then pass
+  unit:L2 evidence-cited: fail (evidence note for L2 cites no source) -> then pass
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/c-guard__architectural-research/record.jsonl
+
+=== c-guard:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: REFUSED [guard_fail] guard 'kept-guarantees-covered': L1: kept guarantee(s) without a check: ['guarantee: keep login still works']
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: REFUSED [guard_fail] guard 'kept-guarantees-covered': L2: kept guarantee(s) without a check: ['guarantee: keep login still works']
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+guard evaluations in the record that did not pass, and the next evaluation of the same guard:
+  unit:L1 kept-guarantees-covered: fail (L1: kept guarantee(s) without a check: ['guarantee: keep login still works']) -> then pass
+  unit:L2 kept-guarantees-covered: fail (L2: kept guarantee(s) without a check: ['guarantee: keep login still works']) -> then pass
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/c-guard__retirement/record.jsonl
+
+=== c2-pack-code-not-granted:architectural-research
+the host does NOT grant execution of pack-supplied guard code
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+  [frame-question] agent:rita: framed the question and opened L1, L2
+  [frame-question] recorded line of inquiry(s): L1, L2
+  [frame-question] fulfilled and quiet -> investigate
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: REFUSED [guard_unavailable] guard 'evidence-cited': guard 'evidence-cited' is implemented by pack-supplied code (evidence_cited_guard.py); this host has not granted pack code execution
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: REFUSED [guard_unavailable] guard 'evidence-cited': guard 'evidence-cited' is implemented by pack-supplied code (evidence_cited_guard.py); this host has not granted pack code execution
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: REFUSED [guard_unavailable] guard 'evidence-cited': guard 'evidence-cited' is implemented by pack-supplied code (evidence_cited_guard.py); this host has not granted pack code execution
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: REFUSED [guard_unavailable] guard 'evidence-cited': guard 'evidence-cited' is implemented by pack-supplied code (evidence_cited_guard.py); this host has not granted pack code execution
+stopped: stuck
+  ! REFUSED [step_unfulfilled] step 'investigate': not every line of inquiry is in ['challenged', 'accepted', 'rejected']: {'L1': 'investigating', 'L2': 'investigating'}
+state from the record: step='investigate' units={'L1': 'investigating', 'L2': 'investigating'} outcome=None
+the same record, resumed by a host that grants it:
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/c2-pack-code-not-granted__architectural-research/record.jsonl
+
+=== c2-pack-code-not-granted:retirement
+the host does NOT grant execution of pack-supplied guard code
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: REFUSED [guard_unavailable] guard 'kept-guarantees-covered': guard 'kept-guarantees-covered' is implemented by pack-supplied code (kept_guarantees_guard.py); this host has not granted pack code execution
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: REFUSED [guard_unavailable] guard 'kept-guarantees-covered': guard 'kept-guarantees-covered' is implemented by pack-supplied code (kept_guarantees_guard.py); this host has not granted pack code execution
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: REFUSED [guard_unavailable] guard 'kept-guarantees-covered': guard 'kept-guarantees-covered' is implemented by pack-supplied code (kept_guarantees_guard.py); this host has not granted pack code execution
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: REFUSED [guard_unavailable] guard 'kept-guarantees-covered': guard 'kept-guarantees-covered' is implemented by pack-supplied code (kept_guarantees_guard.py); this host has not granted pack code execution
+stopped: stuck
+  ! REFUSED [step_unfulfilled] step 'remove': not every liability is in ['removed', 'retained', 'absent']: {'L1': 'characterised', 'L2': 'characterised'}
+state from the record: step='remove' units={'L1': 'characterised', 'L2': 'characterised'} outcome=None
+the same record, resumed by a host that grants it:
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/c2-pack-code-not-granted__retirement/record.jsonl
+
+=== d-illegal:software-delivery
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+state from the record: step='implement' units={'WP01': 'planned', 'WP02': 'planned'} outcome=None
+request (a state the lifecycle does not have): WP01 'planned' -> 'no-such-state': REFUSED [undeclared_state] 'no-such-state' is not a state of the recorded lifecycle
+request (a unit that is not recorded): no-such-unit 'planned' -> 'planned': REFUSED [unknown_unit] no work package 'no-such-unit' is recorded
+request (a transition the lifecycle does not have): WP01 'planned' -> 'in_progress': REFUSED [undeclared_transition] the recorded lifecycle has no transition 'planned' -> 'in_progress'
+request (a declared transition that this step does not perform): WP01 'planned' -> 'blocked': REFUSED [not_this_step] step 'implement' does not perform 'planned' -> 'blocked'
+transitions recorded by those requests: 0; refusals recorded: 4
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/d-illegal__software-delivery/record.jsonl
+
+=== d-illegal:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+state from the record: step='investigate' units={'L1': 'proposed', 'L2': 'proposed'} outcome=None
+request (a state the lifecycle does not have): L1 'proposed' -> 'no-such-state': REFUSED [undeclared_state] 'no-such-state' is not a state of the recorded lifecycle
+request (a unit that is not recorded): no-such-unit 'proposed' -> 'proposed': REFUSED [unknown_unit] no line of inquiry 'no-such-unit' is recorded
+request (a transition the lifecycle does not have): L1 'proposed' -> 'challenged': REFUSED [undeclared_transition] the recorded lifecycle has no transition 'proposed' -> 'challenged'
+transitions recorded by those requests: 0; refusals recorded: 3
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/d-illegal__architectural-research/record.jsonl
+
+=== d-illegal:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+state from the record: step='characterise-guarantees' units={'L1': 'identified', 'L2': 'identified'} outcome=None
+request (a state the lifecycle does not have): L1 'identified' -> 'no-such-state': REFUSED [undeclared_state] 'no-such-state' is not a state of the recorded lifecycle
+request (a unit that is not recorded): no-such-unit 'identified' -> 'identified': REFUSED [unknown_unit] no liability 'no-such-unit' is recorded
+request (a transition the lifecycle does not have): L1 'identified' -> 'removed': REFUSED [undeclared_transition] the recorded lifecycle has no transition 'identified' -> 'removed'
+transitions recorded by those requests: 0; refusals recorded: 3
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/d-illegal__retirement/record.jsonl
+
+=== e-override:software-delivery
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+WP01 is 'planned'; the lifecycle has no transition to 'done'
+plain request: REFUSED [undeclared_transition] the recorded lifecycle has no transition 'planned' -> 'done'
+override by an actor without authority: REFUSED [not_authorised] agent:someone does not hold authority 'architect' with this host
+override without a reason: REFUSED [no_reason] an override needs a stated reason
+override by the architect, with a reason: ok unit=WP01, from=planned, to=done, exceptional=True
+in the record:
+  decision by human:architect: {"authority": "architect", "decision": "override", "reason": "superseded by a ruling outside this undertaking", "scope": {"from": "planned", "to": "done", "unit": "WP01"}, "sets_aside": [{"code": "undeclared_transition", "reason": "the recorded lifecycle has no transition 'planned' -> 'done'"}]}
+  transition 'planned' -> 'done' by human:architect, exceptional=True, caused_by = that decision: True
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/e-override__software-delivery/record.jsonl
+
+=== e-override:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+L1 is 'proposed'; the lifecycle has no transition to 'accepted'
+plain request: REFUSED [undeclared_transition] the recorded lifecycle has no transition 'proposed' -> 'accepted'
+override by an actor without authority: REFUSED [not_authorised] agent:someone does not hold authority 'architect' with this host
+override without a reason: REFUSED [no_reason] an override needs a stated reason
+override by the architect, with a reason: ok unit=L1, from=proposed, to=accepted, exceptional=True
+in the record:
+  decision by human:architect: {"authority": "architect", "decision": "override", "reason": "superseded by a ruling outside this undertaking", "scope": {"from": "proposed", "to": "accepted", "unit": "L1"}, "sets_aside": [{"code": "undeclared_transition", "reason": "the recorded lifecycle has no transition 'proposed' -> 'accepted'"}]}
+  transition 'proposed' -> 'accepted' by human:architect, exceptional=True, caused_by = that decision: True
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/e-override__architectural-research/record.jsonl
+
+=== e-override:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+L1 is 'identified'; the lifecycle has no transition to 'absent'
+plain request: REFUSED [undeclared_transition] the recorded lifecycle has no transition 'identified' -> 'absent'
+override by an actor without authority: REFUSED [not_authorised] agent:someone does not hold authority 'architect' with this host
+override without a reason: REFUSED [no_reason] an override needs a stated reason
+override by the architect, with a reason: ok unit=L1, from=identified, to=absent, exceptional=True
+in the record:
+  decision by human:architect: {"authority": "architect", "decision": "override", "reason": "superseded by a ruling outside this undertaking", "scope": {"from": "identified", "to": "absent", "unit": "L1"}, "sets_aside": [{"code": "undeclared_transition", "reason": "the recorded lifecycle has no transition 'identified' -> 'absent'"}]}
+  transition 'identified' -> 'absent' by human:architect, exceptional=True, caused_by = that decision: True
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (REFUSED [conditions_unmet] guard 'absence-demonstrated' does not hold now for 'L1': fail: L1 is still present: ['src/l1.py: LEGACY_L1', 'src/shared.py: LEGACY_L1'])
+stopped: conditions_unmet
+  ! REFUSED [conditions_unmet] guard 'absence-demonstrated' does not hold now for 'L1': fail: L1 is still present: ['src/l1.py: LEGACY_L1', 'src/shared.py: LEGACY_L1']
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome=None unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/e-override__retirement/record.jsonl
+
+=== e2-close-by-decision:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+state from the record: step='challenge-findings' units={'L1': 'challenged', 'L2': 'challenged'} outcome=None
+close with an outcome the definition does not declare: REFUSED [undeclared_outcome] 'merged' is not an outcome the recorded definition declares
+close as 'inconclusive' by the architect: ok outcome=inconclusive
+a later move: REFUSED [finished] the undertaking is closed with outcome 'inconclusive'
+state from the record: step='challenge-findings' units={'L1': 'challenged', 'L2': 'challenged'} outcome='inconclusive'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/e2-close-by-decision__architectural-research/record.jsonl
+
+=== f-interrupt:software-delivery
+=== f-interrupt:software-delivery-reference
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__software-delivery-reference/record.jsonl
+reference run (never interrupted) recorded 23 transitions
+=== f-interrupt:software-delivery
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+!! process killed inside the performer at implement/WP01/in_progress (side effect written, nothing reported back)
+process 1 exit code: 17 (17 = killed inside the performer); nothing survives it but the record (12 transitions) and the work directory
+=== f-interrupt:software-delivery
+a new process resumed from the record alone: step='implement' units={'WP01': 'in_progress', 'WP02': 'in_progress'}
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+process 2 exit code: 0
+interrupted+resumed transitions == reference transitions, in order: True (23 vs 23)
+=== f-interrupt:software-delivery
+a new process resumed from the record alone: step='end' units={'WP01': 'done', 'WP02': 'done'}
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+running a third process on the closed record changed the record: False
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__software-delivery/record.jsonl
+
+=== f-interrupt:architectural-research
+=== f-interrupt:architectural-research-reference
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__architectural-research-reference/record.jsonl
+reference run (never interrupted) recorded 17 transitions
+=== f-interrupt:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+!! process killed inside the performer at investigate/L1/investigating (side effect written, nothing reported back)
+process 1 exit code: 17 (17 = killed inside the performer); nothing survives it but the record (6 transitions) and the work directory
+=== f-interrupt:architectural-research
+a new process resumed from the record alone: step='investigate' units={'L1': 'investigating', 'L2': 'investigating'}
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1 needs more evidence
+  [challenge-findings]   move L1 -> investigating: ok unit=L1, from=challenged, to=investigating, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> investigate
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+process 2 exit code: 0
+interrupted+resumed transitions == reference transitions, in order: True (17 vs 17)
+=== f-interrupt:architectural-research
+a new process resumed from the record alone: step='end' units={'L1': 'accepted', 'L2': 'rejected'}
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+running a third process on the closed record changed the record: False
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__architectural-research/record.jsonl
+
+=== f-interrupt:retirement
+=== f-interrupt:retirement-reference
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__retirement-reference/record.jsonl
+reference run (never interrupted) recorded 18 transitions
+=== f-interrupt:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+!! process killed inside the performer at remove/L1/characterised (side effect written, nothing reported back)
+process 1 exit code: 17 (17 = killed inside the performer); nothing survives it but the record (7 transitions) and the work directory
+=== f-interrupt:retirement
+a new process resumed from the record alone: step='remove' units={'L1': 'characterised', 'L2': 'characterised'}
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: fail (L1 is still present: ['src/shared.py: LEGACY_L1'])
+  [qualify-absence]   move L1 -> characterised: ok unit=L1, from=removed, to=characterised, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+process 2 exit code: 0
+interrupted+resumed transitions == reference transitions, in order: True (18 vs 18)
+=== f-interrupt:retirement
+a new process resumed from the record alone: step='end' units={'L1': 'absent', 'L2': 'absent'}
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+running a third process on the closed record changed the record: False
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/f-interrupt__retirement/record.jsonl
+
+=== g-definition-continuity:software-delivery
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+stopped: tick_limit
+the definition's source file is now edited: the transition to 'canceled' is dropped, a state is renamed, the outcome is changed
+resume reports: recorded digest bb80a7dbb166, source digest now 6bfdd5638994; 3 difference(s):
+  ~ /contract/lifecycles/work-package/states[8]/id: recorded 'canceled', current 'canceled-renamed'
+  ~ /contract/lifecycles/work-package/transitions: recorded [{'event': 'claim', 'from': 'planned', 'guard': [{'ref': 'dependency-ready'}], 'to': 'claimed'}, {'event': 'start'
+  ~ /extension/completion/outcome_when_met: recorded 'merged', current 'something-else'
+the run continues on the recorded definition:
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+definition digests referenced by the facts of this record: ['bb80a7dbb166']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/g-definition-continuity__software-delivery/record.jsonl
+
+=== g-definition-continuity:architectural-research
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+  [frame-question] agent:rita: framed the question and opened L1, L2
+  [frame-question] recorded line of inquiry(s): L1, L2
+  [frame-question] fulfilled and quiet -> investigate
+  [investigate] agent:rita
+  [investigate]   move L1 -> investigating: ok unit=L1, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita
+  [investigate]   move L2 -> investigating: ok unit=L2, from=proposed, to=investigating, exceptional=False
+  [investigate] agent:rita: evidence note for L1 with a source
+  [investigate]   move L1 -> challenged: ok unit=L1, from=investigating, to=challenged, exceptional=False
+  [investigate] agent:rita: evidence note for L2 with a source
+  [investigate]   move L2 -> challenged: ok unit=L2, from=investigating, to=challenged, exceptional=False
+  [investigate] fulfilled and quiet -> challenge-findings
+stopped: tick_limit
+the definition's source file is now edited: the transition to 'rejected' is dropped, a state is renamed, the outcome is changed
+resume reports: recorded digest 1f1dcd748ea4, source digest now 59198a2ecd1e; 3 difference(s):
+  ~ /contract/lifecycles/research-inquiry/states[4]/id: recorded 'rejected', current 'rejected-renamed'
+  ~ /contract/lifecycles/research-inquiry/transitions: recorded [{'event': 'start', 'from': 'proposed', 'to': 'investigating'}, {'event': 'out_of_scope', 'from': 'proposed', 
+  ~ /extension/completion/outcome_when_met: recorded 'published', current 'something-else'
+the run continues on the recorded definition:
+  [challenge-findings] agent:otto: L1: sufficient
+  [challenge-findings]   move L1 -> accepted: ok unit=L1, from=challenged, to=accepted, exceptional=False
+  [challenge-findings] agent:otto: L2: refuted
+  [challenge-findings]   move L2 -> rejected: ok unit=L2, from=challenged, to=rejected, exceptional=False
+  [challenge-findings] fulfilled and quiet -> publish-findings
+  [publish-findings] agent:rita: findings published
+  [publish-findings] fulfilled and quiet -> end (ok outcome=published)
+stopped: closed; outcome: published
+state from the record: step='end' units={'L1': 'accepted', 'L2': 'rejected'} outcome='published' unit_outcomes={'L1': 'complete', 'L2': 'complete-negative'}
+definition digests referenced by the facts of this record: ['1f1dcd748ea4']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/g-definition-continuity__architectural-research/record.jsonl
+
+=== g-definition-continuity:retirement
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+  [remove] agent:ian: removed L1 in (stub) .places/L1
+  [remove]   move L1 -> removed: ok unit=L1, from=characterised, to=removed, exceptional=False
+  [remove] agent:ian: removed L2 in (stub) .places/L2
+  [remove]   move L2 -> removed: ok unit=L2, from=characterised, to=removed, exceptional=False
+stopped: tick_limit
+the definition's source file is now edited: the transition to 'characterised' is dropped, a state is renamed, the outcome is changed
+resume reports: recorded digest 7cb9661bf5c1, source digest now 67e6affd2534; 3 difference(s):
+  ~ /contract/lifecycles/liability/states[4]/id: recorded 'retained', current 'retained-renamed'
+  ~ /contract/lifecycles/liability/transitions: recorded [{'event': 'characterise', 'from': 'identified', 'to': 'characterised'}, {'event': 'remove', 'from': 'characterised',
+  ~ /extension/completion/outcome_when_met: recorded {'if_any_work_unit_in': {'retained': 'partly-retained'}, 'otherwise': 'liability-absent'}, current 'something-else'
+the run continues on the recorded definition:
+  [remove] fulfilled and quiet -> qualify-absence
+  [qualify-absence] ran absence-demonstrated for L1: pass (L1: none of 1 pattern(s) found)
+  [qualify-absence]   move L1 -> absent: ok unit=L1, from=removed, to=absent, exceptional=False
+  [qualify-absence] ran absence-demonstrated for L2: pass (L2: none of 1 pattern(s) found)
+  [qualify-absence]   move L2 -> absent: ok unit=L2, from=removed, to=absent, exceptional=False
+  [qualify-absence] tool:absence-runner: absence report written
+  [qualify-absence] fulfilled and quiet -> end (ok outcome=liability-absent)
+stopped: closed; outcome: liability-absent
+state from the record: step='end' units={'L1': 'absent', 'L2': 'absent'} outcome='liability-absent' unit_outcomes={'L1': 'complete', 'L2': 'complete'}
+definition digests referenced by the facts of this record: ['7cb9661bf5c1']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/g-definition-continuity__retirement/record.jsonl
+
+=== h-record-breaks:base
+established xb-architectural-research on definition architectural-research digest 1f1dcd748ea4; first step 'frame-question'
+state from the record: step='challenge-findings' units={'L1': 'challenged', 'L2': 'challenged'} outcome=None
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__base/record.jsonl
+=== h-record-breaks:missing-predecessor
+line 7 (unit:L1 'proposed' -> 'investigating') is removed from the record
+  ledger reports line 7: missing_predecessor: the fact it follows (7b4ddcc02e98) is not in the record
+  ledger reports line 9: discontinuous: unit:L1: fact says 'investigating' -> 'challenged' but the state in force is 'proposed'; dropped
+  states the ledger holds in force: {'unit:L1': 'proposed', 'unit:L2': 'challenged'}
+  a further append: REFUSED by the ledger [record_damaged] line 7: missing_predecessor: the fact it follows (7b4ddcc02e98) is not in the record
+stopped: record_inconsistent
+  ! line 7: missing_predecessor: the fact it follows (7b4ddcc02e98) is not in the record
+  ! line 9: discontinuous: unit:L1: fact says 'investigating' -> 'challenged' but the state in force is 'proposed'; dropped
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__missing-predecessor/record.jsonl
+=== h-record-breaks:torn-tail
+the last line is cut short, as after a crash in mid-write
+  ledger reports line 13: torn_tail: the last write did not finish
+  states the ledger holds in force: {'unit:L1': 'challenged', 'unit:L2': 'challenged'}
+  a further append: REFUSED by the ledger [record_damaged] line 13: torn_tail: the last write did not finish
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__torn-tail/record.jsonl
+=== h-record-breaks:competing-writes
+two writers both saw unit:L1 in 'challenged'. Sequentially, through the ledger's append (the states written are nonsense on purpose: the ledger does not ask whether a move is legal):
+  writer one: 'challenged' -> 'anything-at-all': accepted
+  writer two: 'challenged' -> 'something-else': REFUSED by the ledger [discontinuous] unit:L1: the state in force is 'anything-at-all', not 'challenged'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__competing-writes/record.jsonl
+=== h-record-breaks:competing-writes-raced
+the same two writes racing past the check (no lock exists; forged here with the file primitive):
+  ledger reports line 15: fork: written against an earlier view of the record (saw line 13, not line 14)
+  ledger reports line 15: competing: unit:L1: fact says 'challenged' -> 'right' but the state in force is 'left'; dropped
+  states the ledger holds in force: {'unit:L1': 'left', 'unit:L2': 'challenged'}
+  a further append: accepted
+stopped: record_inconsistent
+  ! line 15: fork: written against an earlier view of the record (saw line 13, not line 14)
+  ! line 15: competing: unit:L1: fact says 'challenged' -> 'right' but the state in force is 'left'; dropped
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__competing-writes-raced/record.jsonl
+=== h-record-breaks:duplicate
+the last line and line 7 are appended again (a replayed delivery)
+  ledger reports line 14: duplicate: same fact as line 13; applied once
+  ledger reports line 15: duplicate: same fact as line 7; applied once
+  states the ledger holds in force: {'unit:L1': 'challenged', 'unit:L2': 'challenged'}
+  a further append: accepted
+  transitions applied: 9 (base: 9)
+  the executor carries on: stopped=closed, outcome='published'
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/h-record-breaks__duplicate/record.jsonl
+
+=== i-dependencies:software-delivery-as-written
+WP02's front matter says dependencies: [WP01]. The definition states this only in prose
+('dependencies_from') and through a `builtin:` guard with no supplied implementation.
+Host reading 1: a dependency is ready when it is 'done'.
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+stopped: stuck
+  ! REFUSED [step_unfulfilled] step 'implement': not every work package is in ['for_review', 'in_review', 'approved', 'done', 'canceled']: {'WP02': 'planned'}
+  ! WP01 is 'for_review'; step 'implement' declares no move from it
+state from the record: step='implement' units={'WP01': 'for_review', 'WP02': 'planned'} outcome=None
+asking anyway: REFUSED [guard_fail] guard 'dependency-ready': waiting on {'WP01': 'for_review'}; this host counts ['done'] as ready
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/i-dependencies__software-delivery-as-written/record.jsonl
+=== i-dependencies:software-delivery-host-reading-2
+Host reading 2: a dependency is ready once it has been handed to review or later.
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+order of claims and hand-offs: ['WP01:claimed', 'WP01:for_review', 'WP02:claimed', 'WP02:for_review']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/i-dependencies__software-delivery-host-reading-2/record.jsonl
+
+=== j-rework:software-delivery-as-written
+the reviewer requests changes once on each work package (a declared move of the review step)
+established xb-software-delivery on definition software-delivery digest bb80a7dbb166; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex: WP01: changes requested
+  [review]   move WP01 -> in_progress: ok unit=WP01, from=in_review, to=in_progress, exceptional=False
+  [review] agent:rex: WP02: changes requested
+  [review]   move WP02 -> in_progress: ok unit=WP02, from=in_review, to=in_progress, exceptional=False
+stopped: stuck
+  ! REFUSED [step_unfulfilled] step 'review': not every work package is in ['approved', 'done', 'canceled']: {'WP01': 'in_progress', 'WP02': 'in_progress'}
+  ! WP01 is 'in_progress'; step 'review' declares no move from it
+  ! WP02 is 'in_progress'; step 'review' declares no move from it
+state from the record: step='review' units={'WP01': 'in_progress', 'WP02': 'in_progress'} outcome=None
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/j-rework__software-delivery-as-written/record.jsonl
+
+=== k-capability-missing:retirement
+the host offers no isolated place to work, which one step's action declares it needs
+established xb-retirement on definition retirement digest 7cb9661bf5c1; first step 'inventory'
+  [inventory] agent:ray: inventoried L1, L2
+  [inventory] recorded liability(s): L1, L2
+  [inventory] fulfilled and quiet -> characterise-guarantees
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L1 -> characterised: ok unit=L1, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] agent:ada
+  [characterise-guarantees]   move L2 -> characterised: ok unit=L2, from=identified, to=characterised, exceptional=False
+  [characterise-guarantees] fulfilled and quiet -> remove
+stopped: refused
+  ! REFUSED [capability_missing] step 'remove' needs capabilities this host does not offer: ['isolated-workspace']
+state from the record: step='remove' units={'L1': 'characterised', 'L2': 'characterised'} outcome=None
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/k-capability-missing__retirement/record.jsonl
+
+=== l-rework-v2a:software-delivery-own-copy
+own copy of the control, one step position kept; changes:
+  * progression.transitions: ADDED {from: review, to: implement, event: changes_requested, when: {any_work_unit_in: ['planned', 'claimed', 'in_progress', 'blocked']}}
+  * progression.transitions[review -> accept]: ADDED when: {work_units_in: [approved, done, canceled]}
+  * steps.review.completes_when.work_units_in: ADDED in_progress, planned
+established xb-software-delivery on definition software-delivery digest c3dab5b83c63; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex: WP01: changes requested
+  [review]   move WP01 -> in_progress: ok unit=WP01, from=in_review, to=in_progress, exceptional=False
+  [review] agent:rex: WP02: changes requested
+  [review]   move WP02 -> in_progress: ok unit=WP02, from=in_review, to=in_progress, exceptional=False
+  [review] fulfilled and quiet -> implement
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'review', 'implement', 'review', 'accept', 'end']
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/l-rework-v2a__software-delivery-own-copy/record.jsonl
+
+=== m-declared-dependencies:software-delivery-own-copy-approved
+own copy: v2a plus a declared dependency statement, satisfied in ['approved', 'done']; further changes:
+  * decomposition.dependencies_from (prose): REMOVED
+  * decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}
+  * steps.implement.completes_when: work_units_in RENAMED work_units_in_or_waiting (same states)
+  * steps.accept.completes_when.work_units_in: ADDED planned
+  * progression.transitions[review -> implement].when: any_work_unit_in RENAMED any_ready_work_unit_in
+  * progression.transitions[review -> accept].when: work_units_in RENAMED work_units_in_or_waiting
+  * progression.transitions[accept -> end]: ADDED when: {work_units_in: [done, canceled]}
+  * progression.transitions: ADDED {from: accept, to: implement, event: next_wave, when: {any_work_unit_in: [planned]}}
+established xb-software-delivery on definition software-delivery digest 78ae2e80f45b; first step 'discovery'
+on entering 'implement', before anyone asks for anything: waiting_on={'WP02': ['WP01']} available_moves={'WP01': ['claimed'], 'WP02': []}
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'review', 'implement', 'review', 'accept', 'end']
+order of claims, approvals and completions: ['WP01:claimed', 'WP01:approved', 'WP02:claimed', 'WP02:approved', 'WP01:done', 'WP02:done']
+refusals recorded in the whole run: 0
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/m-declared-dependencies__software-delivery-own-copy-approved/record.jsonl
+=== m-declared-dependencies:software-delivery-own-copy-done
+own copy: v2a plus a declared dependency statement, satisfied in ['done']; further changes:
+  * decomposition.dependencies_from (prose): REMOVED
+  * decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['done']}
+  * steps.implement.completes_when: work_units_in RENAMED work_units_in_or_waiting (same states)
+  * steps.accept.completes_when.work_units_in: ADDED planned
+  * progression.transitions[review -> implement].when: any_work_unit_in RENAMED any_ready_work_unit_in
+  * progression.transitions[review -> accept].when: work_units_in RENAMED work_units_in_or_waiting
+  * progression.transitions[accept -> end]: ADDED when: {work_units_in: [done, canceled]}
+  * progression.transitions: ADDED {from: accept, to: implement, event: next_wave, when: {any_work_unit_in: [planned]}}
+established xb-software-delivery on definition software-delivery digest a33053ff37ff; first step 'discovery'
+on entering 'implement', before anyone asks for anything: waiting_on={'WP02': ['WP01']} available_moves={'WP01': ['claimed'], 'WP02': []}
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'review', 'accept', 'implement', 'review', 'accept', 'end']
+order of claims, approvals and completions: ['WP01:claimed', 'WP01:approved', 'WP01:done', 'WP02:claimed', 'WP02:approved', 'WP02:done']
+refusals recorded in the whole run: 0
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/m-declared-dependencies__software-delivery-own-copy-done/record.jsonl
+=== m-declared-dependencies:software-delivery-own-copy-approved-with-rework
+own copy: v2a plus a declared dependency statement, satisfied in ['approved', 'done']; further changes:
+  * decomposition.dependencies_from (prose): REMOVED
+  * decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}
+  * steps.implement.completes_when: work_units_in RENAMED work_units_in_or_waiting (same states)
+  * steps.accept.completes_when.work_units_in: ADDED planned
+  * progression.transitions[review -> implement].when: any_work_unit_in RENAMED any_ready_work_unit_in
+  * progression.transitions[review -> accept].when: work_units_in RENAMED work_units_in_or_waiting
+  * progression.transitions[accept -> end]: ADDED when: {work_units_in: [done, canceled]}
+  * progression.transitions: ADDED {from: accept, to: implement, event: next_wave, when: {any_work_unit_in: [planned]}}
+established xb-software-delivery on definition software-delivery digest 78ae2e80f45b; first step 'discovery'
+on entering 'implement', before anyone asks for anything: waiting_on={'WP02': ['WP01']} available_moves={'WP01': ['claimed'], 'WP02': []}
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex: WP01: changes requested
+  [review]   move WP01 -> in_progress: ok unit=WP01, from=in_review, to=in_progress, exceptional=False
+  [review] fulfilled and quiet -> implement
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex: WP02: changes requested
+  [review]   move WP02 -> in_progress: ok unit=WP02, from=in_review, to=in_progress, exceptional=False
+  [review] fulfilled and quiet -> implement
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] fulfilled and quiet -> review
+  [review] agent:rex
+  [review]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [review] agent:rex
+  [review]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [review] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'review', 'implement', 'review', 'implement', 'review', 'implement', 'review', 'accept', 'end']
+order of claims, approvals and completions: ['WP01:claimed', 'WP01:approved', 'WP02:claimed', 'WP02:approved', 'WP01:done', 'WP02:done']
+refusals recorded in the whole run: 0
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/m-declared-dependencies__software-delivery-own-copy-approved-with-rework/record.jsonl
+=== m-declared-dependencies:software-delivery-own-copy-cycle
+WP01 says it depends on WP02 and WP02 on WP01
+established xb-software-delivery on definition software-delivery digest a33053ff37ff; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+stopped: refused
+  ! REFUSED [units_refused] units not recorded: the declared dependencies form a cycle: WP01 -> WP02 -> WP01
+state from the record: step='tasks' units={} outcome=None
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/m-declared-dependencies__software-delivery-own-copy-cycle/record.jsonl
+
+=== n-per-unit-position-v2b:software-delivery-own-copy-rework
+own copy of the control; two steps share one position and each unit keeps its own pace; changes:
+  * progression.unit_paced: ADDED [[implement, review]]
+  * decomposition.dependencies_from (prose): REMOVED
+  * decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}
+established xb-software-delivery on definition software-delivery digest 4d3613fb8928; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex: WP01: changes requested
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=in_review, to=in_progress, exceptional=False
+  [implement] agent:rex: WP02: changes requested
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=in_review, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [implement] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'accept', 'end']
+unit moves, each with the step that performed it: ['WP01:claimed@implement', 'WP02:claimed@implement', 'WP01:in_progress@implement', 'WP02:in_progress@implement', 'WP01:for_review@implement', 'WP02:for_review@implement', 'WP01:in_review@review', 'WP02:in_review@review', 'WP01:in_progress@review', 'WP02:in_progress@review', 'WP01:for_review@implement', 'WP02:for_review@implement', 'WP01:in_review@review', 'WP02:in_review@review', 'WP01:approved@review', 'WP02:approved@review', 'WP01:done@accept', 'WP02:done@accept']
+refusals recorded in the whole run: 0
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/n-per-unit-position-v2b__software-delivery-own-copy-rework/record.jsonl
+=== n-per-unit-position-v2b:software-delivery-own-copy-rework-and-dependency
+own copy of the control; two steps share one position and each unit keeps its own pace; changes:
+  * progression.unit_paced: ADDED [[implement, review]]
+  * decomposition.dependencies_from (prose): REMOVED
+  * decomposition.dependencies: ADDED {unit_field: dependencies, satisfied_in: ['approved', 'done']}
+established xb-software-delivery on definition software-delivery digest 4d3613fb8928; first step 'discovery'
+  [discovery] human:pat: discovery: nothing to write
+  [discovery] fulfilled and quiet -> specify
+  [specify] human:pat: specify written
+  [specify] fulfilled and quiet -> plan
+  [plan] human:pat: plan written
+  [plan] fulfilled and quiet -> tasks
+  [tasks] human:pat: two work packages written
+  [tasks] recorded work package(s): WP01, WP02
+  [tasks] fulfilled and quiet -> analyze
+  [analyze] human:pat: analyze: nothing to write
+  [analyze] fulfilled and quiet -> implement
+  [implement] agent:ivy
+  [implement]   move WP01 -> claimed: ok unit=WP01, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex: WP01: changes requested
+  [implement]   move WP01 -> in_progress: ok unit=WP01, from=in_review, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP01 built in (stub) .places/WP01
+  [implement]   move WP01 -> for_review: ok unit=WP01, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> in_review: ok unit=WP01, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP01 -> approved: ok unit=WP01, from=in_review, to=approved, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> claimed: ok unit=WP02, from=planned, to=claimed, exceptional=False
+  [implement] agent:ivy
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=claimed, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex: WP02: changes requested
+  [implement]   move WP02 -> in_progress: ok unit=WP02, from=in_review, to=in_progress, exceptional=False
+  [implement] agent:ivy: WP02 built in (stub) .places/WP02
+  [implement]   move WP02 -> for_review: ok unit=WP02, from=in_progress, to=for_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> in_review: ok unit=WP02, from=for_review, to=in_review, exceptional=False
+  [implement] agent:rex
+  [implement]   move WP02 -> approved: ok unit=WP02, from=in_review, to=approved, exceptional=False
+  [implement] fulfilled and quiet -> accept
+  [accept] human:pat: accepted and consolidated (stub)
+  [accept]   move WP01 -> done: ok unit=WP01, from=approved, to=done, exceptional=False
+  [accept]   move WP02 -> done: ok unit=WP02, from=approved, to=done, exceptional=False
+  [accept] fulfilled and quiet -> end (ok outcome=merged)
+stopped: closed; outcome: merged
+state from the record: step='end' units={'WP01': 'done', 'WP02': 'done'} outcome='merged' unit_outcomes={'WP01': 'complete', 'WP02': 'complete'}
+steps entered, in order: ['discovery', 'specify', 'plan', 'tasks', 'analyze', 'implement', 'accept', 'end']
+unit moves, each with the step that performed it: ['WP01:claimed@implement', 'WP01:in_progress@implement', 'WP01:for_review@implement', 'WP01:in_review@review', 'WP01:in_progress@review', 'WP01:for_review@implement', 'WP01:in_review@review', 'WP01:approved@review', 'WP02:claimed@implement', 'WP02:in_progress@implement', 'WP02:for_review@implement', 'WP02:in_review@review', 'WP02:in_progress@review', 'WP02:for_review@implement', 'WP02:in_review@review', 'WP02:approved@review', 'WP01:done@accept', 'WP02:done@accept']
+refusals recorded in the whole run: 0
+record: /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-b/runs/n-per-unit-position-v2b__software-delivery-own-copy-rework-and-dependency/record.jsonl
+

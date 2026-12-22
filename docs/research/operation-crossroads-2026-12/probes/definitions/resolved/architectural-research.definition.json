@@ -1,0 +1,433 @@
+{
+  "x_schema": "crossroads-resolved-definition/0",
+  "id": "architectural-research",
+  "provenance": {
+    "contract": "Charter contract-packs 0.1.0-rc.4 pack format; validated with pack-doctor 0.1.0-rc.7",
+    "open_packs_source_revision": null
+  },
+  "contract": {
+    "mission_type": {
+      "schema_version": "1.0",
+      "id": "architectural-research",
+      "title": "Architectural research",
+      "description": "Frame a question, investigate it, challenge the findings and publish them once they hold.",
+      "path_conventions": {
+        "workspace": "research/",
+        "deliverables": "research/findings/"
+      },
+      "expected_output_artifacts": [
+        {
+          "artifact_key": "output.findings.published",
+          "artifact_class": "output",
+          "path_pattern": "research/findings/README.md",
+          "blocking": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "frame-question",
+          "title": "Frame the question",
+          "description": "State the question, what would answer it, and the lines of inquiry to open.",
+          "role": "researcher",
+          "prompt_path": "steps/frame-question.prompt.md",
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "input.question.framed",
+              "artifact_class": "input",
+              "path_pattern": "research/question.md",
+              "blocking": true
+            },
+            {
+              "artifact_key": "output.inquiries.per_line",
+              "artifact_class": "output",
+              "path_pattern": "research/inquiries/*.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "investigate",
+          "title": "Investigate",
+          "description": "Gather evidence for each open line of inquiry and record what it shows, with sources.",
+          "role": "researcher",
+          "prompt_path": "steps/investigate.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "input.question.framed",
+              "path_pattern": "research/question.md",
+              "blocking": true
+            }
+          ],
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "evidence.inquiry.notes",
+              "artifact_class": "evidence",
+              "path_pattern": "research/evidence/*.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "challenge-findings",
+          "title": "Challenge the findings",
+          "description": "An opposed reviewer attacks each finding; each line is sent back, accepted or rejected.",
+          "role": "reviewer",
+          "prompt_path": "steps/challenge-findings.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "evidence.inquiry.notes",
+              "path_pattern": "research/evidence/*.md",
+              "blocking": true
+            }
+          ],
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "evidence.challenge.reviews",
+              "artifact_class": "evidence",
+              "path_pattern": "research/challenges/*/*.review.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "publish-findings",
+          "title": "Publish the findings",
+          "description": "Write up what held and what did not, with the uncertainty that remains.",
+          "role": "researcher",
+          "prompt_path": "steps/publish-findings.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "evidence.challenge.reviews",
+              "path_pattern": "research/challenges/*/*.review.md",
+              "blocking": true
+            }
+          ],
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "output.findings.published",
+              "artifact_class": "output",
+              "path_pattern": "research/findings/README.md",
+              "blocking": true
+            }
+          ]
+        }
+      ]
+    },
+    "lifecycles": {
+      "research-inquiry": {
+        "schema_version": "1.0",
+        "id": "research-inquiry",
+        "title": "Research line of inquiry",
+        "description": "The states a line of inquiry moves through: it is investigated, challenged, and sent back for more evidence until it is accepted or rejected.",
+        "initial": "proposed",
+        "states": [
+          {
+            "id": "proposed",
+            "title": "Proposed"
+          },
+          {
+            "id": "investigating",
+            "title": "Investigating",
+            "description": "Evidence is being gathered."
+          },
+          {
+            "id": "challenged",
+            "title": "Challenged",
+            "description": "An opposed reviewer is attacking the finding."
+          },
+          {
+            "id": "accepted",
+            "title": "Accepted",
+            "description": "The finding survived challenge.",
+            "terminal": true
+          },
+          {
+            "id": "rejected",
+            "title": "Rejected",
+            "description": "Refuted, or out of scope.",
+            "terminal": true
+          }
+        ],
+        "transitions": [
+          {
+            "from": "proposed",
+            "to": "investigating",
+            "event": "start"
+          },
+          {
+            "from": "proposed",
+            "to": "rejected",
+            "event": "out_of_scope"
+          },
+          {
+            "from": "investigating",
+            "to": "challenged",
+            "event": "submit",
+            "guard": [
+              {
+                "ref": "evidence-cited"
+              }
+            ]
+          },
+          {
+            "from": "challenged",
+            "to": "investigating",
+            "event": "more_evidence"
+          },
+          {
+            "from": "challenged",
+            "to": "accepted",
+            "event": "sufficient",
+            "guard": [
+              {
+                "ref": "opposed-review-recorded",
+                "config": {
+                  "min_opposed": 1
+                }
+              }
+            ]
+          },
+          {
+            "from": "challenged",
+            "to": "rejected",
+            "event": "refuted",
+            "guard": [
+              {
+                "ref": "opposed-review-recorded",
+                "config": {
+                  "min_opposed": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "guards": {
+      "evidence-cited": {
+        "schema_version": "1.0",
+        "id": "evidence-cited",
+        "title": "The evidence cites its sources",
+        "description": "A line of inquiry goes to challenge only when its evidence note names at least one source.",
+        "interface": "guard/1",
+        "implemented_by": "asset:evidence-cited-guard",
+        "limits": {
+          "timeout_seconds": 30
+        }
+      },
+      "opposed-review-recorded": {
+        "schema_version": "1.0",
+        "id": "opposed-review-recorded",
+        "title": "At least one opposed review is recorded",
+        "description": "A line of inquiry leaves challenge only when a reviewer who argued against the finding has recorded a review of it.",
+        "interface": "guard/1",
+        "implemented_by": "asset:opposed-review-guard",
+        "config_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "min_opposed": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "limits": {
+          "timeout_seconds": 30
+        }
+      }
+    },
+    "assets": {
+      "evidence-cited-guard": {
+        "id": "evidence-cited-guard",
+        "mime": "text/x-python",
+        "path": "evidence_cited_guard.py",
+        "title": "Evidence cites a source (guard/1)",
+        "executable": {
+          "runtime": "python",
+          "min_version": "3.11",
+          "entry": "evidence_cited_guard.py"
+        },
+        "payload_path": "packs/crossroads-xdefs/assets/evidence_cited_guard.py"
+      },
+      "opposed-review-guard": {
+        "id": "opposed-review-guard",
+        "mime": "text/x-python",
+        "path": "opposed_review_guard.py",
+        "title": "Opposed review recorded (guard/1)",
+        "executable": {
+          "runtime": "python",
+          "min_version": "3.11",
+          "entry": "opposed_review_guard.py"
+        },
+        "payload_path": "packs/crossroads-xdefs/assets/opposed_review_guard.py"
+      }
+    }
+  },
+  "extension": {
+    "x_schema": "crossroads-d8-extension/0",
+    "extends": "mission_type:architectural-research",
+    "note": "Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.",
+    "work_unit_lifecycle": {
+      "standing": "ADR-0089 decision 1 (accepted, not built): work_package_lifecycle",
+      "unit_noun": "line of inquiry",
+      "lifecycle": "research-inquiry"
+    },
+    "decomposition": {
+      "standing": "no Charter decision",
+      "created_by_step": "frame-question",
+      "one_unit_per": {
+        "artifact_key": "output.inquiries.per_line",
+        "path_pattern": "research/inquiries/*.md"
+      },
+      "units_may_be_added_by_steps": [
+        "challenge-findings"
+      ]
+    },
+    "progression": {
+      "standing": "ADR-0050 decisions 8-11 (accepted, not built); the back-edge and the branch cannot be written in the pack format, whose only order is the list order",
+      "initial": "frame-question",
+      "transitions": [
+        {
+          "from": "frame-question",
+          "to": "investigate"
+        },
+        {
+          "from": "investigate",
+          "to": "challenge-findings"
+        },
+        {
+          "from": "challenge-findings",
+          "to": "investigate",
+          "event": "more_evidence",
+          "when": {
+            "any_work_unit_in": [
+              "proposed",
+              "investigating"
+            ]
+          }
+        },
+        {
+          "from": "challenge-findings",
+          "to": "publish-findings",
+          "event": "sufficient",
+          "when": {
+            "work_units_in": [
+              "accepted",
+              "rejected"
+            ]
+          }
+        },
+        {
+          "from": "publish-findings",
+          "to": "end",
+          "event": "published"
+        }
+      ]
+    },
+    "steps": {
+      "investigate": {
+        "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+        "work_unit_moves": [
+          {
+            "from": "proposed",
+            "to": "investigating"
+          },
+          {
+            "from": "proposed",
+            "to": "rejected"
+          },
+          {
+            "from": "investigating",
+            "to": "challenged"
+          }
+        ],
+        "completes_when": {
+          "work_units_in": [
+            "challenged",
+            "accepted",
+            "rejected"
+          ]
+        },
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "agent-prompt",
+          "per": "work_unit"
+        }
+      },
+      "challenge-findings": {
+        "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+        "work_unit_moves": [
+          {
+            "from": "challenged",
+            "to": "investigating"
+          },
+          {
+            "from": "challenged",
+            "to": "accepted"
+          },
+          {
+            "from": "challenged",
+            "to": "rejected"
+          }
+        ],
+        "completes_when": {
+          "work_units_in": [
+            "investigating",
+            "accepted",
+            "rejected"
+          ]
+        },
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "agent-prompt",
+          "per": "work_unit",
+          "performer_must_differ_from_step": "investigate"
+        }
+      },
+      "publish-findings": {
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "agent-prompt",
+          "per": "mission"
+        }
+      }
+    },
+    "terminal_outcomes": {
+      "standing": "ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling",
+      "work_unit": {
+        "accepted": "complete",
+        "rejected": "complete-negative"
+      },
+      "undertaking": [
+        {
+          "id": "published",
+          "meaning": "the findings, held and refuted, are published"
+        },
+        {
+          "id": "inconclusive",
+          "meaning": "closed without an answer; what was learnt is recorded"
+        }
+      ]
+    },
+    "completion": {
+      "standing": "no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)",
+      "all_of": [
+        {
+          "work_units_in": [
+            "accepted",
+            "rejected"
+          ]
+        },
+        {
+          "artifact_present": "output.findings.published"
+        },
+        {
+          "step_reached": "end"
+        }
+      ],
+      "outcome_when_met": "published",
+      "note": "A research undertaking whose every line is rejected still completes as published: a refuted hypothesis is a finding. No work unit is required to be accepted."
+    }
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "x_schema": "crossroads-resolved-definition/0",
+  "id": "retirement",
+  "provenance": {
+    "contract": "Charter contract-packs 0.1.0-rc.4 pack format; validated with pack-doctor 0.1.0-rc.7",
+    "open_packs_source_revision": null
+  },
+  "contract": {
+    "mission_type": {
+      "schema_version": "1.0",
+      "id": "retirement",
+      "title": "Retirement of a liability",
+      "description": "Inventory a liability-producing mechanism, characterise the guarantees it carries, remove it and qualify that it is gone.",
+      "path_conventions": {
+        "workspace": "retirement/",
+        "tests": "tests/"
+      },
+      "expected_output_artifacts": [
+        {
+          "artifact_key": "evidence.absence.report",
+          "artifact_class": "evidence",
+          "path_pattern": "retirement/absence-report.md",
+          "blocking": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "inventory",
+          "title": "Inventory the liability",
+          "description": "List every place the mechanism lives and every party that relies on it.",
+          "role": "researcher",
+          "prompt_path": "steps/inventory.prompt.md",
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "output.liabilities.per_item",
+              "artifact_class": "output",
+              "path_pattern": "retirement/liabilities/*.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "characterise-guarantees",
+          "title": "Characterise the guarantees",
+          "description": "For each liability, state the guarantees it carries and which of them must outlive it.",
+          "role": "architect",
+          "prompt_path": "steps/characterise-guarantees.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "output.liabilities.per_item",
+              "path_pattern": "retirement/liabilities/*.md",
+              "blocking": true
+            }
+          ],
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "evidence.guarantees.register",
+              "artifact_class": "evidence",
+              "path_pattern": "retirement/guarantees.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "remove",
+          "title": "Remove",
+          "description": "Remove each liability, keeping the guarantees that must outlive it.",
+          "role": "implementer",
+          "prompt_path": "steps/remove.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "evidence.guarantees.register",
+              "path_pattern": "retirement/guarantees.md",
+              "blocking": true
+            }
+          ]
+        },
+        {
+          "id": "qualify-absence",
+          "title": "Qualify the absence",
+          "description": "Demonstrate that each liability is gone and that the kept guarantees still hold.",
+          "role": "reviewer",
+          "prompt_path": "steps/qualify-absence.prompt.md",
+          "expected_input_artifacts": [
+            {
+              "artifact_key": "evidence.guarantees.register",
+              "path_pattern": "retirement/guarantees.md",
+              "blocking": true
+            }
+          ],
+          "expected_output_artifacts": [
+            {
+              "artifact_key": "evidence.absence.report",
+              "artifact_class": "evidence",
+              "path_pattern": "retirement/absence-report.md",
+              "blocking": true
+            }
+          ]
+        }
+      ]
+    },
+    "lifecycles": {
+      "liability": {
+        "schema_version": "1.0",
+        "id": "liability",
+        "title": "Liability under retirement",
+        "description": "A liability is identified, its guarantees are characterised, and it is then removed and its absence verified, or deliberately retained with a recorded reason.",
+        "initial": "identified",
+        "states": [
+          {
+            "id": "identified",
+            "title": "Identified"
+          },
+          {
+            "id": "characterised",
+            "title": "Characterised",
+            "description": "Its guarantees are stated, each kept or dropped."
+          },
+          {
+            "id": "removed",
+            "title": "Removed",
+            "description": "Removed; its absence is not yet demonstrated."
+          },
+          {
+            "id": "absent",
+            "title": "Absent",
+            "description": "Its absence is demonstrated.",
+            "terminal": true
+          },
+          {
+            "id": "retained",
+            "title": "Retained",
+            "description": "Kept on purpose, with a reason.",
+            "terminal": true
+          }
+        ],
+        "transitions": [
+          {
+            "from": "identified",
+            "to": "characterised",
+            "event": "characterise"
+          },
+          {
+            "from": "characterised",
+            "to": "removed",
+            "event": "remove",
+            "guard": [
+              {
+                "ref": "kept-guarantees-covered"
+              }
+            ]
+          },
+          {
+            "from": "characterised",
+            "to": "retained",
+            "event": "retain"
+          },
+          {
+            "from": "removed",
+            "to": "absent",
+            "event": "verify_absent",
+            "guard": [
+              {
+                "ref": "absence-demonstrated"
+              }
+            ]
+          },
+          {
+            "from": "removed",
+            "to": "characterised",
+            "event": "residue_found"
+          }
+        ]
+      }
+    },
+    "guards": {
+      "absence-demonstrated": {
+        "schema_version": "1.0",
+        "id": "absence-demonstrated",
+        "title": "The liability's absence is demonstrated",
+        "description": "The liability's recorded probe finds nothing: every pattern its file names matches no file under the roots it names.",
+        "interface": "guard/1",
+        "implemented_by": "asset:absence-probe-guard",
+        "limits": {
+          "timeout_seconds": 120
+        }
+      },
+      "kept-guarantees-covered": {
+        "schema_version": "1.0",
+        "id": "kept-guarantees-covered",
+        "title": "Every kept guarantee names its check",
+        "description": "A liability is removed only when each guarantee marked keep in its file names the check that will hold it once the liability is gone.",
+        "interface": "guard/1",
+        "implemented_by": "asset:kept-guarantees-guard",
+        "limits": {
+          "timeout_seconds": 30
+        }
+      }
+    },
+    "assets": {
+      "absence-probe-guard": {
+        "id": "absence-probe-guard",
+        "mime": "text/x-python",
+        "path": "absence_probe_guard.py",
+        "title": "Absence probe (guard/1)",
+        "executable": {
+          "runtime": "python",
+          "min_version": "3.11",
+          "entry": "absence_probe_guard.py"
+        },
+        "payload_path": "packs/crossroads-xdefs/assets/absence_probe_guard.py"
+      },
+      "kept-guarantees-guard": {
+        "id": "kept-guarantees-guard",
+        "mime": "text/x-python",
+        "path": "kept_guarantees_guard.py",
+        "title": "Kept guarantees name their check (guard/1)",
+        "executable": {
+          "runtime": "python",
+          "min_version": "3.11",
+          "entry": "kept_guarantees_guard.py"
+        },
+        "payload_path": "packs/crossroads-xdefs/assets/kept_guarantees_guard.py"
+      }
+    }
+  },
+  "extension": {
+    "x_schema": "crossroads-d8-extension/0",
+    "extends": "mission_type:retirement",
+    "note": "Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.",
+    "work_unit_lifecycle": {
+      "standing": "ADR-0089 decision 1 (accepted, not built): work_package_lifecycle",
+      "unit_noun": "liability",
+      "lifecycle": "liability"
+    },
+    "decomposition": {
+      "standing": "no Charter decision",
+      "created_by_step": "inventory",
+      "one_unit_per": {
+        "artifact_key": "output.liabilities.per_item",
+        "path_pattern": "retirement/liabilities/*.md"
+      },
+      "units_may_be_added_by_steps": [
+        "characterise-guarantees",
+        "qualify-absence"
+      ]
+    },
+    "progression": {
+      "standing": "ADR-0050 decisions 8-11 (accepted, not built)",
+      "initial": "inventory",
+      "transitions": [
+        {
+          "from": "inventory",
+          "to": "characterise-guarantees"
+        },
+        {
+          "from": "characterise-guarantees",
+          "to": "remove"
+        },
+        {
+          "from": "remove",
+          "to": "qualify-absence"
+        },
+        {
+          "from": "qualify-absence",
+          "to": "characterise-guarantees",
+          "event": "residue_found",
+          "when": {
+            "any_work_unit_in": [
+              "identified",
+              "characterised"
+            ]
+          }
+        },
+        {
+          "from": "qualify-absence",
+          "to": "end",
+          "event": "absence_qualified",
+          "when": {
+            "work_units_in": [
+              "absent",
+              "retained"
+            ]
+          }
+        }
+      ]
+    },
+    "steps": {
+      "characterise-guarantees": {
+        "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+        "work_unit_moves": [
+          {
+            "from": "identified",
+            "to": "characterised"
+          },
+          {
+            "from": "characterised",
+            "to": "retained"
+          }
+        ],
+        "completes_when": {
+          "work_units_in": [
+            "characterised",
+            "retained",
+            "removed",
+            "absent"
+          ]
+        },
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "agent-prompt",
+          "per": "work_unit"
+        }
+      },
+      "remove": {
+        "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+        "work_unit_moves": [
+          {
+            "from": "characterised",
+            "to": "removed"
+          }
+        ],
+        "completes_when": {
+          "work_units_in": [
+            "removed",
+            "retained",
+            "absent"
+          ]
+        },
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "agent-prompt",
+          "per": "work_unit",
+          "needs_capability": [
+            "isolated-workspace"
+          ]
+        }
+      },
+      "qualify-absence": {
+        "standing": "ADR-0089 decisions 4 and 5 (accepted, not built)",
+        "work_unit_moves": [
+          {
+            "from": "removed",
+            "to": "absent"
+          },
+          {
+            "from": "removed",
+            "to": "characterised"
+          }
+        ],
+        "completes_when": {
+          "work_units_in": [
+            "absent",
+            "retained",
+            "characterised"
+          ]
+        },
+        "action": {
+          "standing": "no Charter decision",
+          "kind": "deterministic",
+          "per": "work_unit",
+          "runs": "guard:absence-demonstrated"
+        }
+      }
+    },
+    "terminal_outcomes": {
+      "standing": "ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling",
+      "work_unit": {
+        "absent": "complete",
+        "retained": "abandoned-with-reason"
+      },
+      "undertaking": [
+        {
+          "id": "liability-absent",
+          "meaning": "every inventoried liability is demonstrably gone"
+        },
+        {
+          "id": "partly-retained",
+          "meaning": "the rest is gone; some liabilities are kept, each with a reason"
+        },
+        {
+          "id": "abandoned",
+          "meaning": "closed before the absence was qualified"
+        }
+      ]
+    },
+    "completion": {
+      "standing": "no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)",
+      "all_of": [
+        {
+          "work_units_in": [
+            "absent",
+            "retained"
+          ]
+        },
+        {
+          "artifact_present": "evidence.absence.report"
+        },
+        {
+          "guards_hold_now": [
+            {
+              "ref": "absence-demonstrated",
+              "for_work_units_in": [
+                "absent"
+              ]
+            }
+          ]
+        },
+        {
+          "step_reached": "end"
+        }
+      ],
+      "outcome_when_met": {
+        "if_any_work_unit_in": {
+          "retained": "partly-retained"
+        },
+        "otherwise": "liability-absent"
+      },
+      "note": "Fulfilment is the absence of something, re-checked at completion, not the presence of a contribution. Nothing is merged by this definition; where the removal is a change to a repository, landing it is the arrangement's business, not a state of this lifecycle."
+    }
+  }
+}

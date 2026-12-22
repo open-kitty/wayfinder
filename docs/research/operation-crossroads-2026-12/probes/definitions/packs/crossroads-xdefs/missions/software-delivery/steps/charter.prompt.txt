@@ -1,0 +1,5 @@
+# Charter
+
+Interview the operator and compile the project charter that governs every mission.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

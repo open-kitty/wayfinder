@@ -1,0 +1,8 @@
+id: kept-guarantees-guard
+mime: text/x-python
+path: kept_guarantees_guard.py
+title: Kept guarantees name their check (guard/1)
+executable:
+  runtime: python
+  min_version: '3.11'
+  entry: kept_guarantees_guard.py

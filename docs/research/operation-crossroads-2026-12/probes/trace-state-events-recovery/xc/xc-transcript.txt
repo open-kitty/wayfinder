@@ -1,0 +1,1001 @@
+##### copy refuse
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks move-task WP01 --to investigating --mission greeter-01MAD6KH --agent claude:opus:python-pedro --note x
+# move-task to unknown state
+Error: Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks move-task WP01 --to investigating --mission greeter-01MAD6KH --agent claude:opus:python-pedro --note x --force
+# same, forced
+Error: Invalid lane 'investigating'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status emit WP01 --to investigating --actor claude:opus:python-pedro --mission greeter-01MAD6KH
+# status emit
+Error: Unknown lane: investigating
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status emit WP01 --to investigating --actor claude:opus:python-pedro --mission greeter-01MAD6KH --force --reason why
+# status emit forced
+Error: Unknown lane: investigating
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty orchestrator-api transition --mission greeter-01MAD6KH --wp WP01 --to investigating --actor claude:opus:python-pedro --policy {"orchestrator_id":"xc","orchestrator_version":"0.0.0","agent_family":"journey","approval_mode":"supervised","sandbox_mode":"none","network_mode":"none","dangerous_flags":[]}
+# orchestrator-api transition
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/orchestrator_api/_common.py:141 in enveloped                                                                      │
+│                                                                                                                                                                                                      │
+│   138 │   │   │   from mission_runtime import PlanningCheckoutMissing, PlanningWriteRefUnavailable                                                                                                   │
+│   139 │   │   │                                                                                                                                                                                      │
+│   140 │   │   │   try:                                                                                                                                                                               │
+│ ❱ 141 │   │   │   │   verb(*args, **kwargs)                                                                                                                                                          │
+│   142 │   │   │   except (PlanningCheckoutMissing, PlanningWriteRefUnavailable) as exc:                                                                                                              │
+│   143 │   │   │   │   data = {_PREFLIGHT_ERROR_CODE_KEY: exc.error_code}                                                                                                                             │
+│   144 │   │   │   │   if with_mission_slug:                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/orchestrator_api/wp_lifecycle.py:1037 in transition                                                               │
+│                                                                                                                                                                                                      │
+│   1034 │                                                                                                                                                                                             │
+│   1035 │   # Policy required for transitions into active-execution lanes (not planned).                                                                                                              │
+│   1036 │   policy_dict: dict[str, Any] | None = None                                                                                                                                                 │
+│ ❱ 1037 │   if _transition_requires_policy(to_lane):                                                                                                                                                  │
+│   1038 │   │   if not policy:                                                                                                                                                                        │
+│   1039 │   │   │   _fail(                                                                                                                                                                            │
+│   1040 │   │   │   │   cmd,                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/orchestrator_api/wp_lifecycle.py:90 in _transition_requires_policy                                                │
+│                                                                                                                                                                                                      │
+│     87 │   require policy. The two are distinct concepts despite the historical shared name                                                                                                          │
+│     88 │   (#1775 review FSM-7); do not collapse them.                                                                                                                                               │
+│     89 │   """                                                                                                                                                                                       │
+│ ❱   90 │   state = wp_state_for(lane)                                                                                                                                                                │
+│     91 │   return state.progress_bucket() not in ("not_started", "terminal") and not state.is_blocked                                                                                                │
+│     92                                                                                                                                                                                               │
+│     93                                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/wp_state.py:824 in wp_state_for                                                                            │
+│                                                                                                                                                                                                      │
+│   821 │   lane_str = _FACTORY_ALIASES.get(lane_str, lane_str)                                                                                                                                        │
+│   822 │   cls = _STATE_MAP.get(lane_str)                                                                                                                                                             │
+│   823 │   if cls is None:                                                                                                                                                                            │
+│ ❱ 824 │   │   raise ValueError(f"Unknown lane: {lane_str!r}")                                                                                                                                        │
+│   825 │   return cls()                                                                                                                                                                               │
+│   826                                                                                                                                                                                                │
+│   827                                                                                                                                                                                                │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ValueError: Unknown lane: 'investigating'
+[exit=1]
+LOG UNCHANGED after refusals
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty mission-type add /tmp/xc-ownlife-16403
+# supply a Mission Type that names its own lifecycle
+Refused (MISSION_DEFINITION_UNSUPPORTED_FIELD): own-life.mission-type.yaml: the definition: 'work_package_lifecycle' is not a field this Core executes; the accepted fields are content, description, 
+expected_output_artifacts, id, on_demand_steps, path_conventions, requires_substantive_spec, schema_version, steps, title
+[exit=1]
+##### copy unknownrow
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks status --mission greeter-01MAD6KH
+# tasks status
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+Error: The status log of greeter-01MAD6KH cannot be read: Invalid event structure on line 11: 'investigating' is not a valid Lane. Run `spec-kitty agent status validate --mission greeter-01MAD6KH` to 
+find the bad entries.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks list-tasks --mission greeter-01MAD6KH
+# list-tasks
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+Tasks:
+
+  WP01: greet function 
+  WP02: CLI wrapper 
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status validate --mission greeter-01MAD6KH
+# status validate
+
+Status Validation: greeter-01MAD6KH
+--------------------------------------------------
+Errors: 1
+  - status.events.jsonl is corrupt: Invalid event structure on line 11: 'investigating' is not a valid Lane
+
+Result: FAIL
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status doctor --mission greeter-01MAD6KH
+# status doctor
+
+Global Runtime:
+  ⚠ 1 shared assets could be migrated. Run 'spec-kitty migrate'.
+
+Mission Status: greeter-01MAD6KH
+  Issues found
+                                                                                            Doctor Findings                                                                                             
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Severity ┃ Category        ┃ WP ┃ Message                                                                         ┃ Action                                                                           ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ error    │ event_log_error │ -  │ Cannot read canonical status event log                                          │ Preserve the log and snapshot as evidence. Restore trusted status history or     │
+│          │                 │    │ /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/wo… │ correct file access, then rerun status doctor.                                   │
+│          │                 │    │ Invalid event structure on line 11: 'investigating' is not a valid Lane         │                                                                                  │
+└──────────┴─────────────────┴────┴─────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────┘
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status lifecycle --mission greeter-01MAD6KH --json
+# lifecycle
+{"error": "Invalid event structure on line 11: 'investigating' is not a valid Lane"}
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty materialize --mission greeter-01MAD6KH --json
+# materialize
+{
+  "processed": 0,
+  "errors": [
+    "greeter-01MAD6KH: Invalid event structure on line 11: 'investigating' is not a valid Lane"
+  ],
+  "missions": [],
+  "derived_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/unknownrow/.kittify/derived",
+  "ok": false,
+  "error": {
+    "code": "materialize_failed",
+    "message": "greeter-01MAD6KH: Invalid event structure on line 11: 'investigating' is not a valid Lane"
+  }
+}
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission greeter-01MAD6KH --json
+# next query
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:760 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   757 │   │   │   if resolved_mission_id is not None and "mission_id" not in obj:                                                                                                                    │
+│   758 │   │   │   │   # Inject resolved value so from_dict() populates the field                                                                                                                     │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│ ❱ 760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│   762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:598 in from_dict                                                                                 │
+│                                                                                                                                                                                                      │
+│    595 │   │   │   mission_slug=data.get("mission_slug") or data.get("feature_slug", ""),                                                                                                            │
+│    596 │   │   │   wp_id=_contract_wp_id(data, "StatusEvent"),                                                                                                                                       │
+│    597 │   │   │   from_lane=cls._coerce_lane(data["from_lane"]),                                                                                                                                    │
+│ ❱  598 │   │   │   to_lane=cls._coerce_lane(data["to_lane"]),                                                                                                                                        │
+│    599 │   │   │   at=data["at"],                                                                                                                                                                    │
+│    600 │   │   │   # Preserve a structured (dict) resolved-binding actor on read-back;                                                                                                               │
+│    601 │   │   │   # a scalar is coerced to ``str`` (decode_actor guards the trap).                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:586 in _coerce_lane                                                                              │
+│                                                                                                                                                                                                      │
+│    583 │                                                                                                                                                                                             │
+│    584 │   @classmethod                                                                                                                                                                              │
+│    585 │   def _coerce_lane(cls, value: str) -> Lane:                                                                                                                                                │
+│ ❱  586 │   │   return Lane(cls._LANE_ALIASES.get(value, value))                                                                                                                                      │
+│    587 │                                                                                                                                                                                             │
+│    588 │   @classmethod                                                                                                                                                                              │
+│    589 │   def from_dict(cls, data: dict[str, Any]) -> StatusEvent:                                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:714 in __call__                                                                                                 │
+│                                                                                                                                                                                                      │
+│    711 │   │   `type`, if set, will be mixed in as the first base class.                                                                                                                             │
+│    712 │   │   """                                                                                                                                                                                   │
+│    713 │   │   if names is None:  # simple value lookup                                                                                                                                              │
+│ ❱  714 │   │   │   return cls.__new__(cls, value)                                                                                                                                                    │
+│    715 │   │   # otherwise, functional API: we're creating a new Enum type                                                                                                                           │
+│    716 │   │   return cls._create_(                                                                                                                                                                  │
+│    717 │   │   │   │   value,                                                                                                                                                                        │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:1137 in __new__                                                                                                 │
+│                                                                                                                                                                                                      │
+│   1134 │   │   │   else:                                                                                                                                                                             │
+│   1135 │   │   │   │   ve_exc = ValueError("%r is not a valid %s" % (value, cls.__qualname__))                                                                                                       │
+│   1136 │   │   │   │   if result is None and exc is None:                                                                                                                                            │
+│ ❱ 1137 │   │   │   │   │   raise ve_exc                                                                                                                                                              │
+│   1138 │   │   │   │   elif exc is None:                                                                                                                                                             │
+│   1139 │   │   │   │   │   exc = TypeError(                                                                                                                                                          │
+│   1140 │   │   │   │   │   │   │   'error in %s._missing_: returned %r instead of None or a valid member'                                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ValueError: 'investigating' is not a valid Lane
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:345 in next_step                                                                         │
+│                                                                                                                                                                                                      │
+│    342 │   │   # Query mode: bare call without --result remains read-only and does not                                                                                                               │
+│    343 │   │   # require agent identity.                                                                                                                                                             │
+│    344 │   │   if result is None:                                                                                                                                                                    │
+│ ❱  345 │   │   │   _dispatch_query_mode(                                                                                                                                                             │
+│    346 │   │   │   │   agent,                                                                                                                                                                        │
+│    347 │   │   │   │   mission_slug,                                                                                                                                                                 │
+│    348 │   │   │   │   repo_root,                                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:383 in _dispatch_query_mode                                                              │
+│                                                                                                                                                                                                      │
+│    380 │   ``next_step`` stays a thin router between query and advancing mode.                                                                                                                       │
+│    381 │   """                                                                                                                                                                                       │
+│    382 │   try:                                                                                                                                                                                      │
+│ ❱  383 │   │   _run_query_mode(                                                                                                                                                                      │
+│    384 │   │   │   agent,                                                                                                                                                                            │
+│    385 │   │   │   mission_slug,                                                                                                                                                                     │
+│    386 │   │   │   repo_root,                                                                                                                                                                        │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:1141 in _run_query_mode                                                                  │
+│                                                                                                                                                                                                      │
+│   1138 │   try:                                                                                                                                                                                      │
+│   1139 │   │   analysis_currency = analysis_currency_for(mission_slug, repo_root, owned=owned)                                                                                                       │
+│   1140 │   │   if owned is None:                                                                                                                                                                     │
+│ ❱ 1141 │   │   │   decision = runtime_bridge.query_current_state(agent, mission_slug, repo_root, analysis_currency=analysis_currency)                                                                │
+│   1142 │   │   else:                                                                                                                                                                                 │
+│   1143 │   │   │   decision = runtime_bridge.query_current_state(agent, mission_slug, repo_root, owned=owned, analysis_currency=analysis_currency)                                                   │
+│   1144 │   except ActionContextError as exc:                                                                                                                                                         │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge_query.py:433 in query_current_state                                                               │
+│                                                                                                                                                                                                      │
+│   430 │   # #7310 FR-008: the status is read once, through the status read door, and every board                                                                                                     │
+│   431 │   # helper below reads that one value. An empty or unmaterialized coordination worktree                                                                                                      │
+│   432 │   # reads the committed coordination branch (#7507).                                                                                                                                         │
+│ ❱ 433 │   board = _query_read_board(repo_root, mission_slug, owned=owned)                                                                                                                            │
+│   434 │   task_error = _mapping._wp_task_surface_error(task_board_dir, None, mission_slug, board=board)                                                                                              │
+│   435 │   if task_error is not None:                                                                                                                                                                 │
+│   436 │   │   # Query remains a read-only query decision, but an inconsistent task                                                                                                                   │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge_query.py:595 in _query_read_board                                                                 │
+│                                                                                                                                                                                                      │
+│   592 │                                                                                                                                                                                              │
+│   593 │   try:                                                                                                                                                                                       │
+│   594 │   │   surface = resolve_status_read(repo_root, mission_slug, owned=owned)                                                                                                                    │
+│ ❱ 595 │   │   return board_status_from_surface(surface)                                                                                                                                              │
+│   596 │   except CoordinationBranchDeleted:                                                                                                                                                          │
+│   597 │   │   raise                                                                                                                                                                                  │
+│   598 │   except (StatusReadPathNotFound, FileNotFoundError) as exc:                                                                                                                                 │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/board_status.py:80 in board_status_from_surface                                                                  │
+│                                                                                                                                                                                                      │
+│    77 │   │   │   degrades to ``None``.                                                                                                                                                              │
+│    78 │   │   StatusSurfaceRefUnreadable: the surface's ref cannot be read (never an empty history).                                                                                                 │
+│    79 │   """                                                                                                                                                                                        │
+│ ❱  80 │   stream = read_status_stream(surface)                                                                                                                                                       │
+│    81 │   return _board_from_stream(stream, has_log=_surface_has_log(surface, stream), source=str(surface.source), where=_describe(surface))                                                         │
+│    82                                                                                                                                                                                                │
+│    83                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/read_surface.py:783 in read_status_stream                                                                  │
+│                                                                                                                                                                                                      │
+│   780 │   from specify_cli.status import EventStream, read_event_stream, read_event_stream_from_text                                                                                                 │
+│   781 │                                                                                                                                                                                              │
+│   782 │   if surface.path is not None:                                                                                                                                                               │
+│ ❱ 783 │   │   stream: EventStream = read_event_stream(surface.path)                                                                                                                                  │
+│   784 │   │   return stream                                                                                                                                                                          │
+│   785 │   text = _ref_text(surface)                                                                                                                                                                  │
+│   786 │   if text is None:                                                                                                                                                                           │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:874 in read_event_stream                                                                          │
+│                                                                                                                                                                                                      │
+│   871 │   if not path.exists():                                                                                                                                                                      │
+│   872 │   │   return EventStream(transitions=[], annotations=[])                                                                                                                                     │
+│   873 │                                                                                                                                                                                              │
+│ ❱ 874 │   return read_event_stream_from_text(feature_dir, path.read_text(encoding="utf-8"))                                                                                                          │
+│   875                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:797 in read_event_stream_from_text                                                                │
+│                                                                                                                                                                                                      │
+│   794 │   annotations). Same parsing semantics as :func:`read_events_from_text`,                                                                                                                     │
+│   795 │   but surfaces the off-axis ``annotation`` events instead of dropping them.                                                                                                                  │
+│   796 │   """                                                                                                                                                                                        │
+│ ❱ 797 │   return _partition_event_stream_from_text(feature_dir, content)                                                                                                                             │
+│   798                                                                                                                                                                                                │
+│   799                                                                                                                                                                                                │
+│   800 def read_events(feature_dir: Path) -> list[StatusEvent]:                                                                                                                                       │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:762 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│   760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│ ❱ 762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│   764 │   return EventStream(transitions=transitions, annotations=annotations)                                                                                                                       │
+│   765                                                                                                                                                                                                │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+StoreError: Invalid event structure on line 11: 'investigating' is not a valid Lane
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:opus:python-pedro --mission greeter-01MAD6KH --result success --json
+# next result
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:760 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   757 │   │   │   if resolved_mission_id is not None and "mission_id" not in obj:                                                                                                                    │
+│   758 │   │   │   │   # Inject resolved value so from_dict() populates the field                                                                                                                     │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│ ❱ 760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│   762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:598 in from_dict                                                                                 │
+│                                                                                                                                                                                                      │
+│    595 │   │   │   mission_slug=data.get("mission_slug") or data.get("feature_slug", ""),                                                                                                            │
+│    596 │   │   │   wp_id=_contract_wp_id(data, "StatusEvent"),                                                                                                                                       │
+│    597 │   │   │   from_lane=cls._coerce_lane(data["from_lane"]),                                                                                                                                    │
+│ ❱  598 │   │   │   to_lane=cls._coerce_lane(data["to_lane"]),                                                                                                                                        │
+│    599 │   │   │   at=data["at"],                                                                                                                                                                    │
+│    600 │   │   │   # Preserve a structured (dict) resolved-binding actor on read-back;                                                                                                               │
+│    601 │   │   │   # a scalar is coerced to ``str`` (decode_actor guards the trap).                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:586 in _coerce_lane                                                                              │
+│                                                                                                                                                                                                      │
+│    583 │                                                                                                                                                                                             │
+│    584 │   @classmethod                                                                                                                                                                              │
+│    585 │   def _coerce_lane(cls, value: str) -> Lane:                                                                                                                                                │
+│ ❱  586 │   │   return Lane(cls._LANE_ALIASES.get(value, value))                                                                                                                                      │
+│    587 │                                                                                                                                                                                             │
+│    588 │   @classmethod                                                                                                                                                                              │
+│    589 │   def from_dict(cls, data: dict[str, Any]) -> StatusEvent:                                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:714 in __call__                                                                                                 │
+│                                                                                                                                                                                                      │
+│    711 │   │   `type`, if set, will be mixed in as the first base class.                                                                                                                             │
+│    712 │   │   """                                                                                                                                                                                   │
+│    713 │   │   if names is None:  # simple value lookup                                                                                                                                              │
+│ ❱  714 │   │   │   return cls.__new__(cls, value)                                                                                                                                                    │
+│    715 │   │   # otherwise, functional API: we're creating a new Enum type                                                                                                                           │
+│    716 │   │   return cls._create_(                                                                                                                                                                  │
+│    717 │   │   │   │   value,                                                                                                                                                                        │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:1137 in __new__                                                                                                 │
+│                                                                                                                                                                                                      │
+│   1134 │   │   │   else:                                                                                                                                                                             │
+│   1135 │   │   │   │   ve_exc = ValueError("%r is not a valid %s" % (value, cls.__qualname__))                                                                                                       │
+│   1136 │   │   │   │   if result is None and exc is None:                                                                                                                                            │
+│ ❱ 1137 │   │   │   │   │   raise ve_exc                                                                                                                                                              │
+│   1138 │   │   │   │   elif exc is None:                                                                                                                                                             │
+│   1139 │   │   │   │   │   exc = TypeError(                                                                                                                                                          │
+│   1140 │   │   │   │   │   │   │   'error in %s._missing_: returned %r instead of None or a valid member'                                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ValueError: 'investigating' is not a valid Lane
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:358 in next_step                                                                         │
+│                                                                                                                                                                                                      │
+│    355 │   │   │   print("Error: --agent is required when --result is provided", file=sys.stderr)                                                                                                    │
+│    356 │   │   │   raise typer.Exit(1)                                                                                                                                                               │
+│    357 │   │                                                                                                                                                                                         │
+│ ❱  358 │   │   _dispatch_advancing_mode(                                                                                                                                                             │
+│    359 │   │   │   agent,                                                                                                                                                                            │
+│    360 │   │   │   mission_slug,                                                                                                                                                                     │
+│    361 │   │   │   result,                                                                                                                                                                           │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:461 in _dispatch_advancing_mode                                                          │
+│                                                                                                                                                                                                      │
+│    458 │   catch and the lifecycle pairing, :func:`_decide_and_pair`; lifecycle write,                                                                                                               │
+│    459 │   owned-checkout commit, and decision printing) so ``next_step`` stays a thin router.                                                                                                       │
+│    460 │   """                                                                                                                                                                                       │
+│ ❱  461 │   decision = _decide_and_pair(agent, mission_slug, result, repo_root, json_output, owned=owned)                                                                                             │
+│    462 │   event_row = _emit_mission_next_invoked(                                                                                                                                                   │
+│    463 │   │   agent,                                                                                                                                                                                │
+│    464 │   │   result,                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:423 in _decide_and_pair                                                                  │
+│                                                                                                                                                                                                      │
+│    420 │   before the error propagates, so the pair stays observable on the raise path.                                                                                                              │
+│    421 │   """                                                                                                                                                                                       │
+│    422 │   try:                                                                                                                                                                                      │
+│ ❱  423 │   │   decision = decide_next(agent, mission_slug, result, repo_root, owned=owned)                                                                                                           │
+│    424 │   except MissionMetaReadError as _exc:                                                                                                                                                      │
+│    425 │   │   # #4642 / WP03: same escape site as the query-mode dispatch above,                                                                                                                    │
+│    426 │   │   # this time reached via the advancing (``--result``) path.                                                                                                                            │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:140 in decide_next                                                                       │
+│                                                                                                                                                                                                      │
+│    137 │                                                                                                                                                                                             │
+│    138 │   analysis_currency = analysis_currency_for(mission_slug, repo_root, owned=owned)                                                                                                           │
+│    139 │   if owned is None:                                                                                                                                                                         │
+│ ❱  140 │   │   return _decide_next(agent, mission_slug, result, repo_root, analysis_currency=analysis_currency)                                                                                      │
+│    141 │   return _decide_next(agent, mission_slug, result, repo_root, owned=owned, analysis_currency=analysis_currency)                                                                             │
+│    142                                                                                                                                                                                               │
+│    143                                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/decision.py:439 in decide_next                                                                                   │
+│                                                                                                                                                                                                      │
+│   436 │   # Forwarded only when injected, so a caller (or a test double) that never                                                                                                                  │
+│   437 │   # supplies a check sees the exact pre-WP07 call.                                                                                                                                           │
+│   438 │   injected: dict[str, AnalysisCurrency] = {} if analysis_currency is None else {"analysis_currency": analysis_currency}                                                                      │
+│ ❱ 439 │   decision = decide_next_via_runtime(                                                                                                                                                        │
+│   440 │   │   agent,                                                                                                                                                                                 │
+│   441 │   │   mission_slug,                                                                                                                                                                          │
+│   442 │   │   result,                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/contextlib.py:81 in inner                                                                                               │
+│                                                                                                                                                                                                      │
+│    78 │   │   @wraps(func)                                                                                                                                                                           │
+│    79 │   │   def inner(*args, **kwds):                                                                                                                                                              │
+│    80 │   │   │   with self._recreate_cm():                                                                                                                                                          │
+│ ❱  81 │   │   │   │   return func(*args, **kwds)                                                                                                                                                     │
+│    82 │   │   return inner                                                                                                                                                                           │
+│    83                                                                                                                                                                                                │
+│    84                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge.py:1801 in decide_next_via_runtime                                                                │
+│                                                                                                                                                                                                      │
+│   1798 │   if merged_short_circuit is not None:                                                                                                                                                      │
+│   1799 │   │   return merged_short_circuit                                                                                                                                                           │
+│   1800 │                                                                                                                                                                                             │
+│ ❱ 1801 │   ctx, early_decision = _dn_bootstrap(                                                                                                                                                      │
+│   1802 │   │   agent,                                                                                                                                                                                │
+│   1803 │   │   mission_slug,                                                                                                                                                                         │
+│   1804 │   │   result,                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge.py:990 in _dn_bootstrap                                                                           │
+│                                                                                                                                                                                                      │
+│    987 │   # so a coordination worktree the wrap restored or materialized is already there, and an                                                                                                   │
+│    988 │   # empty or unmaterialized one reads the committed coordination branch.                                                                                                                    │
+│    989 │   try:                                                                                                                                                                                      │
+│ ❱  990 │   │   progress, feature_dir, status_read = _dn_progress(repo_root, mission_slug, owned, feature_dir, primary_metadata_dir)                                                                  │
+│    991 │   except _OwnedDoorUnavailable as exc:                                                                                                                                                      │
+│    992 │   │   # An owned call: the same O8 typed ``blocked`` decision as the wrap's (FR-006). A                                                                                                     │
+│    993 │   │   # non-owned call: a ``blocked`` decision carrying the cause's own stable code, as the                                                                                                 │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge.py:516 in _dn_progress                                                                            │
+│                                                                                                                                                                                                      │
+│    513 │   decision-log wrap, the one ``sync_emitter`` is built from. Raises                                                                                                                         │
+│    514 │   :class:`_OwnedDoorUnavailable` for a registry or ref failure.                                                                                                                             │
+│    515 │   """                                                                                                                                                                                       │
+│ ❱  516 │   status_read = _dn_status_board(repo_root, mission_slug, owned=owned)                                                                                                                      │
+│    517 │   if status_read is None:                                                                                                                                                                   │
+│    518 │   │   return _compute_wp_progress(feature_dir), feature_dir, None                                                                                                                           │
+│    519 │   progress = _compute_wp_progress(primary_metadata_dir if primary_metadata_dir is not None else feature_dir, board=status_read.board)                                                       │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge.py:492 in _dn_status_board                                                                        │
+│                                                                                                                                                                                                      │
+│    489 │                                                                                                                                                                                             │
+│    490 │   try:                                                                                                                                                                                      │
+│    491 │   │   surface = resolve_status_read(repo_root, mission_slug, owned=owned)                                                                                                                   │
+│ ❱  492 │   │   return _mapping.StatusBoardRead(surface=surface, board=board_status_from_surface(surface))                                                                                            │
+│    493 │   except (StatusSurfaceRefUnreadable, WorktreeRegistryUnavailable) as exc:                                                                                                                  │
+│    494 │   │   raise _OwnedDoorUnavailable(exc) from exc                                                                                                                                             │
+│    495 │   except (StatusReadPathNotFound, FileNotFoundError, MissionSelectorAmbiguous) as exc:                                                                                                      │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/board_status.py:80 in board_status_from_surface                                                                  │
+│                                                                                                                                                                                                      │
+│    77 │   │   │   degrades to ``None``.                                                                                                                                                              │
+│    78 │   │   StatusSurfaceRefUnreadable: the surface's ref cannot be read (never an empty history).                                                                                                 │
+│    79 │   """                                                                                                                                                                                        │
+│ ❱  80 │   stream = read_status_stream(surface)                                                                                                                                                       │
+│    81 │   return _board_from_stream(stream, has_log=_surface_has_log(surface, stream), source=str(surface.source), where=_describe(surface))                                                         │
+│    82                                                                                                                                                                                                │
+│    83                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/read_surface.py:783 in read_status_stream                                                                  │
+│                                                                                                                                                                                                      │
+│   780 │   from specify_cli.status import EventStream, read_event_stream, read_event_stream_from_text                                                                                                 │
+│   781 │                                                                                                                                                                                              │
+│   782 │   if surface.path is not None:                                                                                                                                                               │
+│ ❱ 783 │   │   stream: EventStream = read_event_stream(surface.path)                                                                                                                                  │
+│   784 │   │   return stream                                                                                                                                                                          │
+│   785 │   text = _ref_text(surface)                                                                                                                                                                  │
+│   786 │   if text is None:                                                                                                                                                                           │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:874 in read_event_stream                                                                          │
+│                                                                                                                                                                                                      │
+│   871 │   if not path.exists():                                                                                                                                                                      │
+│   872 │   │   return EventStream(transitions=[], annotations=[])                                                                                                                                     │
+│   873 │                                                                                                                                                                                              │
+│ ❱ 874 │   return read_event_stream_from_text(feature_dir, path.read_text(encoding="utf-8"))                                                                                                          │
+│   875                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:797 in read_event_stream_from_text                                                                │
+│                                                                                                                                                                                                      │
+│   794 │   annotations). Same parsing semantics as :func:`read_events_from_text`,                                                                                                                     │
+│   795 │   but surfaces the off-axis ``annotation`` events instead of dropping them.                                                                                                                  │
+│   796 │   """                                                                                                                                                                                        │
+│ ❱ 797 │   return _partition_event_stream_from_text(feature_dir, content)                                                                                                                             │
+│   798                                                                                                                                                                                                │
+│   799                                                                                                                                                                                                │
+│   800 def read_events(feature_dir: Path) -> list[StatusEvent]:                                                                                                                                       │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:762 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│   760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│ ❱ 762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│   764 │   return EventStream(transitions=transitions, annotations=annotations)                                                                                                                       │
+│   765                                                                                                                                                                                                │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+StoreError: Invalid event structure on line 11: 'investigating' is not a valid Lane
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty events tail --mission greeter-01MAD6KH --once
+# events tail
+2026-12-21T21:02:32.909901+00:00 MissionCreated {"actor": "journey@example.invalid", "created_at": "2026-12-21T21:02:32.826804+00:00", "friendly_name": "greeter", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "mission_type": "software-dev", "purpose_context": "This mission advances greeter on main so stakeholders can track the work from mis...
+2026-12-21T21:02:32.922331+00:00 SpecifyStarted {"actor": "spec-kitty mission create", "artifact_path": "kitty-specs/greeter-01MAD6KH/spec.md", "at": "2026-12-21T21:02:32.922108Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:38.697330+00:00 SpecifyCompleted {"actor": "spec-kitty agent mission setup-plan", "artifact_path": "kitty-specs/greeter-01MAD6KH/spec.md", "at": "2026-12-21T21:02:38.697082Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "summary": null}
+2026-12-21T21:02:38.720568+00:00 PlanStarted {"actor": "spec-kitty agent mission setup-plan", "at": "2026-12-21T21:02:38.720279Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:44.911319+00:00 TasksStarted {"actor": "spec-kitty agent mission finalize-tasks", "at": "2026-12-21T21:02:44.911041Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:45.001328+00:00 WPCreated {"actor": "spec-kitty agent mission finalize-tasks", "created_at": "2026-12-21T21:02:45.001070Z", "depends_on": ["WP01"], "mission_number": null, "mission_slug": "greeter-01MAD6KH", "wp_id": "WP02", "wp_path": "kitty-specs/greeter-01MAD6KH/tasks/WP02-cli-wrapper.md", "wp_title": "CLI wrapper"}
+2026-12-21T21:02:45.024808+00:00 WPCreated {"actor": "spec-kitty agent mission finalize-tasks", "created_at": "2026-12-21T21:02:45.024523Z", "depends_on": [], "mission_number": null, "mission_slug": "greeter-01MAD6KH", "wp_id": "WP01", "wp_path": "kitty-specs/greeter-01MAD6KH/tasks/WP01-greet-function.md", "wp_title": "greet function"}
+2026-12-21T21:02:45.032504+00:00 TasksCompleted {"actor": "spec-kitty agent mission finalize-tasks", "artifact_path": "kitty-specs/greeter-01MAD6KH/tasks.md", "at": "2026-12-21T21:02:45.032297Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "summary": null, "wp_count": 2}
+2026-12-21T21:02:45.741719+00:00 - {"actor": {"model": null, "profile": null, "role": "system", "tool": "finalize-tasks"}, "event_id": "01MAD6KXZD306E1CKMXKCEVP4K", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "genesis", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": {"lane_head": "abfd09c42ce2a4831fb34a6bc050c19f7...
+2026-12-21T21:02:46.864519+00:00 - {"actor": {"model": null, "profile": null, "role": "system", "tool": "finalize-tasks"}, "event_id": "01MAD6KZ2G97AGJ08M6EFX72B0", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "genesis", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": {"lane_head": "4dfa6a90b2e09a816b2fc899ea9e991f8...
+2026-12-21T23:00:00+00:00 - {"actor": "hand", "event_id": "01ZZZZZZZZZZZZZZZZZZZZZZZ2", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "planned", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": null, "reason": "hand-appended probe", "review_ref": null, "to_lane": "investigating", "wp_id": "WP02"}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty doctor mission-state --audit --mission greeter-01MAD6KH
+# doctor mission-state audit
+  Mission                          Errors     Warnings      Info    Codes                          
+  greeter-01MAD6KH                      1            0         3    SNAPSHOT_DRIFT, UNKNOWN_SHAPE  
+
+Total missions: 1 | With errors: 1 | With warnings: 0 | TeamSpace blockers: 1
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty doctor mission-state --fix --mission greeter-01MAD6KH
+# doctor mission-state fix dry
+Mission-state repair complete (updated=0, unchanged=0, errors=1).
+Errored missions:
+  - greeter-01MAD6KH: kitty-specs/greeter-01MAD6KH/status.events.jsonl:11: unknown to_lane 'investigating'
+Audit trail written to .kittify/mission-state-audit/1e95c376a9819b69.json (tracked, uncommitted).
+Commit it to preserve the record of this repair.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty reconcile --mission greeter-01MAD6KH
+# reconcile
+ERROR greeter-01MAD6KH — no recorded snapshot to reconcile against for greeter-01MAD6KH
+[exit=2]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent action implement WP01 --agent claude:opus:python-pedro --mission greeter-01MAD6KH
+# implement OTHER wp
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+Error locating work package: Invalid event structure on line 11: 'investigating' is not a valid Lane
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty orchestrator-api mission-state --mission greeter-01MAD6KH
+# orchestrator mission-state
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:760 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   757 │   │   │   if resolved_mission_id is not None and "mission_id" not in obj:                                                                                                                    │
+│   758 │   │   │   │   # Inject resolved value so from_dict() populates the field                                                                                                                     │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│ ❱ 760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│   762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:598 in from_dict                                                                                 │
+│                                                                                                                                                                                                      │
+│    595 │   │   │   mission_slug=data.get("mission_slug") or data.get("feature_slug", ""),                                                                                                            │
+│    596 │   │   │   wp_id=_contract_wp_id(data, "StatusEvent"),                                                                                                                                       │
+│    597 │   │   │   from_lane=cls._coerce_lane(data["from_lane"]),                                                                                                                                    │
+│ ❱  598 │   │   │   to_lane=cls._coerce_lane(data["to_lane"]),                                                                                                                                        │
+│    599 │   │   │   at=data["at"],                                                                                                                                                                    │
+│    600 │   │   │   # Preserve a structured (dict) resolved-binding actor on read-back;                                                                                                               │
+│    601 │   │   │   # a scalar is coerced to ``str`` (decode_actor guards the trap).                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/models.py:586 in _coerce_lane                                                                              │
+│                                                                                                                                                                                                      │
+│    583 │                                                                                                                                                                                             │
+│    584 │   @classmethod                                                                                                                                                                              │
+│    585 │   def _coerce_lane(cls, value: str) -> Lane:                                                                                                                                                │
+│ ❱  586 │   │   return Lane(cls._LANE_ALIASES.get(value, value))                                                                                                                                      │
+│    587 │                                                                                                                                                                                             │
+│    588 │   @classmethod                                                                                                                                                                              │
+│    589 │   def from_dict(cls, data: dict[str, Any]) -> StatusEvent:                                                                                                                                  │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:714 in __call__                                                                                                 │
+│                                                                                                                                                                                                      │
+│    711 │   │   `type`, if set, will be mixed in as the first base class.                                                                                                                             │
+│    712 │   │   """                                                                                                                                                                                   │
+│    713 │   │   if names is None:  # simple value lookup                                                                                                                                              │
+│ ❱  714 │   │   │   return cls.__new__(cls, value)                                                                                                                                                    │
+│    715 │   │   # otherwise, functional API: we're creating a new Enum type                                                                                                                           │
+│    716 │   │   return cls._create_(                                                                                                                                                                  │
+│    717 │   │   │   │   value,                                                                                                                                                                        │
+│                                                                                                                                                                                                      │
+│ /root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/enum.py:1137 in __new__                                                                                                 │
+│                                                                                                                                                                                                      │
+│   1134 │   │   │   else:                                                                                                                                                                             │
+│   1135 │   │   │   │   ve_exc = ValueError("%r is not a valid %s" % (value, cls.__qualname__))                                                                                                       │
+│   1136 │   │   │   │   if result is None and exc is None:                                                                                                                                            │
+│ ❱ 1137 │   │   │   │   │   raise ve_exc                                                                                                                                                              │
+│   1138 │   │   │   │   elif exc is None:                                                                                                                                                             │
+│   1139 │   │   │   │   │   exc = TypeError(                                                                                                                                                          │
+│   1140 │   │   │   │   │   │   │   'error in %s._missing_: returned %r instead of None or a valid member'                                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ValueError: 'investigating' is not a valid Lane
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/orchestrator_api/commands.py:495 in mission_state                                                                 │
+│                                                                                                                                                                                                      │
+│   492 │   planning_dir = _planning_read_dir(main_repo_root, mission)                                                                                                                                 │
+│   493 │                                                                                                                                                                                              │
+│   494 │   # Query endpoint: reduce from event log without rewriting status.json.                                                                                                                     │
+│ ❱ 495 │   snapshot = reduce(read_events(mission_dir))                                                                                                                                                │
+│   496 │   dep_graph = build_dependency_graph(planning_dir)                                                                                                                                           │
+│   497 │                                                                                                                                                                                              │
+│   498 │   # Build the full WP set from task files + dep graph + snapshot                                                                                                                             │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:821 in read_events                                                                                │
+│                                                                                                                                                                                                      │
+│   818 │   if not path.exists():                                                                                                                                                                      │
+│   819 │   │   return []                                                                                                                                                                              │
+│   820 │                                                                                                                                                                                              │
+│ ❱ 821 │   return read_events_from_text(feature_dir, path.read_text(encoding="utf-8"))                                                                                                                │
+│   822                                                                                                                                                                                                │
+│   823                                                                                                                                                                                                │
+│   824 #: Neutral values :func:`read_events_lenient` supplies for fields a minimal or hand-written record omits.                                                                                      │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:788 in read_events_from_text                                                                      │
+│                                                                                                                                                                                                      │
+│   785 │   # directly trips ``no-any-return`` (#6051). Binding it to an annotated local                                                                                                               │
+│   786 │   # satisfies that check; under the same skip ``StatusEvent`` is also ``Any``,                                                                                                               │
+│   787 │   # so this adds no real element typing. Behavior is unchanged.                                                                                                                              │
+│ ❱ 788 │   transitions: list[StatusEvent] = _partition_event_stream_from_text(feature_dir, content).transitions                                                                                       │
+│   789 │   return transitions                                                                                                                                                                         │
+│   790                                                                                                                                                                                                │
+│   791                                                                                                                                                                                                │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/status/store.py:762 in _partition_event_stream_from_text                                                          │
+│                                                                                                                                                                                                      │
+│   759 │   │   │   │   obj = {**obj, "mission_id": resolved_mission_id}                                                                                                                               │
+│   760 │   │   │   event = StatusEvent.from_dict(obj)                                                                                                                                                 │
+│   761 │   │   except (KeyError, ValueError, TypeError, AttributeError) as exc:                                                                                                                       │
+│ ❱ 762 │   │   │   raise StoreError(f"Invalid event structure on line {line_number}: {exc}") from exc                                                                                                 │
+│   763 │   │   transitions.append(event)                                                                                                                                                              │
+│   764 │   return EventStream(transitions=transitions, annotations=annotations)                                                                                                                       │
+│   765                                                                                                                                                                                                │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+StoreError: Invalid event structure on line 11: 'investigating' is not a valid Lane
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty accept --mission greeter-01MAD6KH --mode local
+# accept
+
+Error: EVIDENCE_STATUS_UNREADABLE: the Mission could not be checked for implementation evidence (Invalid event structure on line 11: 'investigating' is not a valid Lane); nothing was accepted.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission consolidate --mission greeter-01MAD6KH --dry-run
+# consolidate dry
+Error: ACCEPTANCE_NOT_RECORDED: Mission 'greeter-01MAD6KH' has no recorded acceptance (meta.json has no accepted_at), so it is not consolidated onto 'main'. Next step: Run `spec-kitty accept --mission
+greeter-01MAD6KH`, then re-run consolidate. A Mission already landed through a pull request merge commit is accepted with `spec-kitty accept --mission greeter-01MAD6KH --mode pr --merge-commit <sha>`.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty mission-type close --mission greeter-01MAD6KH --discard
+# close discard
+  Branch kitty/mission-greeter-01MAD6KH (tip b1e7f73bd1ac): 8 commit(s) that exist on no other branch will be deleted
+Discard mission greeter-01MAD6KH? This deletes the mission branch and all worktrees. Unmerged work on those branches WILL BE LOST, and so will the mission's files kept on that branch. [y/N]: 
+[exit=124]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty session-start
+# session-start
+<!-- spec-kitty:orientation -->
+**Spec Kitty v4.0.0rc10** - project: xc-b1 (healthy)
+
+Two usage patterns:
+- **Full mission** (spec -> plan -> tasks -> implement -> review -> merge):
+  trigger: "spec out", "create a mission", "write a spec", "plan this"
+  -> run `/spec-kitty.specify` (slash-command agents), `$spec-kitty-specify` (codex), `/skill:spec-kitty-specify` (pi) or `/spec-kitty-specify` (antigravity, letta, vibe)
+- **Lightweight dispatch** (ad-hoc fix, question, or advice - no mission created):
+  trigger: "hey spec kitty", "use spec kitty to", "spec kitty <anything>"
+  -> **ALWAYS run `spec-kitty dispatch "<request verbatim>"` - do NOT answer directly.**
+  If you work under a named profile, record it:
+  `spec-kitty dispatch "<request verbatim>" --profile <profile-id>`
+  Reason: `spec-kitty dispatch` opens and records the Op (a stated profile is
+  recorded unverified). Skipping it leaves the work untracked.
+  After finishing the work, close the Op with the command printed in the capsule
+  (`spec-kitty profile-invocation complete --invocation-id <id> --outcome <done|failed|abandoned>`).
+<!-- /spec-kitty:orientation -->
+[exit=0]
+
+$ git status --short
+# git status
+?? .kittify/mission-state-audit/
+[exit=0]
+
+$ tail -c 500 kitty-specs/greeter-01MAD6KH/status.events.jsonl
+# log tail
+99ea9e991f8440eaa8"}, "reason": "canonical bootstrap", "review_ref": null, "to_lane": "planned", "wp_id": "WP02"}
+{"actor": "hand", "at": "2026-12-21T23:00:00+00:00", "event_id": "01ZZZZZZZZZZZZZZZZZZZZZZZ2", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "planned", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": null, "reason": "hand-appended probe", "review_ref": null, "to_lane": "investigating", "wp_id": "WP02"}
+[exit=0]
+##### copy knownnonedge
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks status --mission greeter-01MAD6KH
+# tasks status
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ 📊 Work Package Status: greeter-01MAD6KH                                                                                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Done progress: 0/2 (0.0%)
+Weighted readiness: 40.0%
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░
+
+                                                                Kanban Board                                                                 
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📋 Planned                ┃ 🔄 Doing                  ┃ 👀 For Review             ┃ 👍 Approved               ┃ ✅ Done                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ WP01                      │                           │                           │ WP02                      │                           │
+│ greet function            │                           │                           │ CLI wrapper               │                           │
+│ 1 WPs                     │ 0 WPs                     │ 0 WPs                     │ 1 WPs                     │ 0 WPs                     │
+└───────────────────────────┴───────────────────────────┴───────────────────────────┴───────────────────────────┴───────────────────────────┘
+
+👍 Approved (merge when all WPs approved):
+  • WP02 - CLI wrapper
+   Approved WPs stay here until feature merge. Dependents can start immediately.
+
+📋 Next Up (Planned):
+  • WP01 - greet function
+
+╭────────────────────────────────────────────────────────────────────────────────────────────── Summary ───────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Total WPs:           2                                                                                                                                                                               │
+│ Completed:           0 (0.0%)                                                                                                                                                                        │
+│ Weighted readiness:  40.0%                                                                                                                                                                           │
+│ In Progress:         0                                                                                                                                                                               │
+│ Planned:             1                                                                                                                                                                               │
+│ Auto-commit:         enabled                                                                                                                                                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+▶ Next action:
+  spec-kitty next --agent <your-name> --mission greeter-01MAD6KH
+  This command tells you exactly what to do next based on the dependency graph.
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent tasks list-tasks --mission greeter-01MAD6KH
+# list-tasks
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+Tasks:
+
+  WP01: greet function 
+  WP02: CLI wrapper 
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status validate --mission greeter-01MAD6KH
+# status validate
+
+Status Validation: greeter-01MAD6KH
+--------------------------------------------------
+Errors: 4
+  - Event 01ZZZZZZZZZZZZZZZZZZZZZZZ2: illegal transition planned -> approved
+  - Materialization drift: WP02 lane=planned in status.json but reducer says lane=approved
+  - Materialization drift: event_count=2 in status.json but reducer counted 3
+  - Materialization drift: last_event_id mismatch between status.json and reducer output
+
+Result: FAIL
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status doctor --mission greeter-01MAD6KH
+# status doctor
+
+Global Runtime:
+  ⚠ 1 shared assets could be migrated. Run 'spec-kitty migrate'.
+
+Mission Status: greeter-01MAD6KH
+  Issues found
+                                                                                            Doctor Findings                                                                                             
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Severity ┃ Category              ┃ WP ┃ Message                                                                      ┃ Action                                                                        ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ warning  │ materialization_drift │ -  │ Materialization drift: WP02 lane=planned in status.json but reducer says     │ Run 'spec-kitty agent status materialize' to regenerate status.json from the  │
+│          │                       │    │ lane=approved                                                                │ canonical event log.                                                          │
+│ warning  │ materialization_drift │ -  │ Materialization drift: event_count=2 in status.json but reducer counted 3    │ Run 'spec-kitty agent status materialize' to regenerate status.json from the  │
+│          │                       │    │                                                                              │ canonical event log.                                                          │
+│ warning  │ materialization_drift │ -  │ Materialization drift: last_event_id mismatch between status.json and        │ Run 'spec-kitty agent status materialize' to regenerate status.json from the  │
+│          │                       │    │ reducer output                                                               │ canonical event log.                                                          │
+└──────────┴───────────────────────┴────┴──────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┘
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent status lifecycle --mission greeter-01MAD6KH --json
+# lifecycle
+{"mission_slug": "greeter-01MAD6KH", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_number": null, "mission_type": "software-dev", "state": "active", "surface_state": "active", "reason": "Mission has live work in progress or review.", "last_activity_at": "2026-12-21T23:00:00+00:00", "last_transition_at": "2026-12-21T23:00:00+00:00", "age_days": 0, "completion_pct": 40.0, "event_count": 3, "total_wps": 2, "active_wp_count": 1, "blocked_wp_count": 0, "review_wp_count": 1, "terminal_wp_count": 0, "has_event_log": true, "post_mission_events": [], "last_follow_up_at": null, "stale_after_days": 14, "abandoned_after_days": 30}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty materialize --mission greeter-01MAD6KH --json
+# materialize
+{
+  "processed": 1,
+  "errors": [],
+  "missions": [
+    {
+      "mission_slug": "greeter-01MAD6KH",
+      "files_written": [
+        "status.json",
+        "board-summary.json",
+        "progress.json",
+        "lifecycle.json"
+      ],
+      "timestamp": "2026-12-21T21:07:47.296863+00:00"
+    }
+  ],
+  "derived_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/knownnonedge/.kittify/derived"
+}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission greeter-01MAD6KH --json
+# next query
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "greeter-01MAD6KH",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "implement",
+  "timestamp": "2026-12-21T21:07:51.565562+00:00",
+  "action": null,
+  "wp_id": "WP01",
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": {
+    "total_wps": 2,
+    "done_wps": 0,
+    "approved_wps": 1,
+    "in_progress_wps": 0,
+    "planned_wps": 1,
+    "for_review_wps": 0,
+    "weighted_percentage": 40.0
+  },
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "implement",
+  "next_command": "spec-kitty next --agent <agent> --mission greeter-01MAD6KH --result success"
+}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:opus:python-pedro --mission greeter-01MAD6KH --result success --json
+# next result
+{
+  "kind": "step",
+  "agent": "claude:opus:python-pedro",
+  "mission_slug": "greeter-01MAD6KH",
+  "mission_number": "",
+  "mission_type": "software-dev",
+  "mission": "software-dev",
+  "mission_state": "implement",
+  "timestamp": "2026-12-21T21:07:58.036210+00:00",
+  "action": "implement",
+  "wp_id": "WP01",
+  "workspace_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/knownnonedge",
+  "prompt_file": "/root/.spec-kitty/spec-kitty-prompts/b5a6f4e437758302/spec-kitty-next-claude:opus:python-pedro-greeter-01MAD6KH-implement-WP01.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": {
+    "total_wps": 2,
+    "done_wps": 0,
+    "approved_wps": 1,
+    "in_progress_wps": 0,
+    "planned_wps": 1,
+    "for_review_wps": 0,
+    "weighted_percentage": 40.0
+  },
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/knownnonedge/kitty-specs/greeter-01MAD6KH/mission-type"
+  },
+  "run_id": "7d9c7d8e186c4647baca4bb16f34fd57",
+  "step_id": "implement",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty events tail --mission greeter-01MAD6KH --once
+# events tail
+2026-12-21T21:02:32.909901+00:00 MissionCreated {"actor": "journey@example.invalid", "created_at": "2026-12-21T21:02:32.826804+00:00", "friendly_name": "greeter", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "mission_type": "software-dev", "purpose_context": "This mission advances greeter on main so stakeholders can track the work from mis...
+2026-12-21T21:02:32.922331+00:00 SpecifyStarted {"actor": "spec-kitty mission create", "artifact_path": "kitty-specs/greeter-01MAD6KH/spec.md", "at": "2026-12-21T21:02:32.922108Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:38.697330+00:00 SpecifyCompleted {"actor": "spec-kitty agent mission setup-plan", "artifact_path": "kitty-specs/greeter-01MAD6KH/spec.md", "at": "2026-12-21T21:02:38.697082Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "summary": null}
+2026-12-21T21:02:38.720568+00:00 PlanStarted {"actor": "spec-kitty agent mission setup-plan", "at": "2026-12-21T21:02:38.720279Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:44.911319+00:00 TasksStarted {"actor": "spec-kitty agent mission finalize-tasks", "at": "2026-12-21T21:02:44.911041Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH"}
+2026-12-21T21:02:45.001328+00:00 WPCreated {"actor": "spec-kitty agent mission finalize-tasks", "created_at": "2026-12-21T21:02:45.001070Z", "depends_on": ["WP01"], "mission_number": null, "mission_slug": "greeter-01MAD6KH", "wp_id": "WP02", "wp_path": "kitty-specs/greeter-01MAD6KH/tasks/WP02-cli-wrapper.md", "wp_title": "CLI wrapper"}
+2026-12-21T21:02:45.024808+00:00 WPCreated {"actor": "spec-kitty agent mission finalize-tasks", "created_at": "2026-12-21T21:02:45.024523Z", "depends_on": [], "mission_number": null, "mission_slug": "greeter-01MAD6KH", "wp_id": "WP01", "wp_path": "kitty-specs/greeter-01MAD6KH/tasks/WP01-greet-function.md", "wp_title": "greet function"}
+2026-12-21T21:02:45.032504+00:00 TasksCompleted {"actor": "spec-kitty agent mission finalize-tasks", "artifact_path": "kitty-specs/greeter-01MAD6KH/tasks.md", "at": "2026-12-21T21:02:45.032297Z", "mission_number": null, "mission_slug": "greeter-01MAD6KH", "summary": null, "wp_count": 2}
+2026-12-21T21:02:45.741719+00:00 - {"actor": {"model": null, "profile": null, "role": "system", "tool": "finalize-tasks"}, "event_id": "01MAD6KXZD306E1CKMXKCEVP4K", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "genesis", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": {"lane_head": "abfd09c42ce2a4831fb34a6bc050c19f7...
+2026-12-21T21:02:46.864519+00:00 - {"actor": {"model": null, "profile": null, "role": "system", "tool": "finalize-tasks"}, "event_id": "01MAD6KZ2G97AGJ08M6EFX72B0", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "genesis", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": {"lane_head": "4dfa6a90b2e09a816b2fc899ea9e991f8...
+2026-12-21T23:00:00+00:00 - {"actor": "hand", "event_id": "01ZZZZZZZZZZZZZZZZZZZZZZZ2", "evidence": null, "execution_mode": "worktree", "force": false, "from_lane": "planned", "mission_id": "01MAD6KH8HV8EVAN5PK12KTQ0Q", "mission_slug": "greeter-01MAD6KH", "policy_metadata": null, "reason": "hand-appended probe", "review_ref": null, "to_lane": "approved", "wp_id": "WP02"}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty doctor mission-state --audit --mission greeter-01MAD6KH
+# doctor mission-state audit
+  Mission                          Errors     Warnings      Info    Codes                            
+  greeter-01MAD6KH                      0            1         3    MISSING_EVIDENCE, UNKNOWN_SHAPE  
+
+Total missions: 1 | With errors: 0 | With warnings: 1 | TeamSpace blockers: 0
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty doctor mission-state --fix --mission greeter-01MAD6KH
+# doctor mission-state fix dry
+Error: Refusing mission-state repair with dirty relevant paths. Commit/stash them first or pass --allow-dirty.
+/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/knownnonedge:  M kitty-specs/greeter-01MAD6KH/status.json; ?? kitty-ops/
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty reconcile --mission greeter-01MAD6KH
+# reconcile
+ERROR greeter-01MAD6KH — no recorded snapshot to reconcile against for greeter-01MAD6KH
+[exit=2]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent action implement WP01 --agent claude:opus:python-pedro --mission greeter-01MAD6KH
+# implement OTHER wp
+Branch: on 'kitty/mission-greeter-01MAD6KH', mission targets 'main'
+✓ Claimed WP01 (agent: claude:opus:python-pedro, PID: 23985, target: kitty/mission-greeter-01MAD6KH)
+
+📍 Workspace: cd /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/l3-scratch/xc/work/knownnonedge
+   Lane workspace: lane-planning (shared by WP01, WP02)
+
+▶▶▶ NEXT STEP: Read the full prompt file now:
+    cat /root/.spec-kitty/spec-kitty-prompts/b5a6f4e437758302/spec-kitty-implement-greeter-01MAD6KH-WP01.md
+
+After implementation, run:
+  1. git status && spec-kitty safe-commit <your-files> -m "feat(WP01): <description>" --to-branch kitty/mission-greeter-01MAD6KH
+  2. spec-kitty agent tasks mark-status T001 --wp WP01 --status done --mission greeter-01MAD6KH
+  3. spec-kitty agent tasks move-task WP01 --to for_review --mission greeter-01MAD6KH --note "Ready for review"
+     (Pre-flight check will verify no uncommitted changes)
+[implement] Commits recorded:
+  - kitty/mission-greeter-01MAD6KH  7cd4ca8  chore: Start WP01 implementation [claude:opus:python-pedro]  [ok]
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty orchestrator-api mission-state --mission greeter-01MAD6KH
+# orchestrator mission-state
+{"contract_version": "2.0.0", "command": "orchestrator-api.mission-state", "timestamp": "2026-12-21T21:08:48.563542+00:00", "correlation_id": "corr-38f5730043974456a0eee5a1baef42d4", "success": true, "error_code": null, "data": {"mission_slug": "greeter-01MAD6KH", "mission_number": null, "mission_type": "software-dev", "summary": {"planned": 0, "claimed": 0, "in_progress": 1, "for_review": 0, "in_review": 0, "approved": 1, "done": 0, "blocked": 0, "canceled": 0}, "work_packages": [{"wp_id": "WP01", "lane": "in_progress", "dependencies": [], "last_actor": null}, {"wp_id": "WP02", "lane": "approved", "dependencies": ["WP01"], "last_actor": null}]}}
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty accept --mission greeter-01MAD6KH --mode local
+# accept
+
+Error: Mission greeter-01MAD6KH: single_branch work packages cannot be landed as reviewed:
+SINGLE_BRANCH_IMPLEMENTATION_MISSING: WP02 was approved with no implementation commit touching its owned_files in the mission branch window 
+5861169b41ec4f77c21f6db89e642f5ec0db13bf..kitty/mission-greeter-01MAD6KH.
+Recovery: implement the work package (commit a real change in its owned_files on the mission branch) and have a reviewer who is not the implementer approve it, then re-run consolidate.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission consolidate --mission greeter-01MAD6KH --dry-run
+# consolidate dry
+Error: ACCEPTANCE_NOT_RECORDED: Mission 'greeter-01MAD6KH' has no recorded acceptance (meta.json has no accepted_at), so it is not consolidated onto 'main'. Next step: Run `spec-kitty accept --mission
+greeter-01MAD6KH`, then re-run consolidate. A Mission already landed through a pull request merge commit is accepted with `spec-kitty accept --mission greeter-01MAD6KH --mode pr --merge-commit <sha>`.
+[exit=1]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty mission-type close --mission greeter-01MAD6KH --discard
+# close discard
+  Branch kitty/mission-greeter-01MAD6KH (tip 7cd4ca8dbb49): 10 commit(s) that exist on no other branch will be deleted
+Discard mission greeter-01MAD6KH? This deletes the mission branch and all worktrees. Unmerged work on those branches WILL BE LOST, and so will the mission's files kept on that branch. [y/N]: 
+[exit=124]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty session-start
+# session-start
+<!-- spec-kitty:orientation -->
+**Spec Kitty v4.0.0rc10** - project: xc-b1 (healthy)
+
+Two usage patterns:
+- **Full mission** (spec -> plan -> tasks -> implement -> review -> merge):
+  trigger: "spec out", "create a mission", "write a spec", "plan this"
+  -> run `/spec-kitty.specify` (slash-command agents), `$spec-kitty-specify` (codex), `/skill:spec-kitty-specify` (pi) or `/spec-kitty-specify` (antigravity, letta, vibe)
+- **Lightweight dispatch** (ad-hoc fix, question, or advice - no mission created):
+  trigger: "hey spec kitty", "use spec kitty to", "spec kitty <anything>"
+  -> **ALWAYS run `spec-kitty dispatch "<request verbatim>"` - do NOT answer directly.**
+  If you work under a named profile, record it:
+  `spec-kitty dispatch "<request verbatim>" --profile <profile-id>`
+  Reason: `spec-kitty dispatch` opens and records the Op (a stated profile is
+  recorded unverified). Skipping it leaves the work untracked.
+  After finishing the work, close the Op with the command printed in the capsule
+  (`spec-kitty profile-invocation complete --invocation-id <id> --outcome <done|failed|abandoned>`).
+<!-- /spec-kitty:orientation -->
+[exit=0]
+
+$ git status --short
+# git status
+?? kitty-ops/
+[exit=0]
+
+$ tail -c 500 kitty-specs/greeter-01MAD6KH/status.events.jsonl
+# log tail
+": null, "to_lane": "in_progress", "wp_id": "WP01"}
+{"actor": {"model": "opus", "profile": "python-pedro", "role": "implementer", "tool": "claude"}, "at": "2026-12-21T21:08:40.685063+00:00", "delta": {"agent_profile": "__resolved_profile_absent__", "agent_profile_version": "__resolved_profile_version_absent__", "model": "__resolved_model_absent__", "provider": "__resolved_provider_absent__", "role": "implementer"}, "event_id": "01MAD6YRNSFTV2SYFJ2MZWKY45", "kind": "annotation", "wp_id": "WP01"}
+[exit=0]

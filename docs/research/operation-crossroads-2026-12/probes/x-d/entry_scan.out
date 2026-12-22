@@ -1,0 +1,54 @@
+Bc boundary clean / Bp boundary with patches / Ic internal clean / Ip internal with patches
+Z outside the nine strata                n= 13654 Bc=550 (4%) Bp=297 (2%) Ic=11119 (81%) Ip=1688 (12%)
+C consolidation and acceptance           n=  4040 Bc=126 (3%) Bp=50 (1%) Ic=2986 (74%) Ip=878 (22%)
+X CLI contract and command tree          n=  6752 Bc=939 (14%) Bp=1199 (18%) Ic=3403 (50%) Ip=1211 (18%)
+A architectural                          n=  2326 Bc=22 (1%) Bp=10 (0%) Ic=2153 (93%) Ip=141 (6%)
+O machine interface                      n=   355 Bc=112 (32%) Bp=109 (31%) Ic=107 (30%) Ip=27 (8%)
+U upgrade and migration                  n=  2323 Bc=89 (4%) Bp=104 (4%) Ic=1798 (77%) Ip=332 (14%)
+E events and store                       n=  1653 Bc=41 (2%) Bp=22 (1%) Ic=1261 (76%) Ip=329 (20%)
+L lanes and worktrees                    n=  2152 Bc=193 (9%) Bp=41 (2%) Ic=1771 (82%) Ip=147 (7%)
+N next runtime and definition intake     n=  1976 Bc=98 (5%) Bp=57 (3%) Ic=1441 (73%) Ip=380 (19%)
+S status and lifecycle                   n=  2426 Bc=31 (1%) Bp=103 (4%) Ic=2073 (85%) Ip=219 (9%)
+nine strata 24003 {'Ic': '16993 (70.8%)', 'Ip': '3664 (15.3%)', 'Bc': '1651 (6.9%)', 'Bp': '1695 (7.1%)'}
+A ['Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic']
+O ['Bp', 'Ic', 'Bc', 'Bp', 'Ic', 'Ic', 'Ip', 'Bc', 'Bp', 'Bp']
+E ['Ip', 'Ic', 'Ic', 'Ic', 'Ic', 'Ip', 'Ic', 'Ic', 'Ic', 'Ic']
+S ['Ic', 'Ip', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic']
+L ['Ic', 'Ip', 'Ip', 'Ic', 'Ip', 'Ic', 'Ic', 'Ic', 'Bp', 'Ic']
+C ['Ip', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Bc', 'Ic', 'Ic', 'Ic']
+N ['Ic', 'Ic', 'Ic', 'Ip', 'Ip', 'Ic', 'Ip', 'Ic', 'Ic', 'Ic']
+U ['Ic', 'Ic', 'Bc', 'Ip', 'Ip', 'Ip', 'Ic', 'Ic', 'Bp', 'Ic']
+X ['Ic', 'Bc', 'Bc', 'Bp', 'Bp', 'Ip', 'Bp', 'Ip', 'Bc', 'Ic']
+Z ['Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic', 'Ic']
+
+Concentration: files with >=5 clean boundary tests, by directory
+  tests/specify_cli/cli/commands: 312/1900 (16%)
+  tests/integration: 250/973 (26%)
+  tests/specify_cli/cli/commands/agent: 198/2393 (8%)
+  tests/terminus: 173/267 (65%)
+  tests/agent: 108/513 (21%)
+  tests/consolidation: 94/3257 (3%)
+  tests/specify_cli/cli/commands/unit: 90/390 (23%)
+  tests/cli: 85/261 (33%)
+  tests/specify_cli/orchestrator_api: 81/199 (41%)
+  tests/cli/commands: 77/292 (26%)
+  tests/specify_cli/invocation: 54/326 (17%)
+  tests/next: 36/440 (8%)
+  tests/orchestrator_api: 31/124 (25%)
+  tests/coordination: 31/628 (5%)
+  tests/migration: 25/192 (13%)
+  tests/upgrade: 24/670 (4%)
+  tests/init: 23/94 (24%)
+  tests/specify_cli/invocation/cli: 22/71 (31%)
+  tests/architectural: 22/2325 (1%)
+  tests/retrospective: 19/358 (5%)
+  tests/specify_cli/test_cli: 19/19 (100%)
+  tests/contract: 17/622 (3%)
+  tests/lanes: 17/1141 (1%)
+  tests/agent/cli/commands: 16/125 (13%)
+  tests/decisions: 15/92 (16%)
+  tests/acceptance: 14/115 (12%)
+  tests/specify_cli/acceptance: 14/374 (4%)
+  tests/specify_cli/compat: 14/441 (3%)
+  tests/status: 14/1611 (1%)
+  tests/audit: 13/269 (5%)

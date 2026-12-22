@@ -1,0 +1,406 @@
+
+######## N1 tests/runtime/test_bridge_no_compat_delegates.py::::test_scan_bridge_imports_ignores_seam_and_unrelated_imports
+DOC: ``runtime_bridge`` and its seams: dependency direction and the re-export surface (#2561, #2560).
+
+#2561 and #2560 moved the bridge's helpers into seam modules
+(``src/runtime/next/runtime_bridge_<seam>.py``). Three structural guarantees
+outlive that move, and each is checked here against the code as it is, with no
+list of the names that moved:
+
+* **Direction.** No seam imports the bridge, in any form or scope. The seams are
+  the bridge's dependen
+  H def scan_bridge_imports(source: str) -> list[str]:
+        """Every import of the bridge module, at any scope."""
+        findings: list[str] = []
+        for node in ast.walk(ast.parse(source)):
+            if isinstance(node, ast.Import):
+                findings += [f"line {node.lineno}: import {a.name}" for a in node.names if a.name == _BRIDGE_MODULE]
+            elif isinstance(node, ast.ImportFrom):
+                absolute = node.level == 0
+                if (absolute and node.module == _BRIDGE_MODULE) or (not absolute and node.module == "runtime_bridge"):
+                    findings.append(f"line {node.lineno}: from {node.module} import ...")
+                elif (absolute and node.module == "runtime.next") or (not absolute and node.module is None):
+                    findings += [f"line {node.lineno}: from {node.module or '.'} import runtime_bridge" for a in node.names if a.name == "runtime_bridge"]
+        return findings
+def test_scan_bridge_imports_ignores_seam_and_unrelated_imports() -> None:
+    source = "from runtime.next import runtime_bridge_io as _io_seam\nfrom runtime.next.runtime_bridge_query import q\nimport logging\n"
+    assert scan_bridge_imports(source) == []
+
+######## N2 tests/runtime/test_analyze_step.py::TestRunOrderIsFrozen::test_frozen_run_without_analyze_still_walks_tasks_to_implement
+DOC: ``next`` issues a guarded ``analyze`` step between tasks and implement (WP07, FR-016, FR-017, US7).
+
+Red-first (T030): before WP07 the runtime walked ``tasks`` straight to
+``implement`` while ``agent action implement`` refused on the missing analysis
+report, and the finalized-board override handed out ``implement`` without
+looking at the report at all (B3).
+
+The analysis-currency check is injected into the runtime as a callable (C-001:
+the runtim
+  I from pathlib import Path
+  I import yaml
+  I from tests.runtime._next_mission_scaffold import CUSTOM_ANALYZE_FAMILY, advance_to_step, scaffold_custom_analyze_mission, scaffold_software_dev
+  H def _issued_step(repo: Path, slug: str) -> str | None:
+        from runtime.next._internal_runtime.engine import _read_snapshot
+        from runtime.next.runtime_bridge import get_or_start_run
+    
+        run_ref = get_or_start_run(slug, repo, "software-dev")
+        return _read_snapshot(Path(run_ref.run_dir)).issued_step_id
+  H def _advance(repo: Path, slug: str, check: Callable[[], AnalysisVerdict] | None = None) -> Decision:
+        from runtime.next.runtime_bridge import decide_next_via_runtime
+    
+        return decide_next_via_runtime("codex", slug, "success", repo, analysis_currency=check)
+    def test_frozen_run_without_analyze_still_walks_tasks_to_implement(self, tmp_path: Path) -> None:
+        from runtime.next.runtime_bridge import get_or_start_run
+
+        repo = tmp_path / "frozen"
+        scaffold_software_dev(repo, _WALKED_SLUG, with_spec=True, with_plan=True, with_tasks_md=True, wps={"WP01": "planned"})
+        run_ref = get_or_start_run(_WALKED_SLUG, repo, "software-dev")
+        frozen = Path(run_ref.run_dir) / "mission_template_frozen.yaml"
+        template = yaml.safe_load(frozen.read_text(encoding="utf-8"))
+        template["steps"] = [step for step in template["steps"] if step["id"] != "analyze"]
+        for step in template["steps"]:
+            step["depends_on"] = ["tasks" if dep == "analyze" else dep for dep in step.get("depends_on") or []]
+        old_order = yaml.safe_dump(template, sort_keys=False)
+        assert "id: analyze" not in old_order, "the fixture must reproduce a pre-WP07 frozen template"
+        frozen.write_text(old_order, encoding="utf-8")
+        advance_to_step(repo, _WALKED_SLUG, "software-dev", "tasks")
+
+        decision = _advance(repo, _WALKED_SLUG)
+
+        assert decision.kind == _STEP, decision.reason
+        assert decision.action == "implement"
+        assert _issued_step(repo, _WALKED_SLUG) == "implement"
+
+######## N3 tests/next/test_mission_definition.py::::test_a_project_supplies_a_definition_only_by_its_own_directory
+DOC: The executor's input: reading a mission-type definition in the packs-contract layout.
+
+What is verified is the contract the executor depends on: a readable definition
+becomes an ordered set of steps with their prompts and declared artefacts, and a
+definition the executor cannot run is refused with a named code rather than
+partially read.
+  I import shutil
+  I from pathlib import Path
+  I from runtime.next.mission_definition import FROZEN_DEFINITION_DIRNAME, MissionDefinitionIdMismatchError, MissionDefinitionMalformedError, MissionDefinitionNotFoundError, MissionDefinitionReferenceErro
+  H def checks(tmp_path: Path) -> Path:
+        directory = tmp_path / "checks"
+        shutil.copytree(FIXTURE, directory)
+        return directory
+def test_a_project_supplies_a_definition_only_by_its_own_directory(checks: Path, tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    assert supplied_definition(project, "checks") is None
+
+    shutil.copytree(checks, project / ".kittify" / "mission-types" / "checks")
+    assert supplied_definition(project, "checks").id == "checks"
+
+######## N4 tests/runtime/test_doctor_command_file_health.py::::test_globalized_project_with_empty_local_dir_is_healthy
+DOC: Tests for specify_cli.runtime.doctor.check_command_file_health.
+
+Covers the version-marker head-scan logic introduced when the marker
+moved from line 1 (legacy) to immediately after the YAML frontmatter
+(new layout), plus the routing to the user-global command directory
+(canonical since the ``3.1.2_globalize_commands`` migration — see #1794).
+These tests pin the contract that:
+
+- Command files are looked up at the agent's global command directory
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.runtime.doctor import check_command_file_health
+  H def _bootstrap_project(tmp_path: Path, agent_root: str = ".claude", subdir: str = "commands") -> Path:
+        """Create a minimal kittify project with a single configured agent."""
+        kittify = tmp_path / ".kittify"
+        kittify.mkdir(parents=True, exist_ok=True)
+        agent_key = agent_root.lstrip(".")
+        (kittify / "config.yaml").write_text(
+            f"project:\n  uuid: test-uuid-1234\nagents:\n  available:\n    - {agent_key}\n",
+            encoding="utf-8",
+        )
+        return tmp_path
+  H def _patch_global_command_dir(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+        """Route get_global_command_dir to a tmp_path-scoped dir, keyed by agent."""
+        monkeypatch.setattr(
+            "specify_cli.runtime.agent_commands.get_global_command_dir",
+            lambda agent_key: tmp_path / "_global_commands" / agent_key,
+        )
+  H def _write_full_consumer_file_set(
+        tmp_path: Path,
+        *,
+        factory,
+        agent_root: str = ".claude",
+    ) -> None:
+        """Write every consumer command file using *factory(command, is_prompt) -> str*."""
+        from specify_cli.shims.registry import CLI_DRIVEN_COMMANDS, PROMPT_DRIVEN_COMMANDS
+    
+        target_dir = _global_dir(tmp_path, agent_root)
+        target_dir.mkdir(parents=True, exist_ok=True)
+        for command in PROMPT_DRIVEN_COMMANDS:
+            (target_dir / f"spec-kitty.{command}.md").write_text(factory(command, True), encoding="utf-8")
+        for command in CLI_DRIVEN_COMMANDS:
+            (target_dir / f"spec-kitty.{command}.md").write_text(factory(command, False), encoding="utf-8")
+  H def _new_layout_shim() -> str:
+        """Shim file using the post-fix layout (frontmatter on line 1)."""
+        return (
+            "---\n"
+            "description: Demo command\n"
+            "---\n"
+            f"{_current_marker()}\n"
+            "Run this exact command and treat its output as authoritative.\n"
+            "Do not rediscover context from branches, files, prompt contents, or separate charter loads.\n"
+            "When mission selection is required, pass --mission <handle> (mission_id, mid8, or mission_slug).\n"
+            "\n"
+            "`spec-kitty agent action implement $ARGUMENTS --agent claude`\n"
+        )
+  H def _new_layout_prompt() -> str:
+        """Prompt-driven file: long body + frontmatter + marker after frontmatter."""
+        body_lines = [f"Body line {i}" for i in range(60)]
+        return f"---\ndescription: Demo prompt\n---\n{_current_marker()}\n" + "\n".join(body_lines) + "\n"
+def test_globalized_project_with_empty_local_dir_is_healthy(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Regression for #1794: a project-local .claude/commands/ left behind by the
+    3.1.2_globalize_commands migration (dir present, spec-kitty files removed)
+    must not be reported as 15 missing files when the global dir is healthy."""
+    _patch_global_command_dir(monkeypatch, tmp_path)
+    project = _bootstrap_project(tmp_path)
+    local_dir = project / ".claude" / "commands"
+    local_dir.mkdir(parents=True)  # the migration removes files; the dir often remains
+    assert not list(local_dir.glob("spec-kitty.*"))
+
+    def factory(command: str, is_prompt: bool) -> str:
+        return _new_layout_prompt() if is_prompt else _new_layout_shim()
+
+    _write_full_consumer_file_set(tmp_path, factory=factory)
+    issues = check_command_file_health(project)
+    assert issues == []
+    assert not list(local_dir.glob("spec-kitty.*"))
+
+######## N5 tests/mission_runtime/test_placement_seam_owned.py::::test_tolerate_flag_none_state_still_fails_closed
+DOC: owned-checkout-lifecycle-authority WP04 (T017/T019) — ``placement_seam(owned=)``.
+
+Gives the ONE placement authority an owned arm that cannot fold to the
+repository root checkout (R-04, contracts/owned-checkout-carrier.md §7), and
+pins that topology is decided exactly once, at minting (FR-023, R-16): the
+placement layer no longer refuses by topology at all
+(``_require_owned_single_branch`` is deleted).
+  I from pathlib import Path
+  I import pytest
+  I from mission_runtime import ActionContextError, MissionArtifactKind, MissionTopology, TopologySurface, is_primary_artifact_kind, placement_seam, routes_through_coordination
+  I from mission_runtime.owned_checkout import OwnedCheckout, OwnedRefusalCode
+  H def _lanes_with_coord_repo(tmp_path: Path) -> tuple[Path, Path]:
+        """A real git repo carrying a ``lanes_with_coord`` mission with a
+        materialised coordination worktree -- so a COORD-partition read has a real
+        location to resolve to (not just the declared-but-unmaterialized window)."""
+        r = tmp_path / "R"
+        r.mkdir()
+        _git(r, "init", "-q", "-b", "main")
+        _git(r, "config", "user.email", "wp04-t019@example.test")
+        _git(r, "config", "user.name", "WP04 T019")
+        _git(r, "config", "commit.gpgsign", "false")
+        (r / "README.md").write_text("seed\n", encoding="utf-8")
+        _git(r, "add", "-A")
+        _git(r, "commit", "-qm", "seed")
+    
+        p = tmp_path / "P"
+        _git(r, "worktree", "add", "-qb", "codex/owned-coord", str(p))
+        mid8 = "01M3LAWC"
+        mission_id = f"{mid8}00000000000000000001"
+        mission = p / "kitty-specs" / f"{_SLUG}-{mid8}"
+        mission.mkdir(parents=True)
+        coord_branch = f"kitty/mission-owned-coord-{mid8.lower()}"
+        _git(r, "branch", coord_branch)
+        coord_worktree = r / ".worktrees" / f"{_SLUG}-{mid8}-coord"
+        _git(r, "worktree", "add", "-q", str(coord_worktree), coord_branch)
+        (coord_worktree / "kitty-specs" / f"{_SLUG}-{mid8}").mkdir(parents=True)
+        _git(coord_worktree, "add", "-A")
+        subprocess.run(["git", "commit", "-qm", "materialize coord"], cwd=coord_worktree, check=False)
+    
+  H def _lanes_with_coord_fact(r: Path, p: Path) -> OwnedCheckout:
+        mid8 = "01M3LAWC"
+        slug = f"{_SLUG}-{mid8}"
+        return OwnedCheckout._mint(
+            repository_root=r,
+            owned_root=p,
+            mission_dir=p / "kitty-specs" / slug,
+            mission_slug=slug,
+            topology=MissionTopology.LANES_WITH_COORD,
+            write_branch="codex/owned-coord",
+        )
+  H def _tolerant_status_read_dir(r: Path, fact: OwnedCheckout) -> Path:
+        from mission_runtime import mission_context_for
+    
+        context = mission_context_for(r, fact.mission_slug, owned=fact, tolerate_unmaterialized_coord=True)
+        return context.artifact(MissionArtifactKind.STATUS_STATE).read_dir
+def test_tolerate_flag_none_state_still_fails_closed(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """NONE (no mid8 signal) stays fail-closed under the flag."""
+    from specify_cli.missions import _read_path_resolver
+
+    r, p = _lanes_with_coord_repo(tmp_path)
+    fact = _lanes_with_coord_fact(r, p)
+    monkeypatch.setattr(_read_path_resolver, "probe_coord_state", lambda *_a, **_k: _read_path_resolver.CoordState.NONE)
+
+    with pytest.raises(ActionContextError) as excinfo:
+        _tolerant_status_read_dir(r, fact)
+    assert excinfo.value.code == OwnedRefusalCode.OWNED_COORDINATION_WORKSPACE_UNAVAILABLE
+
+######## N6 tests/next/test_engine_plan_advance.py::::test_plan_advance_is_exactly_what_next_step_then_issues
+DOC: The engine is the single authority for "apply the result and plan the next
+step" (owned-checkout-lifecycle-authority WP11, review cycle 1 findings 3/4).
+
+``plan_advance`` computes what ``next_step`` will issue WITHOUT writing anything, so the bridge can
+resolve a planned WP-iteration step's workspace BEFORE the advance is
+persisted. ``next_step`` is plan + commit over the same plan, so the two can
+never diverge. These tests use the REAL engine an
+  I from pathlib import Path
+  I from runtime.next._internal_runtime import MissionPolicySnapshot, NullEmitter, next_step, start_mission_run
+  I from runtime.next._internal_runtime.engine import _read_snapshot, apply_result, commit_advance, existing_template_path, plan_advance
+  H def _start_run(tmp_path: Path) -> Any:
+        steps: list[dict[str, Any]] = [
+            {"id": "lead_in", "title": "Lead-in", "description": "before the second step", "prompt": "Do the lead-in."},
+            {"id": "second", "title": "Second", "description": "x", "prompt": "Go on.", "depends_on": ["lead_in"]},
+        ]
+        raw: dict[str, Any] = {"mission": {"key": "plan-advance", "name": "Plan advance", "version": "1.0.0"}, "steps": steps}
+        mission_dir = tmp_path / "missions" / "plan-advance"
+        mission_dir.mkdir(parents=True)
+        yaml_path = mission_dir / "mission.yaml"
+        yaml_path.write_text(yaml.safe_dump(raw, sort_keys=True), encoding="utf-8")
+        run_ref = start_mission_run(
+            template=load_mission_template_file(yaml_path),
+            template_path=str(yaml_path),
+            inputs={"mission_owner_id": "owner-1"},
+            policy_snapshot=MissionPolicySnapshot(),
+            run_store=tmp_path / "runs",
+            emitter=NullEmitter(),
+        )
+        first = next_step(run_ref, agent_id="agent-1", emitter=NullEmitter())
+        assert first.step_id == "lead_in"
+        return run_ref
+def test_plan_advance_is_exactly_what_next_step_then_issues(tmp_path: Path) -> None:
+    run_ref = _start_run(tmp_path)
+
+    plan = plan_advance(run_ref, "agent-1", "success")
+    issued = next_step(run_ref, agent_id="agent-1", emitter=NullEmitter())
+
+    assert (plan.decision.kind, plan.decision.step_id) == (issued.kind, issued.step_id) == ("step", "second")
+    assert plan.completed_step_id == "lead_in"
+
+######## N7 tests/specify_cli/runtime/test_agent_commands_scope.py::::test_schema_one_stamp_forces_one_build
+DOC: WP06 (#6470, #3048 context): the home-folder command writer is scoped and cleans up.
+
+* Startup (``ensure_global_agent_commands()`` with no keys) refreshes only the
+  slash-command agents configured in the project at the working directory
+  whose global commands are already installed (DL6), and none outside a
+  project; an empty key list never means "all".
+* The schema-2 freshness stamp records healthy keys, so a scoped call
+  short-circuits with
+  I import json
+  I from pathlib import Path
+  I import pytest
+  I import specify_cli.runtime.agent_commands as ac
+  H def env(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Path, Path, Path]]:
+        """Isolated HOME / SPEC_KITTY_HOME, CWD outside any project."""
+        home = tmp_path / "home"
+        kittify_home = tmp_path / "kittify"
+        home.mkdir()
+        monkeypatch.setenv("HOME", str(home))
+        monkeypatch.setenv("SPEC_KITTY_HOME", str(kittify_home))
+        for name in ("OPENCODE_CONFIG_DIR", "XDG_CONFIG_HOME", "LLXPRT_CONFIG_HOME", "SPECIFY_REPO_ROOT"):
+            monkeypatch.delenv(name, raising=False)
+        outside = tmp_path / "outside"
+        outside.mkdir()
+        with contextlib.chdir(outside):
+            yield home, kittify_home, tmp_path
+  H def _count_preparations(monkeypatch: pytest.MonkeyPatch) -> dict[str, int]:
+        calls = {"n": 0}
+        original = AssetPreparation.__init__
+    
+        def _counting(self: AssetPreparation, *args: object, **kwargs: object) -> None:
+            calls["n"] += 1
+            original(self, *args, **kwargs)
+    
+        monkeypatch.setattr(AssetPreparation, "__init__", _counting)
+        return calls
+  H def _stamp(kittify_home: Path) -> dict[str, object]:
+        payload: dict[str, object] = json.loads((kittify_home / "cache" / ac._FRESHNESS_STAMP_FILENAME).read_text(encoding="utf-8"))
+        return payload
+def test_schema_one_stamp_forces_one_build(env: tuple[Path, Path, Path], monkeypatch: pytest.MonkeyPatch) -> None:
+    _home, kittify_home, _tmp_path = env
+    ac.ensure_global_agent_commands(agent_keys=["claude"])
+    stamp_path = kittify_home / "cache" / ac._FRESHNESS_STAMP_FILENAME
+    current = _stamp(kittify_home)
+    stamp_path.write_text(
+        json.dumps({"cli_version": current["cli_version"], "template_source_signature": current["template_source_signature"], "agent_keys": ["claude"]}),
+        encoding="utf-8",
+    )
+    assert ac._read_freshness_stamp(stamp_path) is None
+    calls = _count_preparations(monkeypatch)
+    ac.ensure_global_agent_commands(agent_keys=["claude"])
+    assert calls["n"] > 0, "a schema-1 stamp must force a build"
+    assert _stamp(kittify_home)["schema"] == ac._FRESHNESS_SCHEMA
+    calls["n"] = 0
+    ac.ensure_global_agent_commands(agent_keys=["claude"])
+    assert calls["n"] == 0, "the rebuild writes a schema-2 stamp, so the next call is warm"
+
+######## N8 tests/mission_runtime/test_package_cold_import.py::::test_core_constants_reexports_the_kernel_owned_name
+DOC: ``import mission_runtime`` loads nothing from ``specify_cli``.
+
+The package's submodules reach ``specify_cli`` only inside functions. Its one
+module-level upward import, the Mission base-location constant, moved to
+``kernel.project_layout``. This test pins the result in a fresh interpreter,
+so a new module-level upward import fails here by name.
+@pytest.mark.fast
+def test_core_constants_reexports_the_kernel_owned_name() -> None:
+    from kernel import project_layout
+    from specify_cli.core import constants
+
+    assert constants.KITTY_SPECS_DIR is project_layout.KITTY_SPECS_DIR
+    assert "KITTY_SPECS_DIR" in constants.__all__
+
+######## N9 tests/mission_runtime/test_coord_remedy.py::::test_tracking_ref_present_skips_the_fetch_step
+DOC: #5287: the one remote-only remedy builder (``mission_runtime.coord_remedy``).
+  I from mission_runtime.coord_remedy import RemoteOnlyBranch, coordination_doctor_command, remote_only_branch, remote_only_steps
+@pytest.mark.unit
+def test_tracking_ref_present_skips_the_fetch_step() -> None:
+    facts = RemoteOnlyBranch(branch=_BRANCH, remote="upstream", tracking_ref_present=True, remotes=("upstream",))
+
+    text = remote_only_steps(facts, _ROOT, _DOCTOR)
+
+    assert text == (
+        f"Run in order: `git -C {_ROOT} branch {_BRANCH} refs/remotes/upstream/{_BRANCH}`, then `spec-kitty doctor coordination --mission demo-01ABCDEF --fix`."
+    )
+
+######## N10 tests/next/test_runtime_bridge_unit.py::TestFullLoop::test_offline_no_network
+DOC: Unit tests for the runtime bridge module.
+
+This file imports runtime symbols only via ``runtime.next._internal_runtime``
+following the WP02 cutover in mission ``shared-package-boundary-cutover-01KQ22DS``.
+No quarantined ``spec_kitty_runtime`` references are needed; tests assert against
+the internalized runtime surface, which is the authoritative production target.
+  I from pathlib import Path
+  H def _scaffold_project(
+        tmp_path: Path,
+        mission_slug: str = "042-test-feature",
+        mission_type: str = "software-dev",
+    ) -> Path:
+        repo_root = tmp_path / "project"
+        repo_root.mkdir()
+        _init_git_repo(repo_root)
+    
+        kittify = repo_root / ".kittify"
+        kittify.mkdir()
+    
+        feature_dir = repo_root / "kitty-specs" / mission_slug
+        feature_dir.mkdir(parents=True)
+        (feature_dir / "meta.json").write_text(
+            json.dumps({"mission_type": mission_type}),
+            encoding="utf-8",
+        )
+        # A Mission runs from the definition recorded in it at create (FR-003).
+        record_mission_type(feature_dir, mission_type)
+    
+        return repo_root
+    def test_offline_no_network(self, tmp_path: Path) -> None:
+        """Verify no network calls — NullEmitter used throughout."""
+        repo_root = _scaffold_project(tmp_path)
+
+        from runtime.next.runtime_bridge import decide_next_via_runtime
+
+        # This should work without any network access
+        decision = decide_next_via_runtime("test", "042-test-feature", "success", repo_root)
+        assert decision.kind in ("step", "terminal", "blocked")

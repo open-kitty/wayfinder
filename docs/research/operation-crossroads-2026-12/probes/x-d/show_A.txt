@@ -1,0 +1,520 @@
+
+######## A1 tests/architectural/test_no_legacy_terminology.py::::test_docs_adr_exemption_is_narrow
+DOC: Architectural test: forbidden legacy terminology must not reappear.
+
+Locks in the rename performed by mission 01KSPN6C
+(rename-[forbidden]-to-status-commit). If either forbidden term
+reappears in the active-source surface (`src/`, `tests/`, `docs/`),
+CI fails and the PR is rejected.
+
+The forbidden terms are constructed via string concatenation in this
+module so the test file does not flag itself.
+  H def _line_is_excluded(line: str) -> bool:
+        """Exclude only canonical source paths; content never grants an exemption."""
+        hit = _hit_parts(line)
+        if hit is None:
+            return False
+        path = hit[0]
+        directories = path.split("/")[:-1]
+        for excluded in _EXCLUDED_PATH_FRAGMENTS:
+            if excluded in {".worktrees/", ".venv/", "node_modules/", ".git/"}:
+                if excluded[:-1] in directories:
+                    return True
+            elif (excluded.endswith("/") and path.startswith(excluded)) or path == excluded:
+                return True
+        return False
+def test_docs_adr_exemption_is_narrow() -> None:
+    """docs/adr/ is exempt as historical snapshots, but the rest of docs/ is not.
+
+    Regression for WP06 (mission 01KW3SBK): 117 historical ADRs moved from the
+    unscanned ``architecture/`` tree into the scanned ``docs/adr/`` tree. Their
+    bodies are immutable, byte-for-byte snapshots (NFR-001/C-002), so quoted
+    legacy terms inside them must not trip the guard — mirroring the existing
+    kitty-specs/ historical-artifact exemption.
+
+    This test pins the exemption as *narrow*: only ``docs/adr/`` is excluded.
+    Any other docs/ path (guides, architecture, a top-level docs page) must
+    still be scanned, so a real regression there is caught.
+    """
+    forbidden = _FORBIDDEN_TERMS[0]
+
+    # A hit inside docs/adr/ is treated as an immutable historical snapshot.
+    adr_hit = f"docs/adr/3.x/2026-04-17-1-some-decision.md:103:No inheritance {forbidden}."
+    assert _line_is_excluded(adr_hit), "docs/adr/ hits must be exempt — historical decision records are immutable snapshots (NFR-001/C-002)."
+
+    # The rest of docs/ must remain in scope: an exemption here would be a
+    # blanket docs/ carve-out and a regression.
+    still_scanned = (
+        f"docs/guides/onboarding.md:7:Run the {forbidden} before merging.",
+        f"docs/architecture/overview.md:12:The {forbidden} step is required.",
+        f"docs/status-model.md:3:Avoid the legacy {forbidden} wording.",
+    )
+    for hit in still_scanned:
+        assert not _line_is_excluded(hit), (
+            f"Non-ADR docs path must still be scanned for legacy terms: {hit!r}. The docs/adr/ exemption must not blanket-exempt all of docs/."
+        )
+
+######## A2 tests/architectural/test_no_dead_symbols.py::::test_no_false_negative_call_accessor_detector_direct_chain
+DOC: Symbol-level dead-code gate (Slice F WP02 / FR-120).
+
+Where ``test_no_dead_modules`` ensures every module has at least one
+non-test caller, this gate ensures every public module-level NAME has
+at least one non-test caller too. A public class declared in
+``__all__`` with zero callers -- the failure mode that bit Mission B
+WP08 cycle 1 -- fails here.
+
+ATDD anchor: AC-8 (covers: FR-120, FR-122).
+
+Scope (#470): widened beyond ``__all__``
+------------
+  I import ast
+  I from collections.abc import Set as AbstractSet
+  I from specify_cli.ast_analysis.imports import extract_static_all as _extract_all_literal
+  I from tests.architectural._symbol_key import CorpusModule, Location, SymbolKey, bind_call_accessor_aliases, classify_collisions, definition_span, find_module_factory_functions, key_tier, record_call_ch
+  H def _build_alias_map_and_consts(
+        tree: ast.Module,
+        containing_pkg: str,
+    ) -> tuple[dict[str, str], dict[str, str]]:
+        """Build per-file import alias map and top-level string constants.
+    
+        Returns ``(alias_map, str_consts)`` where:
+    
+        * ``alias_map`` maps a local Python name to the dotted module it
+          resolves to.  Explicit and unaliased ``ImportFrom`` bindings are
+          captured:
+    
+          - ``import a.b.c as x``  →  ``{"x": "a.b.c"}``
+          - ``from X import Y`` / ``from X import Y as Z``  →
+            ``{"Y"/"Z": "X.Y"}`` (absolute X)
+    
+          Plain ``import a.b.c`` (no alias) is skipped: the gate only needs
+          to trace ``x.attr``-style attribute accesses where the module is
+          bound to a single local name.
+    
+        * ``str_consts`` maps top-level ``NAME = "string"`` (or ``AnnAssign``)
+          to the string value.  Used by ``_record_facade_edges`` to resolve
+          symbolic module-path variables like ``_EVENTS_MODULE = ".events"``.
+        """
+        alias_map: dict[str, str] = {}
+        # Walk ALL nodes for import aliases: late/local imports (inside functions
+        # or try-blocks) are common in spec-kitty for cycle-safety, and the
+        # module-attr detector must see them.  String-constant resolution is
+  H def _resolve_relative_module(mod_path: str, containing_pkg: str) -> str:
+        """Resolve a relative-or-absolute dotted module path to its absolute form.
+    
+        ``".clock"`` resolved from ``"specify_cli.sync"`` →
+        ``"specify_cli.sync.clock"``.  Absolute paths are returned unchanged.
+        """
+        if not mod_path.startswith("."):
+            return mod_path
+        level = len(mod_path) - len(mod_path.lstrip("."))
+        rel = mod_path.lstrip(".")
+        pkg_parts = containing_pkg.split(".") if containing_pkg else []
+        base_parts = pkg_parts[: len(pkg_parts) - (level - 1)] if level > 1 else list(pkg_parts)
+        if rel:
+            base_parts = base_parts + rel.split(".")
+        return ".".join(base_parts)
+  H def _symbol_has_caller(
+        name: str,
+        mod_dotted: str,
+        per_symbol: Mapping[str, AbstractSet[str]],
+        submodule_prefixes: Mapping[str, list[str]],
+    ) -> bool:
+        """Return True iff *name* (declared in ``mod_dotted.__all__``) has a caller.
+    
+        A symbol is "called" if any ``from <X> import <name>`` site in ``src/``
+        targets:
+    
+        * the declaring module itself (``X == mod_dotted``);
+        * the declaring module's parent package (``X == parent(mod_dotted)``)
+          -- the parent re-exports the name via its own ``__all__``;
+        * any submodule of ``mod_dotted`` (``X.startswith(mod_dotted + ".")``)
+          -- this covers package ``__init__.py`` re-exports: a name listed
+          in ``charter.__all__`` and imported via ``charter.activation.compiler``
+          proves the symbol is live runtime code.
+    
+        The third rule is necessary because the WP08 anti-pattern we gate
+        against is *symbol with zero callers anywhere*, not *symbol unused
+        via this exact import path*. Re-export contracts are honoured by
+        proof-of-life from any importer of the canonical implementation.
+        """
+        # Direct: from mod_dotted import name
+        if name in per_symbol.get(mod_dotted, set()):
+            return True
+        # Re-export via parent package
+  H def _submodule_index(per_symbol: Mapping[str, AbstractSet[str]]) -> dict[str, list[str]]:
+        """Build ``{prefix: [submodule, ...]}`` for fast submodule lookups.
+    
+        Used by ``_symbol_has_caller`` to honour re-export proof-of-life.
+        """
+        out: dict[str, list[str]] = {}
+        for target in per_symbol:
+            if "." not in target:
+                continue
+            parts = target.split(".")
+            for i in range(1, len(parts)):
+                prefix = ".".join(parts[:i])
+                out.setdefault(prefix, []).append(target)
+        return out
+def test_no_false_negative_call_accessor_detector_direct_chain() -> None:
+    """Detector (e) -- dynamic-access→live, direct call-chain shape (IC-01/#2559).
+
+    ``factory().attr`` -- a zero-arg module-scope function whose body
+    resolves ``target_mod`` via ``importlib.import_module(...)``, called and
+    immediately attribute-accessed with no intermediate local -- rescues
+    ``target_mod::Live`` exactly as a plain ``alias.Live`` import-bound
+    access would. Resolved generally (no name special-case for
+    ``runtime_bridge`` anywhere in the resolver).
+    """
+    src = "import importlib\ndef _factory():\n    return importlib.import_module('target_mod')\n_factory().Live\n"
+    tree = ast.parse(src)
+    alias_map, str_consts = _build_alias_map_and_consts(tree, "")
+    known_modules = frozenset({"target_mod"})
+    factories = find_module_factory_functions(tree, alias_map, str_consts, "", known_modules, _resolve_relative_module)
+    ps: dict[str, set[str]] = {}
+    record_call_chain_attr_edges(tree, factories, ps)
+    sub_idx = _submodule_index(ps)
+
+    assert _symbol_has_caller("Live", "target_mod", ps, sub_idx), (
+        "target_mod::Live must be rescued by _factory().Live where _factory() dynamically resolves target_mod via importlib.import_module"
+    )
+    assert not _symbol_has_caller("Live", "unrelated_mod", ps, sub_idx), (
+        "unrelated_mod::Live must NOT be rescued -- the resolver must not widen liveness to any attribute access (contract anti-goal)"
+    )
+
+######## A3 tests/architectural/test_universe_store.py::::test_invalid_record_is_replaced_by_a_fresh_collection
+DOC: Contract tests for the keyed on-disk store behind ``collect_universe()``.
+
+Mission ``shared-collection-and-shard-recapture-01M42V58`` WP01 (FR-001..FR-007, FR-010,
+FR-012, NFR-004, C-003). Every refusal row of ``contracts/collection-store.md`` is pinned by a
+test that carries a paired positive control on the same fixture, so a guard that never fires and
+a guard that always fires are both caught.
+
+No test here performs a real collection: the colle
+  I import json
+  I from pathlib import Path
+  I from tests.architectural import _universe_store as us
+  H class Collector:
+        """A counting fake for the fresh-collection helper."""
+    
+        def __init__(self, records: Records | None = None) -> None:
+            self.records = records if records is not None else _universe()
+            self.calls = 0
+    
+        def __call__(self) -> Records:
+            self.calls += 1
+            copy: Records = json.loads(json.dumps(self.records))
+            return copy
+  H def repo(tmp_path: Path) -> Path:
+        root = tmp_path / "repo"
+        root.mkdir()
+        _git(root, "init", "-q")
+        _git(root, "config", "user.email", "store-test@example.invalid")
+        _git(root, "config", "user.name", "Store Test")
+        (root / ".gitignore").write_text(".pytest_cache/\n", encoding="utf-8")
+        _commit_file(root, "tracked.txt", "one\n")
+        return root
+  H def report(tmp_path: Path) -> Path:
+        return tmp_path / "reuse-report.jsonl"
+  H def _request(
+        repo: Path,
+        collector: Collector,
+        report: Path,
+        **overrides: Any,
+    ) -> tuple[Records, dict[str, Any]]:
+        """One ``collect_through_store`` call; returns the records and the report line it wrote."""
+        kwargs: dict[str, Any] = {
+            "root_override": False,
+            "environ": {us.REPORT_ENV_VAR: str(report)},
+            "dependencies": _DEPS,
+            "interpreter": _INTERP,
+            "platform": "linux",
+        }
+        kwargs.update(overrides)
+        records = us.collect_through_store(repo, collector, **kwargs)
+        return records, _last_report(report)
+  H def _edit_record(repo: Path, mutate: Any) -> None:
+        (path,) = us.store_dir(repo).glob("*.json")
+        data = json.loads(path.read_text(encoding="utf-8"))
+        mutate(data)
+        path.write_text(json.dumps(data), encoding="utf-8")
+)
+def test_invalid_record_is_replaced_by_a_fresh_collection(repo: Path, report: Path, corruption: str) -> None:
+    collector = Collector()
+    _request(repo, collector, report)
+    assert _request(repo, collector, report)[1]["outcome"] == "reused", "control: the valid record is reused"
+    assert collector.calls == 1
+
+    (path,) = us.store_dir(repo).glob("*.json")
+    if corruption == "unreadable-json":
+        path.write_text("{this is not json", encoding="utf-8")
+    elif corruption == "wrong-schema":
+        _edit_record(repo, lambda data: data.update(schema=us.SCHEMA + 1))
+    elif corruption == "count-mismatch":
+        _edit_record(repo, lambda data: data.update(count=data["count"] + 1))
+    elif corruption == "empty-records":
+        _edit_record(repo, lambda data: data.update(records=[], count=0))
+    elif corruption == "below-floor":
+        _edit_record(repo, lambda data: data.update(records=data["records"][: _FLOOR - 1], count=_FLOOR - 1))
+    else:
+        _edit_record(repo, lambda data: data.update(records="oops"))
+
+    records, line = _request(repo, collector, report)
+
+    assert (line["outcome"], line["reason"]) == ("collected", "invalid-record")
+    assert records == collector.records
+    assert collector.calls == 2
+    assert _request(repo, collector, report)[1]["outcome"] == "reused", "the file was replaced with a valid record"
+    assert collector.calls == 2
+
+######## A4 tests/architectural/test_egress_consent_boundary.py::TestAllowlistIntegrity::test_allowlist_and_worklist_are_disjoint
+DOC: Architectural gate: no project data leaves the machine from an unlisted file.
+
+Issue Priivacy-ai/spec-kitty#3030 (P0 confidentiality). On 2026-07-27, 1,322
+events belonging to five never-opted-in projects were delivered alongside 7,811
+from the intended one. This mission then found and closed egress paths **one at
+a time, five separate times**, each by a different review; a dedicated sink-first
+enumeration (``kitty-specs/journal-project-consent-3
+    def test_allowlist_and_worklist_are_disjoint(self) -> None:
+        """A file cannot be both gated and known-ungated."""
+        overlap = sorted(_EGRESS_ALLOWLIST_FILES & _KNOWN_UNGATED_FILES)
+        assert not overlap, (
+            f"{overlap} appear in both _EGRESS_ALLOWLIST and _KNOWN_UNGATED. The "
+            "work-list entry would then be unfalsifiable — clearing it would change "
+            "nothing, because the allowlist already permits the file."
+        )
+
+######## A5 tests/architectural/test_kernel_no_charter_offering_import.py::::test_kernel_holds_no_charter_or_specify_cli_vocabulary
+DOC: Kernel domain-agnostic sibling-path-resolution gate (FR-004, SC-002, NFR-002).
+
+The documented dependency direction is::
+
+    kernel (root) <- charter <- glossary/runtime/mission_runtime <- specify_cli
+
+so no module under ``src/kernel/`` may hold a string identifying ``charter``,
+``specify_cli``, or any mission-type name -- kernel must not know the
+vocabulary of the layers above it.
+
+Note (charter-code-topology-01M152G1, S5): the former ``src/doc
+  H def _kernel_sources() -> dict[str, str]:
+        """``{src-relative path: source}`` for every module under ``src/kernel/``."""
+        return {str(path.relative_to(_SRC)): path.read_text(encoding="utf-8") for path in sorted(_KERNEL_ROOT.rglob("*.py")) if "__pycache__" not in path.parts}
+  H def _resolved_kernel_allowlist() -> tuple[Counter[CompositeKey], list[tuple[ContentDescriptor, str]]]:
+        """``_PRE_EXISTING_EXEMPTIONS`` resolved against the real tree (standing gate + stale test)."""
+        return resolve_allowlist(_PRE_EXISTING_EXEMPTIONS, _source_under_src)
+  H def _split_kernel_findings(sources: Mapping[str, str], allowed: Counter[CompositeKey]) -> tuple[list[_KernelFinding], list[_KernelFinding], Counter[CompositeKey]]:
+        """Split the findings in *sources* into ``(unexpected, suppressed, unused)`` via :func:`partition_findings`."""
+        findings = _kernel_findings(sources)
+        unexpected, unused = partition_findings(((finding.key, finding) for finding in findings), allowed)
+        reported = set(unexpected)
+        return unexpected, [finding for finding in findings if finding not in reported], unused
+def test_kernel_holds_no_charter_or_specify_cli_vocabulary() -> None:
+    """FR-004 / SC-002: no ``src/kernel/**`` module names doctrine/specify_cli/mission-types.
+
+    This is the FR-004 / SC-002 / NFR-002 gate. It fails on module-level
+    imports, in-function imports, and any exact string literal (including as
+    a call argument or f-string component) matching the forbidden vocabulary.
+    See ``test_walker_catches_in_function_call_argument`` for the committed
+    proof that the string-literal leg is real (mirrors the charter gate's own
+    NFR-004-style self-mutation discipline).
+
+    Each ``_PRE_EXISTING_EXEMPTIONS`` descriptor suppresses at most one
+    finding, matched by content identity ``(rel_path, qualname, token_line)``
+    rather than by line number -- any *other* violation, including a new one
+    elsewhere in the same function, still reds this gate.
+    """
+    unexpected, _suppressed, _unused = _split_kernel_findings(_kernel_sources(), _resolved_kernel_allowlist()[0])
+    violations = [(finding.key[0], finding.lineno, finding.detail) for finding in unexpected]
+
+    assert violations == [], (
+        "src/kernel/** must hold no doctrine-/specify_cli-identifying string or "
+        "mission-type vocabulary, at any scope (kernel is the root layer; "
+        "FR-004, SC-002, NFR-002).\nMove the domain knowledge to the "
+        "layer that owns it and pass it to kernel as a parameter."
+        "\nViolations:\n" + "\n".join(f"  {rel}:{lineno} — {detail}" for rel, lineno, detail in violations)
+    )
+
+######## A6 tests/architectural/test_ci_quality_path_filters.py::::test_ci_router_unmatched_src_forces_run_all_not_silent_skip
+DOC: Architectural guards for the CI path-router two-authority model.
+
+The restored interim ``ci-quality.yml`` husk deliberately still runs on every
+pull request with **no** path filter: it is a small five-job producer (the four
+blocking producers plus ``quality-gate``) cheap enough to run unconditionally.
+It carried a sixth job until mission ``sonar-per-pr-coverage-reuse`` (#4334) —
+the non-blocking ``sonarcloud`` reporter reinstated by spec-kitty#39
+  H def _load_router() -> dict[str, Any]:
+        return yaml.safe_load(_CI_ROUTER.read_text(encoding="utf-8"))
+  H def _changes_filters(workflow: dict[str, Any]) -> dict[str, list[str]]:
+        """Authority 1: the dorny ``filters:`` block (``group → globs[]``)."""
+        changes = workflow["jobs"]["changes"]
+        for step in changes["steps"]:
+            if "dorny/paths-filter" in str(step.get("uses", "")):
+                filters = step["with"]["filters"]
+                parsed = yaml.safe_load(filters) if isinstance(filters, str) else filters
+                return {group: list(globs) for group, globs in parsed.items()}
+        raise AssertionError("changes job has no dorny/paths-filter step")
+  H def _src_backed_groups(filters: dict[str, list[str]]) -> set[str]:
+        """Routing groups carrying a ``src/`` glob are code-backed; the rest are data.
+    
+        The ``any_src`` probe row is excluded — it is the fail-closed sensor, not a
+        routing group (contract Invariant 1).
+        """
+        return {group for group, globs in filters.items() if group not in _PROBE_GROUPS and any(str(g).startswith("src/") for g in globs)}
+  H def _match_groups(paths: list[str], filters: dict[str, list[str]]) -> set[str]:
+        hit: set[str] = set()
+        for group, globs in filters.items():
+            for pattern in globs:
+                if any(fnmatch.fnmatch(path, str(pattern)) for path in paths):
+                    hit.add(group)
+                    break
+        return hit
+def test_ci_router_unmatched_src_forces_run_all_not_silent_skip() -> None:
+    """FR-004 fail-closed: an unmapped src/** change trips the loud catch-all."""
+    workflow = _load_router()
+    changes = workflow["jobs"]["changes"]
+    text = _CI_ROUTER.read_text(encoding="utf-8")
+
+    # There is an `unmatched` step that emits a LOUD alarm, never a silent skip.
+    assert "unmatched" in changes["outputs"]
+    assert "::warning::" in text and "unmatched=true" in text
+
+    # A src path in no named group must match no src-backed group (→ trips unmatched).
+    filters = _changes_filters(workflow)
+    unmapped = ["src/specify_cli/__wp07_unmapped_probe__/thing.py"]
+    assert not (_match_groups(unmapped, filters) & _src_backed_groups(filters))
+
+######## A7 tests/architectural/test_ci_quality_path_filters.py::::test_ci_router_docs_only_selects_zero_code_shards
+DOC: Architectural guards for the CI path-router two-authority model.
+
+The restored interim ``ci-quality.yml`` husk deliberately still runs on every
+pull request with **no** path filter: it is a small five-job producer (the four
+blocking producers plus ``quality-gate``) cheap enough to run unconditionally.
+It carried a sixth job until mission ``sonar-per-pr-coverage-reuse`` (#4334) —
+the non-blocking ``sonarcloud`` reporter reinstated by spec-kitty#39
+  H def _load_router() -> dict[str, Any]:
+        return yaml.safe_load(_CI_ROUTER.read_text(encoding="utf-8"))
+  H def _selected_code_shards(paths: list[str], workflow: dict[str, Any]) -> set[str]:
+        """Code-shard jobs a changed-path set selects in full, derived from the two authorities."""
+        filters = _changes_filters(workflow)
+        matched = _match_groups(paths, filters) - _SCOPED_ONLY_GROUPS
+        src = _src_backed_groups(filters)
+        return {job for job, groups in _job_group_gates(workflow).items() if groups and (groups & src) and (groups & matched)}
+def test_ci_router_docs_only_selects_zero_code_shards() -> None:
+    """NFR-002: a docs-only diff selects 0 code shards — objective, not eyeballed."""
+    workflow = _load_router()
+    assert _selected_code_shards(["docs/architecture/status-model.md"], workflow) == set()
+
+######## A8 tests/architectural/test_dead_symbol_allowlist_loader.py::::test_m12_duplicate_mapping_key_is_rejected
+DOC: Loader tests for the dead-symbol ``(module, name)`` allowlist (#5346, FR-009).
+
+Covers ``tests/architectural/_dead_symbol_allowlist.py``, the pure,
+schema-enforcing loader of ``tests/architectural/dead_symbol_allowlist.yaml``
+(``contracts/dead-symbol-allowlist.md`` §1, rules L1–L10):
+
+* **M12**, the schema battery: one scratch-YAML plant per rule, each raising
+  ``AllowlistSchemaError`` that names the rule id and the location. M12
+  replaces the 
+  I from pathlib import Path
+  I import pytest
+  I import yaml
+  H def _loader() -> ModuleType:
+        """The loader module; raises ``ModuleNotFoundError`` until it exists (the C-011 red)."""
+        return importlib.import_module(_LOADER_MODULE)
+  H def _dump(tmp_path: Path, doc_or_text: dict[str, Any] | str) -> Path:
+        """Write a scratch allowlist; raw text is needed for duplicate-key plants."""
+        text = doc_or_text if isinstance(doc_or_text, str) else yaml.safe_dump(doc_or_text, sort_keys=False)
+        path = tmp_path / "allowlist.yaml"
+        path.write_text(text, encoding="utf-8")
+        return path
+)
+def test_m12_duplicate_mapping_key_is_rejected(tmp_path: Path, text: str, key: str, line: int) -> None:
+    """M12 / L3: a repeated mapping key at any level is refused, not silently last-wins."""
+    loader = _loader()
+    path = _dump(tmp_path, text)
+    assert yaml.safe_load(text) is not None, "plain PyYAML accepts the plant (the silent merge L3 exists to catch)"
+
+    with pytest.raises(loader.AllowlistSchemaError) as excinfo:
+        loader.load_allowlist(path)
+
+    message = str(excinfo.value)
+    assert excinfo.value.rule == "L3", message
+    assert "[L3]" in message and repr(key) in message and f"line {line}" in message, message
+
+######## A9 tests/architectural/test_makefile_tier_topology.py::::test_parallel_unsafe_markers_negates_exactly_stress_and_timing_live
+DOC: Makefile test-tier topology drift guard (planning#22).
+
+``test_serial_port_preservation.py`` used to pin the CI workflow split
+against the (now-deleted, issue #5) ``tests/_real_port_suites.py`` registry,
+but nothing parsed the repo ``Makefile`` itself. After #5 removed the sync
+transport's fixed-range serial pass, ``test-full``'s topology is:
+
+* one parallel pass over ``tests/`` carrying ``-m "$(PARALLEL_UNSAFE_MARKERS)"``
+  (``not stress and not
+  H def _makefile_text() -> str:
+        return _MAKEFILE_PATH.read_text(encoding="utf-8")
+  H def _variables(text: str) -> dict[str, str]:
+        values: dict[str, str] = {}
+        for line in text.splitlines():
+            match = _VAR_RE.match(line.strip())
+            if match:
+                values[match.group(1)] = match.group(2).strip()
+        return values
+  H def parallel_unsafe_family_mismatch(parallel_unsafe_expr: str) -> frozenset[str]:
+        """Symmetric difference between what's negated and the declared family set."""
+        return negated_marker_tokens(parallel_unsafe_expr) ^ PARALLEL_UNSAFE_FAMILIES
+def test_parallel_unsafe_markers_negates_exactly_stress_and_timing_live() -> None:
+    expr = _variables(_makefile_text())["PARALLEL_UNSAFE_MARKERS"]
+    mismatch = parallel_unsafe_family_mismatch(expr)
+    assert not mismatch, f"PARALLEL_UNSAFE_MARKERS family drifted from {sorted(PARALLEL_UNSAFE_FAMILIES)}: {expr!r}"
+
+######## A10 tests/architectural/test_write_surface_placement_guard.py::::test_two_ref_partition_per_write_path
+DOC: Behavioral two-ref write-surface placement guard (write-surface-coherence WP07 / T027).
+
+The mission's headline invariant, asserted BEHAVIORALLY (not structurally) against a
+REAL coordination-topology fixture, across EVERY converged write path. The bifurcation:
+
+* PRIMARY-partition kinds (``SPEC`` / ``DATA_MODEL`` / ``RESEARCH`` / ``CHECKLIST`` /
+  ``FINALIZED_EXECUTION_PLAN`` / ``TASKS_INDEX`` / ``WORK_PACKAGE_TASK`` /
+  ``LANE_STATE`` / ``PRIMA
+  I from mission_runtime import CommitTarget, MissionArtifactKind, kind_for_mission_file, resolve_placement_only, resolve_topology, routes_through_coordination
+  H class _CoordMission:
+        """A real on-disk coordination-topology mission fixture."""
+    
+        repo_root: Path
+        mission_slug: str
+        feature_dir: Path
+        coordination_branch: str
+        target_branch: str
+  H def coord_mission(tmp_path: Path) -> _CoordMission:
+        mission = _build_coord_mission(tmp_path)
+        # Precondition: the REAL resolver classifies this fixture as coord-routing.
+        # Without this the two-ref guard is exercising the wrong topology cell.
+        assert routes_through_coordination(
+            resolve_topology(mission.repo_root, mission.mission_slug)
+        ), "fixture precondition violated: mission must route through coordination"
+        return mission
+@pytest.mark.parametrize("path_name", sorted(_WRITE_PATHS))
+def test_two_ref_partition_per_write_path(
+    coord_mission: _CoordMission, path_name: str
+) -> None:
+    """NFR-002 two-ref guard: each converged write path lands the PRIMARY kind on
+    the primary ``target_branch`` AND the COORD kind on the ``coordination_branch``.
+
+    A single regression on ANY of the three paths fails its parametrization. The
+    real resolver is driven against the real coord fixture — no
+    ``resolve_topology`` / ``resolve_placement_only`` stub (D-7).
+    """
+    resolve_path = _WRITE_PATHS[path_name]
+    primary_ref, coord_ref = resolve_path(coord_mission)
+
+    assert primary_ref == coord_mission.target_branch, (
+        f"[{path_name}] PRIMARY kind {_PRIMARY_KIND.name} did NOT resolve to the "
+        f"primary target branch {coord_mission.target_branch!r}; got {primary_ref!r}"
+    )
+    assert coord_ref == coord_mission.coordination_branch, (
+        f"[{path_name}] COORD kind {_COORD_KIND.name} did NOT resolve to the "
+        f"coordination branch {coord_mission.coordination_branch!r}; got {coord_ref!r}"
+    )
+    # The two refs must DIFFER — a configuration where they collapse to one ref
+    # would let a vacuous guard pass.
+    assert primary_ref != coord_ref

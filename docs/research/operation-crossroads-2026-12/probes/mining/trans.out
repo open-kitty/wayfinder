@@ -1,0 +1,105 @@
+total transitions 40441 native 38050 migrated 2391
+
+== MATRIX (native) from,to,count,missions,forced, declared?
+     genesis -> planned      nat=  3835 missions= 780 forced=    6 | migrated=  217 forced=    0 | declared_now=Y
+     genesis -> for_review   nat=     5 missions=   2 forced=    5 | migrated=    0 forced=    0 | declared_now=N
+     genesis -> approved     nat=     8 missions=   1 forced=    8 | migrated=    0 forced=    0 | declared_now=N
+     planned -> planned      nat=   730 missions= 125 forced=  730 | migrated=    0 forced=    0 | declared_now=N
+     planned -> claimed      nat=  5674 missions= 895 forced=   11 | migrated= 1660 forced=    3 | declared_now=Y
+     planned -> in_progress  nat=   180 missions=  32 forced=  180 | migrated=    8 forced=    8 | declared_now=N
+     planned -> for_review   nat=    70 missions=  30 forced=   70 | migrated=    1 forced=    1 | declared_now=N
+     planned -> approved     nat=    21 missions=  15 forced=   21 | migrated=    0 forced=    0 | declared_now=N
+     planned -> done         nat=    37 missions=  10 forced=   37 | migrated=  436 forced=  436 | declared_now=N
+     planned -> blocked      nat=    41 missions=  30 forced=    0 | migrated=    0 forced=    0 | declared_now=Y
+     planned -> canceled     nat=    11 missions=   8 forced=    1 | migrated=    0 forced=    0 | declared_now=Y
+     claimed -> planned      nat=     0 missions=   0 forced=    0 | migrated=   30 forced=    0 | declared_now=N
+     claimed -> in_progress  nat=  5585 missions= 896 forced=    6 | migrated=    3 forced=    3 | declared_now=Y
+     claimed -> done         nat=     0 missions=   0 forced=    0 | migrated=    6 forced=    0 | declared_now=N
+ in_progress -> planned      nat=   107 missions=  44 forced=   44 | migrated=    0 forced=    0 | declared_now=Y
+ in_progress -> claimed      nat=     5 missions=   4 forced=    5 | migrated=    0 forced=    0 | declared_now=N
+ in_progress -> in_progress  nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=N
+ in_progress -> for_review   nat=  6133 missions= 906 forced=  701 | migrated=    2 forced=    2 | declared_now=Y
+ in_progress -> approved     nat=   111 missions=  39 forced=  107 | migrated=    0 forced=    0 | declared_now=Y
+ in_progress -> done         nat=    24 missions=  14 forced=   24 | migrated=    0 forced=    0 | declared_now=N
+ in_progress -> blocked      nat=     7 missions=   7 forced=    0 | migrated=    0 forced=    0 | declared_now=Y
+  for_review -> planned      nat=   173 missions=  83 forced=  173 | migrated=    0 forced=    0 | declared_now=N
+  for_review -> claimed      nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=N
+  for_review -> in_progress  nat=   471 missions= 107 forced=  471 | migrated=    0 forced=    0 | declared_now=N
+  for_review -> for_review   nat=    21 missions=  16 forced=   21 | migrated=    0 forced=    0 | declared_now=N
+  for_review -> in_review    nat=  5297 missions= 844 forced=   59 | migrated=    0 forced=    0 | declared_now=Y
+  for_review -> approved     nat=   232 missions=  67 forced=  167 | migrated=    0 forced=    0 | declared_now=N
+  for_review -> done         nat=    86 missions=  18 forced=   53 | migrated=   10 forced=   10 | declared_now=N
+   in_review -> planned      nat=   918 missions= 272 forced=  843 | migrated=    0 forced=    0 | declared_now=Y
+   in_review -> in_progress  nat=    44 missions=  27 forced=   19 | migrated=   17 forced=    0 | declared_now=Y
+   in_review -> for_review   nat=    25 missions=  23 forced=   25 | migrated=    0 forced=    0 | declared_now=N
+   in_review -> approved     nat=  4297 missions= 842 forced=  426 | migrated=    1 forced=    0 | declared_now=Y
+   in_review -> done         nat=     3 missions=   2 forced=    3 | migrated=    0 forced=    0 | declared_now=Y
+    approved -> planned      nat=    88 missions=  51 forced=   84 | migrated=    0 forced=    0 | declared_now=Y
+    approved -> in_progress  nat=   107 missions=  46 forced=  107 | migrated=    0 forced=    0 | declared_now=Y
+    approved -> for_review   nat=    30 missions=  21 forced=   30 | migrated=    0 forced=    0 | declared_now=N
+    approved -> in_review    nat=    10 missions=   5 forced=   10 | migrated=    0 forced=    0 | declared_now=N
+    approved -> approved     nat=    25 missions=  11 forced=   25 | migrated=    0 forced=    0 | declared_now=N
+    approved -> done         nat=  3524 missions= 719 forced=  159 | migrated=    0 forced=    0 | declared_now=Y
+    approved -> blocked      nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=Y
+        done -> planned      nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=N
+        done -> in_progress  nat=     4 missions=   3 forced=    4 | migrated=    0 forced=    0 | declared_now=N
+        done -> for_review   nat=     2 missions=   1 forced=    2 | migrated=    0 forced=    0 | declared_now=N
+        done -> approved     nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=N
+        done -> done         nat=    55 missions=  11 forced=   55 | migrated=    0 forced=    0 | declared_now=N
+     blocked -> planned      nat=    17 missions=   9 forced=   17 | migrated=    0 forced=    0 | declared_now=N
+     blocked -> claimed      nat=     2 missions=   2 forced=    2 | migrated=    0 forced=    0 | declared_now=N
+     blocked -> in_progress  nat=    25 missions=  22 forced=    6 | migrated=    0 forced=    0 | declared_now=Y
+     blocked -> for_review   nat=     2 missions=   2 forced=    2 | migrated=    0 forced=    0 | declared_now=N
+     blocked -> approved     nat=     2 missions=   2 forced=    2 | migrated=    0 forced=    0 | declared_now=N
+    canceled -> canceled     nat=     1 missions=   1 forced=    1 | migrated=    0 forced=    0 | declared_now=N
+entries into each lane (native) [('in_progress', 6417), ('for_review', 6288), ('planned', 5869), ('claimed', 5682), ('in_review', 5307), ('approved', 4697), ('done', 3729), ('blocked', 49), ('canceled', 12)]
+
+== FORCE categories (native) [('F free-text reason', 1878), ('A record-repair/bootstrap/migration (tool)', 1090), ('B review-rejection rewind (tool auto-forced)', 1077), ('C tool review-start', 384), ('D --force with no reason (synthesized text)', 298)]
+  A record-repair/bootstrap/migration (tool) [('planned->planned', 724), ('planned->in_progress', 164), ('in_progress->for_review', 45), ('in_review->planned', 36), ('in_review->approved', 33), ('for_review->in_progress', 26), ('in_progress->approved', 13), ('for_review->approved', 12)]
+    actors [('system/command', 722), ('human-or-default("user")', 227), ('agent tool only', 75), ('unknown', 35), ('profile/role name only', 22), ('agent tool+model/profile', 9)]
+  B review-rejection rewind (tool auto-forced) [('in_review->planned', 692), ('for_review->planned', 144), ('approved->in_progress', 82), ('approved->planned', 51), ('for_review->in_progress', 48), ('in_review->for_review', 20), ('approved->for_review', 13), ('in_progress->planned', 6)]
+    actors [('agent tool only', 785), ('human-or-default("user")', 228), ('profile/role name only', 61), ('system/command', 2), ('agent tool+model/profile', 1)]
+  C tool review-start [('for_review->in_progress', 377), ('for_review->in_review', 7)]
+    actors [('agent tool+model/profile', 235), ('agent tool only', 129), ('unknown', 20)]
+  D --force with no reason (synthesized text) [('in_review->planned', 109), ('approved->done', 46), ('in_progress->planned', 32), ('for_review->planned', 23), ('in_progress->for_review', 17), ('blocked->planned', 14), ('approved->planned', 13), ('for_review->in_review', 12)]
+    actors [('human-or-default("user")', 184), ('agent tool only', 85), ('profile/role name only', 17), ('unknown', 6), ('agent tool+model/profile', 4), ('system/command', 2)]
+  F free-text reason [('in_progress->for_review', 639), ('in_review->approved', 393), ('for_review->approved', 153), ('approved->done', 113), ('in_progress->approved', 94), ('planned->for_review', 66), ('done->done', 54), ('for_review->done', 46)]
+    actors [('human-or-default("user")', 936), ('agent tool only', 481), ('agent tool+model/profile', 232), ('profile/role name only', 150), ('system/command', 50), ('unknown', 20)]
+free text forced 1878
+
+== REWORK rounds per WP (native WPs) [(0, 3390), (1, 1066), (2, 230), (3, 55), (4, 10), (5, 11)] WPs 4762
+verdict on rejection moves [('changes_requested', 947), ('(review_ref only)', 724), ('(none)', 130)]
+reason on rejection moves [('backward rewind (auto)', 1151), ('other text', 501), ('Force move (no reason)', 147), ('none', 2)]
+
+== claims per WP [(1, 3378), (2, 776), (3, 185), (4, 23), (5, 17)]
+blocked -> next [('in_progress', 25), ('planned', 17), ('approved', 2), ('for_review', 2), ('claimed', 2), ('(last event)', 1)]
+canceled ctx [(('planned', 'operator', 'Canceled by operator ruling mission_pivot_option_b'), 3), (('planned', 'operator', 'Canceled: operator ruling R68 (2026-11-22, squad s'), 1), (('planned', 'operator', 'Deferred: waits on PR #5656 (adds tests/_support/e'), 1), (('canceled', 'operator', 'Deferred: waits on open PR #5656; #5654/#5186 stay'), 1), (('planned', 'operator', 'Canceled: the S11 pack doctrine landed via spec-ki'), 1), (('planned', 'operator', 'Re-scoped 2026-09-21 (operator): full resolver ret'), 1), (('planned', 'operator', 'Re-scoped 2026-09-21 (operator): #4088 override ti'), 1), (('planned', 'operator', 'Folded into WP01+WP02: a red-test-only package can'), 1), (('planned', 'operator', 'Split off to #260 by the operator on #195 (2026-10'), 1), (('planned', 'operator', 'Deferred by operator ruling (option B, #403 commen'), 1)]
+
+== actor kinds (native) [('agent tool only', 15513), ('system/command', 8976), ('human-or-default("user")', 5419), ('agent tool+model/profile', 5090), ('profile/role name only', 2790), ('unknown', 154), ('migration', 99), ('human (named)', 9)] empty actor 0
+  2025-11 3 {'agent tool only': 3}
+  2025-12 3 {'agent tool only': 3}
+  2026-02 282 {'human-or-default("user")': 229, 'agent tool only': 53}
+  2026-03 604 {'human-or-default("user")': 346, 'agent tool only': 64, 'unknown': 139, 'profile/role name only': 7, 'system/command': 48}
+  2026-04 3078 {'system/command': 791, 'human-or-default("user")': 1252, 'unknown': 15, 'agent tool only': 211, 'agent tool+model/profile': 794, 'profile/role name only': 15}
+  2026-05 1866 {'system/command': 390, 'agent tool+model/profile': 813, 'human-or-default("user")': 637, 'agent tool only': 23, 'profile/role name only': 3}
+  2026-06 3726 {'agent tool+model/profile': 1876, 'human-or-default("user")': 783, 'system/command': 913, 'agent tool only': 141, 'profile/role name only': 13}
+  2026-07 4521 {'system/command': 1363, 'agent tool only': 686, 'profile/role name only': 331, 'human-or-default("user")': 731, 'agent tool+model/profile': 1410}
+  2026-08 2848 {'system/command': 775, 'profile/role name only': 692, 'agent tool only': 896, 'human-or-default("user")': 437, 'agent tool+model/profile': 48}
+  2026-09 4000 {'system/command': 1037, 'agent tool only': 2619, 'profile/role name only': 48, 'human-or-default("user")': 296}
+  2026-10 8832 {'system/command': 2146, 'profile/role name only': 1034, 'agent tool only': 5136, 'human-or-default("user")': 495, 'agent tool+model/profile': 19, 'human (named)': 2}
+  2026-11 7903 {'system/command': 1445, 'profile/role name only': 621, 'human-or-default("user")': 190, 'agent tool only': 5427, 'human (named)': 1, 'agent tool+model/profile': 130, 'migration': 89}
+  2026-12 384 {'system/command': 68, 'agent tool only': 251, 'migration': 10, 'human-or-default("user")': 23, 'profile/role name only': 26, 'human (named)': 6}
+
+== implementer vs approver [('different identity', 3052), ('different string, same tool prefix', 1332), ('same identity string', 216), ('no implementer move recorded', 40)]
+
+== evidence by target lane (native)
+  claimed 5682 {'policy.lane_head(commit)': 1974}
+  in_progress 6417 {'review_ref': 491, 'policy.lane_head(commit)': 2114, 'review_result': 29}
+  for_review 6288 {'policy.lane_head(commit)': 2149, 'policy.pre_review_gate': 4361, 'review_ref': 4, 'review_result': 4}
+  in_review 5307 {'review_ref': 3930, 'policy.lane_head(commit)': 1982, 'review_result': 4}
+  approved 4697 {'evidence.review': 4597, 'review_ref': 2415, 'review_result': 3187, 'policy.lane_head(commit)': 1514, 'policy.attestation': 17}
+  done 3729 {'evidence.review': 3686, 'policy.lane_head(commit)': 1230, 'policy.merge_phase': 2999}
+  planned 5869 {'review_ref': 1298, 'review_result': 921, 'policy.lane_head(commit)': 706, 'policy.rollback_reset': 209}
+  blocked 49 {'policy.lane_head(commit)': 2}
+  canceled 12 {'policy.lane_head(commit)': 1}
+bad lines {('doc', '/home/user/open-kitty/doc-kitty/kitty-specs/subprocessor-catalog-01M84X07/status.events.jsonl'): 3}

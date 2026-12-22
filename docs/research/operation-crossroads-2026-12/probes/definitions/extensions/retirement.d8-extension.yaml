@@ -1,0 +1,122 @@
+x_schema: crossroads-d8-extension/0
+extends: mission_type:retirement
+note: Everything below is OUTSIDE Charter's published contract at contract-packs 0.1.0-rc.4.
+work_unit_lifecycle:
+  standing: 'ADR-0089 decision 1 (accepted, not built): work_package_lifecycle'
+  unit_noun: liability
+  lifecycle: liability
+decomposition:
+  standing: no Charter decision
+  created_by_step: inventory
+  one_unit_per:
+    artifact_key: output.liabilities.per_item
+    path_pattern: retirement/liabilities/*.md
+  units_may_be_added_by_steps:
+  - characterise-guarantees
+  - qualify-absence
+progression:
+  standing: ADR-0050 decisions 8-11 (accepted, not built)
+  initial: inventory
+  transitions:
+  - from: inventory
+    to: characterise-guarantees
+  - from: characterise-guarantees
+    to: remove
+  - from: remove
+    to: qualify-absence
+  - from: qualify-absence
+    to: characterise-guarantees
+    event: residue_found
+    when:
+      any_work_unit_in:
+      - identified
+      - characterised
+  - from: qualify-absence
+    to: end
+    event: absence_qualified
+    when:
+      work_units_in:
+      - absent
+      - retained
+steps:
+  characterise-guarantees:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: identified
+      to: characterised
+    - from: characterised
+      to: retained
+    completes_when:
+      work_units_in:
+      - characterised
+      - retained
+      - removed
+      - absent
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+  remove:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: characterised
+      to: removed
+    completes_when:
+      work_units_in:
+      - removed
+      - retained
+      - absent
+    action:
+      standing: no Charter decision
+      kind: agent-prompt
+      per: work_unit
+      needs_capability:
+      - isolated-workspace
+  qualify-absence:
+    standing: ADR-0089 decisions 4 and 5 (accepted, not built)
+    work_unit_moves:
+    - from: removed
+      to: absent
+    - from: removed
+      to: characterised
+    completes_when:
+      work_units_in:
+      - absent
+      - retained
+      - characterised
+    action:
+      standing: no Charter decision
+      kind: deterministic
+      per: work_unit
+      runs: guard:absence-demonstrated
+terminal_outcomes:
+  standing: ADR-0089 decision 12, favoured direction; field and vocabulary await a ruling
+  work_unit:
+    absent: complete
+    retained: abandoned-with-reason
+  undertaking:
+  - id: liability-absent
+    meaning: every inventoried liability is demonstrably gone
+  - id: partly-retained
+    meaning: the rest is gone; some liabilities are kept, each with a reason
+  - id: abandoned
+    meaning: closed before the absence was qualified
+completion:
+  standing: no Charter decision beyond blocking expected outputs (ADR-0050 decision 13)
+  all_of:
+  - work_units_in:
+    - absent
+    - retained
+  - artifact_present: evidence.absence.report
+  - guards_hold_now:
+    - ref: absence-demonstrated
+      for_work_units_in:
+      - absent
+  - step_reached: end
+  outcome_when_met:
+    if_any_work_unit_in:
+      retained: partly-retained
+    otherwise: liability-absent
+  note: Fulfilment is the absence of something, re-checked at completion, not the presence of a contribution. Nothing
+    is merged by this definition; where the removal is a change to a repository, landing it is the arrangement's
+    business, not a state of this lifecycle.

@@ -1,0 +1,431 @@
+
+######## X1 tests/specify_cli/cli/commands/agent/test_tasks_transition_core.py::::test_arbiter_persist_signal_true_ignores_issue_matrix_blocker
+DOC: Per-branch unit tests for the pure ``move_task`` transition decision core (WP03).
+
+The failing-first (charter C-011 / research D7) artifact for this pure-parity
+extraction is *this* unit test: it is RED on the mission base (the core does not
+yet exist) and GREEN once ``decide_transition`` reproduces ``move_task``'s exact
+current decision behaviour.
+
+Every branch enumerated here maps 1:1 to a NAMED decision branch that the WP01
+golden harness (``t
+  I from specify_cli.cli.commands.agent.tasks_transition_core import _GUARDS, Emit, MoveTaskRequest, RefuseExit1, TransitionPlan, _done_exit_message, _guard_agent_ownership, _guard_done_exit, _guard_rejec
+  H def _arbiter_request(**overrides: Any) -> MoveTaskRequest:
+        """A forward arbiter-override request whose guards 1-11 all clear."""
+        fields: dict[str, Any] = {
+            "old_lane": "planned",
+            "target_lane": "approved",
+            "force": True,
+            "is_arbiter_override": True,
+        }
+        fields.update(overrides)
+        return _base_request(**fields)
+def test_arbiter_persist_signal_true_ignores_issue_matrix_blocker() -> None:
+    # An issue-matrix blocker refuses AFTER the arbiter persist position, so the
+    # signal still fires (partial write survives the later refusal).
+    req = _arbiter_request(issue_matrix_blocker="blocked by open issues")
+    assert arbiter_persist_signal(req) is True
+
+######## X2 tests/specify_cli/cli/commands/test_upgrade_command.py::::test_existing_force_flag_preserved
+DOC: Integration tests for ``spec-kitty upgrade`` command surface — T038.
+
+Covers the FR-023 case matrix:
+  1. cli_update_available       -- outdated CLI, compatible project
+  2. project_migration_needed   -- stale project (schema 1)
+  3. project_too_new_for_cli    -- too-new project (schema 7)
+  4. project_not_initialized    -- no project at all
+  5. install_method_unknown     -- UNKNOWN install method
+
+Plus:
+  - Mutual exclusion: --cli + --project →
+  I from pathlib import Path
+  H def _make_compatible_project(tmp_path: Path, schema_version: int = 3) -> Path:
+        """Create a minimal Spec Kitty project with the given schema version.
+    
+        It records 3.2.7, the upgrade floor: an unversioned project with no migration
+        ledger is refused before the plan is built.
+        """
+        kittify = tmp_path / ".kittify"
+        kittify.mkdir(parents=True, exist_ok=True)
+        (kittify / "metadata.yaml").write_text(
+            f"spec_kitty:\n  version: 3.2.7\n  schema_version: {schema_version}\n",
+            encoding="utf-8",
+        )
+        return tmp_path
+  H def _invoke_upgrade(args: list[str], cwd: Path) -> Any:
+        """Invoke the upgrade command with the given args from *cwd*."""
+        with contextlib.chdir(cwd):
+            return runner.invoke(_test_app, args, catch_exceptions=False)
+def test_existing_force_flag_preserved(tmp_path: Path) -> None:
+    """Existing --force flag is accepted (flag parse succeeds, no crash)."""
+    _make_compatible_project(tmp_path, schema_version=3)
+    result = _invoke_upgrade(["--dry-run", "--force"], cwd=tmp_path)
+    assert result.exit_code != 2, f"--force caused a usage error: {result.output}"
+
+######## X3 tests/specify_cli/cli/commands/test_decision_fresh_coord_5113.py::::test_list_and_verify_never_materialize
+DOC: #5113 (FR-013/FR-014) — ``decision`` verbs materialize an absent
+coordination worktree before any ledger write.
+
+Guards against a real fresh ``COORD`` topology mission (branch created by
+``create_mission_core``, worktree never materialized) hitting ``decision
+open`` and exiting 1 with an **uncaught** ``CoordinationWorktreeUnmaterialized``
+traceback that leaves a half-recorded Decision Moment behind
+(``decisions/DM-<id>.md`` + ``decisions/index.js
+  I from pathlib import Path
+  I from specify_cli.coordination.workspace import CoordinationWorkspace
+  H def _fresh_coord_mission(tmp_path: Path):  # -> tuple[Path, MissionCreationResult]
+        """Real fresh ``COORD`` topology mission: branch present, worktree absent."""
+        _init_git_repo(tmp_path)
+        result = _create_mission(tmp_path, _SLUG_BASE, MissionTopology.COORD)
+        # #5440: create now seeds the coordination worktree; remove it (keeping the
+        # branch) so every arm below starts from the absent-worktree state it guards.
+        coord_worktree = CoordinationWorkspace.worktree_path(tmp_path, result.mission_slug, str(result.meta["mid8"]))
+        _git(tmp_path, "worktree", "remove", "--force", str(coord_worktree))
+        assert not coord_worktree.exists()
+        return tmp_path, result
+  H def _invoke(args: list[str], cwd: Path):
+        with contextlib.chdir(cwd):
+            return runner.invoke(agent_app, args, catch_exceptions=True)
+  H def _list_args(slug: str) -> list[str]:
+        return ["decision", "list", "--mission", slug, "--json"]
+  H def _verify_args(slug: str) -> list[str]:
+        return ["decision", "verify", "--mission", slug, "--json"]
+def test_list_and_verify_never_materialize(tmp_path: Path) -> None:
+    repo, result = _fresh_coord_mission(tmp_path)
+    slug = result.mission_slug
+    mid8 = str(result.meta["mid8"])
+    coord_worktree = CoordinationWorkspace.worktree_path(repo, slug, mid8)
+    assert not coord_worktree.exists()
+
+    list_res = _invoke(_list_args(slug), cwd=repo)
+    verify_res = _invoke(_verify_args(slug), cwd=repo)
+
+    assert list_res.exit_code == 0, list_res.output
+    assert verify_res.exit_code == 0, verify_res.output
+    assert not coord_worktree.exists()
+
+######## X4 tests/specify_cli/cli/commands/test_doctor_workspaces_prune.py::::test_unproven_only_for_the_process_probe_prints_the_manual_commands
+DOC: ``spec-kitty doctor workspaces`` landed-worktree report and ``--prune`` (#7173, WP04).
+
+Real repositories with a bare ``origin``; the CLI is driven through
+``CliRunner``. The process probe is the real one pointed at an empty fake
+``/proc`` (nothing is busy), so a clean landed worktree gets ``landed``
+whatever runs on the test host; one case reports processes that could not be
+inspected.
+  I import shlex
+  I from collections.abc import Callable, Sequence
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.workspace import landed_worktrees, process_probe
+  I from specify_cli.workspace.process_probe import ProcessProbeResult
+  H def _git(cwd: Path, *args: str) -> str:
+        result = subprocess.run(["git", *args], cwd=str(cwd), capture_output=True, text=True, check=False)
+        if result.returncode != 0:
+            raise AssertionError(f"git {' '.join(args)} failed in {cwd}: {result.stderr.strip() or result.stdout.strip()}")
+        return result.stdout
+  H def repo(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+        """A repository whose ``main`` is pushed to a bare ``origin``; the CLI resolves to it."""
+        origin = tmp_path / "origin.git"
+        _git(tmp_path, "init", "-q", "--bare", "-b", "main", str(origin))
+        root = tmp_path / "repo"
+        root.mkdir()
+        _git(root, "init", "-q", "-b", "main")
+        _git(root, "config", "user.email", "t@example.invalid")
+        _git(root, "config", "user.name", "T")
+        _git(root, "config", "commit.gpgsign", "false")
+        (root / ".gitignore").write_text(".worktrees/\n", encoding="utf-8")
+        _commit(root, "src.py", "x = 1\n")
+        _git(root, "remote", "add", "origin", str(origin))
+        _git(root, "push", "-q", "-u", "origin", "main")
+        monkeypatch.setattr(doctor_module, "locate_project_root", lambda *a, **k: root)
+        monkeypatch.chdir(root)
+        return root
+  H def _landed_worktree(root: Path, branch: str = _LANDED) -> tuple[Path, str]:
+        """A worktree whose commit was merged into ``main`` and pushed, with ``origin/main`` fetched."""
+        path = root / ".worktrees" / branch
+        _git(root, "worktree", "add", "-q", "-b", branch, str(path), "main")
+        tip = _commit(path, f"{branch}.txt", f"{branch}\n")
+        _git(root, "merge", "-q", "--ff-only", branch)
+        _git(root, "push", "-q", "origin", "main")
+        _git(root, "fetch", "-q", "origin")
+        return path, tip
+  H def _registered(root: Path, path: Path) -> bool:
+        return str(path.resolve()) in _git(root, "worktree", "list", "--porcelain")
+  H def _has_branch(root: Path, branch: str) -> bool:
+        probe = subprocess.run(
+            ["git", "rev-parse", "--verify", "--quiet", f"refs/heads/{branch}"],
+            cwd=root,
+            capture_output=True,
+            check=False,
+        )
+        return probe.returncode == 0
+  H def _invoke(*args: str) -> tuple[int, str]:
+        result = runner.invoke(doctor_module.app, ["workspaces", *args])
+        return result.exit_code, result.stdout
+def test_unproven_only_for_the_process_probe_prints_the_manual_commands(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Fold G: everything else is proven; tell the operator how to remove it by hand."""
+    landed, tip = _landed_worktree(repo)
+    path = repo / ".worktrees" / "my lane"
+    _git(repo, "worktree", "move", str(landed), str(path))
+
+    def missing(_paths: Sequence[Path]) -> ProcessProbeResult:
+        return ProcessProbeResult(available=False, busy=frozenset(), detail="/proc is not available", uninspected=0)
+
+    monkeypatch.setattr(process_probe, "processes_with_cwd_under", missing)
+
+    code, out = _invoke("--prune")
+
+    assert code == 0, out
+    assert "PROCESS_PROOF_UNAVAILABLE" in out
+    assert "only after checking nothing runs in it; content is on origin/main:" in out
+    assert "--force" not in out
+    assert _registered(repo, path)
+    commands = [line.strip() for line in out.splitlines() if line.strip().startswith("git ")]
+    keep = ["git", "update-ref", f"refs/spec-kitty/discarded/{_LANDED}", tip, ""]  # create-only, like the prune's own write
+    assert [shlex.split(command) for command in commands[1:]] == [keep, ["git", "branch", "-D", _LANDED]], "the tip is kept before the branch goes"
+    for command in commands:  # pasted into a shell, in order, they work on a path with a space
+        _git(repo, *shlex.split(command)[1:])
+    assert not _registered(repo, path) and not path.exists() and not _has_branch(repo, _LANDED)
+    assert _git(repo, "rev-parse", f"refs/spec-kitty/discarded/{_LANDED}").strip() == tip
+
+######## X5 tests/contract/test_next_no_implicit_success.py::TestBareNextDoesNotAdvance::test_bare_next_does_not_emit_mission_next_invoked
+DOC: Contract test: bare ``spec-kitty next`` does not advance state (FR-019, WP04/T018).
+
+A bare call (no ``--result``) MUST be a query, not an outcome. The CLI
+bridge must pass ``result=None`` to the runtime, and the runtime must
+treat ``result is None`` as a read-only query.
+  I from pathlib import Path
+  I from unittest.mock import patch
+  I from specify_cli import app as cli_app
+  H def _make_query_decision(mission_state: str = "specify"):
+        from runtime.next.decision import Decision, DecisionKind
+    
+        return Decision(
+            kind=DecisionKind.query,
+            agent="claude",
+            mission_slug="fixture-mission",
+            mission="software-dev",
+            mission_state=mission_state,
+            timestamp="2026-04-26T00:00:00+00:00",
+            is_query=True,
+            mission_type="software-dev",
+        )
+    def test_bare_next_does_not_emit_mission_next_invoked(self, tmp_path: Path) -> None:
+        """Bare next must not write a mission-next-invoked event (no advance)."""
+        decision = _make_query_decision()
+
+        with (
+            patch(
+                "specify_cli.cli.commands.next_cmd.locate_project_root",
+                return_value=tmp_path,
+            ),
+            patch(
+                "specify_cli.cli.commands.next_cmd._resolve_mission_slug",
+                return_value="fixture-mission",
+            ),
+            patch(
+                "runtime.next.runtime_bridge.query_current_state",
+                return_value=decision,
+            ),
+            patch(
+                "specify_cli.cli.commands.next_cmd._emit_mission_next_invoked"
+            ) as mock_emit,
+        ):
+            runner.invoke(cli_app, ["next", "--mission", "fixture-mission", "--json"])
+
+        mock_emit.assert_not_called()
+
+######## X6 tests/cli/test_init_backup_then_proceed.py::::test_remove_init_scratch_removes_a_plain_resolver_scratch_dir
+DOC: WP04 — Init backup-then-proceed (FR-006/FR-007, #4759).
+
+`spec-kitty init` must never destroy operator-authored `.kittify/missions/`
+or `.kittify/memory/` content. Before this WP, three code paths did an
+unconditional `shutil.rmtree` on whatever already lived at the destination:
+
+  1. `template.manager.copy_package_tree` (package-mode init)
+  2. `template.manager.copy_specify_base_from_local` (local-checkout init)
+  3. the whole-project rollback 
+  I import io
+  I from pathlib import Path
+  I from specify_cli.cli.commands import init as init_module
+  H def init_console(monkeypatch: pytest.MonkeyPatch) -> io.StringIO:
+        buffer = io.StringIO()
+        monkeypatch.setattr(init_module, "_console", Console(file=buffer, width=500, force_terminal=False))
+        return buffer
+def test_remove_init_scratch_removes_a_plain_resolver_scratch_dir(tmp_path: Path, init_console: io.StringIO) -> None:
+    scratch = tmp_path / ".resolved-abc"
+    scratch.mkdir()
+    (scratch / "f.txt").write_text("x\n", encoding="utf-8")
+
+    assert init_module._remove_init_scratch(scratch, reason="init resolver scratch dir", best_effort=True) is True
+
+    assert not scratch.exists()
+    assert init_console.getvalue() == ""
+
+######## X7 tests/specify_cli/cli/commands/test_cutover_guard.py::::test_cli_surfaces_guard_error_as_exit_one
+DOC: Red-first tests for the diff-scoped fail-closed cut-over guard (WP03).
+
+Proves contracts/pre-merge-guard.md (IC-03 / IC-04; FR-002, FR-003, FR-009,
+NFR-002, NFR-003) for mission runtime-state-birth-cutover-all-paths:
+
+* (a) R2 vacuity trap — a natively-born mission with genuine event-log
+  runtime evidence (a real claim) but an un-flipped ``status_phase`` is
+  FLAGGED un-cut-over, even though ``verify_backfill`` is vacuously ``ok``
+  (``wp_count=
+  I from pathlib import Path
+  I import pytest
+  I from typer.testing import CliRunner
+  I from specify_cli.cli.commands import cutover_guard as cutover_guard_mod
+  I from specify_cli.cli.commands.cutover_guard import CutoverGuardError, cutover_guard, evaluate_touched_missions, remedy_command, remedy_for, touched_mission_slugs
+def test_cli_surfaces_guard_error_as_exit_one(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """A CutoverGuardError from the diff resolution reaches the operator as exit 1."""
+    monkeypatch.setattr(cutover_guard_mod, "locate_project_root", lambda *a, **k: tmp_path)
+
+    def _raise(*_a: object, **_k: object) -> None:
+        raise CutoverGuardError("merge-base unresolvable")
+
+    monkeypatch.setattr(cutover_guard_mod, "changed_paths_from_git", _raise)
+
+    result = CliRunner().invoke(_guard_app, ["--base-ref", "origin/main"])
+
+    assert result.exit_code == 1
+
+######## X8 tests/specify_cli/cli/commands/agent/test_move_task_evidence_gate.py::::test_single_branch_self_approval_uses_its_alias_code
+DOC: The ``move-task`` evidence and independence gates on every topology (#6715).
+
+``_mt_require_implementation_evidence`` refuses an unforced move that crosses into review
+territory when the work package's evidence window (the one consolidate reads, through
+``consolidation/wp_evidence.py``) holds no change to its owned files.
+``_mt_require_independent_approval`` refuses an unforced move into ``approved``/``done`` by the
+implementer's own ``tool:model
+  I import pytest
+  I from mission_runtime import ActionContextError, OwnedCheckout
+  I from specify_cli.cli.commands.agent import tasks_move_task as move_task_module
+  I from specify_cli.status.models import Lane, StatusEvent
+  H def _state(target_lane: Lane, *, old_lane: Lane = Lane.IN_PROGRESS, force: bool = False, agent: str | None = "claude") -> move_task_module._MoveTaskState:
+        return move_task_module._MoveTaskState(
+            task_id="WP02",
+            to=target_lane.value,
+            mission="fx",
+            agent=agent,
+            assignee=None,
+            shell_pid=None,
+            note=None,
+            review_feedback_file=None,
+            approval_ref=None,
+            reviewer=None,
+            self_review_fallback=False,
+            intended_reviewer=None,
+            reviewer_failure_reason=None,
+            done_override_reason=None,
+            force=force,
+            tracker_ref=None,
+            skip_review_artifact_check=False,
+            auto_commit=None,
+            json_output=True,
+            target_lane=target_lane,
+            feature_dir=Path("kitty-specs/fx"),
+            old_lane=old_lane,
+        )
+  H def implementer(monkeypatch: pytest.MonkeyPatch) -> list[str | None]:
+        """The implementer of record the gate reads (``[identity]``)."""
+        recorded: list[str | None] = ["claude::"]
+        monkeypatch.setattr(move_task_module, "_mt_implementer_identities", lambda _st: (recorded[0],) if recorded[0] else ())
+        return recorded
+def test_single_branch_self_approval_uses_its_alias_code(implementer: list[str | None], monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(move_task_module, "_mt_is_single_branch", lambda _st: True)
+
+    with pytest.raises(ActionContextError) as refused:
+        move_task_module._mt_require_independent_approval(_state(Lane.APPROVED))
+
+    assert refused.value.code == "SINGLE_BRANCH_REVIEW_NOT_INDEPENDENT"
+    assert str(refused.value).startswith("SINGLE_BRANCH_REVIEW_NOT_INDEPENDENT: WP02 cannot be approved by its implementer")
+
+######## X9 tests/agent/test_context_resolve_unit.py::::test_context_resolve_json_envelope_on_unresolvable_mission
+DOC: 
+  I import json
+  I from pathlib import Path
+  I from typer.testing import CliRunner
+  I from specify_cli.cli.commands.agent import context
+  H def _make_feature(repo_root: Path, slug: str, *, target_branch: str = "main") -> Path:
+        config_path = repo_root / ".kittify" / "config.yaml"
+        if not config_path.exists():
+            config_path.write_text(
+                "project:\n  uuid: 00000000-0000-0000-0000-000000000001\n",
+                encoding="utf-8",
+            )
+    
+        mission_id = "01" + hashlib.sha1(slug.encode("utf-8")).hexdigest().upper()[:24]
+        feature_dir = repo_root / "kitty-specs" / slug
+        feature_dir.mkdir(parents=True)
+        (feature_dir / "meta.json").write_text(
+            json.dumps(
+                {
+                    "mission_id": mission_id,
+                    "mission_number": None,
+                    "mission_slug": slug,
+                    "mission_type": "software-dev",
+                    "target_branch": target_branch,
+                }
+            ),
+            encoding="utf-8",
+        )
+        (feature_dir / "tasks").mkdir()
+        return feature_dir
+def test_context_resolve_json_envelope_on_unresolvable_mission(
+    tmp_path: Path, monkeypatch
+) -> None:
+    """An unresolvable ``--mission`` handle must still emit the ``--json``
+    envelope on stdout with empty stderr (FR-003/FR-004, #160): the failure
+    flows through ``resolve_context``'s own ``ActionContextError`` handler,
+    not ``resolve_mission_handle``'s stderr + ``sys.exit(2)``."""
+    repo_root = tmp_path
+    (repo_root / ".kittify").mkdir()
+    _make_feature(repo_root, "021-context-test")
+
+    monkeypatch.setenv("SPECIFY_REPO_ROOT", str(repo_root))
+    monkeypatch.chdir(repo_root)
+
+    result = CliRunner().invoke(
+        context.app,
+        ["--action", "tasks", "--mission", "nonexistent-mission", "--json"],
+    )
+
+    assert result.exit_code == 1
+    assert result.stderr == ""
+    payload = json.loads(result.stdout)
+    assert payload["success"] is False
+    assert payload["error_code"] == "MISSION_NOT_FOUND"
+
+######## X10 tests/specify_cli/cli/commands/agent/test_verdict_attribution_4670.py::::test_render_helper_bakes_agent_into_both_approve_and_reject
+DOC: #4670 regression: reviewer verdict attribution.
+
+The generated review-completion command (``spec-kitty agent tasks move-task
+<wp> --to approved|planned ...``) omits ``--agent``, so an agent's verdict was
+recorded with ``actor.tool: user`` (the configured git user) and null
+model/profile instead of the claimed reviewer's identity (FR-004/FR-005).
+A genuine human approval -- one where no agent ever claimed the review --
+must keep recording the huma
+  I from pathlib import Path
+  I from specify_cli.cli.commands.agent import tasks as tasks_module
+def test_render_helper_bakes_agent_into_both_approve_and_reject() -> None:
+    """``render_review_completion_commands`` is the single seam threading
+    ``--agent`` into BOTH the approval (--to approved) and rejection
+    (--to planned --review-feedback-file -- there is no --to rejected lane)
+    completion commands."""
+    from specify_cli.cli.commands.agent.workflow_executor import render_review_completion_commands
+
+    approve_command, reject_command = render_review_completion_commands(
+        normalized_wp_id="WP01",
+        mission_slug="my-mission",
+        review_feedback_path=Path("kitty-specs/my-mission/tasks/WP01-x/review-feedback-1.md"),
+        reviewer_identity=_CLAIMED_REVIEWER,
+        approve_note="Review passed",
+    )
+    assert "--to approved" in approve_command
+    assert f"--agent {_CLAIMED_REVIEWER}" in approve_command
+    assert "--to planned" in reject_command
+    assert "--review-feedback-file" in reject_command
+    assert f"--agent {_CLAIMED_REVIEWER}" in reject_command
+    # There is no --to rejected lane in the 9-lane vocabulary.
+    assert "--to rejected" not in reject_command

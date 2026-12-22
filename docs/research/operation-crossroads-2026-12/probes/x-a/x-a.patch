@@ -1,0 +1,697 @@
+diff --git a/src/runtime/next/mission_definition.py b/src/runtime/next/mission_definition.py
+index e11de628..18072795 100644
+--- a/src/runtime/next/mission_definition.py
++++ b/src/runtime/next/mission_definition.py
+@@ -415,6 +415,9 @@ class _Reader:
+                 raise self.fail("the definition", f"step id {step.id!r} is declared twice")
+             seen.add(step.id)
+         conventions = self.mapping(data.get("path_conventions", {}), "path_conventions")
++        # X-A EXPERIMENT: a ``work-unit/`` folder beside the definition (lifecycle, guards,
++        # assets) is part of what is supplied: named, digested and recorded with it.
++        self.named.update(extra for extra in (self.root / "work-unit").rglob("*") if extra.is_file())
+         return MissionDefinition(
+             id=mission_id,
+             title=self.text(data, "title", "the definition"),
+diff --git a/src/runtime/next/runtime_bridge_decision_mapping.py b/src/runtime/next/runtime_bridge_decision_mapping.py
+index 437d1a5e..8244f373 100644
+--- a/src/runtime/next/runtime_bridge_decision_mapping.py
++++ b/src/runtime/next/runtime_bridge_decision_mapping.py
+@@ -114,6 +114,13 @@ def _finalized_task_board_override_step(
+     """
+     if progress is None:
+         return None
++    # X-A EXPERIMENT: this function maps the nine lanes onto the steps ``implement``,
++    # ``review`` and ``accept``. A Mission whose units follow a recorded lifecycle has
++    # none of those lanes and may have none of those steps: its own step list decides.
++    from specify_cli.status.supplied_lifecycle import lifecycle_for  # noqa: PLC0415
++
++    if lifecycle_for(feature_dir) is not None:
++        return None
+     total = int(progress.get("total_wps", 0) or 0)
+     if total <= 0:
+         return None
+diff --git a/src/specify_cli/cli/commands/agent/mission_finalize_planning_pin.py b/src/specify_cli/cli/commands/agent/mission_finalize_planning_pin.py
+index 10c8448f..6bc631f1 100644
+--- a/src/specify_cli/cli/commands/agent/mission_finalize_planning_pin.py
++++ b/src/specify_cli/cli/commands/agent/mission_finalize_planning_pin.py
+@@ -130,7 +130,9 @@ def _execution_has_begun(
+         # Corrupted/malformed event log content. Degrade to "not begun"
+         # rather than raise — see the docstring's graceful-degradation note.
+         return False
+-    if any(Lane(state.get("lane", Lane.GENESIS)) != Lane.PLANNED for state in work_packages.values()):
++    from specify_cli.status.supplied_lifecycle import is_supplied_initial  # X-A EXPERIMENT
++
++    if any(Lane(state.get("lane", Lane.GENESIS)) != Lane.PLANNED and not is_supplied_initial(state.get("lane")) for state in work_packages.values()):
+         return True
+     return _any_work_package_left_planned(surface)
+ 
+diff --git a/src/specify_cli/cli/commands/agent/tasks_move_task.py b/src/specify_cli/cli/commands/agent/tasks_move_task.py
+index ac9eb28d..cbf4a6ec 100644
+--- a/src/specify_cli/cli/commands/agent/tasks_move_task.py
++++ b/src/specify_cli/cli/commands/agent/tasks_move_task.py
+@@ -723,7 +723,15 @@ def _mt_resolve_targets(st: _MoveTaskState, ports: TasksPorts) -> None:
+     from specify_cli.cli.commands.agent import tasks as _tasks
+ 
+     _tasks._refuse_unparseable_agent(st.json_output, st.agent)
+-    st.target_lane = Lane(ensure_lane(st.to))
++    # X-A EXPERIMENT: the target is checked against the closed list here, before the
++    # Mission is known. A state only the Mission's recorded lifecycle declares cannot be
++    # judged yet, so that refusal is held until the Mission directory is resolved below.
++    _held_lane_refusal: Exception | None = None
++    try:
++        st.target_lane = Lane(ensure_lane(st.to))
++    except Exception as _lane_exc:  # noqa: BLE001
++        _held_lane_refusal = _lane_exc
++        st.target_lane = Lane.UNINITIALIZED
+     owned = st.owned
+     repo_root = _mt_locate_checkout(st)
+     st.repo_root = repo_root
+@@ -759,6 +767,18 @@ def _mt_resolve_targets(st: _MoveTaskState, ports: TasksPorts) -> None:
+     # FR-010 closes.
+     handle = MissionHandle(repo_root=st.main_repo_root, mission_slug=st.mission_slug, owned=st.owned)
+     st.mt_feature_dir = ports.coord.feature_write_dir(handle)
++    # X-A EXPERIMENT: with the Mission known, its recorded lifecycle decides the vocabulary.
++    from specify_cli.status.supplied_lifecycle import lifecycle_for as _lifecycle_for
++
++    _recorded = _lifecycle_for(st.mt_feature_dir)
++    _wanted = st.to.strip().lower()
++    if _recorded is not None:
++        if not _recorded.declares(_wanted):
++            _tasks._output_error(st.json_output, f"Invalid state '{st.to}'. Lifecycle '{_recorded.id}' declares: {', '.join(_recorded.states)}.")
++            raise typer.Exit(1)
++        st.target_lane = Lane(_wanted)
++    elif _held_lane_refusal is not None:
++        raise _held_lane_refusal
+     _mt_require_post30_layout(st, st.mt_feature_dir)
+     st.wp = _tasks.locate_work_package(
+         repo_root,
+diff --git a/src/specify_cli/cli/commands/agent/tasks_transition_core.py b/src/specify_cli/cli/commands/agent/tasks_transition_core.py
+index 70bb72d0..f4aa8ef5 100644
+--- a/src/specify_cli/cli/commands/agent/tasks_transition_core.py
++++ b/src/specify_cli/cli/commands/agent/tasks_transition_core.py
+@@ -561,6 +561,13 @@ def _guard_agent_ownership(req: MoveTaskRequest) -> RefuseExit1 | None:
+     requested_key = _actor_key(req.agent)
+     if is_stand_in(req.current_agent):
+         return None
++    # X-A EXPERIMENT (a guarantee DISABLED, not adapted): "one owner per work package,
++    # except the reviewer in the review lanes" is the nine-lane lifecycle's rule, held in
++    # code. A recorded lifecycle declares its own conditions; this rule is not one of them.
++    from specify_cli.status.supplied_lifecycle import is_declared_state  # noqa: PLC0415
++
++    if is_declared_state(str(req.target_lane)):
++        return None
+     if not (current_key and requested_key and current_key != requested_key and not req.force):
+         return None
+     if _ownership_role_allowance(req):
+diff --git a/src/specify_cli/lanes/persistence.py b/src/specify_cli/lanes/persistence.py
+index 5952253e..2525c0c7 100644
+--- a/src/specify_cli/lanes/persistence.py
++++ b/src/specify_cli/lanes/persistence.py
+@@ -218,5 +218,7 @@ def any_work_package_left_planned(transitions: Iterable[Any]) -> bool:
+     """
+     from specify_cli.status import is_migration_actor
+ 
++    from specify_cli.status.supplied_lifecycle import is_supplied_initial  # X-A EXPERIMENT
++
+     not_started = {"planned", "genesis"}
+-    return any(str(getattr(event, "to_lane", "")) not in not_started and not is_migration_actor(getattr(event, "actor", "")) for event in transitions)
++    return any(str(getattr(event, "to_lane", "")) not in not_started and not is_supplied_initial(getattr(event, "to_lane", "")) and not is_migration_actor(getattr(event, "actor", "")) for event in transitions)
+diff --git a/src/specify_cli/status/bootstrap.py b/src/specify_cli/status/bootstrap.py
+index be3d10f9..a6ce3a42 100644
+--- a/src/specify_cli/status/bootstrap.py
++++ b/src/specify_cli/status/bootstrap.py
+@@ -181,6 +181,12 @@ def bootstrap_canonical_state(
+         result.newly_seeded = len(wps_to_seed)
+         return result
+ 
++    # X-A EXPERIMENT: a recorded lifecycle names the state a new unit starts in.
++    from specify_cli.status.supplied_lifecycle import lifecycle_for  # noqa: PLC0415
++
++    _supplied = lifecycle_for(feature_dir)
++    _seed_state = _supplied.initial if _supplied is not None else "planned"
++
+     # Emit planned events for uninitialized WPs
+     for wp_id in wps_to_seed:
+         # T030: genesis -> planned is a real allowed edge post-WP01 FSM refactor,
+@@ -191,7 +197,7 @@ def bootstrap_canonical_state(
+                 feature_dir=feature_dir,
+                 mission_slug=mission_slug,
+                 wp_id=wp_id,
+-                to_lane="planned",
++                to_lane=_seed_state,
+                 actor=build_system_actor("finalize-tasks"),
+                 reason="canonical bootstrap",
+                 repo_root=repo_root,
+diff --git a/src/specify_cli/status/models.py b/src/specify_cli/status/models.py
+index d16bc398..531a304e 100644
+--- a/src/specify_cli/status/models.py
++++ b/src/specify_cli/status/models.py
+@@ -82,6 +82,23 @@ class Lane(StrEnum):
+     BLOCKED = "blocked"
+     CANCELED = "canceled"
+ 
++    @classmethod
++    def _missing_(cls, value: object) -> Lane | None:
++        """X-A EXPERIMENT: a state a recorded lifecycle declares is an admissible value.
++
++        The closed enum stays the type every caller passes around; a declared state
++        becomes a pseudo-member on first use. Undeclared values are refused as before.
++        """
++        from specify_cli.status.supplied_lifecycle import is_declared_state  # noqa: PLC0415
++
++        if not is_declared_state(value):
++            return None
++        member = str.__new__(cls, value)
++        member._name_ = f"SUPPLIED_{str(value).upper()}"
++        member._value_ = value
++        cls._value2member_map_[value] = member
++        return member
++
+ 
+ # Single canonical authority for "which lanes never display" (charter
+ # single-canonical-authority principle). ``GENESIS`` (seeded-but-unfinalized)
+diff --git a/src/specify_cli/status/store.py b/src/specify_cli/status/store.py
+index 65f59022..a5e9bb31 100644
+--- a/src/specify_cli/status/store.py
++++ b/src/specify_cli/status/store.py
+@@ -591,6 +591,20 @@ def append_primary_checkout_events_atomic_verified(
+     append_events_atomic_verified(feature_dir, events)
+ 
+ 
++def _admit_recorded_states(feature_dir: Path) -> None:
++    """X-A EXPERIMENT: read the Mission's recorded lifecycle before any row is typed.
++
++    ``Lane(value)`` has no Mission in scope; the states a lifecycle declares become
++    admissible process-wide once the lifecycle has been read. Every read door calls this.
++    """
++    from specify_cli.status.supplied_lifecycle import SuppliedLifecycleError, lifecycle_for  # noqa: PLC0415
++
++    try:
++        lifecycle_for(feature_dir)
++    except SuppliedLifecycleError as exc:
++        raise StoreError(str(exc)) from exc
++
++
+ def read_events_raw(feature_dir: Path) -> list[dict[str, Any]]:
+     """Read raw JSON dicts from the events file.
+ 
+@@ -599,6 +613,7 @@ def read_events_raw(feature_dir: Path) -> list[dict[str, Any]]:
+     Raises :class:`StoreError` on invalid JSON, including the 1-based
+     line number in the message.
+     """
++    _admit_recorded_states(feature_dir)
+     path = _events_path(feature_dir)
+     if not path.exists():
+         return []
+@@ -725,6 +740,7 @@ def _partition_event_stream_from_text(feature_dir: Path, content: str) -> EventS
+     Blank lines are silently skipped. Raises :class:`StoreError` on invalid
+     JSON **or** invalid event structure, including the 1-based line number.
+     """
++    _admit_recorded_states(feature_dir)
+     resolver = _SlugResolver(feature_dir)
+     transitions: list[StatusEvent] = []
+     annotations: list[InnerStateChanged] = []
+@@ -851,6 +867,7 @@ def read_events_lenient(feature_dir: Path) -> list[StatusEvent]:
+     unknown lane, a malformed actor) is skipped. Annotations and non-lane rows are
+     skipped; no ``mission_id`` back-fill. An absent or unreadable file yields ``[]``.
+     """
++    _admit_recorded_states(feature_dir)
+     try:
+         text = _events_path(feature_dir).read_text(encoding="utf-8")
+     except OSError:
+diff --git a/src/specify_cli/status/supplied_lifecycle.py b/src/specify_cli/status/supplied_lifecycle.py
+new file mode 100644
+index 00000000..02a12048
+--- /dev/null
++++ b/src/specify_cli/status/supplied_lifecycle.py
+@@ -0,0 +1,265 @@
++"""X-A EXPERIMENT (Operation Crossroads). Not proposed for merging.
++
++A work-unit lifecycle read from the Mission's recorded definition instead of from
++``wp_state.py``: states, initial state, terminal states, moves, and the guards each
++move names. The lifecycle lives in ``<feature_dir>/mission-type/work-unit/``:
++
++    work-unit/<id>.lifecycle.yaml      (Charter pack contract shape, unchanged)
++    work-unit/guards/<ref>.guard.yaml
++    work-unit/assets/<file>.asset.yaml + the script it names
++
++Nothing in this module names a state, a move, a guard or a Mission Type.
++"""
++
++from __future__ import annotations
++
++import json
++import subprocess
++import sys
++from dataclasses import dataclass, field
++from pathlib import Path
++from typing import Any
++
++import yaml
++
++WORK_UNIT_DIRNAME = "work-unit"
++_RECORD_DIRNAME = "mission-type"
++_LIFECYCLE_SUFFIX = ".lifecycle.yaml"
++
++
++class SuppliedLifecycleError(Exception):
++    """The recorded lifecycle cannot be read, or names something it does not supply."""
++
++
++@dataclass(frozen=True)
++class GuardRef:
++    ref: str
++    config: dict[str, Any] = field(default_factory=dict)
++
++
++@dataclass(frozen=True)
++class SuppliedLifecycle:
++    id: str
++    root: Path
++    initial: str
++    states: tuple[str, ...]
++    terminal: frozenset[str]
++    titles: dict[str, str]
++    moves: dict[tuple[str, str], tuple[GuardRef, ...]]
++
++    def declares(self, state: str) -> bool:
++        return state in self.states
++
++    def targets(self, source: str) -> tuple[str, ...]:
++        return tuple(to for (frm, to) in self.moves if frm == source)
++
++    def is_terminal(self, state: str) -> bool:
++        return state in self.terminal
++
++
++#: Every state name any lifecycle read in this process declares. ``Lane`` consults it
++#: so that a declared state is an admissible value of the incumbent's closed type.
++_DECLARED_STATES: dict[str, SuppliedLifecycle] = {}
++_CACHE: dict[Path, tuple[float, SuppliedLifecycle]] = {}
++
++
++def is_declared_state(value: object) -> bool:
++    return isinstance(value, str) and value in _DECLARED_STATES
++
++
++def is_supplied_initial(value: object) -> bool:
++    """Whether ``value`` is the initial state of the recorded lifecycle that declares it."""
++    lifecycle = _DECLARED_STATES.get(str(value))
++    return lifecycle is not None and lifecycle.initial == str(value)
++
++
++def is_supplied_terminal(value: object) -> bool:
++    lifecycle = _DECLARED_STATES.get(str(value))
++    return lifecycle is not None and lifecycle.is_terminal(str(value))
++
++
++def lifecycle_declaring(state: str) -> SuppliedLifecycle | None:
++    return _DECLARED_STATES.get(state)
++
++
++def lifecycle_for(feature_dir: Path | None) -> SuppliedLifecycle | None:
++    """The lifecycle the Mission in ``feature_dir`` recorded, or ``None`` when it recorded none."""
++    if feature_dir is None:
++        return None
++    directory = Path(feature_dir) / _RECORD_DIRNAME / WORK_UNIT_DIRNAME
++    if not directory.is_dir():
++        return None
++    found = sorted(directory.glob(f"*{_LIFECYCLE_SUFFIX}"))
++    if len(found) != 1:
++        raise SuppliedLifecycleError(f"{directory} must hold exactly one *{_LIFECYCLE_SUFFIX}; it holds {len(found)}")
++    path = found[0]
++    mtime = path.stat().st_mtime
++    cached = _CACHE.get(path)
++    if cached is not None and cached[0] == mtime:
++        return cached[1]
++    lifecycle = _read(path)
++    _open_events_package()
++    _CACHE[path] = (mtime, lifecycle)
++    for state in lifecycle.states:
++        _DECLARED_STATES[state] = lifecycle
++    return lifecycle
++
++
++def _read(path: Path) -> SuppliedLifecycle:
++    try:
++        data = yaml.safe_load(path.read_text(encoding="utf-8"))
++    except (OSError, yaml.YAMLError) as exc:
++        raise SuppliedLifecycleError(f"{path} cannot be read: {exc}") from exc
++    if not isinstance(data, dict):
++        raise SuppliedLifecycleError(f"{path} is not a mapping")
++    states = tuple(str(s["id"]) for s in data.get("states", []))
++    initial = str(data.get("initial", ""))
++    if initial not in states:
++        raise SuppliedLifecycleError(f"{path.name}: initial state {initial!r} is not declared")
++    moves: dict[tuple[str, str], tuple[GuardRef, ...]] = {}
++    for move in data.get("transitions", []):
++        sources = move["from"] if isinstance(move["from"], list) else [move["from"]]
++        to = str(move["to"])
++        guards = tuple(GuardRef(str(g["ref"]), dict(g.get("config") or {})) for g in move.get("guard", []) or [])
++        for frm in (str(source) for source in sources):
++            if frm not in states or to not in states:
++                raise SuppliedLifecycleError(f"{path.name}: move {frm} -> {to} names an undeclared state")
++            moves[(frm, to)] = guards
++    return SuppliedLifecycle(
++        id=str(data.get("id", path.name.removesuffix(_LIFECYCLE_SUFFIX))),
++        root=path.parent,
++        initial=initial,
++        states=states,
++        terminal=frozenset(str(s["id"]) for s in data.get("states", []) if s.get("terminal")),
++        titles={str(s["id"]): str(s.get("title") or s["id"]) for s in data.get("states", [])},
++        moves=moves,
++    )
++
++
++def _guard_script(lifecycle: SuppliedLifecycle, ref: str) -> tuple[Path, int]:
++    guard_file = lifecycle.root / "guards" / f"{ref}.guard.yaml"
++    if not guard_file.is_file():
++        raise SuppliedLifecycleError(f"guard {ref!r} is named by lifecycle {lifecycle.id!r} and not supplied with it")
++    guard = yaml.safe_load(guard_file.read_text(encoding="utf-8"))
++    implemented_by = str(guard.get("implemented_by", ""))
++    kind, _, name = implemented_by.partition(":")
++    if kind != "asset":
++        # A ``builtin:`` guard is a name whose meaning lives in the executor. This
++        # experiment binds none: doing so is a table of code constants by definition.
++        raise SuppliedLifecycleError(f"guard {ref!r} is implemented by {implemented_by!r}; only asset-backed guards are bound here")
++    timeout = int((guard.get("limits") or {}).get("timeout_seconds", 30))
++    for descriptor in sorted((lifecycle.root / "assets").glob("*.asset.yaml")):
++        asset = yaml.safe_load(descriptor.read_text(encoding="utf-8"))
++        if asset.get("id") == name:
++            entry = (asset.get("executable") or {}).get("entry") or asset.get("path")
++            return descriptor.parent / str(entry), timeout
++    raise SuppliedLifecycleError(f"guard {ref!r} names asset {name!r}, which is not supplied")
++
++
++def check_move(
++    lifecycle: SuppliedLifecycle,
++    source: str,
++    target: str,
++    *,
++    feature_dir: Path,
++    unit_id: str,
++    force: bool = False,
++    actor: str | None = None,
++    reason: str | None = None,
++    unit_is_new: bool = False,
++) -> tuple[bool, str | None]:
++    """Decide one move from the recorded lifecycle: declared states, a declared edge, its guards.
++
++    ``unit_is_new`` is the executor's own fact (the unit has no state yet): the only
++    move open to it is into the lifecycle's declared initial state.
++    """
++    if not lifecycle.declares(target):
++        return False, f"{target!r} is not a state of lifecycle {lifecycle.id!r} (declared: {', '.join(lifecycle.states)})"
++    if unit_is_new:
++        if target == lifecycle.initial:
++            return True, None
++        return False, f"{unit_id} has no state yet; lifecycle {lifecycle.id!r} starts a unit in {lifecycle.initial!r}"
++    if not lifecycle.declares(source):
++        return False, f"{unit_id} is in {source!r}, which lifecycle {lifecycle.id!r} does not declare"
++    if lifecycle.is_terminal(source):
++        return False, f"{source!r} is terminal in lifecycle {lifecycle.id!r}; nothing leaves it"
++    if (source, target) not in lifecycle.moves:
++        offered = ", ".join(lifecycle.targets(source)) or "none"
++        return False, f"lifecycle {lifecycle.id!r} declares no move {source} -> {target} (from {source}: {offered})"
++    if force:
++        # Kept from the incumbent: a forced move skips guards and needs an actor and a reason.
++        if not (actor and (reason or "").strip()):
++            return False, "Force transitions require actor and reason"
++        return True, None
++    for guard in lifecycle.moves[(source, target)]:
++        ok, message = _run_guard(lifecycle, guard, source, target, feature_dir=feature_dir, unit_id=unit_id, actor=actor)
++        if not ok:
++            return False, message
++    return True, None
++
++
++def _run_guard(
++    lifecycle: SuppliedLifecycle, guard: GuardRef, source: str, target: str, *, feature_dir: Path, unit_id: str, actor: str | None
++) -> tuple[bool, str | None]:
++    try:
++        script, timeout = _guard_script(lifecycle, guard.ref)
++    except SuppliedLifecycleError as exc:
++        return False, f"guard {guard.ref!r} unavailable: {exc}"
++    request = {
++        "interface": "guard/1",
++        "repository_root": str(feature_dir),
++        "work_unit_id": unit_id,
++        "lifecycle": lifecycle.id,
++        "from": source,
++        "to": target,
++        "actor": actor,
++        "config": guard.config,
++    }
++    try:
++        done = subprocess.run(  # noqa: S603 - the recorded definition's own guard script
++            [sys.executable, "-I", str(script)], input=json.dumps(request), capture_output=True, text=True, timeout=timeout, check=False
++        )
++    except (OSError, subprocess.TimeoutExpired) as exc:
++        return False, f"guard {guard.ref!r} could not be evaluated: {exc}"
++    findings = ""
++    try:
++        findings = "; ".join(str(f.get("message")) for f in json.loads(done.stdout).get("findings", []))
++    except (ValueError, AttributeError):
++        findings = done.stdout.strip() or done.stderr.strip()
++    if done.returncode == 0:
++        return True, None
++    outcome = "failed" if done.returncode == 1 else "could not be evaluated"
++    return False, f"guard {guard.ref!r} {outcome} for {source} -> {target}: {findings}"
++
++
++_EVENTS_OPENED = False
++
++
++def _open_events_package() -> None:
++    """FORCED, and the experiment's main finding about Events (X-C's wall, met from Core).
++
++    Core's snapshot is folded by the released Events package (``status/reducer.py`` calls
++    ``spec_kitty_events.status.reduce`` / ``diary.reduce_parsed``), whose own closed
++    ``Lane`` enums refuse any state outside its ten. This patches those enums in process
++    so a declared state is admissible. It edits nothing on disk; it is a monkeypatch of a
++    released dependency and no adaptation could ship it.
++    """
++    global _EVENTS_OPENED  # noqa: PLW0603
++    if _EVENTS_OPENED:
++        return
++    import spec_kitty_events.diary as _diary  # noqa: PLC0415
++    import spec_kitty_events.status as _status  # noqa: PLC0415
++
++    for enum_cls in {_diary.Lane, _status.Lane}:
++
++        def _missing(cls: Any, value: object) -> Any:
++            if not is_declared_state(value):
++                return None
++            member = str.__new__(cls, value)
++            member._name_ = f"SUPPLIED_{str(value).upper()}"
++            member._value_ = value
++            cls._value2member_map_[value] = member
++            return member
++
++        enum_cls._missing_ = classmethod(_missing)  # type: ignore[method-assign,assignment]
++    _EVENTS_OPENED = True
+diff --git a/src/specify_cli/status/transition_pipeline.py b/src/specify_cli/status/transition_pipeline.py
+index 42613f61..298063c6 100644
+--- a/src/specify_cli/status/transition_pipeline.py
++++ b/src/specify_cli/status/transition_pipeline.py
+@@ -439,7 +439,24 @@ def prepare_transition(
+     # here and used for both the guard and the recorded event, so the two can
+     # never disagree (#7080).
+     review_ref = _wire_review_ref(request)
+-    ok, error_msg = validate_transition(
++    # X-A EXPERIMENT: a Mission that recorded a work-unit lifecycle is judged by it alone.
++    from specify_cli.status import supplied_lifecycle as _supplied  # noqa: PLC0415
++
++    _lifecycle = _supplied.lifecycle_for(feature_dir)
++    ok, error_msg = (
++        _supplied.check_move(
++            _lifecycle,
++            from_lane,
++            resolved_lane,
++            feature_dir=feature_dir,
++            unit_id=request.wp_id,
++            force=request.force,
++            actor=actor_identity_str(request.actor),
++            reason=request.reason,
++            unit_is_new=from_lane == Lane.GENESIS,
++        )
++        if _lifecycle is not None
++        else validate_transition(
+         from_lane,
+         resolved_lane,
+         GuardContext(
+@@ -455,6 +472,7 @@ def prepare_transition(
+             current_actor=request.current_actor,
+             dependency_ready=None if readiness is None else readiness.satisfied,
+         ),
++        )
+     )
+     if not ok:
+         raise _emit.TransitionError(error_msg)
+diff --git a/src/specify_cli/status/wp_state.py b/src/specify_cli/status/wp_state.py
+index a11c3fb5..b556d60b 100644
+--- a/src/specify_cli/status/wp_state.py
++++ b/src/specify_cli/status/wp_state.py
+@@ -20,7 +20,7 @@ from __future__ import annotations
+ 
+ from abc import ABC, abstractmethod
+ from dataclasses import dataclass
+-from typing import Protocol
++from typing import Any, Protocol
+ 
+ from specify_cli.status.models import ActorField, InnerStateChanged, Lane, WPInnerStateDelta, is_migration_actor
+ 
+@@ -815,16 +815,153 @@ _FACTORY_ALIASES: dict[str, str] = {
+ }
+ 
+ 
++# ---------------------------------------------------------------------------
++# X-A EXPERIMENT, MEASUREMENT MODE (off unless XA_TABLE_FROM_DEFINITION is set).
++# The nine lanes' edges and guards are read from a supplied lifecycle file (the pack's
++# ``work-package.lifecycle.yaml``) instead of from the classes above. A guard the file
++# names is bound through ``_BUILTIN_GUARDS``: the one table of names this needs, each
++# entry the check the classes above already make. Whatever the file does not declare is
++# not applied. Used only to run the incumbent's own tests against its own definition.
++# ---------------------------------------------------------------------------
++def _builtin_dependency_ready(ctx: TransitionInputs, source: Lane, target: Lane) -> tuple[bool, str | None]:
++    if ctx.dependency_ready is False:
++        return False, _DEPENDENCIES_UNSATISFIED.format(source=source.value, target=target.value)
++    return True, None
++
++
++def _builtin_implementation_ready(ctx: TransitionInputs, source: Lane, target: Lane) -> tuple[bool, str | None]:
++    if ctx.subtasks_complete is not True:
++        return False, f"Transition {source.value} -> {target.value} requires completed subtasks or force with reason"
++    if ctx.implementation_evidence_present is not True:
++        return False, f"Transition {source.value} -> {target.value} requires implementation evidence or force with reason"
++    return True, None
++
++
++def _builtin_review_ref(ctx: TransitionInputs, _source: Lane, _target: Lane) -> tuple[bool, str | None]:
++    if not (ctx.review_ref and ctx.review_ref.strip()):
++        return False, "Transition requires review_ref (review feedback reference)"
++    return True, None
++
++
++_BUILTIN_GUARDS: dict[str, Any] = {
++    "dependency-ready": _builtin_dependency_ready,
++    "implementation-ready": _builtin_implementation_ready,
++    "review-approved": lambda ctx, _source, _target: _check_reviewer_approval(ctx),
++    "review-ref": _builtin_review_ref,
++    # Core runs this gate in the move-task command, not in the state machine: nothing to bind here.
++    "spec-kitty-pre-review": lambda _ctx, _source, _target: (True, None),
++}
++
++_TABLE_FROM_DEFINITION: Any = None
++
++
++def _table_from_definition() -> Any:
++    global _TABLE_FROM_DEFINITION  # noqa: PLW0603
++    import os  # noqa: PLC0415
++
++    path = os.environ.get("XA_TABLE_FROM_DEFINITION")
++    if not path:
++        return None
++    if _TABLE_FROM_DEFINITION is None:
++        from pathlib import Path as _Path  # noqa: PLC0415
++
++        from specify_cli.status.supplied_lifecycle import _read  # noqa: PLC0415
++
++        _TABLE_FROM_DEFINITION = _read(_Path(path))
++    return _TABLE_FROM_DEFINITION
++
++
++class DefinitionTableState(WPState):
++    """A code-defined lane whose edges, terminality and guards are read from the supplied file."""
++
++    def __init__(self, code_state: WPState, lifecycle: Any) -> None:
++        self._code = code_state
++        self._lifecycle = lifecycle
++
++    @property
++    def lane(self) -> Lane:
++        return self._code.lane
++
++    @property
++    def is_terminal(self) -> bool:
++        return bool(self._lifecycle.is_terminal(self.lane.value))
++
++    @property
++    def is_blocked(self) -> bool:
++        return self._code.is_blocked
++
++    def allowed_targets(self) -> frozenset[Lane]:
++        return frozenset(Lane(target) for target in self._lifecycle.targets(self.lane.value))
++
++    def guard_for(self, target: Lane, ctx: TransitionInputs) -> tuple[bool, str | None]:
++        for guard in self._lifecycle.moves.get((self.lane.value, target.value), ()):
++            ok, error = _BUILTIN_GUARDS[guard.ref](ctx, self.lane, target)
++            if not ok:
++                return ok, error
++        return True, None
++
++    def progress_bucket(self) -> str:
++        return self._code.progress_bucket()
++
++    def display_category(self) -> str:
++        return self._code.display_category()
++
++
+ def wp_state_for(lane: Lane | str) -> WPState:
+     """Instantiate the correct concrete WPState for a given lane value."""
+     lane_str = str(lane)
+     lane_str = _FACTORY_ALIASES.get(lane_str, lane_str)
+     cls = _STATE_MAP.get(lane_str)
++    _table = _table_from_definition()
++    if cls is not None and _table is not None and _table.declares(lane_str):
++        return DefinitionTableState(cls(), _table)
+     if cls is None:
++        # X-A EXPERIMENT: a state a recorded lifecycle declares gets its behaviour from it.
++        from specify_cli.status.supplied_lifecycle import lifecycle_declaring  # noqa: PLC0415
++
++        lifecycle = lifecycle_declaring(lane_str)
++        if lifecycle is not None:
++            return SuppliedState(lane_str, lifecycle)
+         raise ValueError(f"Unknown lane: {lane_str!r}")
+     return cls()
+ 
+ 
++class SuppliedState(WPState):
++    """X-A EXPERIMENT: a state whose edges, terminality and label come from a recorded lifecycle.
++
++    Guards are not evaluated here: a guard needs the Mission directory and the unit id,
++    and this interface (``guard_for(target, ctx)``) carries neither. The write path
++    (``transition_pipeline.prepare_transition``) asks the lifecycle directly.
++    """
++
++    def __init__(self, state: str, lifecycle: Any) -> None:
++        self._state = state
++        self._lifecycle = lifecycle
++
++    @property
++    def lane(self) -> Lane:
++        return Lane(self._state)
++
++    @property
++    def is_terminal(self) -> bool:
++        return bool(self._lifecycle.is_terminal(self._state))
++
++    @property
++    def is_run_affecting(self) -> bool:
++        return not self.is_terminal
++
++    def allowed_targets(self) -> frozenset[Lane]:
++        return frozenset(Lane(target) for target in self._lifecycle.targets(self._state))
++
++    def progress_bucket(self) -> str:
++        if self.is_terminal:
++            return "terminal"
++        return "not_started" if self._state == self._lifecycle.initial else "in_flight"
++
++    def display_category(self) -> str:
++        return str(self._lifecycle.titles.get(self._state, self._state))
++
++
+ # ---------------------------------------------------------------------------
+ # Sanctioned non-transition annotation seam (C-004)
+ # ---------------------------------------------------------------------------

@@ -1,0 +1,5 @@
+# Remove
+
+Remove each liability, keeping the guarantees that must outlive it.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

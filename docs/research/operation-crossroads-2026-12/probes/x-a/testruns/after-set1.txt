@@ -1,0 +1,443 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  2%]
+........................................................................ [  4%]
+........................................................................ [  6%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 12%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+.......................................................................s [ 20%]
+........................................................................ [ 22%]
+........................................................................ [ 25%]
+........................................................................ [ 27%]
+........................................................................ [ 29%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 41%]
+........................................................................ [ 43%]
+...........................................................s............ [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 64%]
+........................................................................ [ 66%]
+..........................s............................................. [ 68%]
+........................................................................ [ 70%]
+........................................................................ [ 72%]
+........................................................................ [ 75%]
+........................................................................ [ 77%]
+........................................................................ [ 79%]
+.......................................s.......s........................ [ 81%]
+.......s................................................................ [ 83%]
+........................................................................ [ 85%]
+........................................................................ [ 87%]
+........................................................................ [ 89%]
+........................................................................ [ 91%]
+..................................................s..................... [ 93%]
+........................................................................ [ 95%]
+........................................................................ [ 97%]
+.......................F.................s......................F......  [100%]
+=================================== FAILURES ===================================
+[gw0] linux -- Python 3.11.15 /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/src/.venv/bin/python
+E   AssertionError: check-prerequisites failed: 
+    assert 1 == 0
+     +  where 1 = CompletedProcess(args=['/tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/src/.pytest_cache/spec-kitty-test-venv/...artifacts are unknown", "error_code": "MISSION_DEFINITION_NOT_FOUND", "spec_kitty_version": "4.0.0rc10"}\n', stderr='').returncode
+---------------------------- Captured stdout setup -----------------------------
+Initialized empty Git repository in /tmp/spec-kitty-pytest-tmp/run-21627/popen-gw0/test_check_prerequisites_works0/project/.git/
+[main (root-commit) e44031c] Initial project
+ 371 files changed, 26247 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .kittify/agent_profiles_manifest.json
+ create mode 100644 .kittify/charter-packs/directive/.provenance/DIRECTIVE_evidence_logs_must_persist.yaml
+ create mode 100644 .kittify/charter-packs/directive/.provenance/DIRECTIVE_terminus_retrospective_always_on.yaml
+ create mode 100644 .kittify/charter-packs/directive/001-project-intent-directive.directive.yaml
+ create mode 100644 .kittify/charter-packs/directive/002-neutrality-posture-directive.directive.yaml
+ create mode 100644 .kittify/charter-packs/directive/003-risk-appetite-directive.directive.yaml
+ create mode 100644 .kittify/charter-packs/directive/DIRECTIVE_evidence_logs_must_persist.md
+ create mode 100644 .kittify/charter-packs/directive/DIRECTIVE_terminus_retrospective_always_on.md
+ create mode 100644 .kittify/charter-packs/graph.yaml
+ create mode 100644 .kittify/charter-packs/overlays/calibration-documentation.yaml
+ create mode 100644 .kittify/charter-packs/overlays/calibration-erp-custom.yaml
+ create mode 100644 .kittify/charter-packs/overlays/calibration-research.yaml
+ create mode 100644 .kittify/charter-packs/overlays/calibration-software-dev.yaml
+ create mode 100644 .kittify/charter-packs/pack.yaml
+ create mode 100644 .kittify/charter-packs/procedure/.provenance/PROCEDURE_cross_namespace_owned_files_autodetect.yaml
+ create mode 100644 .kittify/charter-packs/procedure/.provenance/PROCEDURE_issue_matrix_autoscaffold.yaml
+ create mode 100644 .kittify/charter-packs/procedure/PROCEDURE_cross_namespace_owned_files_autodetect.md
+ create mode 100644 .kittify/charter-packs/procedure/PROCEDURE_issue_matrix_autoscaffold.md
+ create mode 100644 .kittify/charter-packs/styleguide/python-style-guide.styleguide.yaml
+ create mode 100644 .kittify/charter-packs/styleguide/testing-style-guide.styleguide.yaml
+ create mode 100644 .kittify/charter-packs/tactic/.provenance/TACTIC_mirror_external_issue_numbering.yaml
+ create mode 100644 .kittify/charter-packs/tactic/TACTIC_mirror_external_issue_numbering.md
+ create mode 100644 .kittify/charter-packs/tactic/how-we-apply-directive-003.tactic.yaml
+ create mode 100644 .kittify/charter-packs/tactic/testing-philosophy-tactic.tactic.yaml
+ create mode 100644 .kittify/charter/activation.yaml
+ create mode 100644 .kittify/charter/charter.md
+ create mode 100644 .kittify/charter/charter.yaml
+ create mode 100644 .kittify/charter/graph.yml
+ create mode 100644 .kittify/charter/interview/answers.yaml
+ create mode 100644 .kittify/charter/provenance/directive-project-001.yaml
+ create mode 100644 .kittify/charter/provenance/directive-project-002.yaml
+ create mode 100644 .kittify/charter/provenance/directive-project-003.yaml
+ create mode 100644 .kittify/charter/provenance/styleguide-python-style-guide.yaml
+ create mode 100644 .kittify/charter/provenance/styleguide-testing-style-guide.yaml
+ create mode 100644 .kittify/charter/provenance/tactic-how-we-apply-directive-003.yaml
+ create mode 100644 .kittify/charter/provenance/tactic-testing-philosophy-tactic.yaml
+ create mode 100644 .kittify/charter/synthesis-manifest.yaml
+ create mode 100644 .kittify/config.yaml
+ create mode 100644 .kittify/convergence-map.json
+ create mode 100644 .kittify/curation/state.json
+ create mode 100644 .kittify/evidence/01KTTCEAF0WTVAHYGND1D16R68/evidence.md
+ create mode 100644 .kittify/evidence/01KTTCEAF0WTVAHYGND1D16R68/record.json
+ create mode 100644 .kittify/evidence/01KTTDPPRCKWC85S4AB848FYD7/evidence.md
+ create mode 100644 .kittify/evidence/01KTTDPPRCKWC85S4AB848FYD7/record.json
+ create mode 100644 .kittify/evidence/01KTTDPRW03BT53YT5XBWPVNZB/evidence.md
+ create mode 100644 .kittify/evidence/01KTTDPRW03BT53YT5XBWPVNZB/record.json
+ create mode 100644 .kittify/evidence/01KTTDT7BJB6FCVS71BX5V4429/evidence.md
+ create mode 100644 .kittify/evidence/01KTTDT7BJB6FCVS71BX5V4429/record.json
+ create mode 100644 .kittify/evidence/01KTTMYQQFANE2X67MWEXFYVC6/evidence.md
+ create mode 100644 .kittify/evidence/01KTTMYQQFANE2X67MWEXFYVC6/record.json
+ create mode 100644 .kittify/evidence/01KTY6AN6Y74EG53ECHE7AN0Y7/evidence.md
+ create mode 100644 .kittify/evidence/01KTY6AN6Y74EG53ECHE7AN0Y7/record.json
+ create mode 100644 .kittify/evidence/01KTY78CYHFRK9GPCB956MCNCX/evidence.md
+ create mode 100644 .kittify/evidence/01KTY78CYHFRK9GPCB956MCNCX/record.json
+ create mode 100644 .kittify/evidence/01KTY78F3DCC7WEFRYYAVS3FQ8/evidence.md
+ create mode 100644 .kittify/evidence/01KTY78F3DCC7WEFRYYAVS3FQ8/record.json
+ create mode 100644 .kittify/evidence/01KTY78H7CDFEPB4TPKYNAE44T/evidence.md
+ create mode 100644 .kittify/evidence/01KTY78H7CDFEPB4TPKYNAE44T/record.json
+ create mode 100644 .kittify/evidence/01KTYDGYWA595WBFCH8WSYHVNT/evidence.md
+ create mode 100644 .kittify/evidence/01KTYDGYWA595WBFCH8WSYHVNT/record.json
+ create mode 100644 .kittify/evidence/01KTYE0C9CF75FQN8127JP33B3/evidence.md
+ create mode 100644 .kittify/evidence/01KTYE0C9CF75FQN8127JP33B3/record.json
+ create mode 100644 .kittify/evidence/01KTYE0EDV12HCQZB2BFPXNBZ2/evidence.md
+ create mode 100644 .kittify/evidence/01KTYE0EDV12HCQZB2BFPXNBZ2/record.json
+ create mode 100644 .kittify/evidence/01KTYW56FW34KY6FM6J0C90GHT/evidence.md
+ create mode 100644 .kittify/evidence/01KTYW56FW34KY6FM6J0C90GHT/record.json
+ create mode 100644 .kittify/evidence/01KTYW5NC527B19TCY05M6ZE5D/evidence.md
+ create mode 100644 .kittify/evidence/01KTYW5NC527B19TCY05M6ZE5D/record.json
+ create mode 100644 .kittify/evidence/01KTYX4A095KW707C2EBJQPPBN/evidence.md
+ create mode 100644 .kittify/evidence/01KTYX4A095KW707C2EBJQPPBN/record.json
+ create mode 100644 .kittify/evidence/01KTYXF27M5X8AG57BBN1QDJZ5/evidence.md
+ create mode 100644 .kittify/evidence/01KTYXF27M5X8AG57BBN1QDJZ5/record.json
+ create mode 100644 .kittify/evidence/01KTYXNMGTJXSP9B7R3YKP07S2/evidence.md
+ create mode 100644 .kittify/evidence/01KTYXNMGTJXSP9B7R3YKP07S2/record.json
+ create mode 100644 .kittify/evidence/01KTYY3HDT1D1N4SB2XFJNHDFJ/evidence.md
+ create mode 100644 .kittify/evidence/01KTYY3HDT1D1N4SB2XFJNHDFJ/record.json
+ create mode 100644 .kittify/evidence/01KTYYFC60ZGDEAE4VWWP96YV5/evidence.md
+ create mode 100644 .kittify/evidence/01KTYYFC60ZGDEAE4VWWP96YV5/record.json
+ create mode 100644 .kittify/evidence/01KTZXE73F2WT2X3WNNW3Q4PVJ/evidence.md
+ create mode 100644 .kittify/evidence/01KTZXE73F2WT2X3WNNW3Q4PVJ/record.json
+ create mode 100644 .kittify/evidence/01KTZYFM79XGAPFSNPT3JZGA52/evidence.md
+ create mode 100644 .kittify/evidence/01KTZYFM79XGAPFSNPT3JZGA52/record.json
+ create mode 100644 .kittify/evidence/01KTZYGBS72367S0YCHBWDHE5G/evidence.md
+ create mode 100644 .kittify/evidence/01KTZYGBS72367S0YCHBWDHE5G/record.json
+ create mode 100644 .kittify/evidence/01KTZYJGPHSQRBE29Q6HBNQPP8/evidence.md
+ create mode 100644 .kittify/evidence/01KTZYJGPHSQRBE29Q6HBNQPP8/record.json
+ create mode 100644 .kittify/evidence/01KTZZJAHP3MYRDXRW6PM5CZQQ/evidence.md
+ create mode 100644 .kittify/evidence/01KTZZJAHP3MYRDXRW6PM5CZQQ/record.json
+ create mode 100644 .kittify/evidence/01KV00KSKPYNTHT9V1CAZ0QS6A/evidence.md
+ create mode 100644 .kittify/evidence/01KV00KSKPYNTHT9V1CAZ0QS6A/record.json
+ create mode 100644 .kittify/evidence/01KV00MNXGAHVV90778DKKS5K0/evidence.md
+ create mode 100644 .kittify/evidence/01KV00MNXGAHVV90778DKKS5K0/record.json
+ create mode 100644 .kittify/evidence/01KV00SRGSVTWSF3TV2G7M0BPX/evidence.md
+ create mode 100644 .kittify/evidence/01KV00SRGSVTWSF3TV2G7M0BPX/record.json
+ create mode 100644 .kittify/evidence/01KV0421T7MFHS014E6P8348EA/evidence.md
+ create mode 100644 .kittify/evidence/01KV0421T7MFHS014E6P8348EA/record.json
+ create mode 100644 .kittify/evidence/01KV07VEY31YEQTCR22JQ3GHEM/evidence.md
+ create mode 100644 .kittify/evidence/01KV07VEY31YEQTCR22JQ3GHEM/record.json
+ create mode 100644 .kittify/evidence/01KV091MHWGN2YR0PT0NVB3W04/evidence.md
+ create mode 100644 .kittify/evidence/01KV091MHWGN2YR0PT0NVB3W04/record.json
+ create mode 100644 .kittify/evidence/01KV0927XG6B59261E04SJTBYN/evidence.md
+ create mode 100644 .kittify/evidence/01KV0927XG6B59261E04SJTBYN/record.json
+ create mode 100644 .kittify/evidence/01KV0AQX3T85C1A8GVAVCVEMTJ/evidence.md
+ create mode 100644 .kittify/evidence/01KV0AQX3T85C1A8GVAVCVEMTJ/record.json
+ create mode 100644 .kittify/evidence/01KV0AY91FDE1DK671QN1N5K9G/evidence.md
+ create mode 100644 .kittify/evidence/01KV0AY91FDE1DK671QN1N5K9G/record.json
+ create mode 100644 .kittify/evidence/01KV0B4AMNGG8P8FN4CZ6RST4M/evidence.md
+ create mode 100644 .kittify/evidence/01KV0B4AMNGG8P8FN4CZ6RST4M/record.json
+ create mode 100644 .kittify/evidence/01KV0CQZCG0Z9AT6ZZVSB0STQ7/evidence.md
+ create mode 100644 .kittify/evidence/01KV0CQZCG0Z9AT6ZZVSB0STQ7/record.json
+ create mode 100644 .kittify/evidence/01KV0DTPSAQ9QA3ATXRV2RNGT8/evidence.md
+ create mode 100644 .kittify/evidence/01KV0DTPSAQ9QA3ATXRV2RNGT8/record.json
+ create mode 100644 .kittify/evidence/01KV0EQZTF5R063KY5EN5FPK44/evidence.md
+ create mode 100644 .kittify/evidence/01KV0EQZTF5R063KY5EN5FPK44/record.json
+ create mode 100644 .kittify/evidence/01KV0F0DZYFDWYVSJFCEP2FZQ1/evidence.md
+ create mode 100644 .kittify/evidence/01KV0F0DZYFDWYVSJFCEP2FZQ1/record.json
+ create mode 100644 .kittify/evidence/01KV0T72ETKNZ990ZKCNZ947W7/evidence.md
+ create mode 100644 .kittify/evidence/01KV0T72ETKNZ990ZKCNZ947W7/record.json
+ create mode 100644 .kittify/evidence/01KV62CR3XY4ASSRP4WA2BB80A/evidence.md
+ create mode 100644 .kittify/evidence/01KV62CR3XY4ASSRP4WA2BB80A/record.json
+ create mode 100644 .kittify/evidence/01KV6KJNJTJ0KJWKSHE9NHN0H1/evidence.md
+ create mode 100644 .kittify/evidence/01KV6KJNJTJ0KJWKSHE9NHN0H1/record.json
+ create mode 100644 .kittify/evidence/01KV6KYEPR7HKMZ3TPEV6W2JPF/evidence.md
+ create mode 100644 .kittify/evidence/01KV6KYEPR7HKMZ3TPEV6W2JPF/record.json
+ create mode 100644 .kittify/evidence/01KV6M00VRPFZNZEPJ46YR76B8/evidence.md
+ create mode 100644 .kittify/evidence/01KV6M00VRPFZNZEPJ46YR76B8/record.json
+ create mode 100644 .kittify/evidence/01KV6M4ZFSTE4YNN1JX6BSH6NX/evidence.md
+ create mode 100644 .kittify/evidence/01KV6M4ZFSTE4YNN1JX6BSH6NX/record.json
+ create mode 100644 .kittify/evidence/01KXAC5G04RVH5P9CDJ8MKKG69/evidence.md
+ create mode 100644 .kittify/evidence/01KXAC5G04RVH5P9CDJ8MKKG69/record.json
+ create mode 100644 .kittify/evidence/01KY0QAADWA0YXA3VGKXV1WVWA/evidence.md
+ create mode 100644 .kittify/evidence/01KY0QAADWA0YXA3VGKXV1WVWA/record.json
+ create mode 100644 .kittify/evidence/01KZ5PRAH2YN2CTYM18TPT0T4Y/evidence.md
+ create mode 100644 .kittify/evidence/01KZ5PRAH2YN2CTYM18TPT0T4Y/record.json
+ create mode 100644 .kittify/evidence/01KZ5RFY5WHPPQ02KPZB39274J/evidence.md
+ create mode 100644 .kittify/evidence/01KZ5RFY5WHPPQ02KPZB39274J/record.json
+ create mode 100644 .kittify/evidence/01KZREJAJD26Y90NBGJYKZXM1C/evidence.md
+ create mode 100644 .kittify/evidence/01KZREJAJD26Y90NBGJYKZXM1C/record.json
+ create mode 100644 .kittify/evidence/01KZRHSW4ZWJ3GH5SYR03MN820/evidence.md
+ create mode 100644 .kittify/evidence/01KZRHSW4ZWJ3GH5SYR03MN820/record.json
+ create mode 100644 .kittify/evidence/01KZRJ688JXXAZMH1JWVZ8SX9X/evidence.md
+ create mode 100644 .kittify/evidence/01KZRJ688JXXAZMH1JWVZ8SX9X/record.json
+ create mode 100644 .kittify/evidence/01KZRJCZ17RDNSRCQCZQGXGGMG/evidence.md
+ create mode 100644 .kittify/evidence/01KZRJCZ17RDNSRCQCZQGXGGMG/record.json
+ create mode 100644 .kittify/evidence/01KZRKYCY6WXFK5QZZM88TAR2Z/evidence.md
+ create mode 100644 .kittify/evidence/01KZRKYCY6WXFK5QZZM88TAR2Z/record.json
+ create mode 100644 .kittify/evidence/01KZRNH7WBH5CCY3EZA8TP5WF0/evidence.md
+ create mode 100644 .kittify/evidence/01KZRNH7WBH5CCY3EZA8TP5WF0/record.json
+ create mode 100644 .kittify/evidence/01KZRQDAPNSGNSG575N0TB6MTV/evidence.md
+ create mode 100644 .kittify/evidence/01KZRQDAPNSGNSG575N0TB6MTV/record.json
+ create mode 100644 .kittify/evidence/01KZRR8QD4RP8EKA0J0HBREQAK/evidence.md
+ create mode 100644 .kittify/evidence/01KZRR8QD4RP8EKA0J0HBREQAK/record.json
+ create mode 100644 .kittify/evidence/01KZRSGQ0PSHS7SQMKZ9HEG2JX/evidence.md
+ create mode 100644 .kittify/evidence/01KZRSGQ0PSHS7SQMKZ9HEG2JX/record.json
+ create mode 100644 .kittify/evidence/01KZRVDSHFMFY9N2H92TMMM89N/evidence.md
+ create mode 100644 .kittify/evidence/01KZRVDSHFMFY9N2H92TMMM89N/record.json
+ create mode 100644 .kittify/evidence/01KZRX23PBRFKHVVMYPVCWJYX8/evidence.md
+ create mode 100644 .kittify/evidence/01KZRX23PBRFKHVVMYPVCWJYX8/record.json
+ create mode 100644 .kittify/evidence/01KZRY9F8DY9JS4T7H02K9X1PF/evidence.md
+ create mode 100644 .kittify/evidence/01KZRY9F8DY9JS4T7H02K9X1PF/record.json
+ create mode 100644 .kittify/evidence/01KZS0QVDFRH5S3DASD31YM4E0/evidence.md
+ create mode 100644 .kittify/evidence/01KZS0QVDFRH5S3DASD31YM4E0/record.json
+ create mode 100644 .kittify/evidence/01KZS2EBY55TBPM457M7NJWCM5/evidence.md
+ create mode 100644 .kittify/evidence/01KZS2EBY55TBPM457M7NJWCM5/record.json
+ create mode 100644 .kittify/evidence/01KZS4A3HYF6TJP8NK7RDSGTXR/evidence.md
+ create mode 100644 .kittify/evidence/01KZS4A3HYF6TJP8NK7RDSGTXR/record.json
+ create mode 100644 .kittify/evidence/01KZS7FHX5HPZN9GGMF3M5YP7T/evidence.md
+ create mode 100644 .kittify/evidence/01KZS7FHX5HPZN9GGMF3M5YP7T/record.json
+ create mode 100644 .kittify/evidence/01KZS8HM4TEGJD8W0N0HRQZCJ7/evidence.md
+ create mode 100644 .kittify/evidence/01KZS8HM4TEGJD8W0N0HRQZCJ7/record.json
+ create mode 100644 .kittify/evidence/01KZSEZTSWWZ5WNPKMV3YBE2GR/record.json
+ create mode 100644 .kittify/evidence/01KZSHGM75RN8MJCJ9FX62MF1S/evidence.md
+ create mode 100644 .kittify/evidence/01KZSHGM75RN8MJCJ9FX62MF1S/record.json
+ create mode 100644 .kittify/evidence/01KZSJYXVRX26ASTRDVJZJSTQN/record.json
+ create mode 100644 .kittify/evidence/01KZSMPKCZVDVGRT66TXXX90BE/evidence.md
+ create mode 100644 .kittify/evidence/01KZSMPKCZVDVGRT66TXXX90BE/record.json
+ create mode 100644 .kittify/evidence/01KZSN8TCMWFQFMKS6ED2GGKDX/evidence.md
+ create mode 100644 .kittify/evidence/01KZSN8TCMWFQFMKS6ED2GGKDX/record.json
+ create mode 100644 .kittify/evidence/01KZVS2KKRH342J6V3EE9SHPA2/evidence.md
+ create mode 100644 .kittify/evidence/01KZVS2KKRH342J6V3EE9SHPA2/record.json
+ create mode 100644 .kittify/evidence/01KZVS2KX6KVSG0ZFN5A3NY9JQ/evidence.md
+ create mode 100644 .kittify/evidence/01KZVS2KX6KVSG0ZFN5A3NY9JQ/record.json
+ create mode 100644 .kittify/evidence/01KZVS2MN5PEQK5XVC16TG75CJ/evidence.md
+ create mode 100644 .kittify/evidence/01KZVS2MN5PEQK5XVC16TG75CJ/record.json
+ create mode 100644 .kittify/evidence/01KZX120HEVXFKPKQTFF1J3YCK/evidence.md
+ create mode 100644 .kittify/evidence/01KZX120HEVXFKPKQTFF1J3YCK/record.json
+ create mode 100644 .kittify/evidence/01KZX6F78PHP8TSPMZ2GSFHWK0/evidence.md
+ create mode 100644 .kittify/evidence/01KZX6F78PHP8TSPMZ2GSFHWK0/record.json
+ create mode 100644 .kittify/evidence/01KZXD4KDCSN4DQDYRW68X1TK1/evidence.md
+ create mode 100644 .kittify/evidence/01KZXD4KDCSN4DQDYRW68X1TK1/record.json
+ create mode 100644 .kittify/evidence/01KZZKZRETNF0RM802ZFM9FEMS/evidence.md
+ create mode 100644 .kittify/evidence/01KZZKZRETNF0RM802ZFM9FEMS/record.json
+ create mode 100644 .kittify/evidence/01M0MAC5TRN88VA21C8MDF6FGZ/evidence.md
+ create mode 100644 .kittify/evidence/01M0MAC5TRN88VA21C8MDF6FGZ/record.json
+ create mode 100644 .kittify/evidence/01M0MB397512CQZRT7WZ4NW1PM/evidence.md
+ create mode 100644 .kittify/evidence/01M0MB397512CQZRT7WZ4NW1PM/record.json
+ create mode 100644 .kittify/evidence/01M1VEJSZMGHJAE5C6G4SD0RY7/evidence.md
+ create mode 100644 .kittify/evidence/01M1VEJSZMGHJAE5C6G4SD0RY7/record.json
+ create mode 100644 .kittify/evidence/01M1Y92G5N7XG9W8APP3MG3YBS/evidence.md
+ create mode 100644 .kittify/evidence/01M1Y92G5N7XG9W8APP3MG3YBS/record.json
+ create mode 100644 .kittify/evidence/01M1YD8PXFTSH483YMKMGB5JVH/evidence.md
+ create mode 100644 .kittify/evidence/01M1YD8PXFTSH483YMKMGB5JVH/record.json
+ create mode 100644 .kittify/evidence/01M1YDVW0CYZP03NWTWDXM4TXE/evidence.md
+ create mode 100644 .kittify/evidence/01M1YDVW0CYZP03NWTWDXM4TXE/record.json
+ create mode 100644 .kittify/evidence/01M1YEE7MSN77HCM2VSHCQX1DT/evidence.md
+ create mode 100644 .kittify/evidence/01M1YEE7MSN77HCM2VSHCQX1DT/record.json
+ create mode 100644 .kittify/evidence/01M1YF91JHT8NYVX00AFJJVGT9/evidence.md
+ create mode 100644 .kittify/evidence/01M1YF91JHT8NYVX00AFJJVGT9/record.json
+ create mode 100644 .kittify/evidence/01M1YJTAQ5ZZMB712BY296TM57/evidence.md
+ create mode 100644 .kittify/evidence/01M1YJTAQ5ZZMB712BY296TM57/record.json
+ create mode 100644 .kittify/evidence/01M3F3H0KX6JZTP7HFTZJ438BB/evidence.md
+ create mode 100644 .kittify/evidence/01M3F3H0KX6JZTP7HFTZJ438BB/record.json
+ create mode 100644 .kittify/evidence/01M3F3MK4Q8SAHX2ACCS2REFQ1/evidence.md
+ create mode 100644 .kittify/evidence/01M3F3MK4Q8SAHX2ACCS2REFQ1/record.json
+ create mode 100644 .kittify/evidence/01M3G0VJ3Z1795B6FF6XE10DDP/evidence.md
+ create mode 100644 .kittify/evidence/01M3G0VJ3Z1795B6FF6XE10DDP/record.json
+ create mode 100644 .kittify/evidence/01M3QAQKQJ0MAJZPPE4JV7BMNS/evidence.md
+ create mode 100644 .kittify/evidence/01M3QAQKQJ0MAJZPPE4JV7BMNS/record.json
+ create mode 100644 .kittify/evidence/01M3QAQTQJKQ2T8W2GJDFEBCB6/evidence.md
+ create mode 100644 .kittify/evidence/01M3QAQTQJKQ2T8W2GJDFEBCB6/record.json
+ create mode 100644 .kittify/evidence/01M3QHD9HKCVR2QV4GZ8R3H8MT/evidence.md
+ create mode 100644 .kittify/evidence/01M3QHD9HKCVR2QV4GZ8R3H8MT/record.json
+ create mode 100644 .kittify/evidence/01M3QJAMCH1QGHAQFVHH3CZT6Q/evidence.md
+ create mode 100644 .kittify/evidence/01M3QJAMCH1QGHAQFVHH3CZT6Q/record.json
+ create mode 100644 .kittify/evidence/01M3QJAVJCFZSPSPR11J4K6N08/evidence.md
+ create mode 100644 .kittify/evidence/01M3QJAVJCFZSPSPR11J4K6N08/record.json
+ create mode 100644 .kittify/evidence/01M3QP3XWYTDSFM7C9FKYCH6A5/evidence.md
+ create mode 100644 .kittify/evidence/01M3QP3XWYTDSFM7C9FKYCH6A5/record.json
+ create mode 100644 .kittify/evidence/01M3R9VEHN0Y4ZT534P50MRQY7/evidence.md
+ create mode 100644 .kittify/evidence/01M3R9VEHN0Y4ZT534P50MRQY7/record.json
+ create mode 100644 .kittify/evidence/01M3RBFC74YHAWQWJ9XQVD5FZV/evidence.md
+ create mode 100644 .kittify/evidence/01M3RBFC74YHAWQWJ9XQVD5FZV/record.json
+ create mode 100644 .kittify/evidence/01M3RBFXFPKH5KZSX8GH0MS6V5/evidence.md
+ create mode 100644 .kittify/evidence/01M3RBFXFPKH5KZSX8GH0MS6V5/record.json
+ create mode 100644 .kittify/evidence/01M3RE6X9BCRFEYQP1TG7G6EP5/evidence.md
+ create mode 100644 .kittify/evidence/01M3RE6X9BCRFEYQP1TG7G6EP5/record.json
+ create mode 100644 .kittify/evidence/01M3RGWHEWXFNW77BVVVHT567C/evidence.md
+ create mode 100644 .kittify/evidence/01M3RGWHEWXFNW77BVVVHT567C/record.json
+ create mode 100644 .kittify/evidence/01M3SM5JK7V3FNZRQBAKN36774/evidence.md
+ create mode 100644 .kittify/evidence/01M3SM5JK7V3FNZRQBAKN36774/record.json
+ create mode 100644 .kittify/evidence/01M3SMC6SW8CM6FREE8PTZDEGK/evidence.md
+ create mode 100644 .kittify/evidence/01M3SMC6SW8CM6FREE8PTZDEGK/record.json
+ create mode 100644 .kittify/evidence/01M3SMDAKZWC0EC5F05ZW661R3/evidence.md
+ create mode 100644 .kittify/evidence/01M3SMDAKZWC0EC5F05ZW661R3/record.json
+ create mode 100644 .kittify/evidence/01M3SME5DF2F8ZYNCMP7GCVWW0/evidence.md
+ create mode 100644 .kittify/evidence/01M3SME5DF2F8ZYNCMP7GCVWW0/record.json
+ create mode 100644 .kittify/evidence/01M3SMFACQ4R5JJ8KY3VYJV2QH/evidence.md
+ create mode 100644 .kittify/evidence/01M3SMFACQ4R5JJ8KY3VYJV2QH/record.json
+ create mode 100644 .kittify/evidence/01M3SMGWE4M780VPNQP9W9TYQR/evidence.md
+ create mode 100644 .kittify/evidence/01M3SMGWE4M780VPNQP9W9TYQR/record.json
+ create mode 100644 .kittify/evidence/01M3SMK08AY5Q5WTHAXDZVQ9FK/evidence.md
+ create mode 100644 .kittify/evidence/01M3SMK08AY5Q5WTHAXDZVQ9FK/record.json
+ create mode 100644 .kittify/evidence/01M3SNJYKMQKY9XRDSVHWTPE3T/evidence.md
+ create mode 100644 .kittify/evidence/01M3SNJYKMQKY9XRDSVHWTPE3T/record.json
+ create mode 100644 .kittify/evidence/01M3SRH7FZDCRSYRRDGYDS5YEE/evidence.md
+ create mode 100644 .kittify/evidence/01M3SRH7FZDCRSYRRDGYDS5YEE/record.json
+ create mode 100644 .kittify/evidence/01M3SRJHKA39GQAYSEP2A7RMN5/evidence.md
+ create mode 100644 .kittify/evidence/01M3SRJHKA39GQAYSEP2A7RMN5/record.json
+ create mode 100644 .kittify/evidence/01M3SSCTE183TK7FVPMGQ3CCEH/evidence.md
+ create mode 100644 .kittify/evidence/01M3SSCTE183TK7FVPMGQ3CCEH/record.json
+ create mode 100644 .kittify/evidence/01M3SSNQMKZMWJBACHJ80XQYDC/evidence.md
+ create mode 100644 .kittify/evidence/01M3SSNQMKZMWJBACHJ80XQYDC/record.json
+ create mode 100644 .kittify/evidence/01M3ST0BCH62WR3MK66DM75WN6/evidence.md
+ create mode 100644 .kittify/evidence/01M3ST0BCH62WR3MK66DM75WN6/record.json
+ create mode 100644 .kittify/evidence/01M3SXTQVY5F52X9A0F078Y9GP/evidence.md
+ create mode 100644 .kittify/evidence/01M3SXTQVY5F52X9A0F078Y9GP/record.json
+ create mode 100644 .kittify/evidence/01M48F91481WN41TAFSZKEH7Y3/evidence.md
+ create mode 100644 .kittify/evidence/01M48F91481WN41TAFSZKEH7Y3/record.json
+ create mode 100644 .kittify/evidence/01M48VKRTV2GZ6QCPBN0125ZV9/evidence.md
+ create mode 100644 .kittify/evidence/01M48VKRTV2GZ6QCPBN0125ZV9/record.json
+ create mode 100644 .kittify/evidence/01M48Y29QZNGENF55X8MC5DY7P/evidence.md
+ create mode 100644 .kittify/evidence/01M48Y29QZNGENF55X8MC5DY7P/record.json
+ create mode 100644 .kittify/evidence/01M586006QFECNA3D2Y89CMBST/evidence.md
+ create mode 100644 .kittify/evidence/01M586006QFECNA3D2Y89CMBST/record.json
+ create mode 100644 .kittify/evidence/01M60QMNM5A5VZPZ3HVQA3351H/evidence.md
+ create mode 100644 .kittify/evidence/01M60QMNM5A5VZPZ3HVQA3351H/record.json
+ create mode 100644 .kittify/evidence/01M60XZR3NH3GMCW0FFC71PVN6/evidence.md
+ create mode 100644 .kittify/evidence/01M60XZR3NH3GMCW0FFC71PVN6/record.json
+ create mode 100644 .kittify/evidence/01M6NRYCVRZM76B4SM9YF79V9P/evidence.md
+ create mode 100644 .kittify/evidence/01M6NRYCVRZM76B4SM9YF79V9P/record.json
+ create mode 100644 .kittify/evidence/01M6NS2NSKFF8SZHQPPK2VR1B6/evidence.md
+ create mode 100644 .kittify/evidence/01M6NS2NSKFF8SZHQPPK2VR1B6/record.json
+ create mode 100644 .kittify/evidence/01M7264CJRGAGBP07Y6SWRDH0D/evidence.md
+ create mode 100644 .kittify/evidence/01M7264CJRGAGBP07Y6SWRDH0D/record.json
+ create mode 100644 .kittify/evidence/01M726SASP2NFJM9JCERRTBDAB/evidence.md
+ create mode 100644 .kittify/evidence/01M726SASP2NFJM9JCERRTBDAB/record.json
+ create mode 100644 .kittify/evidence/01M7B17EJ58V9A9G7YEH9QNPJH/evidence.md
+ create mode 100644 .kittify/evidence/01M7B17EJ58V9A9G7YEH9QNPJH/record.json
+ create mode 100644 .kittify/evidence/01MA95B0JF84A3GWHXEP62QPQY/evidence.md
+ create mode 100644 .kittify/evidence/01MA95B0JF84A3GWHXEP62QPQY/record.json
+ create mode 100644 .kittify/glossaries/planning-and-tracking.yaml
+ create mode 100644 .kittify/glossaries/spec_kitty_core.yaml
+ create mode 100644 .kittify/legacy-warning-shown-01KTNWFC3B1ZGFR9FTT77X7H2Y
+ create mode 100644 .kittify/memory/058-architectural-review.md
+ create mode 100644 .kittify/memory/README.md
+ create mode 100644 .kittify/memory/available_tooling.md
+ create mode 100644 .kittify/memory/lane-base-vs-moving-upstream.md
+ create mode 100644 .kittify/memory/no-recursionerror-is-not-no-cycle.md
+ create mode 100644 .kittify/memory/sync-identity-form-split.md
+ create mode 100644 .kittify/memory/templates/POWERSHELL_SYNTAX.md
+ create mode 100644 .kittify/metadata.yaml
+ create mode 100644 .kittify/migration-ledger.jsonl
+ create mode 100644 .kittify/mission-types/plan/README.md
+ create mode 100644 .kittify/mission-types/plan/plan.mission-type.yaml
+ create mode 100644 .kittify/mission-types/plan/steps/plan.prompt.md
+ create mode 100644 .kittify/mission-types/plan/steps/research.prompt.md
+ create mode 100644 .kittify/mission-types/plan/steps/review.prompt.md
+ create mode 100644 .kittify/mission-types/plan/steps/specify.prompt.md
+ create mode 100644 .kittify/mission-types/plan/templates/.gitkeep
+ create mode 100644 .kittify/mission-types/plan/templates/README.md
+ create mode 100644 .kittify/mission-types/plan/templates/plan-plan-skeleton.md
+ create mode 100644 .kittify/mission-types/plan/templates/plan-spec-skeleton.md
+ create mode 100644 .kittify/mission-types/research/README.md
+ create mode 100644 .kittify/mission-types/research/research.mission-type.yaml
+ create mode 100644 .kittify/mission-types/research/steps/accept.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/gathering.guidelines.md
+ create mode 100644 .kittify/mission-types/research/steps/gathering.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/methodology.guidelines.md
+ create mode 100644 .kittify/mission-types/research/steps/methodology.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/output.guidelines.md
+ create mode 100644 .kittify/mission-types/research/steps/output.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/retrospect.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/scoping.guidelines.md
+ create mode 100644 .kittify/mission-types/research/steps/scoping.prompt.md
+ create mode 100644 .kittify/mission-types/research/steps/synthesis.guidelines.md
+ create mode 100644 .kittify/mission-types/research/steps/synthesis.prompt.md
+ create mode 100644 .kittify/mission-types/research/templates/README.md
+ create mode 100644 .kittify/mission-types/research/templates/data-model-template.md
+ create mode 100644 .kittify/mission-types/research/templates/research-plan-template.md
+ create mode 100644 .kittify/mission-types/research/templates/research-spec-template.md
+ create mode 100644 .kittify/mission-types/research/templates/research-template.md
+ create mode 100644 .kittify/mission-types/research/templates/research/README.md
+ create mode 100644 .kittify/mission-types/research/templates/research/evidence-log.csv
+ create mode 100644 .kittify/mission-types/research/templates/research/source-register.csv
+ create mode 100644 .kittify/mission-types/research/templates/task-prompt-template.md
+ create mode 100644 .kittify/mission-types/research/templates/tasks-template.md
+ create mode 100644 .kittify/mission-types/software-dev/README.md
+ create mode 100644 .kittify/mission-types/software-dev/software-dev.mission-type.yaml
+ create mode 100644 .kittify/mission-types/software-dev/steps/accept.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/analyze.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/charter.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/discovery.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/implement.guidelines.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/implement.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/plan.guidelines.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/plan.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/retrospect.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/review.guidelines.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/review.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/specify.guidelines.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/specify.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/tasks-finalize.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/tasks-outline.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/tasks-packages.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/tasks.guidelines.md
+ create mode 100644 .kittify/mission-types/software-dev/steps/tasks.prompt.md
+ create mode 100644 .kittify/mission-types/software-dev/templates/README.md
+ create mode 100644 .kittify/mission-types/software-dev/templates/plan-template.md
+ create mode 100644 .kittify/mission-types/software-dev/templates/spec-template.md
+ create mode 100644 .kittify/mission-types/software-dev/templates/task-prompt-template.md
+ create mode 100644 .kittify/mission-types/software-dev/templates/tasks-template.md
+ create mode 100644 .kittify/missions/01KT6HVH3QND4Q3KCGH2419N4J/retrospective.yaml
+ create mode 100644 .kittify/missions/01KTDVHZKGCHCW6HQ4V577PNES/retrospective.yaml
+ create mode 100644 .kittify/missions/01KTSJ2H8E5YF2EGJYGAE5Z5Q2/retrospective.yaml
+ create mode 100644 .kittify/overrides/AGENTS.md
+ create mode 100644 .kittify/overrides/scripts/validate_encoding.py
+ create mode 100644 .kittify/release/shared-package-compatibility.json
+ create mode 100644 .kittify/surface_repair_wired
+ create mode 100644 .kittify/test-suite-speedup-workflow.js
+ create mode 100644 .kittify/traceability/contextive-map.yaml
+/tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/src/tests/tasks/test_planning_workflow_integration.py:415: AssertionError: check-prerequisites failed:
+[gw0] linux -- Python 3.11.15 /tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/src/.venv/bin/python
+E   AssertionError: assert '' == '/tmp/spec-ki...anup-01KVRJ6P'
+      
+      - /tmp/spec-kitty-pytest-tmp/run-21627/popen-gw0/test_check_prerequisites_repor0/repo/kitty-specs/single-authority-topology-cleanup-01KVRJ6P
+/tmp/claude-0/s/766853066813/scratchpad/crossroads/x-a/src/tests/tasks/test_check_prerequisites_surface_agreement.py:106: AssertionError: assert '' == '/tmp/spec-ki...anup-01KVRJ6P'
+=========================== short test summary info ============================
+FAILED tests/tasks/test_planning_workflow_integration.py::test_check_prerequisites_works_in_main
+FAILED tests/tasks/test_check_prerequisites_surface_agreement.py::test_check_prerequisites_reports_primary_not_coord
+2 failed, 3445 passed, 8 skipped in 535.37s (0:08:55)
+exit 1
+Mon Dec 21 21:33:45 UTC 2026

@@ -1,0 +1,815 @@
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty init --ai claude --non-interactive --mission-type /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lane2-scratch/defs/field-survey
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Specify Project Setup                                                                                                                                                                               │
+│                                                                                                                                                                                                      │
+│  Project         work                                                                                                                                                                                │
+│  Working Path    /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work                                                                                               │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✓ git detected - will be used for version control
+
+Selected AI assistant(s): Claude Code
+Updated .gitignore to exclude Spec Kitty's generated agent files and runtime state:
+  • .kittify/.migration-backup/
+  • .kittify/derived/
+  • .kittify/dossiers/
+  • .kittify/encoding-provenance/
+  • .kittify/events/
+  • .kittify/lint-report.json
+  • .kittify/logs/
+  • .kittify/merge-state.json
+  • .kittify/migrations/
+  • .kittify/missions/__pycache__/
+  • .kittify/runtime/
+  • .kittify/skills-manifest.json
+  • .kittify/sync-state.json
+  • .kittify/workspaces/
+  • .worktrees/
+  • kitty-ops/ops-index.jsonl
+  • kitty-specs/*/.kittify/dossiers/
+  • .codex/auth.json
+  • .codex/history.jsonl
+  • .codex/sessions/
+  • .codex/archived_sessions/
+  • .codex/log/
+  • .codex/*.sqlite*
+  • .codex/models_cache.json
+  • .codex/version.json
+  • .codex/rules/default.rules
+  • .codex/tmp/
+  • .codex/shell_snapshots/
+  • .codex/memories/
+  • .codex/skills/.system/
+  • .claude/settings.local.json
+  • .gemini/.env
+  • .qwen/.env
+  • .llxprt/.env
+  • .vibe/
+  • .pi/
+  • .letta/
+  • .github/copilot/
+  • .agents/skills/spec-kitty-*/
+  • .agents/skills/spec-kitty.*/
+  • .agents/skills/spec-kitty/
+  • .agents/skills/spk-*/
+  • .claude/commands/spec-kitty.*
+  • .claude/skills/adversarial-squad/
+  • .claude/skills/spec-kitty-*/
+  • .claude/skills/spec-kitty.*/
+  • .claude/skills/spec-kitty/
+  • .claude/skills/spk-*/
+Initialize Specify Project
+├── ● Check required tools (ok)
+├── ● Select AI assistant(s) (Claude Code)
+├── ● Claude Code: fetch latest release (local checkout)
+├── ● Claude Code: download template (local files)
+├── ● Claude Code: extract template (agent configured (commands managed globally))
+├── ● Claude Code: archive contents (templates ready)
+├── ● Claude Code: extraction summary (commands ready)
+├── ● Claude Code: cleanup (done)
+├── ● Claude Code: install skill pack (36 skills installed)
+├── ○ Ensure scripts executable
+└── ● Finalize (project ready)
+
+Project ready.
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Agent Folder Security ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Some agents may store credentials, auth tokens, or other identifying and private artifacts in the agent folder within your project.                                                                 │
+│  Consider adding the following folders (or subsets) to .gitignore:                                                                                                                                   │
+│                                                                                                                                                                                                      │
+│  - Claude Code: .claude/                                                                                                                                                                             │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────────────────────────────────────────────────────────── Next Steps ─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Project: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work                                                                                                      │
+│  Agents: claude                                                                                                                                                                                      │
+│  Git: ready                                                                                                                                                                                          │
+│                                                                                                                                                                                                      │
+│  1. Stay in this project directory.                                                                                                                                                                  │
+│  2. Mission Types supplied: field-survey (.kittify/mission-types/)                                                                                                                                   │
+│  3. Build with slash commands: /spec-kitty.specify (write the spec) -> /spec-kitty.plan (write the plan) -> /spec-kitty.tasks (create work packages)                                                 │
+│  4. Run the mission loop: spec-kitty next --agent <agent> --mission <slug>                                                                                                                           │
+│                                                                                                                                                                                                      │
+│  Optional                                                                                                                                                                                            │
+│  - /spec-kitty.charter - add project governance when needed                                                                                                                                          │
+│  - spec-kitty agent tasks status - show mission and work package status                                                                                                                              │
+│  - spec-kitty retrospect summary - review learning status after merge                                                                                                                                │
+│  - /spec-kitty.analyze - check artifact alignment                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│  Docs: https://open-kitty.github.io/spec-kitty/                                                                                                                                                      │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────── Optional Enhancements ────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                                                                      │
+│  Optional quality checks.                                                                                                                                                                            │
+│                                                                                                                                                                                                      │
+│  ○ /spec-kitty.analyze (optional) - Cross-artifact consistency & alignment report (after /spec-kitty.tasks)                                                                                          │
+│                                                                                                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Updated .gitattributes for Spec Kitty generated artifacts
+Created .claudeignore to optimize AI assistant scanning
+Seeded migration ledger (25 records)
+Saved agent configuration
+Wrote orientation for claude
+  1 surface(s) not applicable, skipped.
+Committed 24 spec-kitty project files (`chore: initialize spec-kitty project`; pass --no-commit to skip)
+[exit=0]
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty agent mission create study --mission-type field-survey --json
+{"result": "success", "mission_slug": "study-01MAD8K9", "mission_number": null, "mission_id": "01MAD8K91WH9Q15WV852VR0WMW", "mission_type": "field-survey", "slug": "study-01MAD8K9", "friendly_name": "study", "purpose_tldr": "study", "purpose_context": "This mission advances study on topic/study so stakeholders can track the work from mission creation onward.", "mission_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9", "feature_dir": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9", "spec_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/spec.md", "meta_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/meta.json", "created_at": "2026-12-21T21:37:21.573589+00:00", "created_files": ["/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/spec.md", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/meta.json", "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/tasks/README.md"], "mission_branch": "kitty/mission-study-01MAD8K9", "commit_to_target": null, "uncommitted_artifacts": [{"path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/spec.md", "reason": "Scaffolded empty at create time; populated and committed with substantive content later (#846).", "responsible_command": "/spec-kitty.specify"}], "write_mode": "update_existing_files", "scaffold_only": true, "requires_agent_authoring": true, "plan_guard": "SPEC_NOT_SUBSTANTIVE_OR_UNCOMMITTED", "next_step": "Created scaffold only. Run `/spec-kitty.specify <intent>` in your agent or edit and commit spec_file before `spec-kitty plan`.", "coordination_branch": null, "coordination_branch_created": false, "topology": "single_branch", "topology_source": "default", "topology_provisional": true, "target_replacement": null, "current_branch": "kitty/mission-study-01MAD8K9", "CURRENT_BRANCH": "kitty/mission-study-01MAD8K9", "target_branch": "topic/study", "base_branch": "topic/study", "TARGET_BRANCH": "topic/study", "BASE_BRANCH": "topic/study", "planning_base_branch": "topic/study", "PLANNING_BASE_BRANCH": "topic/study", "merge_target_branch": "topic/study", "MERGE_TARGET_BRANCH": "topic/study", "EXPECTED_TARGET_BRANCH": "topic/study", "EXPECTED_BASE_BRANCH": "topic/study", "branch_matches_target": true, "BRANCH_MATCHES_TARGET": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD8K9. Planning/base branch for this mission: topic/study. Completed changes must merge into topic/study.", "runtime_vars": {"now_utc_iso": "2026-12-21T21:37:21Z", "current_branch": "kitty/mission-study-01MAD8K9", "target_branch": "topic/study", "base_branch": "topic/study", "planning_base_branch": "topic/study", "merge_target_branch": "topic/study", "branch_matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD8K9. Planning/base branch for this mission: topic/study. Completed changes must merge into topic/study."}, "NOW_UTC_ISO": "2026-12-21T21:37:21Z", "branch_context": {"current_branch": "kitty/mission-study-01MAD8K9", "target_branch": "topic/study", "base_branch": "topic/study", "planning_base_branch": "topic/study", "merge_target_branch": "topic/study", "expected_checkout_branch": "kitty/mission-study-01MAD8K9", "matches_target": true, "branch_strategy_summary": "Current branch at workflow start: kitty/mission-study-01MAD8K9. Planning/base branch for this mission: topic/study. Completed changes must merge into topic/study."}, "spec_kitty_version": "4.0.0rc10"}
+[exit=0]
+
+### steps declared: brief design fieldwork report 
+
+### drive four advancing calls
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:37:24.382299+00:00",
+  "action": "brief",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4cea5ac1ac827767/spec-kitty-next-claude:m:p-study-01MAD8K9-brief.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "cdce0dee32ad4456a1de8ff3c60f93b0",
+  "step_id": "brief",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance:   {'kind': 'step', 'mission_state': 'brief', 'step_id': 'brief', 'action': 'brief'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:37:27.624937+00:00",
+  "action": "design",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4cea5ac1ac827767/spec-kitty-next-claude:m:p-study-01MAD8K9-design.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "cdce0dee32ad4456a1de8ff3c60f93b0",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance:   {'kind': 'step', 'mission_state': 'design', 'step_id': 'design', 'action': 'design'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "fieldwork",
+  "timestamp": "2026-12-21T21:37:32.041055+00:00",
+  "action": "fieldwork",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4cea5ac1ac827767/spec-kitty-next-claude:m:p-study-01MAD8K9-fieldwork.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "cdce0dee32ad4456a1de8ff3c60f93b0",
+  "step_id": "fieldwork",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance:   {'kind': 'step', 'mission_state': 'fieldwork', 'step_id': 'fieldwork', 'action': 'fieldwork'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "report",
+  "timestamp": "2026-12-21T21:37:36.471044+00:00",
+  "action": "report",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4cea5ac1ac827767/spec-kitty-next-claude:m:p-study-01MAD8K9-report.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "cdce0dee32ad4456a1de8ff3c60f93b0",
+  "step_id": "report",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance:   {'kind': 'step', 'mission_state': 'report', 'step_id': 'report', 'action': 'report'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T21:37:39.535833+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "cdce0dee32ad4456a1de8ff3c60f93b0",
+  "step_id": "report",
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty accept --mission study-01MAD8K9"
+}
+[exit=0]
+query:     {'kind': 'query', 'mission_state': 'done', 'step_id': 'report'}
+
+### what is committed and what is ignored
+49
+!! .claude/skills/
+!! .kittify/migrations/
+!! .kittify/runtime/
+!! .kittify/skills-manifest.json
+.kittify/runtime/feature-runs.json
+.kittify/runtime/feature-runs.json.lock
+.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/mission_template_frozen.yaml
+.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/run.events.jsonl
+.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/state.json
+.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/state.json.lock
+
+### A. fresh clone of the branch (no .kittify/runtime at all): query, then one advancing call
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+{
+  "result": "error",
+  "error_code": "MISSION_NOT_FOUND",
+  "handle": "study-01MAD8K9",
+  "next_step": "Run 'spec-kitty doctor topology' to see available missions, then re-run with a valid handle (attempted: 'study-01MAD8K9').",
+  "remediation": "Run 'spec-kitty doctor topology' to see available missions, then re-run with a valid handle (attempted: 'study-01MAD8K9').",
+  "spec_kitty_version": "4.0.0rc10"
+}
+[exit=1]
+query:     {'error_code': 'MISSION_NOT_FOUND'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "unknown",
+  "mission": "unknown",
+  "mission_state": "unknown",
+  "timestamp": "2026-12-21T21:37:46.137846+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "Feature directory not found: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone/kitty-specs/study-01MAD8K9",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null
+}
+[exit=1]
+advance:   {'kind': 'blocked', 'mission_state': 'unknown', 'reason': 'Feature directory not found: /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone/kitty-specs/study-01MAD8K9'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+{
+  "result": "error",
+  "error_code": "MISSION_NOT_FOUND",
+  "handle": "study-01MAD8K9",
+  "next_step": "Run 'spec-kitty doctor topology' to see available missions, then re-run with a valid handle (attempted: 'study-01MAD8K9').",
+  "remediation": "Run 'spec-kitty doctor topology' to see available missions, then re-run with a valid handle (attempted: 'study-01MAD8K9').",
+  "spec_kitty_version": "4.0.0rc10"
+}
+[exit=1]
+query:     {'error_code': 'MISSION_NOT_FOUND'}
+
+### A. files changed in the clone by that call
+
+### B. original repository, run directory removed but the run index kept: query, advance
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+╭───────────────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────────────────────────────╮
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:345 in next_step                                                                         │
+│                                                                                                                                                                                                      │
+│    342 │   │   # Query mode: bare call without --result remains read-only and does not                                                                                                               │
+│    343 │   │   # require agent identity.                                                                                                                                                             │
+│    344 │   │   if result is None:                                                                                                                                                                    │
+│ ❱  345 │   │   │   _dispatch_query_mode(                                                                                                                                                             │
+│    346 │   │   │   │   agent,                                                                                                                                                                        │
+│    347 │   │   │   │   mission_slug,                                                                                                                                                                 │
+│    348 │   │   │   │   repo_root,                                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:383 in _dispatch_query_mode                                                              │
+│                                                                                                                                                                                                      │
+│    380 │   ``next_step`` stays a thin router between query and advancing mode.                                                                                                                       │
+│    381 │   """                                                                                                                                                                                       │
+│    382 │   try:                                                                                                                                                                                      │
+│ ❱  383 │   │   _run_query_mode(                                                                                                                                                                      │
+│    384 │   │   │   agent,                                                                                                                                                                            │
+│    385 │   │   │   mission_slug,                                                                                                                                                                     │
+│    386 │   │   │   repo_root,                                                                                                                                                                        │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/specify_cli/cli/commands/next_cmd.py:1141 in _run_query_mode                                                                  │
+│                                                                                                                                                                                                      │
+│   1138 │   try:                                                                                                                                                                                      │
+│   1139 │   │   analysis_currency = analysis_currency_for(mission_slug, repo_root, owned=owned)                                                                                                       │
+│   1140 │   │   if owned is None:                                                                                                                                                                     │
+│ ❱ 1141 │   │   │   decision = runtime_bridge.query_current_state(agent, mission_slug, repo_root, analysis_currency=analysis_currency)                                                                │
+│   1142 │   │   else:                                                                                                                                                                                 │
+│   1143 │   │   │   decision = runtime_bridge.query_current_state(agent, mission_slug, repo_root, owned=owned, analysis_currency=analysis_currency)                                                   │
+│   1144 │   except ActionContextError as exc:                                                                                                                                                         │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge_query.py:459 in query_current_state                                                               │
+│                                                                                                                                                                                                      │
+│   456 │   # Root discipline: the run store (and the template/policy reads that start                                                                                                                 │
+│   457 │   # an ephemeral preview run) live at P for an owned mission.                                                                                                                                │
+│   458 │   config_root = owned.owned_root if owned is not None else repo_root                                                                                                                         │
+│ ❱ 459 │   run_ref = _io_seam._existing_run_ref(mission_slug, config_root, mission_type, owned=owned)                                                                                                 │
+│   460 │   ephemeral_run_store: Path | None = None                                                                                                                                                    │
+│   461 │                                                                                                                                                                                              │
+│   462 │   # Read current step WITHOUT calling next_step(). When no step has been                                                                                                                     │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge_io.py:444 in _existing_run_ref                                                                    │
+│                                                                                                                                                                                                      │
+│    441 │   entry = _entry_for_mission(index, mission_slug=mission_slug, mission_id=mission_id)                                                                                                       │
+│    442 │   if entry is None:                                                                                                                                                                         │
+│    443 │   │   return None                                                                                                                                                                           │
+│ ❱  444 │   run_dir = _require_run_state(entry, mission_slug=mission_slug, mission_id=mission_id, repo_root=repo_root)                                                                                │
+│    445 │                                                                                                                                                                                             │
+│    446 │   stored_mission_type = entry.get("mission_type") or entry.get("mission_key") or mission_type                                                                                               │
+│    447 │   return _build_run_ref(                                                                                                                                                                    │
+│                                                                                                                                                                                                      │
+│ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/src/runtime/next/runtime_bridge_io.py:333 in _require_run_state                                                                   │
+│                                                                                                                                                                                                      │
+│    330 │   """                                                                                                                                                                                       │
+│    331 │   run_dir = run_index.resolve_run_dir(entry["run_dir"], repo_root)                                                                                                                          │
+│    332 │   if not (run_dir / STATE_FILE).exists():                                                                                                                                                   │
+│ ❱  333 │   │   raise RunStateMissing(                                                                                                                                                                │
+│    334 │   │   │   mission_id=mission_id,                                                                                                                                                            │
+│    335 │   │   │   mission_slug=mission_slug,                                                                                                                                                        │
+│    336 │   │   │   run_id=entry["run_id"],                                                                                                                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+RunStateMissing: Run 'cdce0dee32ad4456a1de8ff3c60f93b0' for mission 'study-01MAD8K9' (mission_id='01MAD8K91WH9Q15WV852VR0WMW') is indexed in feature-runs.json but 
+/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/state.json is missing. Restore the run directory or remove 
+the stale index entry (`spec-kitty doctor`); the run will not be silently restarted.
+[exit=1]
+query:    NOT JSON: the stale index entry (`spec-kitty doctor`); the run will not be silently restarted.
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "blocked",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "unknown",
+  "timestamp": "2026-12-21T21:37:55.980132+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "Failed to start/load runtime run: Run 'cdce0dee32ad4456a1de8ff3c60f93b0' for mission 'study-01MAD8K9' (mission_id='01MAD8K91WH9Q15WV852VR0WMW') is indexed in feature-runs.json but /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/state.json is missing. Restore the run directory or remove the stale index entry (`spec-kitty doctor`); the run will not be silently restarted.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": null,
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null
+}
+[exit=1]
+advance:   {'kind': 'blocked', 'mission_state': 'unknown', 'reason': "Failed to start/load runtime run: Run 'cdce0dee32ad4456a1de8ff3c60f93b0' for mission 'study-01MAD8K9' (mission_id='01MAD8K91WH9Q15WV852VR0WMW') is indexed in feature-runs.json but /tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/.kittify/runtime/runs/cdce0dee32ad4456a1de8ff3c60f93b0/state.json is missing. Restore the run directory or remove the stale index entry (`spec-kitty doctor`); the run will not be silently restarted."}
+
+### C. original repository, whole .kittify/runtime removed: query, advance, query
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "not_started",
+  "timestamp": "2026-12-21T21:37:59.517140+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "brief",
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+query:     {'kind': 'query', 'mission_state': 'not_started'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:02.276865+00:00",
+  "action": "brief",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4cea5ac1ac827767/spec-kitty-next-claude:m:p-study-01MAD8K9-brief.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/work/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "271be8946edf4d6b963e1546057b3364",
+  "step_id": "brief",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+advance:   {'kind': 'step', 'mission_state': 'brief', 'step_id': 'brief', 'action': 'brief'}
+
+$ /tmp/claude-0/s/766853066813/scratchpad/crossroads/builds/b1-build/.venv/bin/spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:05.414025+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "No eligible steps: remaining steps have unmet dependencies.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "271be8946edf4d6b963e1546057b3364",
+  "step_id": "brief",
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+query:     {'kind': 'query', 'mission_state': 'brief', 'step_id': 'brief', 'reason': 'No eligible steps: remaining steps have unmet dependencies.'}
+?? kitty-ops/lifecycle/01MAD8MB0BF71Q632F7XWSEYXX.json
+?? kitty-ops/lifecycle/01MAD8MHNYHBA29YCR1Z3G9F91.json
+
+### A (re-done by hand: the Mission lives on its own branch). Fresh clone of kitty/mission-study-01MAD8K9
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "not_started",
+  "timestamp": "2026-12-21T21:38:31.023973+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": null,
+  "step_id": null,
+  "is_query": true,
+  "preview_step": "brief",
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:32.926085+00:00",
+  "action": "brief",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-brief.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "brief",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "brief",
+  "timestamp": "2026-12-21T21:38:35.142273+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "No eligible steps: remaining steps have unmet dependencies.",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "brief",
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty next --agent <agent> --mission study-01MAD8K9 --result success"
+}
+[exit=0]
+
+$ git status --short; git log --oneline | head -3
+?? kitty-ops/lifecycle/01MAD8NFA14BPSWA1SWMX1SEF5.json
+?? kitty-ops/lifecycle/01MAD8NFJ9QG6GR1TJFRYVDVEG.json
+47a3239 chore(next): record next invocation for study-01MAD8K9
+3b176a3 chore(next): record next invocation for study-01MAD8K9
+ad75b1e chore(next): record next invocation for study-01MAD8K9
+
+$ tail -3 kitty-specs/study-01MAD8K9/mission-events.jsonl
+{"mission": "field-survey", "payload": {"action": null, "agent": "claude:m:p", "decision_kind": "blocked", "mission_state": "unknown", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:37:56.348948+00:00", "type": "MissionNextInvoked"}
+{"mission": "field-survey", "payload": {"action": "brief", "agent": "claude:m:p", "decision_kind": "step", "mission_state": "brief", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:38:02.802595+00:00", "type": "MissionNextInvoked"}
+{"mission": "field-survey", "payload": {"action": "brief", "agent": "claude:m:p", "decision_kind": "step", "mission_state": "brief", "result_input": "success", "wp_id": null}, "timestamp": "2026-12-21T21:38:33.457255+00:00", "type": "MissionNextInvoked"}
+
+$ head -3 of each first-pass output
+== kitty-specs/study-01MAD8K9/observations.md
+# fieldwork
+
+Content for observations.md written at step fieldwork on the first pass.
+== kitty-specs/study-01MAD8K9/plan.md
+# design
+
+Content for plan.md written at step design on the first pass.
+== kitty-specs/study-01MAD8K9/report.md
+# report
+
+Content for report.md written at step report on the first pass.
+== kitty-specs/study-01MAD8K9/spec.md
+# Survey Brief: [Survey name]
+
+## Functional Requirements
+== kitty-specs/study-01MAD8K9/tasks/.gitkeep
+== kitty-specs/study-01MAD8K9/tasks/README.md
+# Tasks Directory
+
+This directory contains work package (WP) prompt files.
+
+### A, continued: replay with nothing rewritten (the first-pass outputs are in the clone)
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:38:59.587685+00:00",
+  "action": "design",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-design.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "fieldwork",
+  "timestamp": "2026-12-21T21:39:02.082202+00:00",
+  "action": "fieldwork",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-fieldwork.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "fieldwork",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "report",
+  "timestamp": "2026-12-21T21:39:04.917752+00:00",
+  "action": "report",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-report.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "report",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "terminal",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T21:39:08.147619+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "All mission steps completed",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T21:39:10.819999+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": null,
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty accept --mission study-01MAD8K9"
+}
+
+$ git status --short; grep -c MissionNextInvoked
+ M kitty-specs/study-01MAD8K9/status.events.jsonl
+?? kitty-ops/lifecycle/01MAD8NFA14BPSWA1SWMX1SEF5.json
+?? kitty-ops/lifecycle/01MAD8NFJ9QG6GR1TJFRYVDVEG.json
+?? kitty-ops/lifecycle/01MAD8P99HQ89YJD5K6JHVNGFH.json
+?? kitty-ops/lifecycle/01MAD8P9MJBCE7JJQ48CM64WYZ.json
+?? kitty-ops/lifecycle/01MAD8PBVKNQWKBG57SJ355R69.json
+?? kitty-ops/lifecycle/01MAD8PC54X16RMPCPE5YBY91Y.json
+?? kitty-ops/lifecycle/01MAD8PEGYSV78QY6431A5FKQZ.json
+?? kitty-ops/lifecycle/01MAD8PEVS8BM85AV2A8A8C6D8.json
+?? kitty-ops/lifecycle/01MAD8PHQDA3VHQ62XRGQT3Q16.json
+?? kitty-specs/study-01MAD8K9/retrospective.yaml
+11

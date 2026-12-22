@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: retirement
+title: Retirement of a liability
+description: Inventory a liability-producing mechanism, characterise the guarantees it carries, remove it and qualify
+  that it is gone.
+path_conventions:
+  workspace: retirement/
+  tests: tests/
+expected_output_artifacts:
+- artifact_key: evidence.absence.report
+  artifact_class: evidence
+  path_pattern: retirement/absence-report.md
+  blocking: true
+steps:
+- id: inventory
+  title: Inventory the liability
+  description: List every place the mechanism lives and every party that relies on it.
+  role: researcher
+  prompt_path: steps/inventory.prompt.md
+  expected_output_artifacts:
+  - artifact_key: output.liabilities.per_item
+    artifact_class: output
+    path_pattern: retirement/liabilities/*.md
+    blocking: true
+- id: characterise-guarantees
+  title: Characterise the guarantees
+  description: For each liability, state the guarantees it carries and which of them must outlive it.
+  role: architect
+  prompt_path: steps/characterise-guarantees.prompt.md
+  expected_input_artifacts:
+  - artifact_key: output.liabilities.per_item
+    path_pattern: retirement/liabilities/*.md
+    blocking: true
+  expected_output_artifacts:
+  - artifact_key: evidence.guarantees.register
+    artifact_class: evidence
+    path_pattern: retirement/guarantees.md
+    blocking: true
+- id: remove
+  title: Remove
+  description: Remove each liability, keeping the guarantees that must outlive it.
+  role: implementer
+  prompt_path: steps/remove.prompt.md
+  expected_input_artifacts:
+  - artifact_key: evidence.guarantees.register
+    path_pattern: retirement/guarantees.md
+    blocking: true
+- id: qualify-absence
+  title: Qualify the absence
+  description: Demonstrate that each liability is gone and that the kept guarantees still hold.
+  role: reviewer
+  prompt_path: steps/qualify-absence.prompt.md
+  expected_input_artifacts:
+  - artifact_key: evidence.guarantees.register
+    path_pattern: retirement/guarantees.md
+    blocking: true
+  expected_output_artifacts:
+  - artifact_key: evidence.absence.report
+    artifact_class: evidence
+    path_pattern: retirement/absence-report.md
+    blocking: true

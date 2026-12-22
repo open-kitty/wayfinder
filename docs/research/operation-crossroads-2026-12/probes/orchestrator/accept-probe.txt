@@ -1,0 +1,22 @@
+# Landing probe on a Mission driven to done by spec-kitty-orchestrator 0.1.3 (55df93b1)
+# Host: released spec-kitty-cli, spec-kitty-cli version 4.0.0rc9
+# Project: a copy of one finished Orchestrator end-to-end test project (implementer claude-code, reviewer codex, both fake binaries),
+# with the status file committed and a stub plan.md added. Run in scratch on 21 December 2026 (18:26 UTC), by the research session's lead;
+# first run by a delegate earlier the same day with the same result.
+
+$ spec-kitty accept --mission 099-orchestrator-e2e --lenient --json
+{"error": "Mission 099-orchestrator-e2e: work packages cannot be landed as reviewed:\nREVIEW_NOT_INDEPENDENT: WP01 was approved without a confirmable independent review (the implementer of record and the approving actor are the same identity, or one of them is not recorded).\nRecovery for REVIEW_NOT_INDEPENDENT: have a reviewer who is not the implementer review and approve the work package (`spec-kitty agent action review <WP> --agent <reviewer>`), then re-run. No attestation lifts this.", "error_code": "REVIEW_NOT_INDEPENDENT", "error_codes": ["REVIEW_NOT_INDEPENDENT"]}
+[exit=1]
+
+$ spec-kitty orchestrator-api accept-mission --mission 099-orchestrator-e2e --actor crossroads-probe
+{"contract_version": "1.40.0", "command": "orchestrator-api.accept-mission", "timestamp": "2026-12-21T18:26:39.972796+00:00", "correlation_id": "corr-93b9f106c7214220b791cc065e469e54", "success": false, "error_code": "MISSION_NOT_READY", "data": {"mission_slug": "099-orchestrator-e2e", "mission_number": 99, "mission_type": "software-dev", "outstanding": {"activity": ["Acceptance matrix verdict is 'pending' \u2014 criteria or invariants have not been verified"], "path_violations": ["Path Convention Errors:\n  - Software Dev Kitty expects tests path: tests/ (not found)\n  - Software Dev Kitty expects deliverables path: kitty-specs/099-orchestrator-e2e/contracts/ (not found)\n  - Software Dev Kitty expects documentation path: docs/ (not found)\n\nIf this project's real layout differs, remap these paths for software-dev Missions under `project.path_conventions` in `.kittify/config.yaml` (other mission types keep their own conventions; see ADR project-path-convention-override-precedes-doctrine):\n\n  project:\n    path_conventions:\n      software-dev:\n        tests: <real-directory>/  # where this project keeps its tests\n        documentation: <real-directory>/  # where this project keeps its documentation\n\nTo accept this Mission without the path check while keeping metadata validation strict:\n  - for this run: `accept --waive-path-conventions --waive-reason \"<why>\"`\n  - for every run: set \"path_conventions\": \"waived\" and a \"path_conventions_rationale\" in the Mission's meta.json\n`accept --lenient` also turns these into warnings, but skips strict metadata validation too.\n\nLast resort: copying the packaged mission.yaml to `.kittify/overrides/missions/software-dev/mission.yaml` and deleting a key drops it, but freezes that mission definition at this CLI version.\n\nRequired Actions:\n  - mkdir -p kitty-specs/099-orchestrator-e2e/contracts/\n  - or, if this Mission defines no interfaces, declare \"contracts\": \"none\" with a \"contracts_rationale\" in its meta.json"]}, "activity_issues": ["Acceptance matrix verdict is 'pending' \u2014 criteria or invariants have not been verified"], "skipped_checks": [], "blocked_checks": [], "message": "Acceptance checks failed; run verify to see outstanding issues."}}
+[exit=1]
+
+$ spec-kitty consolidate --mission 099-orchestrator-e2e --dry-run
+Error: ACCEPTANCE_NOT_RECORDED: Mission '099-orchestrator-e2e' has no recorded 
+acceptance (meta.json has no accepted_at), so it is not consolidated onto 
+'e2e/orchestrator'. Next step: Run `spec-kitty accept --mission 
+099-orchestrator-e2e`, then re-run consolidate. A Mission already landed through
+a pull request merge commit is accepted with `spec-kitty accept --mission 
+099-orchestrator-e2e --mode pr --merge-commit <sha>`.
+[exit=1]

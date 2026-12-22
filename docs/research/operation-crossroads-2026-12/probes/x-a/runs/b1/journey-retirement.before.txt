@@ -1,0 +1,45 @@
+## mission run-01MAD975 (spec-kitty-cli version 4.0.0rc10)
+$ next --result success
+    {'kind': 'blocked', 'mission_state': 'blocked', 'reason': 'No actionable work package (no actionable wp). Inspect the board: `spec-kitty agent tasks status --mission run-01MAD975`.'}
+# step inventory: two liabilities
+$ finalize-tasks
+    {'result': 'success'}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step characterise-guarantees
+$ move-task WP01 --to characterised
+    {'error': "Invalid lane 'characterised'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to characterised
+    {'error': "Invalid lane 'characterised'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to absent
+    {'error': "Invalid lane 'absent'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step remove: WP01 has a kept guarantee without a check; WP02 is retained on purpose
+$ move-task WP01 --to removed
+    {'error': "Invalid lane 'removed'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to removed
+    {'error': "Invalid lane 'removed'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to retained
+    {'error': "Invalid lane 'retained'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+# step qualify-absence: residue is found once, then removed
+$ move-task WP01 --to absent
+    {'error': "Invalid lane 'absent'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to characterised
+    {'error': "Invalid lane 'characterised'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to removed
+    {'error': "Invalid lane 'removed'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP01 --to absent
+    {'error': "Invalid lane 'absent'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ move-task WP02 --to removed
+    {'error': "Invalid lane 'removed'. Expected one of planned, claimed, in_progress, for_review, in_review, approved, done, blocked, canceled."}
+$ next --result success
+    {'kind': 'step', 'mission_state': 'implement', 'action': 'implement', 'wp_id': 'WP01', 'step_id': 'implement'}
+$ next 
+    {'kind': 'query', 'mission_state': 'implement', 'wp_id': 'WP01', 'preview_step': 'implement'}
+# record
+    WP01 genesis -> planned
+    WP02 genesis -> planned
+exit 0

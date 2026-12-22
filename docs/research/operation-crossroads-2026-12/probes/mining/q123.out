@@ -1,0 +1,98 @@
+== generations per repo
+[(('charter', 'mixed'), 3), (('charter', 'native'), 61), (('charter', 'no-transitions'), 7), (('core', 'migrated-only'), 68), (('core', 'mixed'), 266), (('core', 'native'), 509), (('core', 'no-transitions'), 23), (('doc', 'native'), 52), (('doc', 'no-transitions'), 12), (('events', 'migrated-only'), 7), (('events', 'mixed'), 9), (('events', 'native'), 23), (('events', 'no-transitions'), 1), (('packs', 'native'), 16), (('packs', 'no-transitions'), 4), (('sg', 'native'), 1)]
+== types per repo
+[(('charter', 'NO-META'), 2), (('charter', 'documentation'), 2), (('charter', 'plan'), 1), (('charter', 'software-dev'), 66), (('core', 'documentation'), 8), (('core', 'plan'), 2), (('core', 'research'), 12), (('core', 'software-dev'), 844), (('doc', 'software-dev'), 64), (('events', 'software-dev'), 40), (('packs', 'documentation'), 2), (('packs', 'software-dev'), 18), (('sg', 'software-dev'), 1)]
+== type by created quarter
+2025-Q1 {'software-dev': 1}
+2025-Q4 {'research': 6}
+2026-Q1 {'software-dev': 53, 'documentation': 3, 'research': 1}
+2026-Q2 {'software-dev': 192, 'documentation': 2}
+2026-Q3 {'software-dev': 332, 'documentation': 1}
+2026-Q4 {'software-dev': 455, 'plan': 3, 'research': 5, 'documentation': 6}
+none {'NO-META': 2}
+== created per month all repos
+2025-01 {'core': 1}
+2025-11 {'core': 4}
+2025-12 {'core': 2}
+2026-01 {'core': 11}
+2026-02 {'core': 13, 'events': 12}
+2026-03 {'core': 20, 'events': 1}
+2026-04 {'core': 67, 'events': 4}
+2026-05 {'core': 40, 'events': 6}
+2026-06 {'core': 77}
+2026-07 {'core': 105}
+2026-08 {'core': 77, 'doc': 11, 'events': 1}
+2026-09 {'core': 120, 'doc': 19}
+2026-10 {'core': 209, 'charter': 28, 'doc': 19, 'events': 10, 'packs': 2}
+2026-11 {'core': 116, 'charter': 37, 'doc': 13, 'events': 6, 'packs': 17}
+2026-12 {'core': 4, 'charter': 4, 'doc': 2, 'packs': 1, 'sg': 1}
+none {'charter': 2}
+== non-software missions
+core 002-lightweight-pypi-release research wp 4 acc False merged False final Counter({'done': 4}) files ['checklists', 'contracts', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 003-auto-protect-agent research wp 5 acc False merged False final Counter({'done': 5}) files ['checklists', 'contracts', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 004-modular-code-refactoring research wp 8 acc False merged False final Counter({'done': 8}) files ['checklists', 'contracts', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 005-refactor-mission-system research wp 10 acc True merged False final Counter({'done': 10}) files ['checklists', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 007-frontmatter-only-lane research wp 6 acc False merged False final Counter({'done': 6}) files ['checklists', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 008-unified-python-cli research wp 7 acc False merged False final Counter({'done': 7}) files ['checklists', 'data-model.md', 'plan.md', 'quickstart.md', 'research', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 014-comprehensive-end-user-documentation documentation wp 10 acc False merged False final Counter({'done': 10}) files ['checklists', 'plan.md', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 018-merge-preflight-documentation documentation wp 4 acc False merged False final Counter({'done': 4}) files ['checklists', 'plan.md', 'spec.md', 'tasks', 'tasks.md']
+core 019-autonomous-multi-agent-orchestration-research research wp 8 acc False merged False final Counter({'done': 8}) files ['checklists', 'data-model.md', 'plan.md', 'quickstart.md', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core 056-documentation-parity-sprint documentation wp 10 acc False merged False final Counter({'approved': 10}) files ['checklists', 'plan.md', 'spec.md', 'tasks', 'tasks.md']
+core architecture-recovery-assessment-01M8HPDM plan wp 0 acc False merged False final Counter() files ['mission-events.jsonl', 'plan.md', 'research.md', 'retrospective.yaml', 'review.md', 'spec.md', 'tasks']
+core architecture-recovery-extension-01M8HZE2 plan wp 0 acc False merged False final Counter() files ['mission-events.jsonl', 'plan.md', 'research.md', 'retrospective.yaml', 'review.md', 'spec.md', 'tasks']
+core charter-828-implementation-sprint-01KQD7VB documentation wp 4 acc False merged False final Counter({'done': 4}) files ['.kittify', 'checklists', 'lanes.json', 'plan.md', 'spec.md', 'tasks', 'tasks.md']
+core charter-end-user-docs-828-01KQCSYD documentation wp 10 acc False merged False final Counter({'planned': 10}) files ['.kittify', 'checklists', 'data-model.md', 'decisions', 'gap-analysis.md', 'lanes.json', 'plan.md', 'quickstart.md', 'release-handoff.md', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core charter-offering-api-import-move-6188 research wp 0 acc False merged False final Counter() files ['findings-and-recommendation.md', 'grounding-note.md', 'plan.md', 'scope-c-public-contract-delta.md', 'spec.md', 'tasks.md']
+core charter-service-architecture-4x-01M40EXY documentation wp 3 acc False merged False final Counter({'approved': 3}) files ['acceptance-matrix.json', 'checklists', 'contracts', 'data-model.md', 'issue-matrix.json', 'lanes.json', 'plan.md', 'quickstart.md', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+core context-docs-refresh-01M7AN3N documentation wp 3 acc True merged True final Counter({'done': 3}) files ['acceptance-matrix.json', 'analysis-report.md', 'corrections-log.md', 'decisions', 'gap-analysis.md', 'issue-matrix.json', 'lanes.json', 'mission-events.jsonl', 'operator-flags.md', 'plan.md', 'retrospective.yaml', 'spec.md', 'tasks', 'tasks.md', 'traces']
+core docs-ia-onboarding-overhaul-01KY02JB documentation wp 10 acc True merged False final Counter({'done': 10}) files ['acceptance-matrix.json', 'analysis-report.md', 'checklists', 'contracts', 'data-model.md', 'decisions', 'docs-audit.md', 'gap-analysis.md', 'lanes.json', 'occurrence_map.yaml', 'plan.md', 'quickstart.md', 'research.md', 'retrospective.yaml', 'spec.md', 'tasks', 'tasks.md']
+core issue-6164-remove-hosted-from-core research wp 0 acc False merged False final Counter() files ['event-producer-reroute-to-be-design.md', 'research.md']
+core lane-worktree-friction-research-01M6QS30 research wp 0 acc False merged False final Counter() files ['research', 'research.md', 'spec.md', 'tasks']
+core scoped-shadow-workspace-write-boundary-01M4H5FQ research wp 0 acc False merged False final Counter() files ['research.md', 'spec.md', 'tasks']
+core wayfinder-ecosystem-reconnaissance-01M8GNWM research wp 0 acc False merged False final Counter() files ['spec.md', 'tasks']
+charter agent-profile-round-trip-190 NO-META wp 0 acc False merged False final Counter() files ['plan.md', 'research', 'spec.md', 'tasks.md']
+charter charter-conceptual-model-and-journeys-01M5WYZV documentation wp 0 acc False merged False final Counter() files ['audit-report.md', 'docs', 'gap-analysis.md', 'mission-events.jsonl', 'plan.md', 'release.md', 'research', 'retrospective.yaml', 'spec.md', 'tasks']
+charter pack-registration-distribution-01M56M49 plan wp 0 acc False merged False final Counter() files ['architecture.md', 'bdd-scenarios.md', 'decisions', 'decisions-ledger.md', 'research.md', 'spec.md', 'tasks', 'traces']
+charter round-trip-fidelity-adr-01M5Y2A1 documentation wp 0 acc False merged False final Counter() files ['audit-report.md', 'docs', 'gap-analysis.md', 'plan.md', 'release.md', 'research', 'retrospective.yaml', 'spec.md', 'tasks', 'tasks.md']
+charter whole-pack-seam-189 NO-META wp 0 acc False merged False final Counter() files ['plan.md', 'spec.md', 'tasks.md']
+packs docs-overhaul-charter-terminology-01M56S6Z documentation wp 0 acc False merged False final Counter() files ['plan.md', 'research.md', 'spec.md', 'tasks', 'tasks.md']
+packs docsite-bootstrap-01M55JVF documentation wp 5 acc False merged False final Counter() files ['plan.md', 'spec.md', 'tasks', 'tasks.md']
+== WPs per mission (missions with >=1 WP)
+core missions 866 zeroWP 26 median 4.0 mean 5.0 max 25 p90 10
+charter missions 71 zeroWP 7 median 5.5 mean 6.7 max 30 p90 11
+doc missions 64 zeroWP 0 median 5.5 mean 5.5 max 12 p90 9
+events missions 40 zeroWP 1 median 4 mean 4.4 max 10 p90 8
+packs missions 20 zeroWP 2 median 5.0 mean 5.2 max 11 p90 7
+ALL missions 1062 zeroWP 36 median 5.0 mean 5.2 max 30 p90 10
+hist(15=15+) [(0, 36), (1, 121), (2, 168), (3, 120), (4, 103), (5, 120), (6, 96), (7, 80), (8, 55), (9, 48), (10, 38), (11, 25), (12, 12), (13, 11), (14, 6), (15, 23)]
+== dependencies
+missions with WPs 1026 using any dependency 816
+depth dist [(1, 210), (2, 252), (3, 216), (4, 135), (5, 89), (6, 62), (7, 26), (8, 6), (9, 10), (10, 4), (11, 8), (12, 2), (13, 2), (16, 2), (18, 1), (21, 1)]
+width dist [(1, 384), (2, 281), (3, 150), (4, 100), (5, 45), (6, 32), (7, 14), (8, 8), (9, 5), (10, 3), (11, 2), (12, 1), (13, 1)]
+WPs 5290 WPs with deps 3280 max deps 18 edges 5346
+dangling dep refs 3
+pure chains (depth==n_wp, n>1) 263 all-parallel(depth1,n>1) 89
+subtasks per WP median 5.0 mean 4.7 zero 18 of 5290
+== outcomes
+core {'all WPs terminal, not accepted/merged': 319, 'accepted (no merge recorded)': 140, 'open (WPs in non-terminal lanes)': 57, 'accepted+merged': 295, 'merged (no acceptance recorded)': 32, 'no-WPs (planning only)': 23}
+charter {'accepted+merged': 41, 'no-WPs (planning only)': 7, 'merged (no acceptance recorded)': 5, 'accepted (no merge recorded)': 9, 'all WPs terminal, not accepted/merged': 8, 'open (WPs in non-terminal lanes)': 1}
+doc {'accepted+merged': 39, 'merged (no acceptance recorded)': 10, 'WPs but no lane events': 11, 'accepted (no merge recorded)': 3, 'all WPs terminal, not accepted/merged': 1}
+events {'all WPs terminal, not accepted/merged': 23, 'accepted (no merge recorded)': 7, 'no-WPs (planning only)': 1, 'merged (no acceptance recorded)': 1, 'accepted+merged': 7, 'open (WPs in non-terminal lanes)': 1}
+packs {'accepted+merged': 10, 'accepted (no merge recorded)': 5, 'no-WPs (planning only)': 2, 'WPs but no lane events': 2, 'all WPs terminal, not accepted/merged': 1}
+sg {'accepted+merged': 1}
+ALL {'all WPs terminal, not accepted/merged': 352, 'accepted (no merge recorded)': 164, 'open (WPs in non-terminal lanes)': 59, 'accepted+merged': 393, 'merged (no acceptance recorded)': 48, 'no-WPs (planning only)': 33, 'WPs but no lane events': 13}
+outcome by generation [(('migrated-only', 'accepted (no merge recorded)'), 7), (('migrated-only', 'accepted+merged'), 6), (('migrated-only', 'all WPs terminal, not accepted/merged'), 54), (('migrated-only', 'merged (no acceptance recorded)'), 1), (('migrated-only', 'open (WPs in non-terminal lanes)'), 7), (('mixed', 'accepted (no merge recorded)'), 60), (('mixed', 'accepted+merged'), 6), (('mixed', 'all WPs terminal, not accepted/merged'), 194), (('mixed', 'merged (no acceptance recorded)'), 1), (('mixed', 'open (WPs in non-terminal lanes)'), 17), (('native', 'accepted (no merge recorded)'), 96), (('native', 'accepted+merged'), 381), (('native', 'all WPs terminal, not accepted/merged'), 104), (('native', 'merged (no acceptance recorded)'), 46), (('native', 'open (WPs in non-terminal lanes)'), 35), (('no-transitions', 'WPs but no lane events'), 13), (('no-transitions', 'accepted (no merge recorded)'), 1), (('no-transitions', 'no-WPs (planning only)'), 33)]
+missions with any canceled WP 8
+open missions final-lane mix Counter({'planned': 150, 'approved': 99, 'in_progress': 36, 'done': 14, 'claimed': 10, 'for_review': 5, 'in_review': 3, 'blocked': 1})
+open missions by last event year-month [('2026-01', 1), ('2026-03', 1), ('2026-04', 6), ('2026-05', 7), ('2026-06', 7), ('2026-07', 5), ('2026-08', 11), ('2026-09', 9), ('2026-10', 9), ('2026-11', 3)]
+== durations (created -> accepted_at, or merged_at), native-generation only, days
+core n 453 median 0.11 p75 0.26 p90 0.58 max 5.7
+charter n 55 median 0.18 p75 0.61 p90 1.04 max 2.7
+doc n 51 median 0.11 p75 0.27 p90 1.04 max 4.0
+events n 15 median 0.13 p75 0.86 p90 1.5 max 6.0
+packs n 15 median 0.05 p75 0.24 p90 2.08 max 3.6
+ALL n 590 median 0.11 p75 0.3 p90 0.84 max 6.0
+accepted_by [('maintainer-1', 132), ('system', 107), ('claude', 99), ('maintainer-2', 97), ('maintainer-3', 17), ('claude-orchestrator', 11), ('reviewer-renata', 9), ('codex', 8), ('python-pedro', 7), ('claude::python-pedro', 6), ('maintainer-4', 4), ('claude:claude-opus-5-5:orchestrator', 4)]
+acceptance_mode Counter({'pr': 512, 'local': 45})
+retrospective.yaml present 607 RetrospectiveCaptured missions 588
+lanes.json present Counter({('core', True): 777, ('core', False): 89, ('charter', True): 64, ('doc', True): 61, ('events', True): 26, ('packs', True): 16, ('events', False): 14, ('charter', False): 7, ('packs', False): 4, ('doc', False): 3, ('sg', True): 1})

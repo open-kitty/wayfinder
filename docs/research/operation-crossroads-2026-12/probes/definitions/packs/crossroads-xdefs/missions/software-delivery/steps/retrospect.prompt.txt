@@ -1,0 +1,5 @@
+# Retrospective
+
+Capture what helped, what did not and the governance gaps of a finished mission as a retrospective record.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

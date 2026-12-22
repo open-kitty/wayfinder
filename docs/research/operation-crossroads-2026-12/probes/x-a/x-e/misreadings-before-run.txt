@@ -1,0 +1,23 @@
+# X-E: ways to misread the criteria, written before anything ran (22:40:10Z)
+
+Tried as an advocate of either side. "Closed" means the design already says how to read it.
+
+| # | Reading | Who would use it | Closed by the design? | What I do |
+|---|---|---|---|---|
+| R1 | "State-keyed" could include the ambiguous lane words (`planned`, `approved`, `done`, `blocked` as literals in a decision position, 116 sites). X-A's strict set leaves them out | Reconstruction (it raises the count); evolution would keep them out | Half: "X-A's strict sites" fixes the set, but says nothing about what the strict set misses | Decide on the strict set; give the wide figure beside it |
+| R2 | A line "executed" is not the same as a site's line appearing in coverage. Coverage records a statement by its first line; a `Lane.X` on a continuation line of a multi-line statement is never listed. Counting raw line numbers would under-count | Evolution (lower count) | No | A site is reached when the first line of its innermost enclosing statement executed. Stated as my reading of "its line executed" |
+| R3 | A site in a `def` header (a default argument, a decorator) is lexically inside a function definition, and its line executes at import whether or not the body ever runs | Reconstruction (higher count) | No ("inside a function body" does not say) | Counted with the module- and class-level sites, not as function-body |
+| R4 | A statement that executed may not have evaluated the name (short-circuit `and`/`or`, a conditional expression, an `if` chain) | Reconstruction, by silence | Yes (misreading 1: upper bound) | Nothing more; noted that R2's rule widens the bound slightly |
+| R5 | "The union of the complete journeys": is a refusals or interruption journey "complete"? Including them raises the union | Reconstruction to include, evolution to exclude | Partly (the task message says "the union of the complete journeys on B1") | Complete = runs create through accept and consolidate (J1, J1L). The union of every B1 journey run is given beside it |
+| R6 | The denominator of "most" is every state-keyed function-body site in `src/`, including code no delivery journey can reach (migration, upgrade, doctor, repair). That makes "most" very hard to meet whatever the path looks like | Evolution benefits; reconstruction would ask for "most of the sites in the modules a delivery uses" | No | Decide on the design's denominator; also give reached / sites in files where any function-body line executed |
+| R7 | Advocate A wrote "most of the 835 sites": all kinds, all levels. The criterion counts state-keyed function-body sites only. Advocate B wrote "tens, not hundreds, of the 835". Both phrases have a different base from the criterion | Either | Partly (misreading 4 quotes them so another threshold can be applied) | Also give reached strict sites of every kind out of 835, at function-body level and with import-time sites added |
+| R8 | Advocate B's sentence is about "a supplied-lifecycle Mission", which is journey (2). The design decides on journey (1) and says why | Evolution (journey 2 is small because it is refused) | Yes | Report (2) as secondary, as written |
+| R9 | One line can hold several sites. "Tens or hundreds" of sites, or of lines? | Evolution (lines are fewer) | No | Sites decide (the design says sites); distinct statements given beside |
+| R10 | Journey 2 runs on the changed copy, whose line numbers differ in 11 files. "Which of journey 1's sites journey 2 did not reach" needs a mapping | Neither; a source of error | No | Sites are matched by file, enclosing function, kind, name and ordinal within that function, not by line |
+| R11 | Only `spec-kitty` processes are measured. A CLI killed by the journey's timeout writes no coverage; a child Python the CLI starts in another interpreter is not seen | Evolution, by silence | No | Count of data files against count of CLI invocations is reported |
+| R12 | A threshold of 100 next to a result near it (say 90 to 110) would be decided by which optional journeys the budget allowed | Either | Partly (misreading 2) | If the union lands within 20 of a threshold I say the outcome is not robust to the journey set |
+
+Not a reading but a limit I can see now: "reached" on unmodified B1 says where the incumbent asks about a
+state on its own path. It does not say the supplied lifecycle would have to be understood at each such
+place: some are inside branches a supplied state never takes. The design's sentence "has to be understood
+wherever a complete path asks about a state" assumes it does.

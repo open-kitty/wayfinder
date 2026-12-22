@@ -1,0 +1,212 @@
+# The lead's comparison, first statement (for the opposed lens and the scribe)
+
+Written 21 December 2026, after reading both advocates' arrangements and before the
+reachability measurement (X-E) returned and before any opposed review. It is the lead's
+position to be attacked, not the finished comparison. `S` is
+`/tmp/claude-0/s/766853066813/scratchpad/crossroads`.
+
+## 1. What the two advocates did, which is itself the main finding
+
+Each advocate was briefed for one path and did not see the other. Each was allowed to
+borrow. They came back with arrangements that agree on most assets, on the first step, and
+on what must happen outside Core first. Their agreement is not corroboration: they share a
+harness, a model family, an evidence pack and the lead's framing. It does show that, on
+this evidence, neither "adapt the surviving Core toward D8" nor "build a smaller
+successor" survives as the commission words them.
+
+**Agreed by both, each for its own reasons:**
+
+1. Keep the carrier where it is: the write discipline, the definition record, the
+   governance seam, the Op record, git safety, places to work, landing, upgrade and the
+   readers of history. Landing is composed as a specialised capability, not generalised
+   and not rebuilt.
+2. The software-delivery lifecycle has to exist as a *statement* (inventory assets 29 and
+   40) before anything else can be judged. Today the pack's file declares guards on 10
+   moves and the code guards 15; served from that file, 46 of 50 failing tests were
+   guarantees.
+3. The same first step: complete that statement and check it against the incumbent's own
+   status tests and the 2,057-row transition table. Advocate B stops there. Advocate A
+   continues in the same spike: delete the state classes in a scratch copy and see whether
+   the tests stay green.
+4. Knowledge that exists only in code is written down now (the safe-landing method, the
+   guard meanings, the readiness rule), whichever path follows.
+5. Events must accept state names it does not hold, and a reference to the lifecycle a row
+   was written under, before any executor can durably record a supplied lifecycle. That is
+   Events' owners' work, already in line with direction (ADR-0008's substance).
+6. The `next` bridge's decision logic keyed on `implement` and `review`, and the closed
+   `Lane` type, are replaced, not adapted. Advocate A borrows this from B.
+7. The Orchestrator's loop retires or becomes guidance; its end-to-end suite is the asset.
+8. For 4.0.0: the entanglement does not stop a release of what 4.0.0 offers; the release
+   should say what it executes (supplied step lists with blocking outputs, one built-in
+   work-package lifecycle) and not claim definition-driven lifecycles.
+
+**Where they differ, and it is one thing:** where the interpreter of a supplied lifecycle
+goes, and in what order.
+
+- **A: in place, control first.** Software delivery is moved first onto the interpreter,
+  inside the incumbent, and the code that held the same content is deleted layer by layer.
+  "No fork as an end state." Progress is name-keyed sites removed.
+- **B: beside, new kinds first.** The incumbent's lifecycle code is frozen and stays in
+  service. A small executor is introduced beside it for definitions the incumbent refuses.
+  One undertaking is under exactly one executor for life. Software delivery moves last, by
+  a separate decision, or never.
+
+## 2. What the evidence says about that one difference
+
+For A's order:
+- The move door is single (`status/transition_pipeline.py::prepare_transition`, five call
+  sites). X-A crossed it in 17 minutes.
+- One record, one board, one machine interface. No user is asked which executor runs
+  their work.
+- The tests work as an oracle where they are; X-D says they do not travel (11 of 90).
+- B has no forcing end: two executors can persist indefinitely.
+
+Against A's order:
+- X-A removed none of 835 name-keyed sites and its author calls the result "a parallel
+  path, not an evolved one". The cheapest evolution is structurally B inside A's process.
+- Advocate A's own scan: the indirection that would make conversion mechanical is hardly
+  used (`is_terminal` read at 1 site; 129 direct name comparisons in the move commands).
+- Saving Grace removed 28% of the source and left the reach of state names unchanged (638
+  uses against RC9's 635). A large, careful removal did not touch this layer.
+- Every step of A after the first operates on the only path in real use (97.3% of
+  recorded Missions), to arrive at the same behaviour served from a definition. The
+  benefit to those users is nil; the risk is theirs.
+- A is blocked by Events more tightly than B: Core's fold is Events' fold.
+
+For B's order:
+- It is reversible until its last step: delete the new component; no incumbent Mission or
+  record was touched.
+- It delivers something users lack today. Every recorded research undertaking ran as an
+  Op; non-delivery Missions cannot be accepted and closed.
+- What it shares is small and low: 34 modules, 10,984 lines by source (2.9%).
+
+Against B's order:
+- X-B is "a few per cent" of a successor by its author's word. The subsystems it skipped
+  are each real.
+- Its sharing needs an in-place refactor anyway (assets importable without the package's
+  front door), and B's undertakings need harness delivery, attribution and a record: the
+  carrier is the incumbent's.
+- D8 stays unmet for nearly all real use for as long as software delivery does not move.
+- It rests on three assumptions it states: same product; Events opens; the record lives in
+  one committed place.
+
+## 3. The lead's position
+
+**3.1 Dispositions.** Adopt the dispositions the two advocates share, asset by asset. The
+side-by-side table shows which those are.
+
+**3.2 The fork is not decided now, and should not be.** The observation that separates the
+two orders does not exist yet, and one bounded step that both advocates put first will
+produce it. Deciding now would be deciding on the lead's reading of two spikes.
+
+**3.3 But the step's stop conditions, as the advocates wrote them, do not discriminate.**
+Advocate A would stop and recommend reconstruction if "guard capabilities still need state
+or edge names as keys in code after the definition has been completed". Advocate B would
+stop and recommend evolution if "refusals remain that can only be reproduced by executor
+code that names a state or an edge". That is the same observation, read in opposite
+directions. If it occurs, it favours neither: it says software delivery cannot yet be
+written as a definition plus bound capabilities, so the contract's vocabulary is what is
+short, and neither executor can meet D8 for the control. The comparison must say this, and
+the step needs criteria fixed by someone other than its advocate before it runs.
+
+**3.4 The lead's leaning on the fork, held with moderate firmness: B's order under A's
+rule.** Introduce the interpreter beside the incumbent's lifecycle code, on the shared
+carrier, and prove it on undertakings the incumbent refuses. Hold it to Advocate A's test
+before anyone says D8 is met: the software definition with every state renamed behaves
+identically, and the code that held that content is deleted. Moving software delivery is
+the last step and a separate decision. Reasons: reversibility; no risk to the installed
+base for no benefit to it; the first delivery is something users lack; and X-A's own
+verdict on what in-place adaptation produced.
+
+This is the leaning the lead wrote down before the advocates reported
+(`S/post-merge/lead-prior.md`). Advocate B argued it; Advocate A did not dislodge it. That
+is a reason for suspicion, not comfort: see 3.6.
+
+**3.5 How X-E will move this, fixed before it returns.** If complete journeys reach fewer
+than 100 state-keyed function-body sites, the lead drops the leaning toward "beside" and
+recommends Advocate A's first step, with deletion, as the next experiment and in-place as
+the default. If they reach more than half of such sites, the leaning firms. Between, it is
+unchanged.
+
+**3.6 Where this position is weakest.**
+- The lead ran X-B first and saw it work; the leaning predates the advocates. Confirmation
+  and novelty both push this way.
+- "Not deciding" is not neutral. While nothing is decided the incumbent's lifecycle code
+  stays as it is, which is B's first line.
+- "B's order under A's rule" may be a way of not choosing. If the renamed-control test is
+  never run on software delivery, it is simply B.
+- The value of the whole programme rests on undertakings other than software delivery
+  needing an executable definition (unresolved U-10). If they do not, B's first delivery
+  has no users and A's has no benefit.
+
+## 4. What does not wait for the fork
+
+1. The common first step, as a bounded experiment with its counts fixed beforehand.
+2. Writing down what exists only in code.
+3. A request to Events' owners, through the Operator: open names on the parser and summary,
+   and a lifecycle reference on the row.
+4. Describing 4.0.0 as what it is.
+5. Holding the line the Operator drew: no further special cases keyed on step or Mission
+   Type names; no repair programme on the incumbent's execution machinery.
+
+## 5. Recommendations on Core, Events and 4.0.0 readiness (to the Operator; no gate)
+
+Kept apart from the agreed 4.0.0 conditions.
+
+- The coupling does not stop 4.0.0 doing what it offers. No Events service is bound; all
+  863 logs fold under Events 12 and under the unreleased 13.
+- Say in the release what is executed: supplied step lists with declared blocking outputs,
+  and one built-in work-package lifecycle. State which step names carry built-in checks,
+  since that is decided behaviour an author meets, and that a Mission without work
+  packages is accepted only with a step named `review`.
+- Write down the rule "a log with no lifecycle reference was written under the built-in
+  lifecycle". It costs nothing now and is what makes 4.0.0's logs readable later.
+- Do not bind the write port, during 4.x, to a writer that decides legality from its own
+  copy of the rules.
+- Keep `kernel/event_log_append.py` until the write-service question is settled; it is
+  scheduled for retirement and is the one part found reusable as written.
+- `force` in the record is set by Events' legality answer on backward moves, not only by a
+  person's override. Do not read it as evidence of an override.
+- For the Operator to weigh, not a condition: a 4.0.0 CLI finds a whole Mission unreadable
+  on one row with a state it does not know. If any later 4.x writes such rows into a
+  shared repository, every 4.0.0 install there meets it. The lead found a schema version
+  on the snapshot and none on log rows; that was not checked exhaustively.
+- Composition, already in hand elsewhere: the merged Core refuses five of six Mission
+  Types of Open Packs v0.3.0 until Core pull request 8406 lands.
+
+## 6. Decisions for the Architect
+
+1. **The end state of software delivery under D8.** Must the incumbent's own path be
+   converted (A's "control first, no fork as an end state"), or is D8 met by a product that
+   runs supplied lifecycles, with software delivery moved last or left on its built-in
+   lifecycle? This is the fork, stated as a question of intent.
+2. **"Key guards on step ids" beside D8.** A recorded Operator decision of 20 December with
+   its consequence stated. Transitional or standing? And what of a guard that cannot be
+   satisfied because the definition does not declare its file?
+3. **Who owns step position** (U-1), and so where it lives. Today: the unit's state is in
+   the committed log; the undertaking's step is in a git-ignored directory.
+4. **What the recorded-definition guarantee is.** Who relies on the recorded copy being the
+   one that runs, and what should follow when it changes.
+5. **Where the operational record lives** (inventory asset 21). B's size and landing's
+   disposition both turn on it.
+6. **Whether undertakings other than software delivery need an executable definition**
+   (U-10). They run as Ops today.
+7. **Whether a second executor in the same product is "Core"** for D8's purposes (Advocate
+   B's assumption A-1).
+8. **Confidentiality** as a guarantee on the yardstick. Core tests one; the yardstick names
+   none.
+9. **The Orchestrator's future role.** Candidate: retire the loop, keep the end-to-end
+   suite as the check of the machine interface if that interface stays.
+10. Already open and unchanged: who authorises moving running work to another definition,
+    and where the consequences of a guard that cannot run are declared (Keystone Q11).
+
+## 7. Bounded experiments the lead would recommend (none authorised)
+
+| # | Experiment | Shows | Useful under |
+|---|---|---|---|
+| Q1 | State the control: amend the lifecycle definition until the incumbent, serving its table from it, passes its status tests and the transition table. Count failures closed by the definition alone, named conditions needed, and conditions whose facts need the incumbent's pipeline | Whether software delivery is a definition plus a short list of capabilities | Both |
+| Q2 | Q1 continued in a scratch copy: delete the state classes; run the renamed control | Whether in-place conversion is possible at the narrowest seam | A's order |
+| Q3 | Events: the smallest surface for open names and a lifecycle reference, in a scratch build, with Core's 863 logs as regression | Whether released Events can carry any supplied lifecycle | Both |
+| Q4 | Transfer trial: run the 72 scenarios' driver and the portable fixtures against a second implementation of one journey | Turns "would transfer" into an observation | B's order; assurance either way |
+| Q5 | Shared assets importable without the package's front door; measured closure | What B's sharing costs the incumbent | Both |
+| Q6 | The commission extension's consumer journeys on the latest landed components | Whether the ecosystem is usable for dogfooding | Both |

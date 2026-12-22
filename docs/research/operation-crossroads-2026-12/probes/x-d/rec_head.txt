@@ -1,0 +1,88 @@
+# X-D — verification assets: guarantee or structure?
+
+*A spike record. Research evidence for the Architect's decision; it decides nothing. Subject: Core at B1,
+`open-kitty/spec-kitty` `e7ad884e`. Written by one delegate of the session lead, sharing the lead's brief and
+yardstick, so not independent of either. All classifications are one reader's; nobody has checked them by a second reading.*
+
+**The caution, first.** 90 test functions out of 24,003 in the nine strata (37,657 in the estate, 3,263 test files) were read.
+That is indicative, not a measurement. Ten tests per stratum cannot separate 10% from 40% within a stratum. Every
+proportion below has its sample size beside it.
+
+## Hypothesis, budget, exit criteria (as fixed before the baseline existed)
+
+- **Hypothesis:** "In a stratified sample of the merged Core's tests, at least a third assert behaviour observable at a
+  boundary a successor would also have (CLI contract, record contents, lifecycle guarantees), and would transfer with
+  fixture changes only."
+- **Confirms:** at least 1/3. **Refutes:** fewer than 1/10. **Inconclusive:** between. Reported per stratum.
+- **Budget:** 90 minutes, hard stop. **Started** 21:01:41 UTC, 21 December 2026 (container clock). **Finished** @@END@@.
+
+## Outcome
+
+**Inconclusive by the criterion as written: 11 of 90 (12%; 95% interval about 7 to 21%).** The result sits just above the
+refuting line and well below the confirming one. The confirming arm (a third) lies outside the interval.
+
+What the one number hides, in order of use:
+
+1. **The knowledge is worth more than the tests.** A further 37 of 90 (41%) assert an outcome that a successor would also
+   owe, but act through an internal function or patched internals. The sentence survives; the test must be written again.
+   Together, 48 of 90 (53%; about 43 to 63%) assert something worth keeping. 42 of 90 (47%) do not transfer at all.
+2. **Few of the ready-made tests assert a guarantee.** 29 of 90 (32%) bear on a requirement or guarantee the yardstick
+   names. Only 5 of 90 (6%; about 2 to 12%) do that *and* transfer with fixture changes: C7, U3, U7, U9, O8.
+3. **Where they are is uneven.** All 11 come from four strata: machine interface 4 of 10, CLI 3 of 10, upgrade 3 of 10,
+   consolidation 1 of 10. Status, lanes, `next` and Events gave 0 of 40; architectural tests gave 0 of 10 at any grade.
+4. **A small suite outside the draw is the best asset found**: 72 plain-language scenarios that drive the installed CLI
+   (below). They were in neither the population nor the sample, because they are not Python tests.
+
+**How far the verdict depends on my reading of "fixture changes only".**
+
+| Reading | Of 90 | Weighted by stratum size | Verdict by the criterion |
+|---|---|---|---|
+| Strict: the test already acts at the boundary (CLI, orchestrator command) | 11 (12%) | 14% | inconclusive |
+| Also counting 6 "thin" tests: one internal call over an on-disk project format, a one-line adapter | 17 (19%) | 20% | inconclusive |
+| Counting every test whose assertion survives, whatever must be rewritten | 48 (53%) | 55% | would confirm, but this is not what was hypothesised |
+
+**A second method agrees on the strict figure.** A static scan of all 24,003 functions (`entry_scan.py`) finds 3,346 (14%)
+that reach a CLI runner or a CLI subprocess at all, and half of those also patch something. It agrees with 10 of my 11 (it missed
+U7, whose helper is in another file), so it undercounts slightly. A test that never touches the boundary cannot pass
+the strict reading, so the strict share of the estate is unlikely to be far above 15%.
+
+**The boundary itself is an assumption.** I took "a successor" to be another implementation of the *same* CLI verbs, record
+files and orchestrator envelope. The yardstick says some of these are not guarantees: the status store's layout, the nine
+states, a worktree per work package, the orchestrator verb set. For a successor that changes them, X2, X3, X9, O3, O9 and O10
+fall away or need a rewrite, leaving the 5 of 90 in point 2, whose command lines would still change.
+
+## Method
+
+1. Map by syntax tree over `tests/` (`estate.py`).
+2. Nine strata by path rule, first match wins (`draw.py`), then `random.Random("20261221:<stratum>").sample(..., 10)` over the
+   functions sorted by file, class and line. The seed was fixed before any test body was read. An extra ten were drawn from
+   everything outside the nine strata (Z) and are kept out of every total.
+3. Each test read with its helpers; classified in `classify.py`; tables generated from it.
+4. All 100 sampled functions were run unbroken: all pass (`run_sample.log`).
+5. Breaks planted in my own worktree of `e7ad884e` (`breaks.py`, `breaks.log`).
+
+Repeat: `python3 estate.py src && python3 draw.py && python3 classify.py`.
+
+**Classes.** *Entry:* CLI; API (an `orchestrator-api` command); FILE (one call over an on-disk project format); INT (internal
+symbol); MOCK (internal symbol with internals patched, or an assertion on a call); REPO (this repository's own source, CI or
+test tooling). *Transfer:* **F** fixture changes only; **R** same assertion, the act or arrangement rewritten; **N** not at all.
+A mock-call assertion counts as R only when it maps to a record one could read instead (X5).
+
+## The estate
+
+- 3,647 Python files under `tests/`; 3,263 test files; **37,657 test functions** (parametrised cases not multiplied).
+- By kind, first match: architectural 2,326; marked `integration` 8,214; `unit` 12,562; `contract` 585; other markers only
+  13,414 (mostly `fast` and `git_repo`); unmarked 556. The markers say how a test runs, not what it asserts: `unit` and
+  `integration` do not predict transfer.
+- 1,178 functions have golden, snapshot, baseline or parity in their name or path. 8,511 (23%) use a mock or patch in their own body.
+- 2,202 functions sit in files whose name carries a four-digit issue number: incident knowledge is filed by incident.
+- CI: `.github/ci-module-registry.yml`, 18 modules, each naming source roots, test directories and a shard count, expanded by
+  `ci-modules.yml`; 28 out-of-matrix directories; nightly runs the full matrix, stress and performance.
+- Outside Python: `tests/scenarios/**/*.feature`, 21 files, 72 scenarios (4 marked work in progress), run nightly by `acceptance-jvm/`.
+
+Clean boundary tests cluster (static scan, tests that reach the CLI with nothing patched): `tests/terminus` 173 of 267 (65%),
+`tests/specify_cli/orchestrator_api` 81 of 199 (41%), `tests/integration` 250 of 973 (26%), against `tests/status` 14 of 1,611 (1%),
+`tests/lanes` 17 of 1,141 (1%) and `tests/consolidation` 94 of 3,257 (3%). **For a successor, `tests/terminus` is worth more than `tests/consolidation`.**
+
+## Observations per stratum
+

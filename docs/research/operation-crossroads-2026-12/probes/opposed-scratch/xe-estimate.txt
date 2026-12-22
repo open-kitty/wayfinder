@@ -1,0 +1,5 @@
+Written 22:43:53Z, before any X-E figure existed for me. I read the journey script and X-E's misreadings file and listed (names only) its coverage folder; I opened no coverage data, log or result.
+Denominator (X-A's own scanner, strict state-keyed, inside a function): 525. 199 more execute at import. Half = 263.
+Hand estimate for the union of complete journeys on B1: about 200; range 140 to 270.
+Rough make-up: board renderer (_st_*, four board calls) 35-45; claim/start/review-start 18-25; move-task family 40-60; state classes 35-50; everything else (next, lanes, accept, consolidate, workflow executor) 30-60; agent_utils/status.py 0-30 only if next's stall check runs.
+"Fewer than 100": not attainable for a complete delivery journey that shows the board. "More than half": just attainable, unlikely.

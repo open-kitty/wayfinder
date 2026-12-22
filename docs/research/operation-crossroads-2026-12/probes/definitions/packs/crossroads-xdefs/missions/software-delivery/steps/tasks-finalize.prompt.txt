@@ -1,0 +1,5 @@
+# Finalize Tasks
+
+Validate WP dependencies, finalize WP frontmatter, generate tasks.md and commit the task artifacts.
+
+Experiment stub (Operation Crossroads). The executor experiments do not read this prompt.

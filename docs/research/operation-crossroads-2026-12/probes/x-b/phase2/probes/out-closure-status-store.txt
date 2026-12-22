@@ -1,0 +1,251 @@
+{
+ "module": "specify_cli.status.store",
+ "import_seconds": 1.723,
+ "first_party_modules": 161,
+ "first_party_lines": 57902,
+ "third_party_modules": 214,
+ "third_party_distributions": [
+  "annotated_doc",
+  "annotated_types",
+  "pydantic",
+  "pydantic_core",
+  "re2",
+  "readchar",
+  "rich",
+  "ruamel",
+  "shellingham",
+  "spec_kitty_events",
+  "typer",
+  "typing_extensions",
+  "typing_inspection",
+  "ulid"
+ ],
+ "stdlib_modules": 165,
+ "pulls_specify_cli_cli": true,
+ "command_modules": [],
+ "pulls_typer": true,
+ "pulls_rich": true,
+ "pulls_click": false,
+ "first_party_by_package": {
+  "specify_cli.status": 50,
+  "specify_cli.core": 16,
+  "kernel.git": 8,
+  "specify_cli.git": 7,
+  "specify_cli.ownership": 7,
+  "specify_cli.cli": 4,
+  "specify_cli.lanes": 4,
+  "specify_cli.events": 3,
+  "specify_cli.identity": 3,
+  "specify_cli.workspace": 3,
+  "kernel._safe_re": 2,
+  "specify_cli.agent_utils": 2,
+  "specify_cli.bootstrap": 2,
+  "specify_cli.missions": 2,
+  "specify_cli.paths": 2,
+  "specify_cli.requirement_mapping": 2,
+  "specify_cli.retrospective": 2,
+  "kernel": 1,
+  "kernel.ancestor_walk": 1,
+  "kernel.atomic": 1,
+  "kernel.clock": 1,
+  "kernel.content_digest": 1,
+  "kernel.env_expand": 1,
+  "kernel.errors": 1,
+  "kernel.git_anchor": 1,
+  "kernel.git_topology": 1,
+  "kernel.guarded_read": 1,
+  "kernel.locks": 1,
+  "kernel.meta_decode": 1,
+  "kernel.mission_type_key": 1,
+  "kernel.no_follow": 1,
+  "kernel.paths": 1,
+  "kernel.project_layout": 1,
+  "kernel.resolution": 1,
+  "kernel.tree_removal": 1,
+  "kernel.vcs_lock": 1,
+  "mission_runtime": 1,
+  "mission_runtime.artifacts": 1,
+  "mission_runtime.checkout_identity": 1,
+  "mission_runtime.claim_commit": 1,
+  "mission_runtime.context": 1,
+  "mission_runtime.coord_remedy": 1,
+  "mission_runtime.identity": 1,
+  "mission_runtime.issue_matrix_partition": 1,
+  "mission_runtime.landing": 1,
+  "mission_runtime.lifecycle_phase": 1,
+  "mission_runtime.mission_resolver_port": 1,
+  "mission_runtime.owned_checkout": 1,
+  "mission_runtime.read_dir_degrade": 1,
+  "mission_runtime.refusals": 1,
+  "mission_runtime.resolution": 1,
+  "mission_runtime.write_location": 1,
+  "mission_runtime.write_target_degrade": 1,
+  "specify_cli": 1,
+  "specify_cli.encoding": 1,
+  "specify_cli.frontmatter": 1,
+  "specify_cli.meta_keys": 1,
+  "specify_cli.mission_metadata": 1,
+  "specify_cli.status_lanes": 1
+ }
+}
+kernel
+kernel._safe_re
+kernel._safe_re.re
+kernel.ancestor_walk
+kernel.atomic
+kernel.clock
+kernel.content_digest
+kernel.env_expand
+kernel.errors
+kernel.git
+kernel.git.blame
+kernel.git.listing
+kernel.git.paths
+kernel.git.read_cache
+kernel.git.ref_name
+kernel.git.remote
+kernel.git.runner
+kernel.git_anchor
+kernel.git_topology
+kernel.guarded_read
+kernel.locks
+kernel.meta_decode
+kernel.mission_type_key
+kernel.no_follow
+kernel.paths
+kernel.project_layout
+kernel.resolution
+kernel.tree_removal
+kernel.vcs_lock
+mission_runtime
+mission_runtime.artifacts
+mission_runtime.checkout_identity
+mission_runtime.claim_commit
+mission_runtime.context
+mission_runtime.coord_remedy
+mission_runtime.identity
+mission_runtime.issue_matrix_partition
+mission_runtime.landing
+mission_runtime.lifecycle_phase
+mission_runtime.mission_resolver_port
+mission_runtime.owned_checkout
+mission_runtime.read_dir_degrade
+mission_runtime.refusals
+mission_runtime.resolution
+mission_runtime.write_location
+mission_runtime.write_target_degrade
+specify_cli
+specify_cli.agent_utils
+specify_cli.agent_utils.directories
+specify_cli.bootstrap
+specify_cli.bootstrap.env_file
+specify_cli.cli
+specify_cli.cli.console
+specify_cli.cli.step_tracker
+specify_cli.cli.ui
+specify_cli.core
+specify_cli.core.atomic
+specify_cli.core.checkout_file_lock
+specify_cli.core.commit_guard
+specify_cli.core.config
+specify_cli.core.constants
+specify_cli.core.errors
+specify_cli.core.git_ops
+specify_cli.core.ledger_posture
+specify_cli.core.paths
+specify_cli.core.payload_shaping
+specify_cli.core.project_resolver
+specify_cli.core.subtask_rows
+specify_cli.core.tool_checker
+specify_cli.core.utils
+specify_cli.core.wp_task_files
+specify_cli.encoding
+specify_cli.events
+specify_cli.events.adapter
+specify_cli.events.sanitizer
+specify_cli.frontmatter
+specify_cli.git
+specify_cli.git.commit_helpers
+specify_cli.git.commit_signing
+specify_cli.git.destructive_guard
+specify_cli.git.protection_policy
+specify_cli.git.ref_advance
+specify_cli.git.worktree_listing
+specify_cli.identity
+specify_cli.identity.aliases
+specify_cli.identity.project
+specify_cli.lanes
+specify_cli.lanes.branch_naming
+specify_cli.lanes.models
+specify_cli.lanes.persistence
+specify_cli.meta_keys
+specify_cli.mission_metadata
+specify_cli.missions
+specify_cli.missions._read_path_resolver
+specify_cli.ownership
+specify_cli.ownership.audit_targets
+specify_cli.ownership.inference
+specify_cli.ownership.models
+specify_cli.ownership.paths
+specify_cli.ownership.validation
+specify_cli.ownership.workspace_strategy
+specify_cli.paths
+specify_cli.paths.windows_paths
+specify_cli.requirement_mapping
+specify_cli.requirement_mapping.grammar
+specify_cli.retrospective
+specify_cli.retrospective.schema
+specify_cli.status
+specify_cli.status.actor
+specify_cli.status.adapters
+specify_cli.status.aggregate
+specify_cli.status.bootstrap
+specify_cli.status.claim_release
+specify_cli.status.cutover_eligibility
+specify_cli.status.dependency_verdict
+specify_cli.status.design
+specify_cli.status.doctor
+specify_cli.status.doctor_husks
+specify_cli.status.dup_key_repair
+specify_cli.status.emit
+specify_cli.status.event_log_merge
+specify_cli.status.identity_audit
+specify_cli.status.landing_evidence
+specify_cli.status.lane_head
+specify_cli.status.lane_reader
+specify_cli.status.lifecycle
+specify_cli.status.lifecycle_events
+specify_cli.status.locking
+specify_cli.status.mission_write
+specify_cli.status.models
+specify_cli.status.preflight
+specify_cli.status.progress
+specify_cli.status.read_surface
+specify_cli.status.reducer
+specify_cli.status.rematerialize
+specify_cli.status.resolved_binding
+specify_cli.status.review_claim_predicate
+specify_cli.status.review_result_parse
+specify_cli.status.review_roles
+specify_cli.status.store
+specify_cli.status.tail_reader
+specify_cli.status.transition_context
+specify_cli.status.transition_pipeline
+specify_cli.status.transitions
+specify_cli.status.validate
+specify_cli.status.verdict_vocab
+specify_cli.status.views
+specify_cli.status.wire_payload
+specify_cli.status.work_package_lifecycle
+specify_cli.status.wp_metadata
+specify_cli.status.wp_review
+specify_cli.status.wp_state
+specify_cli.status.wp_status_metadata
+specify_cli.status.wp_view
+specify_cli.status.wp_window
+specify_cli.status.wp_window_selector
+specify_cli.status.write_service_protocol
+specify_cli.status_lanes
+specify_cli.workspace
+specify_cli.workspace.context
+specify_cli.workspace.root_resolver

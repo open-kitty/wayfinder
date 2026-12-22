@@ -1,0 +1,194 @@
+WP01 deps [] subtasks 5 profile implementer-ivan | title Cut 1: delete the governance package and its ring; move what Core owns
+WP02 deps ['WP01'] subtasks 5 profile python-pedro | title Cut 2: the execution path runs again, from the recorded definition only
+WP03 deps ['WP02'] subtasks 4 profile python-pedro | title Cut 3: delivery, dispatch, doctor and tooling run without the engine
+WP04 deps ['WP03'] subtasks 5 profile python-pedro | title Cut 4: retire the migrations the deletion breaks; amend the ledger ADR
+WP05 deps ['WP04'] subtasks 5 profile implementer-ivan | title Cut 5: gates, CI and qualification of the cut tree
+WP06 deps ['WP05'] subtasks 3 profile python-pedro | title Explicit supply of Mission Types
+WP07 deps ['WP06'] subtasks 3 profile python-pedro | title Closed-world definitions and declared capabilities
+WP08 deps ['WP05'] subtasks 6 profile python-pedro | title Governed seam and the thin guidance command
+WP09 deps ['WP05'] subtasks 3 profile python-pedro | title Core command shells and step guidance from the recorded definition
+WP10 deps ['WP06', 'WP09'] subtasks 4 profile python-pedro | title In-flight Missions, the upgrade notice and the consolidated migration
+WP11 deps ['WP07', 'WP08', 'WP10'] subtasks 3 profile scribe-sally | title Documentation, release notes and stated losses
+lanes [('lane-a', ['WP01', 'WP02', 'WP03', 'WP04', 'WP05', 'WP06', 'WP07', 'WP08', 'WP09', 'WP10'], []), ('lane-b', ['WP11'], ['lane-a'])]
+events 389 Counter({'annotation': 201, 'transition': 163, 'envelope': 24, 'typed': 1})
+envelope Counter({'WPCreated': 11, 'DecisionPointOpened': 3, 'DecisionPointResolved': 3, 'MissionCreated': 1, 'SpecifyStarted': 1, 'SpecifyCompleted': 1, 'PlanStarted': 1, 'PlanCompleted': 1, 'TasksStarted': 1, 'TasksCompleted': 1})
+moves [(('in_progress', 'for_review', False), 33), (('planned', 'claimed', False), 26), (('claimed', 'in_progress', False), 26), (('for_review', 'in_review', False), 22), (('in_review', 'approved', False), 12), (('genesis', 'planned', False), 11), (('approved', 'done', False), 11), (('in_review', 'planned', True), 10), (('for_review', 'in_progress', True), 6), (('for_review', 'planned', True), 5), (('approved', 'in_progress', False), 1)]
+
+SEQUENCE (forced or non-forward moves, and notes):
+2026-12-18T05:58 WP01   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:58 WP02   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:58 WP03   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:58 WP04   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP05   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP06   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP07   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP08   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP09   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP10   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T05:59 WP11   genesis->planned actor=finalize-tasks:::system rr=None ref=- | canonical bootstrap
+2026-12-18T08:16 WP01   planned->claimed actor=claude:::implementer rr=None ref=- | 
+2026-12-18T08:16 WP01   claimed->in_progress actor=claude:::implementer rr=None ref=- | 
+2026-12-18T08:39 WP01   in_progress->for_review actor=claude::implementer-ivan:implementer rr=None ref=- | Pins committed first (b8deb0bc, base 37ebc756, extractor --check reproduces them); moves by git mv (072545f4, 139 renames); deletion set removed (bf01d585), kernel imports with charter absent, get_package_asset_root raises PackageAssetRootRetiredError; hook/pi
+2026-12-18T08:46 WP01 F for_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: for_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP01-delete-the-governance-package/review-cycle-1.md: Changes requested: restore test_generic_artifact_language_bias (surviving subject); doctor mission-type removal pending coo
+2026-12-18T08:48 WP01   planned->claimed actor=claude::implementer-ivan:implementer rr=None ref=- | 
+2026-12-18T08:48 WP01   claimed->in_progress actor=claude::implementer-ivan:implementer rr=None ref=- | 
+2026-12-18T08:54 WP01   in_progress->for_review actor=claude::implementer-ivan:implementer rr=None ref=- | Review fixes in 76a6197a: doctor mission-type removed (command, _mission_type_audit.py, its test; pinned in removed_commands.json with deleted backend); language-bias guard restored to tests/specify_cli/assets (7 passed with --noconftest; conftest charter seam
+2026-12-18T08:56 WP01   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-18T09:03 WP01   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review passed (cycle 2)
+2026-12-18T09:04 WP02   planned->claimed actor=claude::implementer-ivan:implementer rr=None ref=- | 
+2026-12-18T09:04 WP02   claimed->in_progress actor=claude::implementer-ivan:implementer rr=None ref=- | 
+2026-12-18T11:00 WP02   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP02 is ready for review. Lane: kitty/mission-core-consumes-only-01MA3P9W-lane-a, at 0625bf72. Not pushed.
+
+Tests run (lane .venv, SPEC_KITTY_TEST_DB_NAME=test_core_consumes_only_01MA3P9W_lane_a):
+
+| Command | Passed | Failed | Errors | Reds |
+|---|---|---|---
+2026-12-18T15:11 WP02 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Restamp to include de2c2e9b
+2026-12-18T15:12 WP02   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Re-submitted so the review stamp covers de2c2e9b. That commit makes review readiness refuse a Mission with no recorded definition with MISSION_DEFINITION_NOT_FOUND, with the remedy spec-kitty mission-type record. tests/agent/test_review_validation_unit.py: 11 
+2026-12-18T15:14 WP02   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-18T15:31 WP02 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP02-restore-the-execution-path/review-cycle-1.md
+2026-12-19T05:09 WP02   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T05:09 WP02   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T06:43 WP02   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP02 review cycle 1 rework is ready for review. Lane kitty/mission-core-consumes-only-01MA3P9W-lane-a; rework commits ef295285, 0a7c8ab3, ddeb2193 and the implement-test fixture commit on top. Not pushed.
+
+Issues:
+- Issue 1 (HIGH): fixtures record or supply a 
+2026-12-19T06:57 WP02 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Applying round-7 rulings after for_review (commit 0d811401)
+2026-12-19T06:59 WP02   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP02 review cycle 1 rework, plus the round-7 rulings (commit 0d811401), is ready for review. Lane kitty/mission-core-consumes-only-01MA3P9W-lane-a; rework commits ef295285, 0a7c8ab3, ddeb2193 and the implement-test fixture commit on top. Not pushed.
+
+Issues:
+-
+2026-12-19T06:59 WP02   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T07:26 WP02 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP02-restore-the-execution-path/review-cycle-2.md
+2026-12-19T07:33 WP02   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T07:33 WP02   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T07:37 WP02   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP02 review cycle 1 rework, plus the round-7 rulings (commit 0d811401), is ready for review. Lane kitty/mission-core-consumes-only-01MA3P9W-lane-a; rework commits ef295285, 0a7c8ab3, ddeb2193 and the implement-test fixture commit on top. Not pushed.
+
+Issues:
+-
+2026-12-19T07:38 WP02   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T07:41 WP02   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review passed (cycle 3): cycle-1 issues 1-4 and cycle-2 items A/B resolved and verified first-hand (bac87d72: both #4931/#4759 preservation guards pass and fail with the backup step disabled; prompt_builder mypy clean). Remaining reds in the WP02 reproduction 
+2026-12-19T07:42 WP03   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T07:42 WP03   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T09:30 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP03 done in b4be9ea4 (on 0edd2b63). FR-015: tests/invocation/test_record_only_dispatch.py, 3 passed; it fails on 37ebc756 because the CLI cannot start once charter is blocked. FR-016: tests/review/test_interim_gate_binding_fr016.py, 2 passed (fail then pass o
+2026-12-19T10:09 WP03 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Round-8 rulings: regen removal (Operator round 8, 2026-12-19) in cdcb124e. Restamping so the review range covers it.
+2026-12-19T10:10 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Lane head cdcb124e: regen removed per Operator round 8 (backend, registrar, regen-check CI job and its always-on enumerations; test_regen retired; recorded in removed_commands_post_t001.json). The help walk covers 219 paths with 0 failures. The tree matches ba
+2026-12-19T10:14 WP03   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T10:42 WP03 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP03-restore-delivery-and-tooling/review-cycle-1.md
+2026-12-19T10:49 WP03   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T10:49 WP03   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T11:59 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed in af9459e1: Contextive map drops src/glossary (check exit 0); workflow_sequence_runtime retired; control commands retargeted to status/consolidate; safety_modes drops doctor charter-packs/mission-type, golden/shim/skills/seam tests follow
+2026-12-19T12:01 WP03   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T13:06 WP03 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP03-restore-delivery-and-tooling/review-cycle-2.md
+2026-12-19T14:28 WP03   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T14:28 WP03   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T14:43 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 2 rework at a97afa02: unknown-workflow negative case repaired (non-vacuity checked by a temporary fallback); unit/test_charter.py and test_doctor_charter_packs_integrity.py retired, plus two more doctor charter-packs files (override_diagnostics, c
+2026-12-19T15:43 WP03 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Round 11: drop bundled diagram guides
+2026-12-19T15:44 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Round 11 (857ab9fc): bundled MERMAID/PLANTUML guide copies dropped from spk-practice-show-me; skill points to the Open Packs diagramming toolguides; parity test retired (removed_tests.json); declared_diffs + historical digests updated. skills/ + assets/: 642 p
+2026-12-19T15:46 WP03 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Coordinator follow-up: retired-skill test expectations, diagram README links
+2026-12-19T15:47 WP03   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Follow-up committed: test_retired_charter_skills now checks the round 9/10 retired successor names (absent from registry and global root, in the retired set); diagram READMEs name the Open Packs toolguides. skills/ + assets/: 645 passed, 4 failed + 3 errors, a
+2026-12-19T15:48 WP03   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T15:56 WP03   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review passed (cycle 3): cycle-2 items verified (unknown-workflow negative case repaired and red under a silent-fallback mutant; 4 retirements correct); rounds 10-11 and deleted-module rescan verified; render digests append-only; targeted isolated comparison v
+2026-12-19T16:03 WP04   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T16:03 WP04   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T17:26 WP04   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | T015-T019 done. Commits 937a51ab (12 migrations retired by census incl. charter_pack_cutover runs-first and 2 below-floor; helpers + doctor provenance + 3 migrate commands' backends removed; backfill-mission-type repaired to recorded definitions; upgrade provi
+2026-12-19T19:53 WP04 F for_review->in_progress actor=claude::python-pedro:implementer rr=None ref=Y | backward rewind: for_review -> in_progress: Round 12 follow-up
+2026-12-19T19:55 WP04   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Round 12 follow-up (43e26313): bare 'spec-kitty migrate' shows help, exit 0 (Windows legacy state move kept), runtime/migrate.py deleted, 3 tests retired, removal recorded under removed_behaviours in removed_commands_post_t001.json; edited retired skill/droppe
+2026-12-19T20:13 WP04   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-19T23:16 WP04   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review passed (cycle 1); findings handed to WP05/WP11 per pending-planning-notes
+2026-12-19T23:17 WP04   approved->in_progress actor=claude::reviewer-renata:implementer rr=None ref=Y | backward rewind: approved -> in_progress: <scratchpad>/wp04-restamp.md: Re-record approval with lane-head stamp; no rework
+2026-12-19T23:18 WP04   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Unchanged since the cycle-1 review (lane tip d4fc3a86); resubmitted only to re-record the approval with a lane-head stamp
+2026-12-19T23:19 WP04   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=- | move-task: for_review -> in_review
+2026-12-19T23:19 WP04   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review passed (cycle 1); findings handed to WP05/WP11 per pending-planning-notes
+2026-12-19T23:26 WP05   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-19T23:26 WP05   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T13:27 WP05   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP05 done: 102 in-matrix reds triaged (27 retired, 73 setup fixes, 0 regressions); ledger subject_retired; golden edited kind; diff-cover 94% at CI breadth. Known reds: T022(c) until WP08 (coordinator decision), 2 startup tests until WP09.
+2026-12-20T13:43 WP05 F for_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: for_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP05-qualify-the-cut/review-cycle-1.md: Changes requested: HIGH-1 gating charter acceptance scenarios drive removed commands; MEDIUM-2 format gate red (3 files)
+2026-12-20T13:44 WP05   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T13:44 WP05   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T14:11 WP05   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: charter acceptance features retired (FR-001) with JVM steps; format clean; edited declarations pinned by sha256; T023 re-run from fresh clone (0 undeclared); occurrence_map exceptions; ledger retired_by tightened; RACI legacy state test. 
+2026-12-20T14:11 WP05   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T14:21 WP05   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Cycle-2 approve. Every cycle-1 finding verified first-hand and fixed. T022(c) red only on 'Analysis report is stale: charter' (WP08). Two startup tests red (WP09). Non-blocking: base_capture --check no longer reproduces declared_diffs.json; RACI test marker is
+2026-12-20T14:22 WP06   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T14:22 WP06   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T14:52 WP06   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP06: read_supply (dir/tar.gz/zip) with unsafe-member refusal and atomic staged placement; mission-type add; init --mission-type; journey test. Attributed reds: T022(c) WP08; 2 startup tests WP09; 6 out-of-matrix init rendering tests (attribution to be confirm
+2026-12-20T14:53 WP06   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T15:05 WP06 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP06-explicit-supply-of-mission-types/review-cycle-1.md: Changes requested: B1 four mission-create golden cells red from the NOT_FOUND message change; non-blocking N1-N6
+2026-12-20T15:07 WP06   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T15:07 WP06   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T15:41 WP06   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: goldens regenerated (tests/core 1063 pass); refusals name the supply; traversal test can fail; symlinked .kittify/mission-types refused; rename race recorded as residual; retired user-global assets test retired; CLI reference updated for 
+2026-12-20T15:42 WP06   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T15:50 WP06 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP06-explicit-supply-of-mission-types/review-cycle-2.md: Changes requested: B2 completion manifest stale for WP06 commands
+2026-12-20T15:50 WP06   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T15:50 WP06   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T15:53 WP06   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 2 B2 fixed: completion manifest regenerated (only WP06's add commands and group help); freshness gate passes. Fix made by the coordinator under the python-pedro profile.
+2026-12-20T15:54 WP06   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T15:58 WP06   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Approved (cycle 3). Explicit supply (dir/.tar.gz/.zip) refuses traversal, absolute, link, device/FIFO/socket members, escaping or dir symlinks and a symlinked .kittify/mission-types with SUPPLY_UNSAFE; staged atomic placement, rollback on rename failure; dupli
+2026-12-20T15:59 WP07   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T15:59 WP07   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T18:46 WP07   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP07: closed-world reader (UNSUPPORTED_FIELD); capabilities, step guards (declared-blocking-outputs default) and artifact-only acceptance from declared steps; override tier retired under (b); research requirement kinds interim-keyed until #826; first-run accep
+2026-12-20T18:47 WP07   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T19:02 WP07 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP07-closed-world-definitions-and-declared-capabilities/review-cycle-1.md: Changes requested: HIGH next --result crashes on an unreadable recorded definition; MEDIUM-HIGH declare
+2026-12-20T19:03 WP07   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T19:03 WP07   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T19:23 WP07   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: next refuses unreadable definitions with their code; declared blocking outputs checked in addition to guards (software-dev unchanged, 2048-case comparison); interim gate refuses any definition error even with --force.
+2026-12-20T19:24 WP07   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T19:34 WP07 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP07-closed-world-definitions-and-declared-capabilities/review-cycle-2.md: Changes requested: GUARD_COVERS claims more than the tasks-family guards check, hiding declared blockin
+2026-12-20T19:35 WP07   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T19:35 WP07   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T19:52 WP07   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 2 fixed: per-step cover sets match each guard exactly, with per-pattern tests; research gathering regression (from the switch to recorded definitions) fixed to the declared register path.
+2026-12-20T19:53 WP07   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T20:01 WP07   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Review cycle 3 approved (lane d45d7586eb). Verified: closed-world reader (top/step/on-demand refusals, substeps carried, provenance accepted, six pinned definitions load); FR-014 capabilities from declared steps; step-keyed guards with declared blocking output
+2026-12-20T20:02 WP08   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T20:02 WP08   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T21:40 WP08   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP08: provider seam aligned with #8334 (ported), one consultation per operation, agent profile show via the client, analysis staleness no longer keyed on incumbent charter files, dispatch --dry-run/--brief retired. Owned red: mypy import-not-found for openkitt
+2026-12-20T21:41 WP08   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T22:04 WP08 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP08-governed-seam-and-incumbent-governance-refusal/review-cycle-1.md: Changes requested: B1 two new tests depend on the Charter client being absent
+2026-12-20T22:17 WP08   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T22:17 WP08   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T22:20 WP08   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: client-missing tests no longer depend on the environment; claim-binding tests now exercise the claim; fmt: skip removed; six tests/docs reds from WP01/WP03 fixed or retired. Disclosure: the rework commits (6999bd2e18..b040a6c0b3) were mad
+2026-12-20T22:25 WP08 F for_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: for_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP08-governed-seam-and-incumbent-governance-refusal/review-cycle-2.md: Changes requested: B2 ADR text edited (do_not_change)
+2026-12-20T22:25 WP08   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T22:25 WP08   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T22:29 WP08   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 2 B2 fixed by the coordinator: ADR hunks reverted (do_not_change), the three dead links recorded in site/link-debt.json; manifest test docstring corrected.
+2026-12-20T22:31 WP08   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-20T22:32 WP08   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Approved after 3 review cycles (reviewer-renata). #8334 port is faithful: 16 cherry-picks with -x; differences from main are only this Mission's removals plus three kept additions (one consultation per operation, the analyze no-provider line, read_profile via 
+2026-12-20T22:33 WP09   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-20T22:33 WP09   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T05:58 WP09   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP09: Core's seven step shells rendered for every agent, startup refresh restored, status/consolidate reworded with the rc8 ownership proof accepting the released text (Operator); all WP09-attributed reds green; three further reds from WP01/WP03/WP08 fixed. Kn
+2026-12-21T05:59 WP09   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-21T06:15 WP09   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Approved: 7 shells parse, no step-prompt prose, complementary routes consistent with 19 Dec; no charter shell (R-6). Rendering/startup refresh restored to base semantics. Released wrapper text verified against v3.2.0rc44 (byte-identical render) and rc5-rc9 sou
+2026-12-21T06:16 WP10   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T06:16 WP10   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T07:32 WP10   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP10: 4.0.0 with re-pinned install diffs; consolidated migration removing only manifest-proven unchanged copies; in-flight gate with wait/salvage and mission-type record; existence-only notice; salvage fixed for coordination topology; frozen template trees ret
+2026-12-21T07:45 WP10 F for_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: for_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP10-in-flight-missions-and-consolidated-migration/review-cycle-1.md: Changes requested: in-flight stop misses Missions on their own branch; profile removal not limited to profi
+2026-12-21T07:46 WP10   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T07:46 WP10   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T07:59 WP10   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: in-flight stop finds Missions on their own branch; profile removal limited to profile locations; charter skill record kept for other clones; LOWs; WP02's live-identity scan red fixed.
+2026-12-21T08:00 WP10   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-21T08:04 WP10   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Cycle 2 approved (92e9dd828f). HIGH fixed: the in-flight stop scans refs/heads/kitty/mission-* from branch tips without a checkout. A real rc9 topic-branch Mission now exits 1 with UPGRADE_IN_FLIGHT_MISSIONS, and record from main names the branch. Profile remo
+2026-12-21T08:06 WP11   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T08:06 WP11   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T08:45 WP11   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | WP11: upgrade how-to, changelog fragments (two earlier fragments corrected), AGENTS/README/packs docs, retired pages marked in place, stated losses and interim limitations, notice wording corrected.
+2026-12-21T08:54 WP11 F for_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: for_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP11-documentation-and-stated-losses/review-cycle-1.md: Changes requested: live pages still send users/agents to removed commands (upgrade-floor, retrospective loop, make sync-p
+2026-12-21T08:54 WP11   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T08:54 WP11   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T09:00 WP11   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 1 fixed: live pages no longer send users to removed commands; changelog gaps filled; implementation map and how-to corrected; notice GUIDE is the published URL; mission-type-flag-deprecation kept active (a live warning links to it), removed-comman
+2026-12-21T09:01 WP11   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-21T09:04 WP11 F in_review->planned actor=claude::reviewer-renata:reviewer rr=changes_requested ref=Y | backward rewind: in_review -> planned: review-cycle://core-consumes-only-01MA3P9W/WP11-documentation-and-stated-losses/review-cycle-2.md: Changes requested: notice GUIDE .html URL will 404; site serves directory URLs
+2026-12-21T09:04 WP11   planned->claimed actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T09:04 WP11   claimed->in_progress actor=claude::python-pedro:implementer rr=None ref=- | 
+2026-12-21T09:07 WP11   in_progress->for_review actor=claude::python-pedro:implementer rr=None ref=- | Review cycle 2 fixed by the coordinator: notice GUIDE uses the published directory URL (572090f1b5).
+2026-12-21T09:08 WP11   for_review->in_review actor=claude::reviewer-renata:reviewer rr=None ref=Y | Started review via action command
+2026-12-21T09:09 WP11   in_review->approved actor=claude::reviewer-renata:reviewer rr=approved ref=Y | Cycle 3 approved by reviewer-renata. The cycle-2 blocker is fixed: incumbent_notice.GUIDE is now the directory URL /spec-kitty/guides/how-to/installation/upgrade-to-4-0/; the site publishes directory routes, and .html routes are only redirect stubs for pages i
+2026-12-21T09:38 WP01   approved->done actor=merge:::system rr=None ref=- | Merged WP01 into feat/core-consumes-only
+2026-12-21T09:39 WP02   approved->done actor=merge:::system rr=None ref=- | Merged WP02 into feat/core-consumes-only
+2026-12-21T09:39 WP03   approved->done actor=merge:::system rr=None ref=- | Merged WP03 into feat/core-consumes-only
+2026-12-21T09:39 WP04   approved->done actor=merge:::system rr=None ref=- | Merged WP04 into feat/core-consumes-only
+2026-12-21T09:39 WP05   approved->done actor=merge:::system rr=None ref=- | Merged WP05 into feat/core-consumes-only
+2026-12-21T09:39 WP06   approved->done actor=merge:::system rr=None ref=- | Merged WP06 into feat/core-consumes-only
+2026-12-21T09:39 WP07   approved->done actor=merge:::system rr=None ref=- | Merged WP07 into feat/core-consumes-only
+2026-12-21T09:40 WP08   approved->done actor=merge:::system rr=None ref=- | Merged WP08 into feat/core-consumes-only
+2026-12-21T09:40 WP09   approved->done actor=merge:::system rr=None ref=- | Merged WP09 into feat/core-consumes-only
+2026-12-21T09:40 WP10   approved->done actor=merge:::system rr=None ref=- | Merged WP10 into feat/core-consumes-only
+2026-12-21T09:40 WP11   approved->done actor=merge:::system rr=None ref=- | Merged WP11 into feat/core-consumes-only

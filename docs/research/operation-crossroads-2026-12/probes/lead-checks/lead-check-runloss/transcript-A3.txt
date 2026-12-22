@@ -1,0 +1,158 @@
+
+### A, continued: replay with nothing rewritten (the first-pass outputs are in the clone)
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "design",
+  "timestamp": "2026-12-21T21:38:59.587685+00:00",
+  "action": "design",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-design.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "design",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "fieldwork",
+  "timestamp": "2026-12-21T21:39:02.082202+00:00",
+  "action": "fieldwork",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-fieldwork.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "fieldwork",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "step",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "report",
+  "timestamp": "2026-12-21T21:39:04.917752+00:00",
+  "action": "report",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/../home/.spec-kitty/spec-kitty-prompts/4f0c82040c3ab8fd/spec-kitty-next-claude:m:p-study-01MAD8K9-report.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": "report",
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --agent claude:m:p --mission study-01MAD8K9 --result success --json
+{
+  "kind": "terminal",
+  "agent": "claude:m:p",
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T21:39:08.147619+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "All mission steps completed",
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "recorded",
+    "mission_path": "/tmp/claude-0/s/766853066813/scratchpad/crossroads/post-merge/lead-check-runloss/clone2/kitty-specs/study-01MAD8K9/mission-type"
+  },
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": null,
+  "is_query": false,
+  "preview_step": null
+}
+[exit=0]
+
+$ spec-kitty next --mission study-01MAD8K9 --json
+{
+  "kind": "query",
+  "agent": null,
+  "mission_slug": "study-01MAD8K9",
+  "mission_number": "",
+  "mission_type": "field-survey",
+  "mission": "field-survey",
+  "mission_state": "done",
+  "timestamp": "2026-12-21T21:39:10.819999+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {},
+  "run_id": "42892a2b2fd445e98f181e68d0cfc809",
+  "step_id": null,
+  "is_query": true,
+  "preview_step": null,
+  "next_command": "spec-kitty accept --mission study-01MAD8K9"
+}
+
+$ git status --short; grep -c MissionNextInvoked
+ M kitty-specs/study-01MAD8K9/status.events.jsonl
+?? kitty-ops/lifecycle/01MAD8NFA14BPSWA1SWMX1SEF5.json
+?? kitty-ops/lifecycle/01MAD8NFJ9QG6GR1TJFRYVDVEG.json
+?? kitty-ops/lifecycle/01MAD8P99HQ89YJD5K6JHVNGFH.json
+?? kitty-ops/lifecycle/01MAD8P9MJBCE7JJQ48CM64WYZ.json
+?? kitty-ops/lifecycle/01MAD8PBVKNQWKBG57SJ355R69.json
+?? kitty-ops/lifecycle/01MAD8PC54X16RMPCPE5YBY91Y.json
+?? kitty-ops/lifecycle/01MAD8PEGYSV78QY6431A5FKQZ.json
+?? kitty-ops/lifecycle/01MAD8PEVS8BM85AV2A8A8C6D8.json
+?? kitty-ops/lifecycle/01MAD8PHQDA3VHQ62XRGQT3Q16.json
+?? kitty-specs/study-01MAD8K9/retrospective.yaml
+11

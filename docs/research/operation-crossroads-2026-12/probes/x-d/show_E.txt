@@ -1,0 +1,335 @@
+
+######## E1 tests/specify_cli/coordination/test_phantom_fanout.py::::test_coord_fallback_holds_lock_through_commit_and_restore_but_not_fanout
+DOC: FR-008 / SC-002: the coord fallback arm announces only committed events.
+
+Mission ``fsm-write-path-integrity-01M1TZV6`` (WP06, T031/T032/T036/T039).
+
+``_fallback_emit_single._coord`` and ``_fallback_emit_batch._coord``
+(``coordination/status_transition.py``) write a coord-topology mission's
+transition through the flat shell on the coord worktree and then commit it
+with ``_commit_status_artifacts_to_coord``. Before this mission the flat
+shell's st
+  I from pathlib import Path
+  I from typing import Any
+  I import pytest
+  I from specify_cli.coordination import status_transition as st
+  I from tests.specify_cli.coordination.test_status_transition import COORD_BRANCH, MID8, MISSION_DIRNAME, MISSION_ID, MISSION_SLUG, _git, _request, _seed_planned_on_coord
+  H def repo(tmp_path: Path) -> Path:
+        """The sibling module's coord-topology mission repo (same meta, same coord branch)."""
+        repo_root = tmp_path / "repo"
+        repo_root.mkdir()
+        _git(repo_root, "init", "-q", "-b", "main")
+        _git(repo_root, "config", "user.email", "t@example.invalid")
+        _git(repo_root, "config", "user.name", "Test")
+        _git(repo_root, "config", "commit.gpgsign", "false")
+        feature_dir = repo_root / "kitty-specs" / MISSION_DIRNAME
+        feature_dir.mkdir(parents=True)
+        meta = {"mission_slug": MISSION_SLUG, "mission_id": MISSION_ID, "mid8": MID8, "coordination_branch": COORD_BRANCH}
+        (feature_dir / "meta.json").write_text(json.dumps(meta) + "\n", encoding="utf-8")
+        _git(repo_root, "add", "kitty-specs")
+        _git(repo_root, "commit", "-q", "-m", "seed mission")
+        _git(repo_root, "branch", COORD_BRANCH)
+        return repo_root
+  H def _force_fallback_path(monkeypatch: pytest.MonkeyPatch) -> None:
+        """Take the ``_transaction_topology_available`` False arm (FR-004 row 7)."""
+        monkeypatch.setattr(st, "_transaction_topology_available", lambda *_args, **_kwargs: False)
+  H def _emit_single(repo_root: Path) -> None:
+        st.emit_status_transition_transactional(_request(repo_root))
+@pytest.mark.parametrize("commit_fails", [False, True])
+def test_coord_fallback_holds_lock_through_commit_and_restore_but_not_fanout(
+    repo: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    commit_fails: bool,
+) -> None:
+    from specify_cli.status.locking import _get_thread_locks, feature_status_lock_path
+
+    _seed_planned_on_coord(repo)
+    _force_fallback_path(monkeypatch)
+    key = str(feature_status_lock_path(repo, MISSION_DIRNAME))
+    real_commit = st._commit_status_artifacts_to_coord
+    real_restore = st._restore_coord_status_artifacts
+    restored: list[bool] = []
+    announced: list[bool] = []
+
+    def commit(**kwargs: Any) -> None:
+        assert key in _get_thread_locks(), "commit escaped the mission status lock"
+        if commit_fails:
+            raise RuntimeError("injected commit failure")
+        real_commit(**kwargs)
+
+    def restore(*args: Any, **kwargs: Any) -> Any:
+        assert key in _get_thread_locks(), "rollback escaped the mission status lock"
+        restored.append(True)
+        return real_restore(*args, **kwargs)
+
+    def fanout(*args: Any, **kwargs: Any) -> None:
+        assert key not in _get_thread_locks(), "outbound I/O holds the mission status lock"
+        announced.append(True)
+
+    monkeypatch.setattr(st, "_commit_status_artifacts_to_coord", commit)
+    monkeypatch.setattr(st, "_restore_coord_status_artifacts", restore)
+    monkeypatch.setattr(st._emit, "_status_fan_out", fanout)
+    if commit_fails:
+        with pytest.raises(RuntimeError, match="injected commit failure"):
+            _emit_single(repo)
+        assert restored == [True] and announced == []
+    else:
+        _emit_single(repo)
+        assert restored == [] and announced == [True]
+
+######## E2 tests/specify_cli/events/test_sanitizer.py::::test_pii_and_timestamps_stripped_together
+DOC: Tests for specify_cli.events.sanitizer.sanitize_event_for_log.
+
+Coverage targets:
+  - T004: PII field removal (parametrized per field, nested, mutation check,
+          preserved fields)
+  - T005: Session timestamp replacement edge cases
+  I from specify_cli.events.sanitizer import sanitize_event_for_log
+def test_pii_and_timestamps_stripped_together() -> None:
+    """PII removal and timestamp replacement operate correctly in combination."""
+    # canonical-producer-exempt: #1198 -- sanitizer unit test must exercise raw envelope input.
+    envelope = {
+        "event_type": "DecisionInputRequested",
+        "machine_name": "dev-mbp",
+        "session_started_at": "2026-06-01T07:00:00Z",
+        "session_ended_at": "2026-06-01T07:01:00Z",
+        "payload": {
+            "workspace_path": "/Users/tester/project",
+            "question": "Which strategy?",
+        },
+    }
+    result = sanitize_event_for_log(envelope)
+    assert "machine_name" not in result
+    assert "session_started_at" not in result
+    assert "session_ended_at" not in result
+    assert result["session_duration_s"] == 60
+    assert "workspace_path" not in result["payload"]
+    assert result["payload"]["question"] == "Which strategy?"
+    assert result["event_type"] == "DecisionInputRequested"
+
+######## E3 tests/status/test_read_events_tolerates_decision_events.py::::test_read_events_still_raises_on_malformed_lane_event
+DOC: Regression tests for FR-010: read_events tolerates non-lane-transition events.
+
+The status event log (`status.events.jsonl`) is shared by two cooperating
+subsystems with incompatible schemas:
+
+- The status emitter writes lane-transition events (carrying ``wp_id``,
+  ``from_lane``, ``to_lane``).
+- The Decision Moment Protocol writes mission-level events
+  (``DecisionPointOpened``, ``DecisionPointResolved``,
+  ``DecisionPointDeferred``, ``DecisionP
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.status.store import StoreError, read_events
+  H def _write_events_jsonl(feature_dir: Path, events: list[dict[str, Any]]) -> None:
+        feature_dir.mkdir(parents=True, exist_ok=True)
+        events_path = feature_dir / "status.events.jsonl"
+        events_path.write_text(
+            "\n".join(json.dumps(e, sort_keys=True) for e in events) + "\n",
+            encoding="utf-8",
+        )
+  H def _make_lane_event(event_id: str, wp_id: str, to_lane: str = "claimed") -> dict[str, Any]:
+        return {
+            "event_id": event_id,
+            "mission_slug": "demo",
+            "wp_id": wp_id,
+            "from_lane": "planned",
+            "to_lane": to_lane,
+            "at": "2026-04-27T12:00:00+00:00",
+            "actor": "test",
+            "force": False,
+            "execution_mode": "worktree",
+        }
+def test_read_events_still_raises_on_malformed_lane_event(tmp_path: Path) -> None:
+    """A lane-transition event with a bad from_lane MUST still raise.
+
+    Pins the discriminator choice (event_type PRESENCE, not wp_id ABSENCE).
+    A future regression to ``if "wp_id" not in obj: continue`` would silently
+    swallow this malformed lane event instead of preserving the existing
+    fail-loud contract for malformed lane fields.
+    """
+    feature_dir = tmp_path / "feature"
+
+    # has wp_id (so passes the event_type-presence guard) but bad lane name
+    bad = _make_lane_event("01EVT0005", "WP03")
+    bad["from_lane"] = "not_a_lane"
+    _write_events_jsonl(feature_dir, [bad])
+
+    with pytest.raises(StoreError, match="Invalid event structure on line 1"):
+        read_events(feature_dir)
+
+######## E4 tests/status/test_emit.py::TestPhase1CompatibilityBridge::test_lane_mirror_disabled_on_invalid_meta
+DOC: Tests for the status emit orchestration pipeline.
+
+Covers the full emit_status_transition pipeline, _status_fan_out,
+TransitionError, force transitions, done-evidence contracts,
+alias resolution, and pipeline ordering guarantees.
+  I import json
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.status.emit import TransitionError, _build_done_evidence, _derive_from_lane, _find_wp_file, _legacy_alias_collapses_to_current_lane, _legacy_lane_mirror_enabled, _load_mission_id, _mi
+  H def feature_dir(tmp_path: Path) -> Path:
+        """Create a minimal feature directory for tests."""
+        fd = tmp_path / "kitty-specs" / "034-test-feature"
+        fd.mkdir(parents=True)
+        return fd
+    def test_lane_mirror_disabled_on_invalid_meta(
+        self,
+        feature_dir: Path,
+        caplog: pytest.LogCaptureFixture,
+    ) -> None:
+        # Write malformed JSON to meta.json — observable contract: returns False
+        # and logs a warning about the invalid file (not a call-graph assertion).
+        (feature_dir / "meta.json").write_text("{bad json", encoding="utf-8")
+
+        with caplog.at_level("WARNING"):
+            assert _legacy_lane_mirror_enabled(feature_dir) is False
+
+        assert "Invalid meta.json" in caplog.text
+
+######## E5 tests/coordination/test_event_prefix.py::TestMergedLogBytes::test_carry_tail_appends_root_tail_byte_faithful
+DOC: Pure prefix/fork classifier tests (mission coord-artifact-single-home-01M3V4BE, WP03 T013).
+
+No git, no filesystem -- pure over event-id sequences, matching
+``src/specify_cli/coordination/event_prefix.py``'s own contract.
+  I from specify_cli.coordination.event_prefix import DuplicateEventIdError, MalformedEventLogLineError, PrefixVerdict, classify_prefix, event_ids_of, merged_log_bytes, non_blank_lines_of
+  H def _row(event_id: str) -> str:
+        return f'{{"event_id": "{event_id}"}}\n'
+    def test_carry_tail_appends_root_tail_byte_faithful(self) -> None:
+        root_lines = (_row("a"), _row("b"), _row("c"))
+        coord_lines = (_row("a"),)
+        verdict = classify_prefix(("a", "b", "c"), ("a",))
+        merged = merged_log_bytes(root_lines, coord_lines, verdict)
+        assert merged == (_row("a") + _row("b") + _row("c")).encode("utf-8")
+
+######## E6 tests/specify_cli/events/test_decision_log.py::TestDelegation::test_next_step_auto_completed_delegated
+DOC: Tests for DecisionGitLog.
+
+Covers delegation of every emit method to the inner emitter, the decisions-file
+path the wrap resolves, and the mission-slug traversal guard. The decision-event
+writes and commits it used to make were retired with the runtime decision-input
+mechanism (ruling (c), 20 December 2026).
+  I from pathlib import Path
+  I from unittest.mock import MagicMock
+  I from spec_kitty_events.mission_next import MissionRunCompletedPayload, MissionRunStartedPayload, NextStepAutoCompletedPayload, NextStepIssuedPayload
+  H def _make_log(
+        tmp_path: Path,
+        *,
+        inner: Any | None = None,
+        mission_slug: str = "my-mission",
+        destination_ref: str = "kitty/mission-my-mission",
+    ) -> DecisionGitLog:
+        return DecisionGitLog(
+            repo_root=tmp_path,
+            worktree_root=tmp_path,
+            destination_ref=destination_ref,
+            mission_slug=mission_slug,
+            mission_dir=tmp_path / "kitty-specs" / mission_slug,
+            inner=inner or NullEmitter(),
+        )
+    def test_next_step_auto_completed_delegated(self, tmp_path: Path) -> None:
+        inner = self._make_tracking_inner()
+        log = _make_log(tmp_path, inner=inner)
+        payload = MagicMock(spec=NextStepAutoCompletedPayload)
+        log.emit_next_step_auto_completed(payload)
+        inner.emit_next_step_auto_completed.assert_called_once_with(payload)
+
+######## E7 tests/coordination/test_coord_seed.py::::test_lock_reentrancy_no_deadlock
+DOC: Red-first state-matrix tests for the write-location core (mission coord-artifact-single-home-01M3V4BE, WP03).
+
+See ``contracts/write-location-accessor.md`` / ``contracts/seed.md``. Fixtures
+come from the shared harness (``tests/_factories/coord_mission.py``, WP02).
+  I from pathlib import Path
+  I from mission_runtime import ActionContextError, Establishment, MissionArtifactKind, MissionTopology, TopologySurface, placement_seam
+  I from specify_cli.coordination.coord_seed import COORD_SEED_TRAILER, CoordBranchUndeclaredAndAbsent, CoordSeedForkRefused, _walk_root_coord_relpaths, establish_coord_write_location
+  I from specify_cli.status.locking import FeatureStatusLockTimeoutError, feature_status_lock
+  I from tests._factories.coord_mission import COORD_TOPOLOGIES, CoordMission, event_ids, index_entry_ids, make_coord_mission, make_fork_fixture, make_prefix_coord_mission
+def test_lock_reentrancy_no_deadlock(tmp_path: Path) -> None:
+    coord = make_prefix_coord_mission(tmp_path, MissionTopology.COORD, worktree="empty")
+
+    with feature_status_lock(coord.repo_root, coord.mission_dir_name, timeout=5.0):
+        location = establish_coord_write_location(coord.repo_root, coord.mission_dir_name, MissionArtifactKind.STATUS_STATE, owned=None)
+
+    assert location.establishment is Establishment.SEEDED
+
+######## E8 tests/status/test_emit.py::TestReasonGuard::test_in_progress_to_planned_requires_reason
+DOC: Tests for the status emit orchestration pipeline.
+
+Covers the full emit_status_transition pipeline, _status_fan_out,
+TransitionError, force transitions, done-evidence contracts,
+alias resolution, and pipeline ordering guarantees.
+  I from pathlib import Path
+  I import pytest
+  I from specify_cli.status.emit import TransitionError, _build_done_evidence, _derive_from_lane, _find_wp_file, _legacy_alias_collapses_to_current_lane, _legacy_lane_mirror_enabled, _load_mission_id, _mi
+  I from specify_cli.status.models import DoneEvidence, Lane, ReviewResult, StatusEvent, TransitionRequest, WPInnerStateDelta
+  I from tests.status.conftest import seed_wp_to_planned as _seed_planned
+  H def feature_dir(tmp_path: Path) -> Path:
+        """Create a minimal feature directory for tests."""
+        fd = tmp_path / "kitty-specs" / "034-test-feature"
+        fd.mkdir(parents=True)
+        return fd
+    def test_in_progress_to_planned_requires_reason(self, feature_dir: Path):
+        """in_progress -> planned without reason is rejected."""
+        _seed_planned(feature_dir, "WP01", slug="034-test")
+        emit_status_transition(
+            TransitionRequest(
+                feature_dir=feature_dir,
+                mission_slug="034-test",
+                wp_id="WP01",
+                to_lane="claimed",
+                actor="a",
+            )
+        )
+        emit_status_transition(
+            TransitionRequest(
+                feature_dir=feature_dir,
+                mission_slug="034-test",
+                wp_id="WP01",
+                to_lane="in_progress",
+                actor="a",
+            )
+        )
+
+        with pytest.raises(TransitionError, match="reason"):
+            emit_status_transition(
+                TransitionRequest(
+                    feature_dir=feature_dir,
+                    mission_slug="034-test",
+                    wp_id="WP01",
+                    to_lane="planned",
+                    actor="a",
+                )
+            )
+
+######## E9 tests/coordination/test_commit_outcome_consumer_pin.py::::test_every_helper_consumer_still_calls_its_surface_helper
+DOC: Pin the commit-outcome consumer list (WP20 / T110, FR-007, ``contracts/commit-outcome.md`` rule 6).
+
+Rule 6: "Every consumer renders through ``render_commit_outcome`` (text) or
+``commit_outcome_payload`` (JSON). No consumer formats surface outcomes by hand.
+A test pins the consumer list from research D8." The masking defects (#5513,
+#5501) lived in the shared contract, so this pin keeps a consumer from drifting
+back to hand-formatting, or from qu
+  H def _helper_caller_violations(callers: tuple[tuple[str, str, str], ...], repo_root: Path = _REPO_ROOT) -> list[_ConsumerViolation]:
+        violations: list[_ConsumerViolation] = []
+        for rel_path, qualname, helper in callers:
+            tree = parse_source(read_source(repo_root / rel_path), display=rel_path)
+            function = _find_function(tree, qualname)
+            if function is None:
+                violations.append(_ConsumerViolation(rel_path, qualname, "no single live definition"))
+            elif helper not in _called_names(function):
+                violations.append(_ConsumerViolation(rel_path, qualname, f"does not call its surface helper {helper}()"))
+        return violations
+def test_every_helper_consumer_still_calls_its_surface_helper() -> None:
+    violations = _helper_caller_violations(_HELPER_CALLERS)
+    assert not violations, "\n".join(v.describe() for v in violations)
+
+######## E10 tests/coordination/test_disposable_residue.py::::test_checkout_role_with_an_unreadable_registry_is_the_strictest
+DOC: Context-aware disposability: ``ResidueContext`` / ``_is_disposable_residue`` / ``_checkout_role_for`` (#5965 / #5966).
+  I from pathlib import Path
+  I from specify_cli.coordination.coherence import CheckoutRole, ResidueContext, _checkout_role_for, _is_disposable_residue
+@pytest.mark.git_repo
+def test_checkout_role_with_an_unreadable_registry_is_the_strictest(tmp_path: Path) -> None:
+    not_a_repo = tmp_path / "plain"
+    (not_a_repo / ".worktrees" / "x-lane-a").mkdir(parents=True)
+
+    assert _checkout_role_for(not_a_repo, not_a_repo / ".worktrees" / "x-lane-a") is CheckoutRole.COORDINATION
