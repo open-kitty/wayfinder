@@ -167,15 +167,20 @@ None blocks anything.
    lines of test for each line of source, 278 gate files, commits rising
    sixfold in six months. This research did not study it. Is that a question
    you want asked?
-2. **A term.** The commission lists "Assurance-Induced Retention" among
-   Common Ground phenomena. It is not in Wayfinder, and after review nothing
-   here shows retention caused by assurance. Should it stay the commission's
-   phrase?
+2. **A term.** *Answered.* The commission lists "Assurance-Induced
+   Retention" among Common Ground phenomena, and it was not in Wayfinder.
+   The Operator asked for a catalogue entry, as relayed by the dispatcher on
+   22 December. It is added as
+   [CG-MEC-019](../common-ground/mechanisms-and-models.md#cg-mec-019-assurance-induced-retention),
+   a hypothesis: the ask preceded the opposed review, after which nothing
+   here shows retention caused by assurance, and the entry carries that
+   counter-evidence. Whether it should stay a hypothesis is yours.
 3. **The catalogue.** Should this history be entered as evidence on the
    existing Common Ground entries it bears on
    ([list](./explanations.md#proposals))?
-4. **Two guarantees.** Two deleted behavioural gates held guarantees that
-   were not looked for in Charter. Is that check wanted?
+4. **Two guarantees.** *Answered, as relayed.* Two deleted behavioural
+   gates held guarantees that were not looked for in Charter. The dispatcher
+   relays that the Operator asked for a question to be filed with Charter.
 
 ## How the work was done and checked
 

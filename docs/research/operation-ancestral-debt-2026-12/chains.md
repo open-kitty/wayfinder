@@ -526,9 +526,11 @@ Structural ossification fits the 21 arrangement gates only where the
 arrangement was incidental. Inverted assurance
 ([CG-PAT-013](../common-ground/patterns-and-anti-patterns.md#cg-pat-013-inverted-assurance))
 is not established: every traced gate answered a filed defect or a stated
-plan. The commission's phrase "assurance-induced retention" is not a
-catalogue term, and nothing here was shown to have been retained because of
-its assurance.
+plan. Assurance-induced retention
+([CG-MEC-019](../common-ground/mechanisms-and-models.md#cg-mec-019-assurance-induced-retention),
+added with this research on the Operator's ask) names the hypothesis that
+assurance deters removal; the recipe quoted above is its condition, and
+nothing here was shown to have been retained because of its assurance.
 
 ## 4. The count floor
 

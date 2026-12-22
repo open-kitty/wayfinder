@@ -208,7 +208,9 @@ gates was not measured, so the cost has no denominator.
 *Existing entries:* incidental-verification rigidity (CG-MEC-017) fits the
 surviving gates that failed although the behaviour they guard was unchanged;
 it does not fit the 49 gates deleted with their subject. Assurance debt fits
-the floors and hand-kept lists.
+the floors and hand-kept lists. Assurance-induced retention (CG-MEC-019,
+added with this research on the Operator's ask) names the hypothesis; its
+outcome, retention, is not shown here.
 *Refutable?* By proportion: if this package had cost more in tests and gates
 than the tree's average, the explanation would gain weight. It cost less.
 
@@ -383,14 +385,19 @@ enforcement.
    the October charter work does not); CG-MEC-001 (the glossary's eight
    homes); CG-PRA-001 (chain 7 as a worked case, with what it does not
    show).
-2. **A question of vocabulary.** The commission names "Assurance-Induced
-   Retention" among Common Ground phenomena. It is not in Wayfinder at
-   `a2c93a2`, and this research did not coin it. After the opposed review
-   its evidence is weaker than first drafted: nothing here was shown to have
-   been retained because of assurance. What is evidenced is friction when
-   deleting (explanation 4), which CG-MEC-017 already covers in part.
+2. **A question of vocabulary, answered.** The commission names
+   "Assurance-Induced Retention" among Common Ground phenomena. It was not
+   in Wayfinder at `a2c93a2`, and this research did not coin it. The
+   Operator asked for a catalogue entry (as relayed by the dispatcher on
+   22 December), and it is added as
+   [CG-MEC-019](../common-ground/mechanisms-and-models.md#cg-mec-019-assurance-induced-retention),
+   a hypothesis. The ask was made on the first draft. After the opposed
+   review the evidence is weaker: nothing here was shown to have been
+   retained because of assurance; what is evidenced is friction when
+   deleting (explanation 4). The entry says so.
 3. **The two guarantees** in the open points were not looked for in Charter.
-   That check is small and was outside this commission.
+   That check is small and was outside this commission. The dispatcher
+   relays that the Operator asked for a question to be filed with Charter.
 4. **For the lifecycle provision and definition-driven execution work**,
    relayed through the dispatcher and not sent to implementing sessions, as
    history and not as criteria. In chain 5, fields of the first definition
@@ -402,8 +409,9 @@ enforcement.
 5. **For Operation Shattered Glass.** Nothing to reopen. The Operator's note
    of 21 December on Core issue 8399 already says "the referenced tactics"
    are to be "revisited alongside" the charter amendment. The same recipe text is in Open
-   Packs' foundation pack at `c29d6da`, which is noted here only so that the
-   two are not revisited apart.
+   Packs' foundation pack at `c29d6da`; the dispatcher relays that the
+   Operator asked for it to be fixed there now, and that the residues of
+   chain 2 go to Core issue 8399.
 
 ## Relation to existing research
 
@@ -418,7 +426,7 @@ enforcement.
 | [Clockwork](../operation-clockwork-2026-12/README.md) archaeology | "How it came to be so was not read": chain 5 reads it. Its two readings of the removed definition-driven layers stay open |
 | [Crossroads](../operation-crossroads-2026-12/README.md) | Its reading of the removal record as "a good *index*" is confirmed with the record's fields and counts |
 | [Loose Ends](../operation-loose-ends-2026-12/README.md) | A second retirement history of the same kind |
-| [Common Ground](../common-ground/README.md) | Terms reused as catalogued. "Assurance boundary mismatch" is held by existing entries (nearest CG-PRA-002 and CG-PAT-013) and is not evidenced further here. "Administrative Reality Substitution" remains an uncatalogued lead and is not evidenced here either (below) |
+| [Common Ground](../common-ground/README.md) | Terms reused as catalogued. One entry is added on the Operator's ask, CG-MEC-019, as a hypothesis with its counter-evidence. "Assurance boundary mismatch" is held by existing entries (nearest CG-PRA-002 and CG-PAT-013) and is not evidenced further here. "Administrative Reality Substitution" remains an uncatalogued lead and is not evidenced here either (below) |
 
 **Administrative records.** The commission asks whether administrative
 records outlived their utility. This was counted and not assessed. At the
