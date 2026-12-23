@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-23T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-23 | [Operation Afterimage: the retirement commission and dispositions Q1 to Q10, as relayed](./architect-commission-2026-12-23-afterimage-retirement.md) | Given by the Architect and the Operator and relayed by the Root Dispatcher: the confirmed dispositions of Afterimage's Q1 to Q10 (no implicit default Mission Type in Core; capabilities invoked as the authored definition says; review independence not inferred from self-stated profiles; silent mutation of a recorded definition refused; admissibility without silent discard; governed projects consume Charter's definitions with no competing local authority; no dependence on rc9's home layout; the legacy profile manifest kept only while a migration needs it; retrospectives decided by definition and governance; the `.kittify/AGENTS.md` scaffold retired), and the commission to retire what Afterimage found in five slices. No first-hand confirmation of the individual dispositions |
 | 2026-12-22 | [Charter supplies the Mission Type definition: the Architect's direction, as recorded on a pull request](./architect-direction-2026-12-22-charter-supplies-the-definition.md) | Given as Architect in the session landing pull request 142 and quoted in its landing comment: Core's copy of the definition is to be removed and Charter supplies the Mission Type definition under the published contract. Stated as intuitive; direction, not a decision record; how and when is left open |
 | 2026-12-22 | [Wayfinder's labels: the Operator's answers, as relayed](./operator-answers-2026-12-22-wayfinder-labels.md) | The Operator's decisions on repository upkeep, not architectural direction: the shared label taxonomy covers Wayfinder; kinds map onto the native types Task and Feature; `area:` stays and no `domain:` label is adopted; the `triage:` set is trimmed; `duplicate` stays retired |
 | 2026-12-22 | [Lifecycle outcomes and executable capabilities: the Architect's ruling](./architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md) | Given first-hand to the Custodian Lab dispatcher and relayed by it; confirmed first-hand by the Operator: lifecycle definitions may declare optional, author-defined terminal outcome identifiers, with no universal vocabulary; existing template, asset and guard kinds are recovered before new ones; Core's methodology-neutral primitives are invoked only by the authored definition; trust and execution-authority decisions stay in force. Answers Charter ADR-0089 decision 12 and its question 3 in direction |
