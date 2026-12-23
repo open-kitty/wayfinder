@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-23T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -46,6 +46,7 @@ Where to look: open questions for the Architect are under
 [raised by the records of 16 to 19 December 2026](#raised-by-the-records-of-16-to-19-december-2026),
 [raised on 20 December 2026](#raised-on-20-december-2026),
 [raised on 22 December 2026](#raised-on-22-december-2026),
+[raised on 23 December 2026](#raised-on-23-december-2026),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -1027,6 +1028,99 @@ complete or abandoned without reading its state's name. It is not ruled
 on. The same
 ruling says how executable capabilities are expressed and invoked
 ([outcomes and capabilities](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)).
+
+## Raised on 23 December 2026
+
+### Questions left by Operation Afterimage
+
+**Source.** [Operation Afterimage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-afterimage-2026-12/README.md)
+(research evidence) asked which responsibilities of incumbent governance
+and Charter-owned provisioning remain in Core after Saving Grace, at Core
+`main` `f40386603b26`. It found no shipped catalogue and no implicit
+fallback, and a small remainder; its
+[debrief](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-afterimage-2026-12/debrief.md)
+proposes five retirement slices, R1 to R5, and leaves the questions below.
+The Operator asked, as relayed on 23 December 2026, for them to be recorded
+here before any retirement work starts. Each row says what is open and
+where an existing entry already holds part of it. A line beginning
+**Recommendation** is the research session's, and nothing more.
+
+| | Question | What the evidence shows | Bears on |
+|---|---|---|---|
+| Q1 | May Core hold a default Mission Type at creation? (below) | `create` without a type selects `software-dev` (Core `core/mission_creation.py:703`, evidence) | Retirement slice R1 |
+| Q2 | Are Core's step-named commands (`/spec-kitty.specify`, `.plan`, `.tasks`, `.analyze`, …), its `spk-mission-*` skills and its Core-authored specify and plan interview questions Core's, or definition material? | Open Packs step prompts call `/spec-kitty.analyze` 17 times and `/spec-kitty.specify` 10 times, so retiring the names needs both repositories; Open Packs still references `/spec-kitty.charter`, which Core no longer ships. The interview gate is Core's; the question text is authored material | [The ruling "Key guards on step ids"](#the-ruling-key-guards-on-step-ids-and-its-standing) (no further method-name specialisations); Core #8447; Undertaking II |
+| Q3 | Can two self-stated profiles establish review independence? | Core counts two identities with the same tool and model but different `--profile` as independent (`status/models.py:466-482`, evidence). Since Saving Grace a stated profile is recorded as unverified | [Who answers for an Undertaking and who accepts a result](#who-answers-for-an-undertaking-and-who-accepts-a-result) |
+| Q4 | Must Core refuse a recorded definition that has been changed since it was recorded? | The recorded copy's digest is written and never compared on reading; an edited copy runs (evidence, lens A run R6) | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition): "truthful provenance" and "authorised change kept apart from silent mutation" |
+| Q5 | Must a Charter-served definition meet the same closed-world admissibility as a supplied one? | A served field outside the fixed list Core re-lays (`core/charter_provider.py`, `_write_definition`) is dropped silently; the same field in a supplied definition is refused. Read in the code, not run | The same entry; Charter's contract owner |
+| Q6 | How do the explicit-supply surfaces behave in a governed project? (below) | `mission-type record` recorded a local definition into a running Mission with the provider unreachable, exit 0; `design-context` reads the local store before creation; `list`, `show` and `add` offer only the local store | Retirement slice R2; Core #8446, #8463 |
+| Q7 | Should Core report rc9's leftovers in the user's home directory (`~/.kittify/missions/`, retired `spk-charter-*` skills)? | They stay after an upgrade and no notice names them. A co-installed rc9 still uses them and reinstalls the skills, so deleting them is not an option. **Recommendation:** at most a notice | The upgrade notice (Saving Grace FR-008) |
+| Q8 | When does `agent_profiles_manifest.json`, with its 52 `.gitignore` lines, end? | Kept by design after an upgrade, so that another clone's stale copies do not show as untracked; no condition ends it | A sunset, not a removal |
+| Q9 | In a governed project, is Core's default retrospective policy execution or governance? | Core applies its own policy whether or not a provider is established; Charter is not consulted | [Governance that is incomplete or cannot be read](#governance-that-is-incomplete-or-cannot-be-read) (consumers judge sufficiency) |
+| Q10 | Should `init` write `.kittify/AGENTS.md` at all? | It carries incumbent instructions (commit `.kittify/charter/charter.md`) beside valid rules, and nothing points agents at it, so its valid rules do not reach them either | Retirement slice R4 |
+| Core #8470 | `consolidate` refuses a commit of a supplied Mission Type made before review | Listed, not examined or decided; an Undertaking II question | Undertaking II |
+
+#### Q1: a default Mission Type at creation
+
+**What is open.** Whether Core may choose a Mission Type when the operator
+names none, and if a default is wanted, who owns it. Four cases are kept
+apart:
+
+1. **A default hard-coded in Core.** Today's behaviour: `software-dev`
+   when no type is named, in governed and ungoverned projects alike.
+   *Reading:* selection is responsibility 3 of ADR-0007 section 1, which is
+   not Core's, and Core #8458 admits only explicit supply. This case
+   conflicts with both.
+2. **A default chosen explicitly by the user or project**, for example a
+   project setting. It is explicit supply by another route; whether it is
+   wanted, and where it would be stated, is the question.
+3. **A default supplied through Charter's governing context**, as part of
+   what applies in an established activation. Charter would own it; Core
+   would consume it like any other answer.
+4. **Standalone execution of an explicitly supplied definition.** Not a
+   default at all: the operator names the type and supplies the definition
+   (ADR-0007 D-1a). Untouched by this question.
+
+**Recommendation.** Retire case 1 (slice R1). Whether case 2 or 3 is
+wanted is the decision; neither exists today.
+
+#### Q6: explicit-supply surfaces in a governed project
+
+**Decided already.** A governed project obtains its definition through
+Charter and must not silently fall back to local definitions (ADR-0007
+D-1a); an unavailable provider is never read as absent (section 3); the
+transitional `report` arrangement continues an operation without
+establishing adherence
+([ADR-0007's undecided list](#adr-0007s-undecided-list-and-the-governance-transfer-questions), D-3a).
+
+**What is open.** How the surfaces that serve explicit supply behave once a
+project is governed. Three situations are kept apart, and a fourth thing
+is not one of them:
+
+1. **Governed consumption:** the provider answers; the definition is
+   Charter's, recorded at creation.
+2. **Governed, provider unavailable:** reported; the operation continues
+   or refuses according to its obligation. A local definition is not the
+   answer here. Unavailability does not make a governed project
+   ungoverned.
+3. **Ungoverned:** no provider established; definitions are supplied
+   explicitly.
+4. **Standalone execution** of an explicitly supplied definition belongs to
+   situation 3 only.
+
+Today `mission-type record`, `design-context` and `mission-type
+list`/`show`/`add` work from the local store in situations 1 and 2 as well.
+They need no provider at all, so provider availability is not what
+legitimises them, and it must not become what does. The choice for each is
+to obtain its answer through the provider, to refuse or report as the
+governed seam does, or to state that the project is governed and serve the
+ungoverned store only on explicit request.
+
+**Recommendation.** Provider or refuse for `record` and `design-context`;
+for `list`, `show` and `add`, name the provider and stop presenting the
+local store as the project's source (slice R2).
+
+**Why it matters.** R2 waits on it, and it is cheaper to settle before
+governed projects exist outside Core's qualification (Core #8410).
 
 ## Deferred until a stated condition
 
