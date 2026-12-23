@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-23 — Operation Afterimage: dispositions Q1 to Q10 recorded](./2026-12-23-afterimage-dispositions.md)
 - [2026-12-23 — Operation Afterimage: what of incumbent governance remains in Core](./2026-12-23-operation-afterimage.md)
 - [2026-12-22 — Common Ground: a candidate anti-pattern on how decisions are put, and a pointer for agents](./2026-12-22-common-ground-decision-solicitation.md)
 - [2026-12-22 — After Operation Ancestral Debt: catalogue evidence, one candidate observation and one source record](./2026-12-22-ancestral-debt-follow-up.md)

@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('23 Dec · Afterimage: retirement commission', 'context/architect-commission-2026-12-23-afterimage-retirement'),
         page('22 Dec · Charter supplies the definition: direction', 'context/architect-direction-2026-12-22-charter-supplies-the-definition'),
         page('22 Dec · Wayfinder labels: Operator answers', 'context/operator-answers-2026-12-22-wayfinder-labels'),
         page('22 Dec · Lifecycle outcomes and capabilities: ruling', 'context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities'),
@@ -397,6 +398,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-23 Afterimage: dispositions recorded', 'changelog/2026-12-23-afterimage-dispositions'),
     page('2026-12-23 Operation Afterimage', 'changelog/2026-12-23-operation-afterimage'),
     page('2026-12-22 Common Ground: decision solicitation', 'changelog/2026-12-22-common-ground-decision-solicitation'),
     page('2026-12-22 After Ancestral Debt: catalogue and record', 'changelog/2026-12-22-ancestral-debt-follow-up'),

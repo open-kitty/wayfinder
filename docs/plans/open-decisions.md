@@ -696,6 +696,17 @@ published contract
 What Core then records of a definition it was served, and what this means
 for the first consumption work, is not settled here.
 
+*Since 23 December 2026* (**Decided** in direction, as relayed,
+[retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md), Q4 and Q5).
+"Silent mutation must not be accepted as authorised change": a fingerprint
+discrepancy in the recorded definition is reported, and operations that
+depend on its integrity are refused, while inspection and recovery stay
+possible; authorised amendment "must preserve truthful provenance". Core
+judges whether it can execute a supplied definition and "must not silently
+discard unsupported executable semantics". **Left:** both are aligned with
+Crossroads Undertaking II, and Q5 is resolved "against the intended
+supplied-definition contract during Crossroads".
+
 ### What a qualified JVM journey promises
 
 **Decided:**
@@ -1059,6 +1070,27 @@ where an existing entry already holds part of it. A line beginning
 | Q10 | Should `init` write `.kittify/AGENTS.md` at all? | It carries incumbent instructions (commit `.kittify/charter/charter.md`) beside valid rules, and nothing points agents at it, so its valid rules do not reach them either | Retirement slice R4 |
 | Core #8470 | `consolidate` refuses a commit of a supplied Mission Type made before review | Listed, not examined or decided; an Undertaking II question | Undertaking II |
 
+*Since 23 December 2026* (**Decided**, as relayed; the
+[retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md), which states
+that "The architectural dispositions Q1–Q10 have been confirmed". No
+separate first-hand confirmation by the Architect of the individual rows).
+Each row gives the disposition in the commission's words, shortened, and
+what it leaves. The table above is kept as it was raised.
+
+| | Disposition, as relayed | Left |
+|---|---|---|
+| Q1 | "Retire Core's implicit default Mission Type." An explicit user or project selection, or one supplied by Charter's governing context, "is legitimate"; no new default-selection functionality "without an established consumer need"; recorded Mission Type data "must reflect the actual definition" | Nothing architectural. Retirement is slice R1 |
+| Q2 | Core "may provide useful execution capabilities, including specialised methodological operations"; "The authored Undertaking or Mission Type determines whether, when and how these capabilities are invoked"; retire "hard-coded orchestration, implicit mandatory invocation and assumptions concerning particular step identifiers"; packs need not "ship every implementation" | How the authored definition invokes a capability is Crossroads Undertaking II's, with which the commission aligns this question; see [the ruling "Key guards on step ids"](#the-ruling-key-guards-on-step-ids-and-its-standing) |
+| Q3 | A subagent "operating in a separate context window and loading the applicable review profile is a legitimate distinct reviewer", even on the same model and tooling; "distinct self-asserted profile names alone do not establish independence"; "Record the actual circumstances of the review"; "No identity-verification framework is commissioned" | Nothing architectural; realised in Core's review mechanisms |
+| Q4 | "Silent mutation must not be accepted as authorised change." Report fingerprint discrepancies and "refuse operations dependent upon the integrity of the recorded definition"; permit inspection and recovery; authorised amendment "must preserve truthful provenance" | Aligned with Undertaking II; see the note under [whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) |
+| Q5 | "Charter owns provision. Core judges whether it can execute the supplied definition." Core "must not silently discard unsupported executable semantics, nor duplicate Charter's authoring and composition validation" | "Resolve against the intended supplied-definition contract during Crossroads" |
+| Q6 | Governed projects consume applicable definitions from Charter: create and design-context obtain it; list and show "present the applicable offering"; local addition "must not provide competing governance authority"; record and amend "require the legitimate source and necessary authorisation"; "An unavailable provider is not an absent provider"; explicit ungoverned supply is retained "using the same executor" | Nothing architectural. Retirement is slice R2, coordinated with Charter's consumption work |
+| Q7 | Remove dependence on the incumbent layout; do not destructively remove co-installed versions' artefacts; "Existing relevant migration notices suffice"; no further discovery or cleanup machinery | Nothing |
+| Q8 | "Stop generating obsolete artefacts for new projects"; retain transitional information "only while a demonstrated migration requirement warrants it"; no sunset-tracking mechanism | Nothing |
+| Q9 | Core may provide retrospective execution and recording; "The applicable definition and governance determine whether a retrospective occurs", its timing, completion implications, proposal generation and authorisation; "Address through definition-driven execution rather than a dedicated retrospective-policy service"; keep historical records readable | Aligned with Undertaking II (definition-driven execution) |
+| Q10 | "Retire the unused incumbent `.kittify/AGENTS.md` scaffold"; preserve operator-authored material; deliver necessary Core guidance "through native delivery mechanisms that actual consumers use"; no wholesale transfer of "obsolete repository-specific governance and assurance obligations" | Nothing |
+| Core #8470 | "remains an Undertaking II question" | Undertaking II |
+
 #### Q1: a default Mission Type at creation
 
 **What is open.** Whether Core may choose a Mission Type when the operator
@@ -1082,6 +1114,11 @@ apart:
 
 **Recommendation.** Retire case 1 (slice R1). Whether case 2 or 3 is
 wanted is the decision; neither exists today.
+
+*Since 23 December 2026* (**Decided**, as relayed,
+[retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md), Q1). Case 1
+is retired; cases 2 and 3 are legitimate, and neither is to be built
+"without an established consumer need"; case 4 is untouched.
 
 #### Q6: explicit-supply surfaces in a governed project
 
@@ -1121,6 +1158,15 @@ local store as the project's source (slice R2).
 
 **Why it matters.** R2 waits on it, and it is cheaper to settle before
 governed projects exist outside Core's qualification (Core #8410).
+
+*Since 23 December 2026* (**Decided**, as relayed,
+[retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md), Q6). As
+recommended for `record` and `design-context`, and for `list` and `show`
+more strongly: they "present the applicable offering". Local addition
+"must not provide competing governance authority". "Never silently
+substitute a local definition. Continue or refuse according to the actual
+operation and obligation, preserving unrelated inspection and recovery
+capabilities."
 
 ## Deferred until a stated condition
 
