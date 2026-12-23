@@ -21,7 +21,8 @@ related:
 > [!NOTE]
 > **Source record.** The commission "Operation Afterimage — Retirement
 > Commission", dated 23 December 2026, giving its authorisation as
-> "Architect / Operator" and its architectural oversight as K4::Navigator.
+> "Architect / Operator" and its architectural oversight as
+> [the Architect's delegate].
 > The Root Dispatcher (`session_019C2Tk4FVcpEaNNTZmcgAVV`) relayed it on
 > 23 December 2026 to the Operation Afterimage session
 > (`session_019C2Tk4FB1h9istdkz4LvR9`), which wrote this record, as "The
@@ -36,8 +37,10 @@ related:
 > Q1–Q10 have been confirmed", and instructs: "Record these confirmed
 > dispositions in Wayfinder through its existing decision practices." It
 > is recorded as the Architect's explicit instruction to do so, as relayed.
-> There is no separate first-hand confirmation by the Architect of the
-> individual dispositions. Under
+> In the landing session of pull request 145
+> (`session_019C2Tk53DTh9D7u6SzgbjoQ`), on 23 December 2026, the Architect
+> confirmed dispositions Q1 to Q10 as recorded, first-hand, answering a
+> question that summarised them: "Yes, confirm first-hand". Under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
 > §2 the Architect's stated direction applies from the moment it is given.
 > This record accepts no decision record and approves no page. Under the
@@ -246,7 +249,7 @@ They are summarised here, not quoted, and carry no authority of their own:
   by the Root Dispatcher, and keep the research as evidence;
 - in Core, choose the unit of work; use short-lived branches from `main`;
   R3 and R5 may go first; coordinate R2 with the Charter consumption work
-  and the Custodian Lab through the dispatcher; send intended work on Q2,
+  and the lab of [the Architect's delegate] through the dispatcher; send intended work on Q2,
   Q4, Q5 and Q9 to the Lab before implementing it; implement Q3 in the
   existing review mechanisms; leave Core #8470 and the conformance refusal
   corpus alone; every merge is confirmed by the Operator.

@@ -88,7 +88,7 @@ on (§7 lists which).
 - Core #8470 stays an open Undertaking II question.
 - Pack content comes from Open Packs; Core holds only pins.
 
-**Reused rather than redone**, on the Custodian Lab's input as relayed:
+**Reused rather than redone**, on the input of the lab of [the Architect's delegate], as relayed:
 Operation Saving Grace's record; the research of
 [Operation Ancestral Debt](../operation-ancestral-debt-2026-12/README.md),
 the [Clockwork follow-up](../operation-clockwork-follow-up-2026-12/README.md)

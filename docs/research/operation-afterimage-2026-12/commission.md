@@ -23,7 +23,7 @@ audience:
 The Root Dispatcher (`session_019C2Tk4FVcpEaNNTZmcgAVV`) created the research
 session (`session_019C2Tk4FB1h9istdkz4LvR9`) on 23 December 2026 with the
 commission below, quoted in its message as "Commission (verbatim)". It names
-architectural oversight as K4::Navigator, the Architect. The research session
+architectural oversight as [the Architect's delegate], the Architect. The research session
 did not receive the commission first-hand, and has not compared it with a copy
 held elsewhere. It is kept here as relayed. This page is not a source record
 and carries no authority of its own.

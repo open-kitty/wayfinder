@@ -1072,8 +1072,9 @@ where an existing entry already holds part of it. A line beginning
 
 *Since 23 December 2026* (**Decided**, as relayed; the
 [retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md), which states
-that "The architectural dispositions Q1–Q10 have been confirmed". No
-separate first-hand confirmation by the Architect of the individual rows).
+that "The architectural dispositions Q1–Q10 have been confirmed"; the
+Architect confirmed them first-hand in the landing session of pull request
+145).
 Each row gives the disposition in the commission's words, shortened, and
 what it leaves. The table above is kept as it was raised.
 
