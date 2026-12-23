@@ -24,8 +24,8 @@ related:
   Architect and the Operator, relayed verbatim by the Root Dispatcher. It
   confirms the dispositions of the ten questions Operation Afterimage left,
   and commissions the retirement of what it found in Core in five slices.
-  No first-hand confirmation by the Architect of the individual
-  dispositions.
+  The Architect confirmed the dispositions first-hand in the landing
+  session of pull request 145.
 
 ## Worklist reconciled
 
@@ -39,3 +39,13 @@ related:
 The research of
 [Operation Afterimage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-afterimage-2026-12/README.md)
 is unchanged and stays evidence.
+
+## Review at landing
+
+Checked by the lander: the commission's hash verifies, every quotation in
+the worklist matches it, and the research stays evidence. In the landing
+session the Architect confirmed dispositions Q1 to Q10 first-hand, and the
+record, the worklist, the context index and the source records list now
+say so. "K4::Navigator" and "Custodian Lab" in Wayfinder's own prose read
+"[the Architect's delegate]" and "the lab of [the Architect's delegate]";
+the relayed commission's text is unchanged.
