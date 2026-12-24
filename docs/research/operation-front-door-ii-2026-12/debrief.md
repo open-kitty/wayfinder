@@ -270,8 +270,10 @@ direction allows a builder to choose ("an interface's builder may still choose
 one for their own reasons; it is then theirs, and derived",
 [logical architecture](../../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 
-Whether the Operator's "no new backend" admits it is the Operator's to say
-([Q-1](#7-outstanding-questions)). A *hosted*, multi-user frontend is another
+Whether the Operator's "no new backend" admits it was the Operator's to say
+([Q-1](#7-outstanding-questions)). The Operator answered first-hand in the research
+session on 24 December 2026: "Host is acceptable for now, we can revisit this
+later". The answer is provisional, and the question stays open for the Architect. A *hosted*, multi-user frontend is another
 matter. It would press for per-user and per-activation authorisation, which
 Charter defers (ADR-0034, #396). Building it in the host would re-decide
 ADR-0087's authorities outside Charter ([Q-2](#7-outstanding-questions)).
