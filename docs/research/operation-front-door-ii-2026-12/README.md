@@ -19,7 +19,7 @@ related:
   - plans/open-decisions
 audience:
   - profile: architect
-    guidance_text: Whether Charter can be administered through a revived Pack Composer and through agent guidance, the browser constraint that shapes every option, a proposed frontend architecture, and eleven questions put to you in the worklist.
+    guidance_text: Whether Charter can be administered through a revived Pack Composer and through agent guidance, the browser constraint that shapes every option, a proposed frontend architecture, and eleven questions, resolved on 24 December 2026 by the Operator, acting as Architect, with the Navigator.
   - profile: kitty-maintainer
     guidance_text: What of Pack Composer survives, what Charter's contract covers, a demonstrated consumer interaction at pre-release, and seven slices. It authorises no implementation.
 ---
@@ -64,6 +64,12 @@ it stands.
   lanes and names no definition.
 
 The details are in [the debrief](./debrief.md).
+
+**Dispositions, 24 December 2026.** The Operator, acting as Architect, and
+K4::Navigator endorsed the principal recommendations and resolved all eleven
+questions: "Operator and K4::Navigator disposition, 24 Dec 2026, relayed by the Root Dispatcher" ([disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md)). They are summarised in
+[the debrief](./debrief.md#dispositions-24-december-2026). The research
+pages themselves stay research evidence.
 
 | Page | Holds |
 |---|---|

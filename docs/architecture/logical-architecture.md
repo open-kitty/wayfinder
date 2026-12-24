@@ -308,9 +308,11 @@ community-built UIs"
 
 ### Administering Charter through an interface
 
-*Candidate*, proposed with
-[Operation Front Door II](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md) (research evidence, 24 December
-2026); not ratified. The interface above reads. An interface may also be
+Proposed with
+[Operation Front Door II](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md)
+(research evidence, 24 December 2026). Where a point below is marked
+**Decided**, it comes from the Operator's [disposition of 24 December 2026](../context/architect-disposition-2026-12-24-front-door-ii.md), given acting as Architect
+with K4::Navigator, as relayed. The rest is *Candidate*. The interface above reads. An interface may also be
 how a person administers Charter: registering packs, composing an
 activation, inspecting what is in force and why. It is still a realisation
 of *Awareness and presentation*. What it adds is that it *submits*
@@ -319,7 +321,11 @@ intentions, and *Establishing what applies* decides them, as
 already says of any presentation surface: it "submits intent to whoever is
 entitled to decide".
 
-- **Charter decides; the interface asks.** Registration, composition,
+- **Charter decides; the interface asks.** **Decided**, as relayed (Q-6):
+  "Present the information Charter actually provides. Do not reproduce
+  composition or resolution logic in the frontend." Also Q-5: discovery
+  consumes "Open Packs' published registration index. Charter remains
+  authoritative for registered packs." *Candidate:* registration, composition,
   conflicts, what is in force and who may change it are Charter's answers.
   An interface renders them, including Charter's refusals in Charter's
   words. It keeps no registry, merges no packs, judges no conflict and
@@ -337,12 +343,21 @@ entitled to decide".
   interface administers what Charter holds.
 - **Charter's refusal of browsers is Charter's.** *Evidence, not direction:*
   Charter's service refuses every request from a browser, by its own
-  accepted decision. An interface's builder therefore puts something of
-  their own between the two: a local host or a native shell. Under INV-04 it
-  holds no authoritative state and decides nothing; it is the builder's, and
-  derived. Whether that is acceptable, and whether Charter should offer a
-  browser mode instead, is open
-  ([worklist](../plans/open-decisions.md#questions-left-by-operation-front-door-ii)).
+  accepted decision. **Decided provisionally**, as relayed (Q-1): "Accept a
+  thin, stateless same-origin host provisionally. It is a transport adapter,
+  not another governance backend." Under INV-04 it holds no authoritative
+  state and decides nothing.
+- **Local and single-operator first.** **Decided**, as relayed (Q-2):
+  "Initial delivery targets local, single-operator use. Multi-user
+  authorisation semantics belong to Charter and are deferred."
+- **No draft store.** **Decided**, as relayed (Q-4): "Ordinary unsaved
+  frontend state suffices. No dedicated draft persistence mechanism."
+- **No competing operational adapter.** **Decided**, as relayed (Q-7, Q-8):
+  "Charter owns its operational documentation. Open Packs distributes
+  discoverable skills and toolguides referencing it." An MCP adapter is
+  deferred "until actual usage demonstrates a requirement. No competing
+  operational adapter." The dispositions of all eleven questions are in the
+  [worklist](../plans/open-decisions.md#questions-left-by-operation-front-door-ii).
 
 ```mermaid
 flowchart LR
@@ -365,8 +380,8 @@ flowchart LR
 ```
 
 *An administration interface relays intentions to Charter and presents
-Charter's answers. The host is the builder's choice, needed today because
-Charter refuses browsers; it decides nothing. No transport, protocol or
+Charter's answers. The host is a transport adapter, accepted provisionally
+because Charter refuses browsers. It decides nothing. No transport, protocol or
 component is prescribed. The crossed edge marks a separation: an interface's
 own events are not operational facts.*
 
@@ -377,9 +392,40 @@ administration and Mission Status among them. Each has its own reactive
 adapter over the Charter API or the Events API, and they share one component
 library. *Candidate:* such a host is product composition among the
 [three responsibilities around native delivery](#three-responsibilities-around-native-delivery),
-not a new responsibility. No instrument requires it. A proposed solution
-shape is in the research's
-[frontend architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/frontend-architecture.md), as a proposal only.
+not a new responsibility. No instrument requires it.
+
+**Decided**, as relayed (Q-3, Q-10):
+- `open-kitty/pack-composer` is retained, with its implementation
+  reconstructed selectively, "preserving useful presentation components and
+  retiring the competing backend".
+- The frontend is "Angular initially, Atomic Design, feature-local signals
+  and RxJS where useful".
+- Shared packaging and federation are deferred "until justified by actual
+  consumers".
+
+The same [disposition of 24 December 2026](../context/architect-disposition-2026-12-24-front-door-ii.md) adds that "The research's implementation options are not
+mandatory requirements: intent tables, universal Result wrappers and
+contract-pin enforcement". The research's
+[frontend architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/frontend-architecture.md)
+is therefore a proposal only.
+
+**A preserved dependency: status that names its definition.** **Decided**,
+as relayed (Q-9 and the Events finding):
+- *Rejected:* "a temporary lane-bound Mission Status adapter". The contract
+  is to be addressed "during Events evolution".
+- *What was found:* Events' Mission Status contract "embeds Core's lane
+  vocabulary and lacks a lifecycle-definition reference".
+- *Intended direction:* "lifecycle-agnostic operational facts and status
+  projections, with definition identity and authored semantics obtained
+  from Charter".
+- *The frontend must not* "reconstruct the FSM, adjudicate transition
+  legality or assume all undertakings are software development".
+- *Next:* "Departure's execution journeys inform later Events design", with
+  no new release prerequisite.
+
+This is the presentation contract of
+[an interface built on the record and Charter](#an-interface-built-on-the-record-and-charter),
+whose definition reference is not yet published.
 
 ## Separations the boundaries protect
 

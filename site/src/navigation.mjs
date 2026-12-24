@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('24 Dec · Front Door II: dispositions', 'context/architect-disposition-2026-12-24-front-door-ii'),
         page('23 Dec · Afterimage: retirement commission', 'context/architect-commission-2026-12-23-afterimage-retirement'),
         page('22 Dec · Charter supplies the definition: direction', 'context/architect-direction-2026-12-22-charter-supplies-the-definition'),
         page('22 Dec · Wayfinder labels: Operator answers', 'context/operator-answers-2026-12-22-wayfinder-labels'),
