@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Front Door II: evidence"
-description: "Index of the raw evidence of Front Door II: the disposable pre-release Charter walk, the proof of concept, an unguided agent trial, the four lenses' reports and the coordinator's verification."
+description: "Index of the raw evidence of Front Door II: Charter walks at pre-release and on the released rc.10 jar, the proof of concept, an agent trial, four lens reports and verification."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context
@@ -26,6 +26,7 @@ not kept: the experiments were disposable by commission.*
 | Page | Holds |
 |---|---|
 | This page | The pre-release Charter walk (E-1), the proof of concept (E-2), the method, and the coordinator's verification of the lenses (E-3) |
+| This page, E-1b | The same walk against the released rc.10 jar |
 | [Lens A, frontend reuse](./lens-a-frontend.md) | `frontend-freddy`: Pack Composer's web UI inventory, build and tests; Atomic Design fit; Ocelle Studio's patterns; effort |
 | [Lens B, Charter API coverage](./lens-b-charter-api.md) | `architect-alphonso`: the contract against the human journey at rc.9 and at the rc.10 release head; auth; clients; agent material |
 | [Lens C, Events and composition](./lens-c-events-composition.md) | `researcher-robbie`: the Events Mission Status read API and its lane assumptions; composition options |
@@ -65,7 +66,7 @@ not kept: the experiments were disposable by commission.*
 
 ## E-1. A disposable Charter instance, pre-release
 
-**Pre-release.** Charter rc.10 was not released when this ran: the latest tags
+**Pre-release.** Charter rc.10 was not released when this first ran: the latest tags
 were `contract-charter-v0.2.0-rc.9` and `service-v0.1.0-rc.9`. As the
 commission allowed, the service jar was built locally from the head of the
 rc.10 release pull request #874 (`6deb9453`) with
@@ -92,7 +93,7 @@ tokens:
 | 6 | Effective | `GET /activations/{id}/artifacts`, `…/artifacts/directive/DIRECTIVE_001` | Per artefact: `packId`, `state`, `required`, `policy`, `reason` (`not_selected`, `locked`), `enforcement`, and the activation's `revision` and `governanceFingerprint` |
 | 4 | Conflicts | `GET …/tensions`, `GET …/skipped` | Empty structured reports, thirteen named `skipped` buckets |
 | 5 | Modify | `PUT …/selections/directive/DIRECTIVE_001`, `{}` | Without `If-Match`: `428`, "requires If-Match with its current revision". With the activation's `ETag`: `200`, `applied: [added]`, a new `revision`; the effective read now says `active, selected`. Reusing the old `ETag`: `412`, "not at the revision the request names; read it again" |
-| — | Authority | The same write with the `reader` token | `403 scope_missing`: "does not hold … activation:compose" |
+| — | Authority | An exclusion, `PUT …/exclusions/directive/DIRECTIVE_001`, with the `reader` token | `403 scope_missing`: "does not hold … activation:compose". *Corrected 24 December 2026:* an earlier version called this "the same write" as the selection above. It was an exclusion, which needs `activation:compose`; a selection needs `activation:modify` (E-1b; the [agent trial](./agent-trial.md)) |
 | — | Removal | `DELETE /packs/foundation?dryRun=true` | `428`: a removal requires `If-Match` on the pack revision |
 | — | Browser | A read with `Origin: http://127.0.0.1:4300`, or with `Sec-Fetch-Mode: cors` | `403` `{"title":"Forbidden","status":403}` with a valid token |
 
@@ -107,6 +108,43 @@ still declares `schema_version: '1.0'`, which this build refuses. Charter's
 `run-the-service` guide says that the move to 2.0 comes with a later Open
 Packs release. *Unresolved dependency:* a fresh rc.10 installation has no
 foundation content until that release exists.
+
+## E-1b. The same walk against the released rc.10 jar
+
+*Demonstrated API consumption of the released Charter service*, with
+pre-release pack content. rc.10 was tagged later on 24 December 2026:
+`service-v0.1.0-rc.10` and `contract-charter-v0.2.0-rc.10`, both at
+`03579a6`. That commit differs from `6deb9453` only in
+`contracts/charter/CHANGELOG.md`.
+
+**Setup.**
+- `spec-kitty-charter-service-0.1.0-rc.10.jar` was downloaded from the
+  release, with its `SHA256SUMS`, and checked (`OK`, digest
+  `753b8546…c429`). Attestation was not checked.
+- It ran on a fresh configuration root, with the same two tokens and the same
+  archives as E-1.
+
+**The Open Packs content is still pre-release.** No Open Packs release at
+pack schema 2.0 exists, so the registered pack is the same modified scratch
+copy.
+
+| # | Request | Observed on the released jar |
+|---|---|---|
+| 1 | `GET /info` | `serviceVersion 0.1.0-rc.10`, `contractVersion 0.2.0-rc.10`, `packsContractVersion 0.1.0-rc.5` |
+| 2 | Open Packs `foundation` from `main` `43bfc2c`, dry run | `refused`, `validation_failed`, violation at `pack.yaml#/schema_version`: "'schema_version' has an unsupported value '1.0'" |
+| 2 | The 2.0 scratch copy | `succeeded`; the offering lists it as `registered`, `refusedClosures: []` |
+| 5 | `POST /activations` | Created |
+| 6 | `GET …/artifacts?state=active` | `agent_profile/generic-agent`, `active`, `locked` |
+| 5 | Selection without `If-Match`; with the `ETag`; with the stale `ETag` | `428`; `200`; `412` |
+| — | Selection with the `reader` token | `403 scope_missing`: "… activation:modify" |
+| — | Exclusion with the `reader` token | `403 scope_missing`: "… activation:compose" |
+| — | A read with `Origin: http://127.0.0.1:4300`; with `Sec-Fetch-Mode: cors`; with `Sec-Fetch-Site: same-origin` | `403`, `403`, `403` |
+
+The last row shows that Charter refuses even a same-origin `Sec-Fetch-Site`
+value.
+
+**Not repeated against the release:** the proof of concept (E-2) and the
+agent trial.
 
 ## E-2. A disposable proof of concept
 
@@ -160,3 +198,5 @@ was checked only for Node 22.24.0.
 | Pack Composer's web UI builds; 2 of 498 tests fail | A | Not re-run | *Relayed* from lens A |
 | Ocelle Studio composes Lit packages with no I/O in elements, and a transport-free port | A, C | Not re-read | *Relayed* from two lenses that agree; Ocelle is an external comparative reference, not intended architecture |
 | No TypeScript client exists | B | Not re-checked beyond the `generate-a-client` guide's list | *Relayed* |
+| ADR-0007 "Accepted 2026-10-18" | B | ADR-0007's Status: accepted 2026-10-27, proposed 2026-10-18 | **Error in lens B**, kept as returned; corrected here (independent review, finding 11) |
+| Events refuses cross-site browsers | C | The debrief first generalised this to "the same posture" as Charter; Events admits a same-origin page on its own port (`HostOriginFilter.java:24-28,72`) | Lens C was right; the debrief and the architecture page were corrected on 24 December 2026 (independent review, finding 1) |

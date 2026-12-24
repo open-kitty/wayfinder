@@ -27,7 +27,8 @@ related:
   Charter, whether Pack Composer can be revived as a consumer of Charter's
   API, and which frontend foundations would permit a later Kitty Studio. It
   holds the debrief, a proposed frontend architecture, the commission as
-  relayed, and evidence: a walk of a disposable pre-release Charter, a
+  relayed, and evidence: a walk of a disposable pre-release Charter, repeated on the
+  released rc.10 jar once it was tagged that day, a
   proof of concept, an unguided agent trial, and four lenses' reports, one
   of them opposed.
 
