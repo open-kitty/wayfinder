@@ -498,13 +498,12 @@ lifecycle semantics and is not the record's. ADR-0008 names the same
 risk ("continuity grows back into legality").
 
 *Evidence, 24 December 2026:* for rows that carry a definition reference,
-Events 13 takes record-integrity choices that its implementer describes as
-interim, pending this item. They are documented in
-`open-kitty/spec-kitty-events` `COMPATIBILITY.md` at `a0e23a2` (the merge
-of #378 on `main`), section "Also in `13.0.0`: open state names with a
-definition reference", read first-hand; the file itself does not call them
-interim: a discontinuous row is reported and
-not applied; a work package's first referenced row starts from `null`; a
+Events 13 takes record-integrity choices that it states are "interim,
+pending that open item, and are not a ruling on it"
+(`open-kitty/spec-kitty-events` `COMPATIBILITY.md` at `a0e23a2`, the merge
+of #378 on `main`, lines 319 to 343, "Interim record semantics", read
+first-hand): a discontinuous row is reported and not applied; a work
+package without 12.x history starts its referenced rows from `null`; a
 disagreeing duplicate keeps its canonical-minimum row; and no row is
 exempt, `force` and `migration:` rows included. They are evidence of one
 realisation; the questions above stay open. The write service is "recorder

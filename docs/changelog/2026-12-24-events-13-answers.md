@@ -51,5 +51,7 @@ A Spec Kitty Op (`curator-carla`, `01MAMHJHPZHRF0SX3X11T6PFZ8`).
 
 Later the same day, the evidence citation was pinned to `COMPATIBILITY.md`
 at `a0e23a2`, the merge of Events #378 on `main`, and read first-hand there:
-the four choices are as reported, and the file does not itself call them
-interim.
+the four choices are as reported. A first version of that pin said the file
+does not call them interim; it does ("Interim record semantics", lines 319
+to 343), and the page was corrected the same day. A work package's referenced
+rows start from `null` only when it has no 12.x history.
