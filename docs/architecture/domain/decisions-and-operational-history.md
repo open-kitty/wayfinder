@@ -499,8 +499,9 @@ risk ("continuity grows back into legality").
 
 *Evidence, 24 December 2026, as reported by the Events 13 implementer and
 not verified here:* for rows that carry a definition reference, Events 13
-takes interim record-integrity choices, documented as interim in its
-`COMPATIBILITY.md` pending this item: a discontinuous row is reported and
+takes interim record-integrity choices, documented as interim in
+`open-kitty/spec-kitty-events` `COMPATIBILITY.md` (no commit could be
+checked from here) pending this item: a discontinuous row is reported and
 not applied; a work package's first referenced row starts from `null`; a
 disagreeing duplicate keeps its canonical-minimum row; and no row is
 exempt, `force` and `migration:` rows included. They are evidence of one

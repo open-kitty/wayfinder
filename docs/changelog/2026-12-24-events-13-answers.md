@@ -35,8 +35,7 @@ related:
   instruction; no decision text changed.
 - **[Who holds which contract](../architecture/logical-architecture.md#who-holds-which-contract)**:
   the Events service is the Java backend with an OpenAPI and a generated
-  client, as Charter's is, which Core may use. The semantic contract stays
-  undescribed.
+  client, as Charter's is. The semantic contract stays undescribed.
 - **[Legality and the consistency of the record](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)**:
   Events 13's interim record-integrity choices for referenced rows, as
   evidence reported by the implementer and not verified here. The item
@@ -44,8 +43,8 @@ related:
 
 ## Not verified
 
-The Events releases named (spec-kitty-events 13.0.0 and its service
-release) are cited as the implementer reported them. This session has no
+The Events releases (spec-kitty-events 13.0.0 and its service release)
+are cited as the implementer reported them. This session has no
 access to `spec-kitty-events`.
 
 A Spec Kitty Op (`curator-carla`, `01MAMHJHPZHRF0SX3X11T6PFZ8`).
