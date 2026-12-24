@@ -997,6 +997,15 @@ Core is not required to conform to an intended Events contract that has
 not been sufficiently described
 ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
 Events records continuity, not legality (D8).
+*Since 24 December 2026* (**Decided**,
+[the Architect's answers on Events 13](../context/architect-answers-2026-12-24-events-13.md),
+confirmed first-hand): the Events service is the Java backend with an
+OpenAPI, and a client is generated from it, as Charter's is, which Core
+may use. Its write service is "recorder only": representation and
+record-continuity checks, with transition legality staying with
+operational coordination. Its contracts carry open state names under a
+definition reference. The semantic contract this paragraph asks for is
+still not described.
 
 **Direction, not topology.** The decision fixes who adapts. It does not
 fix whether Core's present responsibilities stay together, are decomposed

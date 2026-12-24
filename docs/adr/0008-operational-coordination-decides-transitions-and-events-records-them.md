@@ -2,7 +2,7 @@
 title: "ADR-0008: Operational coordination decides transitions; Events records them"
 description: "Proposed - lifecycle definitions are executable; operational coordination interprets them and decides transitions; Events records without adjudicating."
 doc_status: draft
-updated: 2026-12-19T00:00:00Z
+updated: 2026-12-24T00:00:00Z
 type: ADR
 kind: ADR
 tags: [lifecycle, transition-authority, events, core, charter, open-packs, mission-type, authority]
@@ -148,6 +148,21 @@ does:
 > its question 17. This
 > note was added on the Architect's instruction ([answers](../context/architect-answers-2026-12-21-keystone-reconciliation.md),
 > answer 2); the record stays Proposed.
+
+> **Note, 24 December 2026.** Read with section 8, the Architect's answers
+> on Events 13, confirmed first-hand ([source record](../context/architect-answers-2026-12-24-events-13.md)).
+> The Events write service is "recorder only": it records facts with
+> representation and record-continuity checks, and transition legality
+> stays with operational coordination. The incumbent machinery is not
+> extended; as the implementer reports it, it keeps applying only to
+> writes that carry no definition reference, so its reach narrows and the
+> freeze of section 8 stands. The service contracts carry open state names
+> under a definition reference, and Events records operational facts
+> (admission, contribution boundary, landing, progression outcome) without
+> adjudicating them. The Events releases that realise this are reported by
+> the implementer and not verified from here. This note was added on the
+> Architect's instruction, given in the same confirmation; it decides
+> nothing further and the record stays Proposed.
 
 ## Context
 

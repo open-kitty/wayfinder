@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-24T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -496,6 +496,16 @@ them by what a state *means*, such as that a review rejection outranks a
 forward move or that only an override may leave a terminal state, is
 lifecycle semantics and is not the record's. ADR-0008 names the same
 risk ("continuity grows back into legality").
+
+*Evidence, 24 December 2026, as reported by the Events 13 implementer and
+not verified here:* for rows that carry a definition reference, Events 13
+takes interim record-integrity choices, documented as interim in its
+`COMPATIBILITY.md` pending this item: a discontinuous row is reported and
+not applied; a work package's first referenced row starts from `null`; a
+disagreeing duplicate keeps its canonical-minimum row; and no row is
+exempt, `force` and `migration:` rows included. They are evidence of one
+realisation; the questions above stay open. The write service is "recorder
+only" ([the Architect's answers on Events 13](../../context/architect-answers-2026-12-24-events-13.md)).
 
 **Readable without Charter.** Charter's absence limits interpretation,
 not the record, and the definition work was carried out under is kept
