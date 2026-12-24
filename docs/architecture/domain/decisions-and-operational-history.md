@@ -497,11 +497,13 @@ forward move or that only an override may leave a terminal state, is
 lifecycle semantics and is not the record's. ADR-0008 names the same
 risk ("continuity grows back into legality").
 
-*Evidence, 24 December 2026, as reported by the Events 13 implementer and
-not verified here:* for rows that carry a definition reference, Events 13
-takes interim record-integrity choices, documented as interim in
-`open-kitty/spec-kitty-events` `COMPATIBILITY.md` (no commit could be
-checked from here) pending this item: a discontinuous row is reported and
+*Evidence, 24 December 2026:* for rows that carry a definition reference,
+Events 13 takes record-integrity choices that its implementer describes as
+interim, pending this item. They are documented in
+`open-kitty/spec-kitty-events` `COMPATIBILITY.md` at `a0e23a2` (the merge
+of #378 on `main`), section "Also in `13.0.0`: open state names with a
+definition reference", read first-hand; the file itself does not call them
+interim: a discontinuous row is reported and
 not applied; a work package's first referenced row starts from `null`; a
 disagreeing duplicate keeps its canonical-minimum row; and no row is
 exempt, `force` and `migration:` rows included. They are evidence of one
