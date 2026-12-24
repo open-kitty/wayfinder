@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('24 Dec · Events 13: the Architect\'s answers', 'context/architect-answers-2026-12-24-events-13'),
         page('24 Dec · Front Door II: dispositions', 'context/architect-disposition-2026-12-24-front-door-ii'),
         page('23 Dec · Afterimage: retirement commission', 'context/architect-commission-2026-12-23-afterimage-retirement'),
         page('22 Dec · Charter supplies the definition: direction', 'context/architect-direction-2026-12-22-charter-supplies-the-definition'),
@@ -399,6 +400,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-24 Events 13: answers recorded', 'changelog/2026-12-24-events-13-answers'),
     page('2026-12-24 Operation Front Door II', 'changelog/2026-12-24-operation-front-door-ii'),
     page('2026-12-23 Afterimage: dispositions recorded', 'changelog/2026-12-23-afterimage-dispositions'),
     page('2026-12-23 Operation Afterimage', 'changelog/2026-12-23-operation-afterimage'),
