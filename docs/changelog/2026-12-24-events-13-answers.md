@@ -48,3 +48,8 @@ are cited as the implementer reported them. This session has no
 access to `spec-kitty-events`.
 
 A Spec Kitty Op (`curator-carla`, `01MAMHJHPZHRF0SX3X11T6PFZ8`).
+
+Later the same day, the evidence citation was pinned to `COMPATIBILITY.md`
+at `a0e23a2`, the merge of Events #378 on `main`, and read first-hand there:
+the four choices are as reported, and the file does not itself call them
+interim.
