@@ -31,8 +31,9 @@ guidance and not a decision. One research session in Cloud Kitty did the
 work, as a governed Op (`01MAKJNFYW2AAZ5DFTK6ZFRYXP`) on the released Spec
 Kitty 4.0.0rc9, with four profile-loaded delegates, one of them opposed. The
 Operator commissioned it, as relayed by the Root Dispatcher, and the Navigator
-coordinates the architecture. Charter evidence comes from a local build of
-the unreleased rc.10 head and is marked as pre-release. No other repository
+coordinates the architecture. Charter evidence comes first from a local build
+of the then-unreleased rc.10 head, marked as pre-release, and then from the
+released rc.10 jar (E-1b), after rc.10 was tagged later the same day. No other repository
 was changed, and nothing was published or deployed.*
 
 **The question.** How can human users and agent harnesses administer Charter
@@ -65,11 +66,7 @@ it stands.
 
 The details are in [the debrief](./debrief.md).
 
-**Dispositions, 24 December 2026.** The Operator, acting as Architect, and
-K4::Navigator endorsed the principal recommendations and resolved all eleven
-questions: "Operator and K4::Navigator disposition, 24 Dec 2026, relayed by the Root Dispatcher" ([disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md)). They are summarised in
-[the debrief](./debrief.md#dispositions-24-december-2026). The research
-pages themselves stay research evidence.
+**Dispositions, 24 December 2026.** All eleven questions were resolved by the Operator, acting as Architect, with K4::Navigator, as relayed ([source record](../../context/architect-disposition-2026-12-24-front-door-ii.md)).
 
 | Page | Holds |
 |---|---|

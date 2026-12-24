@@ -47,6 +47,7 @@ Where to look: open questions for the Architect are under
 [raised on 20 December 2026](#raised-on-20-december-2026),
 [raised on 22 December 2026](#raised-on-22-december-2026),
 [raised on 23 December 2026](#raised-on-23-december-2026),
+[raised on 24 December 2026](#raised-on-24-december-2026) (resolved the same day),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -1179,10 +1180,13 @@ whether Pack Composer can be revived as a consumer of Charter's API, and
 which frontend foundations would permit a later Kitty Studio. Its
 [debrief](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/debrief.md) proposes slices S0 to S7, and its
 [frontend architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/frontend-architecture.md) proposes a
-solution shape. Both are proposals. The questions below are open. A line
+solution shape. Both are proposals. The questions below were raised open
+and resolved the same day (below the table). A line
 beginning **Recommendation** is the research session's, and nothing more.
 Charter evidence was gathered at pre-release (the rc.10 release head
-`6deb9453`).
+`6deb9453`). rc.10 was tagged later the same day at `03579a6`, with the same
+service and contract, and the walk was repeated against the released jar
+(research evidence, E-1b).
 
 | | Question | What the evidence shows | Bears on |
 |---|---|---|---|
@@ -1205,6 +1209,17 @@ therefore acceptable to the Operator as the provisional direction under
 the commission's "no new backend". This is the Operator's answer on the
 commission's boundary, not the Architect's ruling. Q-1 stays open for the
 Architect, and the Operator may revisit it.
+
+*Corrected 24 December 2026,* after the independent review of pull request
+146. Two corrections to the Q-1 row of the table above, which is kept as
+raised:
+- Charter's guard checks `Origin`, `Sec-Fetch-Site` and `Sec-Fetch-Mode`, not
+  every `Sec-Fetch-*` header.
+- Events' read service does not have "the same posture". It is loopback-only
+  and refuses cross-site requests and foreign origins, but admits a
+  same-origin page on its own loopback port.
+
+Q-1's disposition concerns Charter and stands.
 
 *Since 24 December 2026* (**Decided**, as relayed: "Operator and K4::Navigator
 disposition, 24 Dec 2026, relayed by the Root Dispatcher"; the Operator
@@ -1234,7 +1249,9 @@ raised.
     vocabulary and lacks a lifecycle-definition reference". This
     corroborates
     [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/README.md)
-    and Golden Calf, which has no record in Wayfinder at this revision.
+    and Golden Calf, which has no research record in Wayfinder at this
+    revision. It is named in the
+    [Afterimage retirement commission](../context/architect-commission-2026-12-23-afterimage-retirement.md).
   - *Intended direction:* "lifecycle-agnostic operational facts and status
     projections, with definition identity and authored semantics obtained
     from Charter".

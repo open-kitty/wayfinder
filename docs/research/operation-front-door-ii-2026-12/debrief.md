@@ -31,42 +31,20 @@ guidance and not a decision. Each claim carries one of the commission's tags:
 **observed** (observed incumbent capability), **demonstrated** (demonstrated
 API consumption), **experimental** (experimental feasibility), **proposal**
 (architectural proposal) and **unresolved** (unresolved dependency). Charter
-evidence was gathered at pre-release, from a local build of the rc.10
-release head `6deb9453`. The raw evidence and the coordinator's verification
+evidence was first gathered at pre-release, from a local build of the rc.10
+release head `6deb9453` with its tests skipped. rc.10 was tagged later on 24 December, at `03579a6`; its service and contract are identical to `6deb9453` (one changelog file differs). E-1 was then re-run against the released, checksum-verified service jar, with the same results ([E-1b](./evidence/README.md#e-1b-the-same-walk-against-the-released-rc10-jar)). The Open Packs content
+stays pre-release either way: no Open Packs release at pack schema 2.0
+exists yet. The raw evidence and the coordinator's verification
 are in the [evidence](./evidence/README.md).*
 
 ## Dispositions, 24 December 2026
 
-The Operator, acting as Architect, and K4::Navigator endorsed the principal
-recommendations and disposed of Q-1 to Q-11. In the words cited for each:
-"Operator and K4::Navigator disposition, 24 Dec 2026, relayed by the Root Dispatcher". The source record is the [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md). **All eleven questions are resolved.**
-The dispositions are recorded in the
-[worklist](../../plans/open-decisions.md#questions-left-by-operation-front-door-ii)
-and in the
-[logical architecture](../../architecture/logical-architecture.md#administering-charter-through-an-interface).
-Below, the findings are kept as they were written. Where a disposition
-changed a recommendation, it says so.
-
-- The stateless host is accepted provisionally as a transport adapter.
-- Delivery is local and single-operator first.
-- `open-kitty/pack-composer` is retained and reconstructed selectively.
-- No draft persistence.
-- Open Packs' registration index is used for discovery.
-- The frontend presents only what Charter provides.
-- Charter owns its operational documentation, and Open Packs distributes
-  skills and toolguides that point to it.
-- MCP is deferred until usage shows a need.
-- **No temporary lane-bound Mission Status adapter.** The Events contract is
-  a preserved dependency.
-- Angular, Atomic Design and feature-local signals, with RxJS where useful.
-  Packaging and federation wait for consumers.
-- The Operator is the first customer.
-
-The research's implementation options (intent tables, universal Result
-wrappers, contract-pin enforcement) are "not mandatory requirements".
-Pre-release experimental evidence stays distinct from demonstrated
-consumption of the released composition. No consumption of a released rc.10
-has been demonstrated yet.
+All eleven questions were resolved on 24 December 2026 by the Operator,
+acting as Architect, with K4::Navigator, as relayed: see the
+[source record](../../context/architect-disposition-2026-12-24-front-door-ii.md)
+and the [worklist](../../plans/open-decisions.md#questions-left-by-operation-front-door-ii).
+The findings below are kept as written. Where a disposition overrides a
+recommendation, the text says so.
 
 ## Short answer
 
@@ -95,7 +73,7 @@ frontend therefore needs something between the browser and Charter: a
 stateless same-origin host holding a scoped token, a native shell, or a
 change to Charter's decision. The proof of concept demonstrated the first.
 Whether such a host counts as the "new backend" the commission rules out is
-for the Operator and the Architect ([Q-1](#7-outstanding-questions)).
+for the Operator and the Architect ([Q-1](#7-questions-resolved-24-december-2026)).
 
 **For agents, guidance first; no MCP adapter now.** Recommended:
 - a discoverable bootstrap and an administration toolguide, which consume the
@@ -124,17 +102,17 @@ already found it stale, and this research confirms that.
 
 | Part | What it is | Verdict |
 |---|---|---|
-| Go server on PocketBase | Collections `packs`, `pack_artifacts`, `pack_version_history`, `charters`, `charter_items`; its own `/api/charters/{id}/activate`, `/items/{id}/toggle`, `/grid`; ancestor resolution (`server/pack/resolve.go`); conflict detection by "(type,id) shared across packs" (`server/charter/conflict.go:35-41`); Core's bundle schema copied by value (`server/charter/bundle.go`); no authentication ("C-003: no auth this mission") | **Retire.** It is a competing registry, activation store and composition rule. Its conflict rule is coarser than Charter's, which settles sibling conflicts by settlement entries and dependency order (Charter ADR-0095) |
+| Go server on PocketBase | Collections `packs`, `pack_artifacts`, `pack_version_history`, `charters`, `charter_items`; its own `/api/charters/{id}/activate`, `/items/{id}/toggle`, `/grid`; ancestor resolution (`server/pack/resolve.go`); conflict detection that groups items by artefact type and id and flags groups whose members come from different packs (`server/charter/conflict.go:35-41`); Core's bundle schema copied by value (`server/charter/bundle.go`); no authentication ("C-003: no auth this mission") | **Retire.** It is a competing registry, activation store and composition rule. Its conflict rule is coarser than Charter's, which settles sibling conflicts by settlement entries and dependency order (Charter ADR-0095) |
 | CLI coupling | `spec-kitty doctrine pack validate` (removed), the `doctrine` Python package found through the CLI's shebang, file scanning by suffix, `org-charter.yaml` for identity | **Retire.** Every name is gone (R5 §F8) |
 | Angular 22 web UI | About 11,000 lines of TypeScript and 62 components. Spartan "helm" primitives on Tailwind 4, signal-first state, Vitest. It builds; 2 of 498 tests fail on a jsdom `Blob` issue (relayed from lens A) | **Harvest selectively** (§2) |
 | Data access | Six services, all bound to PocketBase collections or the Go routes | **Retire** |
-| "Active charter" and client-side composition | `ActiveCharterStore`, `CharterMembershipService`, `add-to-charter-control`: the browser composes and holds an active charter | **Retire.** Composition and activation are Charter's ([Q-4](#7-outstanding-questions)) |
+| "Active charter" and client-side composition | `ActiveCharterStore`, `CharterMembershipService`, `add-to-charter-control`: the browser composes and holds an active charter | **Retire.** Composition and activation are Charter's ([Q-4](#7-questions-resolved-24-december-2026)) |
 
 *Observed:* Charter's own documents still place "the pack composer" in
 Team Kitty, as a reader of the Events *Mission Status Read API*. They do not
 describe it as a Charter consumer (Charter `docs/context/product.md:50`).
 Three sources gave three answers on this when R5 asked; the code now gives a
-fourth ([Q-3](#7-outstanding-questions)).
+fourth ([Q-3](#7-questions-resolved-24-december-2026)).
 
 ## 2. Reusable components and boundaries
 
@@ -183,7 +161,7 @@ ran it.
 | Journey step | Charter today | Status |
 |---|---|---|
 | 1. Connect | `GET /`, with HATEOAS links; `GET /info`, with versions and the pack schema table; `GET /openapi.yaml`; every answer carries `Charter-Contract-Version` | Supported, demonstrated |
-| 2. Discover packs | Nothing lists what *could* be registered. Open Packs publishes a `registration-index-v<X.Y.Z>.json` with each release | **Unavailable in Charter.** A consumer can read Open Packs' index ([Q-5](#7-outstanding-questions)) |
+| 2. Discover packs | Nothing lists what *could* be registered. Open Packs publishes a `registration-index-v<X.Y.Z>.json` with each release | **Unavailable in Charter.** A consumer can read Open Packs' index ([Q-5](#7-questions-resolved-24-december-2026)) |
 | 2. Register | `POST /packs` from `git`, `https_archive` or `filesystem`; `PUT /packs/{id}` by upload; `?dryRun=true`; `202` plus a status to poll. Off by default (`charter.registration.enabled`) | Supported, demonstrated (dry run, refusal, success) |
 | 3. Browse | `GET /offering` (packs in merge order, `dependsOn`, `registrationState`, `refusedClosures`); pack, document, artefacts, references, presets, and typed reads per kind | Supported, demonstrated. No `GET /packs` list: the offering is that list. Version history not examined |
 | 3. Inspect definitions | Pack-scoped reads of profiles, skills, mission types, steps, skeletons and generic kinds; lifecycles are embedded in mission types | Supported; no separate lifecycle read |
@@ -283,8 +261,11 @@ existing material, and they are written for people.
 - Charter sends no CORS headers, so a page cannot call Charter directly.
 - Node's built-in `fetch` adds `Sec-Fetch-Mode: cors` on its own and is
   refused too.
-- Events' read service has the same posture (loopback only, Host and Origin
-  guard, "no allowed-origin configuration").
+- Events' read service is loopback-only and refuses cross-site requests and
+  foreign origins. It admits a same-origin page on its own loopback port
+  (`HostOriginFilter.java:24-28,72` at `d241dca`). That is not Charter's
+  posture. *Corrected 24 December 2026* after the independent review: an
+  earlier version said "the same posture".
 
 The guard exists against DNS rebinding and against cross-site use of a local
 token. It is a deliberate security property, not an omission.
@@ -294,7 +275,7 @@ token. It is a deliberate security property, not an omission.
 | **A. A stateless same-origin host** (demonstrated) | A small process the person runs: it serves the static frontend, forwards to Charter over plain HTTP with a scoped token, and stores and decides nothing | Charter's guard unchanged. The token never reaches the browser | A process to run. The token's scope is the whole authority, so a host shared by several people shares one authority |
 | B. A native shell | The same host inside a desktop application (Tauri, Electron), as Ocelle's `kitty-core` does for Events | As A | A desktop distribution per OS |
 | C. A browser mode in Charter | An opt-in allowed-origin list and CORS | One process fewer | Reopens ADR-0018 D9 and ADR-0087 against rebinding, and puts a token in browser storage. Charter's decision, not this commission's |
-| D. Charter serves the frontend | Static files from the service | One process | Still refused: a same-origin `fetch` carries `Sec-Fetch-*`. Needs C as well |
+| D. Charter serves the frontend | Static files from the service | One process | Still refused: a same-origin `fetch` carries `Sec-Fetch-Site` and `Sec-Fetch-Mode`; `Sec-Fetch-Site: same-origin` was refused in E-1b. Needs C as well |
 
 **Proposal: A.** It is the only option that changes nothing in Charter. Under
 INV-04 it is presentation's adapter, not a backend: it holds no
@@ -304,12 +285,12 @@ one for their own reasons; it is then theirs, and derived",
 [logical architecture](../../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 
 Whether the Operator's "no new backend" admits it was the Operator's to say
-([Q-1](#7-outstanding-questions)). The Operator answered first-hand in the research
+([Q-1](#7-questions-resolved-24-december-2026)). The Operator answered first-hand in the research
 session on 24 December 2026: "Host is acceptable for now, we can revisit this
 later". The answer is provisional, and the question stays open for the Architect. A *hosted*, multi-user frontend is another
 matter. It would press for per-user and per-activation authorisation, which
 Charter defers (ADR-0034, #396). Building it in the host would re-decide
-ADR-0087's authorities outside Charter ([Q-2](#7-outstanding-questions)).
+ADR-0087's authorities outside Charter ([Q-2](#7-questions-resolved-24-december-2026)).
 
 ### 5.2 Where a frontend would drift into authority
 
@@ -321,7 +302,7 @@ ADR-0087's authorities outside Charter ([Q-2](#7-outstanding-questions)).
 | Keeping registration history | No list of registrations | Show the registration in hand; history is Charter's to offer |
 | Judging conflicts | Pack Composer already does | Render `refusedClosures`, tensions and refusals verbatim |
 | Per-user permissions in the host | Scopes are per operation | Local, single-deployer use until Charter decides authorisation |
-| A "draft activation" in the browser | Pack Composer's "charter draft" | Selection held in view state until submitted; if drafts need persistence, they are Charter's ([Q-4](#7-outstanding-questions)) |
+| A "draft activation" in the browser | Pack Composer's "charter draft" | Selection held in view state until submitted; if drafts need persistence, they are Charter's ([Q-4](#7-questions-resolved-24-december-2026)) |
 | Recomputing Mission states | Derived Mission states exist only in Core code, and Events' projection is lane-bound | Mission Status waits for a published projection (§8 of the [architecture](./frontend-architecture.md#8-mission-status-and-events)) |
 
 ### 5.3 Rehabilitation against reconstruction
@@ -343,7 +324,7 @@ prerequisite, and rc.11 is a possible horizon, not a commitment.
 
 | Slice | What | Useful on its own because | Depends on |
 |---|---|---|---|
-| **S0** | Not this work: Charter rc.10 published, and an Open Packs release at pack schema 2.0 | Without it a fresh rc.10 has no foundation content (*unresolved*, E-1) | Charter, Open Packs |
+| **S0** | Not this work: an Open Packs release at pack schema 2.0 (Charter rc.10 was published on 24 December) | Without it a fresh rc.10 has no foundation content (*unresolved*, E-1) | Charter, Open Packs |
 | **S1** | **Agent guidance.** Charter's how-to, written for agents: get and start it, find the token, register the foundation packs, then an administration toolguide (scopes, `ETag`/`If-Match`, `dryRun`, problem codes, the Node `fetch` pitfall). Plus one entry pointer that is reachable without Charter | Closes the gap the trial found, at the cost of documents | S0 for accuracy |
 | **S2** | **A read-only Charter explorer.** A fresh Angular app with harvested parts; a generated client over a non-`fetch` transport; the stateless host with a read-scoped token. Connect, offering, packs, artefacts, activations, effective set with provenance, tensions, skipped, refusals | A human can see what is registered and in force, and why. Writes nothing | Q-1 |
 | **S3** | **Activation management.** Select, unselect, exclude and apply a preset, with `ETag`, rendered refusals and a host token with `activation:modify` or `compose` | The core administrative act | S2 |
@@ -402,7 +383,7 @@ integration, and was not run.
    about Charter. It does not administer Charter, and it should not be
    extended to.
 
-## 7. Outstanding questions
+## 7. Questions (resolved 24 December 2026)
 
 *Resolved on 24 December 2026*, all eleven, by the [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md) (see
 [Dispositions](#dispositions-24-december-2026)). The questions below are
@@ -442,7 +423,9 @@ In short:
 - **No demonstrated human need was found** (lens D). The commission is the
   demand signal. The first slices are read-only and small, so that the cost of
   being wrong is small. Q-11 asks for a named consumer before S3 and S4.
-- **Pre-release evidence.** E-1 ran a local build of an unreleased head with
+- **Released rc.10.** E-1b repeated E-1 against the released rc.10 jar; the
+  agent trial and the proof of concept were not repeated against it.
+- **Pre-release evidence.** E-1 ran a local build of the then-unreleased head with
   its tests skipped. The Open Packs foundation content was modified to be
   accepted.
 - **One coordinating session and its delegates.** This is not independent

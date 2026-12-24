@@ -38,11 +38,10 @@ related:
 >
 > This record accepts no decision record and approves no page. Under the
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
-> position confers no architectural authority by itself. The authority
-> recorded here is the one the message states. Whether the Operator may act
-> as Architect is governed by
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-> and this record does not decide it. Not edited to track later decisions.
+> position confers no architectural authority by itself, and "The Operator
+> also holds the Architect role; a record says where an answer was given in
+> that capacity". This record says so: as relayed, not received first-hand.
+> Not edited to track later decisions.
 >
 > **What it bears on.**
 > - The questions it disposes of are recorded in the worklist entry
@@ -57,8 +56,9 @@ related:
 >   evidence.
 > - The Events finding corroborates
 >   [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/README.md).
->   The message also names Golden Calf, which has no record in Wayfinder at
->   this revision.
+>   The message also names Golden Calf, which has no research record in
+>   Wayfinder at this revision; it is named in the
+>   [Afterimage retirement commission](./architect-commission-2026-12-23-afterimage-retirement.md).
 > - The landing instructions concern pull request 146 and are not
 >   architecture.
 

@@ -63,13 +63,7 @@ nothing is prescribed between it and what it reads
 (Candidate) says presentation holds no authoritative state and submits
 intent to whoever is entitled to decide.
 
-**Decided since, as relayed** (the Operator acting as Architect, with
-K4::Navigator, 24 December 2026; [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md)). Q-10: "Angular initially, Atomic
-Design, feature-local signals and RxJS where useful. Defer shared packaging
-and federation decisions until justified by actual consumers." Q-9: no
-temporary lane-bound Mission Status adapter. Also: "The research's
-implementation options are not mandatory requirements: intent tables,
-universal Result wrappers and contract-pin enforcement."
+**Decided since, as relayed** on 24 December 2026, by the Operator acting as Architect with K4::Navigator: Q-9 and Q-10, and that the research's implementation options are not requirements ([source record](../../context/architect-disposition-2026-12-24-front-door-ii.md)).
 
 **Everything else below is proposal.** The intent table (§5), the Result
 wrappers and the contract pin (§4) are options, not requirements. §8's
@@ -117,8 +111,11 @@ depends on.
 - Mission feature state asks the Charter port for the lifecycle definition a
   fact names. That is the only dependency between the features, and it goes
   through a port, not between stores.
-- The same-origin host is there because both services refuse browsers
-  ([debrief §5.1](./debrief.md#51-the-browser-constraint)). In a native shell
+- The same-origin host is there because Charter refuses browsers, and
+  Events admits only its own origin
+  ([debrief §5.1](./debrief.md#51-the-browser-constraint)). *Corrected
+  24 December 2026:* an earlier version said "both services refuse
+  browsers". In a native shell
   it is the shell.
 - No path writes to Events. An operational action, if a module ever offers
   one, goes to coordination, as the logical architecture already says.
@@ -258,7 +255,7 @@ the shared presentation layer uses is Q-10. It need not be settled before S5.
 
 **Authentication in the host.** The host holds a scoped token per backend, as
 its deployer configures. Per-user identity is not the frontend's to invent
-([debrief Q-2](./debrief.md#7-outstanding-questions)).
+([debrief Q-2](./debrief.md#7-questions-resolved-24-december-2026)).
 
 ## 7. Where Pack Composer fits
 
@@ -300,9 +297,9 @@ Events and Charter):
     applies now.
 
 *Unresolved dependency.* Events cannot yet say which definition governs a
-record. Until it can, a Mission Status module either encodes the incumbent
-lanes behind an adapter, as a stopgap with rework to follow, or waits. That
-is Q-9.
+record. Until it can, a Mission Status module waits. The Q-9 disposition
+rejects a temporary lane-bound adapter
+([worklist](../../plans/open-decisions.md#questions-left-by-operation-front-door-ii)).
 
 ## 9. A bounded proof of concept, done and next
 
