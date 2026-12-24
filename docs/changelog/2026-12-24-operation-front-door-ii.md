@@ -1,0 +1,50 @@
+---
+title: "Operation Front Door II: administering Charter, Pack Composer and Kitty Studio"
+description: "Research added: Charter administration for people and agents, Pack Composer against Charter's API, a frontend architecture proposal and eleven worklist questions."
+doc_status: draft
+updated: 2026-12-24T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [research, front-door-ii, charter, pack-composer, kitty-studio]
+related:
+  - plans/open-decisions
+  - architecture/logical-architecture
+---
+
+# 2026-12-24 — Operation Front Door II: administering Charter, Pack Composer and Kitty Studio
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page added is a draft; the one reference page changed gains
+> a subsection marked *Candidate*.
+
+## Research added
+
+- **[Operation Front Door II, December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md)**:
+  kept with the research evidence and not published on the site. The
+  Operator commissioned it on 24 December 2026, as relayed, in three
+  dispatches read as one. It asks how people and agents can administer
+  Charter, whether Pack Composer can be revived as a consumer of Charter's
+  API, and which frontend foundations would permit a later Kitty Studio. It
+  holds the debrief, a proposed frontend architecture, the commission as
+  relayed, and evidence: a walk of a disposable pre-release Charter, a
+  proof of concept, an unguided agent trial, and four lenses' reports, one
+  of them opposed.
+
+  Its headline: Charter's contract already covers the administration
+  journey. Pack Composer's server is a second governance system and retires;
+  part of its web UI survives. Charter refuses every browser request by an
+  accepted decision, so a web frontend needs a stateless host of its
+  builder's, or a native shell, or a change that would be Charter's.
+
+## Reference changed
+
+- [Logical architecture](../architecture/logical-architecture.md#administering-charter-through-an-interface):
+  a *Candidate* subsection, "Administering Charter through an interface",
+  with a diagram. It records the Operator's direction of 24 December 2026,
+  as relayed, without ratifying it.
+
+## Worklist
+
+- [Questions left by Operation Front Door II](../plans/open-decisions.md#questions-left-by-operation-front-door-ii):
+  Q-1 to Q-11.
