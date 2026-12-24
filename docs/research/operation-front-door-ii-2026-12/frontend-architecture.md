@@ -63,7 +63,17 @@ nothing is prescribed between it and what it reads
 (Candidate) says presentation holds no authoritative state and submits
 intent to whoever is entitled to decide.
 
-**Everything below is proposal.**
+**Decided since, as relayed** (the Operator acting as Architect, with
+K4::Navigator, 24 December 2026; [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md)). Q-10: "Angular initially, Atomic
+Design, feature-local signals and RxJS where useful. Defer shared packaging
+and federation decisions until justified by actual consumers." Q-9: no
+temporary lane-bound Mission Status adapter. Also: "The research's
+implementation options are not mandatory requirements: intent tables,
+universal Result wrappers and contract-pin enforcement."
+
+**Everything else below is proposal.** The intent table (§5), the Result
+wrappers and the contract pin (§4) are options, not requirements. §8's
+stopgap alternative was rejected by the Q-9 disposition.
 
 ## 2. The arrangement
 

@@ -35,6 +35,39 @@ evidence was gathered at pre-release, from a local build of the rc.10
 release head `6deb9453`. The raw evidence and the coordinator's verification
 are in the [evidence](./evidence/README.md).*
 
+## Dispositions, 24 December 2026
+
+The Operator, acting as Architect, and K4::Navigator endorsed the principal
+recommendations and disposed of Q-1 to Q-11. In the words cited for each:
+"Operator and K4::Navigator disposition, 24 Dec 2026, relayed by the Root Dispatcher". The source record is the [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md). **All eleven questions are resolved.**
+The dispositions are recorded in the
+[worklist](../../plans/open-decisions.md#questions-left-by-operation-front-door-ii)
+and in the
+[logical architecture](../../architecture/logical-architecture.md#administering-charter-through-an-interface).
+Below, the findings are kept as they were written. Where a disposition
+changed a recommendation, it says so.
+
+- The stateless host is accepted provisionally as a transport adapter.
+- Delivery is local and single-operator first.
+- `open-kitty/pack-composer` is retained and reconstructed selectively.
+- No draft persistence.
+- Open Packs' registration index is used for discovery.
+- The frontend presents only what Charter provides.
+- Charter owns its operational documentation, and Open Packs distributes
+  skills and toolguides that point to it.
+- MCP is deferred until usage shows a need.
+- **No temporary lane-bound Mission Status adapter.** The Events contract is
+  a preserved dependency.
+- Angular, Atomic Design and feature-local signals, with RxJS where useful.
+  Packaging and federation wait for consumers.
+- The Operator is the first customer.
+
+The research's implementation options (intent tables, universal Result
+wrappers, contract-pin enforcement) are "not mandatory requirements".
+Pre-release experimental evidence stays distinct from demonstrated
+consumption of the released composition. No consumption of a released rc.10
+has been demonstrated yet.
+
 ## Short answer
 
 Accessible Charter administration is feasible on what Charter already
@@ -370,6 +403,10 @@ integration, and was not run.
    extended to.
 
 ## 7. Outstanding questions
+
+*Resolved on 24 December 2026*, all eleven, by the [disposition](../../context/architect-disposition-2026-12-24-front-door-ii.md) (see
+[Dispositions](#dispositions-24-december-2026)). The questions below are
+kept as they were raised.
 
 Recorded in the worklist under
 [Questions left by Operation Front Door II](../../plans/open-decisions.md#questions-left-by-operation-front-door-ii).

@@ -1206,6 +1206,50 @@ the commission's "no new backend". This is the Operator's answer on the
 commission's boundary, not the Architect's ruling. Q-1 stays open for the
 Architect, and the Operator may revisit it.
 
+*Since 24 December 2026* (**Decided**, as relayed: "Operator and K4::Navigator
+disposition, 24 Dec 2026, relayed by the Root Dispatcher"; the Operator
+acting as Architect, as the message states; [disposition](../context/architect-disposition-2026-12-24-front-door-ii.md)).
+**All eleven questions are resolved.** Each row gives the disposition in its
+own words, shortened, and what it leaves. The table above is kept as it was
+raised.
+
+| | Disposition, as relayed | Left |
+|---|---|---|
+| Q-1 | "Accept a thin, stateless same-origin host provisionally. It is a transport adapter, not another governance backend." | Resolved, provisionally; may be revisited |
+| Q-2 | "Initial delivery targets local, single-operator use. Multi-user authorisation semantics belong to Charter and are deferred." | Resolved. Multi-user authorisation is Charter's, deferred |
+| Q-3 | "Retain `open-kitty/pack-composer`. Selectively reconstruct its implementation, preserving useful presentation components and retiring the competing backend. Correct outdated ecosystem references." | Resolved. Correcting Charter's references is Charter's own practice |
+| Q-4 | "Ordinary unsaved frontend state suffices. No dedicated draft persistence mechanism." | Resolved |
+| Q-5 | "Consume Open Packs' published registration index. Charter remains authoritative for registered packs." | Resolved |
+| Q-6 | "Present the information Charter actually provides. Do not reproduce composition or resolution logic in the frontend." | Resolved |
+| Q-7 | "Charter owns its operational documentation. Open Packs distributes discoverable skills and toolguides referencing it." | Resolved |
+| Q-8 | "Defer until actual usage demonstrates a requirement. No competing operational adapter." | Resolved |
+| Q-9 | "Reject a temporary lane-bound Mission Status adapter. Address the underlying contract during Events evolution." | Resolved. The contract is preserved below as a dependency |
+| Q-10 | "Angular initially, Atomic Design, feature-local signals and RxJS where useful. Defer shared packaging and federation decisions until justified by actual consumers." | Resolved. Shared packaging and federation wait for actual consumers |
+| Q-11 | "The Operator explicitly volunteers as the first customer." | Resolved |
+
+**Also recorded by the same disposition.**
+
+- **A preserved architectural dependency: the Events finding.**
+  - *What was found:* Events' Mission Status contract "embeds Core's lane
+    vocabulary and lacks a lifecycle-definition reference". This
+    corroborates
+    [Operation Crossroads](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/README.md)
+    and Golden Calf, which has no record in Wayfinder at this revision.
+  - *Intended direction:* "lifecycle-agnostic operational facts and status
+    projections, with definition identity and authored semantics obtained
+    from Charter".
+  - *What the frontend must not do:* "reconstruct the FSM, adjudicate
+    transition legality or assume all undertakings are software
+    development".
+  - *Next:* "Departure's execution journeys inform later Events design."
+    There is "No temporary adapter, and no new release prerequisite."
+- **Not requirements.** "The research's implementation options are not
+  mandatory requirements: intent tables, universal Result wrappers and
+  contract-pin enforcement."
+- **Evidence kept apart.** "Keep pre-release experimental evidence clearly
+  distinct from demonstrated consumption of the released composition." The
+  research's Charter evidence is pre-release throughout.
+
 ## Deferred until a stated condition
 
 Questions deliberately set aside. Each keeps its reasoning in its record

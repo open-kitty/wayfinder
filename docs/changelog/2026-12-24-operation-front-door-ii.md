@@ -15,8 +15,8 @@ related:
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every page added is a draft; the one reference page changed gains
-> a subsection marked *Candidate*.
+> nothing. Every page added is a draft. The reference page changed gains a
+> subsection that records a relayed disposition.
 
 ## Research added
 
@@ -40,11 +40,14 @@ related:
 ## Reference changed
 
 - [Logical architecture](../architecture/logical-architecture.md#administering-charter-through-an-interface):
-  a *Candidate* subsection, "Administering Charter through an interface",
-  with a diagram. It records the Operator's direction of 24 December 2026,
-  as relayed, without ratifying it.
+  a subsection, "Administering Charter through an interface", with a
+  diagram. Points marked **Decided** come from the relayed disposition; the
+  rest is *Candidate*. Kitty Studio stays the Operator's direction, relayed.
 
 ## Worklist
 
 - [Questions left by Operation Front Door II](../plans/open-decisions.md#questions-left-by-operation-front-door-ii):
-  Q-1 to Q-11.
+  Q-1 to Q-11, resolved the same day by the Operator, acting as Architect,
+  with K4::Navigator, as relayed. Their source record is
+  [Operation Front Door II: dispositions Q-1 to Q-11, as relayed](../context/architect-disposition-2026-12-24-front-door-ii.md);
+  the logical architecture's subsection cites it.
