@@ -1198,6 +1198,14 @@ Charter evidence was gathered at pre-release (the rc.10 release head
 | Q-10 | Which framework does a shared presentation layer use: Angular, or framework-neutral Web Components? | Pack Composer's UI is Angular with signals; Ocelle Studio's Mission components are Lit. Angular consumes custom elements natively. Needed only when S5 starts | S5, S7 |
 | Q-11 | Who is the first human consumer of a Charter administration interface? | None is named in the evidence; Charter's guides address a `governance-lead`. The Architect's answer of 18 December on another proposal: "The absence of a demonstrated need is a legitimate outcome." **Recommendation:** name one before S3 and S4 | S3, S4 |
 
+*Since 24 December 2026* (the Operator, first-hand, in the research
+session that prepared this entry, in answer to Q-1): "Host is acceptable
+for now, we can revisit this later". The stateless same-origin host is
+therefore acceptable to the Operator as the provisional direction under
+the commission's "no new backend". This is the Operator's answer on the
+commission's boundary, not the Architect's ruling. Q-1 stays open for the
+Architect, and the Operator may revisit it.
+
 ## Deferred until a stated condition
 
 Questions deliberately set aside. Each keeps its reasoning in its record
