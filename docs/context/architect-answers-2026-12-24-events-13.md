@@ -23,7 +23,8 @@ related:
 > (`session_019C2Tk5r51pcGV4wfDCWWnD`), through its question tool. The
 > Root Dispatcher relayed them to that session's implementer, who sent
 > them to the Wayfinder lander (`session_019C2Tk53DTh9D7u6SzgbjoQ`) as a
-> proposal. Neither recipient saw the original questions. The lander then
+> proposal. Neither recipient saw the original questions, as the implementer
+> reports. The lander then
 > put the answers, as relayed, to the Operator in its own session, and the
 > Operator confirmed them there first-hand. That confirmation, quoted
 > below, is this record's source.
