@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-23T00:00:00Z
+updated: 2026-12-24T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -1168,6 +1168,35 @@ more strongly: they "present the applicable offering". Local addition
 substitute a local definition. Continue or refuse according to the actual
 operation and obligation, preserving unrelated inspection and recovery
 capabilities."
+
+## Raised on 24 December 2026
+
+### Questions left by Operation Front Door II
+
+**Source.** [Operation Front Door II](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md) (research
+evidence) asked how people and agents can administer Charter conveniently,
+whether Pack Composer can be revived as a consumer of Charter's API, and
+which frontend foundations would permit a later Kitty Studio. Its
+[debrief](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/debrief.md) proposes slices S0 to S7, and its
+[frontend architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/frontend-architecture.md) proposes a
+solution shape. Both are proposals. The questions below are open. A line
+beginning **Recommendation** is the research session's, and nothing more.
+Charter evidence was gathered at pre-release (the rc.10 release head
+`6deb9453`).
+
+| | Question | What the evidence shows | Bears on |
+|---|---|---|---|
+| Q-1 | A web frontend needs something between the browser and Charter. Is a stateless same-origin host acceptable under "no new backend", or should Charter offer a browser mode? | Charter refuses any request carrying `Origin` or `Sec-Fetch-*`, with a valid token; "The browser checks are always on" (Charter ADR-0018 D9, kept by ADR-0087, Accepted). Run: a direct browser call failed, and a stateless host with a read-scoped token worked. Events' read service has the same posture. **Recommendation:** the stateless host, under [INV-04](../architecture/invariants.md#inv-04-presentation-holds-no-authoritative-state) | Slices S2 to S4; [administering Charter through an interface](../architecture/logical-architecture.md#administering-charter-through-an-interface) |
+| Q-2 | Does a hosted or multi-user Charter frontend wait for Charter's authorisation decision? | Scopes apply per operation, not per activation; tokens are configured by the deployer; no issuer exists (Charter ADR-0034, ADR-0087, #396). Per-user rules in a host would re-decide them outside Charter | Q-1; Charter |
+| Q-3 | Where does the Charter frontend live, and under what name? Should Charter's system context stop placing "the pack composer" under Team Kitty as a reader of the Mission Status Read API? | Pack Composer's server keeps its own PocketBase registry, activations and conflict rule, and retires; part of its web UI survives. Charter's `product.md` still places it under Team Kitty. **Recommendation:** selective reconstruction, a fresh start that harvests the presentation parts | S2; Charter's documents |
+| Q-4 | Is a persisted draft of an activation wanted? | Pack Composer held a "charter draft" in the browser. Charter offers `dryRun` on pack operations, not on activations. **Recommendation:** view state only, until submitted; any persistence is Charter's | S3 |
+| Q-5 | Is discovery of registrable packs a Charter operation, or a consumer reading Open Packs' registration index? | Charter lists what is registered, not what could be. Open Packs publishes `registration-index-v<X.Y.Z>.json` with each release | S4 |
+| Q-6 | Until Charter merges the offering, does an interface show only the effective reads of each activation? | "Merging is not applied yet (#10, #11)" (Charter `paths/offering.yaml`). **Recommendation:** yes; an interface does not merge | S2 |
+| Q-7 | Where do the agent bootstrap and the administration toolguide live? | A fresh agent with an endpoint and a token administered Charter in nine requests. The gap comes before that: getting, starting and connecting to Charter. No guidance for the service exists in Open Packs or RC9; Charter's own guides address people. The Architect's answers of 18 December put rationale in Wayfinder and reusable operational guidance in Open Packs | S1; [Front Door](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-2026-12/README.md) and Open Reach (#97) |
+| Q-8 | Does Charter's gate stand as the only route to an operational MCP adapter? | Charter ADR-0007 defers MCP as "one more thin adapter over the shared use-case seam"; the Operator's R4 puts "a minimal read-only agent script and real usage" first, and the script does not exist. **Recommendation:** no adapter outside Charter | S1; Charter Q7 |
+| Q-9 | Should a Mission Status module consume Events' lane-bound contract behind an adapter now, or wait for a lifecycle-agnostic projection that names its definition? | Events' `StatusLane` is Core's nine lanes; its phases and `lifecycleStatus` are fixed; status facts name no definition. Charter publishes authored lifecycle states and transitions | S6; [an interface built on the record and Charter](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter) |
+| Q-10 | Which framework does a shared presentation layer use: Angular, or framework-neutral Web Components? | Pack Composer's UI is Angular with signals; Ocelle Studio's Mission components are Lit. Angular consumes custom elements natively. Needed only when S5 starts | S5, S7 |
+| Q-11 | Who is the first human consumer of a Charter administration interface? | None is named in the evidence; Charter's guides address a `governance-lead`. The Architect's answer of 18 December on another proposal: "The absence of a demonstrated need is a legitimate outcome." **Recommendation:** name one before S3 and S4 | S3, S4 |
 
 ## Deferred until a stated condition
 

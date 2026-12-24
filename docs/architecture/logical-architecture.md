@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-24T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -305,6 +305,81 @@ interaction 2, in the
 described there as one "whose intended consumers are user- and
 community-built UIs"
 ([observed implementation](./observed-implementation.md#transition-authority-incumbent-and-interim)).
+
+### Administering Charter through an interface
+
+*Candidate*, proposed with
+[Operation Front Door II](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md) (research evidence, 24 December
+2026); not ratified. The interface above reads. An interface may also be
+how a person administers Charter: registering packs, composing an
+activation, inspecting what is in force and why. It is still a realisation
+of *Awareness and presentation*. What it adds is that it *submits*
+intentions, and *Establishing what applies* decides them, as
+[INV-04](./invariants.md#inv-04-presentation-holds-no-authoritative-state)
+already says of any presentation surface: it "submits intent to whoever is
+entitled to decide".
+
+- **Charter decides; the interface asks.** Registration, composition,
+  conflicts, what is in force and who may change it are Charter's answers.
+  An interface renders them, including Charter's refusals in Charter's
+  words. It keeps no registry, merges no packs, judges no conflict and
+  holds no authority of its own. Where Charter does not yet answer
+  something, a merged offering among them, the interface says so rather
+  than computing it.
+- **Two kinds of event, kept apart.** In the Operator's words, as relayed on
+  24 December 2026 and not ratified here: "frontend events express user
+  intentions and changes in view state, whereas the Events ledger records
+  operational facts". An interface's own events are never recorded as
+  operational facts. Where it offers an operational action, the request goes
+  to coordination, as above.
+- **Administration is not authoring.** Pack source is authored and versioned
+  where it lives, in a pack's own repository with its own checks. An
+  interface administers what Charter holds.
+- **Charter's refusal of browsers is Charter's.** *Evidence, not direction:*
+  Charter's service refuses every request from a browser, by its own
+  accepted decision. An interface's builder therefore puts something of
+  their own between the two: a local host or a native shell. Under INV-04 it
+  holds no authoritative state and decides nothing; it is the builder's, and
+  derived. Whether that is acceptable, and whether Charter should offer a
+  browser mode instead, is open
+  ([worklist](../plans/open-decisions.md#questions-left-by-operation-front-door-ii)).
+
+```mermaid
+flowchart LR
+    PPL["A person administering<br/>governance"]
+    UI["An administration interface<br/>Awareness and presentation;<br/>composed by its builder"]
+    H["Its builder's host<br/>no authoritative state"]
+    APP["Establishing what applies<br/>(Charter)"]
+    REC["Operational record"]
+
+    PPL -- "an intention: register, select, exclude" --> UI
+    UI -- "the intention, as a request" --> H
+    H -- "the request, with the authority it was given" --> APP
+    APP -- "the answer, or a refusal with its reasons" --> H
+    H --> UI
+    UI -- "what is registered, in force and why,<br/>in Charter's terms" --> PPL
+    UI -. "never: an interface event as a fact" .-x REC
+
+    classDef charter fill:#c18a32,color:#fff,stroke:#986c26
+    class APP charter
+```
+
+*An administration interface relays intentions to Charter and presents
+Charter's answers. The host is the builder's choice, needed today because
+Charter refuses browsers; it decides nothing. No transport, protocol or
+component is prescribed. The crossed edge marks a separation: an interface's
+own events are not operational facts.*
+
+**Composition into a studio.** *The Operator's direction, as relayed on
+24 December 2026, not ratified:* a future Kitty Studio is "an optional
+composition host" for independently useful instruments, Charter
+administration and Mission Status among them. Each has its own reactive
+adapter over the Charter API or the Events API, and they share one component
+library. *Candidate:* such a host is product composition among the
+[three responsibilities around native delivery](#three-responsibilities-around-native-delivery),
+not a new responsibility. No instrument requires it. A proposed solution
+shape is in the research's
+[frontend architecture](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/frontend-architecture.md), as a proposal only.
 
 ## Separations the boundaries protect
 
