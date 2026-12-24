@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Front Door II: a proposed frontend architecture"
-description: "Component layers on Atomic Design, transport-free service ports, feature-local reactive state, and a composition ladder from one app to an optional Kitty Studio. A proposal, not a decision."
+description: "Atomic Design layers, transport-free service ports, feature-local reactive state, and a composition ladder from one app to an optional Kitty Studio. A proposal."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context

@@ -1223,7 +1223,8 @@ Q-1's disposition concerns Charter and stands.
 
 *Since 24 December 2026* (**Decided**, as relayed: "Operator and K4::Navigator
 disposition, 24 Dec 2026, relayed by the Root Dispatcher"; the Operator
-acting as Architect, as the message states; [disposition](../context/architect-disposition-2026-12-24-front-door-ii.md)).
+acting as Architect, as the message states, and confirmed first-hand in
+the landing session of pull request 146; [disposition](../context/architect-disposition-2026-12-24-front-door-ii.md)).
 **All eleven questions are resolved.** Each row gives the disposition in its
 own words, shortened, and what it leaves. The table above is kept as it was
 raised.

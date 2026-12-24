@@ -49,6 +49,18 @@ related:
 
 - [Questions left by Operation Front Door II](../plans/open-decisions.md#questions-left-by-operation-front-door-ii):
   Q-1 to Q-11, resolved the same day by the Operator, acting as Architect,
-  with K4::Navigator, as relayed. Their source record is
+  with [the Architect's delegate], as relayed. Their source record is
   [Operation Front Door II: dispositions Q-1 to Q-11, as relayed](../context/architect-disposition-2026-12-24-front-door-ii.md);
   the logical architecture's subsection cites it.
+
+## Review at landing
+
+Checked by the lander at `bf912c9`: the four MAJOR findings of the
+independent review are fixed, the disposition record's hash verifies, and
+nothing is marked active or Accepted. In the landing session the Operator,
+as Architect, confirmed Q-1 to Q-11 first-hand; the record, the worklist
+and the logical architecture say so. "K4::Navigator" and "the Navigator"
+in Wayfinder's own prose read "[the Architect's delegate]"; quotations and
+the relayed message are unchanged.
+Four research descriptions were shortened to the 180-character limit,
+which CI's validation of the research section enforces.

@@ -312,7 +312,7 @@ Proposed with
 [Operation Front Door II](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-front-door-ii-2026-12/README.md)
 (research evidence, 24 December 2026). Where a point below is marked
 **Decided**, it comes from the Operator's [disposition of 24 December 2026](../context/architect-disposition-2026-12-24-front-door-ii.md), given acting as Architect
-with K4::Navigator, as relayed. The rest is *Candidate*. The interface above reads. An interface may also be
+with [the Architect's delegate], as relayed, and confirmed first-hand at landing. The rest is *Candidate*. The interface above reads. An interface may also be
 how a person administers Charter: registering packs, composing an
 activation, inspecting what is in force and why. It is still a realisation
 of *Awareness and presentation*. What it adds is that it *submits*
