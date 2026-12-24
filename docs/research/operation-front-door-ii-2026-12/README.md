@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Front Door II, December 2026
-description: "How can people and agents administer Charter conveniently, can Pack Composer be revived as a Charter frontend, and what frontend foundations permit a later Kitty Studio? Research, 24 December 2026. Evidence and advice."
+description: "How people and agents can administer Charter, whether Pack Composer can be revived as its frontend, and foundations for a later Kitty Studio. Research, 24 December 2026."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context

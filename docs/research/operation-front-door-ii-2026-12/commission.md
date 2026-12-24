@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Front Door II: the commission, as relayed"
-description: "The Operator's three dispatches for Front Door II, the transcribed direction diagram and the Root Dispatcher's practicalities, as relayed to the research session on 24 December 2026."
+description: "The Operator's three dispatches for Front Door II, the direction diagram as transcribed and the Root Dispatcher's practicalities, as relayed on 24 December 2026."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context

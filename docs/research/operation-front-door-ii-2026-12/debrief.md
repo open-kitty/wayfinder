@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Front Door II: the debrief"
-description: "Pack Composer against Charter's API: what survives, what Charter covers, human and agent journeys, the browser constraint, agent guidance and MCP, effort, slices and open questions. Evidence and advice."
+description: "Pack Composer against Charter's API: what survives, Charter's coverage, human and agent journeys, the browser constraint, MCP, effort, slices and questions. Evidence."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context

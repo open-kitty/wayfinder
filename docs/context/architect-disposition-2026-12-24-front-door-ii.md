@@ -1,6 +1,6 @@
 ---
 title: "Operation Front Door II: dispositions Q-1 to Q-11 of 24 December 2026, as relayed"
-description: "The Operator, acting as Architect, and the Navigator's dispositions of Front Door II's questions, the Events dependency and the landing route, as relayed."
+description: "The Operator, acting as Architect, and [the Architect's delegate]'s dispositions of Front Door II's questions, the Events dependency and the landing route, as relayed."
 doc_status: draft
 updated: 2026-12-24T00:00:00Z
 type: Context
@@ -23,7 +23,7 @@ related:
 > session (`session_019C2Tk6aF2vDUzu5zmtnW8m`), which wrote this record, on
 > 24 December 2026. It says that "The Operator and the Navigator endorse your
 > principal recommendations" and gives the dispositions "verbatim". The
-> recording session did not receive them from the Operator or the Navigator
+> recording session did not receive them from the Operator or [the Architect's delegate]
 > directly. The text inside the block below is the message as received. It
 > hashes to SHA-256
 > `7bf7a6b610916ff23fc4427d257551e5caca0be6522710219e1c4ecc7d63b095`
@@ -31,7 +31,7 @@ related:
 >
 > **Standing.** The message says: "The Operator is acting here as Architect
 > for the dispositions. Record exactly that." It is recorded so. These are
-> the Operator's dispositions given as Architect, with K4::Navigator, as
+> the Operator's dispositions given as Architect, with [the Architect's delegate], as
 > relayed. Earlier the same day, the Operator had answered Q-1 first-hand in
 > the recording session: "Host is acceptable for now, we can revisit this
 > later". The relayed Q-1 disposition agrees with that answer.
@@ -40,7 +40,11 @@ related:
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
 > position confers no architectural authority by itself, and "The Operator
 > also holds the Architect role; a record says where an answer was given in
-> that capacity". This record says so: as relayed, not received first-hand.
+> that capacity". This record says so: as relayed, not received first-hand
+> by the recording session. In the landing session of pull request 146
+> (`session_019C2Tk53DTh9D7u6SzgbjoQ`), on 24 December 2026, the Operator,
+> as Architect, confirmed Q-1 to Q-11 as recorded, first-hand: "Yes,
+> confirm first-hand".
 > Not edited to track later decisions.
 >
 > **What it bears on.**
