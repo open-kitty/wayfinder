@@ -1,0 +1,276 @@
+---
+title: Ecosystem portfolio and stewardship
+description: What Open Kitty maintains, incubates, archives or restricts; five stewardship decisions; deferred capital; the design identity and distribution transparency.
+doc_status: draft
+updated: 2026-12-25T00:00:00Z
+type: Architecture
+kind: Explanation
+tags: [portfolio, stewardship, ecosystem, design-identity, licensing, intended-architecture]
+related:
+  - context/operator-evaluation-2026-12-25-ecosystem-curation
+  - architecture/logical-architecture
+  - context/architect-disposition-2026-12-24-front-door-ii
+  - context/architect-rulings-2026-12-20-outstanding-decisions
+  - plans/open-decisions
+sidebar:
+  order: 9
+---
+
+# Ecosystem portfolio and stewardship
+
+*View: the ecosystem portfolio, above the logical architecture.*
+
+This page says what Open Kitty means to keep as a maintained capability and
+what it keeps only as history or for preservation. The
+[logical architecture](./logical-architecture.md#who-owns-what-in-the-ecosystem)
+says what each component is for. This page decides nothing about that, and
+it adds no release prerequisite.
+
+**Where it comes from.** The page carries the
+[evaluation of 25 December 2026](../context/operator-evaluation-2026-12-25-ecosystem-curation.md)
+into the architecture. The Operator endorsed the evaluation and confirmed it
+first-hand. Each statement below carries one of four markings:
+
+| Marking | Meaning |
+|---|---|
+| **Endorsed** | Operator-endorsed direction, in the evaluation's words or close to them |
+| *Research, as reported* | A finding of the investigation the evaluation draws on. It was not read or verified here |
+| **Awaiting authorisation** | An action that needs an owner's approval, consent or verified rights. None is done |
+| **Demonstrated** | Shown working. Nothing on this page is demonstrated yet |
+
+On the Operator's instruction, rights questions are named here only as
+"pending rights clarification". The detail stays in restricted records.
+
+## Five decisions, made independently
+
+**Endorsed.** Five decisions about any repository are made independently
+of each other:
+
+1. **Control and rights.** Who administers the repository, and what rights
+   or permissions apply to its contents?
+2. **Preservation.** What code, history, decisions, documentation and
+   research should survive?
+3. **Visibility.** What may appropriately be public, and what must stay
+   restricted?
+4. **Ecosystem membership and support.** Which capabilities Open Kitty
+   actively maintains or incubates.
+5. **Architectural dependency.** Which consumers genuinely need the
+   capability, and through which boundary?
+
+"Repository administration is not a determination of copyright ownership",
+and "ecosystem membership does not automatically imply a runtime
+dependency". A maintained framework, an architectural reference or a design
+system can be useful on its own. This matches the
+[logical architecture](./logical-architecture.md#who-owns-what-in-the-ecosystem):
+the ecosystem is "independently useful capabilities". Capital-preserving
+remediation applies to the portfolio as well as to code: "Preserve useful
+knowledge and historical evidence without committing to maintain every
+implementation that embodies them."
+
+## The intended portfolio
+
+**Endorsed**, as intended stewardship. It is "not a claim that every
+operational component is already released, integrated, qualified or
+stable".
+
+| Collection | Capability | Responsibility, as endorsed | Reconciled with |
+|---|---|---|---|
+| Operational ecosystem | Spec Kitty Core | "Execute authored undertakings and evaluate their applicable requirements." | Core [executes work on supplied definitions](./logical-architecture.md#who-owns-what-in-the-ecosystem) |
+| Operational ecosystem | Charter | "Provide applicable governance, definitions, composition and authorisation semantics." | Charter establishes and supplies governance and executable definitions |
+| Operational ecosystem | Events | "Durably record and retrieve attributable operational facts; do not judge methodology." | Events records facts, not legality |
+| Operational ecosystem | Open Packs | "Author and distribute composable methodology, profiles and other resources." | Open Packs and other authors write reusable material |
+| Maintained, independently useful | Doc Kitty | Generic documentation and publishing framework, with a neutral default theme | [The design identity](#an-independent-design-identity), below |
+| Maintained knowledge | Wayfinder | Architectural direction, evidence, decisions and open questions | [Wayfinder's scope](../context/vision.md) |
+| Maintained community infrastructure | Organisation site and `.github` | Public identity, community information and reusable organisation practices | |
+| Active incubation | Pack Composer | Human-facing Charter administration, with no governance backend of its own | [Administering Charter through an interface](./logical-architecture.md#administering-charter-through-an-interface); its Front Door commission stays its delivery vehicle |
+| Proposed incubation | Open Kitty Design | Independent visual identity and reusable design resources | [The design identity](#an-independent-design-identity), below |
+| Future possibility | Kitty Studio | An optional composition host, when actual consumer needs justify it. "Kitty Studio is not commissioned by this record" | Front Door II ([disposition](../context/architect-disposition-2026-12-24-front-door-ii.md)) |
+
+Two collections lie outside the maintained portfolio (**Endorsed**):
+
+- **Historical.** Archived public material, which "should clearly describe
+  its status and preserve contributor credit".
+- **Restricted.** Private experiments, material pending rights
+  clarification, and former-company material held for authorised
+  preservation. They "are not an official product catalogue".
+
+A public catalogue "should state current support and maturity honestly, not
+treat future possibilities as shipped capability".
+
+## The inherited repositories
+
+**Endorsed** dispositions. Every action in the last column is **awaiting
+authorisation**, and none is done. The assessment uses findings "at the
+inspected revisions, not a fresh audit of current repository settings"
+(*research, as reported*).
+
+| Repository | Capital worth keeping | Disposition | Dependency |
+|---|---|---|---|
+| spec-kitty-analyzer | Forensic failure-mode understanding, reporting and redaction lessons; a previously functioning tool | Preserve. Restrict new distribution, and consider restricted visibility, pending rights clarification. No incorporation or new licensing declaration meanwhile | None |
+| spec-kitty-orchestrator | Historical orchestration practice and integration lessons | Public archival, subject to owner approval. Clarify unsupported status and remove references that suggest it is maintained | None |
+| spec-kitty-mcp | Earlier client design and contract integration lessons | Public archival, subject to owner approval. Reconsider MCP only if actual usage establishes the need | None |
+| pack-doctor | Diagnosis and classification lessons | Public archival, subject to owner approval. Explain Charter's current pack diagnosis without claiming feature parity | None |
+| model-atlas | Observed model capability facts, provenance and explainability | Seek agreed preservation or transfer. Defer adoption and development. Do not adopt its selector | Research capital only |
+| gapdb | Durable coordination, acknowledgements, leases, conditional updates and recovery lessons | Preserve with the relevant parties' agreement; prefer author-led stewardship. No adoption of the daemon and no commitment to maintain it | Research capital only |
+| spec-kitty-design | Component contracts, accessibility, design decisions and development lessons | Keep a restricted preservation copy where authorised. No incorporation pending rights clarification. Establish an independent Open Kitty identity instead | None |
+
+The column headings are this page's; the evaluation's table has none.
+
+**Preservation is not transfer.** "Preservation is not authorisation to
+transfer, republish or incorporate material." The investigation reports
+local mirrors of three inherited repositories and their issue and pull
+request exports (*research, as reported*). Their recoverability is
+**unverified** "until a representative restoration and coverage check are
+performed".
+
+## Deferred intellectual capital
+
+**Endorsed** as capital worth keeping. Nothing is commissioned: "Neither
+repository requires an integration experiment or a new release at
+present." The question is kept on the
+[worklist](../plans/open-decisions.md#model-atlas-and-gapdb-deferred-intellectual-capital).
+
+**Model Atlas: descriptive evidence informing contextual judgement.** This
+is a *candidate relationship*. It is "not an accepted integration design, a
+prerequisite for Charter, or a commissioning of a new selection service".
+
+| What | Who might hold it |
+|---|---|
+| Observed capabilities and constraints, with source, time and provenance | Model Atlas, or a future evidence capability |
+| Behaviour observed in particular experiments | Muster, or other experimental instruments |
+| Applicable expectations and authority | Charter |
+| Choosing a suitable performer for an actual undertaking | The responsible consumer or coordination arrangement |
+
+The evidence should keep a model apart from its provider, harness,
+configuration, operating context and observation conditions. Advertised
+capability and observed behaviour need not agree. Freshness, missing
+evidence and limits stay visible. Model Atlas's existing selection mechanism
+is not adopted by default.
+
+Muster already stands as an architectural reference, and its behavioural
+research capabilities are kept apart from its Spec Kitty adapter
+(**Decided**,
+[rulings of 20 December 2026](../context/architect-rulings-2026-12-20-outstanding-decisions.md#109--external-systems)).
+The relationship above uses the first and needs no supported integration.
+
+**GapDB: coordination beyond Git.** Its lessons on acknowledgement,
+resource ownership, recovery and conditional changes bear on possible
+coordination arrangements beyond Git. They "are not reasons to extend
+Charter or Events into a coordination engine". Actual demand and trade-offs
+are to be assessed before any implementation. Related, and open:
+[where an undertaking's records are kept](../plans/open-decisions.md#where-an-undertakings-records-are-kept).
+
+## An independent design identity
+
+**Endorsed** as direction. Open Kitty Design is a **proposed incubation**,
+and nothing of it is **demonstrated**. It is "a deliberately small,
+independent open-kitty-design capability":
+
+- original Open Kitty brand guidance, and appropriately cleared marks and
+  assets;
+- DINish and JetBrains Mono from their upstream distributions, with their
+  notices, the chosen versions and asset permissions verified;
+- shared design tokens, typography, colour, spacing and accessibility
+  guidance;
+- a Doc Kitty theme overlay, through Doc Kitty's published extension
+  mechanism;
+- atomic presentation components, as real consumer work shows a need.
+
+**The composition boundary.** Doc Kitty stays usable on its own. Open
+Kitty's documentation sites compose Doc Kitty with Open Kitty Design. Doc
+Kitty "does not acquire a mandatory dependency on Open Kitty Design merely
+because the latter supplies an official theme". A theme adapter depends on
+Doc Kitty's public theme contract, and each documentation site selects the
+theme. The direction rules out three things:
+
+- a circular dependency;
+- reliance on a sibling checkout;
+- brand assets copied into each consumer "without an explicit distribution
+  rationale".
+
+```mermaid
+flowchart LR
+  DK["Doc Kitty<br/>framework, neutral default theme,<br/>public theme contract"]
+  OKD["Open Kitty Design<br/>tokens, guidance, assets,<br/>theme adapter"]
+  SITE["An Open Kitty<br/>documentation site"]
+  PC["Pack Composer<br/>(first interactive consumer)"]
+  OKD -->|"depends on the public theme contract"| DK
+  SITE -->|"composes"| DK
+  SITE -->|"selects the theme"| OKD
+  PC -->|"shares tokens and guidance"| OKD
+```
+
+The arrows are dependencies. Doc Kitty has none on Open Kitty Design.
+
+**Interactive consumers.** Pack Composer is the first intended interactive
+consumer. Front Door's direction stands: Angular, Atomic Design and
+feature-local reactive state (**Decided** by the Front Door II disposition,
+Q-10). Neutral tokens and presentation guidance are shared first. A reusable
+UI library, Storybook, Web Components or frontend federation come only "when
+the corresponding consumer demand justifies them". Kitty Studio "remains a
+future potential composition host, not a reason to build a frontend
+platform now".
+
+**The first delivery** is to show two things:
+- one actual documentation site rendering with the Open Kitty theme;
+- neutral Doc Kitty still operating without the branding package.
+
+A brand guidance site may itself be the first consumer. No former-company
+branding, design-system implementation or asset of uncertain provenance is
+copied.
+
+## Distribution transparency
+
+**Endorsed** requirement:
+
+> Every maintained component should transparently identify what it
+> distributes, where that material originates, and the applicable terms.
+
+- **Proportionate.** Keep dependency composition apart from bundled
+  assets: fonts, images, vendored code and data.
+  - Distributed software: useful SBOMs and human-readable third-party
+    notices, using existing build and release facilities where practical.
+  - A documentation or assets-only repository: an inventory proportionate to
+    what it actually distributes may be enough.
+- **Notices travel with the material** they cover.
+- **No machinery without need.** CycloneDX, SPDX, REUSE and comparable
+  tooling are options, not requirements. There is no blanket licence
+  allowlist, per-file census gate or permanent supervisory CI "without
+  demonstrated need".
+- **Not a legal determination.** An engineering inventory is not presented
+  as one. Wayfinder publishes no private company material, contributor
+  correspondence or allegations; those stay in restricted records.
+  Permissions and professional legal review are sought where warranted.
+
+The font and brand findings are tracked in open-packs#509, doc-kitty#533,
+spec-kitty#8575, charter#887 and `.github`#7, "as reported in the debrief"
+(*research, as reported*). Their current status is to be reconciled before
+any duplicate work is opened.
+
+## Sequence and limits
+
+**Endorsed**, as the order of work. Each step's actions are **awaiting
+authorisation** where they need an owner:
+
+1. **Contain** unresolved distribution concerns: prepare the rights and
+   permission questions, and any precautionary visibility recommendation,
+   for the Operator. Nothing unresolved is newly distributed in public.
+2. **Clarify** the portfolio: the catalogue and references, historical
+   notices and archival actions. Contributors are told, and owners approve.
+3. **Preserve** capital: check the mirrors and exports, record their
+   provenance and recoverability, and prepare preservation or transfer
+   options, without claiming ownership.
+4. **Establish** the design identity: the smallest usable theme and assets,
+   exercised in a real consumer. Then branding references move through
+   normal mainline work.
+
+This work runs alongside the operational ecosystem's. It adds no blanket
+Core release prerequisite and interrupts none of Departure, Events
+integration or lifecycle reconstruction. Only a demonstrated distribution or consumer
+dependency is escalated to the Operator.
+
+**Limits.** The evaluation records "no new repository audit, ownership
+agreements, legal determination, integration experiment or repository
+administration action". Its research (an ecosystem review of 24 December
+2026 with addenda, and an investigation of the inherited repositories) was
+not read here.

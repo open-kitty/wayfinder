@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -42,6 +42,9 @@ describe one current direction. They do not describe the code as built.
   executes work on supplied definitions; Events records facts, not
   legality; presentation and product composition add no authority of
   their own ([who owns what](./logical-architecture.md#who-owns-what-in-the-ecosystem)).
+  What Open Kitty maintains, incubates, archives or keeps restricted is
+  Operator-endorsed portfolio direction
+  ([ecosystem portfolio](./ecosystem-portfolio.md)).
 - A consumer adopts Charter's published contract and gets Charter
   corrected rather than compensating; an unavailable provider is reported,
   and what needs it is refused
