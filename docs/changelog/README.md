@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-25 — Undertaking progression: the worklist reconciled with the disposition of Events 402](./2026-12-25-undertaking-progression-reconciled.md)
 - [2026-12-25 — The Events ledger and the write route: the Architect's rulings recorded](./2026-12-25-events-ledger-rulings.md)
 - [2026-12-24 — Events 13: the Architect's answers recorded](./2026-12-24-events-13-answers.md)
 - [2026-12-24 — Operation Front Door II: administering Charter, Pack Composer and Kitty Studio](./2026-12-24-operation-front-door-ii.md)
