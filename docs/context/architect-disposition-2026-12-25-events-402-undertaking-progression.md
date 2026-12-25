@@ -28,6 +28,12 @@ related:
 > `13e3c423c2963fe771b5c6a0fa32bb2d728f5c399867d47dbe8fe7838f075c55`
 > (UTF-8, one trailing newline). No hash of the original exists.
 >
+> **The Operator's own record.** As the Root Dispatcher relays it, the
+> Operator also recorded the dispositions in a page of their own, "Wayfinder's
+> Central Databank page", under "25 December — Mission and work-package
+> progression". Neither the Dispatcher nor the recording session can read
+> that page, so the two have not been compared.
+>
 > **Standing.** The Architect's direction, given first-hand in the recording
 > session by the Operator, who also holds the Architect role, with the
 > Navigator. It applies from the moment it is given

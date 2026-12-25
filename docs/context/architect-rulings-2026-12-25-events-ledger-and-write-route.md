@@ -58,6 +58,18 @@ As the commission gives them:
 4. "Services only": "once a route exists, Core writes Mission-level rows
    only through the write service."
 
+**Where they were first given.** As evidence, not as this record's source:
+the #402 research session put four questions, Q1 to Q4, to the Operator
+on 25 December 2026 through its question tool, and records the answers'
+labels as "Settle Wayfinder first" (Q1), "Yes, all Mission rows" (Q2),
+"Remove before #402" (Q3, filed as `spec-kitty-events` issue 404) and
+"Services only" (Q4). Its record leaves open what `definition` names for a
+row with no executable definition (evidence: open-kitty/spec-kitty-events,
+[`kitty-ops/research/2026-12-25-402-mission-level-rows-grounding.md`](https://github.com/open-kitty/spec-kitty-events/blob/f41ce5b/kitty-ops/research/2026-12-25-402-mission-level-rows-grounding.md),
+"Operator rulings on Q1–Q4", on branch `issue-402-mission-level-rows-research`
+at `f41ce5b`, read first-hand). Rulings 1 and 3 above are the Root
+Dispatcher's wording of them, which the Operator confirmed here.
+
 The commission also states the need the rulings answer, as input and not
 as a ruling: Core's rebuild needs to record, for an undertaking without
 work packages, first its creation and its step progression; these are its
