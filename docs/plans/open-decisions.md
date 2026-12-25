@@ -29,6 +29,7 @@ related:
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
+  - context/architect-rulings-2026-12-25-events-persistence-and-continuity
 sidebar:
   order: 2
 ---
@@ -424,6 +425,21 @@ without work packages, and to read them back from a fresh clone.
   authorised operator can cancel at any point, Core effects it and Events
   records it; archival "is not undertaking progression".
 
+*Superseded in part later on 25 December 2026*
+([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand). The
+"Where" point above, the committed `mission-events.jsonl`, and the
+fresh-clone point (C2) no longer hold as stated. The Events service now owns
+where ledgers live and their persistence, "including how history reaches a
+fresh clone", and Core does no git work for status.
+- **Continuity** is essential: "another checkout or performer recovers
+  authoritative history through the configured service".
+- **Portability**, where history travels with a clone independently of the
+  original service, "depends on the selected arrangement".
+- The default persistence for Events 13.0.0 is "Repository folder for now".
+
+The position stays the undertaking's fact, decided by Core and recorded by
+Events.
+
 **Still deferred**, as the disposition says: concurrent Mission-level
 positions, "until an actual definition and consumer require them" (B3), and
 the broader custody and placement decisions, which "need not block this
@@ -498,7 +514,22 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    The caller supplies the ledger location "within the service's authorised
    storage boundary", and Events "must not discover its records by
    interpreting Core's directory conventions, 'meta.json', or Git topology"
-   (F; ruling 3). "Service-backed recording does not transfer Git commit or
+   (F; ruling 3).
+   *Superseded in part later the same day*
+   ([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand).
+   - **Gone:** the caller-named location and the #404 "configured root, with
+     no git".
+   - **Now:** the Events service "owns where ledgers live, and owns
+     persistence". Consumers choose the arrangement through service
+     configuration.
+   - **Addressing:** both Events contracts address by `mission_id` in 13.0.0.
+   - **Core:** it reads and writes only through the clients, and does "no
+     git work for status: no ledger paths, commits, merge drivers or branch
+     projections".
+   - **Still stands:** Events does not discover records through Core's
+     layout.
+   - **Future work:** one service shared by several projects
+     (`spec-kitty-events` issue 417) is design-first. "Service-backed recording does not transfer Git commit or
    publication responsibilities to Events."
 2. *The append module.* "Retire competing Core append machinery when its
    consumers have transferred and its legitimate guarantees are recovered"
@@ -1560,6 +1591,12 @@ the Events implementer reports them: "leave them for now, they will likely
 move to the mission/undertaking storage domain / module. Still undecided.
 The specs, plans, etc. are still written as now. Only events are sent to
 the event service writer ( for now ). pending architectural decision."
+
+*Later on 25 December 2026*
+([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand). The
+Events service owns where ledgers live, and addresses them by `mission_id`.
+That replaces the configured root above. Whether it also settles the read
+listing and the unscoped stream is not stated, so the question stands.
 
 **The question.** How are an undertaking's records found and listed
 without reading Core's layout? Should that belong to an undertaking storage
