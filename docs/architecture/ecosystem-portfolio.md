@@ -159,9 +159,21 @@ not intended architecture, and rights detail is withheld.
   spec-kitty#8575, charter#887 and `.github`#7 are all open. No duplicates
   were opened.
 
-Operation Curator reports that archival notices and corrections to the
-organisation site and `.github` are prepared and awaiting the Operator,
-and are not pushed. They are **awaiting authorisation**.
+**Authorised, not done**, as Operation Curator reports. Curator reports
+that the Operator authorised the following on 25 December 2026. This page
+has not seen that authorisation first-hand. Draft pull requests are open
+for:
+- archival notices: spec-kitty-orchestrator#43, spec-kitty-mcp#17 and
+  pack-doctor#1;
+- the catalogue and organisation page, marking capabilities as incubating
+  or unmaintained: `.github`#8 and open-kitty.github.io#10;
+- the Events reference to the Orchestrator: spec-kitty-events#415, for
+  issue 414.
+
+The Operator is to archive the three repositories once their notices merge,
+and to make a precautionary visibility change to one repository of the
+restricted collection. Both are settings changes the Operator makes. None of
+this is done until it is shown.
 
 ## Deferred intellectual capital
 
