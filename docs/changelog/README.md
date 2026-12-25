@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-25 — Events reads and the storage boundary: the Architect's rulings recorded](./2026-12-25-events-reads-and-storage-boundary.md)
 - [2026-12-25 — Undertaking progression: the worklist reconciled with the disposition of Events 402](./2026-12-25-undertaking-progression-reconciled.md)
 - [2026-12-25 — The Events ledger and the write route: the Architect's rulings recorded](./2026-12-25-events-ledger-rulings.md)
 - [2026-12-25 — macOS expected to run, not qualified: a departure from ADR-0010 raised](./2026-12-25-macos-expected-not-qualified.md)
