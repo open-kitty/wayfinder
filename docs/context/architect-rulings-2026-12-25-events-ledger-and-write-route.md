@@ -27,7 +27,8 @@ related:
 > original words. It put the four rulings, as relayed, to the Operator in
 > its own session through its question tool, and the Operator confirmed
 > them there first-hand. That confirmation, quoted below, is this record's
-> source.
+> source. Four further answers given first-hand in the same session, one
+> of them confirming a ruling of 23 December 2026, follow the rulings.
 >
 > **Standing.** The Architect's direction, which applies from the moment
 > it is given
@@ -72,4 +73,57 @@ that session on 25 December 2026:
 ```text
 Question: The Root Dispatcher relayed four rulings of 25 Dec for spec-kitty-events#402: (1) Events is a simple ledger: ledger checks only, no state logic or calculated state; Core decides, Charter supplies definitions, Events records. (2) Every row carries `definition`, Mission-level rows included. (3) The caller names the ledger location; the services never resolve it from Core's layout. (4) 'Services only': once a route exists, Core writes Mission-level rows only through the write service. Are these yours as Architect, so that I may record them in Wayfinder as a source record?
 Answer: Yes, all four
+```
+
+## Four further answers, first-hand
+
+Later in the same session and on the same day, after a research squad had
+read Core and Events, the recording session put four more questions to the
+Operator through its question tool. The questions were the session's. The
+options were the session's, with its recommendation marked where it made
+one. Each answer chose one of the offered options. They are quoted as given:
+
+```text
+Question: Core main (5b203a2e, src/runtime/next/progression_record.py:3) cites an "Architect's ruling of 23 December 2026 (Crossroads Undertaking II, A)": an undertaking's progression is recorded in the Mission's committed mission-events.jsonl, and the clone-local run journal is only a reconstructible cache. Wayfinder has no record of it. Is it yours, so that I can record it and build the step-position proposal on it?
+Answer: Yes, record it
+
+Question: Under your ruling that Events does 'no state logic or calculated state', what continuity check may the ledger apply to a subject's rows (24 Dec allowed 'record-continuity checks'; Events 13 today folds each WP's held state and compares it with the row's from_lane)?
+Answer: State-valued from/to
+Option as offered: Keep today's check: Events holds each subject's last 'to' and compares it with the row's 'from'.
+
+Question: What should `definition` name on a Mission-level row? Every Core definition has a Mission-level step graph, frozen and hashed at creation (id + sha256), but Events 13's DefinitionReference requires a `lifecycle_id`, and a Mission without work packages has no lifecycle.
+Answer: Frozen definition (Recommended)
+Option as offered: The Mission Type definition as frozen at creation, with its fingerprint; the 'lifecycle' part names the definition's Mission-level progression, or becomes optional. Events' shape changes; nothing is invented.
+
+Question: Your 'services only' ruling: Core writes Mission-level rows only through the write service once a route exists. The write service is a resident local process, so every step move would need it running, offline and ungoverned use included. What counts as the route?
+Answer: One contract, two bindings
+Option as offered: The write contract, bound either to the resident service or to an in-process Events library applying the same ledger checks; Core never writes the file itself.
+```
+
+**The ruling of 23 December 2026.** Wayfinder holds no record of its
+words. What is confirmed is the summary put in the first question above,
+which follows Core's own citation of it (evidence: open-kitty/spec-kitty,
+[`src/runtime/next/progression_record.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/runtime/next/progression_record.py),
+lines 3 to 7, at `5b203a2e`). Its wording, as Core gives it: "an
+undertaking's progression is recorded in the Mission's committed
+`mission-events.jsonl`; the clone-local run journal under
+`.kittify/runtime/runs/` may remain a reconstructible execution cache,
+never the sole authority." This record has no other source for those words.
+
+## Two answers on the disposition, first-hand
+
+After the Operator pasted the
+[disposition of issue 402](./architect-disposition-2026-12-25-events-402-undertaking-progression.md)
+into the session, the recording session put two questions about how it
+reads with the answers above. The first answer is the Operator's own text,
+given in place of the offered options. It is phrased as a question and is
+recorded as a suggestion, not as a ruling:
+
+```text
+Question: Disposition D1 says 'Do not fabricate definition references for legitimate definition-less operations'. Your ruling 2 this morning says 'Every row carries `definition`, Mission-level rows included'. How do they read together?
+Answer: How about simply adding the different unmanaged undertakings as accepted standard values? e.g. 'user-defined' and/or 'ungoverned'
+
+Question: Disposition E3 says Mission-level recording goes 'through the intended Events service and generated client'. This morning you answered 'One contract, two bindings' (the resident service, or an in-process Events library applying the same ledger checks). Which stands?
+Answer: Both: E3 is the default
+Option as offered: The service and generated client are the intended route; an in-process binding of the same contract remains admissible.
 ```
