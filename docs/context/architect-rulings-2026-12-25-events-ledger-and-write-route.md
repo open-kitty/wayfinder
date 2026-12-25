@@ -127,3 +127,12 @@ Question: Disposition E3 says Mission-level recording goes 'through the intended
 Answer: Both: E3 is the default
 Option as offered: The service and generated client are the intended route; an in-process binding of the same contract remains admissible.
 ```
+
+## A clarification on the route, first-hand
+
+The Operator then added, unprompted, in the same session, on the second
+answer above:
+
+```text
+on the previous question: E3 is the default and recommended way of working, but given our higher level guideline: each component / domain is useful on it's own. The entire kitty ecosystem is modular, and each element has clear responsabilities and scope. as such: if an events service consumer wishes to write their own client / entrypoint, we will not stop them. within the open kitty ecosystem, we use the client
+```
