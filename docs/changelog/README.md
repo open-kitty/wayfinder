@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-25 — macOS expected to run, not qualified: a departure from ADR-0010 raised](./2026-12-25-macos-expected-not-qualified.md)
 - [2026-12-24 — Events 13: the Architect's answers recorded](./2026-12-24-events-13-answers.md)
 - [2026-12-24 — Operation Front Door II: administering Charter, Pack Composer and Kitty Studio](./2026-12-24-operation-front-door-ii.md)
 - [2026-12-23 — Operation Afterimage: dispositions Q1 to Q10 recorded](./2026-12-23-afterimage-dispositions.md)

@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -729,6 +729,56 @@ operational readiness and request-response latency"
 
 **Why it matters.** Until "qualified" is defined, each component judges
 its own qualification.
+
+*Since 25 December 2026: a departure, raised and not decided.* Both
+components have stopped qualifying macOS, and each now says its jar is
+"expected to run" there but is not qualified. Evidence, at the stated
+revisions, not intended architecture:
+
+- **Charter**, 23 December 2026. Its release pipeline no longer runs a
+  macOS jar journey. A release is qualified on Linux x64, Linux arm64 and
+  Windows x64, and "the jar is expected to run on macOS but is not
+  qualified there". The commit quotes the Operator: "if it fails again, we
+  are removing the Mac run from the pipeline" (open-kitty/spec-kitty-charter,
+  commit [`761098a`](https://github.com/open-kitty/spec-kitty-charter/commit/761098a26344654d69466c4ddb95a40df4ddc336),
+  with its ADR-0090 amendment of that day).
+- **Events**, 25 December 2026, reported as on the Operator's ruling. Its
+  service pipeline has no macOS jobs, and its ADR-0009 is amended: "Events
+  now keeps macOS as a supported platform that is expected to run, not
+  qualified". The amendment names this "A departure from Wayfinder
+  ADR-0010", to be raised here, and calls ADR-0010's question 5 "Moot since
+  2026-12-25: neither Events nor Charter runs macOS in CI any more"
+  (open-kitty/spec-kitty-events, merge
+  [`0859805`](https://github.com/open-kitty/spec-kitty-events/commit/0859805d80811945aa547c783147237d41fc26cf)
+  of pull request 408,
+  [`docs/adr/0009-macos-runs-the-service-jars.md`](https://github.com/open-kitty/spec-kitty-events/blob/0859805d80811945aa547c783147237d41fc26cf/docs/adr/0009-macos-runs-the-service-jars.md),
+  lines 145 and 185 to 189).
+
+*The tension, as this entry reads it.* ADR-0010, Accepted, decision 1:
+"Every Java service of the ecosystem offers a supported, qualified JVM
+journey on every OS the ecosystem supports", and "A platform is supported
+when that journey is qualified there". Read so, "supported, expected to run,
+not qualified" is not a state the record allows. Question 5 asked whether a
+supported OS needs a gating journey or one that runs and is reported. Both
+components now do neither on macOS, so the question has a third reading.
+
+**Answered by the Architect**, first-hand, on 25 December 2026, in the
+session that raised this note (`session_019C2Tk2cpxGRZRmyxXTGNoq`):
+"MacOS is supported, by means of the Java JVM being cross platform. Native
+builds are not supported currently." macOS is a supported OS, through the
+JVM journey, and it has no native build. The record of the answer is this
+note; ADR-0010 is not edited. **Still open**, and not decided by the answer:
+whether a supported OS's JVM journey must be qualified in a component's CI,
+which ADR-0010's questions 1 and 5 hold. Both components now leave macOS
+out of CI.
+
+*As first raised:* is macOS a supported OS under
+ADR-0010? If so, ADR-0010 calls for a qualified journey there, and the two
+components depart from it. If not, which status, if any, does "expected to
+run, not qualified" have under the record? The research and rulings behind
+ADR-0010 are in
+[pull request 86](https://github.com/open-kitty/wayfinder/pull/86); why Events
+gated macOS is in [pull request 89](https://github.com/open-kitty/wayfinder/pull/89).
 
 ### ADR-0007's undecided list and the governance-transfer questions
 
