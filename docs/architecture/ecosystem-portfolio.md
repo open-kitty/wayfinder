@@ -123,6 +123,46 @@ request exports (*research, as reported*). Their recoverability is
 **unverified** "until a representative restoration and coverage check are
 performed".
 
+### What Operation Curator observed
+
+*Evidence*, observed on 25 December 2026 at about 19:15 UTC through
+GitHub's REST API and shallow clones, and reported by Operation Curator
+(`session_019C2Tk45BzkfmfTMmZropxb`). It was not checked again here. It is
+not intended architecture, and rights detail is withheld.
+
+- **Visibility.** In `open-kitty`, spec-kitty-orchestrator, spec-kitty-mcp,
+  pack-doctor, spec-kitty-analyzer and pack-composer are public, and none
+  is archived. model-atlas, gapdb and spec-kitty-design are public in the
+  `spec-kitty` organisation. Who administers that organisation is not
+  established.
+- **A name, not a successor.** Charter ships its own `pack-doctor` command
+  for whole-pack validation and remediation, with no upstream-staleness
+  comparison. It is therefore not at parity with the Python Pack Doctor,
+  which is why the disposition says "without claiming feature parity".
+- **A withdrawn dependency.** spec-kitty-orchestrator and spec-kitty-mcp
+  both depend on Core's `orchestrator-api`. That interface is being
+  withdrawn (spec-kitty#8569; the proposal is in
+  [pull request 150](https://github.com/open-kitty/wayfinder/pull/150), not
+  yet decided).
+- **References that still present the Orchestrator as live:**
+  - Core's README ("Start here") and its `SECURITY-POSITION.md`;
+  - a passage of Core's implement-review skill;
+  - Events' `SECURITY-POSITION.md`, a verbatim copy of Core's.
+
+  Core's guides have called it experimental and unqualified since 21
+  December 2026.
+- **Mirrors not located.** The mirrors and exports of the three inherited
+  repositories were not found. Their recoverability remains unverified. A
+  restoration and coverage procedure is prepared, and was dry-run on a
+  fresh mirror of spec-kitty-mcp.
+- **Font and brand issues.** open-packs#509, doc-kitty#533,
+  spec-kitty#8575, charter#887 and `.github`#7 are all open. No duplicates
+  were opened.
+
+Operation Curator reports that archival notices and corrections to the
+organisation site and `.github` are prepared and awaiting the Operator,
+and are not pushed. They are **awaiting authorisation**.
+
 ## Deferred intellectual capital
 
 **Endorsed** as capital worth keeping. Nothing is commissioned: "Neither
@@ -243,9 +283,9 @@ copied.
   Permissions and professional legal review are sought where warranted.
 
 The font and brand findings are tracked in open-packs#509, doc-kitty#533,
-spec-kitty#8575, charter#887 and `.github`#7, "as reported in the debrief"
-(*research, as reported*). Their current status is to be reconciled before
-any duplicate work is opened.
+spec-kitty#8575, charter#887 and `.github`#7. All five were open on 25
+December 2026, and no duplicate was opened
+([what Operation Curator observed](#what-operation-curator-observed)).
 
 ## Sequence and limits
 
