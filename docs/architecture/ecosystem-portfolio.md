@@ -150,11 +150,15 @@ not intended architecture, and rights detail is withheld.
   - Events' `SECURITY-POSITION.md`, a verbatim copy of Core's.
 
   Core's guides have called it experimental and unqualified since 21
-  December 2026.
-- **Mirrors not located.** The mirrors and exports of the three inherited
-  repositories were not found. Their recoverability remains unverified. A
-  restoration and coverage procedure is prepared, and was dry-run on a
-  fresh mirror of spec-kitty-mcp.
+  December 2026. Removing the four Core references is in hand under Core
+  issue 8569. Its Core ADR, "the orchestrator-api interface is withdrawn",
+  is Proposed.
+- **Mirrors not checked.** The research places local mirrors and exports
+  of model-atlas, spec-kitty-design and gapdb, and none of the `open-kitty`
+  repositories. Operation Curator has not located them, and their
+  recoverability remains unverified until access is given. A restoration
+  and coverage procedure is prepared, and was dry-run on a fresh mirror of
+  spec-kitty-mcp.
 - **Font and brand issues.** open-packs#509, doc-kitty#533,
   spec-kitty#8575, charter#887 and `.github`#7 are all open. No duplicates
   were opened.
