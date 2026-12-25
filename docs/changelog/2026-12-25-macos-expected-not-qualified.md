@@ -1,6 +1,6 @@
 ---
 title: "macOS expected to run, not qualified: a departure from ADR-0010 raised"
-description: "Charter and Events no longer qualify macOS; the departure from ADR-0010 is raised on the worklist as a question for the Architect."
+description: "Charter and Events no longer qualify macOS; the departure from ADR-0010 is raised, and the Architect answers that macOS is supported through the JVM."
 doc_status: draft
 updated: 2026-12-25T00:00:00Z
 type: Changelog
@@ -15,7 +15,7 @@ related:
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing and decides nothing. ADR-0010 is unchanged.
+> nothing. ADR-0010 is unchanged.
 
 ## Changed
 
@@ -24,5 +24,9 @@ related:
   macOS in CI, and each says its jar is "expected to run" on macOS but is not
   qualified there. ADR-0010 decision 1 asks for a qualified journey on every
   supported OS. Whether macOS is supported, and what standing "expected to
-  run, not qualified" has, is put to the Architect. Both commits are cited as
+  run, not qualified" has, was put to the Architect. Both commits are cited as
   evidence.
+- The same day, the Architect answered first-hand, in the raising session:
+  "MacOS is supported, by means of the Java JVM being cross platform. Native
+  builds are not supported currently." Whether CI must qualify a supported
+  OS's JVM journey stays open, under ADR-0010's questions 1 and 5.

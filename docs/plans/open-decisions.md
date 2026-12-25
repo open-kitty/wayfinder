@@ -762,7 +762,17 @@ not qualified" is not a state the record allows. Question 5 asked whether a
 supported OS needs a gating journey or one that runs and is reported. Both
 components now do neither on macOS, so the question has a third reading.
 
-**For the Architect**, and not decided here: is macOS a supported OS under
+**Answered by the Architect**, first-hand, on 25 December 2026, in the
+session that raised this note (`session_019C2Tk2cpxGRZRmyxXTGNoq`):
+"MacOS is supported, by means of the Java JVM being cross platform. Native
+builds are not supported currently." macOS is a supported OS, through the
+JVM journey, and it has no native build. The record of the answer is this
+note; ADR-0010 is not edited. **Still open**, and not decided by the answer:
+whether a supported OS's JVM journey must be qualified in a component's CI,
+which ADR-0010's questions 1 and 5 hold. Both components now leave macOS
+out of CI.
+
+*As first raised:* is macOS a supported OS under
 ADR-0010? If so, ADR-0010 calls for a qualified journey there, and the two
 components depart from it. If not, which status, if any, does "expected to
 run, not qualified" have under the record? The research and rulings behind
