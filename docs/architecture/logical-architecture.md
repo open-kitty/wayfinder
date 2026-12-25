@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -573,6 +573,13 @@ lifecycle, as the
 reports at pinned revisions; Charter today keys several behaviours to pack
 levels ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
 Both are evidence of the as-is, not the design.
+
+**Beyond the operational components.** What Open Kitty maintains,
+incubates, keeps as history or holds restricted is on
+[ecosystem portfolio and stewardship](./ecosystem-portfolio.md). It applies
+the same rule to the whole portfolio: ecosystem membership "does not
+automatically imply a runtime dependency". It adds there Doc Kitty, Open Kitty
+Design and their composition boundary.
 
 ## Composition, provisioning, operation and consumption
 

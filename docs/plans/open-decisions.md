@@ -30,6 +30,7 @@ related:
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
   - context/architect-rulings-2026-12-25-events-persistence-and-continuity
+  - context/operator-evaluation-2026-12-25-ecosystem-curation
 sidebar:
   order: 2
 ---
@@ -1620,6 +1621,33 @@ Questions deliberately set aside. Each keeps its reasoning in its record
 and is taken up again when its condition is met. A deferred question is
 not an obligation in the meantime.
 
+
+### Model Atlas and GapDB: deferred intellectual capital
+
+**Deferred** until actual demand shows a need. In the words of the
+[evaluation of 25 December 2026](../context/operator-evaluation-2026-12-25-ecosystem-curation.md), Operator-endorsed and confirmed
+first-hand: "Neither repository requires an integration experiment or a new
+release at present."
+
+**The questions kept for then.**
+
+1. *Descriptive capability evidence.* A candidate relationship: observed
+   capabilities with provenance (Model Atlas, or a future evidence
+   capability), behaviour observed in experiments (Muster), applicable
+   expectations (Charter), and the choice of a performer by the responsible
+   consumer. Who would hold each, and through which boundary? The
+   relationship "is a candidate relationship, not an accepted integration
+   design, a prerequisite for Charter, or a commissioning of a new selection
+   service".
+2. *Coordination beyond Git.* GapDB's lessons on acknowledgement, resource
+   ownership, recovery and conditional changes. Where, if anywhere, do they
+   apply? They "are not reasons to extend Charter or Events into a
+   coordination engine". See also
+   [where an undertaking's records are kept](#where-an-undertakings-records-are-kept).
+
+What is kept meanwhile, and the dispositions, are on
+[ecosystem portfolio and stewardship](../architecture/ecosystem-portfolio.md#deferred-intellectual-capital).
+Nothing here is a commission.
 ### Reconciling diverging records of progression
 
 **Deferred** until Core adopts Events 13, the 13.x release line of
