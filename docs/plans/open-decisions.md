@@ -1555,7 +1555,11 @@ identity from the rows, and an Events-owned lock scoped to the ledger file
 ([the Events write port](#the-events-write-port-and-cores-append-module)).
 It keeps one exception: "the read listing and the unscoped stream stay as a
 stated exception, pending an architectural decision (likely an undertaking
-storage domain)".
+storage domain)". In the Operator's own words when the ruling was given, as
+the Events implementer reports them: "leave them for now, they will likely
+move to the mission/undertaking storage domain / module. Still undecided.
+The specs, plans, etc. are still written as now. Only events are sent to
+the event service writer ( for now ). pending architectural decision."
 
 **The question.** How are an undertaking's records found and listed
 without reading Core's layout? Should that belong to an undertaking storage

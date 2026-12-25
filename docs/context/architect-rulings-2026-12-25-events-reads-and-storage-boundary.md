@@ -70,3 +70,49 @@ Answer: Yes, as worded
 Question: Also relayed, for Events #404: the storage boundary is a configured root, with no git; identity comes from the rows; the lock is owned by Events and scoped to the ledger file; the read listing and the unscoped stream remain a stated exception, pending an architectural decision (likely an undertaking storage domain). Is this yours, as worded, for Wayfinder to record, with that pending decision raised as an open question?
 Answer: Yes, as worded
 ```
+
+## Where they were first given, and one correction
+
+*Evidence, not this record's source.* After this record was drafted, the
+Events implementer sent the recording session the questions and answers as
+its question tool showed them on 25 December 2026. It says they are
+recorded nowhere durable yet, and that its pull request for issue 404 will
+quote them. In its words: "Each answer is quoted as the tool returned it."
+
+```text
+Question: Core S1b will write status rows only through the Events write service. Does your 'services only' ruling also cover reads, or may Core keep parsing status.events.jsonl in-process with the Events package (diary.parse_diary)?
+Options offered: "In-process reads allowed (Recommended)" — 'Services only' is about writes. Reading through the Events package is the in-process binding of the same contract, which the Architect's 'one contract, two bindings' answer allows. Core reads only complete lines. | "Reads through the service too" — Core reads through the read service and its generated client as well. One access path, but every read needs the service running.
+Answer: Reads through the service too
+
+Question: #404 (Events): once the caller names the ledger location, what bounds which locations a service accepts? Wayfinder forbids finding records through Git topology.
+Options offered: "Configured root (Recommended)" — The service is started with a root directory and accepts any caller-named ledger path inside it after realpath checks. It runs no git and keeps no per-git-common-dir identity. Core's launcher passes its repository root. | "Git repository" — Keep today's arrangement: one write service per git common dir, verified with git rev-parse at startup. Paths must sit in that checkout. This keeps Git in the service.
+Answer: Configured root (Recommended)
+
+Question: #404: where should Mission identity come from, now that Events may not interpret meta.json?
+Options offered: "From the rows (Recommended)" — Use the mission_id and mission_slug every row already carries, plus the caller-named location. A request whose id disagrees with the ledger's rows is refused. meta.json is never read, so friendly_name and the meta-based slug leave the read API. | "meta.json at the named path" — Keep reading meta.json at the caller-named location for identity and display fields, but never use it to find records. This keeps friendly_name, but Events still parses a Core file.
+Answer: From the rows (Recommended)
+
+Question: #404: what lock should guard appends to a ledger file? Today it is Core's path, <gcd>/spec-kitty-locks/<dir>.status.lock, so Core's direct writers and the service exclude each other.
+Options offered: "Events lock by the ledger (Recommended)" — An Events-owned lock scoped to the ledger file itself, such as a sibling <ledger>.lock. Core's direct writers stop being excluded until they write through the service or client, which matches the 'services only' ruling. Core S1 must be told. | "Keep Core's lock path for now" — Keep interop with Core's direct writers until they move to the service, then switch in a later change. This keeps git common dir knowledge in Events for now.
+Answer: Events lock by the ledger (Recommended)
+
+Question: #404: what replaces the read listing's kitty-specs/ scan (GET /missions and the unscoped /events stream)?
+Options offered: "Caller passes the set (Recommended)" — GET /missions and the unscoped stream take the ledger locations to cover as a parameter, and the service scans nothing. | "Remove both routes" — Drop the listing and the unscoped stream. Callers read each Mission by its location, and Core keeps its own list of Missions.
+Answer (the Operator's own text, not an offered option): leave them for now, they will likely move to the mission/undertaking storage domain / module. Still undecided. The specs, plans, etc. are still written as now. Only events are sent to the event service writer ( for now ). pending architectural decision.
+```
+
+**The partial last line.** The implementer says that "A partial last line
+counts as not yet written" is "not part of any ruling": it is the
+implementer's own requirement for issue 404, which follows from ruling 1.
+The recording session's question carried the sentence, and the Operator
+confirmed it "as worded". Asked how this record should treat it, the
+Operator answered first-hand in the recording session:
+
+```text
+Question: The Events implementer says 'a partial last line is treated as not yet written' was its own implementation requirement for #404, not part of your ruling. My question to you included that sentence, and you confirmed it 'as worded'. How should the record treat it?
+Answer: Mine as well
+Option as offered: Keep it as your direction: you adopt it by your confirmation here.
+```
+
+It stands as the Architect's direction, adopted by that confirmation. It
+originates with the implementer.
