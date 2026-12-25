@@ -271,6 +271,46 @@ A brand guidance site may itself be the first consumer. No former-company
 branding, design-system implementation or asset of uncertain provenance is
 copied.
 
+### What Operation New Colours prepared
+
+*Evidence*, reported by Operation New Colours from the Doc Kitty session
+(`session_019C2Tk48n3eGkiYYiB5xCeW`) on 25 December 2026. It was not checked
+here. It is **demonstrated locally, as reported, and not published**: the
+`open-kitty-design` repository does not exist yet. The Operator authorised
+preparing it locally and is to create it, as that session reports.
+
+- **A package**, `@open-kitty/design` 0.1.0, at a local commit `36f9df4`,
+  not pushed.
+  - Neutral `--ok-*` tokens, light and dark, generated from one source.
+    68 of 68 contrast pairs pass WCAG 2.2 AA, checked by script.
+  - DINish v4.007 and JetBrains Mono v2.304 from their upstream
+    distributions, unmodified, with their licence notices.
+  - The Open Kitty shield from the `.github` repository, under terms the
+    Operator declared in that session, with a trademark note.
+- **The composition boundary held.** A Doc Kitty overlay uses only the
+  published theme contract, and Doc Kitty does not depend on the package. A
+  guidance site was built two ways:
+  - branded, with fonts, tokens, shield and favicon present;
+  - neutral, with all of them absent.
+
+  The neutral build still passed with the package removed altogether. This
+  is the first delivery's two-sided check, shown locally.
+- **Pack Composer.** The guide shows Pack Composer mapping its own style
+  properties to the `--ok-*` tokens in one file: tokens first, as Front
+  Door II directs.
+
+**Gaps in Doc Kitty's theme contract**, as found there. They are Doc Kitty's
+to decide, in its own records:
+- Doc Kitty 0.9 resolves a theme's favicon from its own package, not from
+  the consumer's, so an external brand package has to work around it.
+- The theme type is not exported by name.
+- Composing an external brand reverses the "derived, not imported" stance of
+  Doc Kitty's ADR-0011 for brand themes. That needs a Doc Kitty decision
+  (doc-kitty#533, item 4); the package records its own side as a Proposed
+  ADR.
+
+charter#887 was not readable from that session and is not reconciled.
+
 ## Distribution transparency
 
 **Endorsed** requirement:
