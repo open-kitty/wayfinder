@@ -109,3 +109,31 @@ Dispatcher as an Operator point. The texts from Core S1b's session had not
 reached the recording session when this section was written. The
 implementer's follow-up pull request for `mission_id` addressing in 13.0.0
 is to quote the rulings.
+
+The Core S1b session then sent the texts of two questions, as its question
+tool showed them on 25 December 2026. In both, the Operator answered in
+their own words and chose neither offered option:
+
+```text
+Question (header "Owned paths"): Problem: the Events write service (spec-kitty-events PR #416) accepts writes only for Mission directories inside the repository root it was started on, including `.worktrees/`. Anything outside is refused with 422 WRITE_LOCATION_UNVERIFIED. Core's lane and coordination worktrees are always under `.worktrees/`. But an owned single-branch checkout (`--owned-checkout <path>`) is a separate checkout the user places anywhere, often outside the root, and its status log lives in it. What should happen to owned checkouts outside the root once S1b-α writes through the service?
+Options offered: "Core refuses them (Recommended)" / "Events widens boundary"
+Answer: Single directory, the current way events are written is fully superseded, including it's location. The service handled it's own file system structure. As all writes go through the service clients, and all reads through the read side client, the physical location of the events ledgers/files is no longer relevant to the core cli.
+
+Question (header "History"): Understood: the service owns where ledgers live, and Core reads and writes only through the clients. One consequence needs your call. Today Core commits each Mission's status log to git (on the coordination or Mission branch), so a fresh clone carries the history, which the direction's §3.6 and SC-004 rely on. With the service owning one directory, who makes the history travel with the project?
+Options offered: "Service dir in repo, Core commits" / "Events owns persistence" / "Not committed for now"
+Answer: Events own persistence. This enables consumers to decide where/how the filed are stored. The first option ( a single directory per repository ) is possible in this cobfiguration, by means of service configuration. Log a ticket to allow multiple projects/repositories to share a single events service ( to be designed first. Intuitively: an "activation" based system, similar to charter, where activations are registered by the existing ID - stored in .kittify/config.yml - and sent to both the events and charter api's registration api. In events' case, the registration would include the storage location. It could also select the storage type - e.g. git, database, native file ledger, fs only, ... )
+```
+
+As Core S1b reports, its Mission records these answers in summary as
+Decision Moments `01MAQE78YVFPFHC1SV2XDPKB4P` and
+`01MAQE7HSRH8VBEY1CEB12AAJY`, and in constraint C-008 of its specification
+(open-kitty/spec-kitty, branch
+`kitty/mission-authored-states-and-asset-guards-01MAPJKZ`, commit
+`1bf5f32a`; not read here). `spec-kitty-events` issue 417 is the ticket the
+second answer asks for.
+
+**What the two sessions' texts show.** Rulings 1 and 5 and the "Core does
+no git work for status" point come from these answers. Ruling 2, continuity
+versus portability, appears in neither session's texts. Core S1b received
+it only as a relay. Its standing rests on the Operator's first-hand
+confirmation in the recording session, quoted above.
