@@ -105,8 +105,7 @@ history reaching a clone through the project's ordinary commits, are the
 option's text. The Operator answered in their own words and did not choose
 that option. As the implementer reports, rulings 1 and 2 were given in Core
 S1b's session, and the point on issue 417 reached it from the Root
-Dispatcher as an Operator point. The texts from Core S1b's session had not
-reached the recording session when this section was written. The
+Dispatcher as an Operator point. Core S1b's texts follow. The
 implementer's follow-up pull request for `mission_id` addressing in 13.0.0
 is to quote the rulings.
 
