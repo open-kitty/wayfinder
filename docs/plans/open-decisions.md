@@ -30,6 +30,7 @@ related:
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
   - context/architect-rulings-2026-12-25-events-persistence-and-continuity
+  - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
   - context/operator-evaluation-2026-12-25-ecosystem-curation
 sidebar:
   order: 2
@@ -414,37 +415,34 @@ without work packages, and to read them back from a fresh clone.
   the appropriate position or next action".
 - "A fresh clone must reconstruct its operational standing from the
   authoritative history it received. Clone-local runtime state is a
-  reconstructible cache" (C2). "Restarting an executor must not implicitly
-  reset the undertaking's progression" (C3).
-- Where: "authoritative Mission progression belongs in the committed
-  'mission-events.jsonl'", the ruling of 23 December 2026, confirmed
-  first-hand on 25 December 2026 ([source record](../context/architect-rulings-2026-12-25-events-ledger-and-write-route.md)). Mission and work
-  package progression form one coherent history, which "does not require
-  merging the existing physical ledger files" (C1). "Retain existing
-  supported record placement" (C4).
+  reconstructible cache" (C2); superseded in part, see "Where" below.
+  "Restarting an executor must not implicitly reset the undertaking's
+  progression" (C3).
+- **Where, later on 25 December:** Events owns persistence and its
+  physical ledger layout; Core uses both service clients and addresses
+  the Mission by identity, not by a ledger path. Mission and work package
+  progression form one coherent history without mandating physical file
+  merger. Continuity means recovering that authoritative history through
+  the configured arrangement; clone-local portability is a property of the
+  chosen arrangement, not a universal obligation. The earlier committed-file
+  and Core status Git-publication ruling is superseded
+  ([later ruling on persistence](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md), sections 2–3;
+  [rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), both confirmed first-hand).
+  The default persistence for Events 13.0.0 is "Repository folder for now".
+  The earlier source is retained as history.
 - Cancellation and archival are not states an author must declare: an
   authorised operator can cancel at any point, Core effects it and Events
   records it; archival "is not undertaking progression".
-
-*Superseded in part later on 25 December 2026*
-([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand). The
-"Where" point above, the committed `mission-events.jsonl`, and the
-fresh-clone point (C2) no longer hold as stated. The Events service now owns
-where ledgers live and their persistence, "including how history reaches a
-fresh clone", and Core does no git work for status.
-- **Continuity** is essential: "another checkout or performer recovers
-  authoritative history through the configured service".
-- **Portability**, where history travels with a clone independently of the
-  original service, "depends on the selected arrangement".
-- The default persistence for Events 13.0.0 is "Repository folder for now".
 
 The position stays the undertaking's fact, decided by Core and recorded by
 Events.
 
 **Still deferred**, as the disposition says: concurrent Mission-level
 positions, "until an actual definition and consumer require them" (B3), and
-the broader custody and placement decisions, which "need not block this
-work" (C4; [the default placement of coordination records](#the-default-placement-of-coordination-records)).
+the broader custody and placement decisions for other undertaking
+records, which need not block this work
+([the default placement of coordination records](#the-default-placement-of-coordination-records)).
+Events persistence is decided in direction as above.
 
 *The entry as it stood before, kept for its reasoning.* It was **Deferred** until Core's receiving-side investigation
 ([the next work](./roadmap.md#after-crossroads-the-next-work), Undertaking II)
@@ -512,30 +510,26 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    reads. For `spec-kitty-events` issue 404, the storage boundary is "a
    configured root, with no git"; identity comes from the rows; and the
    lock is Events-owned and scoped to the ledger file.
-   The caller supplies the ledger location "within the service's authorised
-   storage boundary", and Events "must not discover its records by
-   interpreting Core's directory conventions, 'meta.json', or Git topology"
-   (F; ruling 3).
-   *Superseded in part later the same day*
-   ([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand).
-   - **Gone:** the caller-named location and the #404 "configured root, with
-     no git".
-   - **Now:** the Events service "owns where ledgers live, and owns
-     persistence". Consumers choose the arrangement through service
-     configuration.
-   - **Addressing:** both Events contracts address by `mission_id` in 13.0.0.
-   - **Core:** it reads and writes only through the clients, and does "no
-     git work for status: no ledger paths, commits, merge drivers or branch
-     projections".
-   - **Still stands:** Events does not discover records through Core's
-     layout.
-   - **Future work:** one service shared by several projects
-     (`spec-kitty-events` issue 417) is design-first. "Service-backed recording does not transfer Git commit or
+   *Subsequently, 25 December* ([persistence and checkout independence](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md), sections 1–3;
+   [rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), both confirmed first-hand):
+   Events owns the physical layout and persistence of its records; Core
+   addresses the Mission by identity through both service clients, and both
+   Events contracts address by `mission_id` in 13.0.0. The earlier
+   caller-supplied ledger location and Core status Git publication are
+   superseded. Keep an authorised service storage scope, identity checks,
+   Events-owned locking and record integrity; no interpretation of Core's
+   directory conventions, `meta.json` or Git topology. A configured
+   root/state directory bounds the service's storage, not the consumer's
+   checkout. A separate owned checkout is not intrinsically an invalid
+   writer. No compatibility layer preserves the superseded filesystem
+   conventions. "Service-backed recording does not transfer Git commit or
    publication responsibilities to Events."
 2. *The append module.* "Retire competing Core append machinery when its
    consumers have transferred and its legitimate guarantees are recovered"
-   (E3). The write-side work stays with `spec-kitty-events` issue 404, "Do
-   not duplicate the remediation" (F).
+   (E3). The write-side work stays with the Events owner; the session
+   reports that PR 416 needs logical Mission addressing. Do not duplicate
+   remediation or retain Core status commits/merge projection once the
+   legitimate guarantees are recovered.
 
 **What is left**, for solution design and not for the Architect: the
 Mission-level route and its representation, from S1b's actual consumer
@@ -1593,12 +1587,6 @@ move to the mission/undertaking storage domain / module. Still undecided.
 The specs, plans, etc. are still written as now. Only events are sent to
 the event service writer ( for now ). pending architectural decision."
 
-*Later on 25 December 2026*
-([rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md), confirmed first-hand). The
-Events service owns where ledgers live, and addresses them by `mission_id`.
-That replaces the configured root above. Whether it also settles the read
-listing and the unscoped stream is not stated, so the question stands.
-
 **The question.** How are an undertaking's records found and listed
 without reading Core's layout? Should that belong to an undertaking storage
 domain, and to whom? Until it is answered, the read listing and the
@@ -1608,12 +1596,25 @@ exception. Section F of the
 rules that out for everything else: "Events must not discover its records by
 interpreting Core's directory conventions, 'meta.json', or Git topology".
 
-**Related, and not decided here.** Record placement stays deferred
+**Partly decided in direction, later on 25 December** ([persistence and checkout independence](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md);
+[rulings on persistence and continuity](../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md)):
+Events owns the whereabouts and durability of event records, not Core.
+Use a repository-scoped configured service arrangement for the present
+rebuild; the consumer's checkout is immaterial to storage addressing.
+The earlier convention of caller-supplied physical ledger location is
+superseded. The read listing and unscoped stream exception above remains
+pending; custody of other artefacts and default coordination-record
+placement remain separate
 ([the default placement of coordination records](#the-default-placement-of-coordination-records)).
-The disposition of Events 402 keeps "existing supported record placement"
-and says broader custody and placement "need not block this work" (C4).
-Placement says where records live. This question is about how records are
-found and listed, by whom and through which domain.
+
+**Future design, not a delivery prerequisite.** Events issue
+[417](https://github.com/open-kitty/spec-kitty-events/issues/417) is
+reported filed for a shared service with several projects. Registration
+using the existing activation/project identity and selecting the storage
+location/type are the Architect's initial design direction. The authority
+to register, identity scope, isolation and storage guarantees remain to
+be designed before implementation. No shared-service requirement, new
+provider or new Charter dependency in the present rebuild.
 
 ## Deferred until a stated condition
 
