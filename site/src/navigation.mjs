@@ -322,6 +322,7 @@ export const sidebar = [
     group('Solution space: logical architecture', [
       page('Logical architecture', 'architecture/logical-architecture'),
       page('Ecosystem portfolio and stewardship', 'architecture/ecosystem-portfolio'),
+      page('System context of Core (proposed)', 'architecture/system-context'),
       page('Guarantees and invariants (INV)', 'architecture/invariants'),
       page('Quality attributes (QA)', 'architecture/quality-attributes'),
       page('Acceptance scenarios (AS)', 'architecture/acceptance-scenarios'),
@@ -407,6 +408,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-25 System context proposed; product lines retired', 'changelog/2026-12-25-system-context-reconciliation'),
     page('2026-12-25 Events persistence and checkout independence', 'changelog/2026-12-25-events-persistence-and-checkout-independence'),
     page('2026-12-25 Events persistence and continuity recorded', 'changelog/2026-12-25-events-persistence-and-continuity'),
     page('2026-12-25 Ecosystem evaluation incorporated', 'changelog/2026-12-25-ecosystem-evaluation'),

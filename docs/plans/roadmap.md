@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -27,6 +27,8 @@ related:
   - context/architect-handover-2026-12-21-keystone-consolidated
   - context/architect-answers-2026-12-21-keystone-reconciliation
   - context/architect-disposition-2026-12-22-crossroads
+  - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
+  - architecture/system-context
 ---
 
 # Roadmap
@@ -685,6 +687,32 @@ milestone M2, A2 above).
   to the issue's existing qualification and adds no criterion to it until
   the issue carries it.
 
+## 9. Objectives still outstanding, 25 December 2026
+
+The Operator's ruling D5 of 25 December 2026 is to carry forward only
+objectives that are still outstanding. It was relayed to the Core
+documentation reconnaissance, which proposed the list below (*evidence*:
+[`open-kitty/spec-kitty@f86ddb69:kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md`](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md),
+Part D.2). It adds no objective. Issue states were read on 25 December
+2026.
+
+| Objective | Standing | Where on this page |
+|---|---|---|
+| The governed Charter integration qualification for Core 4.0.0 ([Core issue 8410](https://github.com/open-kitty/spec-kitty/issues/8410), open) | Outstanding. A release gate (A2) | [Section 8](#after-crossroads-the-next-work) |
+| Definition-driven execution: Core runs the authored lifecycle ([Core issue 8538](https://github.com/open-kitty/spec-kitty/issues/8538), open) | Outstanding. The destination, not a release prerequisite | [Section 8](#8-a-future-undertaking-definition-driven-transition-execution) |
+| Core writes and reads Events facts only through the Events services' clients, addressed by Mission identity, with persistence owned and configured by Events | Outstanding. **Decided** in direction ([rulings of 25 December 2026](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md)); reported as part of the rebuild under Core issue 8538; "No additional research undertaking or release gate is commissioned" | [Not on this roadmap](#not-on-this-roadmap), note |
+
+**Not carried forward.** Objectives already met, or overtaken, stay
+where they are recorded, as history: the commissioning of the Charter
+integration undertaking (section 7, step 1) and the separate Legacy
+release line (section 1, superseded). Core's own 4.x roadmaps hold other
+objectives, among them general-availability legs, exit criteria and a
+Team Kitty theme; the reconnaissance does not carry them forward, and
+they were never on this page. Objectives the reconnaissance names as
+Core-local (one execution context across topologies, quality debt) are
+Core's to plan
+([what Wayfinder contributes](#what-wayfinder-contributes)).
+
 ## The six rulings
 
 Ruled on 14 December 2026
@@ -742,7 +770,11 @@ historical record.
 Left out on purpose; leaving them out decides nothing about them.
 
 - A Charter contract 1.0, and a hosted Charter.
-- Events integration.
+- Events integration. *Note, 25 December 2026:* Core's reads and writes
+  through the Events services' clients are now direction for the rebuild
+  ([section 9](#9-objectives-still-outstanding-25-december-2026)); they
+  gate no release. Whether this roadmap takes Events integration on as
+  its own sequence is the Architect's to say.
 - Creeds and values as data: the concepts are in refinement (section 5);
   a representation waits for a consumer that needs one.
 - Any organisational intelligence capability.

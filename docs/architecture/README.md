@@ -104,36 +104,39 @@ Problem before solution; what must hold before how it might be built.
 3. [Logical architecture](./logical-architecture.md). The responsibilities
    and what each does not own, the separations between them, authority over
    meanings and contracts, and the direction of adaptation.
-4. [Guarantees and invariants](./invariants.md). `INV-01` to `INV-13`, and
+4. [System context of Core](./system-context.md). A proposed context
+   view: Core, its users and the components around it. A proposal, not
+   yet accepted.
+5. [Guarantees and invariants](./invariants.md). `INV-01` to `INV-13`, and
    the four guarantees as they bind the logical architecture. The semantic
    invariants `I-01` to `I-08` and the design qualities `D-01` to `D-27`
    are on [qualities, invariants and guarantees](./domain/guarantees.md).
-5. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
+6. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
    the tensions between them.
-6. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
+7. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
    checks at the level of the ecosystem. The journeys `UJ-01` to `UJ-17`
    are indexed on
    [representative scenarios](./domain/scenarios.md#the-journeys-uj-01-to-uj-17).
-7. [Assurance and effective human governance](./assurance.md). How a
+8. [Assurance and effective human governance](./assurance.md). How a
    quality becomes a claim with evidence, what an assurance claim
    establishes, and the Airlock Problem: consent asked for without an
    intelligible choice.
-8. [Arrangement statements](./arrangement-statements.md). What an
+9. [Arrangement statements](./arrangement-statements.md). What an
    arrangement declares it provides, the faults in scope, and the existing
    Git arrangement as evidence.
-9. [Charter realisations against the guidance responsibilities](./candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities).
-   A section of the candidate realisations page: what carries the
-   responsibilities around ways of working today, what is a consumer's own and
-   the evolutionary alternatives. The evidence is kept as
-   [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
-   With it, for the problem:
-   [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
-   and
-   [collaborations around ways of working](./domain/guidance-collaborations.md).
-10. [Candidate realisation](./candidate-realisations.md). A lifecycle
+10. [Charter realisations against the guidance responsibilities](./candidate-realisations.md#charter-realisations-against-the-guidance-responsibilities).
+    A section of the candidate realisations page: what carries the
+    responsibilities around ways of working today, what is a consumer's own and
+    the evolutionary alternatives. The evidence is kept as
+    [research](https://github.com/open-kitty/wayfinder/blob/main/docs/research/charter-realisations/README.md).
+    With it, for the problem:
+    [knowledge, establishment and guidance](./domain/knowledge-establishment-and-guidance.md)
+    and
+    [collaborations around ways of working](./domain/guidance-collaborations.md).
+11. [Candidate realisation](./candidate-realisations.md). A lifecycle
     interpreter with event-mediated execution, as one candidate design, with
     the arrangements it fits and those it does not.
-11. [Observed implementation](./observed-implementation.md). Pointers to
+12. [Observed implementation](./observed-implementation.md). Pointers to
     evidence about existing software. Evidence, not architecture.
 
 Terms are defined once, in the [glossary](../context/glossary.md).
