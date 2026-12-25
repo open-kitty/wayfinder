@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -58,6 +58,7 @@ related:
   - context/operator-answers-2026-12-22-wayfinder-labels
   - context/architect-commission-2026-12-23-afterimage-retirement
   - context/architect-answers-2026-12-24-events-13
+  - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-24-front-door-ii
   - context/architect-direction-2026-12-22-charter-supplies-the-definition
   - context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api
@@ -242,6 +243,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Event Horizon: intended architecture, as relayed](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md), 2026-12-17 | The Architect, by the operator's confirmation; the relayed text names a commissioning authority and a navigator as its authors | Two messages relayed by a dispatching agent session, the first a transcription of a two-page PDF the operator holds, which the recording session has not seen; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations and headings |
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
 | [Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed](./architect-commission-2026-12-23-afterimage-retirement.md), 2026-12-23 | The Architect and the Operator, as the commission gives its authorisation | Given to the Root Dispatcher and relayed by it as verbatim to the Operation Afterimage session, which wrote the record; text as relayed in a literal block (SHA-256 of the recorded text stated; no original hash); the Architect confirmed the dispositions first-hand in the landing session of pull request 145 |
+| [The Events ledger and the write route: the Architect's rulings of 25 December 2026](./architect-rulings-2026-12-25-events-ledger-and-write-route.md), 2026-12-25 | The Architect, confirming first-hand | Given for `spec-kitty-events` issue 402 and relayed by the Root Dispatcher in its commission to the recording session; that session put the four rulings, as relayed, to the Operator, who also holds the Architect role, and the Operator confirmed them first-hand in that session on 25 December 2026; the confirmation is quoted in a literal block |
 | [Events 13: the Architect's answers of 24 December 2026](./architect-answers-2026-12-24-events-13.md), 2026-12-24 | The Architect, confirming first-hand | Given in the Events 13 session and relayed to the Wayfinder lander by that session's implementer; the lander put them to the Operator, who also holds the Architect role, and he confirmed them first-hand in the lander's session on 24 December 2026; the confirmation is quoted in a literal block |
 | [Operation Front Door II: dispositions Q-1 to Q-11 of 24 December 2026, as relayed](./architect-disposition-2026-12-24-front-door-ii.md), 2026-12-24 | The Operator, acting as Architect, and [the Architect's delegate], as the message states | Relayed by the Root Dispatcher to the Operation Front Door II session, which wrote the record; text as received in a literal block (SHA-256 of the recorded text stated; no original hash); the Operator answered Q-1 first-hand in that session the same day, in agreement |
 | [Charter supplies the Mission Type definition: the Architect's direction of 22 December 2026, as recorded on a pull request](./architect-direction-2026-12-22-charter-supplies-the-definition.md), 2026-12-22 | The Architect | Given in a question dialog in the session landing pull request 142 and quoted by that session in its landing comment; copied from the comment by a session that did not receive it from the Architect; no other record of the words; stated as intuitive |
