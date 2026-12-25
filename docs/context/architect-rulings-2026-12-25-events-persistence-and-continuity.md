@@ -83,3 +83,29 @@ Answer: Yes, as worded
 Question: Which earlier records do these supersede? Wayfinder holds: (a) ruling 3 of 25 Dec, 'The caller names the ledger location', and disposition F, 'The caller supplies the ledger location within the service's authorised storage boundary'; (b) the confirmed 23 Dec ruling, 'authoritative Mission progression belongs in the committed mission-events.jsonl', and disposition C2 on a fresh clone reconstructing from the history it received; (c) the #404 ruling of a 'configured root, with no git'.
 Answer: (a) caller-named location, (b) committed mission-events, (c) configured root
 ```
+
+## Where they were first given
+
+*Evidence, not this record's source.* The Events implementer sent the
+recording session the texts of two questions, as its question tool showed
+them on 25 December 2026 at about 20:36 UTC, both asked in one tool call:
+
+```text
+Question: Your 25 Dec rulings in Core's session: the Events service owns where ledgers live, and requests address a ledger by mission_id. #416, now under squad review, still has Core send missionDirectory relative to a root. How should the switch be made?
+Options offered: "Land #416, follow up (Recommended)" — Land #416 as reviewed: it already removes Git, the kitty-specs scan, meta.json identity and Core's lock path. Then a separate PR in 13.0.0, before the release, makes both contracts address by mission_id with storage the service configures. Core targets that PR's contract. | "Rework #416 first" — Hold #416 and rework it to address by mission_id before it lands. The current review restarts.
+Answer: Land #416, follow up (Recommended)
+
+Question: For 13.0.0, what default persistence arrangement should the service apply when it maps a mission_id to storage? Continuity is required. Portability (history in a fresh clone) depends on this choice, and Core does no git work for status.
+Options offered: "Repository folder (Recommended)" — The service is configured with a storage directory, by default inside the repository (for example .kittify/ledgers/<mission_id>/), and stores each ledger there. History reaches a clone through the project's ordinary commits, and Events runs no git. Other storage types come with #417. | "Service-private store" — The service keeps ledgers outside the repository, in a per-user data directory. That gives continuity on this machine only; a fresh clone has no history until #417 adds a portable arrangement. | "Events commits ledgers" — The service stores ledgers in the repository and commits them itself, so the service does Git work.
+Answer (the Operator's own text, not an offered option): Repository folder for now. We will add options ( and event service side git interaction if required ) later on.
+```
+
+The details of the "Repository folder" option, such as the example path and
+history reaching a clone through the project's ordinary commits, are the
+option's text. The Operator answered in their own words and did not choose
+that option. As the implementer reports, rulings 1 and 2 were given in Core
+S1b's session, and the point on issue 417 reached it from the Root
+Dispatcher as an Operator point. The texts from Core S1b's session had not
+reached the recording session when this section was written. The
+implementer's follow-up pull request for `mission_id` addressing in 13.0.0
+is to quote the rulings.
