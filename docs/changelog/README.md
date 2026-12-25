@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-25 — Events persistence and continuity: the Architect's rulings recorded](./2026-12-25-events-persistence-and-continuity.md)
 - [2026-12-25 — Open Kitty ecosystem evaluation incorporated: portfolio and stewardship](./2026-12-25-ecosystem-evaluation.md)
 - [2026-12-25 — Events reads and the storage boundary: the Architect's rulings recorded](./2026-12-25-events-reads-and-storage-boundary.md)
 - [2026-12-25 — Undertaking progression: the worklist reconciled with the disposition of Events 402](./2026-12-25-undertaking-progression-reconciled.md)

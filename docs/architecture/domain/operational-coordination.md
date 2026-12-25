@@ -15,6 +15,7 @@ audience:
     guidance_text: Read the exclusions. Coordinating work is kept apart from defining it, authorising it and doing it.
 related:
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
+  - context/architect-rulings-2026-12-25-events-persistence-and-continuity
   - architecture/domain
   - architecture/domain/strategic-coordination
   - architecture/domain/undertakings-and-coordination
@@ -325,7 +326,7 @@ flowchart LR
 | Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter's own record, evidence of its contract: [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
 | Supply it | The Charter domain | "The charter serves the complete definition a governed executor interprets": steps, their transitions, the referenced lifecycle and its guards. Ungoverned operation supplies a definition explicitly, through the same executor boundary | The allocation: [D-1b](#transition-authority). The fields: Charter's own records, evidence of its contract: ADR-0089 decision 11; ADR-0050 decisions 8 to 17 |
 | Record and interpret it | Operational coordination | Records the definition it consumed, with truthful provenance; interprets steps, progression, lifecycle, guards, actions and completion; decides legality; infers nothing from hard-coded names | D8 (above); [work in flight](#work-in-flight-keeps-its-recorded-definition) |
-| Record what happened | Events | An attributable progression fact that references the definition, at every scope. State names are open identifiers. Continuity and integrity, not legality. The caller names the ledger location | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), E and F; [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
+| Record what happened | Events | An attributable progression fact that references the definition, at every scope. State names are open identifiers. Continuity and integrity, not legality. The Events service owns where ledgers live and their persistence, configured by the consumer; Core reads and writes only through its clients | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), E; [rulings on persistence and continuity](../../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md); [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
 | Interpret history | Readers | Reconstruct from recorded facts and definition references; do not adjudicate moves afresh | The same |
 
 The chain keeps two things apart. A **work-package lifecycle** governs the
@@ -373,7 +374,11 @@ the Operator, confirmed with the Navigator):
   from the authoritative history it received. Clone-local runtime state is
   a reconstructible cache" (C2). "A run identifies an execution or attempt
   within an undertaking. Restarting an executor must not implicitly reset
-  the undertaking's progression" (C3).
+  the undertaking's progression" (C3). *Superseded in part later the
+  same day* ([rulings on persistence and continuity](../../context/architect-rulings-2026-12-25-events-persistence-and-continuity.md)): continuity,
+  recovering authoritative history through the configured Events service,
+  is essential. Portability with a clone "depends on the selected
+  arrangement".
 
 Deferred, as the disposition says: concurrent Mission-level positions (B3),
 exceptional overrides, and the broader custody and placement decisions.

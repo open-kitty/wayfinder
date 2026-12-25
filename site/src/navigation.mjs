@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('25 Dec · Events persistence and continuity: rulings', 'context/architect-rulings-2026-12-25-events-persistence-and-continuity'),
         page('25 Dec · Ecosystem evaluation and curation (Operator-endorsed)', 'context/operator-evaluation-2026-12-25-ecosystem-curation'),
         page('25 Dec · Events reads and storage boundary: rulings', 'context/architect-rulings-2026-12-25-events-reads-and-storage-boundary'),
         page('25 Dec · Events 402: progression disposition', 'context/architect-disposition-2026-12-25-events-402-undertaking-progression'),
@@ -405,6 +406,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-25 Events persistence and continuity recorded', 'changelog/2026-12-25-events-persistence-and-continuity'),
     page('2026-12-25 Ecosystem evaluation incorporated', 'changelog/2026-12-25-ecosystem-evaluation'),
     page('2026-12-25 Events reads and storage boundary recorded', 'changelog/2026-12-25-events-reads-and-storage-boundary'),
     page('2026-12-25 Undertaking progression reconciled', 'changelog/2026-12-25-undertaking-progression-reconciled'),
