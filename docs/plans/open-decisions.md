@@ -28,6 +28,7 @@ related:
   - context/architect-disposition-2026-12-22-crossroads
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
+  - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
 sidebar:
   order: 2
 ---
@@ -486,6 +487,14 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    consumer of the Events service may write its own client or entry point:
    "each component / domain is useful on it's own", and "we will not stop
    them" (the Architect's answer and clarification, first-hand).
+   *Later the same day* ([rulings on reads and the storage boundary](../context/architect-rulings-2026-12-25-events-reads-and-storage-boundary.md),
+   confirmed first-hand): "Services only" covers reads too. Core reads
+   status through the Events read service and its client, not by parsing
+   `status.events.jsonl` in-process, and "A partial last line is treated as
+   not yet written". This narrows "one contract, two bindings" for Core's
+   reads. For `spec-kitty-events` issue 404, the storage boundary is "a
+   configured root, with no git"; identity comes from the rows; and the
+   lock is Events-owned and scoped to the ledger file.
    The caller supplies the ledger location "within the service's authorised
    storage boundary", and Events "must not discover its records by
    interpreting Core's directory conventions, 'meta.json', or Git topology"
@@ -1536,6 +1545,33 @@ definition reference or fingerprint, although the frozen definition's
 `provenance.yaml` holds both
 ([`mission_payload.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/specify_cli/core/mission_payload.py),
 lines 53 to 93). None of this was run here.
+
+### Where an undertaking's records are kept
+
+**Raised** on 25 December 2026 by the Architect's ruling on
+`spec-kitty-events` issue 404 ([source record](../context/architect-rulings-2026-12-25-events-reads-and-storage-boundary.md), confirmed first-hand).
+The ruling sets Events' storage boundary: a configured root with no git,
+identity from the rows, and an Events-owned lock scoped to the ledger file
+([the Events write port](#the-events-write-port-and-cores-append-module)).
+It keeps one exception: "the read listing and the unscoped stream stay as a
+stated exception, pending an architectural decision (likely an undertaking
+storage domain)".
+
+**The question.** How are an undertaking's records found and listed
+without reading Core's layout? Should that belong to an undertaking storage
+domain, and to whom? Until it is answered, the read listing and the
+unscoped stream may still find records through Core's layout, as a stated
+exception. Section F of the
+[disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md)
+rules that out for everything else: "Events must not discover its records by
+interpreting Core's directory conventions, 'meta.json', or Git topology".
+
+**Related, and not decided here.** Record placement stays deferred
+([the default placement of coordination records](#the-default-placement-of-coordination-records)).
+The disposition of Events 402 keeps "existing supported record placement"
+and says broader custody and placement "need not block this work" (C4).
+Placement says where records live. This question is about how records are
+found and listed, by whom and through which domain.
 
 ## Deferred until a stated condition
 

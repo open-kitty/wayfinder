@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('25 Dec · Events reads and storage boundary: rulings', 'context/architect-rulings-2026-12-25-events-reads-and-storage-boundary'),
         page('25 Dec · Events 402: progression disposition', 'context/architect-disposition-2026-12-25-events-402-undertaking-progression'),
         page('25 Dec · Events ledger and write route: rulings', 'context/architect-rulings-2026-12-25-events-ledger-and-write-route'),
         page('24 Dec · Events 13: the Architect\'s answers', 'context/architect-answers-2026-12-24-events-13'),
@@ -402,6 +403,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-25 Events reads and storage boundary recorded', 'changelog/2026-12-25-events-reads-and-storage-boundary'),
     page('2026-12-25 Undertaking progression reconciled', 'changelog/2026-12-25-undertaking-progression-reconciled'),
     page('2026-12-25 Events ledger rulings recorded', 'changelog/2026-12-25-events-ledger-rulings'),
     page('2026-12-25 macOS: departure from ADR-0010 raised', 'changelog/2026-12-25-macos-expected-not-qualified'),
