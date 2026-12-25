@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-26 | [Operation Ghost Town: the Architect's dispositions](./architect-disposition-2026-12-26-ghost-town.md) | Relayed by the Root Dispatcher and confirmed first-hand, as worded: the hosted SaaS product, Team Kitty and Zeitgeist-specific infrastructure retired from the maintained Events ecosystem before 13.0.0; Events stays a recorder with no obligations to discontinued hosted products; persistence service-owned and configurable; `project_uuid` retained |
 | 2026-12-25 | [Events persistence and checkout independence: later rulings](./architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md) | The Operator's answers, supplied first-hand to the Navigator, with the distinction the Operator confirmed; relayed as a patch and confirmed first-hand in the landing session as complementing the record of persistence and continuity: Events owns persistence and physical layout; Core uses both clients by Mission identity; a checkout is an execution location; continuity is distinct from portability; multi-project storage is design-first |
 | 2026-12-25 | [Events persistence and continuity: the Architect's rulings](./architect-rulings-2026-12-25-events-persistence-and-continuity.md) | Given in the Core S1b and Events sessions, relayed by the Root Dispatcher, and confirmed first-hand, as worded: the Events service owns where ledgers live and their persistence, and Core does no git work for status; continuity is essential, while portability depends on the arrangement; `mission_id` addressing in 13.0.0; default persistence "Repository folder for now"; a shared service is future work. Supersedes the caller-named ledger location, the committed `mission-events.jsonl` and the configured root of issue 404 |
 | 2026-12-25 | [Open Kitty ecosystem evaluation and curation (Operator-endorsed)](./operator-evaluation-2026-12-25-ecosystem-curation.md) | Relayed by the Root Dispatcher and confirmed first-hand; rights-related reasons neutralised on the Operator's instruction: five stewardship decisions made independently; the intended portfolio and its maintained, incubating, historical and restricted collections; seven inherited-repository dispositions, none carried out; Model Atlas and GapDB as deferred intellectual capital; an independent Open Kitty Design and the Doc Kitty composition boundary; proportionate distribution transparency |
