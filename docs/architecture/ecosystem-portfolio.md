@@ -279,9 +279,24 @@ copied.
 
 *Evidence*, reported by Operation New Colours from the Doc Kitty session
 (`session_019C2Tk48n3eGkiYYiB5xCeW`) on 25 December 2026. It was not checked
-here. It is **demonstrated locally, as reported, and not published**: the
-`open-kitty-design` repository does not exist yet. The Operator authorised
-preparing it locally and is to create it, as that session reports.
+here. *Since, the same evening:* the repository
+[open-kitty/open-kitty-design](https://github.com/open-kitty/open-kitty-design)
+is public, with `main` at `65dd6a1`, read first-hand. Its CI run 51845390129
+is reported green, which was not checked here. As reported, the run covers:
+- the licensing check;
+- the token, contrast and inventory checks;
+- the branded and neutral site builds, with their assertions.
+
+Its licensing is layered per the Operator, as reported. Its Proposed ADR is
+`docs/adr/0001-ship-the-identity-as-an-overlay-package.md`.
+
+So the package is **demonstrated in its own CI, as reported**, and nothing
+beyond. Three things are not demonstrated:
+- publication to GitHub Packages;
+- any site deploy;
+- any consumer other than its own site.
+
+The points below were first reported from a local commit (`36f9df4`).
 
 - **A package**, `@open-kitty/design` 0.1.0, at a local commit `36f9df4`,
   not pushed.
