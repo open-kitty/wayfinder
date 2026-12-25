@@ -313,7 +313,16 @@ to decide, in its own records:
   (doc-kitty#533, item 4); the package records its own side as a Proposed
   ADR.
 
-charter#887 was not readable from that session and is not reconciled.
+The first two are addressed in an open Doc Kitty pull request,
+[doc-kitty#534](https://github.com/open-kitty/doc-kitty/pull/534) (head
+`1ac0bed`, not merged). It exports the theme type and resolves a theme's
+favicon from the consumer's root. The third stays with Doc Kitty.
+
+**Issue status**, as reported on 25 December 2026. doc-kitty#533,
+open-packs#509, spec-kitty#8575 and `.github`#7 are open, each with an
+Operator-approved status comment pointing to the prepared package.
+charter#887 is open and has not been commented on. Its follow-up is recorded
+in the package's plan.
 
 ## Distribution transparency
 
