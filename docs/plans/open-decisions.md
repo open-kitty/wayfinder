@@ -1603,8 +1603,10 @@ rebuild; the consumer's checkout is immaterial to storage addressing.
 The earlier convention of caller-supplied physical ledger location is
 superseded. *Later the same day* ([rulings on the write contract](../context/architect-rulings-2026-12-25-events-write-contract.md),
 confirmed first-hand): "the listing comes from the service's own storage",
-so the read listing no longer depends on Core's layout. Whether that closes
-the exception for the unscoped stream is not stated. Custody of other
+so the read listing no longer depends on Core's layout. As the option the
+Operator chose describes it, the unscoped stream also enumerates the
+service's own storage. That leaves the stated exception with nothing to
+cover; Mission display fields wait for the storage-domain decision. Custody of other
 artefacts and default coordination-record placement remain separate
 ([the default placement of coordination records](#the-default-placement-of-coordination-records)).
 
