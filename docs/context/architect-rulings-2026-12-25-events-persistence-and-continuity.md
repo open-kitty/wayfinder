@@ -52,6 +52,12 @@ related:
 >    root, with no git"
 >    ([rulings on reads and the storage boundary](./architect-rulings-2026-12-25-events-reads-and-storage-boundary.md)).
 
+> [!NOTE]
+> **Complemented**, the same evening, by the
+> [later rulings on persistence and checkout independence](./architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md),
+> on the Operator's choice ("Complement"). That record adds the confirmed
+> synthesis. This note is a pointer only; the record above is unchanged.
+
 ## The rulings, as relayed
 
 1. **The Events service owns where ledgers live, and owns persistence,

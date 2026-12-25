@@ -2,11 +2,12 @@
 title: Acceptance scenarios
 description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, and how they relate to the journeys.
 doc_status: draft
-updated: 2026-12-17T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [acceptance, scenarios, register]
 related:
+  - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/observed-implementation
@@ -67,6 +68,14 @@ meeting it, not part of the scenario.
 
 **AS-06.** The added clause is from desideratum D-16: storage independence,
 with the guarantees of a particular arrangement kept explicit.
+[The Architect's later persistence ruling](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md), 25 December,
+distinguishes continuity (AS-04: recover the same authoritative history
+through the configured arrangement) from portability (history accompanies
+a clone and remains accessible without the original arrangement). Core's
+checkout location must not determine Events' storage. Qualify the actual
+configured arrangement; a storage choice that does not supply clone-local
+portability must not be presented as doing so. This clarifies the existing
+scenarios, not a new acceptance gate.
 
 **AS-07.** It is read with the sentence quoted under
 [QA-11](./quality-attributes.md#qa-11-usability). Deliberate stops that
