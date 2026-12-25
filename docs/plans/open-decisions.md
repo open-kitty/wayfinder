@@ -26,6 +26,8 @@ related:
   - context/architect-rulings-2026-12-21-keystone-gaps
   - context/architect-answers-2026-12-21-keystone-reconciliation
   - context/architect-disposition-2026-12-22-crossroads
+  - context/architect-rulings-2026-12-25-events-ledger-and-write-route
+  - context/architect-disposition-2026-12-25-events-402-undertaking-progression
 sidebar:
   order: 2
 ---
@@ -48,6 +50,7 @@ Where to look: open questions for the Architect are under
 [raised on 22 December 2026](#raised-on-22-december-2026),
 [raised on 23 December 2026](#raised-on-23-december-2026),
 [raised on 24 December 2026](#raised-on-24-december-2026) (resolved the same day),
+[raised on 25 December 2026](#raised-on-25-december-2026),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -217,8 +220,8 @@ obligation before it.
 |---|---|---|
 | The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, with Charter items L-1 to L-7 proposed for Charter's own records ([as relayed](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md#3-the-charter-items-as-relayed)). *Since:* Charter's ADR-0089, "The mission type references its work-package lifecycle", reads Accepted on 18 December 2026, with its questions 3 to 5 left open (evidence: `open-kitty/spec-kitty-charter` `docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md` at `956ec7184b`). What remains is the Open Packs side (issue 412, not verified here) and those three questions. *Since 22 December 2026:* not built in Charter's schema at `203b78a`; Charter's lifecycle provision undertaking (Charter issue 434) carries the build ([the next work](./roadmap.md#after-crossroads-the-next-work)) |
 | Where record-level continuity ends and lifecycle legality begins | Today's reducers do both: they compare `from` with what is held, and they also apply review-rollback and approval rules by state name. The first is the record's; the second is not | **Decided**, as a principle, on 18 December 2026 ([direction](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), as relayed and confirmed): "A → B" then "C → D" "is inconsistent unless an intervening transition establishes C", and detecting that is the record's; whether either move is permitted is coordination's ([legality and the consistency of the record](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)). Still open: how today's reducers are divided |
-| Record-level semantics for missing predecessors, duplicates, competing writes and historical recovery | "Distinguish established event order from delivery order. Missing predecessors, duplicate events, competing writes and historical recovery require appropriate record-level semantics." Reported: "Fully strict continuity changed 50 work packages and requires additional design decisions"; one package replay case, "a migration-seed authority case", "requires investigation of its intended guarantee"; "Historical forced repairs and migration seeds remain provisionally supported" | Open. Added 18 December 2026; questions each answer must face are on [operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record). Whether an override written as a `force` flag keeps standing beyond the provisional support is tied to the override representation below |
-| The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | Open; Candidate proposals in the research |
+| Record-level semantics for missing predecessors, duplicates, competing writes and historical recovery | "Distinguish established event order from delivery order. Missing predecessors, duplicate events, competing writes and historical recovery require appropriate record-level semantics." Reported: "Fully strict continuity changed 50 work packages and requires additional design decisions"; one package replay case, "a migration-seed authority case", "requires investigation of its intended guarantee"; "Historical forced repairs and migration seeds remain provisionally supported" | Open, narrowed on 25 December 2026: the ledger keeps record-level continuity, idempotency and concurrency checks, state-valued from/to, with previous-event preconditions only where a real consumer requires them, and reports inconsistencies without adjudicating them ([write port](#the-events-write-port-and-cores-append-module)). Added 18 December 2026; questions each answer must face are on [operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record). Whether an override written as a `force` flag keeps standing beyond the provisional support is tied to the override representation below |
+| The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | *Since 25 December 2026*, the progression fact is **decided in direction**, at every scope ([disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), B and D): "Record the source, destination and triggering event of an actual transition, together with attribution and applicable definition provenance" (B2); "Distinguish step issuance, progression, reaching the end, acceptance, fulfilment and outcome. None automatically implies the others"; an authored backward transition or reopening "is ordinary lifecycle progression" (D4). The exact shape is solution design. **Still deferred:** exceptional overrides, "a separate concern" (D4). **Still open:** a refusal. And see [the definition a row carries](#the-definition-a-row-carries) |
 | Projection semantics for readers that do not know a lifecycle | No universal vocabulary is mandated, yet "completion, acceptance and cancellation may remain meaningful". How a reader learns them is unstated | Open, narrowed on 18 December 2026: a reader, such as a community-built interface, may learn "meaningful lifecycle and state descriptions" from Charter directly, and without Charter it can still read the record ([an interface built on the record and Charter](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)). What a definition must say about its states for that to work is, *Candidate*, Charter's and Open Packs' contract |
 | Concurrency and delivery | Named as design work | Open |
 | When the incumbent machinery and the coordinating software's call to the event package's validator are retired, and how existing logs and readers are carried over | "Do not silently rewrite history" | Open; the future undertaking's |
@@ -388,6 +391,173 @@ may be distributed or included in a composed product offering" (A3).
 *Interpretation:* none of these answers the question left above; they
 make it a question about what Core may offer, not about what anything
 requires.
+
+### Who owns step position
+
+**Decided** on 25 December 2026, for the undertaking
+([disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), confirmed by the Operator and Navigator
+and given first-hand; "U-1 is resolved"). The condition below was met: Core's
+rebuild needs to record an undertaking's creation and step progression
+without work packages, and to read them back from a fresh clone.
+
+- The step position is a fact of the undertaking. "An undertaking has its
+  own lifecycle. Where work packages exist, each has its own lifecycle."
+  "Both scopes possess their own recorded progression" (A1), and "An
+  undertaking's position is not derived from its work packages" (A2).
+  "Undertakings without work packages are entirely legitimate" (A3).
+- Its record is the undertaking's operational history, which Core writes
+  and Events records. "The latest recorded destination is a factual
+  projection, not a lifecycle judgement" (B1). Events "does not determine
+  the appropriate position or next action".
+- "A fresh clone must reconstruct its operational standing from the
+  authoritative history it received. Clone-local runtime state is a
+  reconstructible cache" (C2). "Restarting an executor must not implicitly
+  reset the undertaking's progression" (C3).
+- Where: "authoritative Mission progression belongs in the committed
+  'mission-events.jsonl'", the ruling of 23 December 2026, confirmed
+  first-hand on 25 December 2026 ([source record](../context/architect-rulings-2026-12-25-events-ledger-and-write-route.md)). Mission and work
+  package progression form one coherent history, which "does not require
+  merging the existing physical ledger files" (C1). "Retain existing
+  supported record placement" (C4).
+- Cancellation and archival are not states an author must declare: an
+  authorised operator can cancel at any point, Core effects it and Events
+  records it; archival "is not undertaking progression".
+
+**Still deferred**, as the disposition says: concurrent Mission-level
+positions, "until an actual definition and consumer require them" (B3), and
+the broader custody and placement decisions, which "need not block this
+work" (C4; [the default placement of coordination records](#the-default-placement-of-coordination-records)).
+
+*The entry as it stood before, kept for its reasoning.* It was **Deferred** until Core's receiving-side investigation
+([the next work](./roadmap.md#after-crossroads-the-next-work), Undertaking II)
+needs a decision on it. As relayed on 22 December 2026: "Defer until actual
+consumption work requires a decision. A fresh clone must not silently imply
+a new undertaking history. Do not choose a storage technology by inference"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q4; a direction on handling the queue, with no separate first-hand
+confirmation by the Architect).
+
+**The question kept for then.** Is the position reached in an undertaking's
+steps a fact of the undertaking, of each unit of work, or of both; and so
+whose record holds it? Crossroads put it as its unresolved requirement U-1
+([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/needs-and-definition-semantics.md#8-unresolved-requirements-in-one-place)).
+
+**What was known meanwhile**, as evidence about the incumbent and not as an
+answer. *Since:* this is out of date at Core `5b203a2e`, where the committed
+`mission-events.jsonl` is the record and the ignored directory a cache that a
+fresh clone rebuilds from it (evidence: open-kitty/spec-kitty,
+[`src/runtime/next/progression_record.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/runtime/next/progression_record.py),
+lines 1 to 37; not run here). After Saving Grace, a Work Package's state is in the committed
+record, and the step an undertaking without Work Packages has reached is in
+a directory that git ignores. A fresh clone of such an undertaking answers
+that it has not started and issues its first step again; no committed work
+is lost ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#36-operational-state-and-continuity)).
+The one constraint the direction gives already applies: a fresh clone "must
+not silently imply a new undertaking history".
+
+**Not to be confused with** [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination),
+which decides custody of contributions and results, or
+[the default placement of coordination records](#the-default-placement-of-coordination-records),
+which is about where records are placed once it is known whose they are.
+
+### The Events write port and Core's append module
+
+**Decided in direction** on 25 December 2026: both questions below are
+answered ([disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), sections E and F;
+[rulings and answers of the same day](../context/architect-rulings-2026-12-25-events-ledger-and-write-route.md), confirmed first-hand).
+
+1. *The write port.* The writer decides nothing from its own rules. Events
+   is "a simple ledger: ledger checks only; no state logic or calculated
+   state" (ruling 1). It keeps "structural validation, identity,
+   attribution, ordering, correlation, idempotency, concurrency, durable
+   append, retrieval and record-level continuity checks" (E1). Asked which
+   continuity check that is, the Architect answered "State-valued from/to":
+   Events holds a subject's last destination and compares it with the row's
+   source. A previous-event identifier or expected-tail precondition is
+   legitimate where a real consumer requires it, scoped to the progression
+   or resource, with no global chain (E2). Inconsistencies are reported, not
+   adjudicated (E4).
+   Mission-level recording goes "through the intended Events service and
+   generated client once the route is available" (E3). Once a route exists,
+   Core writes Mission-level rows only through it (ruling 4). The service
+   with its generated client is "the default and recommended way of
+   working", and "within the open kitty ecosystem, we use the client". An
+   in-process binding of the same contract remains admissible, and a
+   consumer of the Events service may write its own client or entry point:
+   "each component / domain is useful on it's own", and "we will not stop
+   them" (the Architect's answer and clarification, first-hand).
+   The caller supplies the ledger location "within the service's authorised
+   storage boundary", and Events "must not discover its records by
+   interpreting Core's directory conventions, 'meta.json', or Git topology"
+   (F; ruling 3). "Service-backed recording does not transfer Git commit or
+   publication responsibilities to Events."
+2. *The append module.* "Retire competing Core append machinery when its
+   consumers have transferred and its legitimate guarantees are recovered"
+   (E3). The write-side work stays with `spec-kitty-events` issue 404, "Do
+   not duplicate the remediation" (F).
+
+**What is left**, for solution design and not for the Architect: the
+Mission-level route and its representation, from S1b's actual consumer
+requirements, recovering existing event contracts first.
+
+**Evidence of the gap**, at stated revisions; evidence, not intent. At
+`spec-kitty-events` `39ec1d2`: every row kind requires `wp_id`, and
+"facts about a whole undertaking are an open question"
+([`COMPATIBILITY.md`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/COMPATIBILITY.md),
+lines 690 to 693); the write contract has no Mission-level route and states
+that "The service is authoritative: it owns the lane state machine, the
+guards and dependency gating"
+([`contracts/mission-write/openapi.yaml`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/contracts/mission-write/openapi.yaml),
+line 10); and the service finds a Mission by scanning `kitty-specs/*/meta.json`
+([`FilesystemMissionCatalog.java`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/service/command-cli/src/main/java/org/speckitty/commandcli/adapter/out/mission/FilesystemMissionCatalog.java),
+lines 39 to 53). At #387's head `200b321`, the routes include
+`operational-facts`, but every request still needs a work package
+(evidence, as read first-hand by the #402 research:
+[its record](https://github.com/open-kitty/spec-kitty-events/blob/f41ce5b/kitty-ops/research/2026-12-25-402-mission-level-rows-grounding.md),
+finding F4, at `f41ce5b`). At Core `5b203a2e`, the committed progression record is
+appended by Core directly, with no retirement marker
+([`progression_record.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/runtime/next/progression_record.py),
+line 179), outside the inventory that
+[`event_log_append.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/kernel/event_log_append.py)
+retires (lines 51 to 53).
+
+*The entry as it stood before, kept for its reasoning.* It was **Deferred** until a boundary decision is actually taken on how operational
+facts reach Events, or until Core's own schedule for retiring its interim
+append module comes due, whichever is first. As relayed on 22 December 2026:
+"Reuse Event Horizon role split; preserve reusable append and continuity
+knowledge until actual boundary decisions. No competing legality authority.
+Investigate actual contract constraints when needed"
+([source record](../context/architect-disposition-2026-12-22-crossroads.md),
+row Q10; a direction on handling the queue, with no separate first-hand
+confirmation by the Architect).
+
+**What is already decided, and stays where it is.** Who decides legality
+and what Events records:
+[who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing).
+This entry adds nothing to that. It gives a home to two things that entry
+does not name.
+
+**The two questions kept for then.**
+
+1. *The write port.* Core has a port through which a write service could
+   be bound, and none is bound
+   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#38-integration-with-the-events-ledger)). If one is bound, does the writer decide
+   anything from its own copy of the lifecycle's rules? The direction
+   already answers in principle: "No competing legality authority."
+2. *The append module.* Core's module for a locked, whole append to a
+   record is marked interim in its own source and scheduled for retirement
+   (evidence: open-kitty/spec-kitty,
+   [`src/kernel/event_log_append.py`](https://github.com/open-kitty/spec-kitty/blob/e7ad884e81fc68688d7131fc9a81c4669f154c2f/src/kernel/event_log_append.py),
+   line 1, at `e7ad884e`). Crossroads found it the one part of Core that a
+   different executor could use as it stands
+   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/capital-inventory.md#10-the-write-discipline)).
+   The direction asks that this knowledge be kept "until actual boundary
+   decisions". Whether the module itself is kept, moved or replaced is the
+   question.
+
+**Not a commission.** Nothing here asks for the port to be bound, for the
+module to be kept past its schedule, or for a new investigation. "Investigate
+actual contract constraints when needed."
 
 ## Raised by the records of 16 to 19 December 2026
 
@@ -1318,6 +1488,55 @@ raised.
   distinct from demonstrated consumption of the released composition." The
   research's Charter evidence is pre-release throughout.
 
+## Raised on 25 December 2026
+
+### The definition a row carries
+
+**Decided** ([rulings and answers](../context/architect-rulings-2026-12-25-events-ledger-and-write-route.md), confirmed first-hand;
+[disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), D). "Every row carries `definition`,
+Mission-level rows included" (ruling 2). "Progression under an executable
+definition carries its actual definition identity and revision" (D1), and
+"A different definition may be adopted only through an authorised change
+that preserves historical provenance. Do not silently reinterpret previous
+events" (D2). On a Mission-level row, the Architect chose the Mission Type
+definition as frozen at creation, with its fingerprint; the part naming a
+lifecycle names the definition's Mission-level progression, or becomes
+optional. "Events' shape changes; nothing is invented."
+
+**Open, for the Architect.** What a row carries when a legitimate operation
+has no definition. D1: "Do not fabricate definition references for
+legitimate definition-less operations." Asked how that reads with ruling 2,
+the Architect suggested, as a question and not as a ruling: "How about
+simply adding the different unmanaged undertakings as accepted standard
+values? e.g. 'user-defined' and/or 'ungoverned'".
+
+*Recommendation.* Accept declared standard values. Two cautions shape them:
+
+- **They must not read as a reference.** A reader should tell a declared
+  value from a definition reference by its form, not by recognising a
+  reserved string in the place of an identifier. One way is a member that
+  says why no definition applies.
+- **"Ungoverned" is the wrong name for this case.** Ungoverned operation
+  "supplies a definition explicitly, through the same executor boundary"
+  ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)),
+  so its rows carry a real reference. Core already freezes and hashes such a
+  definition at creation. The undertakings that have none are of another
+  kind, such as an Op, or a Governed Operation, which "may need none".
+
+Which values, and their names, are the Architect's to choose. The form is
+the Events contract's.
+
+**Evidence of the gap**, at stated revisions; evidence, not intent.
+`DefinitionReference` requires three non-empty strings, including a
+`lifecycle_id`, and has no absent form
+([`definition_reference.py`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/src/spec_kitty_events/definition_reference.py),
+lines 49 to 81, at `39ec1d2`). Three of the four operational fact types
+carry no `definition`. At Core `5b203a2e`, Mission creation records no
+definition reference or fingerprint, although the frozen definition's
+`provenance.yaml` holds both
+([`mission_payload.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/specify_cli/core/mission_payload.py),
+lines 53 to 93). None of this was run here.
+
 ## Deferred until a stated condition
 
 Questions deliberately set aside. Each keeps its reasoning in its record
@@ -1375,35 +1594,11 @@ deferred and add: distinguish "record consistency from lifecycle
 legality and decision authority; existing interim risk disposition is
 not the final design". Nothing here is decided by them.
 
-### Who owns step position
-
-**Deferred** until Core's receiving-side investigation
-([the next work](./roadmap.md#after-crossroads-the-next-work), Undertaking II)
-needs a decision on it. As relayed on 22 December 2026: "Defer until actual
-consumption work requires a decision. A fresh clone must not silently imply
-a new undertaking history. Do not choose a storage technology by inference"
-([source record](../context/architect-disposition-2026-12-22-crossroads.md),
-row Q4; a direction on handling the queue, with no separate first-hand
-confirmation by the Architect).
-
-**The question kept for then.** Is the position reached in an undertaking's
-steps a fact of the undertaking, of each unit of work, or of both; and so
-whose record holds it? Crossroads put it as its unresolved requirement U-1
-([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/needs-and-definition-semantics.md#8-unresolved-requirements-in-one-place)).
-
-**What is known meanwhile**, as evidence about the incumbent and not as an
-answer. After Saving Grace, a Work Package's state is in the committed
-record, and the step an undertaking without Work Packages has reached is in
-a directory that git ignores. A fresh clone of such an undertaking answers
-that it has not started and issues its first step again; no committed work
-is lost ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#36-operational-state-and-continuity)).
-The one constraint the direction gives already applies: a fresh clone "must
-not silently imply a new undertaking history".
-
-**Not to be confused with** [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination),
-which decides custody of contributions and results, or
-[the default placement of coordination records](#the-default-placement-of-coordination-records),
-which is about where records are placed once it is known whose they are.
+*Since 25 December 2026.* The
+[disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md)
+agrees and keeps this deferred: Events is to "Report inconsistencies
+without adjudicating conflicting operational outcomes" (E4), and
+concurrent progression "remain[s] deferred".
 
 ### How higher-level coordination is realised, and the Orchestrator
 
@@ -1433,46 +1628,6 @@ end-to-end tests pass against Core's machine interface with the suite
 unedited
 ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/orchestration.md)). Its candidate dispositions
 there are candidates. Nothing is retained or retired by this entry.
-
-### The Events write port and Core's append module
-
-**Deferred** until a boundary decision is actually taken on how operational
-facts reach Events, or until Core's own schedule for retiring its interim
-append module comes due, whichever is first. As relayed on 22 December 2026:
-"Reuse Event Horizon role split; preserve reusable append and continuity
-knowledge until actual boundary decisions. No competing legality authority.
-Investigate actual contract constraints when needed"
-([source record](../context/architect-disposition-2026-12-22-crossroads.md),
-row Q10; a direction on handling the queue, with no separate first-hand
-confirmation by the Architect).
-
-**What is already decided, and stays where it is.** Who decides legality
-and what Events records:
-[who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing).
-This entry adds nothing to that. It gives a home to two things that entry
-does not name.
-
-**The two questions kept for then.**
-
-1. *The write port.* Core has a port through which a write service could
-   be bound, and none is bound
-   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/surviving-implementation.md#38-integration-with-the-events-ledger)). If one is bound, does the writer decide
-   anything from its own copy of the lifecycle's rules? The direction
-   already answers in principle: "No competing legality authority."
-2. *The append module.* Core's module for a locked, whole append to a
-   record is marked interim in its own source and scheduled for retirement
-   (evidence: open-kitty/spec-kitty,
-   [`src/kernel/event_log_append.py`](https://github.com/open-kitty/spec-kitty/blob/e7ad884e81fc68688d7131fc9a81c4669f154c2f/src/kernel/event_log_append.py),
-   line 1, at `e7ad884e`). Crossroads found it the one part of Core that a
-   different executor could use as it stands
-   ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/capital-inventory.md#10-the-write-discipline)).
-   The direction asks that this knowledge be kept "until actual boundary
-   decisions". Whether the module itself is kept, moved or replaced is the
-   question.
-
-**Not a commission.** Nothing here asks for the port to be bound, for the
-module to be kept past its schedule, or for a new investigation. "Investigate
-actual contract constraints when needed."
 
 ## Candidate answer recorded
 
