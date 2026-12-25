@@ -1,0 +1,54 @@
+---
+title: "Undertaking progression: the worklist reconciled with the disposition of Events 402"
+description: "Who owns step position is decided, the Events write port is decided in direction, the progression fact narrowed, and the definition a row carries raised."
+doc_status: draft
+updated: 2026-12-25T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [events, progression, mission-level, record, open-decisions]
+related:
+  - plans/open-decisions
+  - context/architect-disposition-2026-12-25-events-402-undertaking-progression
+  - context/architect-rulings-2026-12-25-events-ledger-and-write-route
+---
+
+# 2026-12-25 — Undertaking progression: the worklist reconciled with the disposition of Events 402
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page touched is a draft, and no ADR changes.
+
+The [disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md)
+asks that Wayfinder's register be reconciled with it. In
+[open decisions](../plans/open-decisions.md):
+
+## Changed
+
+- **[Who owns step position](../plans/open-decisions.md#who-owns-step-position)**:
+  decided ("U-1 is resolved"). It moved from the deferred section to the
+  decided matters that keep a residue. Concurrent Mission-level positions and
+  the broader placement stay deferred. The evidence about the incumbent is
+  marked out of date at Core `5b203a2e`.
+- **[The Events write port and Core's append module](../plans/open-decisions.md#the-events-write-port-and-cores-append-module)**:
+  decided in direction and moved the same way. It covers the ledger's
+  checks, the route through the service and its client, the Architect's
+  clarification that a consumer may write its own client, the ledger
+  location the caller names, and the retirement of Core's competing append
+  machinery. The gap is cited as evidence at stated revisions.
+- **The representation of a progression fact**, in the table under
+  [who holds the legality of a change of standing](../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing):
+  the progression fact is decided in direction at every scope. Exceptional
+  overrides stay deferred, and a refusal stays open. The row on record-level
+  semantics is narrowed.
+- **[Reconciling diverging records of progression](../plans/open-decisions.md#reconciling-diverging-records-of-progression)**:
+  a dated note. It stays deferred.
+
+## Added
+
+- **[The definition a row carries](../plans/open-decisions.md#the-definition-a-row-carries)**,
+  under a new heading for 25 December 2026. What a row made under an
+  executable definition carries is decided. What a legitimate definition-less
+  operation's row carries is open for the Architect, with the Architect's
+  suggestion of declared standard values and a recommendation.
+
+A Spec Kitty Op (`architect-alphonso`, `01MAPPNW8B46A5JY53TB531JD1`).
