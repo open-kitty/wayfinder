@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -16,6 +16,7 @@ audience:
   - profile: innocent-bystander
     guidance_text: Start with the researcher whose hypothesis fails, then the proofread chapter. They carry the two main ideas.
 related:
+  - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - architecture/domain
   - architecture/domain/work-packages-and-execution
   - architecture/domain/organisational-domain
@@ -508,6 +509,26 @@ disagreeing duplicate keeps its canonical-minimum row; and no row is
 exempt, `force` and `migration:` rows included. They are evidence of one
 realisation; the questions above stay open. The write service is "recorder
 only" ([the Architect's answers on Events 13](../../context/architect-answers-2026-12-24-events-13.md)).
+
+*Since 25 December 2026* (**Decided**,
+[disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), section E, and the
+[rulings and answers of the same day](../../context/architect-rulings-2026-12-25-events-ledger-and-write-route.md), confirmed first-hand). The
+direction holds at every scope, the undertaking's own progression included:
+"The distinction between recording progression and deciding progression
+applies equally at every scope." Events is "a simple ledger: ledger checks
+only; no state logic or calculated state". It keeps "structural
+validation, identity, attribution, ordering, correlation, idempotency,
+concurrency, durable append, retrieval and record-level continuity checks"
+(E1). The continuity check is state-valued: asked, the Architect chose to
+keep a subject's last destination and compare it with the row's source,
+as the table above does. A previous-event identifier or expected-tail
+precondition is legitimate where a real consumer requires it, scoped to
+the progression or resource, with no mandatory global chain (E2). Events
+serves history and "the latest unambiguous recorded position", and reports
+inconsistencies "without adjudicating conflicting operational outcomes"
+(E4); the latest recorded destination "is a factual projection, not a
+lifecycle judgement" (B1). Which record-level semantics apply to the four
+cases above stays open.
 
 **Readable without Charter.** Charter's absence limits interpretation,
 not the record, and the definition work was carried out under is kept

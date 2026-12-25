@@ -510,7 +510,11 @@ guards and dependency gating"
 ([`contracts/mission-write/openapi.yaml`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/contracts/mission-write/openapi.yaml),
 line 10); and the service finds a Mission by scanning `kitty-specs/*/meta.json`
 ([`FilesystemMissionCatalog.java`](https://github.com/open-kitty/spec-kitty-events/blob/39ec1d27b4f9abeb8f1eec0d705a23ae1942c1f2/service/command-cli/src/main/java/org/speckitty/commandcli/adapter/out/mission/FilesystemMissionCatalog.java),
-lines 39 to 53). At Core `5b203a2e`, the committed progression record is
+lines 39 to 53). At #387's head `200b321`, the routes include
+`operational-facts`, but every request still needs a work package
+(evidence, as read first-hand by the #402 research:
+[its record](https://github.com/open-kitty/spec-kitty-events/blob/f41ce5b/kitty-ops/research/2026-12-25-402-mission-level-rows-grounding.md),
+finding F4, at `f41ce5b`). At Core `5b203a2e`, the committed progression record is
 appended by Core directly, with no retirement marker
 ([`progression_record.py`](https://github.com/open-kitty/spec-kitty/blob/5b203a2e/src/runtime/next/progression_record.py),
 line 179), outside the inventory that

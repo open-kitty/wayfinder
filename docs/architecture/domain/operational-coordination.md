@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -14,6 +14,7 @@ audience:
   - profile: kitty-maintainer
     guidance_text: Read the exclusions. Coordinating work is kept apart from defining it, authorising it and doing it.
 related:
+  - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - architecture/domain
   - architecture/domain/strategic-coordination
   - architecture/domain/undertakings-and-coordination
@@ -324,7 +325,7 @@ flowchart LR
 | Author the definition | The recipe's author; a pack | A Mission Type that names its work-package lifecycle, if it has one. Absence means none, not a default | Charter's own record, evidence of its contract: [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md), decisions 1 and 2 |
 | Supply it | The Charter domain | "The charter serves the complete definition a governed executor interprets": steps, their transitions, the referenced lifecycle and its guards. Ungoverned operation supplies a definition explicitly, through the same executor boundary | The allocation: [D-1b](#transition-authority). The fields: Charter's own records, evidence of its contract: ADR-0089 decision 11; ADR-0050 decisions 8 to 17 |
 | Record and interpret it | Operational coordination | Records the definition it consumed, with truthful provenance; interprets steps, progression, lifecycle, guards, actions and completion; decides legality; infers nothing from hard-coded names | D8 (above); [work in flight](#work-in-flight-keeps-its-recorded-definition) |
-| Record what happened | Events | An attributable progression fact that references the definition. State names are open identifiers. Continuity and integrity, not legality | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
+| Record what happened | Events | An attributable progression fact that references the definition, at every scope. State names are open identifiers. Continuity and integrity, not legality. The caller names the ledger location | [Agreed design of 17 December](../../context/architect-disposition-2026-12-17-event-horizon-intended-architecture.md); [disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), E and F; [legality and the consistency of the record](./decisions-and-operational-history.md#legality-and-the-consistency-of-the-record) |
 | Interpret history | Readers | Reconstruct from recorded facts and definition references; do not adjudicate moves afresh | The same |
 
 The chain keeps two things apart. A **work-package lifecycle** governs the
@@ -333,6 +334,49 @@ completion** are the definition's steps, their transitions and its
 declared completion conditions. One does not imply the other, and an
 undertaking without Work Packages is legitimate
 ([decomposition](./work-packages-and-execution.md#decomposition-and-execution-arrangement)).
+
+**An undertaking's own progression.** **Decided**
+([disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), 25 December 2026, given first-hand by
+the Operator, confirmed with the Navigator):
+
+- **Two scopes, each recorded.** "An undertaking has its own lifecycle.
+  Where work packages exist, each has its own lifecycle." Charter
+  provisions both graphs, and Core "interprets them independently,
+  respecting any relationships expressly declared in the definition".
+  "Both scopes possess their own recorded progression" (A1). "An
+  undertaking's position is not derived from its work packages" (A2).
+  The position is coordination's to decide and Events' to record
+  ([who owns step position](../../plans/open-decisions.md#who-owns-step-position)).
+- **No phase model.** An illustrative undertaking lifecycle,
+  "preparation → ready → doing → concluded", "is not a mandatory
+  vocabulary, canonical graph or additional abstraction". "Recover the
+  existing Charter Mission Type step graph and lifecycle capabilities
+  first."
+- **Cancellation.** "An appropriately authorised operator must be able to
+  cancel an active undertaking at any point, without requiring pack
+  authors to declare a cancellation edge from every state." "Core effects
+  the discontinuation; Events records its occurrence." It "does not undo
+  work already performed, imply fulfilment or rewrite historical facts",
+  and no universal authored state named "cancelled" is mandated.
+- **Archival is not progression.** It "concerns custody, retention and
+  availability of records". "Do not introduce 'archived' as a lifecycle
+  state. An archived undertaking retains its operational history and
+  outcome."
+- **What is recorded.** "Distinguish step issuance, progression,
+  reaching the end, acceptance, fulfilment and outcome. None automatically
+  implies the others." A transition is recorded with its source,
+  destination, triggering event, attribution and definition provenance
+  (B2). An authored backward transition or reopening "is ordinary
+  lifecycle progression"; exceptional overrides "remain a separate
+  concern" (D4).
+- **Durability.** "A fresh clone must reconstruct its operational standing
+  from the authoritative history it received. Clone-local runtime state is
+  a reconstructible cache" (C2). "A run identifies an execution or attempt
+  within an undertaking. Restarting an executor must not implicitly reset
+  the undertaking's progression" (C3).
+
+Deferred, as the disposition says: concurrent Mission-level positions (B3),
+exceptional overrides, and the broader custody and placement decisions.
 
 **Outcomes and capabilities.** **Decided** in direction
 ([Architect's ruling of 22 December 2026](../../context/architect-ruling-2026-12-22-lifecycle-outcomes-and-executable-capabilities.md),
@@ -370,7 +414,7 @@ Field names, identifiers and the invocation contract are left to
 solution design.
 
 **Not decided by any record yet:** how work units come into being, and
-an undertaking's own completion. Whether a consumer needs to tell how a
+an undertaking's own completion (its progression, above, is decided). Whether a consumer needs to tell how a
 Work Package ended without reading its state's name, which Charter
 ADR-0089 decision 12 raises, is not ruled. They are on the
 [worklist](../../plans/open-decisions.md#questions-left-by-operation-crossroads).

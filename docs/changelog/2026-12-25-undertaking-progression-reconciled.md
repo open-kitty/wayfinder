@@ -1,6 +1,6 @@
 ---
 title: "Undertaking progression: the worklist reconciled with the disposition of Events 402"
-description: "Who owns step position is decided, the Events write port is decided in direction, the progression fact narrowed, and the definition a row carries raised."
+description: "Step position decided, the Events write port decided in direction, the progression fact narrowed, the definition a row carries raised, and two architecture pages reconciled."
 doc_status: draft
 updated: 2026-12-25T00:00:00Z
 type: Changelog
@@ -19,8 +19,9 @@ related:
 > nothing. Every page touched is a draft, and no ADR changes.
 
 The [disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md)
-asks that Wayfinder's register be reconciled with it. In
-[open decisions](../plans/open-decisions.md):
+asks that Wayfinder's register be reconciled with it, and the affected
+architecture pages with it. The first four entries are in
+[open decisions](../plans/open-decisions.md).
 
 ## Changed
 
@@ -42,6 +43,16 @@ asks that Wayfinder's register be reconciled with it. In
   semantics is narrowed.
 - **[Reconciling diverging records of progression](../plans/open-decisions.md#reconciling-diverging-records-of-progression)**:
   a dated note. It stays deferred.
+
+- **[Operational coordination](../architecture/domain/operational-coordination.md#supply-consumption-and-recording)**:
+  an undertaking's own progression, as decided. It covers the two
+  recorded scopes, no phase model, cancellation at any point, archival as
+  custody and not progression, what is recorded, and durability. The
+  recording link names the caller's ledger location.
+- **[Legality and the consistency of the record](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)**:
+  a dated note that the direction holds at every scope, with the ledger's
+  checks and the state-valued continuity the Architect chose. The
+  record-level semantics stay open.
 
 ## Added
 
