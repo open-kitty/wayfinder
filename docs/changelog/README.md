@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-26 — Remaining live references to the spec-kitty organisation repointed](./2026-12-26-spec-kitty-org-references-retired.md)
 - [2026-12-26 — Operation Open Reach research landed](./2026-12-26-operation-open-reach-landed.md)
 - [2026-12-26 — Operation Ghost Town: the Architect's dispositions recorded](./2026-12-26-ghost-town.md)
 - [2026-12-25 — System context proposed; product lines retired; outstanding objectives carried forward](./2026-12-25-system-context-reconciliation.md)
