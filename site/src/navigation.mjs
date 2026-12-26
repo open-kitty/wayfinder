@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('26 Dec · Delivery and preservation: guidance', 'context/architect-guidance-2026-12-26-delivery-and-preservation'),
         page('26 Dec · Events 13.0.0 full cut: ruling', 'context/architect-ruling-2026-12-26-events-full-cut'),
         page('26 Dec · Operation Ghost Town: dispositions', 'context/architect-disposition-2026-12-26-ghost-town'),
         page('25 Dec · Events write contract: rulings', 'context/architect-rulings-2026-12-25-events-write-contract'),
@@ -413,6 +414,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-26 Delivery and preservation principles', 'changelog/2026-12-26-delivery-and-preservation'),
     page('2026-12-26 Events full cut recorded', 'changelog/2026-12-26-events-full-cut'),
     page('2026-12-26 spec-kitty organisation references retired', 'changelog/2026-12-26-spec-kitty-org-references-retired'),
     page('2026-12-26 Operation Open Reach landed', 'changelog/2026-12-26-operation-open-reach-landed'),

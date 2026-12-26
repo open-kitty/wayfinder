@@ -2,7 +2,7 @@
 title: Principles
 description: The architectural principles that guide Spec Kitty decisions, each with its consequence for design and for this knowledge base.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Context
 kind: Explanation
 tags: [principles, intended-architecture]
@@ -22,6 +22,8 @@ related:
   - ref: context/architect-direction-2026-12-25-architectural-affordances
     note: The architectural-affordances heuristic and the bidirectional Conway feedback hypothesis.
   - context/methodology
+  - ref: context/architect-guidance-2026-12-26-delivery-and-preservation
+    note: The three delivery and preservation principles, confirmed first-hand.
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
     title: Evidence only - the steer of 2026-11-29, section 9, where the six operator-experience principles were first recorded. Not a founding source.
@@ -34,8 +36,9 @@ each one means for design. The repository
 [README](https://github.com/open-kitty/wayfinder/blob/main/README.md#architectural-principles)
 states the first six in full. This page adds their consequences, the six
 operator-experience principles, two principles from the
-[inception dossier](./inception-dossier.md), and candidate guidance on
-architectural affordances for agentic engineering.
+[inception dossier](./inception-dossier.md), the Architect's principles for
+[delivery and preservation](#delivery-and-preservation), and candidate
+guidance on architectural affordances for agentic engineering.
 
 ## Principles from the README
 
@@ -114,6 +117,97 @@ fundamentally different coordination mechanics." That sentence is not one of
 the six principles. The Architect's
 [answer Q-12](../plans/open-decisions.md#settled-earlier) of
 2026-11-29 retains it as intended direction.
+
+## Delivery and preservation
+
+Three principles of the Architect's, confirmed first-hand on 26 December
+2026 ([source record](./architect-guidance-2026-12-26-delivery-and-preservation.md)). They are qualified by fitness for purpose,
+proportionate assurance, explicit trade-offs and demonstrable consumer
+utility. They add no perfectionism, release gate, compliance test or
+supervisory machinery.
+
+### Reduce scope, not engineering quality
+
+"Prioritisation determines what we work on; it does not lower the standard
+of the work." Critical-path prioritisation concentrates effort on the
+capabilities an objective needs, and on their dependencies.
+
+It does not authorise:
+- compromising architectural integrity;
+- deferring necessary implementation behind transitional machinery;
+- accepting known defects that defeat the intended capability;
+- substituting declarations of capability for working functionality;
+- introducing avoidable technical debt to accelerate publication.
+
+Optional capabilities, unrelated improvements and speculative machinery
+are deferred instead. "Engineering quality means fitness for the agreed
+purpose, not perfectionism, exhaustive assurance or maximal feature scope."
+Genuine trade-offs and changes to agreed requirements are made explicit.
+
+### Historical availability is not a maintenance obligation
+
+Historical versions, archived repositories, Git history and published
+artefacts preserve lineage. They let historical implementations go on being
+used. They do not oblige a contemporary implementation to preserve
+superseded architecture, interfaces, methodologies or incidental behaviour.
+
+Four things are kept apart:
+- historical preservation from continued maintenance;
+- attribution from operational dependency;
+- historical availability from backwards compatibility;
+- legitimate consumer requirements from inherited implementation details.
+
+"Compatibility must be justified by an actual requirement, not presumed."
+
+### Breaking changes are acceptable; broken software is not
+
+"Deliberate withdrawal of an obsolete capability is fundamentally different
+from failing to provide a capability that the system claims to support."
+
+- Document breaking changes honestly.
+- Provide a coherent implementation of the newly established architecture.
+- Introduce no compatibility layers, duplicate implementations or
+  transitional machinery without demonstrated need.
+
+### An illustration: Events 13
+
+The Events reconstruction found competing Java and Python implementations
+and semantic drift between them. A squad (the research squad, in the
+Operator's words; a scoping squad, in ADR-0011's) prepared three options for
+the Operator. In the Operator's account, its initial recommendation was to
+keep the Python domain package for another release. That would have
+published sooner and deferred the actual migration of clients.
+
+The Operator rejected it and confirmed the full cut
+([ruling of 26 December 2026](./architect-ruling-2026-12-26-events-full-cut.md)):
+- Java services only, behind authoritative OpenAPI contracts;
+- generated clients, following Charter's approach;
+- factual projections and persistence owned by Events;
+- Core consuming the service rather than rebuilding ledger semantics;
+- the redundant Python distribution retired before 13.0.0.
+
+Events 13 stays the immediate objective, and that priority does not
+justify compromising the architecture it needs. This illustrates a rejected
+engineering proposal, not an observed production failure. Public provenance
+(evidence, not intended architecture): Events'
+[ADR-0011](https://github.com/open-kitty/spec-kitty-events/blob/ba656773/docs/adr/0011-events-becomes-java-only.md)
+at `ba656773`, which records the three options and the ruling. It landed from
+[pull request 437](https://github.com/open-kitty/spec-kitty-events/pull/437),
+as the Events implementer reports, for
+[issue 436](https://github.com/open-kitty/spec-kitty-events/issues/436), whose
+status was not checked here.
+
+### How they read with the principles above
+
+This is the page's reading.
+
+| Principle | How these read with it |
+|---|---|
+| [Preserve guarantees, not mechanisms](#principles-from-the-readme) | The same direction from the other side. A mechanism may be retired once its guarantee is assured another way. Its history stays available, but its maintenance does not continue. |
+| [Independent evolution](#principles-from-the-readme) | A component evolves within its contracts. A superseded contract is withdrawn honestly, not kept alive by default. |
+| [One authoritative home](#one-authoritative-home-per-knowledge-item) | Replaced decisions and compatibility mechanisms "do not keep authority silently". Historical availability keeps the lineage without the authority. |
+| [Deliberate friction](#deliberate-friction) and [architectural affordances](#architectural-affordances-for-agentic-engineering-candidate-guidance) | Consistent with "Remove unnecessary friction from legitimate work first … do not compensate for an unusable interface with more procedural enforcement". Neither principle introduces enforcement; quality is held by fitness for purpose. |
+| [OCDD](./methodology.md) | Evidence-informed and evolutionary: trade-offs are explicit, and consumer utility is demonstrated rather than presumed. |
 
 ## Architectural affordances for agentic engineering (candidate guidance)
 
