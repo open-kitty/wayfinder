@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import { defineDocKittyIntegrations } from '@open-kitty/doc-toolkit/config';
-import { specKittyTheme } from '@open-kitty/doc-toolkit/themes/spec-kitty/index.ts';
+import { openKittyTheme } from '@open-kitty/design/doc-kitty';
 import { DOCS_DIR, sidebar } from './src/navigation.mjs';
 
 // The knowledge base is the docs/ tree at the repository root; this site/ project
@@ -37,7 +37,8 @@ export default defineConfig({
       routeMiddleware: './src/navigation.mjs',
       editLink: { baseUrl: 'https://github.com/open-kitty/wayfinder/edit/main/site/' },
     },
-    theme: { extends: specKittyTheme, customCss: ['./src/styles/canvas.css'] },
+    // The Open Kitty look (@open-kitty/design), with Wayfinder's canvas styles layered on it.
+    theme: { extends: openKittyTheme, customCss: ['./src/styles/canvas.css'] },
     markua: true,
     // A printed page drops the screen chrome and prints on white, also from dark mode.
     print: true,
