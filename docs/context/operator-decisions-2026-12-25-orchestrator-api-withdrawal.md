@@ -34,7 +34,7 @@ related:
 >
 > **What it bears on.**
 > - The deferred entry above, and its Q9 row.
-> - Crossroads' list of what is kept whichever option is chosen (evidence: [`research/operation-crossroads-2026-12/orchestration.md`](../research/operation-crossroads-2026-12/orchestration.md), "a programmatic surface for external drivers and agents that versions honestly"). Under these decisions that item is dropped, not kept.
+> - Crossroads' list of what is kept whichever option is chosen (evidence: [`research/operation-crossroads-2026-12/orchestration.md`](https://github.com/open-kitty/wayfinder/blob/b913e73b6d4e22e0d3d1c858a707a9c9c9208bdc/docs/research/operation-crossroads-2026-12/orchestration.md), "a programmatic surface for external drivers and agents that versions honestly"). Under these decisions that item is dropped, not kept.
 > - Core's own record: a Core ADR that supersedes Core ADR 4.x `2026-10-07-2` (evidence: open-kitty/spec-kitty issue 8569, Mission `orchestrator-api-retirement-01MAP9KQ`).
 
 ## 1. The answers, as the inventory records them
