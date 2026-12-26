@@ -105,8 +105,25 @@ infrastructure leave the maintained Events ecosystem before Events 13.0.0.
 Events keeps no obligations to discontinued hosted products. It remains a
 recorder and a durable provider of attributable operational facts. Its
 persistence remains service-owned and configurable, and `project_uuid` is
-retained. What was actually removed is reported by the Events implementer and
-is not recorded here until that report arrives.
+retained.
+
+*Reported, not landed.* The Events implementer reports the removal in
+[spec-kitty-events#426](https://github.com/open-kitty/spec-kitty-events/pull/426)
+(head `00b26068`, not merged on 26 December 2026; not checked here). That
+pull request holds the itemised list.
+- **Retired, as reported:** the hosted and Zeitgeist-specific modules, event
+  types, schemas and fixtures, the tests only the hosted product needed, and
+  the hosted documentation. Events' ADR-0001 is amended, with its history
+  kept.
+- **Retained, as reported:**
+  - `project_uuid`;
+  - the services' runtime code, unchanged;
+  - a few neutral models and helpers that historical Core rows or Core's
+    consumer contract still need.
+- **Historical rows** of removed types pass through unchanged and are no
+  longer validated.
+- **Unverified, as the implementer says:** live journals were not
+  inspected, and Charter's consumption was not checked.
 
 ## The inherited repositories
 

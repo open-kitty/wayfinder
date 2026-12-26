@@ -22,7 +22,8 @@ related:
   first-hand.
 - **Changed** [Ecosystem portfolio and stewardship](../architecture/ecosystem-portfolio.md):
   a dated note on what leaves the maintained Events ecosystem.
-- **To follow:** what was actually retired and retained, once the Events
-  implementer reports it.
+- **Reported, not landed:** the Events implementer's closeout, in
+  spec-kitty-events#426. It is summarised on the portfolio page as reported,
+  pending merge.
 
 A Spec Kitty Op (`curator-carla`, `01MAQR56N9MD73TBQCZK3Q8PQ9`).
