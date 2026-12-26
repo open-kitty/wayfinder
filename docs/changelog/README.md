@@ -14,6 +14,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
 - [2026-12-25 — The Events write contract: the Architect's rulings recorded](./2026-12-25-events-write-contract.md)
+- [2026-12-25 — Architectural affordances and bidirectional Conway feedback recorded](./2026-12-25-architectural-affordances.md)
 - [2026-12-25 — Events persistence and checkout independence: later rulings recorded](./2026-12-25-events-persistence-and-checkout-independence.md)
 - [2026-12-25 — Events persistence and continuity: the Architect's rulings recorded](./2026-12-25-events-persistence-and-continuity.md)
 - [2026-12-25 — Open Kitty ecosystem evaluation incorporated: portfolio and stewardship](./2026-12-25-ecosystem-evaluation.md)
