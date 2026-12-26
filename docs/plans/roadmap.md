@@ -690,8 +690,8 @@ milestone M2, A2 above).
 ## 9. Objectives still outstanding, 25 December 2026
 
 The Operator's ruling D5 of 25 December 2026 is to carry forward only
-objectives that are still outstanding. It was relayed to the Core
-documentation reconnaissance, which proposed the list below (*evidence*:
+objectives that are still outstanding, confirmed first-hand by the Operator on 26 December 2026, in the Operation Curator session. It was first relayed to
+the Core documentation reconnaissance, which proposed the list below (*evidence*:
 [`open-kitty/spec-kitty@f86ddb69:kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md`](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md),
 Part D.2). It adds no objective. Issue states were read on 25 December
 2026.

@@ -25,8 +25,8 @@ proposal.*
 > [!NOTE]
 > **Proposed, not ratified.** This view was asked for by the Operator's
 > ruling D4 of 25 December 2026 ("draft a small system-context view for
-> Wayfinder"), as relayed to the Core documentation reconnaissance and
-> recorded in its debrief (*evidence*:
+> Wayfinder"), confirmed first-hand by the Operator on 26 December 2026, in the Operation Curator session. It was first relayed to the Core documentation
+> reconnaissance and recorded in its debrief (*evidence*:
 > [`open-kitty/spec-kitty@f86ddb69:kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md`](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md),
 > Part D.1). Accepting or rejecting it is the Architect's. It adds no
 > responsibility, decides nothing that the pages it links to do not
@@ -104,7 +104,8 @@ In this view it reads as follows:
   arrangement through service configuration. A single configured state
   directory per repository is enough for the current rebuild; other
   arrangements are future design (`spec-kitty-events` issue 417), not
-  commissioned.
+  commissioned. A Git-backed arrangement is permissible, chosen by
+  configuration; in every arrangement Core makes no status Git commits.
 - **Through the clients only.** Core writes through the write service's
   client and reads through the read service's client, and addresses
   records by Mission identity. It determines no ledger path, makes no
@@ -132,7 +133,7 @@ In this view it reads as follows:
   and Team Kitty (with Team Kitty's "Multiplayer Mode") is not used. *History:*
   it described Open Kitty's offerings in the components' own documentation
   until the Operator retired it on 25 December 2026 (debrief, executive
-  summary and Part C.2, as relayed). The
+  summary and Part C.2; ruling D1, confirmed first-hand by the Operator on 26 December 2026, in the Operation Curator session). The
   [ecosystem portfolio](./ecosystem-portfolio.md) takes its place.
 
 ## Open for the Architect

@@ -1501,7 +1501,7 @@ raised.
 *Note, 25 December 2026.* Team Kitty, the classification Q-3 quotes from
 Charter's documents, is retired, with its "Multiplayer Mode" consumer line
 and with Build Kitty and Brain Kitty: the Operator's ruling D1 of
-25 December, as relayed (*evidence*: [Core documentation reconnaissance debrief](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md), Part C.2, at `open-kitty/spec-kitty@f86ddb69`). The
+25 December, confirmed first-hand by the Operator on 26 December 2026, in the Operation Curator session (*evidence* of the relay: [Core documentation reconnaissance debrief](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md), Part C.2, at `open-kitty/spec-kitty@f86ddb69`). The
 [ecosystem portfolio](../architecture/ecosystem-portfolio.md) takes the
 place of the product lines. The rows above keep the name as a quotation
 of Charter's text at the time; correcting Charter's references stays
