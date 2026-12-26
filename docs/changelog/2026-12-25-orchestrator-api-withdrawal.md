@@ -39,3 +39,7 @@ The Architect approved the proposed closure first-hand in the landing session
 it as decided: the machine interface is withdrawn and the Orchestrator
 archived. How higher-level coordination is realised stays Deferred. The
 source record quotes the approval.
+
+A link in the source record to Crossroads' research was relative, and the
+site does not publish research. It now points to the research on GitHub, as
+other pages do, pinned to a commit. The site's built-links check found it.
