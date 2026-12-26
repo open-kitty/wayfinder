@@ -1017,8 +1017,8 @@ still not described.
 confirmed first-hand): the Java services are Events' sole implementation,
 the published OpenAPI contracts are authoritative, and the Python Events
 domain package is retired. Generated clients are the default and custom
-clients are permitted. As relayed and not confirmed here, contracts follow
-demonstrated consumer needs, with language-neutral wire semantics. Compatibility is not an objective: "We are
+clients are permitted. Contracts follow demonstrated consumer needs, with
+language-neutral wire semantics (confirmed through Events' ADR-0011). Compatibility is not an objective: "We are
 prepared to accept breaking changes. We are not prepared to accept broken
 software."
 

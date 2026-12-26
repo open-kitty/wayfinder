@@ -534,9 +534,9 @@ cases above stays open.
 *Since 26 December 2026* ([ruling on the full cut](../../context/architect-ruling-2026-12-26-events-full-cut.md), confirmed
 first-hand). Events records, persists and retrieves operational facts,
 "including useful factual projections": the recorded current state, claims,
-recorded reviews, annotations and progression history. As relayed and not
-confirmed here, it does not determine methodology, whether a review is
-required, or whether evidence satisfies requirements. Asked how this reads
+recorded reviews, annotations and progression history. It does not determine
+methodology, whether a review is required, or whether evidence satisfies
+requirements (confirmed later that day through Events' ADR-0011). Asked how this reads
 with "no state logic or calculated state", the Architect answered
 "Projections, not judgement". The option chosen reads: Events may fold its own
 records into factual projections, and never decides legality or what should
