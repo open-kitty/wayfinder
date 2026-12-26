@@ -41,8 +41,9 @@ related:
 >
 > The other items below reached the recording session only through the
 > implementer's relay, restructured into five sections. They are
-> attributed to the Operator by the implementer and are not confirmed
-> here. Pages that cite them say so.
+> attributed to the Operator by the implementer. *Later the same day*, the
+> Operator confirmed them through Events' ADR-0011
+> ([below](#later-the-same-day-a-faithful-statement-confirmed)).
 >
 > On the Events side,
 > the ruling is logged in Events' ADR-0011 (`spec-kitty-events` pull request
@@ -103,3 +104,24 @@ Question: Your 25 Dec ruling said Events is 'a simple ledger: ledger checks only
 Answer: Projections, not judgement
 Option as offered: Events may fold its own records into factual projections (latest recorded state, claims, reviews); it never decides legality or what should happen. 'No calculated state' means no lifecycle judgement.
 ```
+
+## Later the same day: a faithful statement confirmed
+
+Events' ADR-0011 states the ruling, quoting it in excerpts; the full text is
+kept outside its repository. The ADR is at open-kitty/spec-kitty-events,
+[`docs/adr/0011-events-becomes-java-only.md`](https://github.com/open-kitty/spec-kitty-events/blob/ba656773/docs/adr/0011-events-becomes-java-only.md) at `ba656773`, read
+first-hand. It includes every item this record first marked as known only by
+relay. The history clause there reads: preserved "without preserving its
+authority over the contemporary implementation". Asked in the recording
+session, the Operator confirmed first-hand that ADR-0011 states the ruling
+faithfully:
+
+```text
+Question: Wayfinder's full-cut record marks some items as known only by relay: dossier rows, process launching kept separate, contracts from demonstrated consumer needs, language-neutral wire semantics, no deferral to 14.0.0, not replacing the Python reducer with a consumer-owned one, no adapters or migration machinery, and history preserved without its authority. Events ADR-0011 (docs/adr/0011-events-becomes-java-only.md, on Events main at ba656773) quotes them all. Does ADR-0011 state your ruling faithfully, so Wayfinder can cite it and drop the 'relayed' marking?
+Answer: Yes, cite ADR-0011
+```
+
+So those items stand as the Architect's confirmed direction, with ADR-0011
+as the confirmed statement of them. The note "What the confirmation covers" above is kept as
+history.
+

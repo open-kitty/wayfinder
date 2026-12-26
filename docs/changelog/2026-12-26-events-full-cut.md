@@ -34,3 +34,9 @@ related:
   - ADR-0010 and issue #165, which this ruling bears on.
 
 A Spec Kitty Op (`curator-carla`, `01MASKEN3968QWCF91232WAF5Y`).
+
+## Later the same day
+
+The Operator confirmed first-hand that Events' ADR-0011 (at `ba656773`)
+states the ruling faithfully. The record cites it as that statement, and the
+"as relayed" markings on the pages are lifted.
