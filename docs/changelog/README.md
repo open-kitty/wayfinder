@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-26 — Delivery and preservation: the Architect's principles incorporated](./2026-12-26-delivery-and-preservation.md)
 - [2026-12-26 — Events 13.0.0 as a full architectural cut: the Architect's ruling recorded](./2026-12-26-events-full-cut.md)
 - [2026-12-26 — Remaining live references to the spec-kitty organisation repointed](./2026-12-26-spec-kitty-org-references-retired.md)
 - [2026-12-26 — Operation Open Reach research landed](./2026-12-26-operation-open-reach-landed.md)
