@@ -2,7 +2,7 @@
 title: Principles
 description: The architectural principles that guide Spec Kitty decisions, each with its consequence for design and for this knowledge base.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Context
 kind: Explanation
 tags: [principles, intended-architecture]
@@ -19,6 +19,9 @@ related:
     note: The standing of the six operator-experience principles.
   - ref: context/architect-rulings-2026-11-29
     note: Section 1 retains the operator-experience principles as intended direction.
+  - ref: context/architect-direction-2026-12-25-architectural-affordances
+    note: The architectural-affordances heuristic and the bidirectional Conway feedback hypothesis.
+  - context/methodology
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
     title: Evidence only - the steer of 2026-11-29, section 9, where the six operator-experience principles were first recorded. Not a founding source.
@@ -30,8 +33,9 @@ The principles that guide architectural decisions for Spec Kitty, and what
 each one means for design. The repository
 [README](https://github.com/open-kitty/wayfinder/blob/main/README.md#architectural-principles)
 states the first six in full. This page adds their consequences, the six
-operator-experience principles, and two principles from the
-[inception dossier](./inception-dossier.md).
+operator-experience principles, two principles from the
+[inception dossier](./inception-dossier.md), and candidate guidance on
+architectural affordances for agentic engineering.
 
 ## Principles from the README
 
@@ -110,6 +114,74 @@ fundamentally different coordination mechanics." That sentence is not one of
 the six principles. The Architect's
 [answer Q-12](../plans/open-decisions.md#settled-earlier) of
 2026-11-29 retains it as intended direction.
+
+## Architectural affordances for agentic engineering (candidate guidance)
+
+> Make it easy to do the right thing, then make it hard to do the wrong thing.
+
+The Architect's own motto, stated in a conversation with the Navigator on
+25 December 2026. This is a practical design heuristic, endorsed in direction;
+its explanation of observed agent behaviour remains an intuitive hypothesis,
+not an established empirical finding or a mandated repository topology.
+
+Goal-directed performers, human and agentic alike, can find a private
+implementation, direct file access or cross-component modification easier
+than using an insufficiently accessible public interface. The Architect
+retrospectively reports agents bypassing intended APIs in the former
+monorepository, creating competing access paths against shared state.
+This motivates the candidate phenomenon of *Accessible Boundary Bypass*.
+Disproportionate operational complexity was the diagnostic signal, not the
+underlying cause. No comparative experiment has established that repository
+topology caused the behaviour.
+
+Design the architecturally appropriate collaboration route to be the easiest
+legitimate route:
+
+- Provide discoverable, usable published contracts and clients. A component
+  should be independently useful; its consumer need not reconstruct its
+  internal behaviour or persistence arrangement.
+- Make responsibility for authoritative information and decisions explicit.
+  Expose the capability the consumer needs, not incidental implementation
+  access. Refer genuine capability deficiencies to their owner rather than
+  duplicate the owner's logic.
+- Give performers context, capabilities and feedback appropriate to their
+  responsibilities. Use independent build, release, execution or access
+  boundaries where they serve the relevant guarantees.
+- Remove unnecessary friction from legitimate work first. Make consequential
+  circumvention harder where a genuine guarantee requires it; do not
+  compensate for an unusable interface with more procedural enforcement.
+
+Repository, package, process and deployment boundaries are different
+instruments. A monorepository can preserve genuine component boundaries;
+separate repositories can recreate coupling through shared storage,
+implementation mimicry or assurance. No blanket prohibition of monorepositories,
+mandatory service decomposition, import policing or additional gate follows.
+
+This guidance complements Independent evolution, Operator experience matters,
+Deliberate friction and [OCDD](./methodology.md). Assess its utility through
+actual consumer journeys and preserve contradictory evidence; do not infer
+causation from removal counts or successful delivery alone. No new research
+undertaking, implementation obligation or release prerequisite is established.
+
+**Later the same day** ([direction of 25 December 2026](./architect-direction-2026-12-25-architectural-affordances.md), confirmed
+first-hand), the Architect added a second hypothesis and restated the design
+implications.
+
+- *Bidirectional Conway feedback*, a hypothesis. Organisational structure
+  shapes architecture, architecture shapes how work is organised, and the
+  result shapes what the architecture becomes next. This matters most when
+  the organisation is constituted dynamically, through agent selection,
+  commissioning and delegation. Entangled architecture may encourage
+  entangled collaboration. Independently useful components may encourage
+  collaboration aligned with responsibilities, through published contracts.
+  In the direction's words, both hypotheses are "not established empirical
+  outcomes".
+- The heuristic, the retrospective observation and the candidate mechanism
+  are kept apart. The hypotheses are assessed opportunistically, through
+  existing consumer journeys and research evidence.
+
+Not the same as [affordances for serendipity](#affordances-for-serendipity),
+which protects the freedom to explore.
 
 ## Principles the inception dossier adds
 
