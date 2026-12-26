@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -182,6 +182,10 @@ What it reports, each an observation at those revisions:
 - The Orchestrator drives the work-package loop of one
   software-development Mission. Absence of a dedicated software
   foundation for higher-level coordination is not absence of capability.
+  *Note, 25 December 2026:* the Operator has decided that the Orchestrator
+  is archived and that Core withdraws the machine interface it drives
+  ([source record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md), approved by the Architect on 26 December 2026).
+  The observation above stands as made at its revision.
 - Two one-off reproductions on RC9: a dependency refusal bypassed by
   moving through `blocked` to `in_progress` (a later review refusal
   still held; reported filed as Core issue 8382), and stale-claim advice

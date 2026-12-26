@@ -33,6 +33,7 @@ related:
   - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
   - context/architect-rulings-2026-12-25-events-write-contract
   - context/operator-evaluation-2026-12-25-ecosystem-curation
+  - context/operator-decisions-2026-12-25-orchestrator-api-withdrawal
 sidebar:
   order: 2
 ---
@@ -1246,7 +1247,7 @@ matter already lives.
 | Q6 | Where the operational record lives | Deferred; "Git is not established as universal storage" | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
 | Q7 | Executable definitions beyond software delivery | The general-purpose undertaking model stands; "Not all undertakings need executable definitions or work packages" | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md) |
 | Q8 | Confidentiality as a guarantee | Recover the applicable guarantees when implementing; "not a new unbounded requirement programme" | [Which existing guarantees are supported](#which-existing-guarantees-are-supported) |
-| Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | [How higher-level coordination is realised, and the Orchestrator](#how-higher-level-coordination-is-realised-and-the-orchestrator), deferred. Clockwork's research and [operational coordination](../architecture/domain/operational-coordination.md) are the context |
+| Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | [How higher-level coordination is realised, and the Orchestrator](#how-higher-level-coordination-is-realised-and-the-orchestrator), deferred. Clockwork's research and [operational coordination](../architecture/domain/operational-coordination.md) are the context. **Decided** by the Operator on 25 December 2026 and approved by the Architect first-hand on 26 December 2026: Core's machine interface is withdrawn and the Orchestrator archived ([source record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md)). How higher-level coordination is realised stays deferred |
 | Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). For the write port and the append module: [the Events write port and Core's append module](#the-events-write-port-and-cores-append-module), deferred |
 | Q11 | Moving running work; a guard that cannot run | Reuse Keystone's decisions; escalate actual cases; "No silent fallback governance or invention of a parallel engine" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) and [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result), for moving running work; [governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read), for a guard that cannot run |
 
@@ -1724,9 +1725,9 @@ concurrent progression "remain[s] deferred".
 ### How higher-level coordination is realised, and the Orchestrator
 
 **Deferred** until a concrete consumer journey or contract shows a
-coordination need that performers working from guidance do not meet, or
-until a decision is needed on whether the incumbent's machine interface is
-a commitment of the 4.x line. As relayed on 22 December 2026: "Defer
+coordination need that performers working from guidance do not meet. (A
+second trigger, a decision on whether the incumbent's machine interface is a
+commitment of the 4.x line, is answered below.) As relayed on 22 December 2026: "Defer
 realisation choice; reuse Clockwork and higher-level coordination research,
 no presumption of existing loop retention or new service"
 ([source record](../context/architect-disposition-2026-12-22-crossroads.md),
@@ -1734,7 +1735,7 @@ row Q9; a direction on handling the queue, with no separate first-hand
 confirmation by the Architect).
 
 **The question kept for then.** By what means higher-level coordination is
-realised, and what becomes of the existing external Orchestrator. The
+realised. What becomes of the external Orchestrator is answered below. The
 allocation of responsibilities is not reopened: it is on
 [operational coordination](../architecture/domain/operational-coordination.md),
 and the four external systems Clockwork compared stand as architectural
@@ -1748,7 +1749,27 @@ is recorded for implementer and reviewer, and that nine of its ten
 end-to-end tests pass against Core's machine interface with the suite
 unedited
 ([research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/orchestration.md)). Its candidate dispositions
-there are candidates. Nothing is retained or retired by this entry.
+there are candidates. Nothing is retained or retired by this entry, except
+as decided below.
+
+**Decided: the machine interface.** On 25 December 2026 the Operator decided
+that Core withdraws its machine interface `orchestrator-api`, that the
+Orchestrator and `spec-kitty-mcp` are archived, and that the Architect records
+the withdrawal here
+([source record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md)).
+On 26 December 2026 the Architect approved this closure, as proposed,
+first-hand in the landing session. So:
+
+- the question "whether the incumbent's machine interface is a commitment
+  of the 4.x line" is answered *no*, and is no longer a trigger for this
+  entry;
+- Crossroads' kept item "a programmatic surface for external drivers and
+  agents that versions honestly" is dropped rather than kept;
+- what becomes of the external Orchestrator is answered: it is archived.
+
+How higher-level coordination is realised stays Deferred, on the first
+trigger alone. Core records its side in its own decision record (evidence:
+open-kitty/spec-kitty issue 8569).
 
 ## Candidate answer recorded
 

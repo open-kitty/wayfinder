@@ -2,7 +2,7 @@
 title: Arrangement statements
 description: "What an arrangement declares so that guarantees can be quoted with it, worked for the existing Git arrangement, with the existing guarantees as six purposes."
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-25T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [arrangements, guarantees, placement, git, evidence, candidate, intended-architecture]
@@ -132,6 +132,12 @@ beside it.
 | **6. Intent** | A contribution and its record: one commit, so no intent is needed. A direct operation: the open record, in the checkout, **untracked** where the primary branch does not already track such records, so discoverable only there. A landing: a record of every reference, written before the first move at the place of work; sufficient after a kill; found by another actor only through a lock that names no holder. Contributions name their work by convention in commit subject and branch name, not by contract. |
 | **7. Faults** | *Performer stops:* the claim stands until an explicit takeover; saved and unsaved work survives in the reused worktree. *Interrupted between destinations:* a landing aborts by restoring every reference it moved and none it did not; resume does not converge, and goes back before going forward. *Second actor:* a second claim is refused; reference writes are conditional. *Direct change:* unseen by the board; caught at landing if it breaks attribution. *Unreachable:* a remote that does not answer refuses the landing unless opted out (not exercised by a probe). *Store lost:* nothing promised. |
 | **8. Not protected** | Completeness of the record inside the tool. Needs across Missions. Presence of accepted work after landing: "done" does not mean present. Restoration of a Target others have fetched. The same guarantees through the second, programmatic landing executor, which has no rollback. Discovery of an interrupted direct operation from anywhere but its checkout. |
+
+*Note, 25 December 2026:* the second, programmatic landing executor named
+in row 8 is being withdrawn with Core's machine interface, by the
+Operator's decision
+([source record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md), approved by the Architect on 26 December 2026).
+The statement above stands as made at its baseline.
 
 Two points bear on this statement, both **Decided** and stated under
 [protection against silent overwrite](./domain/guarantees.md#protection-against-silent-overwrite):
