@@ -1508,6 +1508,18 @@ raised.
 | Q-10 | "Angular initially, Atomic Design, feature-local signals and RxJS where useful. Defer shared packaging and federation decisions until justified by actual consumers." | Resolved. Shared packaging and federation wait for actual consumers |
 | Q-11 | "The Operator explicitly volunteers as the first customer." | Resolved |
 
+*Note, 25 December 2026.* Team Kitty, the classification Q-3 quotes from
+Charter's documents, is retired, with its "Multiplayer Mode" consumer line
+and with Build Kitty and Brain Kitty: the Operator's ruling D1 of
+25 December, confirmed first-hand by the Operator on 26 December 2026, in the Operation Curator session (*evidence* of the relay: [Core documentation reconnaissance debrief](https://github.com/open-kitty/spec-kitty/blob/f86ddb69ff98661e660f1fc5325b9dcd8b2449cd/kitty-ops/research/01MAQBMWGQCHC7EC8QG73S1K32/debrief/core-docs-debrief.md), Part C.2, at `open-kitty/spec-kitty@f86ddb69`). The
+[ecosystem portfolio](../architecture/ecosystem-portfolio.md) takes the
+place of the product lines. Team Kitty also leaves the maintained Events
+ecosystem with hosted SaaS and Zeitgeist infrastructure
+([Operation Ghost Town dispositions](../context/architect-disposition-2026-12-26-ghost-town.md)).
+The rows above keep the name as a quotation
+of Charter's text at the time; correcting Charter's references stays
+Charter's own practice.
+
 **Also recorded by the same disposition.**
 
 - **A preserved architectural dependency: the Events finding.**
@@ -3045,6 +3057,12 @@ governance.
 
 **Recommendation.** Confirm the reading, and pass the fourth row to
 Charter as an observation.
+
+*Note, 25 December 2026.* "The Brain Kitty product line" in the fourth
+row quotes Charter's text. The product-line classification is retired
+(see the note under the
+[dispositions of Front Door II](#raised-on-24-december-2026)); the quotation
+is kept as evidence of that text.
 
 ### Responsibility leakage into Charter: what the evidence shows
 

@@ -325,6 +325,7 @@ export const sidebar = [
     group('Solution space: logical architecture', [
       page('Logical architecture', 'architecture/logical-architecture'),
       page('Ecosystem portfolio and stewardship', 'architecture/ecosystem-portfolio'),
+      page('System context of Core (proposed)', 'architecture/system-context'),
       page('Guarantees and invariants (INV)', 'architecture/invariants'),
       page('Quality attributes (QA)', 'architecture/quality-attributes'),
       page('Acceptance scenarios (AS)', 'architecture/acceptance-scenarios'),
@@ -411,6 +412,7 @@ export const sidebar = [
   group('Changelog', [
     overview('changelog'),
     page('2026-12-26 Operation Ghost Town recorded', 'changelog/2026-12-26-ghost-town'),
+    page('2026-12-25 System context proposed; product lines retired', 'changelog/2026-12-25-system-context-reconciliation'),
     page('2026-12-25 Events write contract recorded', 'changelog/2026-12-25-events-write-contract'),
     page('2026-12-25 Architectural affordances recorded', 'changelog/2026-12-25-architectural-affordances'),
     page('2026-12-25 Events persistence and checkout independence', 'changelog/2026-12-25-events-persistence-and-checkout-independence'),
