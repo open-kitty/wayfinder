@@ -411,6 +411,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-26 spec-kitty organisation references retired', 'changelog/2026-12-26-spec-kitty-org-references-retired'),
     page('2026-12-26 Operation Ghost Town recorded', 'changelog/2026-12-26-ghost-town'),
     page('2026-12-25 System context proposed; product lines retired', 'changelog/2026-12-25-system-context-reconciliation'),
     page('2026-12-25 Events write contract recorded', 'changelog/2026-12-25-events-write-contract'),
