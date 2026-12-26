@@ -2,11 +2,12 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
 related:
+  - context/architect-ruling-2026-12-26-events-full-cut
   - architecture/domain
   - architecture/invariants
   - architecture/candidate-realisations
@@ -1011,6 +1012,15 @@ OpenAPI and a generated client, as Charter's is. Its write service is
 "recorder only": representation and record-continuity checks, and
 "legality stays in Core". Its service contracts carry open state names. The semantic contract this paragraph asks for is
 still not described.
+*Since 26 December 2026* (**Decided**,
+[ruling on the full cut](../context/architect-ruling-2026-12-26-events-full-cut.md),
+confirmed first-hand): the Java services are Events' sole implementation,
+the published OpenAPI contracts are authoritative, and the Python Events
+domain package is retired. Generated clients are the default and custom
+clients are permitted. As relayed and not confirmed here, contracts follow
+demonstrated consumer needs, with language-neutral wire semantics. Compatibility is not an objective: "We are
+prepared to accept breaking changes. We are not prepared to accept broken
+software."
 
 **Direction, not topology.** The decision fixes who adapts. It does not
 fix whether Core's present responsibilities stay together, are decomposed

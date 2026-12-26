@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -16,6 +16,7 @@ audience:
   - profile: innocent-bystander
     guidance_text: Start with the researcher whose hypothesis fails, then the proofread chapter. They carry the two main ideas.
 related:
+  - context/architect-ruling-2026-12-26-events-full-cut
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - architecture/domain
   - architecture/domain/work-packages-and-execution
@@ -529,6 +530,18 @@ inconsistencies "without adjudicating conflicting operational outcomes"
 (E4); the latest recorded destination "is a factual projection, not a
 lifecycle judgement" (B1). Which record-level semantics apply to the four
 cases above stays open.
+
+*Since 26 December 2026* ([ruling on the full cut](../../context/architect-ruling-2026-12-26-events-full-cut.md), confirmed
+first-hand). Events records, persists and retrieves operational facts,
+"including useful factual projections": the recorded current state, claims,
+recorded reviews, annotations and progression history. As relayed and not
+confirmed here, it does not determine methodology, whether a review is
+required, or whether evidence satisfies requirements. Asked how this reads
+with "no state logic or calculated state", the Architect answered
+"Projections, not judgement". The option chosen reads: Events may fold its own
+records into factual projections, and never decides legality or what should
+happen. The evidence cited above predates the ruling; the published
+contracts are now authoritative.
 
 **Readable without Charter.** Charter's absence limits interpretation,
 not the record, and the definition work was carried out under is kept

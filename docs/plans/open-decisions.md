@@ -2,11 +2,12 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
 related:
+  - context/architect-ruling-2026-12-26-events-full-cut
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - adr/0005-problem-space-direction-and-authority-over-meanings
@@ -230,7 +231,7 @@ obligation before it.
 | The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | *Since 25 December 2026*, the progression fact is **decided in direction**, at every scope ([disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), B and D): "Record the source, destination and triggering event of an actual transition, together with attribution and applicable definition provenance" (B2); "Distinguish step issuance, progression, reaching the end, acceptance, fulfilment and outcome. None automatically implies the others"; an authored backward transition or reopening "is ordinary lifecycle progression" (D4). The exact shape is solution design. **Still deferred:** exceptional overrides, "a separate concern" (D4). **Still open:** a refusal. And see [the definition a row carries](#the-definition-a-row-carries) |
 | Projection semantics for readers that do not know a lifecycle | No universal vocabulary is mandated, yet "completion, acceptance and cancellation may remain meaningful". How a reader learns them is unstated | Open, narrowed on 18 December 2026: a reader, such as a community-built interface, may learn "meaningful lifecycle and state descriptions" from Charter directly, and without Charter it can still read the record ([an interface built on the record and Charter](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)). What a definition must say about its states for that to work is, *Candidate*, Charter's and Open Packs' contract |
 | Concurrency and delivery | Named as design work | Open |
-| When the incumbent machinery and the coordinating software's call to the event package's validator are retired, and how existing logs and readers are carried over | "Do not silently rewrite history" | Open; the future undertaking's |
+| When the incumbent machinery and the coordinating software's call to the event package's validator are retired, and how existing logs and readers are carried over | "Do not silently rewrite history" | Open; the future undertaking's. *Since 26 December 2026* ([ruling on the full cut](../context/architect-ruling-2026-12-26-events-full-cut.md)): the Python Events domain package, with its reducers, is retired in Events 13.0.0, with no transitional wheel, and the relocation of the status fold into Core is rejected. As relayed and not confirmed here: no adapters or migration machinery, and "History is preserved without its authority" |
 | Which proposed Events work is frozen, and where each underlying need belongs | Disposition 5 asks for a classification by need | Open; not Wayfinder's to do alone. For Events pull request 331 the direction of 18 December 2026 gives the interim shape: the rollback exemption removed, D3 and D4 withdrawn, the same removal in both Java folds ([observed implementation](../architecture/observed-implementation.md#transition-authority-incumbent-and-interim)) |
 | The exact rejection-edge semantics left open on 13 December | Now a property of one lifecycle definition, not of the record | Open, and re-homed |
 | How diverging records of progression are reconciled | A forced rejection can today set aside a concurrent approval without trace | **Deferred** until Core adopts Events 13; see [reconciling diverging records of progression](#reconciling-diverging-records-of-progression) |
@@ -535,6 +536,14 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    - Mission-level rows extend Core's `mission_next` rows with
      `mission_id`, `definition` and from/to/event.
    - The tail check is optional, with validity by from/to continuity.
+   *Since 26 December 2026* ([ruling on the full cut](../context/architect-ruling-2026-12-26-events-full-cut.md), confirmed
+   first-hand): the Java services are Events' sole implementation, the
+   published OpenAPI contracts are authoritative, and the Python Events domain
+   package is retired. It follows that the in-process binding of "one contract,
+   two bindings", and the in-process binding said above to remain admissible,
+   are superseded. Generated clients are the default, and custom clients are
+   still permitted. On "no state logic or calculated state", see the same
+   record: "Projections, not judgement".
 2. *The append module.* "Retire competing Core append machinery when its
    consumers have transferred and its legitimate guarantees are recovered"
    (E3). The write-side work stays with the Events owner; the session
@@ -1572,6 +1581,10 @@ and a name other than "ungoverned", because ungoverned operation "supplies a
 definition explicitly, through the same executor boundary". The Architect
 chose both names. Which marker fits which case, and the exact form, are the
 Events contract's.
+
+*Since 26 December 2026* ([ruling on the full cut](../context/architect-ruling-2026-12-26-events-full-cut.md)): the Python models
+cited below are retired. The published OpenAPI contracts are authoritative,
+so the evidence below describes a superseded representation.
 
 **Evidence of the gap**, at stated revisions; evidence, not intent.
 `DefinitionReference` requires three non-empty strings, including a
