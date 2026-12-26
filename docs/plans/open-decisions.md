@@ -31,6 +31,7 @@ related:
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
   - context/architect-rulings-2026-12-25-events-persistence-and-continuity
   - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
+  - context/architect-rulings-2026-12-25-events-write-contract
   - context/operator-evaluation-2026-12-25-ecosystem-curation
 sidebar:
   order: 2
@@ -524,6 +525,15 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    writer. No compatibility layer preserves the superseded filesystem
    conventions. "Service-backed recording does not transfer Git commit or
    publication responsibilities to Events."
+   *Later the same day* ([rulings on the write contract](../context/architect-rulings-2026-12-25-events-write-contract.md), confirmed
+   first-hand):
+   - The service mints event ids on all routes, and a client-sent
+     `event_id` is no longer accepted.
+   - Every write route takes an optional idempotency key, recorded in the
+     row it produced.
+   - Mission-level rows extend Core's `mission_next` rows with
+     `mission_id`, `definition` and from/to/event.
+   - The tail check is optional, with validity by from/to continuity.
 2. *The append module.* "Retire competing Core append machinery when its
    consumers have transferred and its legitimate guarantees are recovered"
    (E3). The write-side work stays with the Events owner; the session
@@ -1547,28 +1557,17 @@ definition as frozen at creation, with its fingerprint; the part naming a
 lifecycle names the definition's Mission-level progression, or becomes
 optional. "Events' shape changes; nothing is invented."
 
-**Open, for the Architect.** What a row carries when a legitimate operation
-has no definition. D1: "Do not fabricate definition references for
-legitimate definition-less operations." Asked how that reads with ruling 2,
-the Architect suggested, as a question and not as a ruling: "How about
-simply adding the different unmanaged undertakings as accepted standard
-values? e.g. 'user-defined' and/or 'ungoverned'".
+**Decided** later on 25 December 2026 ([rulings on the write contract](../context/architect-rulings-2026-12-25-events-write-contract.md),
+confirmed first-hand). A definition-less row carries "a declared `ungoverned`
+or `user-defined` marker plus an optional label". So a legitimate
+definition-less operation declares that no definition applies, and no
+reference is fabricated (D1).
 
-*Recommendation.* Accept declared standard values. Two cautions shape them:
-
-- **They must not read as a reference.** A reader should tell a declared
-  value from a definition reference by its form, not by recognising a
-  reserved string in the place of an identifier. One way is a member that
-  says why no definition applies.
-- **"Ungoverned" is the wrong name for this case.** Ungoverned operation
-  "supplies a definition explicitly, through the same executor boundary"
-  ([transition authority](../architecture/domain/operational-coordination.md#transition-authority)),
-  so its rows carry a real reference. Core already freezes and hashes such a
-  definition at creation. The undertakings that have none are of another
-  kind, such as an Op, or a Governed Operation, which "may need none".
-
-Which values, and their names, are the Architect's to choose. The form is
-the Events contract's.
+*Before the ruling*, Wayfinder recommended a form distinct from a reference,
+and a name other than "ungoverned", because ungoverned operation "supplies a
+definition explicitly, through the same executor boundary". The Architect
+chose both names. Which marker fits which case, and the exact form, are the
+Events contract's.
 
 **Evidence of the gap**, at stated revisions; evidence, not intent.
 `DefinitionReference` requires three non-empty strings, including a
@@ -1611,9 +1610,13 @@ Events owns the whereabouts and durability of event records, not Core.
 Use a repository-scoped configured service arrangement for the present
 rebuild; the consumer's checkout is immaterial to storage addressing.
 The earlier convention of caller-supplied physical ledger location is
-superseded. The read listing and unscoped stream exception above remains
-pending; custody of other artefacts and default coordination-record
-placement remain separate
+superseded. *Later the same day* ([rulings on the write contract](../context/architect-rulings-2026-12-25-events-write-contract.md),
+confirmed first-hand): "the listing comes from the service's own storage",
+so the read listing no longer depends on Core's layout. As the option the
+Operator chose describes it, the unscoped stream also enumerates the
+service's own storage. That leaves the stated exception with nothing to
+cover; Mission display fields wait for the storage-domain decision. Custody of other
+artefacts and default coordination-record placement remain separate
 ([the default placement of coordination records](#the-default-placement-of-coordination-records)).
 
 **Future design, not a delivery prerequisite.** Events issue
