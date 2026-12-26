@@ -2,12 +2,13 @@
 title: Ecosystem portfolio and stewardship
 description: What Open Kitty maintains, incubates, archives or restricts; five stewardship decisions; deferred capital; the design identity and distribution transparency.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [portfolio, stewardship, ecosystem, design-identity, licensing, intended-architecture]
 related:
   - context/operator-evaluation-2026-12-25-ecosystem-curation
+  - context/architect-disposition-2026-12-26-ghost-town
   - architecture/logical-architecture
   - context/architect-disposition-2026-12-24-front-door-ii
   - context/architect-rulings-2026-12-20-outstanding-decisions
@@ -96,6 +97,33 @@ Two collections lie outside the maintained portfolio (**Endorsed**):
 
 A public catalogue "should state current support and maturity honestly, not
 treat future possibilities as shipped capability".
+
+**Retired from the Events ecosystem** (**Decided**,
+[Operation Ghost Town, 26 December 2026](../context/architect-disposition-2026-12-26-ghost-town.md), confirmed
+first-hand). The hosted SaaS product, Team Kitty and Zeitgeist-specific
+infrastructure leave the maintained Events ecosystem before Events 13.0.0.
+Events keeps no obligations to discontinued hosted products. It remains a
+recorder and a durable provider of attributable operational facts. Its
+persistence remains service-owned and configurable, and `project_uuid` is
+retained.
+
+*Reported, not landed.* The Events implementer reports the removal in
+[spec-kitty-events#426](https://github.com/open-kitty/spec-kitty-events/pull/426)
+(head `00b26068`, not merged on 26 December 2026; not checked here). That
+pull request holds the itemised list.
+- **Retired, as reported:** the hosted and Zeitgeist-specific modules, event
+  types, schemas and fixtures, the tests only the hosted product needed, and
+  the hosted documentation. Events' ADR-0001 is amended, with its history
+  kept.
+- **Retained, as reported:**
+  - `project_uuid`;
+  - the services' runtime code, unchanged;
+  - a few neutral models and helpers that historical Core rows or Core's
+    consumer contract still need.
+- **Historical rows** of removed types pass through unchanged and are no
+  longer validated.
+- **Unverified, as the implementer says:** live journals were not
+  inspected, and Charter's consumption was not checked.
 
 ## The inherited repositories
 

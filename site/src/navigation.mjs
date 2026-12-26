@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('26 Dec · Operation Ghost Town: dispositions', 'context/architect-disposition-2026-12-26-ghost-town'),
         page('25 Dec · Events write contract: rulings', 'context/architect-rulings-2026-12-25-events-write-contract'),
         page('25 Dec · Architectural affordances: direction', 'context/architect-direction-2026-12-25-architectural-affordances'),
         page('25 Dec · Events persistence and checkout independence', 'context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence'),
@@ -409,6 +410,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-26 Operation Ghost Town recorded', 'changelog/2026-12-26-ghost-town'),
     page('2026-12-25 Events write contract recorded', 'changelog/2026-12-25-events-write-contract'),
     page('2026-12-25 Architectural affordances recorded', 'changelog/2026-12-25-architectural-affordances'),
     page('2026-12-25 Events persistence and checkout independence', 'changelog/2026-12-25-events-persistence-and-checkout-independence'),

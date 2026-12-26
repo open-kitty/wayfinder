@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-26T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-26 | [Operation Ghost Town: the Architect's dispositions](./architect-disposition-2026-12-26-ghost-town.md) | Relayed by the Root Dispatcher and confirmed first-hand, as worded: the hosted SaaS product, Team Kitty and Zeitgeist-specific infrastructure retired from the maintained Events ecosystem before 13.0.0; Events stays a recorder with no obligations to discontinued hosted products; persistence service-owned and configurable; `project_uuid` retained |
 | 2026-12-25 | [The Events write contract: the Architect's rulings](./architect-rulings-2026-12-25-events-write-contract.md) | Given in the #402 and Events sessions, relayed by the Root Dispatcher, and confirmed first-hand, as worded: service-minted event ids; Mission-level rows extending `mission_next`; a declared `ungoverned` or `user-defined` marker on definition-less rows; an optional tail check; idempotency keys recorded in their rows; the listing from the service's own storage |
 | 2026-12-25 | [Architectural affordances and bidirectional Conway feedback: the Architect's direction](./architect-direction-2026-12-25-architectural-affordances.md) | Relayed by the Root Dispatcher and confirmed first-hand: the endorsed heuristic "Make it easy to do the right thing, then make it hard to do the wrong thing", with design implications; a retrospective observation; Accessible Boundary Bypass and bidirectional Conway feedback as hypotheses. No monorepo prohibition, mandatory decomposition or enforcement machinery |
 | 2026-12-25 | [Events persistence and checkout independence: later rulings](./architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md) | The Operator's answers, supplied first-hand to the Navigator, with the distinction the Operator confirmed; relayed as a patch and confirmed first-hand in the landing session as complementing the record of persistence and continuity: Events owns persistence and physical layout; Core uses both clients by Mission identity; a checkout is an execution location; continuity is distinct from portability; multi-project storage is design-first |
