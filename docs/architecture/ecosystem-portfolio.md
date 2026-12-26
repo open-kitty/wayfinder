@@ -107,10 +107,14 @@ recorder and a durable provider of attributable operational facts. Its
 persistence remains service-owned and configurable, and `project_uuid` is
 retained.
 
-*Reported, not landed.* The Events implementer reports the removal in
-[spec-kitty-events#426](https://github.com/open-kitty/spec-kitty-events/pull/426)
-(head `00b26068`, not merged on 26 December 2026; not checked here). That
-pull request holds the itemised list.
+*Landed* (the commit on `main` read first-hand; the rest as reported). The
+removal landed in
+[spec-kitty-events#426](https://github.com/open-kitty/spec-kitty-events/pull/426),
+which the implementer reports closes issue 421. Commit `09d98e5c`, reported as
+#426's last, is on Events' `main`. The pull request and Events'
+`COMPATIBILITY.md` hold the itemised list. The implementer reports that the
+Operator accepted the loss of the strict checks ("Accept and document"), and
+that `COMPATIBILITY.md` lists what is no longer enforced.
 - **Retired, as reported:** the hosted and Zeitgeist-specific modules, event
   types, schemas and fixtures, the tests only the hosted product needed, and
   the hosted documentation. Events' ADR-0001 is amended, with its history
@@ -122,8 +126,16 @@ pull request holds the itemised list.
     consumer contract still need.
 - **Historical rows** of removed types pass through unchanged and are no
   longer validated.
+- **Reported, pending
+  [spec-kitty-events#428](https://github.com/open-kitty/spec-kitty-events/pull/428):**
+  legacy decision rows without a `definition` are to be refused. Core is to
+  handle them for Missions from before its rebuild
+  ([spec-kitty#8581](https://github.com/open-kitty/spec-kitty/issues/8581)).
 - **Unverified, as the implementer says:** live journals were not
-  inspected, and Charter's consumption was not checked.
+  inspected, and neither Charter's consumption nor that of
+  `spec-kitty-tracker` was checked.
+- **Model-run review only:** the Events lander reports two review rounds by
+  agents, with no human review.
 
 ## The inherited repositories
 
