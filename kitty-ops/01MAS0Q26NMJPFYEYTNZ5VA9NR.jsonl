@@ -1,0 +1,3 @@
+{"event": "started", "invocation_id": "01MAS0Q26NMJPFYEYTNZ5VA9NR", "profile_id": "curator-carla", "action": "classify", "request_text": "Update the Ghost Town record: Events #426 landed at 09d98e5c", "actor": "claude", "mode_of_work": "task_execution", "governance_context_hash": "5990c5a07ba8626d", "governance_context_available": true, "started_at": "2026-12-26T11:10:30.991288+00:00"}
+{"event": "completed", "invocation_id": "01MAS0Q26NMJPFYEYTNZ5VA9NR", "completed_at": "2026-12-26T11:12:00.389636+00:00", "outcome": "done", "closed_by": "agent"}
+{"event": "artifact_link", "invocation_id": "01MAS0Q26NMJPFYEYTNZ5VA9NR", "at": "2026-12-26T11:12:00.394604+00:00", "kind": "artifact", "ref": "docs/architecture/ecosystem-portfolio.md"}
