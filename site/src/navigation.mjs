@@ -414,6 +414,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-26 Doc Kitty 0.9.1 and the Open Kitty theme', 'changelog/2026-12-26-doc-kitty-0-9-1-open-kitty-theme'),
     page('2026-12-26 Delivery and preservation principles', 'changelog/2026-12-26-delivery-and-preservation'),
     page('2026-12-26 Events full cut recorded', 'changelog/2026-12-26-events-full-cut'),
     page('2026-12-26 spec-kitty organisation references retired', 'changelog/2026-12-26-spec-kitty-org-references-retired'),

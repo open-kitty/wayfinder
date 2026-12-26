@@ -1,4 +1,4 @@
-![Wayfinder — A compass for architectural evolution](assets/wayfinder-banner.png)
+<img src=".github/assets/readme-banner.png" alt="The Wayfinder banner: a brass compass rose with cat ears and a paw at its centre, the Open Kitty shield and the title Wayfinder, a compass for architectural evolution, and a diagram of stacked layers over a purple planet." width="100%">
 
 # Spec Kitty — Wayfinder
 
