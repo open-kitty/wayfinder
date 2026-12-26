@@ -412,6 +412,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-26 Operation Open Reach landed', 'changelog/2026-12-26-operation-open-reach-landed'),
     page('2026-12-26 Operation Ghost Town recorded', 'changelog/2026-12-26-ghost-town'),
     page('2026-12-25 System context proposed; product lines retired', 'changelog/2026-12-25-system-context-reconciliation'),
     page('2026-12-25 Events write contract recorded', 'changelog/2026-12-25-events-write-contract'),
@@ -462,6 +463,7 @@ export const sidebar = [
     page('2026-12-20 Operation Canary research', 'changelog/2026-12-20-operation-canary'),
     page('2026-12-20 Operation Forward Bearings', 'changelog/2026-12-20-operation-forward-bearings'),
     page('2026-12-20 Roadmap corrections after RC9', 'changelog/2026-12-20-roadmap-corrective-rc9'),
+    page('2026-12-19 Operation Open Reach research', 'changelog/2026-12-19-operation-open-reach'),
     page('2026-12-19 Establishing governance with a team', 'changelog/2026-12-19-establishment-by-interview'),
     page('2026-12-19 Provisioning and product composition', 'changelog/2026-12-19-provisioning-and-product-composition'),
     page('2026-12-19 Landing confirmation ruling recorded', 'changelog/2026-12-19-landing-confirmation-ruling'),
