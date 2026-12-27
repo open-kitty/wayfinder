@@ -219,7 +219,7 @@ in the page or ADR is.
 
 Wayfinder follows the label taxonomy the ecosystem's repositories share. It is
 defined in Core's
-[tracker guide](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy);
+[tracker guide](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#label-taxonomy);
 [repository governance](docs/operations/repository-governance.md#labels) says
 what Wayfinder takes from it and what is Wayfinder's own. The manifest,
 [.github/labels.yml](.github/labels.yml), is authoritative for names, colours
