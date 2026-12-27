@@ -13,6 +13,7 @@ GitHub, nothing here is a decision, and none of it is intended architecture.
 | `doc-kitty.jsonl` | open-kitty/doc-kitty, 107 open issues |
 | `events.jsonl` | open-kitty/spec-kitty-events, 85 open issues, with proposed functional milestones E1–E6 |
 | `labels.md` | Cross-repository label and type consistency comparison (proposal) |
+| `wayfinder-triage-2026-12-27.md` | **Reviewed** Wayfinder deliverable for the Operator (opposed review applied); `wayfinder.jsonl` and `wayfinder-review.jsonl` are its squad rows and review verdicts |
 
 Baselines: Core `0544370f`, Doc Kitty `e51c060`, Events `c17dc18`, Charter `60e364e`, Open Packs `17607db`, Wayfinder `0510168`.
 Issue state was read on 27 Dec 2026 between 07:15 and 07:35 UTC.
