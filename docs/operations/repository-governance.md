@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-27T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -303,8 +303,8 @@ only the `triage:*` labels that apply to it. Which those are was left to the
 author of the change:
 
 - **Kept.** `triage:needs-decision`, which the decision form sets and which
-  replaces `needs:decision`. `triage:maybe-duplicate`. `triage:needs-revision`,
-  which the shared `priority:P2` pairs with a guessed priority.
+  replaces `needs:decision`. `triage:maybe-duplicate`. `triage:needs-revision`:
+  the scope needs rework before action.
   `triage:stale`, read here as: check the issue against the current knowledge
   and close it if it no longer holds.
 - **Not defined here.** `triage:repro-needed` and
@@ -356,12 +356,9 @@ scripts/apply-labels.sh --apply --prune  # also delete retired labels that nothi
 It is idempotent. It renames nothing, and `--prune` keeps any retired label that
 an issue or pull request still carries.
 
-**Not yet applied.** The manifest was last applied on 2026-11-29, when the
-repository had exactly the 25 labels of the manifest as it then stood. The
-change of 22 December 2026 altered the manifest and the issue forms only.
-Until someone with the rights sets the native type on the existing issues,
-relabels them and runs the script, the live repository still has the earlier
-labels and its issues still carry them. The order of that work is in the
+**Applied.** The manifest was applied on 2026-12-27 under Core Op `01MAVP8S`:
+the repository's labels are exactly the 35 of the manifest. The order of that
+work is in the
 [changelog entry](../changelog/2026-12-22-shared-label-taxonomy.md).
 
 ## Issue forms
