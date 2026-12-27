@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-27 — Wayfinder's labels follow the six-tracker conventions](./2026-12-27-labels-six-tracker-conventions.md)
 - [2026-12-27 — Relicensing the core tools under the EUPL: the Operator's decisions recorded](./2026-12-27-eupl-licensing-decisions.md)
 - [2026-12-26 — Doc Kitty 0.9.1 and the Open Kitty theme](./2026-12-26-doc-kitty-0-9-1-open-kitty-theme.md)
 - [2026-12-26 — Delivery and preservation: the Architect's principles incorporated](./2026-12-26-delivery-and-preservation.md)
