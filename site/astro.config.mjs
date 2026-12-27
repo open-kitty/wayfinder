@@ -51,5 +51,21 @@ export default defineConfig({
     // The research evidence (docs/research: reports, records and probe files) is kept in the
     // repository and not published on the site, on the Architect's decision of 2026-12-01.
     exclude: ['research'],
+    // Page comments (toolkit 0.10.0, ADR-0094): a giscus thread after each published page,
+    // stored in the Discussions of open-kitty/open-kitty.github.io, the org hub every Open Kitty
+    // site shares. Each site keeps the default `specific` mapping and prefixes its terms with its
+    // own repository name; giscus loads only when the reader presses "Load comments".
+    feedback: {
+      comments: {
+        provider: 'giscus',
+        giscus: {
+          repo: 'open-kitty/open-kitty.github.io',
+          repoId: 'R_kgDOWYIjyQ',
+          category: 'Page comments',
+          categoryId: 'DIC_kwDOWYIjyc4DOf2R',
+          termPrefix: 'wayfinder:',
+        },
+      },
+    },
   }),
 });
