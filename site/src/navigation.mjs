@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('27 Dec · EUPL relicensing: Operator decisions', 'context/operator-decision-2026-12-27-eupl-licensing'),
         page('26 Dec · Delivery and preservation: guidance', 'context/architect-guidance-2026-12-26-delivery-and-preservation'),
         page('26 Dec · Events 13.0.0 full cut: ruling', 'context/architect-ruling-2026-12-26-events-full-cut'),
         page('26 Dec · Operation Ghost Town: dispositions', 'context/architect-disposition-2026-12-26-ghost-town'),
@@ -414,6 +415,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-27 EUPL relicensing decisions recorded', 'changelog/2026-12-27-eupl-licensing-decisions'),
     page('2026-12-26 Doc Kitty 0.9.1 and the Open Kitty theme', 'changelog/2026-12-26-doc-kitty-0-9-1-open-kitty-theme'),
     page('2026-12-26 Delivery and preservation principles', 'changelog/2026-12-26-delivery-and-preservation'),
     page('2026-12-26 Events full cut recorded', 'changelog/2026-12-26-events-full-cut'),
