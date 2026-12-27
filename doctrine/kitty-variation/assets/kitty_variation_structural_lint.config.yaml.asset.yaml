@@ -1,0 +1,6 @@
+# Kitty Variation doctrine, proposed for Wayfinder (open-kitty/wayfinder#132).
+# Taken from open-kitty/doc-kitty doctrine/kitty-variation/assets/kitty_variation_structural_lint.config.yaml.asset.yaml at 802de40.
+id: kitty-variation-structural-lint-config
+mime: application/yaml
+path: kitty_variation_structural_lint.config.yaml
+title: Kitty Variation structural lint policy (the structural_lint_config block docs_structural_lint.py loads with --styleguide)

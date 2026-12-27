@@ -139,6 +139,10 @@ Problem before solution; what must hold before how it might be built.
 12. [Observed implementation](./observed-implementation.md). Pointers to
     evidence about existing software. Evidence, not architecture.
 
+The documentation convention the components write their docs in is the
+[Kitty Variation doctrine](./kitty-variation/README.md), proposed for this
+repository on 27 December 2026.
+
 Terms are defined once, in the [glossary](../context/glossary.md).
 The Architect's [Sense-making meta model](../context/sense-making-meta-model.md)
 is a conceptual foundation for the whole reference: a way of thinking

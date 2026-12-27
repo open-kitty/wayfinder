@@ -148,6 +148,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('27 Dec · Kitty Variation home: Operator ruling', 'context/operator-ruling-2026-12-27-kitty-variation-home'),
         page('27 Dec · EUPL relicensing: Operator decisions', 'context/operator-decision-2026-12-27-eupl-licensing'),
         page('26 Dec · Delivery and preservation: guidance', 'context/architect-guidance-2026-12-26-delivery-and-preservation'),
         page('26 Dec · Events 13.0.0 full cut: ruling', 'context/architect-ruling-2026-12-26-events-full-cut'),
@@ -337,6 +338,14 @@ export const sidebar = [
       page('Arrangement statements', 'architecture/arrangement-statements'),
       page('Candidate realisation', 'architecture/candidate-realisations'),
     ]),
+    group('Ecosystem doctrine: the Kitty Variation (proposed)', [
+      overview('architecture/kitty-variation', 'Kitty Variation doctrine'),
+      page('The convention', 'architecture/kitty-variation/convention'),
+      page('Glossary', 'architecture/kitty-variation/glossary'),
+      page('Anti-patterns', 'architecture/kitty-variation/anti-patterns'),
+      page('Procedures', 'architecture/kitty-variation/procedures'),
+      page('Structural-lint policy', 'architecture/kitty-variation/structural-lint-policy'),
+    ]),
     group('Evidence', [
       page('Implementation evidence', 'architecture/observed-implementation'),
       // The research collection is kept in the repository and is not published
@@ -415,6 +424,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-27 Kitty Variation doctrine proposed', 'changelog/2026-12-27-kitty-variation-doctrine-proposed'),
     page('2026-12-27 Labels follow the six-tracker conventions', 'changelog/2026-12-27-labels-six-tracker-conventions'),
     page('2026-12-27 EUPL relicensing decisions recorded', 'changelog/2026-12-27-eupl-licensing-decisions'),
     page('2026-12-26 Doc Kitty 0.9.1 and the Open Kitty theme', 'changelog/2026-12-26-doc-kitty-0-9-1-open-kitty-theme'),

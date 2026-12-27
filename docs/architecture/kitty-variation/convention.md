@@ -1,0 +1,114 @@
+---
+title: "Kitty Variation: the convention"
+description: "The rules of the Kitty Variation documentation convention: principles, vocabularies and the quality test every page meets."
+doc_status: draft
+updated: 2026-12-27T00:00:00Z
+type: Architecture
+kind: Reference
+tags: [kitty-variation, doctrine, convention]
+related:
+  - architecture/kitty-variation
+  - architecture/kitty-variation/glossary
+---
+
+# Kitty Variation: the convention
+
+*View: ecosystem doctrine, the documentation convention.*
+
+> [!NOTE]
+> **Proposed, not approved.** This page is a draft for the Architect's
+> approval ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+> Its content is taken from Doc Kitty's generated doctrine at
+> [`802de40`](https://github.com/open-kitty/doc-kitty/blob/802de407b2de0dd4f17e22ae5d1e50bcc3f1f4cc/doctrine/kitty-variation/) (evidence, not intended architecture),
+> and the machine-readable form is in [`doctrine/kitty-variation/`](https://github.com/open-kitty/wayfinder/tree/main/doctrine/kitty-variation) at the repository root.
+
+docs
+
+## Principles
+
+### README.md is the section index
+
+Each directory's index page is `README.md`, so it renders on a code host and as the section's landing page. A site may choose `index.md` instead, but a folder never holds both.
+
+### The section index carries frontmatter
+
+`README.md` carries the same required frontmatter as any page, takes its section's `type`, and is `kind: Hub`. It feeds navigation, feeds and the agent index like any other page.
+
+### Required frontmatter
+
+Every page carries `title`, `description`, `doc_status`, `updated`, `kind`. A project may relax `description`, `doc_status`, `updated`, `kind` in its charter; `title` can never be relaxed.
+
+### doc_status is the one lifecycle field
+
+`doc_status` is one of `draft`, `active`, `deprecated`, `superseded`, `durable`. A project may add statuses but never remove these. A `draft` page is not authoritative and is left out of feeds, the sitemap and the agent index; a site may still render it.
+
+### type names the section
+
+`type` says where a page lives. It is optional: when omitted it is derived from the section registry. An authored value wins, and a mismatch with the derived value is a warning, never a failure.
+
+### kind names how to read the page
+
+`kind` says what kind of page it is: a Divio quadrant or a structural kind. It is required and has no derivation source. The vocabulary is open: an unknown value warns, it does not fail.
+
+### The section registry is data
+
+Section identity, labels, order, feeds and sub-path types are authored in `docs/_meta/sections.yaml`. Read the registry rather than assuming a fixed folder list; renaming a section is a registry edit.
+
+### The bundle root is an OKF bundle
+
+`docs/README.md` carries `okf_version: "0.2"` and is exempt from `type`; it is still `kind: Hub` with a `doc_status`. Every other non-orphan page resolves to a non-empty `type` (OKF's one hard requirement).
+
+### Reserved files carry no frontmatter
+
+`log.md` (an optional per-directory change log) is frontmatter-free, and `docs/_meta/` holds data, not pages. Neither is content.
+
+### Generated pages are edited at their source
+
+A generated page carries a `generated` stamp naming its producer, and its body comes from a source file. Change the source and regenerate; a hand edit to the page is drift.
+
+### Plans, ADRs and architecture keep their tense
+
+Plans describe the future, ADRs record the past and architecture describes the present. An accepted ADR is immutable: supersede it. Its decision status lives in the body `## Status`, not in `doc_status`.
+
+### Metadata is never fabricated
+
+Optional fields (`authors`, `related`, `tags`, `sources`, `stale_after`, the `agent` block) are added only when a real value exists. An agent never sets `verified`; if a status needs a field it cannot fill, the page stays `draft`.
+
+### One concern per file, kebab-case names
+
+File and directory names are lowercase kebab-case. Keep one concern per file and split a file past about 300 lines.
+
+## Vocabularies and patterns
+
+### Canonical sections
+
+The canonical sections and the `type` each derives: `context/` → `Context`, `architecture/` → `Architecture`, `adr/` → `ADR`, `plans/` → `Plan`, `api/` → `API`, `configuration/` → `Configuration`, `integrations/` → `Integration`, `security/` → `Security`, `guides/` → `Guide`, `operations/` → `Operations`, `migrations/` → `Migration`, `changelog/` → `Changelog`, `presentations/` → `Presentation`. Sub-path types: `adr/template` → `Template`, `plans/epics/*` → `Epic`, `plans/features/*` → `Feature`, `operations/runbooks/*` → `Runbook`.
+
+### Canonical type values
+
+`Context`, `Architecture`, `ADR`, `Template`, `Plan`, `Epic`, `Feature`, `API`, `Configuration`, `Integration`, `Security`, `Guide`, `Operations`, `Runbook`, `Migration`, `Changelog`, `Presentation`, `Specification`. `Specification` is the type of an opt-in Gherkin section declared in the registry. The vocabulary is open and a project may alias, forbid or add values in its charter.
+
+### Canonical kind values
+
+`Tutorial`, `How-To`, `Reference`, `Explanation`, `Hub`, `ADR`, `Changelog`, `Glossary`, `Presentation`, `Persona`, `Planning`, `Feature`, `User-Journey`, `Specification`, `Schematic`, `Role`. The first four are the Divio quadrants; the rest are structural. A section index is `Hub`; an ADR is `kind: ADR`.
+
+### doc_status meanings
+
+`draft`: work in progress, not authoritative; left out of feeds, the sitemap and the agent index, though a site may still render it. `active`: current and maintained. `deprecated`: no longer applies, kept for history. `superseded`: replaced; link the replacement in `related`. `durable`: a never-retire throughline.
+
+### A section index page
+
+```yaml
+---
+title: Architecture
+description: How the system is built and why.
+doc_status: active
+updated: 2026-12-12
+type: Architecture
+kind: Hub
+---
+```
+
+## Quality test
+
+Can a reader land on any section index, on a code host or the rendered site, and find every page of the section, each telling them by its frontmatter where it lives, how to read it and whether it is current?

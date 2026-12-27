@@ -1,0 +1,9 @@
+# Kitty Variation doctrine, proposed for Wayfinder (open-kitty/wayfinder#132).
+# Taken from open-kitty/doc-kitty doctrine/kitty-variation/anti_patterns/two-index-files-in-one-folder.anti-pattern.yaml at 802de40.
+schema_version: "1.0"
+id: two-index-files-in-one-folder
+title: Two index files in one folder
+description: "`README.md` and `index.md` side by side serve two files at one address. Keep one."
+severity: severe
+bad_example: "`docs/guides/README.md` and `docs/guides/index.md` in the same folder."
+good_example: "`docs/guides/README.md` alone."

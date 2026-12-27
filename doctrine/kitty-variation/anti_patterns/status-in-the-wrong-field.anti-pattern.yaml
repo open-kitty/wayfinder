@@ -1,0 +1,9 @@
+# Kitty Variation doctrine, proposed for Wayfinder (open-kitty/wayfinder#132).
+# Taken from open-kitty/doc-kitty doctrine/kitty-variation/anti_patterns/status-in-the-wrong-field.anti-pattern.yaml at 802de40.
+schema_version: "1.0"
+id: status-in-the-wrong-field
+title: Status in the wrong field
+description: Recording an ADR decision (`Accepted`) in `doc_status`, or a document lifecycle in the ADR body. `doc_status` is the document; `## Status` is the decision.
+severity: smell
+bad_example: "An ADR with `doc_status: Accepted` in its frontmatter."
+good_example: "An ADR with `doc_status: active` in its frontmatter and `Accepted` under `## Status`."
