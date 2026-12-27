@@ -26,7 +26,7 @@
 # status: — workflow state, set by a person (shared)
 - name: "status:triage"
   color: "FBCA04"
-  description: "New, untriaged work (human workflow state)"
+  description: "New, untriaged work; set by the filer or the issue form, removed by triage"
 - name: "status:ready"
   color: "0E8A16"
   description: "Triaged, de-duplicated, no pending decision; ready to pick up"
@@ -46,7 +46,7 @@
   description: "High: next-up stabilization / release-confidence work"
 - name: "priority:P2"
   color: "FBCA04"
-  description: "Planned work; the provisional default (pair with triage:needs-revision when guessed)"
+  description: "Planned work; the provisional default"
 - name: "priority:P3"
   color: "6E7781"
   description: "Backlog / needs reconfirmation"
@@ -84,6 +84,9 @@
 - name: "home:wayfinder"
   color: "5319E7"
   description: "Right home is open-kitty/wayfinder; transfer pending. Remove once moved."
+- name: "home:doc-kitty"
+  color: "5319E7"
+  description: "Right home is open-kitty/doc-kitty; transfer pending. Remove once moved."
 
 # lifecycle (shared)
 - name: "follow-up"
