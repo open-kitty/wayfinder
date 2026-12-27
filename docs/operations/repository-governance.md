@@ -275,9 +275,9 @@ npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md
 
 **Wayfinder follows the label taxonomy the ecosystem's repositories share.**
 That taxonomy is defined in Core's tracker guide, not here:
-[Managing the Issue Tracker](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy) (evidence:
+[Managing the Issue Tracker](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#label-taxonomy) (evidence:
 open-kitty/spec-kitty, `docs/development/how-to/manage-issue-tracker.md`, at
-`fc3e5231`). The guide states Core's convention for each label; where its
+`f05fa296`). The guide states Core's convention for each label; where its
 text is about Core's code or release train, it does not apply here.
 
 *Basis.* The Operator ruled on 22 December 2026 that the shared taxonomy
@@ -291,12 +291,12 @@ What Wayfinder takes from the shared taxonomy:
 
 | | In Wayfinder | Defined in the guide under |
 |---|---|---|
-| Kind | The **native GitHub issue type**, set by the [issue forms](#issue-forms). No label carries kind; the `type:` family is retired | [Native type is the kind carrier](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#native-type-is-the-kind-carrier) |
-| Workflow state | `status:triage`, `status:ready`, `status:blocked`, `status:deferred` | [Issue workflow-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#issue-workflow-state-labels) |
-| Priority | `priority:P0` to `priority:P3`. Core's meaning of P0 on a `Bug`, a release-blocking defect, does not arise here: Wayfinder releases nothing | [Priority](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#priority-and-what-makes-a-p0) |
-| Triage state | Four of the shared `triage:*` labels, at most one at a time: `triage:needs-decision`, `triage:maybe-duplicate`, `triage:needs-revision`, `triage:stale` | [Triage-state labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#triage-state-labels--transient-hygiene-state-not-classification) |
-| A pending move | `home:core`, `home:charter`, `home:open-packs`, `home:events`, `home:wayfinder`, `home:doc-kitty` | [File an issue in the repository that owns the concern](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#file-an-issue-in-the-repository-that-owns-the-concern) |
-| Follow-up | `follow-up` | [Lifecycle and community labels](https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#lifecycle--community-labels) |
+| Kind | The **native GitHub issue type**, set by the [issue forms](#issue-forms). No label carries kind; the `type:` family is retired | [Native type is the kind carrier](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#native-type-is-the-kind-carrier) |
+| Workflow state | `status:triage`, `status:ready`, `status:blocked`, `status:deferred` | [Issue workflow-state labels](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#issue-workflow-state-labels) |
+| Priority | `priority:P0` to `priority:P3`. Core's meaning of P0 on a `Bug`, a release-blocking defect, does not arise here: Wayfinder releases nothing | [Priority](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#priority-and-what-makes-a-p0) |
+| Triage state | Four of the shared `triage:*` labels, at most one at a time: `triage:needs-decision`, `triage:maybe-duplicate`, `triage:needs-revision`, `triage:stale` | [Triage-state labels](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#triage-state-labels--transient-hygiene-state-not-classification) |
+| A pending move | `home:core`, `home:charter`, `home:open-packs`, `home:events`, `home:wayfinder`, `home:doc-kitty` | [File an issue in the repository that owns the concern](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#file-an-issue-in-the-repository-that-owns-the-concern) |
+| Follow-up | `follow-up` | [Lifecycle and community labels](https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#lifecycle--community-labels) |
 
 **The `triage:` set is trimmed.** By the Operator's decision, Wayfinder keeps
 only the `triage:*` labels that apply to it. Which those are was left to the

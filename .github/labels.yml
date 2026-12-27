@@ -14,7 +14,7 @@
 # `follow-up` are the label taxonomy shared by the ecosystem's repositories. Their
 # names, colours and descriptions here are Core's, and their meanings are defined
 # in Core's tracker guide, not here:
-# https://github.com/open-kitty/spec-kitty/blob/fc3e5231/docs/development/how-to/manage-issue-tracker.md#label-taxonomy
+# https://github.com/open-kitty/spec-kitty/blob/f05fa296/docs/development/how-to/manage-issue-tracker.md#label-taxonomy
 # What an issue *is* (its kind) is its native GitHub issue type, set by the issue
 # forms; no label carries it. The area:, needs: and impact: families are
 # Wayfinder's own. See docs/operations/repository-governance.md#labels; the
