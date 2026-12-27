@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-27T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-27 | [Relicensing the core tools under the EUPL: the Operator's decisions](./operator-decision-2026-12-27-eupl-licensing.md) | Given first-hand in the lander's question dialog while landing open-kitty/.github pull request 11: Spec Kitty core, Charter, Events and Doc Kitty move from MIT to EUPL-1.2 or later, decided by consent in circle; Open Packs stays MIT; licensor "Open Kitty Community and contributors"; contributions under DCO 1.1; an output exception for files the tools put in users' projects, its wording not yet decided; the objective, verbatim. No relicensing has merged |
 | 2026-12-26 | [Delivery and preservation: the Architect's guidance](./architect-guidance-2026-12-26-delivery-and-preservation.md) | Confirmed first-hand, with the guidance pasted by the Operator: reduce scope, not engineering quality; historical availability is not a maintenance obligation; breaking changes are acceptable, broken software is not; Events 13 as the illustration |
 | 2026-12-26 | [Events 13.0.0 as a full architectural cut: the Architect's ruling](./architect-ruling-2026-12-26-events-full-cut.md) | Chosen first-hand in the Events session, relayed by its implementer, and confirmed first-hand in the recording session: Java services as Events' sole implementation behind authoritative OpenAPI contracts; the Python Events domain package retired; the status fold's relocation into Core rejected; Events serves factual projections ("Projections, not judgement"); compatibility is not an objective |
 | 2026-12-26 | [Operation Ghost Town: the Architect's dispositions](./architect-disposition-2026-12-26-ghost-town.md) | Relayed by the Root Dispatcher and confirmed first-hand, as worded: the hosted SaaS product, Team Kitty and Zeitgeist-specific infrastructure retired from the maintained Events ecosystem before 13.0.0; Events stays a recorder with no obligations to discontinued hosted products; persistence service-owned and configurable; `project_uuid` retained |

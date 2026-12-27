@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-27T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -70,6 +70,7 @@ related:
   - context/architect-rulings-2026-12-25-events-write-contract
   - context/architect-direction-2026-12-25-architectural-affordances
   - context/operator-evaluation-2026-12-25-ecosystem-curation
+  - context/operator-decision-2026-12-27-eupl-licensing
   - context/architect-disposition-2026-12-24-front-door-ii
   - context/architect-direction-2026-12-22-charter-supplies-the-definition
   - context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api
@@ -254,6 +255,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Event Horizon: intended architecture, as relayed](./architect-disposition-2026-12-17-event-horizon-intended-architecture.md), 2026-12-17 | The Architect, by the operator's confirmation; the relayed text names a commissioning authority and a navigator as its authors | Two messages relayed by a dispatching agent session, the first a transcription of a two-page PDF the operator holds, which the recording session has not seen; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations and headings |
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
 | [Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed](./architect-commission-2026-12-23-afterimage-retirement.md), 2026-12-23 | The Architect and the Operator, as the commission gives its authorisation | Given to the Root Dispatcher and relayed by it as verbatim to the Operation Afterimage session, which wrote the record; text as relayed in a literal block (SHA-256 of the recorded text stated; no original hash); the Architect confirmed the dispositions first-hand in the landing session of pull request 145 |
+| [Relicensing the core tools under the EUPL: the Operator's decisions of 27 December 2026](./operator-decision-2026-12-27-eupl-licensing.md), 2026-12-27 | The Operator, first-hand; not an approval of any page | Given in the question dialog of the Custodian Lab lander while it landed open-kitty/.github pull request 11, and written in the same session; questions and answers quoted in a literal block (SHA-256 stated), one HTML entity normalised |
 | [Delivery and preservation: the Architect's guidance of 26 December 2026](./architect-guidance-2026-12-26-delivery-and-preservation.md), 2026-12-26 | The Architect, confirming first-hand | Three principles relayed by the Root Dispatcher and confirmed first-hand, as worded; the full guidance pasted by the Operator first-hand in the recording session, kept as received (SHA-256 stated) |
 | [Events 13.0.0 as a full architectural cut: the Architect's ruling of 26 December 2026](./architect-ruling-2026-12-26-events-full-cut.md), 2026-12-26 | The Architect, confirming first-hand | Chosen in the Events implementer's session and relayed by its implementer; the Operator confirmed a summary of it first-hand in the recording session, with an answer on projections; Events' ADR-0011, a statement of it in excerpts, confirmed first-hand as faithful later the same day; quoted in literal blocks |
 | [Operation Ghost Town: the Architect's dispositions of 26 December 2026](./architect-disposition-2026-12-26-ghost-town.md), 2026-12-26 | The Architect, confirming first-hand | Relayed by the Root Dispatcher; the Operator confirmed them first-hand, as worded, in the recording session; the confirmation is quoted in a literal block |
