@@ -5,7 +5,7 @@ doc_status: active
 updated: 2026-12-28T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-28T16:02:05Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -14,6 +14,7 @@ related:
     note: Repository mechanics carry the approval act; they never replace it.
   - plans/open-decisions
   - context/operator-answers-2026-12-22-wayfinder-labels
+  - context/architect-decisions-2026-12-28-required-review-and-merge-authority
 ---
 
 # Repository governance
@@ -65,6 +66,16 @@ types above are in force, and `docs-validate` is the one required status check
 section 5) and will arrange for it to be added to the ruleset. Not applied as of 2026-12-28 (checked against the live rules for `main`). Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
+**The required review and the bypass.** The Architect decided on 28 December
+2026 to keep one required approving review and the bypass, and to accept the
+bypass as routine ([decision](../context/architect-decisions-2026-12-28-required-review-and-merge-authority.md), on
+[#11](https://github.com/open-kitty/wayfinder/issues/11)). The Architect
+authors most pull requests and cannot approve his own, so a merge goes through
+the pull-request-only bypass. That is the accepted way to land, not a lapse:
+under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+the approval act is the Architect's direct confirmation, given with the
+lander's opposed review, and the GitHub review is not.
+
 ## CODEOWNERS
 
 [`.github/CODEOWNERS`](https://github.com/open-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists `@stijn-dejongh` for the
@@ -96,14 +107,16 @@ although the two should be kept consistent.
 | Who | Authority | Limits |
 |---|---|---|
 | The Architect (the holder named in [CODEOWNERS](#codeowners)) | Ratifies architectural knowledge (ADR-0001). May instruct merges. | None beyond the ruleset |
-| Authorised human maintainers | May instruct merges, including content that carries an approval marker, once the Architect has given and recorded the approval | Permission to merge confers no authority to approve architectural content. **None are recorded yet** (see below). |
+| Authorised human maintainers | May instruct merges, including content that carries an approval marker, once the Architect has given and recorded the approval | Permission to merge confers no authority to approve architectural content. **None are appointed yet** (see below). |
 
 Agents may merge only on the explicit instruction of someone listed here, and
 record where that instruction was given.
 
-**Not yet recorded.** The Architect will allocate these responsibilities when
-appropriate. Until a name is recorded here, only the Architect can instruct
-merges.
+**None appointed yet.** The Architect decided on 28 December 2026 that no
+maintainers are appointed for now, and that the question is revisited when the
+community circle forms ([decision](../context/architect-decisions-2026-12-28-required-review-and-merge-authority.md), on
+[#12](https://github.com/open-kitty/wayfinder/issues/12)). Until a name is
+recorded here, only the Architect can instruct merges.
 
 **Technical permissions, as observed on 2026-12-05** (read-only API, team
 level; team members are not visible to the session that recorded this):
