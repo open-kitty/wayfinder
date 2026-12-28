@@ -2,7 +2,7 @@
 title: "Operation Cartographer's Compass: conceptual agreements of 14 December 2026"
 description: "The commission of 2026-12-14: Principle as first-class, Creed and Charter, Charter's boundary, organisational authority, decision moments, higher-level coordination."
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [direction, source-record, commission, principle, creed, charter, authority, coordination, responsibility-boundaries]
@@ -17,6 +17,7 @@ related:
   - context/architect-direction-2026-12-09-organisational-domain
   - context/glossary
   - plans/open-decisions
+  - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
 ---
 
 # Operation Cartographer's Compass: conceptual agreements of 14 December 2026
@@ -85,6 +86,23 @@ related:
 > conceptual direction and leaves representation, relationship vocabulary
 > and schema undecided in its own words. The order in which the two were
 > given was not stated to the session that prepared this page.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). Section 10 of
+> the closeout decisions of 14 December 2026, headed "Q10 — Cartographer's
+> interpretations", says: "Apply the following corrections:", and lists
+> five. See [Closeout decisions on First Contact and
+> Parallax](./architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md).
+> This note is a pointer; the record above is unchanged.
 
 **Commissioned by:** The Architect
 **Architectural liaison:** [the Architect's delegate]

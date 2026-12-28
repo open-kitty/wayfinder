@@ -2,7 +2,7 @@
 title: "Capability before integration (architectural debrief)"
 description: "An adviser's architectural debrief of 2026-12-12 relaying the Architect's clarification: purpose, the library analogy, technical direction, evolution and integration."
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, debrief, enlightened-kitty, charter, integration, library-analogy]
@@ -13,6 +13,7 @@ related:
   - context/architect-direction-2026-12-12-operation-enlightened-kitty
   - context/operational-debrief-2026-12-12-recover-the-purpose
   - context/architect-authorisation-2026-12-12-enlightened-kitty-i1
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 ---
 
 # Capability before integration (architectural debrief)
@@ -45,6 +46,24 @@ related:
 > of 12 December
 > 2026](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md)
 > and the rulings it summarises.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
+
+> [!NOTE]
+> **Related later record** (pointer added on 28 December 2026). Answer 7 of
+> the Keystone reconciliation answers of 21 December 2026 marks the
+> roadmap's wording "Capability before integration, while Charter is
+> unwired" superseded; it does not name this debrief. See [Operation
+> Keystone reconciliation: the Architect's answers of 21 December
+> 2026](./architect-answers-2026-12-21-keystone-reconciliation.md). This
+> note is a pointer; the record above is unchanged.
 
 ## Wayfinder — Capability before integration
 

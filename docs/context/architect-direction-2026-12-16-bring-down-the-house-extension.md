@@ -2,7 +2,7 @@
 title: "Operation Bring Down the House: experimental extension"
 description: "The operator's extension of 2026-12-16: a Charter-enabled experiment, three agreed decisions (D-1, D-3, D-10) and a prospective direction for release 4.0.0."
 doc_status: draft
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [direction, source-record, core, charter, release, bring-down-the-house]
@@ -12,6 +12,7 @@ related:
   - context/founding-sources
   - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
+  - context/architect-correction-2026-12-16-bring-down-the-house-d1
 ---
 
 # Operation Bring Down the House: experimental extension
@@ -42,6 +43,14 @@ related:
 > the findings as first written. "#8257" is Core pull request 8257
 > (First Contact). This page ratifies nothing, changes no status and is not
 > edited to track later decisions.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). A correction
+> given the same day says: "D-1 is not accepted as currently formulated."
+> and "Mission Types are not intrinsically Core's responsibility." See
+> [Operation Bring Down the House: architectural correction to
+> D-1](./architect-correction-2026-12-16-bring-down-the-house-d1.md). This
+> note is a pointer; the record above is unchanged.
 
 Operation Bring Down the House — Experimental extension
 

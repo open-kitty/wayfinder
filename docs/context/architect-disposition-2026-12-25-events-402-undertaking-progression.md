@@ -2,7 +2,7 @@
 title: "Events 402, undertaking progression and record ownership: the disposition of 25 December 2026"
 description: "An undertaking's own recorded progression, its representation, record ownership and durability, applicable definitions, Events' responsibilities and the ledger location."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, events, progression, mission-level, record]
@@ -13,6 +13,8 @@ related:
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - adr/0008-operational-coordination-decides-transitions-and-events-records-them
   - plans/open-decisions
+  - context/architect-rulings-2026-12-25-events-persistence-and-continuity
+  - context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence
 ---
 
 # Events 402, undertaking progression and record ownership: the disposition of 25 December 2026
@@ -37,8 +39,7 @@ related:
 > **Standing.** The Architect's direction, given first-hand in the recording
 > session by the Operator, who also holds the Architect role, with the
 > Navigator. It applies from the moment it is given
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2). It accepts no decision record and approves no page. Not edited to
+> ([glossary](./glossary.md#authority-and-architectural-knowledge)). It accepts no decision record and approves no page. Not edited to
 > track later decisions.
 >
 > **How it reads with the rulings of the same day.** The four
@@ -58,6 +59,18 @@ related:
 > and [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md)
 > §3, which it extends to every scope. It asks that the worklist be
 > reconciled with it; that is done apart from this record.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). The later
+> rulings of 25 December 2026 on checkout independence supersede "the
+> committed-file placement and Core status Git publication aspects" of
+> section C of this disposition, and the "caller-supplied physical ledger
+> location in that disposition's section F"; the persistence and continuity
+> rulings of the same day name "disposition F" and "disposition C2" among the
+> records they supersede. See
+> [Events persistence and checkout independence](./architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md)
+> and [Events persistence and continuity](./architect-rulings-2026-12-25-events-persistence-and-continuity.md).
+> This note is a pointer; the record above is unchanged.
 
 ## The disposition, as received
 

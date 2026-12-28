@@ -2,7 +2,7 @@
 title: Operation Charter Cartography commission
 description: The Architect's commission of 2026-12-08 to formalise the architectural approach, research hypotheses, terminology and Charter domain design in Wayfinder.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter, research, terminology, evolutionary-assessment]
@@ -12,6 +12,7 @@ related:
   - context/founding-sources
   - architecture/domain/charter-domain
   - plans/research-programme
+  - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
 ---
 
 # Operation Charter Cartography commission
@@ -30,6 +31,14 @@ related:
 > extent necessary…" followed that list in the message; it is set as its own
 > paragraph, because under "Do not" it would invert its sense.
 > This page ratifies nothing and is not edited to track later decisions.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). Section 9 of
+> the closeout decisions of 14 December 2026 says: "The current Charter
+> definition supersedes the narrower 8 December definition." See [Closeout
+> decisions on First Contact and
+> Parallax](./architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md).
+> This note is a pointer; the record above is unchanged.
 
 ## Operation Charter Cartography
 

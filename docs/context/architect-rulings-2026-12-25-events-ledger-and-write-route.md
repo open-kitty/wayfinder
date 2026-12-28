@@ -2,7 +2,7 @@
 title: "The Events ledger and the write route: the Architect's rulings of 25 December 2026"
 description: "Events is a simple ledger; every row carries its definition; the caller names the ledger location; once a route exists, Core writes Mission-level rows only through it."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, record, write-service, mission-level]
@@ -13,6 +13,7 @@ related:
   - adr/0008-operational-coordination-decides-transitions-and-events-records-them
   - context/architect-answers-2026-12-24-events-13
   - plans/open-decisions
+  - context/architect-rulings-2026-12-25-events-persistence-and-continuity
 ---
 
 # The Events ledger and the write route: the Architect's rulings of 25 December 2026
@@ -44,6 +45,18 @@ related:
 > [who owns step position](../plans/open-decisions.md#who-owns-step-position)
 > and
 > [the Events write port](../plans/open-decisions.md#the-events-write-port-and-cores-append-module).
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). Asked which
+> earlier records the persistence and continuity rulings of 25 December 2026
+> supersede, among them "(a) ruling 3 of 25 Dec, 'The caller names the
+> ledger location'" and "(b) the confirmed 23 Dec ruling, 'authoritative
+> Mission progression belongs in the committed mission-events.jsonl'", the
+> Operator answered: "(a) caller-named location, (b) committed
+> mission-events, (c) configured root". See [Events persistence and
+> continuity: the Architect's rulings of 25 December
+> 2026](./architect-rulings-2026-12-25-events-persistence-and-continuity.md).
+> This note is a pointer; the record above is unchanged.
 
 ## The rulings, as relayed
 

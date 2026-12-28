@@ -2,7 +2,7 @@
 title: "Forward Bearings: operational and architectural dispositions, as relayed"
 description: 'Dispositions of 2026-12-20 headed "Authority: Operator / Architect": Core 4.0.0 qualification, release commitments, the interview, RC9 findings, review independence.'
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, forward-bearings, release, charter, core, review]
@@ -14,6 +14,7 @@ related:
   - adr/0007-core-executes-work-and-consumes-established-governance
   - adr/0011-product-composition-provisioning-and-the-core-4-0-0-boundary
   - plans/open-decisions
+  - context/architect-direction-2026-12-20-canary-mutation-signal
 ---
 
 # Forward Bearings: operational and architectural dispositions, as relayed
@@ -48,6 +49,14 @@ related:
 >   and 4.
 > - Section 8 asks for the correction of stale release descriptions.
 > - Section 9 states how review independence is to be assessed.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). The Operation
+> Canary disposition of the same day records that its "Items 1 and 3
+> supersede item 6" of these dispositions "on cadence and on storage". See
+> [Operation Canary: the Operator's disposition, as
+> relayed](./architect-direction-2026-12-20-canary-mutation-signal.md). This
+> note is a pointer; the record above is unchanged.
 
 <!-- disposition: begin -->
 Forward Bearings — Operational and architectural dispositions

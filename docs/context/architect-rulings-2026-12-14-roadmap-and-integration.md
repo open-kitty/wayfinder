@@ -2,7 +2,7 @@
 title: "Rulings on the roadmap and the Charter integration undertaking"
 description: "The Architect's rulings of 2026-12-14 on six recommendations: release gate, integration undertaking, first consumer, baseline, boundaries, domain refinement."
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, roadmap, charter, integration]
@@ -14,6 +14,8 @@ related:
   - plans/roadmap
   - plans/charter-integration-dependencies
   - plans/open-decisions
+  - context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout
+  - context/architect-answers-2026-12-21-keystone-reconciliation
 ---
 
 # Rulings on the roadmap and the Charter integration undertaking
@@ -48,6 +50,21 @@ related:
 > remains independent, Events integration remains deferred, and no
 > publication authority is implied. Specific ownership decisions and the
 > outstanding domain proposals are not ratified.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). Section 3 of
+> the closeout decisions of 14 December 2026, headed "Q3 — Supersession of
+> R-3", says: "Explicitly supersede the earlier offering-read-first
+> increment." Its section 1 says: "Reconcile R-2, Decision B, the roadmap
+> and #768 accordingly." Answer 9 of the Keystone reconciliation answers of
+> 21 December 2026, asked of "the roadmap R-1 heading of 14 Dec ('The Legacy
+> release and the successor integration are distinct undertakings')" whether
+> it is superseded, answers: "Yes, superseded". See [Closeout decisions on
+> First Contact and
+> Parallax](./architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md)
+> and [Operation Keystone reconciliation: the Architect's answers of 21
+> December 2026](./architect-answers-2026-12-21-keystone-reconciliation.md).
+> This note is a pointer; the record above is unchanged.
 
 ## The disposition
 

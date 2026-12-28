@@ -2,7 +2,7 @@
 title: Revised rulings on the afternoon decision sheet and the E7 journeys
 description: "The Architect's revised rulings of 2026-12-12: development posture, A1 and N1 to N3 revised, the E7 journey analysis, qualification and the governing purpose."
 doc_status: draft
-updated: 2026-12-12T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, applicability, journeys, integration]
@@ -13,6 +13,7 @@ related:
   - context/architect-rulings-2026-12-12-afternoon-decision-sheet
   - context/architect-direction-2026-12-12-operation-enlightened-kitty
   - context/architect-authorisation-2026-12-12-enlightened-kitty-i1
+  - context/architect-rulings-2026-12-14-roadmap-and-integration
 ---
 
 # Revised rulings on the afternoon decision sheet and the E7 journeys
@@ -48,6 +49,14 @@ related:
 > values, Creeds and principles; intellectual recovery; integration
 > preparation, with N1 to N3 revised; direction on the E7 journey analysis
 > (J1 to J12); weaknesses and qualification; and the governing purpose.
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). The follow-up
+> on R-2 in the rulings of 14 December 2026 says: "The 12 December ruling
+> "Do not commission Core integration yet" is superseded." See [Rulings on
+> the roadmap and the Charter integration
+> undertaking](./architect-rulings-2026-12-14-roadmap-and-integration.md).
+> This note is a pointer; the record above is unchanged.
 
 ## Architectural response — Afternoon decision sheet and E7 journey analysis
 
