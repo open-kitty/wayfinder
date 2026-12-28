@@ -139,6 +139,35 @@ architecture retires; it is not a model for an interface that reads the
 record
 ([an interface built on the record and Charter](./logical-architecture.md#an-interface-built-on-the-record-and-charter)).
 
+*Note, 27 December 2026.* The three folds described above are gone in Events
+13.0.0. One fold in `service/domain-model` serves both services, and the
+Python package is retired
+(`open-kitty/spec-kitty-events` [`COMPATIBILITY.md`](https://github.com/open-kitty/spec-kitty-events/blob/f141778e/COMPATIBILITY.md)
+at `f141778e`, section `13.0.0`; evidence). The paragraph above is kept as the
+record of the divergence.
+
+*Evidence, 27 December 2026: CloudEvents as a convention of the contract*
+(`open-kitty/spec-kitty-events` at `f141778e`:
+[`docs/adr/0001-cloudevents-envelope.md`](https://github.com/open-kitty/spec-kitty-events/blob/f141778e/docs/adr/0001-cloudevents-envelope.md),
+amended 2026-12-27, and `contracts/cloudevents/`, read first-hand; evidence,
+not intent).
+- **The convention stays, its machinery goes.** Events keeps CloudEvents 1.0
+  as a convention of its contract. No route of the services speaks
+  CloudEvents. The Python and Java upcasters, the Java binding and the
+  upcast corpus are deleted.
+- **One definition per row.** The envelope schema and a hand-written
+  registry, one entry per stored row form, live in `contracts/cloudevents/`.
+  Each entry refers to the OpenAPI stored-row schema, so a row has one
+  definition.
+- **Ordering attributes dropped.** `lamportclock` and `nodeid` go with the
+  total order they served. Record order is the minted `event_id` ("Drop
+  them", the Operator's ruling Q-17 of 27 December 2026, relayed).
+- **No known consumer.** Core emits no CloudEvents, and no consumer of the
+  convention is known.
+
+[ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md) is not
+edited.
+
 Worth keeping from the incumbent, by the
 [research disposition](../context/architect-disposition-2026-12-17-event-horizon.md):
 "configurable Mission step sequences, definition freezing and hashing,

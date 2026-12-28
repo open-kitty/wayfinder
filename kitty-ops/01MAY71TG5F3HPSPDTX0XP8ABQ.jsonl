@@ -1,0 +1,3 @@
+{"event": "started", "invocation_id": "01MAY71TG5F3HPSPDTX0XP8ABQ", "profile_id": "curator-carla", "action": "classify", "request_text": "Land the Events 13.0.0 full-cut evidence notes in Wayfinder (four drafts from the Events implementer)", "actor": "claude", "mode_of_work": "task_execution", "governance_context_hash": "5990c5a07ba8626d", "governance_context_available": true, "started_at": "2026-12-28T11:37:27.444551+00:00"}
+{"event": "completed", "invocation_id": "01MAY71TG5F3HPSPDTX0XP8ABQ", "completed_at": "2026-12-28T11:40:55.957443+00:00", "outcome": "done", "closed_by": "agent"}
+{"event": "artifact_link", "invocation_id": "01MAY71TG5F3HPSPDTX0XP8ABQ", "at": "2026-12-28T11:40:55.964445+00:00", "kind": "artifact", "ref": "docs/plans/open-decisions.md"}

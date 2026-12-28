@@ -2,7 +2,7 @@
 title: "ADR-0008: Operational coordination decides transitions; Events records them"
 description: "Proposed - lifecycle definitions are executable; operational coordination interprets them and decides transitions; Events records without adjudicating."
 doc_status: draft
-updated: 2026-12-24T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: ADR
 kind: ADR
 tags: [lifecycle, transition-authority, events, core, charter, open-packs, mission-type, authority]
@@ -164,6 +164,17 @@ does:
 > implementer and not verified from here. This note was added on the
 > Architect's instruction, given in the same confirmation; it decides
 > nothing further and the record stays Proposed.
+
+> [!NOTE]
+> **Note, 28 December 2026.** Events 13.0.0 realises section 3's "ordering"
+> and "record-level continuity" without naming any lifecycle. The record order
+> is the `event_id` the write service mints. Continuity compares a
+> transition's source with the state the history established
+> ([decisions and operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record),
+> evidence of 27 December 2026). The text below is left as drafted. This note
+> was added on the Architect's instruction, given first-hand in the landing
+> session on 28 December 2026. It decides nothing and accepts nothing, and the
+> record stays Proposed.
 
 ## Context
 
