@@ -2620,18 +2620,28 @@ Sources: the [roadmap](./roadmap.md); the
 
 ### Approval in Wayfinder beyond ADR-0001
 
-**Decision required.** Five points
+**Decision required, in part.** Five points
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-leaves open; the last is since decided:
+leaves open; three are since decided, and one in part:
 
 - whether one entry of a register page can be approved while others stay
-  candidates, and how that is marked;
+  candidates, and how that is marked. **Decided in part** on 28 December
+  2026: a page may be `active` while it explicitly marks some of its own
+  statements *Candidate*; approval covers its Decided and unmarked text and
+  the statement that X is Candidate, not X, and every later edit needs
+  re-approval ([approvals of 28 December 2026](../context/architect-approvals-2026-12-28-curation-pass.md)). How a single register entry is approved on its
+  own stays open;
 - whether the Architect can delegate approval, and how the role is handed
   over;
 - which pages that hold no architectural knowledge may be `active`, and
-  by what act;
+  by what act. **Decided** on 28 December 2026: source records, changelog
+  entries, hubs and operations pages may be `active` by the act of §2; on a
+  source record or a changelog entry the `verified` stamp means "checked as
+  a faithful record", not architectural approval; a never-approved page may
+  be retired directly ([approvals of 28 December 2026](../context/architect-approvals-2026-12-28-curation-pass.md));
 - whether a document status of its own would serve better than `active`
-  with a stamp;
+  with a stamp. **Decided** on 28 December 2026: no; a `record` status was
+  offered and not chosen ([approvals of 28 December 2026](../context/architect-approvals-2026-12-28-curation-pass.md));
 - whether a confirmation given to the session that lands a pull request,
   and recorded by it, meets §2's requirement that the markers be
   "authored or explicitly confirmed by the Architect in the pull request
@@ -2646,8 +2656,8 @@ Architect confirmed on 19 December 2026, in the landing session, that the
 ruling is theirs and standing; it is now recorded
 ([ruling of 18 December 2026](../context/architect-ruling-2026-12-18-landing-confirmation.md)).
 
-**Why it matters.** Every page of the reference is a draft. When the
-Architect begins to approve, the unit of approval decides how much can be
+**Why it matters.** Most pages of the reference are drafts. As the
+Architect approves, the unit of approval decides how much can be
 approved at once.
 
 **Recommendation.** None. It is a decision about the Architect's own
