@@ -57,7 +57,7 @@ request's own description is a claim, marked *stated*.
 | 40 of 60 re-records were not required | **Confirmed** ([record](../../context/core-s1b-alpha-questions-2026-12-28.md)), for analysis-staleness records. |
 | #181, #182 and #183 conflicted on shared hubs | **Consistent.** All three changed the changelog hub, the Context hub, the source records and the navigation. |
 | Work ordered too early needed #184 (Lab) | **Consistent.** #184 brought a design article into line with research that landed after it. This is an ordering cost, not a file conflict: the commission's summary, which put it down to shared hubs, was wrong. |
-| Wayfinder's required review is bypassed on every pull request (Lab) | **Confirmed** for eight merged ones: no GitHub review, and an Operator-confirmed bypass recorded on each. The Architect's answer on [#11](https://github.com/open-kitty/wayfinder/issues/11), "Keep 1 and the bypass", is recorded in [pull request 189](https://github.com/open-kitty/wayfinder/pull/189). |
+| Wayfinder's required review is bypassed on every pull request (Lab) | **Confirmed** for eight merged ones: no GitHub review, and an Operator-confirmed bypass recorded on each. The Architect's answer on [#11](https://github.com/open-kitty/wayfinder/issues/11), "Keep 1 and the bypass", is [recorded here](../../context/architect-decisions-2026-12-28-required-review-and-merge-authority.md). |
 | Permission to retire checks is in Core's contributor guide and DIRECTIVE_056 | **Half confirmed.** The guide says "Retire completion checks". The direction behind the directive keeps mandatory checks in force until changed; reading it as a permission to retire is interpretation. |
 
 **Contrary evidence, from the accounts themselves.** The Lab reports that
@@ -144,4 +144,6 @@ the accounts had not made, left out the Lab's evidence against limiting
 parallel work, missed Open Packs' existing procedure, misread an earlier
 study, and gave both dispatchers a proposal only one had made. The session
 corrected all of these, and had the states of six Core pull requests read
-again: none had merged.
+again: none had merged. A second pass by the same reviewer also covered the
+[deferred requirements](../../plans/open-decisions.md#shared-operational-context-and-authority)
+and corrected how that entry stated decided architecture.

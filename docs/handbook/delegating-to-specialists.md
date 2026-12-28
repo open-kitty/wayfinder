@@ -134,7 +134,7 @@ They keep the arrangement productive rather than busy:
     needs. A shorter queue is not the goal.
 
   This is judgement, not a limit on work in progress, a schedule or a measure.
-  The Architect endorsed it as a trial, as relayed
+  The Architect endorsed it as a trial
   ([source record](../context/architect-disposition-2026-12-28-constraint-aware-delivery.md));
   it draws on Drum-Buffer-Rope, explained there. The reusable operating rules
   for dispatching sessions stay in Open Packs, whose
