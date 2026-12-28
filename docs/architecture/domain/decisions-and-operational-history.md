@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -510,6 +510,41 @@ disagreeing duplicate keeps its canonical-minimum row; and no row is
 exempt, `force` and `migration:` rows included. They are evidence of one
 realisation; the questions above stay open. The write service is "recorder
 only" ([the Architect's answers on Events 13](../../context/architect-answers-2026-12-24-events-13.md)).
+
+*Evidence, 27 December 2026* (`open-kitty/spec-kitty-events` at `f141778e`:
+Events ADR-0012 and
+[`docs/architecture/ordering-and-reduction.md`](https://github.com/open-kitty/spec-kitty-events/blob/f141778e/docs/architecture/ordering-and-reduction.md),
+read first-hand; evidence of one realisation, not intent). Events 13.0.0
+settles the record-level semantics of the four cases above, and states them
+in its contract. It no longer chooses a canonical-minimum row, as the
+24 December evidence above reports.
+- **Established order.** The record order is the order in which the write
+  service received the rows: a ULID `event_id` it mints above every id the
+  ledger holds.
+  - `at` is when the writer says the fact occurred. It orders nothing and is
+    compared with no clock.
+  - `sent_at` is the client's claim of when it sent the write, and no
+    projection uses it.
+  - No line position is served.
+- **A missing predecessor.** A transition whose source is not the state the
+  history established is refused by the write service. A ledger line that
+  holds one is reported as discontinuous and not applied.
+- **A duplicate.** Lines that share an `event_id` and are byte-equal in
+  their RFC 8785 form are one fact, folded once.
+- **Competing writes.** Lines that share an `event_id` and differ are none
+  of them applied, and none is chosen by its position. They are reported,
+  and the projection they touch is marked. Of two moves from the same state
+  with different ids, the write service refuses the second as discontinuous
+  (Events ADR-0012, F3, with the per-ledger lock of Events ADR-0010).
+- **Historical recovery.** Events builds none: no migration, no upcaster,
+  and Core does not seed.
+
+The projections Events serves are folded from those rows and judge nothing,
+as "Projections, not judgement" has it. They cover a work package's state,
+last transition, recorded review result, claims and subtasks, and a
+Mission's counts and position. Whether these choices answer the open item is
+the Architect's to say. The rulings behind them are relayed from the Events
+session and recorded in its Mission specification.
 
 *Since 25 December 2026* (**Decided**,
 [disposition of Events 402](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), section E, and the

@@ -544,6 +544,27 @@ answered ([disposition of Events 402](../context/architect-disposition-2026-12-2
    are superseded. Generated clients are the default, and custom clients are
    still permitted. On "no state logic or calculated state", see the same
    record: "Projections, not judgement".
+   *Evidence, 27 December 2026.* Events 13.0.0 carries out the cut as
+   follows (`open-kitty/spec-kitty-events` at `f141778e`, the merge of #443,
+   read first-hand; evidence, not intent):
+   - **The Python package is deleted**, with its models, schemas,
+     conformance gate, reducers, upcasters and the Java binding
+     ([`COMPATIBILITY.md`](https://github.com/open-kitty/spec-kitty-events/blob/f141778e/COMPATIBILITY.md), section `13.0.0`; Events
+     ADR-0011).
+   - **The contracts** are three OpenAPI modules under `contracts/`:
+     `mission-write`, `mission-status` and `service-launch`.
+   - **One fold for both services.** The two Java services share one line
+     rule and one fold (`LedgerFold`, `service/domain-model`), so the write
+     service's continuity check and the read projections cannot disagree.
+   - **Clients.** Each release ships a generated Python client per module.
+     As relayed, Core writes its own launcher client against
+     `service-launch`, which the permission for custom clients allows.
+   - **Strict clients.** They refuse an unknown member of a closed form, so
+     a member added to a served form waits for a major release ("Adds only
+     in a major", the Operator's ruling of 26 December 2026, relayed).
+
+   So the in-process binding has no Events realisation left: the contract
+   has one realisation, the services, and their clients.
 2. *The append module.* "Retire competing Core append machinery when its
    consumers have transferred and its legitimate guarantees are recovered"
    (E3). The write-side work stays with the Events owner; the session

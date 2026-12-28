@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -534,6 +534,24 @@ and work packages, worktrees and gates obtained only by naming a step
 `implement`. These are observations at those revisions, not intended
 architecture, and a moving lane is not characterised by one pin
 ([observed implementation](../observed-implementation.md#definition-driven-execution-incumbent)).
+
+*Note, 27 December 2026.* Events 13.0.0 no longer applies the incumbent
+mechanisms it carried, and its contract names none of them
+(`open-kitty/spec-kitty-events`
+[`COMPATIBILITY.md`](https://github.com/open-kitty/spec-kitty-events/blob/f141778e/COMPATIBILITY.md) at `f141778e`, "Retired mechanisms
+are not moved to Core"; evidence). They include:
+- an approval lift;
+- review-state behaviour;
+- approval bounds and evidence windows;
+- claim sidecars and special transition rules;
+- cancellation and review-independence assumptions;
+- lane-name keying.
+
+As relayed, the Operator's revision of 26 December 2026 says this "does not
+constitute a commission to reproduce them in Core". A guarantee behind one is
+established first and, where necessary, realised through definition-driven
+execution. A mechanism that merely preserves incumbent methodology is
+retired. Core recorded its own outcome (relayed).
 
 **Still open.** *Since 22 December 2026*, the questions Operation
 Crossroads left, with the handling given for each, are gathered on the

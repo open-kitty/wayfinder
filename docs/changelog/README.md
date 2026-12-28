@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-28 — Events 13.0.0: evidence of the full cut recorded](./2026-12-28-events-13-evidence.md)
 - [2026-12-28 — The undertaking custody design article refined to the research](./2026-12-28-design-article-refined.md)
 - [2026-12-28 — A System Design section and design discussions](./2026-12-28-system-design-section.md)
 - [2026-12-28 — Operation Left Luggage: undertaking custody and execution boundaries](./2026-12-28-operation-left-luggage.md)
