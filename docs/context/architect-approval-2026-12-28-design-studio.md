@@ -81,3 +81,22 @@ Following the first two answers, the session then:
 
 These changes are for the Architect to confirm when the pull request is
 landed.
+
+## Re-approval of one edit, later the same day
+
+After the research commissioned on wayfinder#180 was proposed (pull
+request 183), the session put a further question to the Architect in the
+same dialog, received shortly before 2026-12-28T08:57:47Z, which the article's `verified`
+stamp now carries. The text inside the block hashes to SHA-256
+`da330120440de5fd1a1b655d5f3c5f632fd9e7a76cd25f3842139049810f79c7` (UTF-8, one trailing newline).
+
+```text
+Question (Architect): Architect: the wf#180 research (draft wayfinder#183, Operation Left Luggage) changes the candidate in the design article you just approved in #182. Its findings: 'undertaking custody' is largely the holding part of the Decided work-context concern; mission_id identifies one Mission arrangement, not the Undertaking; refinements R1–R5; an opposed dissent ('no new capability yet'); a first slice as a read-only CLI --json verb before any HTTP. It also puts nine questions to you (§11). Any edit to the approved article needs your re-approval. What now?
+Option chosen: Pointer now, fold later — "Add one 'Research update' note to the approved article in #182, pointing to #183 and its open questions, and re-approve that edit now. Fold in the refinements in a follow-up."
+Answer: Pointer now, fold later
+```
+
+**What was decided.** The article gains one *Research update* note pointing
+to the research and its open questions, re-approved with this answer. The
+refinements are to be folded into the article in a follow-up change, which
+will need approval of its own.
