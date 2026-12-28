@@ -1,8 +1,11 @@
 ---
 title: Sense-making foundation and Charter's deterministic boundary
 description: "The Sense-making meta model kept as a foundation, environmental-forces terms, the direction of 12 December 2026 recorded and reflected, and the stack's research kept."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [sense-making, environmental-forces, charter, research, productivity-stack]

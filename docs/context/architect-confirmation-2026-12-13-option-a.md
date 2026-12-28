@@ -1,8 +1,11 @@
 ---
 title: "Confirmation of Option A on review rejection"
 description: "The Architect's confirmation of 2026-12-13: Option A stands; lifecycle legality, actor authorisation and event admissibility are distinguished."
-doc_status: draft
+doc_status: active
 updated: 2026-12-13T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [confirmation, source-record, lifecycle, review, rejection, events]

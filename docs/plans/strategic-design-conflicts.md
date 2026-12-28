@@ -1,7 +1,7 @@
 ---
 title: Strategic design rulings and remaining uncertainties
 description: The Architect's fourteen rulings on the strategic design conflicts and where each was applied, and a concise account of the substantive uncertainties that remain.
-doc_status: draft
+doc_status: deprecated
 updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning

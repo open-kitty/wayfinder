@@ -1,8 +1,11 @@
 ---
 title: "Rulings on the roadmap and the Charter integration undertaking"
 description: "The Architect's rulings of 2026-12-14 on six recommendations: release gate, integration undertaking, first consumer, baseline, boundaries, domain refinement."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, roadmap, charter, integration]

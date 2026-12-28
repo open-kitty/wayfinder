@@ -1,8 +1,11 @@
 ---
 title: "The senses of \"skill\": answers of 19 December 2026"
 description: "The Architect's answers of 2026-12-19 to S1-S3 on the senses of skill: three coexisting concerns, an invocable entry point, no Spec Kitty-only contract."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, skill, charter, harness]

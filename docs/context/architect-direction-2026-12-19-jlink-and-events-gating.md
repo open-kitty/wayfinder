@@ -1,8 +1,11 @@
 ---
 title: "jlink, and release gating of the Events macOS journey: direction of 19 December 2026, as relayed"
 description: "The operator's two rulings of 19 December 2026: jlink is not reopened; Events keeps its JVM journey qualified and reconsiders macOS release gating against actual platform risks."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, distribution, jvm, jlink, events, macos, release]

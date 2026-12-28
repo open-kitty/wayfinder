@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork: the working files kept"
 description: "The research session's working material for Operation Clockwork, kept beside its pages as files, not pages: the delegates' reports and the texts relayed to the session."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, clockwork, working-files]

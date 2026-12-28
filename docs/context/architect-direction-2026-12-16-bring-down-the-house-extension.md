@@ -1,8 +1,11 @@
 ---
 title: "Operation Bring Down the House: experimental extension"
 description: "The operator's extension of 2026-12-16: a Charter-enabled experiment, three agreed decisions (D-1, D-3, D-10) and a prospective direction for release 4.0.0."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, core, charter, release, bring-down-the-house]

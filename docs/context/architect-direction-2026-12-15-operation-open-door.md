@@ -1,8 +1,11 @@
 ---
 title: "Operation Open Door: commission"
 description: "The Architect's commission of 2026-12-15: Charter provides applicable governance without formal Mission participation; mission types and steps are inputs, not prerequisites."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [commission, source-record, charter, consultation, open-door]

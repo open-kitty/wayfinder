@@ -1,8 +1,11 @@
 ---
 title: Publication, founding sources and the elaboration model
 description: Publication to GitHub Pages, explicit founding source records, the Architect's elaboration model, and governance aligned with the live repository settings.
-doc_status: draft
+doc_status: active
 updated: 2026-11-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [publication, founding-baseline, elaboration]

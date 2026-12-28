@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door: concluded without a Receptionist"
 description: "The further orientation trial recorded, and Front Door's Receptionist investigation concluded without a skill; two worklist referrals lapse and one narrows."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, decisions, front-door, qualification]

@@ -1,8 +1,11 @@
 ---
 title: "Closeout decisions on First Contact and Parallax"
 description: "The decisions of 2026-12-14 approved by the Architect: adoption apart from preparation, R-3 superseded, the Charter definition, five conceptual distinctions, five corrections."
-doc_status: draft
+doc_status: active
 updated: 2026-12-14T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [decisions, source-record, charter, integration, roadmap, first-contact]

@@ -1,8 +1,11 @@
 ---
 title: "The Events ledger and the write route: the Architect's rulings of 25 December 2026"
 description: "Events is a simple ledger; every row carries its definition; the caller names the ledger location; once a route exists, Core writes Mission-level rows only through it."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, record, write-service, mission-level]

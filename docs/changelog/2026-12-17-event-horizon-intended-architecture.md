@@ -1,8 +1,11 @@
 ---
 title: "Event Horizon: the intended architecture for transition authority"
 description: "The agreed design of 17 December adopting options B and C, recorded and reconciled across the domain pages, scenarios, roadmap and worklist."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, core, charter, lifecycle, architecture, plans, research]

@@ -1,8 +1,11 @@
 ---
 title: Preference-driven Charter composition brief
 description: The Architect's assignment of 2026-12-03 to study the preference-driven Charter composition proposal and prepare design-session material, kept as a source record.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, charter, composition, design-proposal]

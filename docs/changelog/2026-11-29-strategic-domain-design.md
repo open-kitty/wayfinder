@@ -1,8 +1,11 @@
 ---
 title: Strategic domain design
 description: The strategic domain proposal set out as candidate views, a canvas template, a seven-step model and a discussion companion, reconciled with the Architect's rulings.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [strategic-design, elaboration, candidate]

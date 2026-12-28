@@ -1,8 +1,11 @@
 ---
 title: "Operation Bring Down the House: research record and proposed ADR-0007"
 description: "Research on removing Core's governance machinery and consuming Charter instead, three source records of 16 December, and ADR-0007 proposed. Nothing is accepted."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, core, charter, adr, source-record, bring-down-the-house]

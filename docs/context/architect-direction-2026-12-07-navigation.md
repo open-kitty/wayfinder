@@ -1,8 +1,11 @@
 ---
 title: Navigation review response and implementation commission
 description: The direction of 2026-12-07 to implement grouped site navigation without moving documents, with answers to eight questions and the validation it requires.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, navigation, documentation]

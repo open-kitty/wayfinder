@@ -1,8 +1,11 @@
 ---
 title: Architectural inception brief
 description: The operator's brief of 2026-11-29 for Wayfinder's architectural inception, with the repository conventions that accompanied it, kept as a source record.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record]

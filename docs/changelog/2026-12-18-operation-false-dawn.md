@@ -1,8 +1,11 @@
 ---
 title: "Operation False Dawn: the investigation report"
 description: "The False Dawn investigation report of 17 December 2026, added as research evidence with a hub stating its limits. Nothing approved."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, false-dawn, custodian-lab, commissioning]

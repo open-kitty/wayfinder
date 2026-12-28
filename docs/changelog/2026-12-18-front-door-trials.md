@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door: trials, and the decisions referred to the worklist"
 description: "Front Door's trials recorded as evidence, its decisions referred to the worklist, and the Architect's answers of 18 December on the commissioning principle."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, decisions, front-door, qualification]

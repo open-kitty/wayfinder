@@ -1,8 +1,11 @@
 ---
 title: "Two release statements pointed at the answers of 19 December"
 description: "The roadmap's 'distinct undertakings' bullet and the 'Core's release line' dependency row now cite the Architect's answers A1 to A3."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [release, plans, forward-bearings]

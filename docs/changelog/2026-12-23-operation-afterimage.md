@@ -1,8 +1,11 @@
 ---
 title: "Operation Afterimage: what of incumbent governance remains in Core"
 description: "Research added: what of incumbent governance and Charter provisioning remains in Core at f40386603b26, a retirement proposal, and ten worklist questions. Evidence only."
-doc_status: draft
+doc_status: active
 updated: 2026-12-23T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, afterimage, core, governance, provisioning, mission-type]

@@ -1,8 +1,11 @@
 ---
 title: Undertakings and coordination arrangements
 description: An Undertaking is the pursuit of an Objective within an established scope, apart from how it is coordinated; arrangements, their characteristics and Mission Types.
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, undertaking, operational-coordination, mission, governed-operation, mission-type, intended-architecture]

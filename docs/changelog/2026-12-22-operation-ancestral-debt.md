@@ -1,8 +1,11 @@
 ---
 title: "Operation Ancestral Debt: the genealogy of what Saving Grace removed"
 description: "Research added: a census of Saving Grace's removal from Core, a chronology, seven historical chains and candidate explanations. Evidence, not decisions."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, ancestral-debt, core, saving-grace, genealogy, assurance]

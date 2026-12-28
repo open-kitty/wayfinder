@@ -1,8 +1,11 @@
 ---
 title: "Open Kitty ecosystem evaluation and curation: the Operator-endorsed evaluation of 25 December 2026"
 description: "Portfolio stewardship, the intended portfolio, the inherited repositories, deferred intellectual capital, an independent design identity and distribution transparency, as endorsed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, evaluation, portfolio, stewardship, design-identity, licensing]

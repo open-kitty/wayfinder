@@ -1,8 +1,11 @@
 ---
 title: Confirmation of Option A
 description: "The Architect confirms Option A on review rejection and distinguishes lifecycle legality, actor authorisation and event admissibility."
-doc_status: draft
+doc_status: active
 updated: 2026-12-13T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [lifecycle, review, rejection, source-record]

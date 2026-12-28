@@ -1,8 +1,11 @@
 ---
 title: Operation Untangled Kitty and OCDD
 description: The design of 11 December on Undertakings, coordination arrangements and Work Packages is formalised, and OCDD is introduced as Wayfinder's principal methodology.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [untangled-kitty, ocdd, methodology, undertaking, operational-coordination]

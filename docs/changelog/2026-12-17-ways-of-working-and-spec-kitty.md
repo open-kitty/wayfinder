@@ -1,8 +1,11 @@
 ---
 title: "Ways of working amended; Wayfinder set up for Spec Kitty"
 description: "On the Architect's instruction, the ways of working say how an environment's ruling settles the choice of Op or Mission, and the repository is initialised for Spec Kitty."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [ways-of-working, spec-kitty, governance, standing-orientation]

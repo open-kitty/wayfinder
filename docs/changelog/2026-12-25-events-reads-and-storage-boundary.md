@@ -1,8 +1,11 @@
 ---
 title: "Events reads and the storage boundary: the Architect's rulings recorded"
 description: "Two rulings of 25 December 2026 recorded, confirmed first-hand; the write-port entry carries them, and where an undertaking's records are kept is raised."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, read-service, storage, record]

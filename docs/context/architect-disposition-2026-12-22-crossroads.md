@@ -1,8 +1,11 @@
 ---
 title: "Operation Crossroads: the dispositions of 22 December 2026 and the curation commission, as relayed"
 description: "After Crossroads, as relayed: Q1 and Q2 disposed, Q3 to Q11 handling directions, the qualification correction, the curation commission and the rulings on Charter #434."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, handover, crossroads, definition-driven, charter, core, qualification]

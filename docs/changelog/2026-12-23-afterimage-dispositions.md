@@ -1,8 +1,11 @@
 ---
 title: "Operation Afterimage: dispositions Q1 to Q10 recorded"
 description: "Source record added for the Afterimage retirement commission, as relayed; the worklist entry on Afterimage's questions reconciled with dated notes."
-doc_status: draft
+doc_status: active
 updated: 2026-12-23T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, afterimage, disposition, core, governance, mission-type]

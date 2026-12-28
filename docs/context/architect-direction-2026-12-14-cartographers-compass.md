@@ -1,8 +1,11 @@
 ---
 title: "Operation Cartographer's Compass: conceptual agreements of 14 December 2026"
 description: "The commission of 2026-12-14: Principle as first-class, Creed and Charter, Charter's boundary, organisational authority, decision moments, higher-level coordination."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, commission, principle, creed, charter, authority, coordination, responsibility-boundaries]

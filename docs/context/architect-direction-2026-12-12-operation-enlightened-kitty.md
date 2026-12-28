@@ -1,8 +1,11 @@
 ---
 title: "Operation Enlightened Kitty commission"
 description: "The Architect's commission of 2026-12-12: applicable environments, Charter machinery, Open-Packs, values and Creeds, Wayfinder, Doc Kitty, integration and qualification."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, commission, charter, open-packs, applicability]

@@ -1,8 +1,11 @@
 ---
 title: "Clockwork reconciliation applied: terminology, delegation, presentation and external systems"
 description: "The accepted Clockwork amendments applied to the reference: the glossary's Operation and R-1 registers (Q5), then Q2 to Q4 where they fit the existing direction."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [clockwork, terminology, glossary, plans]

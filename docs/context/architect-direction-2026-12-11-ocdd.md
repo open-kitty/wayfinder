@@ -1,8 +1,11 @@
 ---
 title: Untangled Kitty supplementary commission on OCDD
 description: The Architect's supplementary commission of 2026-12-11 approving Objective & Collaboration-Driven Development as the principal methodology of Wayfinder.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, untangled-kitty, ocdd, methodology]

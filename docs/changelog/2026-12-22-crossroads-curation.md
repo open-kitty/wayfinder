@@ -1,8 +1,11 @@
 ---
 title: "Operation Crossroads curated into the reference"
 description: "Operation Crossroads and the dispositions of 22 December reconciled with the reference: the definition chain, the next work, the qualification correction, a synthesis."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [reconciliation, crossroads, definition-driven, charter, core, qualification]

@@ -1,8 +1,11 @@
 ---
 title: Distinctions to preserve
 description: Conceptual distinctions to keep during architectural elaboration, and a diagram relating Objective, Undertaking, coordination, governance and fulfilment.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Guide
 kind: Explanation
 tags: [design-guidance, distinctions, undertaking, mission, charter, candidate]

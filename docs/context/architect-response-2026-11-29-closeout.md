@@ -1,8 +1,11 @@
 ---
 title: Architect's closeout of the preparatory phase
 description: The Architect's response of 2026-11-29 closing the architectural preparation phase, with direction on ADR-0003, the open questions and the unadopted coordination branch.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, strategic-design, closeout]

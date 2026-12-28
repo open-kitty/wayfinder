@@ -1,8 +1,11 @@
 ---
 title: "Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed"
 description: "The Architect's and Operator's commission to retire what Afterimage found in Core, with the confirmed dispositions of its questions Q1 to Q10, as relayed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, disposition, afterimage, core, governance, mission-type, retirement]

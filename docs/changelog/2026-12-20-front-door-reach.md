@@ -1,8 +1,11 @@
 ---
 title: "Front Door reach: an entry pointer to orientation, and the commissioning habit pointed at its procedure"
 description: "AGENTS.md points entering contributors to Open Packs' orient-on-entering-work; the handbook's commissioning habit links commission-by-reference, both pinned."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [front-door, orientation, commissioning, reach, open-packs]

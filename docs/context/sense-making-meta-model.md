@@ -1,8 +1,11 @@
 ---
 title: Sense-making meta model
 description: The Architect's Sense-making meta model, kept unchanged as a conceptual foundation, with a reading of its elements and relationships and an editable reconstruction.
-doc_status: draft
+doc_status: active
 updated: 2026-12-14T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Context
 kind: Explanation
 tags: [sense-making, conceptual-foundation, environmental-forces, values, creeds, methodology, charter]

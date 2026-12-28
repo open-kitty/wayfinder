@@ -1,7 +1,7 @@
 ---
 title: Discussion agenda
 description: Eight design conversations drawn from the Operation Rosetta research questions, each with the problem, an example, what exists and what is open.
-doc_status: draft
+doc_status: deprecated
 updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning

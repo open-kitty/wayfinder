@@ -1,8 +1,11 @@
 ---
 title: "The Operator's decision to withdraw Core's orchestrator-api, recorded and approved"
 description: "A source record of the Operator's Ghost Protocol decisions, the closure of the Orchestrator entry, approved by the Architect, and dated notes on two evidence pages."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [orchestrator, machine-interface, record, core]

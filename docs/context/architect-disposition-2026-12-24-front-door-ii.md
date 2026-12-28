@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door II: dispositions Q-1 to Q-11 of 24 December 2026, as relayed"
 description: "The Operator, acting as Architect, and [the Architect's delegate]'s dispositions of Front Door II's questions, the Events dependency and the landing route, as relayed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-24T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, front-door-ii, charter, pack-composer, kitty-studio, events]

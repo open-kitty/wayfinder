@@ -1,8 +1,11 @@
 ---
 title: "Relicensing the core tools under the EUPL: the Operator's decisions of 27 December 2026"
 description: "Spec Kitty core, Charter, Events and Doc Kitty move from MIT to EUPL-1.2 or later by consent in circle; Open Packs stays MIT; licensor, DCO, output exception, objective."
-doc_status: draft
+doc_status: active
 updated: 2026-12-27T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, operator, licensing, eupl, governance]

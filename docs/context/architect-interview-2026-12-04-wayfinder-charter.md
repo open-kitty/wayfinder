@@ -1,8 +1,11 @@
 ---
 title: Architect's answers in the Wayfinder charter discussion
 description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Recorded from 3 to 5 December 2026; nothing here adopts a charter.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter]

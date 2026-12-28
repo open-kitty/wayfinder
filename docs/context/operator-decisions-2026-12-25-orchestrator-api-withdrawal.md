@@ -1,8 +1,11 @@
 ---
 title: "Withdrawing Core's orchestrator-api: the Operator's decisions of 25 December 2026, as relayed"
 description: "Core withdraws its machine interface orchestrator-api; the Orchestrator and spec-kitty-mcp are archived; design authoring goes with it. Approved by the Architect first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, operator, orchestrator, machine-interface, core, retirement]

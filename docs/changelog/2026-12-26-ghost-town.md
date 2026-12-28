@@ -1,8 +1,11 @@
 ---
 title: "Operation Ghost Town: the Architect's dispositions recorded"
 description: "Hosted SaaS, Team Kitty and Zeitgeist-specific infrastructure retired from the maintained Events ecosystem, recorded as direction, with the landing as reported."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, retirement, portfolio]

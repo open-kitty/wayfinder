@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Hub
 agent:
@@ -72,6 +75,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-28 | [Approvals of the curation pass: the Architect's answers](./architect-approvals-2026-12-28-curation-pass.md) | Given first-hand in the curation session's question dialog: 273 pages approved in five batches, six retired; D-12 points 3 and 4 decided, point 1 in part |
 | 2026-12-27 | [Where the Kitty Variation doctrine lives: the Architect's correction](./architect-correction-2026-12-27-kitty-variation-home.md) | Given first-hand in the lander's question dialog while landing Wayfinder pull request 176 and Doc Kitty pull request 553, after an alignment squad advised: supersedes ruling D5; Doc Kitty authors and enforces the Kitty Variation convention (vocabulary, generator, validator, drift test); Wayfinder holds no copy; Open Packs' copy is to come from a Doc Kitty release artefact, its mechanism still open on Doc Kitty issue 507. A Wayfinder decision on where the convention lives is optional and not decided |
 | 2026-12-27 | [Relicensing the core tools under the EUPL: the Operator's decisions](./operator-decision-2026-12-27-eupl-licensing.md) | Given first-hand in the lander's question dialog while landing open-kitty/.github pull request 11: Spec Kitty core, Charter, Events and Doc Kitty move from MIT to EUPL-1.2 or later, decided by consent in circle; Open Packs stays MIT; licensor "Open Kitty Community and contributors"; contributions under DCO 1.1; an output exception for files the tools put in users' projects, its wording not yet decided; the objective, verbatim. No relicensing has merged |
 | 2026-12-26 | [Delivery and preservation: the Architect's guidance](./architect-guidance-2026-12-26-delivery-and-preservation.md) | Confirmed first-hand, with the guidance pasted by the Operator: reduce scope, not engineering quality; historical availability is not a maintenance obligation; breaking changes are acceptable, broken software is not; Events 13 as the illustration |

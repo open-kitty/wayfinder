@@ -1,8 +1,11 @@
 ---
 title: "macOS expected to run, not qualified: a departure from ADR-0010 raised"
 description: "Charter and Events no longer qualify macOS; the departure from ADR-0010 is raised, and the Architect answers that macOS is supported through the JVM."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [distribution, macos, jvm, charter, events, adr-0010]

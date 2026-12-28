@@ -1,8 +1,11 @@
 ---
 title: "The last two release statements: one corrected, one put to the Architect"
 description: "The 'A next release candidate' dependency row now records rc.4 to rc.6; the strategic direction's '4.0 line keeps its own track' becomes an open question."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [release, plans, open-questions]

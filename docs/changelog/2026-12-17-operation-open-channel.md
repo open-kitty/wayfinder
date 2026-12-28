@@ -1,8 +1,11 @@
 ---
 title: "Operation Open Channel: research on interoperability with external systems of work"
 description: "A research record on telling, intake, correspondence and disclosure between the ecosystem and external trackers. No architecture page changed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, interoperability, events, trackers]

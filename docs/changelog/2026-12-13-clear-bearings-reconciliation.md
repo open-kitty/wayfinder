@@ -1,8 +1,11 @@
 ---
 title: Reconciliation with the Evolutionary Bridge research
 description: "The reference reconciled with the findings of the lab of the Architect's delegate: rejection and stale transitions, placement, the Events contract, prompt rendering."
-doc_status: draft
+doc_status: active
 updated: 2026-12-13T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [clear-bearings, reconciliation, lifecycle, placement, research]

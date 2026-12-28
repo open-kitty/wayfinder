@@ -1,8 +1,11 @@
 ---
 title: Write-up of Operation Independent Lives
 description: A reader's write-up of Operation Independent Lives is added to the research dossier; it adds no finding.
-doc_status: draft
+doc_status: active
 updated: 2026-12-09T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, independent-lives]

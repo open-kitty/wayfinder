@@ -1,8 +1,11 @@
 ---
 title: "Native distribution: the operator's direction recorded, and ADR-0010 accepted"
 description: "A source record of the operator's native-distribution direction of 18 December 2026, and ADR-0010, accepted by the Architect at landing."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [decisions, distribution, native-build, jvm, charter, events, core]

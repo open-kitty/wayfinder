@@ -1,8 +1,11 @@
 ---
 title: "The Events write contract: the Architect's rulings recorded"
 description: "Rulings on the Events write contract recorded; what a definition-less row carries is decided, and the listing's source narrowed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, write-service, definition]

@@ -1,8 +1,11 @@
 ---
 title: "Keystone: the Architect's rulings on the six gaps"
 description: "Rulings A to C of 21 December 2026 on the gaps Wayfinder #120 named, recorded and reflected in the Keystone research and the register; the release proof stays open."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [keystone, charter, packs, precedence, presets, provenance, decisions]

@@ -1,8 +1,11 @@
 ---
 title: Architect's ratification of the ways of working
 description: The Architect's decision of 2026-12-05 ratifying Wayfinder's ways of working at revision 9408114, settling four operational choices and reviewing the personas.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, ratification, ways-of-working]

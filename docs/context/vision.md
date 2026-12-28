@@ -1,8 +1,11 @@
 ---
 title: Vision
 description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder as its design-time compass and living demonstration of OCDD.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Context
 kind: Explanation
 tags: [vision, scope, intended-architecture]

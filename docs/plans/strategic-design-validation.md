@@ -1,7 +1,7 @@
 ---
 title: Strategic design validation
 description: What was transcribed verbatim, what was adapted for the documentation convention, what remains unresolved, and what was and was not checked for the strategic design pages.
-doc_status: draft
+doc_status: deprecated
 updated: 2026-11-29T00:00:00Z
 type: Plan
 kind: Planning

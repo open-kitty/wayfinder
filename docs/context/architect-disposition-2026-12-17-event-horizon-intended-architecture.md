@@ -1,8 +1,11 @@
 ---
 title: "Operation Event Horizon: intended architecture, as relayed"
 description: "The agreed design of 2026-12-17 adopting options B and C, its cover note and seven further dispositions, as relayed and then confirmed by the operator."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, events, core, charter, lifecycle, event-horizon]

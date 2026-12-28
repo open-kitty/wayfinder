@@ -1,8 +1,11 @@
 ---
 title: Reasoning and evidence
 description: Seven kinds of statement used in architectural reasoning, why a gap between them is not automatically a defect, and how examples and counterexamples test a design.
-doc_status: draft
+doc_status: active
 updated: 2026-12-08T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Guide
 kind: Explanation
 tags: [design-method, evidence, reasoning]

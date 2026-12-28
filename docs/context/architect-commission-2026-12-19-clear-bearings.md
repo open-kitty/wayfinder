@@ -1,8 +1,11 @@
 ---
 title: "Operation Clear Bearings: commission, as relayed"
 description: "The Operator's commission of 2026-12-19 to restore the coherence and navigability of Wayfinder's architectural reference, relayed verbatim by the Cloud Kitty Root Dispatcher."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, clear-bearings, open-decisions, reconciliation]

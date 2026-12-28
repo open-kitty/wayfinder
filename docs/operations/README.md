@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Operations
 description: How the Wayfinder repository itself is run, protected and validated, as opposed to the architecture it describes.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Operations
 kind: Hub
 ---

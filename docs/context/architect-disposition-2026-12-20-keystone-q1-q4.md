@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone: dispositions on Q1 to Q4 of 20 December 2026, as relayed"
 description: "Handover of 2026-12-20 by the Operator and [the Architect's delegate] on Keystone Q1 to Q4 (Q5 pending): precedence, granular writes, integrity, revision adoption."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, keystone, charter, packs, precedence, integrity, adoption]

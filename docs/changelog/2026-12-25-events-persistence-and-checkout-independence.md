@@ -1,8 +1,11 @@
 ---
 title: "Events persistence and checkout independence: later rulings recorded"
 description: "The Operator's later persistence rulings, confirmed in the Navigator conversation, reconcile the write-port and placement entries and clarify continuity versus portability."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, persistence, continuity, portability]

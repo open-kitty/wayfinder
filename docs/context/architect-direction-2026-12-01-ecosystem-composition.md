@@ -1,8 +1,11 @@
 ---
 title: Architect's strategic direction - from preparation to composition
 description: The Architect's strategic direction of 2026-12-01 making Charter stability the immediate priority and ecosystem integration a near-term objective.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, strategic-direction, charter, integration]

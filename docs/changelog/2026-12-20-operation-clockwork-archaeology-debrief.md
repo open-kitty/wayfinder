@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork: debrief of the implementation archaeology"
 description: "A short reading of the Clockwork implementation archaeology, for the Operator and the navigator, added to the research folder. It adds no finding."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, clockwork, debrief, core, orchestrator]

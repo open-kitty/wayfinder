@@ -1,8 +1,11 @@
 ---
 title: "The Events ledger and the write route: the Architect's rulings recorded"
 description: "The Architect's four rulings of 25 December 2026 on the Events ledger and the write route, recorded and confirmed first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, record, write-service, mission-level]

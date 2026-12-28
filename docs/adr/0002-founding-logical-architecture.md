@@ -1,7 +1,7 @@
 ---
 title: "ADR-0002: Founding logical architecture"
 description: "Withdrawn in favour of ADR-0005. It proposed the founding sources as baseline, seven logical responsibilities and a generic Mission Engine; never accepted."
-doc_status: draft
+doc_status: superseded
 updated: 2026-12-11T00:00:00Z
 type: ADR
 kind: ADR

@@ -1,8 +1,11 @@
 ---
 title: Strategic coordination
 description: The domain concerned with Goals and Objectives, which stand above individual Undertakings, with choosing which Undertakings to establish, and with what results achieved.
-doc_status: draft
+doc_status: active
 updated: 2026-12-14T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, strategic-coordination, intended-architecture]

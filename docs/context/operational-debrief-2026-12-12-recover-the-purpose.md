@@ -1,8 +1,11 @@
 ---
 title: "Recover the purpose (operational debrief)"
 description: "An adviser's operational debrief of 2026-12-12 for the productivity stack, relaying the Architect's clarification: development posture, dispositions and referrals."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, debrief, enlightened-kitty, charter, productivity-stack, delegation]

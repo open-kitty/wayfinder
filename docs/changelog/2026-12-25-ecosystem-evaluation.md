@@ -1,8 +1,11 @@
 ---
 title: "Open Kitty ecosystem evaluation incorporated: portfolio and stewardship"
 description: "The Operator-endorsed ecosystem evaluation recorded with neutral rights wording, a new portfolio page, and Model Atlas and GapDB deferred on the worklist."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [portfolio, stewardship, design-identity, licensing]

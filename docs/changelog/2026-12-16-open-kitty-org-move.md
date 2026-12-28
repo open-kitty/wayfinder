@@ -1,8 +1,11 @@
 ---
 title: "Repository references moved to the open-kitty organisation"
 description: "GitHub links and owner/repo references repointed from the spec-kitty organisation to open-kitty after the repositories moved; the site now publishes to open-kitty.github.io."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [publication, references]

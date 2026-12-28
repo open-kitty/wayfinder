@@ -1,8 +1,11 @@
 ---
 title: Adviser designations replaced; a positioning reference removed
 description: "On the Architect's instruction, three informal designations are replaced by role phrases, and the reference to an unrecorded product positioning is removed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-14T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [editorial, designations, source-record]

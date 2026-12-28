@@ -1,8 +1,11 @@
 ---
 title: "Operation Bring Down the House: architectural correction to D-1"
 description: "The Architect's correction of 2026-12-16: Mission Types are not intrinsically Core's; the retained process-definition machinery is reassessed against five responsibilities."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, core, charter, open-packs, mission-type, bring-down-the-house]

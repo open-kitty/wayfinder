@@ -1,8 +1,11 @@
 ---
 title: "Operation Common Ground: commission, as relayed, and the Operator's choices"
 description: "The Operator's commission of 2026-12-21 for the Common Ground research catalogue, as relayed, and the Operator's choices in the authoring session."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, research, common-ground, catalogue]

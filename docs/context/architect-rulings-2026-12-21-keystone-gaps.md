@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps"
 description: "Rulings A to C on the gaps Wayfinder #120 named, relayed, pasted by the Operator and confirmed first-hand: dependency precedence, the floor, modified packs."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, keystone, charter, packs, precedence, presets, provenance]

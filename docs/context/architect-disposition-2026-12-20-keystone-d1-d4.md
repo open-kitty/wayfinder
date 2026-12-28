@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone: dispositions D1 to D4 of 20 December 2026, as relayed"
 description: 'Keystone dispositions D1 to D4 of 2026-12-20, "Agreed architectural direction": contract authority, activation, a pack is a pack, addressing. As relayed.'
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, keystone, charter, contract, activation, packs, addressing]

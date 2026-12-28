@@ -1,8 +1,11 @@
 ---
 title: Grouped site navigation
 description: The site's sidebar is grouped by kind of page, with a check that every published page is in it; no page moves and no address changes.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [navigation, documentation, site]

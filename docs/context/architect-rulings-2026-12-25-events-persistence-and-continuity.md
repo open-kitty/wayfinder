@@ -1,8 +1,11 @@
 ---
 title: "Events persistence and continuity: the Architect's rulings of 25 December 2026"
 description: "The Events service owns where ledgers live and their persistence; continuity is essential, portability depends on the arrangement; mission_id addressing; default persistence."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, persistence, continuity, portability]

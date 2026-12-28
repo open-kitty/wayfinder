@@ -1,8 +1,11 @@
 ---
 title: Charter composition and independent utility brief
 description: The Architect's follow-up assignment of 2026-12-05 to capture the architectural insights of the Wayfinder charter interview, kept as a source record.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, charter, composition]

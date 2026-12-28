@@ -1,8 +1,11 @@
 ---
 title: "Wayfinder reconciliation of 21 December 2026: the commission, as relayed"
 description: "The Operator's commission to reconcile the rulings of 21 December into the reference, relayed with the Operator's additional instructions, and two answers given first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, reconciliation, crossroads, saving-grace]

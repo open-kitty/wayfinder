@@ -1,8 +1,11 @@
 ---
 title: Operational awareness
 description: The domain of making what happens intelligible - where things stand, where attention is needed, and no claim of continuing validity that cannot be supported.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-awareness, intended-architecture]

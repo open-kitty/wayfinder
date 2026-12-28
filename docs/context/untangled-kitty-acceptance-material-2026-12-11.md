@@ -1,8 +1,11 @@
 ---
 title: Untangled Kitty architectural acceptance material
 description: The recovered design material for Untangled Kitty - desiderata D-01 to D-27, invariants I-01 to I-08, journeys UJ-01 to UJ-17 with 85 acceptance criteria.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, untangled-kitty, acceptance-criteria, desiderata, invariants, user-journeys]

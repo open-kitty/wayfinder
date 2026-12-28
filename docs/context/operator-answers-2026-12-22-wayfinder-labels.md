@@ -1,8 +1,11 @@
 ---
 title: "Wayfinder's labels: the Operator's answers of 22 December 2026, as relayed"
 description: "As relayed: the shared label taxonomy covers Wayfinder; kinds map onto Task and Feature; area: stays, no domain:; triage: trimmed; duplicate stays retired."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, operator, labels, issue-forms, repository-governance, tracker]

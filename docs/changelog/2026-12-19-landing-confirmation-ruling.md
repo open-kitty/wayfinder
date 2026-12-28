@@ -1,8 +1,11 @@
 ---
 title: "The landing-confirmation ruling of 18 December recorded"
 description: "A source record of the Architect's standing ruling that a confirmation recorded by the landing session meets ADR-0001 section 2; ADR-0010 and the register point to it."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, approval, landing, adr-0001]

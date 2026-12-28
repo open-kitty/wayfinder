@@ -1,8 +1,11 @@
 ---
 title: Clarification on AI-assisted establishment, values and Creeds
 description: "The Architect's clarification of 2026-12-12: Charter is deterministic, its consumers may use AI; the adaptive interview, tenets and values, provenance and establishment."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, charter, ai-assisted, interview, values, creeds]

@@ -1,8 +1,11 @@
 ---
 title: "Landing confirmation: the ruling of 18 December 2026"
 description: "The Architect's ruling of 2026-12-18: a confirmation given in the landing session and recorded on the pull request meets ADR-0001 section 2. Standing."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, approval, landing, adr-0001]

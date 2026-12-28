@@ -1,8 +1,11 @@
 ---
 title: "Operation Event Horizon: transition authority, research and disposition"
 description: "A research record on where transition authority is realised, and the disposition of 17 December recorded on the architecture pages."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, events, core, charter, open-packs, lifecycle]

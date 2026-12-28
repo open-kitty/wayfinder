@@ -1,8 +1,11 @@
 ---
 title: Proportionate review and corroboration
 description: "The Architect's definition of 13 December 2026 recorded, a glossary term added, and existing wording on review independence corrected in three places."
-doc_status: draft
+doc_status: active
 updated: 2026-12-13T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, review, assurance, independence]

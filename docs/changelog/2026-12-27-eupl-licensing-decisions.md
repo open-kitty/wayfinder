@@ -1,8 +1,11 @@
 ---
 title: "Relicensing the core tools under the EUPL: the Operator's decisions recorded"
 description: "A source record of the Operator's decisions of 27 December 2026 on moving the core tools to EUPL-1.2 or later."
-doc_status: draft
+doc_status: active
 updated: 2026-12-27T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [licensing, eupl, governance]

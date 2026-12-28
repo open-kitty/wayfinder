@@ -1,8 +1,11 @@
 ---
 title: "Where the Kitty Variation doctrine lives: the Architect's correction of 27 December 2026"
 description: "The Architect withdraws ruling D5: Doc Kitty authors and enforces the Kitty Variation convention, Wayfinder holds no copy, and Open Packs takes its copy from a Doc Kitty release."
-doc_status: draft
+doc_status: active
 updated: 2026-12-27T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [correction, source-record, operator, doc-kitty, open-packs, kitty-variation]

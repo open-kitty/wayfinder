@@ -1,8 +1,11 @@
 ---
 title: "Completing the governance responsibility transfer: research record"
 description: "A retirement proposal for the governance machinery Core still carries under ADR-0007, with a squad ledger. Evidence and advice."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, core, charter, open-packs, governance, retirement]

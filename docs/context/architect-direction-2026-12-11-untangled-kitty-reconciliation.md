@@ -1,8 +1,11 @@
 ---
 title: Untangled Kitty reconciliation and continuation commission
 description: The Architect's commission of 2026-12-11 to continue the Untangled Kitty reconciliation, separating historical fidelity from current architectural authority.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, untangled-kitty, reconciliation, ocdd]

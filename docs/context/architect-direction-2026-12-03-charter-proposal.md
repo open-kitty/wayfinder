@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on the Wayfinder charter proposal
 description: The Architect's statements of 2026-12-03 on the agent-proposed Wayfinder charter - not adopted, the compatibility explanation, and how to record and discuss it.
-doc_status: draft
+doc_status: active
 updated: 2026-12-03T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, charter, rulings]

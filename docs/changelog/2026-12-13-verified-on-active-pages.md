@@ -1,8 +1,11 @@
 ---
 title: A verified stamp on every active page
 description: The docs checks now fail when an active page has no verified entry; the five accepted ADRs carry one, recording their acceptance.
-doc_status: draft
+doc_status: active
 updated: 2026-12-13T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [governance, approval, ci, tooling]

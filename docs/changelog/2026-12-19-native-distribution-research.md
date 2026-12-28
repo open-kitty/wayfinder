@@ -1,8 +1,11 @@
 ---
 title: "Native distribution of the Java services, and the macOS build: research"
 description: "Research on dropping the macOS native build and on GraalVM native-image for the Charter and Events services, with the Operator's relayed answers."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, native-build, graalvm, macos, charter, events]

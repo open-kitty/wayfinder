@@ -1,8 +1,11 @@
 ---
 title: "Wayfinder follows the shared label taxonomy"
 description: "The label manifest, the issue forms and the governance page now follow the taxonomy the ecosystem's repositories share. Definitions only; no live label changed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [labels, issue-forms, repository-governance, tracker]

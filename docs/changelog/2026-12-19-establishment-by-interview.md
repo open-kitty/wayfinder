@@ -1,8 +1,11 @@
 ---
 title: "Establishing governance with a team: research for G-11"
 description: "Research on the capabilities involved in helping a team establish its ways of working (G-11), referred to issue 92."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, establishment, interview, g-11]

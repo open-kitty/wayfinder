@@ -1,8 +1,11 @@
 ---
 title: Architect's response on the strategic design
 description: The Architect's response of 2026-11-29, reviewed with [an adviser], ruling on fourteen strategic design conflicts, on Wayfinder's scope (D-03) and on how design sessions are held.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, strategic-design]

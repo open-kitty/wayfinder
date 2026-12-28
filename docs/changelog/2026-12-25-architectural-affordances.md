@@ -1,8 +1,11 @@
 ---
 title: "Architectural affordances and bidirectional Conway feedback recorded"
 description: "The Architect's endorsed heuristic recorded and reconciled with the principles; the candidate mechanism and the Conway feedback kept as hypotheses."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [principles, affordances, conway]

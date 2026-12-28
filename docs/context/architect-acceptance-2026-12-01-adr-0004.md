@@ -1,8 +1,11 @@
 ---
 title: Architect's acceptance of ADR-0004 and commission of the article
 description: The Architect's message of 2026-12-01 accepting ADR-0004, commissioning the article for the composition experiment and allowing the pull request to be marked ready.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, adr-0004, experiment]

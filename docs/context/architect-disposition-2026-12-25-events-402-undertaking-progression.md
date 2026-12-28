@@ -1,8 +1,11 @@
 ---
 title: "Events 402, undertaking progression and record ownership: the disposition of 25 December 2026"
 description: "An undertaking's own recorded progression, its representation, record ownership and durability, applicable definitions, Events' responsibilities and the ledger location."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, events, progression, mission-level, record]

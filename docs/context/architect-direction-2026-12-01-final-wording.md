@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on ADR-0004 and ADR-0005 wording, public wording and research
 description: The Architect's direction of 2026-12-01 on the five categories and step 2 of ADR-0004, clarification over supersession, public wording, and the handover hypothesis.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, adr-0004, adr-0003, research, publication]

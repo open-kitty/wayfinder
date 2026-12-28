@@ -1,8 +1,11 @@
 ---
 title: Domain architecture elaboration (Operation Cartography)
 description: A candidate domain-level view with a page per domain, a collaboration catalogue, the Chain of Accountability correlation, glossary updates and questions.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [domain-architecture, operation-cartography, glossary]

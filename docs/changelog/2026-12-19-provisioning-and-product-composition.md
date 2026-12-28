@@ -1,8 +1,11 @@
 ---
 title: "Provisioning and product composition: dispositions recorded, reference reconciled, ADR-0011 proposed"
 description: "The disposition of 19 December 2026 recorded, and living pages reconciled: four responsibilities, five distinctions, foundation-pack provisioning, questions."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, provisioning, product-composition, distribution, reconciliation]

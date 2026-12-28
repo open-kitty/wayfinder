@@ -1,8 +1,11 @@
 ---
 title: Architect's answers on status, naming and the Charter direction
 description: Seven questions put to the Architect on 2026-12-01 after a documentation review, with the answers as given, on draft status, Core, Charter use, authority and updates.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter, direction, writing]

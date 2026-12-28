@@ -1,8 +1,11 @@
 ---
 title: "Saving Grace SG-6: the delegate's architectural decision response"
 description: "The response of [the Architect's delegate] to SG-6, 2026-12-16: endorsement of ADR-0007's direction, four confirmations, two qualifications, a glossary instruction."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, core, charter, glossary, saving-grace]

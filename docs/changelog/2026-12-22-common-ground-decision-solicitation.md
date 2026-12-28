@@ -1,8 +1,11 @@
 ---
 title: "Common Ground: a candidate anti-pattern on how decisions are put, and a pointer for agents"
 description: "CG-PAT-015, implementation-framed decision solicitation, recorded as a candidate, and one line in AGENTS.md pointing to Open Packs' guidance on putting a decision."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, common-ground, anti-pattern, candidate, agents, open-packs]

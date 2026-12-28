@@ -1,8 +1,11 @@
 ---
 title: "Operation Living Blueprint: commission, as relayed, and confirmation"
 description: "The relayed commission of 2026-12-18 on the Agentic Reasoning Scaffold's operational variation, and the Architect's first-hand approval and direction."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, approval, living-blueprint, agentic-learning-scaffold]

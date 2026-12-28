@@ -1,8 +1,11 @@
 ---
 title: "Worklist homes for four questions left by Operation Crossroads"
 description: "The worklist records the standing of the step-id guards ruling and gives step position, the Orchestrator and the Events write port deferred entries."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [worklist, crossroads, deferred, definition-driven, events, orchestrator]

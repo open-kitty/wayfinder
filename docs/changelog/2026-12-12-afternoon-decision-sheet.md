@@ -1,8 +1,11 @@
 ---
 title: Rulings on the afternoon decision sheet
 description: "Two source records added: the Architect's rulings of 12 December 2026 on the afternoon decision sheet, and the revised rulings that supersede them in part."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [enlightened-kitty, source-record, rulings]

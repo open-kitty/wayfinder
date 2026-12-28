@@ -1,8 +1,11 @@
 ---
 title: "Reconciliation research: direction and answers, as relayed, and confirmation"
 description: "The Architect's direction of 2026-12-18 on the reconciliation-event research and Events #331, the two answers selected later that day, and their confirmation."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, reconciliation, events, core, force]

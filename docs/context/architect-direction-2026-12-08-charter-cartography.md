@@ -1,8 +1,11 @@
 ---
 title: Operation Charter Cartography commission
 description: The Architect's commission of 2026-12-08 to formalise the architectural approach, research hypotheses, terminology and Charter domain design in Wayfinder.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter, research, terminology, evolutionary-assessment]

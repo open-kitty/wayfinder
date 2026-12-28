@@ -1,8 +1,11 @@
 ---
 title: "Charter: knowledge, composition and delegated judgement (design transfer)"
 description: "An adviser's design transfer of 2026-12-12, Architect-endorsed in its named distinctions: philosophy, practice and procedure, open composition, Principle and Paradigm."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, debrief, enlightened-kitty, charter, composition, principle, paradigm]

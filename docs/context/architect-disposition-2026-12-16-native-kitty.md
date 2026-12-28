@@ -1,8 +1,11 @@
 ---
 title: Architectural disposition of Operation Native Kitty
 description: "The Architect's disposition of 2026-12-16 on Wayfinder #60: D1 to D4 on skills, pointers, provisioning and native completeness; research accepted; landing authority."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, harness, native-kitty]

@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on Wayfinder and Charter
 description: The Architect's direction of 2026-12-01 on PR 6, Charter authority and local copies, live governance and provenance, reconciliation with Charter, and the experiment.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter, governance, provenance, experiment]
