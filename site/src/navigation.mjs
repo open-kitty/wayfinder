@@ -164,6 +164,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('28 Dec · Required review and merge authority: decisions', 'context/architect-decisions-2026-12-28-required-review-and-merge-authority'),
         page('28 Dec · Partial landing and approval: answers', 'context/architect-answers-2026-12-28-landing-and-approval'),
         page('28 Dec · Core S1b-α questions: evidence', 'context/core-s1b-alpha-questions-2026-12-28'),
         page('28 Dec · Design studio: landing confirmation', 'context/architect-confirmation-2026-12-28-design-studio-landing'),

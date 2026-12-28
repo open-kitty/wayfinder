@@ -28,6 +28,7 @@ related:
   - context/architect-answers-2026-12-21-keystone-reconciliation
   - context/architect-disposition-2026-12-22-crossroads
   - context/architect-answers-2026-12-28-landing-and-approval
+  - context/architect-decisions-2026-12-28-required-review-and-merge-authority
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
@@ -3804,6 +3805,8 @@ Not open. Listed so that an old question is not asked again.
 | The Charter service is authoritative for the Active Charter, as intended architectural authority; operational authority stays where it is until an authorised transition (disposition of Operation Clear Deck, section 3) | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
 | The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
+| Wayfinder's `main` keeps one required approving review and the pull-request-only bypass; the bypass is routine, since the GitHub review is not the approval act ([#11](https://github.com/open-kitty/wayfinder/issues/11); [repository governance](../operations/repository-governance.md#branch-ruleset)) | The Architect's [decision of 28 December 2026](../context/architect-decisions-2026-12-28-required-review-and-merge-authority.md) |
+| No maintainers are appointed yet to instruct merges in Wayfinder; revisited when the community circle forms ([#12](https://github.com/open-kitty/wayfinder/issues/12); [authority to instruct merges](../operations/repository-governance.md#authority-to-instruct-merges)) | The same decision |
 | "The 4.0 line keeps its own track" and "Capability before integration" are superseded by the one evolving product line and by Charter integration gating Core 4.0.0. The entry is [above](#whether-the-40-line-still-keeps-its-own-track) | The Architect's [answer 7 of 21 December 2026](../context/architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded) |
 | How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
 

@@ -6,7 +6,7 @@ doc_status: active
 updated: 2026-12-28T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-28T16:02:05Z
 type: Context
 kind: Hub
 agent:
@@ -75,6 +75,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-28 | [Required review and merge authority: the Architect's decisions](./architect-decisions-2026-12-28-required-review-and-merge-authority.md) | Given first-hand in the Custodian Lab dispatcher's question dialog, on Wayfinder #11 and #12: one required review and the bypass stay, the bypass routine; no maintainers appointed yet to instruct merges |
 | 2026-12-28 | [Partial landing, approval on a changed base and two landing rulings: the Architect's answers](./architect-answers-2026-12-28-landing-and-approval.md) | Given first-hand in the question dialog of the session reconciling Core S1b-α's questions: landing in parts is for that case only, while the whole-landing idea is questioned; an approval stands on a changed base unless a dependency moved; Crossroads II ruling C (excerpt) and Core's C-008 (paraphrase) confirmed; how Core pull request 8626 lands is decided at landing |
 | 2026-12-28 | [Core S1b-α's successor-behaviour questions: evidence, verification and mapping](./core-s1b-alpha-questions-2026-12-28.md) | Evidence, not direction: five questions and six candidate changes from Core's reconstruction session, checked at source and mapped to what is decided and open |
 | 2026-12-28 | [Landing the System Design section: the Architect's confirmation](./architect-confirmation-2026-12-28-design-studio-landing.md) | Given first-hand in the lander's question dialog while landing Wayfinder pull request 182: edits after the design approval, three landing fixes and rows on approved hubs confirmed |
