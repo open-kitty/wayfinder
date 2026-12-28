@@ -369,6 +369,12 @@ export const sidebar = [
     ]),
   ]),
 
+  // The design studio: candidate designs, each linked to its discussion.
+  group('System Design', [
+    overview('design'),
+    page('Execution domain and undertaking custody', 'design/execution-domain-and-undertaking-custody'),
+  ]),
+
   // Listed, not generated: the template is not a record, and the labels are short.
   group('Decision Records', [
     overview('adr'),
@@ -430,11 +436,13 @@ export const sidebar = [
     overview('operations'),
     page('Repository governance', 'operations/repository-governance'),
     page('Ways of working', 'operations/ways-of-working'),
+    page('Design discussions and page comments', 'operations/design-discussions'),
   ]),
 
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-28 System Design section and design discussions', 'changelog/2026-12-28-system-design-section'),
     page('2026-12-28 Operation Left Luggage research', 'changelog/2026-12-28-operation-left-luggage'),
     page('2026-12-28 Curation pass: approvals', 'changelog/2026-12-28-curation-approvals'),
     page('2026-12-28 Curation pass: small fixes', 'changelog/2026-12-28-curation-pass'),

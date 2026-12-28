@@ -23,6 +23,12 @@ sections:
     type: Architecture
     purpose: The intended architecture in one current direction - the domain architecture, the logical responsibilities, guarantees and invariants, quality attributes, acceptance scenarios and assurance, with a candidate realisation and pointers to implementation evidence held outside Wayfinder.
 
+  - id: design
+    label: System Design
+    order: 25
+    type: Architecture
+    purpose: The design studio - candidate system designs, their alternatives, hypotheses and diagrams, each linked to the public discussion where it is deliberated. Candidates only, never accepted architecture.
+
   - id: adr
     label: Decision Records
     order: 30

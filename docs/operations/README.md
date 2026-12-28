@@ -21,3 +21,6 @@ pages are about the repository, not about the architecture of Spec Kitty.
   continuous validation, publication, labels and issue forms.
 - [Ways of working](./ways-of-working.md) — how contributors work in Wayfinder.
   Ratified by the Architect on 5 December 2026.
+- [Design discussions and page comments](./design-discussions.md) — where
+  the public discussions live, where their routing is configured, and how a
+  design article opens and pins its discussion.
