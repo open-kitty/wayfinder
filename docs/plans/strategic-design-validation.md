@@ -15,6 +15,7 @@ related:
   - plans/strategic-design-conflicts
   - plans/design-sessions
   - plans/architectural-elaboration
+  - plans/open-decisions
 ---
 
 # Strategic design validation

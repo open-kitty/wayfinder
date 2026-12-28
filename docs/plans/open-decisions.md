@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
