@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-27T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,8 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-28 — Curation pass: small fixes before publication](./2026-12-28-curation-pass.md)
+- [2026-12-28 — Doc Kitty 0.10.0 and page comments](./2026-12-28-doc-kitty-0-10-0-page-comments.md)
 - [2026-12-27 — Where the Kitty Variation doctrine lives: the Architect's correction recorded](./2026-12-27-kitty-variation-home-correction.md)
 - [2026-12-27 — Wayfinder's labels follow the six-tracker conventions](./2026-12-27-labels-six-tracker-conventions.md)
 - [2026-12-27 — Relicensing the core tools under the EUPL: the Operator's decisions recorded](./2026-12-27-eupl-licensing-decisions.md)
@@ -59,8 +61,6 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 - [2026-12-20 — Clockwork reconciliation applied](./2026-12-20-clockwork-reconciliation-applied.md)
 - [2026-12-20 — Operation Clockwork reconciliation: proposed reference amendments](./2026-12-20-clockwork-reconciliation.md)
 - [2026-12-20 — G-11: the dispositions of 20 December recorded and reconciled](./2026-12-20-g11-dispositions.md)
-- [2026-12-19 — Operation Open Reach: research on ecosystem capability access](./2026-12-19-operation-open-reach.md)
-- [2026-12-19 — Establishing governance with a team: research for G-11](./2026-12-19-establishment-by-interview.md)
 - [2026-12-20 — The last two release statements: one corrected, one put to the Architect](./2026-12-20-deferred-release-statements.md)
 - [2026-12-20 — Operation Clockwork: implementation archaeology of Core and the Orchestrator](./2026-12-20-operation-clockwork-archaeology.md)
 - [2026-12-20 — Clockwork Q5: the Architect's answer recorded](./2026-12-20-clockwork-q5-answer.md)
@@ -73,6 +73,8 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 - [2026-12-20 — Operation Canary: producing an assurance signal is not using it; research and the Operator's disposition](./2026-12-20-operation-canary.md)
 - [2026-12-20 — Operation Forward Bearings: research recorded, and the dispositions of 20 December](./2026-12-20-operation-forward-bearings.md)
 - [2026-12-20 — Roadmap corrections after the RC9 debrief: the 4.0.0 gate and Charter's service releases](./2026-12-20-roadmap-corrective-rc9.md)
+- [2026-12-19 — Operation Open Reach: research on ecosystem capability access](./2026-12-19-operation-open-reach.md)
+- [2026-12-19 — Establishing governance with a team: research for G-11](./2026-12-19-establishment-by-interview.md)
 - [2026-12-19 — Provisioning and product composition: dispositions recorded, reference reconciled, ADR-0011 proposed](./2026-12-19-provisioning-and-product-composition.md)
 - [2026-12-19 — The landing-confirmation ruling of 18 December recorded](./2026-12-19-landing-confirmation-ruling.md)
 - [2026-12-19 — Operation Clear Bearings: the open decisions reconciled](./2026-12-19-clear-bearings-register-reconciliation.md)
@@ -82,13 +84,13 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 - [2026-12-19 — A reconciliation event for diverging status records: research](./2026-12-19-reconciliation-event-research.md)
 - [2026-12-19 — Native distribution of the Java services, and the macOS build: research](./2026-12-19-native-distribution-research.md)
 - [2026-12-19 — Release build margin and the cold-cache rule: research added](./2026-12-19-release-build-margin.md)
-- [2026-12-17 — Completing the governance responsibility transfer: research record](./2026-12-17-governance-responsibility-transfer.md)
 - [2026-12-19 — Operation Front Door: concluded without a Receptionist](./2026-12-19-front-door-conclusion.md)
 - [2026-12-18 — Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim](./2026-12-18-event-horizon-reconciliation.md)
 - [2026-12-18 — Operation Front Door: trials, and the decisions referred to the worklist](./2026-12-18-front-door-trials.md)
 - [2026-12-18 — Operation Living Blueprint: discover the capability before building it](./2026-12-18-operation-living-blueprint.md)
 - [2026-12-18 — Operation False Dawn: the investigation report](./2026-12-18-operation-false-dawn.md)
 - [2026-12-18 — Event Horizon rulings: a note that guards attach to transitions](./2026-12-18-event-horizon-guards-note.md)
+- [2026-12-17 — Completing the governance responsibility transfer: research record](./2026-12-17-governance-responsibility-transfer.md)
 - [2026-12-17 — Ways of working amended; Wayfinder set up for Spec Kitty](./2026-12-17-ways-of-working-and-spec-kitty.md)
 - [2026-12-17 — Operation Front Door: orientation research and a candidate Receptionist](./2026-12-17-operation-front-door.md)
 - [2026-12-17 — Event Horizon: the intended architecture for transition authority](./2026-12-17-event-horizon-intended-architecture.md)
@@ -100,10 +102,10 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 - [2026-12-16 — Saving Grace SG-6: ADR-0007 reconciled and accepted](./2026-12-16-saving-grace-sg6-reconciliation.md)
 - [2026-12-16 — Operation Bring Down the House: research record and proposed ADR-0007](./2026-12-16-operation-bring-down-the-house.md)
 - [2026-12-16 — Operation Native Kitty: harness adaptation and section navigation](./2026-12-16-operation-native-kitty.md)
+- [2026-12-16 — Repository references moved to the open-kitty organisation](./2026-12-16-open-kitty-org-move.md)
 - [2026-12-14 — Operation Cartographer's Compass](./2026-12-14-cartographers-compass.md)
 - [2026-12-14 — Adviser designations replaced; a positioning reference removed](./2026-12-14-designations-and-drawbridge.md)
 - [2026-12-14 — Roadmap reconciled: from reconnaissance to realisation](./2026-12-14-roadmap-reconciled.md)
-- [2026-12-16 — Repository references moved to the open-kitty organisation](./2026-12-16-open-kitty-org-move.md)
 - [2026-12-13 — Confirmation of Option A](./2026-12-13-option-a-confirmation.md)
 - [2026-12-13 — Reconciliation with the Evolutionary Bridge research](./2026-12-13-clear-bearings-reconciliation.md)
 - [2026-12-13 — Proportionate review and corroboration](./2026-12-13-proportionate-review-and-corroboration.md)
