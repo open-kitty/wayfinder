@@ -165,6 +165,7 @@ export const sidebar = [
       // once the list spans two years.
       group("Architect's direction", [
         page('28 Dec · Design studio: landing confirmation', 'context/architect-confirmation-2026-12-28-design-studio-landing'),
+        page('28 Dec · Design article refined: re-approval', 'context/architect-reapproval-2026-12-28-design-article-refinement'),
         page('28 Dec · Design studio: approval', 'context/architect-approval-2026-12-28-design-studio'),
         page('28 Dec · Undertaking custody and identity: answers', 'context/architect-answers-2026-12-28-left-luggage'),
         page('28 Dec · Curation pass: landing confirmation', 'context/architect-confirmation-2026-12-28-curation-landing'),
@@ -444,6 +445,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-28 Design article refined to the research', 'changelog/2026-12-28-design-article-refined'),
     page('2026-12-28 System Design section and design discussions', 'changelog/2026-12-28-system-design-section'),
     page('2026-12-28 Operation Left Luggage research', 'changelog/2026-12-28-operation-left-luggage'),
     page('2026-12-28 Curation pass: approvals', 'changelog/2026-12-28-curation-approvals'),
