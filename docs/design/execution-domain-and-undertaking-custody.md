@@ -96,7 +96,7 @@ flowchart LR
 5. **Undertaking custody**: an undertaking's identity, and the discovery,
    access and custody of its authored working material.
 
-**Custody is not a second authority.** Undertaking custody does not decide
+**Candidate.** **Custody is not a second authority.** Undertaking custody does not decide
 progression and does not hold governance. It answers what is held for an
 undertaking, and hands it out or refuses, with the reason.
 

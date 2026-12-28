@@ -40,5 +40,7 @@ the published documentation a surface for architectural deliberation.
 - The site's page comments configuration. Ordinary pages keep the Page
   comments category; a design article pins its own discussion by number.
 - Every new page is a draft, so Doc Kitty embeds no comments on it. A
-  design article links its discussion in its text instead. Whether candidate
-  designs should carry embedded comments is put to the Architect.
+  design article links its discussion in its text instead. Under the
+  Architect's ruling of 28 December that a page may be `active` with explicit
+  Candidate marks (wayfinder#181), an approved design article carries its
+  pinned thread embedded; whether to approve one is put to the Architect.
