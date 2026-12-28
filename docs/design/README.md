@@ -5,7 +5,7 @@ description: "The design studio: candidate system designs with their alternative
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T08:46:47Z
+  at: 2026-12-28T09:15:15Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Hub

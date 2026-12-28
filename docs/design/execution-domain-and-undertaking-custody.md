@@ -4,7 +4,7 @@ description: "A candidate five-part split of work execution, including undertaki
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T09:02:57Z
+  at: 2026-12-28T09:15:15Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -41,8 +41,8 @@ feedback:
 > [!NOTE]
 > **Research update, 28 December 2026.** The research commissioned on
 > wayfinder#180,
-> [Operation Left Luggage](https://github.com/open-kitty/wayfinder/pull/183)
-> (proposed, not yet landed), refines this candidate. Among its findings:
+> [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md)
+> refines this candidate. Among its findings:
 > undertaking custody is largely the holding part of the Decided
 > [work context](../architecture/domain/work-context.md) concern;
 > `mission_id` identifies one Mission arrangement, not the Undertaking; it
@@ -50,7 +50,7 @@ feedback:
 > capability yet"), and a read-only command-line first slice before any
 > HTTP adapter. Of its nine questions to the Architect, three are
 > answered
-> ([answers of 28 December 2026](https://github.com/open-kitty/wayfinder/blob/research/undertaking-custody-boundaries/docs/context/architect-answers-2026-12-28-left-luggage.md)):
+> ([answers of 28 December 2026](../context/architect-answers-2026-12-28-left-luggage.md)):
 > custody is part of the work-context concern, with no new domain (Q1);
 > undertaking identity is the Undertaking's own, not `mission_id` (Q2);
 > operational facts are authoritative over documents (Q3). The first
@@ -212,8 +212,9 @@ only.
   [Operation Switchyard](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md),
   [Operation Afterimage](https://github.com/open-kitty/wayfinder/tree/main/docs/research/operation-afterimage-2026-12),
   [Operation Crossroads](https://github.com/open-kitty/wayfinder/tree/main/docs/research/operation-crossroads-2026-12).
-  The investigation of current Core main commissioned on wayfinder#180 is
-  under way; this article links its findings when they are proposed.
+  The investigation of current Core main commissioned on wayfinder#180,
+  [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md),
+  is summarised in the research update above.
 - [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md),
   [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md),
   [ADR-0009](../adr/0009-discover-the-operational-capability-before-its-software-realisation.md).
