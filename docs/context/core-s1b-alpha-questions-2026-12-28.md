@@ -185,3 +185,47 @@ advised against asking the Architect what an approval attaches to in Git
 terms, so the principle was asked instead. It also warned that "establish
 the guarantee first" can become a licence to retire, and suggested planting
 a defect for each retired family of checks rather than relying on a mapping.
+
+## Addendum, 28 December 2026: how 8626 lands
+
+*Added after the record above, which is left as it was.* Relayed by the
+Custodian Lab dispatcher from Cloud Kitty's Root Dispatcher, and checked at
+source: the Operator has ruled how Core pull request 8626 lands. This
+settles the Operator's earlier "Decide at landing" for 8626
+([answers of 28 December](./architect-answers-2026-12-28-landing-and-approval.md)).
+
+**At source.** S1b-α recorded the ruling as Decision Moment
+[`01MAYH71GDHQJ4HCEY6YJ5GJ8P`](https://github.com/open-kitty/spec-kitty/blob/6f28a32dbce5a2a2a0c04bc42f3aca2ef679ac48/kitty-specs/authored-states-and-asset-guards-01MAPJKZ/decisions/DM-01MAYH71GDHQJ4HCEY6YJ5GJ8P.md),
+`kitty-specs/authored-states-and-asset-guards-01MAPJKZ/decisions/DM-01MAYH71GDHQJ4HCEY6YJ5GJ8P.md`
+on the Mission branch `kitty/mission-authored-states-and-asset-guards-01MAPJKZ`
+at `6f28a32d` (evidence). It is resolved, and its record reads:
+
+```text
+Question: May the Core Lander rewrite #8626's history at landing, so the approval-stamp commits are not ancestors on main?
+Options: "Keep the merges as reviewed" / "Clean history at landing; #8626 review supersedes the SHA-keyed record"
+Final answer: Clean history at landing; #8626 review supersedes the SHA-keyed record
+Rationale: Operator ruling 28 Dec (relayed by the Root Dispatcher, confirmed first-hand): the Core Lander cleans #8626's history fully at landing (rebase/squash, tree verified unchanged). The approval-stamp commits of WP01-04, WP11 and WP16-18 will not be ancestors on main; #8626's own review supersedes that SHA-keyed record. S1b-alpha does not push to #8626 after handover; #8627, #8628 and #8630 are rebased onto main after it lands. Evidence for the Custodian Lab's Q1: approval keyed to commit identity does not survive a history rewrite, and the Operator chose review of the integrated result over preserving it.
+```
+
+The record is S1b-α's, opened by its agent; its rationale says the ruling
+was confirmed first-hand there. This session did not see the Operator's own
+words.
+
+**What it changes here.**
+
+- *Q1.* The finding that the 8 approval stamps "will not hold on `main` by
+  an ordinary landing" is now the plan, chosen deliberately. The record of
+  each work package's approval, keyed to its commit, will not be in `main`'s
+  history; the review of 8626 as a whole takes its place.
+- *Candidate 2.* "No approval has been lost so far" stops holding once 8626
+  lands. The loss is chosen, with the integrated result reviewed instead, so
+  it is not a case for building approval keyed to content. Candidate 2 still
+  waits: the principle is answered, and no mechanism is commissioned.
+
+*Interpretation.* One observation, from one ruling: for this integrated
+landing, the review evidence that counts attaches to the reviewed integrated
+result, not to the identity of the lane-approval commits. It is not a general
+rule. Ruling C asks to "Retain work-package approval bounds where
+applicable"; whether that applies to a landing like this one is not ruled.
+Both bear on
+[SA-2](../plans/open-decisions.md#questions-from-core-s1b-α).
