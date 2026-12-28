@@ -57,9 +57,10 @@ design article.
 ## Designs
 
 - [Execution domain decomposition and undertaking custody](./execution-domain-and-undertaking-custody.md):
-  a candidate split of how work is executed, with a new candidate part
-  that holds an undertaking's identity and its authored working material
-  and lets consumers read it. From
+  a candidate split of how work is executed, in which undertaking custody,
+  within the work-context concern, indexes an Undertaking's authored working
+  material and lets consumers read it. Refined by the research of
+  [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md). From
   [wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180);
   [discussion #20](https://github.com/orgs/open-kitty/discussions/20).
 
