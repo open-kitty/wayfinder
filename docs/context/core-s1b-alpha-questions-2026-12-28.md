@@ -211,6 +211,12 @@ The record is S1b-α's, opened by its agent; its rationale says the ruling
 was confirmed first-hand there. This session did not see the Operator's own
 words.
 
+**Confirmed first-hand.** The Operator confirmed that the ruling is his,
+first-hand in the question dialog of the Custodian Lab lander
+(`session_01E5wJU8tSDcj5XFeug4UgvZ`) on 28 December 2026, while the lander
+landed Wayfinder pull request 188. Asked "Is that ruling yours, and should I
+land #188?", he answered: "Mine; record, merge".
+
 **What it changes here.**
 
 - *Q1.* The finding that the 8 approval stamps "will not hold on `main` by
