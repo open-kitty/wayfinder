@@ -1,8 +1,8 @@
 ---
 title: Architect's answers in the Wayfinder charter discussion
-description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Kept as the discussion proceeds; nothing here adopts a charter.
+description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Recorded from 3 to 5 December 2026; nothing here adopts a charter.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter]
@@ -29,6 +29,10 @@ It is a source record and is not edited to track later decisions. On the Archite
 7 December 2026 ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)),
 advisers' designations are replaced by neutral phrases in square brackets; the
 images are kept unchanged. **No charter is adopted by any answer here.**
+
+> [!NOTE]
+> **Closed** (note added on 28 December 2026). The last entry is of 5
+> December 2026; nothing has been added since.
 
 | # | Date | Question | Answer |
 |---|---|---|---|

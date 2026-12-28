@@ -2,7 +2,7 @@
 title: "Events reads and the storage boundary: the Architect's rulings of 25 December 2026"
 description: "Core reads status only through the Events read service and its client; Events 404 sets a configured storage root without git, an Events-owned lock and a stated read exception."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, read-service, storage, record]
@@ -13,6 +13,7 @@ related:
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - plans/open-decisions
+  - context/architect-rulings-2026-12-25-events-persistence-and-continuity
 ---
 
 # Events reads and the storage boundary: the Architect's rulings of 25 December 2026
@@ -43,6 +44,16 @@ related:
 > [the Events write port](../plans/open-decisions.md#the-events-write-port-and-cores-append-module);
 > the exception the second keeps is raised as
 > [where an undertaking's records are kept](../plans/open-decisions.md#where-an-undertakings-records-are-kept).
+
+> [!NOTE]
+> **Superseded in part** (pointer added on 28 December 2026). Asked which
+> earlier records the persistence and continuity rulings of 25 December 2026
+> supersede, among them "(c) the #404 ruling of a 'configured root, with no
+> git'", the Operator answered: "(a) caller-named location, (b) committed
+> mission-events, (c) configured root". See [Events persistence and
+> continuity: the Architect's rulings of 25 December
+> 2026](./architect-rulings-2026-12-25-events-persistence-and-continuity.md).
+> This note is a pointer; the record above is unchanged.
 
 ## The rulings, as relayed
 
