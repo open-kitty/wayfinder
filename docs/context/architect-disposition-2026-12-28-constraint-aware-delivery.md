@@ -73,8 +73,13 @@ The session put a summary to the Architect in its question dialog on
 28 December 2026. The answer confirms the trial. In the same dialog, the
 Architect approved the listing rows added to two approved pages, the
 [Context hub](./README.md) and the [changelog](../changelog/README.md). Both
-carry a `verified` stamp of 2026-12-28T16:27:14Z, the time this was written after the
-answer. No other page is approved by it.
+carry a `verified` stamp of 2026-12-28T16:27:14Z, the time this record was written,
+after the answer. No other page is approved by it.
+
+At landing, the Custodian Lab lander (`session_01E5wJU8tSDcj5XFeug4UgvZ`)
+asked the Architect first-hand whether he approved the rows as written,
+since the question had shown summaries rather than their exact text. He
+answered: "Approve rows, fold, merge". The rows are unchanged.
 
 ```text
 Question: Architect: the Custodian Lab relayed an operational trial as endorsed by you. In short: dispatchers judge when to start work by what currently limits the flow (Drum-Buffer-Rope as a judgement lens), prefer small independent changes, take turns on contested files, group decisions for you, and may leave capacity idle. No scheduler, work limit, metrics or gate, and it grants no landing authority. PR #190 records it as relayed, plus one Candidate habit in the handbook. Is this trial yours, as relayed?

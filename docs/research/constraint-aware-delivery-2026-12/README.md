@@ -146,4 +146,5 @@ study, and gave both dispatchers a proposal only one had made. The session
 corrected all of these, and had the states of six Core pull requests read
 again: none had merged. A second pass by the same reviewer also covered the
 [deferred requirements](../../plans/open-decisions.md#shared-operational-context-and-authority)
-and corrected how that entry stated decided architecture.
+and corrected how that entry stated decided architecture; those corrections
+were reviewed again only by the lander's opposed review at landing.
