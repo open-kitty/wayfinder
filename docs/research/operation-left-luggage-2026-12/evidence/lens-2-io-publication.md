@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Left Luggage, lens 2: artefact I/O and publication"
-description: "Where Core main at b003da20 writes, reads, commits and projects an undertaking's authored material and status, which abstraction it passes through, and what a storage adapter would replace."
+description: "Where Core main at b003da20 writes, reads, commits and projects an undertaking's material and status, through which abstraction, and what a storage adapter would replace."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context

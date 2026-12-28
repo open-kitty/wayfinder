@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Operation Left Luggage, December 2026
-description: "Where Core main at b003da20 resolves destinations, workspaces and an undertaking's authored material, where that material is written, read and published, which defects trace to it, and how the candidate custody decomposition of 28 December holds up. Evidence and advice."
+description: "Where Core main at b003da20 resolves destinations, workspaces and an undertaking's material, where it moves, which defects trace to it, and how the custody candidate holds up."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context

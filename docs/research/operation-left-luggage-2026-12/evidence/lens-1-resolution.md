@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Left Luggage, lens 1: resolution tracing"
-description: "How Core main at b003da20 resolves the project root, Mission identity, the destination roles, workspaces and Op record locations; a path-resolution table, as-is diagrams and a classification of 22 mechanisms."
+description: "How Core main at b003da20 resolves the project root, Mission identity, destinations, workspaces and Op records: a path table, as-is diagrams and 22 mechanisms classified."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context
