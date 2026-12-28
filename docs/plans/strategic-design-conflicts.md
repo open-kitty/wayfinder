@@ -18,6 +18,7 @@ related:
   - plans/design-sessions
   - plans/architectural-elaboration
   - plans/strategic-design-validation
+  - plans/open-decisions
 ---
 
 # Strategic design rulings and remaining uncertainties
