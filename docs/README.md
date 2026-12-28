@@ -217,7 +217,7 @@ section 4). Three kinds of knowledge follow from that:
 
 | Kind | Where |
 |---|---|
-| Ratified architectural intent | The accepted [decision records](./adr/README.md), listed under [Status](#status), and any page the Architect has approved |
+| Ratified architectural intent | The accepted [decision records](./adr/README.md), listed under [Status](#status), and any page the Architect has approved as architectural intent (not source records or changelog entries, whose approval says they are faithful records) |
 | Candidate architectural intent | Draft pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and any proposed [decision record](./adr/) |
 | Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 

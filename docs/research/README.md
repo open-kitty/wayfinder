@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Research evidence
 description: Historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance - not architecture and not decisions.
 doc_status: draft
-updated: 2026-12-23T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Hub
 agent:
