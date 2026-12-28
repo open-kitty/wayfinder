@@ -5,7 +5,7 @@ contact_links:
     about: Read the current architectural knowledge first; an issue requests consideration and approves nothing.
   - name: Ask a question or share an idea
     url: https://github.com/orgs/open-kitty/discussions
-    about: Questions and ideas belong in the community discussions; design discussions go to Ideas.
+    about: Questions about using the tools, and ideas, go to the community discussions; design deliberation goes to Ideas. An architectural question that asks for consideration stays an issue here.
   - name: Report a security vulnerability
     url: https://github.com/open-kitty/.github/blob/main/SECURITY.md
     about: Report privately, never in a public issue. The security policy says how.
