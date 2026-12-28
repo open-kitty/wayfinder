@@ -100,3 +100,21 @@ Answer: Pointer now, fold later
 to the research and its open questions, re-approved with this answer. The
 refinements are to be folded into the article in a follow-up change, which
 will need approval of its own.
+
+## Re-approval of a correction to that note
+
+The Architect had answered four of the research's questions before the
+note was written, so its "nine questions are open" was already wrong. The
+session put a further question in the same dialog, received shortly before
+2026-12-28T09:02:57Z, which the article's `verified` stamp now carries. The text inside the
+block hashes to SHA-256 `bc25d31966e4a15bd653ecf43467e121193319b51fc611ce9cae5cd1fb5adf81` (UTF-8, one trailing newline).
+
+```text
+Question (Architect): Architect: the Research update note I just added to the approved design article (wayfinder#182) says the research's nine questions are open. But you have since answered Q1 (custody is part of work context), Q2 (the Undertaking's own identity, not mission_id), Q3 (facts over documents) and Q5 (composition open, to be discussed on #20). Should I correct the note now?
+Option chosen: Correct the note now (Recommended) — "The note says Q1, Q2 and Q3 are answered and links your answers, says Q5 continues on discussion #20, and says the other five stay open. You re-approve that one edit."
+Answer: Correct the note now (Recommended)
+```
+
+**What was decided.** The note names Q1 to Q3 as answered, with a link to
+the answers, says Q5 continues on discussion 20, and says the other five
+are open.
