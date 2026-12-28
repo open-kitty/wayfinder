@@ -48,10 +48,11 @@ section 3.1.
    implementation is judged for its suitability against the intended design.
    The design is not derived from what the implementation happens to allow.
    For Core (the existing spec-kitty implementation, which today carries
-   several responsibilities at once) this has a concrete form: Core adapts to the intended Charter and Events contracts
-([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
-Accepted 2026-12-01), for Events only once that contract is sufficiently
-described ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
+   several responsibilities at once) this has a concrete form: Core adapts to
+   the intended Charter and Events contracts
+   ([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
+   Accepted 2026-12-01), for Events only once that contract is sufficiently
+   described ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
 6. **Iterate.** Elaboration moves back and forth. A later step may send the
    design back to an earlier one.
 
