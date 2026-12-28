@@ -238,8 +238,8 @@ current.
   listed with the Architect's later directions and the design proposals in
   [source records](./context/founding-sources.md).
 - Convention: Doc Kitty
-  [`docs/context/convention.md`](https://github.com/open-kitty/doc-kitty/blob/e5181b89709548d48542b7ec291f6c86d6840763/docs/context/convention.md)
-  at commit `e5181b8` (Doc Kitty v0.9.0).
+  [`docs/context/convention.md`](https://github.com/open-kitty/doc-kitty/blob/349610bd6e1da1c7b13dde281c1c0b6f3bd7d01a/docs/context/convention.md)
+  at commit `349610b` (Doc Kitty v0.10.0).
 - Historical evidence: the architecture-recovery investigation in
   [`open-kitty/spec-kitty`](https://github.com/open-kitty/spec-kitty/tree/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28)
   at commit `b77416b`. It is evidence, not design, and it stays there.

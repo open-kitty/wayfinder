@@ -50,7 +50,7 @@ architecture (a proposal here), or by accepting it explicitly.
 ## Proposing knowledge
 
 1. Branch from `main` and open a pull request.
-2. Follow the [Doc Kitty convention](https://github.com/open-kitty/doc-kitty/blob/e5181b89709548d48542b7ec291f6c86d6840763/docs/context/convention.md):
+2. Follow the [Doc Kitty convention](https://github.com/open-kitty/doc-kitty/blob/349610bd6e1da1c7b13dde281c1c0b6f3bd7d01a/docs/context/convention.md):
    the section tree, kebab-case file names, one concern per file, full
    frontmatter, relative links inside `docs/`, and links to other repositories
    pinned to a commit.
@@ -178,7 +178,7 @@ through Doc Kitty's generic MCP server, `@open-kitty/doc-kitty-mcp` on GitHub
 Packages. It needs the same `read:packages` token as the toolkit. Point the MCP
 client at `doc-kitty-mcp --site https://open-kitty.github.io/wayfinder`, or at a
 local build with `doc-kitty-mcp --dir site/dist`; the
-[MCP server quickstart](https://github.com/open-kitty/doc-kitty/blob/e51c06016897ebf15ee08e9781abe5a0f6bcb985/docs/guides/mcp-server-quickstart.md)
+[MCP server quickstart](https://github.com/open-kitty/doc-kitty/blob/349610bd6e1da1c7b13dde281c1c0b6f3bd7d01a/docs/guides/mcp-server-quickstart.md)
 has the client configuration. The server is not a dependency of this
 repository, and a page read through it is no more approved than its
 `doc_status` says. In a checkout, the Markdown under `docs/` is the same
