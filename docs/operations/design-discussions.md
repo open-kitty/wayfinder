@@ -96,17 +96,23 @@ as a move: pin the thread's number first.
 ## Drafts
 
 Doc Kitty never shows comments on a draft page, even on a site that
-publishes drafts, as this one does (Doc Kitty ADR-0094, decision 4). Most
-of Wayfinder is draft until the Architect approves it, and every design
-article is a draft. So:
+publishes drafts, as this one does (Doc Kitty ADR-0094, decision 4). Every
+new design article starts as a draft, so:
 
-- an approved page carries the embedded Page comments thread;
-- a draft page carries none; a design article carries its authored link to
-  its System Design discussion, which works the same on the site and on
-  GitHub;
-- when a design article is approved, its pinned discussion is embedded
-  under it with no further change.
+- a draft page carries no embedded thread; a design article carries its
+  authored link to its System Design discussion, which works the same on
+  the site and on GitHub;
+- an approved page carries the embedded thread: Page comments for an
+  ordinary page, and its pinned System Design discussion for a design
+  article, with no further change.
 
-Whether design articles should show embedded comments while they are
-candidates is a question for the Architect; it is not settled by this
-page.
+A design article can be approved while it stays a candidate. The
+Architect's ruling of 28 December 2026 allows a page to be `active` while it
+explicitly marks its own statements *Candidate*: approval then covers the
+statement that the design is a candidate, not the design, and every later
+edit needs re-approval (D-12 point 1, curation pass, wayfinder#181). No
+status of its own is added for candidates (D-12 point 4). So a design
+article that is to carry embedded comments marks every design statement
+**Candidate** and is put to the Architect for approval like any other page.
+Whether to do so for a given article, given that each revision of an
+evolving design then needs re-approval, is the Architect's call.
