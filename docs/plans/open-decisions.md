@@ -1740,7 +1740,7 @@ direct confirmation each time, and in which repositories?
   instruct a merge
   ([repository governance](../operations/repository-governance.md#authority-to-instruct-merges));
   asked on 28 December 2026 whether others may
-  ([#12](https://github.com/open-kitty/wayfinder/issues/12)), the Architect
+  ([decision](../context/architect-decisions-2026-12-28-required-review-and-merge-authority.md)), the Architect
   answered "None for now". Other repositories set their own rules.
 - **Where the question comes from.** The
   [trial of 28 December 2026](../context/architect-disposition-2026-12-28-constraint-aware-delivery.md),
@@ -1781,23 +1781,28 @@ people and agents in different harnesses.
 
 **What is already decided, and stays.**
 
-- A view of where work stands is derived, decides nothing and is never a
-  second source of truth
-  ([operational awareness](../architecture/domain/operational-awareness.md)).
-  The dashboard the requirements ask for is one realisation of that concern.
+- A view derived from authoritative information never competes with it
+  ([INV-03](../architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information)).
 - Who answers, decides and acts is the
   [organisational domain's](../architecture/domain/organisational-domain.md)
-  question. When an authority provider cannot be reached, that is reported and
-  what needs it is refused
+  question.
+- When an established *governance* provider cannot be reached, that is
+  reported and what needs it is refused, with a transitional exception for
+  Core 4.0.0
   ([contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation)).
+  Whether the same holds for an authority source is part of #162.
 - Charter, Core and Events keep the responsibilities they have
   ([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem)),
   and guidance still reaches an agent in its harness's own form
   ([harness adaptation](../architecture/logical-architecture.md#harness-adaptation)).
 
+*A reading:* the dashboard the requirements ask for would be one realisation of
+[operational awareness](../architecture/domain/operational-awareness.md), a
+concern Wayfinder already describes.
+
 **The questions kept for then.**
 
-| | Question | For | Already open at |
+| | Question | For | Already open, at least in part, at |
 |---|---|---|---|
 | SC-1 | How does a participant find out who holds authority over a matter, its limits, what stays reserved, and whether a delegation was changed or withdrawn? | #162 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope) |
 | SC-2 | How are relayed information, a proposal, an authorised decision, a recorded fact and a consent a platform requires told apart where they are shown together? | Both | The same entry, for what is declared against what is established |
@@ -1805,6 +1810,7 @@ people and agents in different harnesses.
 | SC-4 | What shared picture do people and agents in independent harnesses need (work, owners, dependencies, contested surfaces, blockers, decisions waiting, what limits the flow), and how does it show what is stale, unavailable or uncertain? | #163 | [What operational history is authoritative for](#what-operational-history-is-authoritative-for) |
 | SC-5 | How are updates, handoffs, revised instructions and acknowledgements attributed and recovered, so that the Operator is not the relay? | #163 | [Coordination needs behind the relay burden](#what-the-design-does-not-yet-answer) |
 | SC-6 | How is review evidence found, and its applicability to this contribution and its integration judged? | #163 | [SA-2](#questions-from-core-s1b-α) |
+| SC-7 | How do participants recover decisions, rationale, findings and correspondence, with source and supersession, and tell history, current authority and unverified recollection apart? Who may read what? | #163 | Not found |
 
 **To settle when it is taken up.** Three points the reconciliation found:
 
@@ -1812,11 +1818,14 @@ people and agents in different harnesses.
   decided allocation gives Charter the semantics of established governance and
   says that it does not own organisational authority. The two fit if the first
   is meant; the wording should say so before a design relies on it.
-- *Departure II* is not described in Wayfinder, so nothing here says how to
-  tell that this condition is met.
+- *Departure II* is named in Wayfinder as an exercise by a consumer of the
+  released ecosystem. Its scope and completion are not recorded here, so
+  nothing says how to tell that this condition is met.
 - *The "already proposed" experiments* across harnesses and with scoped
-  delegation, which the requirements would extend, were not found in
-  Wayfinder. Their source is needed first.
+  delegation, which the requirements would extend, were not found by a
+  search of Wayfinder. The nearest is the
+  [composition experiment](./composition-experiment.md), which is not shown to
+  be the source.
 
 **Bearing on other questions.** Where artefacts are kept
 ([#164](https://github.com/open-kitty/wayfinder/issues/164)) and a shared Git
@@ -1825,8 +1834,10 @@ and persistence library
 not prejudged. The account of the messagebox test that #163 asks for still
 comes first there, within that experiment's distribution limits. The
 requirements rule out a mandatory scheduler, a new orchestrator, a permission
-engine, a custom hook stack, a universal event bus and a prescribed central
-database.
+engine, a custom hook stack, a universal event bus, a prescribed central
+database, identity surveillance, and a board that people must keep up by hand.
+They also describe a later trial with consumers, and ask that it not be judged
+by dashboard activity or throughput alone.
 
 Nothing here is a commission or a release prerequisite.
 
@@ -3814,7 +3825,8 @@ Besides those:
   ([evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/constraint-aware-delivery-2026-12/README.md),
   testimony). The relayed trial asks that three things be kept apart: finding a decision that
   was already made, holding a grant of authority, and giving a consent that a
-  platform requires. The consumer requirements that follow from this are
+  platform requires. Consumer requirements that state some of the
+  needs are
   [deferred](#shared-operational-context-and-authority).
 - **Compatibility across the pack format, Charter's interface and
   Core.** Each owns its own contract version (D-11 is Charter's), but who
