@@ -2,7 +2,7 @@
 title: Operation Cartography commission and design handover
 description: The Architect's commission of 2026-12-07 to elaborate the domain architecture, with the design handover and the candidate structural diagram.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, domain-architecture, operation-cartography]
@@ -41,6 +41,15 @@ related:
 > candidate, hypothesis or open; the record keeps those words. It is a
 > direction and a design handover, not an accepted decision record, and it
 > ratifies nothing. This page is not edited to track later decisions.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
 
 ## Operation Cartography — Domain architecture elaboration
 

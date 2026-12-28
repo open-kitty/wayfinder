@@ -2,7 +2,7 @@
 title: Operation Clear Deck commission
 description: The Architect's commission of 2026-12-11 to reconcile the Wayfinder reference into one coherent current account of the intended architecture.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, clear-deck, reconciliation]
@@ -23,6 +23,15 @@ related:
 > The text is unchanged, except that its title line and section titles are
 > headings one level lower. This page marks nothing approved, and it is not
 > edited to track later decisions.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
 
 ## Operation Clear Deck — Architectural Reconciliation
 

@@ -2,7 +2,7 @@
 title: Architectural inception brief
 description: The operator's brief of 2026-11-29 for Wayfinder's architectural inception, with the repository conventions that accompanied it, kept as a source record.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record]
@@ -22,6 +22,15 @@ related:
 > track later decisions. It is one of the
 > [founding source records](./founding-sources.md): a source of intent, not
 > ratified architectural knowledge.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
 
 ## Part 1: the mission
 
