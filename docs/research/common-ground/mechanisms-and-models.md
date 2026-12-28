@@ -37,7 +37,7 @@ treadmill](../../plans/research-programme.md#mechanisms), the
 [enforcement interaction vocabulary](../../context/glossary.md#enforcement-interaction),
 and the [proxy, enforcement and architectural debt loops](../../plans/research-programme.md#causal-models)
 (definitions in the [glossary](../../context/glossary.md#research-vocabulary)).
-This page adds the mechanisms and models recorded later, from 11 to 22
+This page adds the mechanisms and models recorded later, from 11 to 28
 December, and new evidence for the earlier ones
 ([below](#later-evidence-for-entries-defined-elsewhere)).
 
@@ -67,7 +67,8 @@ Labels follow the source wherever it gives them.
 
 Every identifier on this page was assigned by this catalogue on 21 December
 2026, except CG-MEC-019 and CG-MEC-020, which were added on 22 December
-2026 on the Operator's ask; none is the register's
+2026 on the Operator's ask, and CG-MEC-021 and CG-MEC-022, added on
+28 December 2026 from a relayed commission; none is the register's
 ([whose identifiers](./README.md#how-to-read-an-entry)). The kind says what the evidence
 supports: a *hypothesis* has no observed instance of its outcome cited.
 
@@ -93,6 +94,8 @@ supports: a *hypothesis* has no observed instance of its outcome cited.
 | [CG-MEC-018](#cg-mec-018-capability-attrition-through-migration) | Capability attrition through migration | Hypothesis | Candidate | 17 Dec |  |
 | [CG-MEC-019](#cg-mec-019-assurance-induced-retention) | Assurance-induced retention | Hypothesis | Candidate (Operator asked for capture) | 22 Dec |  |
 | [CG-MEC-020](#cg-mec-020-obligation-inertia) | Obligation inertia | Observation | Candidate (Operator asked for capture) | 22 Dec |  |
+| [CG-MEC-021](#cg-mec-021-assurance-bottleneck-migration) | Assurance Bottleneck Migration | Hypothesis | Candidate | 28 Dec |  |
+| [CG-MEC-022](#cg-mec-022-assurance-depreciation) | Assurance Depreciation | Mechanism | Candidate | 28 Dec |  |
 
 ---
 
@@ -1454,6 +1457,133 @@ read from Core's history, nothing run.
 **Sources.** The Operator's instruction of 22 December 2026, as relayed by
 the dispatcher; the definition as relayed with it. Evidence from Operation
 Ancestral Debt as linked. Not from the register.
+
+---
+
+### CG-MEC-021 Assurance Bottleneck Migration
+
+*Hypothesis · Candidate · first recorded 28 December 2026*
+
+**In brief.** When writing a change becomes cheap, the limit on delivery may
+move to whatever makes the change trustworthy and part of the whole:
+verification, integration or human judgement. Changes that wait there can lose
+value, because what they were checked against moves on.
+
+**Three costs it helps to keep apart.** The names are new here; the first two
+regroup ideas that already have a home.
+
+| Cost | What it is | A possible response |
+|---|---|---|
+| Inherent assurance | The confidence this change actually needs ([legitimate verification](../../plans/research-programme.md#mechanisms)) | Keep it |
+| Accidental assurance | Checks that are obsolete, redundant, unreliable or misplaced ([inverted assurance](./patterns-and-anti-patterns.md#cg-pat-013-inverted-assurance), [misplaced enforcement](../../plans/research-programme.md#mechanisms)) | Retire or narrow it, once the guarantee it served is known to hold otherwise |
+| Congestion | Queues, coordination, retries and evidence that has to be renewed, because steps differ in capacity | Admit less, in smaller pieces, without dropping review the change needs |
+
+The aim is less unnecessary spending, not less engineering quality
+([guidance of 26 December](../../context/architect-guidance-2026-12-26-delivery-and-preservation.md)).
+
+**Observed.** From [two dispatchers' accounts](../constraint-aware-delivery-2026-12/README.md) and a check at source.
+- [Observation, relayed] Both said that writing the changes did not limit
+  delivery. One named the Operator's decisions; the other a large integration
+  batch, then continuous integration, then the Operator's confirmation.
+- [Verified, from public pages] Three waiting Core pull requests were updated
+  within minutes of the batch they waited for being merged. None had landed
+  when read.
+- [Verified, by the curation record] An opposed review moved 15 of 71 sampled
+  "ready" calls to "ready after a small fix": assurance that found something.
+
+**Interpretations.**
+- [Interpretation] A single blocked dependency is not a constraint. A
+  constraint limits the flow again after that dependency clears.
+- [Hypothesis] The constraint moves when it is relieved, so naming it once is
+  not enough.
+
+**Counterexamples and limits.**
+- That the limit *moved* because implementation became cheap is not shown.
+  There is no earlier period to compare with, and nothing was timed.
+- Continuous integration is not presumed to be the limit. Nine runs took 1 to
+  47 minutes, and neither account ranks it first.
+- Faster landing is not more trustworthy delivery. The merge that released the
+  queue also brought known, unfixed findings into `main`, one of them a
+  security path that fails open.
+- Congestion is not general. One dispatcher reports that work split across
+  repositories ran in parallel "with almost no interference"; the clashes were
+  on shared pages.
+- Two coordinators, about two days, each describing their own work.
+
+**Constructive practice (research implication, not guidance).** A practice
+this points to: asking what limits the flow now before starting more work. The
+Architect endorsed a trial of this as a dispatcher's judgement
+([as relayed](../../context/architect-disposition-2026-12-28-constraint-aware-delivery.md));
+endorsing a trial is not evidence that it works.
+
+**Related, not synonyms.**
+[CG-MEC-012](#cg-mec-012-unattended-throughput-reinforcing-liability-production),
+which concerns what fast production leaves behind, not where it queues;
+[CG-MEC-019](#cg-mec-019-assurance-induced-retention);
+[CG-MEC-022](#cg-mec-022-assurance-depreciation).
+
+**Sources.** The commission of 28 December 2026, as relayed; the
+[research note](../constraint-aware-delivery-2026-12/README.md). Not from the register.
+
+### CG-MEC-022 Assurance Depreciation
+
+*Mechanism · Candidate · first recorded 28 December 2026*
+
+**In brief.** Evidence about a change can stop applying while the review that
+produced it remains a fact. Two causes look alike and differ:
+
+- **Legitimate depreciation.** The content, a dependency or the relevant
+  context changed, so the evidence may no longer cover the result.
+- **Artificial depreciation.** Only the administration changed, such as a
+  commit's identifier, and evidence that still applies is treated as void.
+
+**Observed.**
+- [Observation, by one reviewer, not repeated] Legitimate: in a Git trial, the approved files placed on a newer
+  base silently undid someone else's fix
+  ([Core S1b-α's questions](../../context/core-s1b-alpha-questions-2026-12-28.md#the-candidates)).
+- [Observation, by a witness] Artificial: commits rewritten to satisfy a guard
+  lost their landing authorisation, which was tied to the commit
+  ([assurance invalidation cascade](../../plans/research-programme.md#mechanisms)).
+- [Observation, from reading Core's code, not running it] Rewriting a work
+  package's own branch loses its approval; rewriting a copy of it does not
+  ([check at source](../../context/core-s1b-alpha-questions-2026-12-28.md#what-the-check-at-source-found)).
+
+**Interpretations.**
+- [Interpretation] Neither easy test works. The same files do not prove the
+  same behaviour once integrated, and a new commit identifier does not by
+  itself make evidence useless.
+- [Interpretation] Three things are worth stating apart: what the evidence was
+  about and where it came from; what has changed since; whether it still
+  applies.
+
+**What is already settled, and is not reopened here.** That the occurrence of a
+review survives the loss of its applicability is Decided
+([historical evidence and current applicability](../../architecture/domain/decisions-and-operational-history.md#historical-evidence-and-current-applicability)).
+For unedited work on a changed base, the Architect answered that approval
+stands unless a dependency moved; who judges that is open
+([SA-2](../../plans/open-decisions.md#questions-from-core-s1b-α)). This entry
+proposes no approval stamp, hash or other mechanism.
+
+**Counterexamples and limits.**
+- Binding an approval to a commit is a cautious choice with a benefit: it
+  refuses content nobody reviewed. How often it discards evidence that still
+  applied has not been counted.
+- Each kind rests on one instance, and the artificial one on one witness.
+- Core pull request 8626 is not a clear case of artificial loss. Its stamps
+  were given up by decision, with review of the integrated result in their
+  place.
+- Telling the two apart needs someone to judge dependence. A wrong
+  "artificial" lets an unreviewed interaction through.
+
+**Related, not synonyms.** The
+[assurance invalidation cascade](../../plans/research-programme.md#mechanisms)
+is one route to artificial depreciation;
+[assurance debt](../../plans/research-programme.md#mechanisms) concerns the
+burden of assurance, not its applicability;
+[CG-MEC-021](#cg-mec-021-assurance-bottleneck-migration).
+
+**Sources.** The Custodian's synthesis in the commission of 28 December 2026,
+as relayed; the records linked above. Not from the register.
 
 ---
 

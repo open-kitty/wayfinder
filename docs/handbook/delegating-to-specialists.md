@@ -1,8 +1,8 @@
 ---
 title: Delegating to specialists
-description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and four working habits.
+description: Guidance on separating coordination from performance with a dispatcher and specialists - what it buys, what it costs, three distinctions and five working habits.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Guide
 kind: Reference
 tags: [handbook, delegation, orchestration, coordination]
@@ -75,7 +75,7 @@ Three distinctions keep the arrangement honest:
   delegated to it
   ([decision authority](../architecture/domain/organisational-domain.md#decision-authority)).
 
-This page recommends four habits to dispatchers (**Candidate** guidance).
+This page recommends five habits to dispatchers (**Candidate** guidance).
 They keep the arrangement productive rather than busy:
 
 - **Calibrate forecasts against what happens.** Check estimates against
@@ -119,6 +119,30 @@ They keep the arrangement productive rather than busy:
 - **Report what exists.** Keep apart what is implemented and demonstrated,
   what is merged but unshown, and what is only specified, prototyped or
   unmerged.
+- **Start work at the pace it can be finished.** *A trial.* Before
+  starting more, ask what limits the flow now: a decision, a review, an
+  integration, or nothing. If the new work would only
+  join that queue, it can wait, and an idle specialist is not a fault. A
+  commission need not start the moment it arrives.
+  - Prefer small changes that can land on their own. Take turns on a contested
+    page or file, and let independent work run side by side. Overlapping files
+    are one sign of dependence, not the only one.
+  - Check the current state before instructing. Bring decisions prepared and
+    grouped, each complete enough to answer. Send a digest at a milestone, not
+    a running commentary.
+  - Look again when the limit moves, and keep the review that the change
+    needs. A shorter queue is not the goal.
+
+  This is judgement, not a limit on work in progress, a schedule or a measure.
+  The Architect endorsed it as a trial, as relayed
+  ([source record](../context/architect-disposition-2026-12-28-constraint-aware-delivery.md));
+  it draws on Drum-Buffer-Rope, explained there. The reusable operating rules
+  for dispatching sessions stay in Open Packs, whose
+  [`cloud-session-dispatch`](https://github.com/open-kitty/open-packs/blob/d62f6a765c7a60f15ab2d0adab1b1b80b43ce98f/packs/internal/procedures/cloud-session-dispatch.procedure.yaml)
+  sets a limit per repository; this habit does not replace it. The evidence so
+  far is
+  [two dispatchers' accounts](https://github.com/open-kitty/wayfinder/blob/main/docs/research/constraint-aware-delivery-2026-12/README.md)
+  over about two days.
 
 A dispatcher that hands the whole of an allocated Work Package to a
 specialist stays responsible for it; the specialist performs an attempt
