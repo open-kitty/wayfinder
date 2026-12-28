@@ -114,11 +114,22 @@ not run, except where a trial is named.
 found in the repository), who did the regeneration, the pull requests' CI
 results, and Core's own merge drivers.
 
-**A side effect to watch.** 8626 leaves out the Mission's planning folder,
-which git reads as a deletion. Merging it back into the Mission branch, in a
-plain git trial, gave 26 conflicts and kept 54 of 121 record files. The pull
-request already says that `main` is not merged into the Mission branch until
-later; the final step will need care.
+**A side effect, since ruled on.** 8626 leaves out the Mission's planning
+folder, which git reads as a deletion. Merging it back into the Mission
+branch, in a plain git trial, gave 26 conflicts and kept 54 of 121 record
+files; Core reports 24 conflicts and none kept in its own simulation. The
+Operator ruled on it in Core's session the same day: "Ignore the Mission
+directory for now; merge it in after all the PRs are in"
+([decision](https://github.com/open-kitty/spec-kitty/blob/b4b6e1c16902e0a68b6372718cd8bb54944e6a8f/kitty-specs/authored-states-and-asset-guards-01MAPJKZ/decisions/DM-01MAYD5T09W47VMVKXVWCKRWS8.md)). Until then
+nobody merges `main`, or a branch containing 8626, into the Mission branch or
+its lanes, and the Mission is not consolidated. This is an interim
+arrangement for one Mission.
+
+*Interpretation.* It shows a wider point: while records live only on a
+Mission branch, landing part of the work separates the content on the
+Target from the record of how it was reviewed. That bears on
+[SA-1](../plans/open-decisions.md#questions-from-core-s1b-α) and on
+[where an undertaking's records are kept](../plans/open-decisions.md#where-an-undertakings-records-are-kept).
 
 ## The questions against what is decided
 
@@ -146,7 +157,7 @@ landing.
 | 2. Approval that covers content | Unreviewed content is refused | Principle: the Architect. Mechanism: Core | Both | **Principle answered.** An identical tree is not a safe test: in a git trial, the approved tree on a newer parent undid a fix. A change needs an amendment of Core's ADR and a way to judge dependence. No approval has been lost so far. |
 | 3. Mission-create goldens | The recorded definition is the supplied one; refusals leave nothing behind | Core's test infrastructure | Core reconstruction | **Proceed, with one gap to close.** In a trial, a stray file left by any of four refusals (owned-root mismatch, detached HEAD, target without a commit, `--commit-to-target` with lanes) passed the 796 create tests selected; the goldens caught it. One "refusal leaves the repository unchanged" test closes it. |
 | 4. Command inventory | Core does not regain governance ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)) | Core's test infrastructure | Core reconstruction | **Proceed.** Correct the test's docstring: a removed capability returning under a new command name now also escapes it. |
-| 5. Matrix and staleness scope | Every cited issue has a verdict before landing | The authored definition says when; Core provides the check | Decided direction; Core reconstruction | **Proceed.** Make the check block at accept or consolidate before removing it from lane moves. |
+| 5. Matrix and staleness scope | Every cited issue has a verdict before landing | The authored definition says when; Core provides the check | Decided direction; Core reconstruction | **Proceed**, order agreed: Core accepted the correction. Whichever pull request removes the lane-move guard adds a blocking verdict check at accept or consolidate (recorded in the Mission's [status log](https://github.com/open-kitty/spec-kitty/blob/b4b6e1c16902e0a68b6372718cd8bb54944e6a8f/kitty-specs/authored-states-and-asset-guards-01MAPJKZ/status.events.jsonl)). |
 | 6. Name retirement in guidance | Honest reds; no retrying to green | Core's guidance; Open Packs only if generalised | Guidance | **Proceed.** Point the failure text to the existing contributor guidance. Add no new gate. |
 
 **Is NFR-001 a standing contract?** S1b-α asked this of
