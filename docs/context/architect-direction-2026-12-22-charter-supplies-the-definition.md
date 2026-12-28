@@ -2,7 +2,7 @@
 title: "Charter supplies the Mission Type definition: the Architect's direction of 22 December 2026, as recorded on a pull request"
 description: "A direction given at the landing of Operation Clockwork's follow-up: Core's copy of the definition is to go, and Charter supplies it under the published contract."
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, direction, charter, core, mission-type, definition-driven, clockwork]
@@ -37,9 +37,10 @@ related:
 > delegate] the same day. No other record of the words is known.
 >
 > **Standing.** Direction as given, and stated by its giver as intuitive.
-> Under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 the Architect's stated direction applies from the moment it is given;
-> it is not approval, and this record accepts no decision record and marks
+> Under the [glossary](./glossary.md#authority-and-architectural-knowledge),
+> the Architect's stated direction applies from the moment it is given;
+> it is not approval
+> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2), and this record accepts no decision record and marks
 > no page. It does not say how or when Core's copy is removed, what Core
 > then records of a definition it was served, or what the first consumption
 > work does. The landing comment leaves that "for whoever reconciles the

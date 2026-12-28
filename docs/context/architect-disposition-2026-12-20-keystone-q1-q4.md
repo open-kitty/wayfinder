@@ -2,7 +2,7 @@
 title: "Operation Keystone: dispositions on Q1 to Q4 of 20 December 2026, as relayed"
 description: "Handover of 2026-12-20 by the Operator and [the Architect's delegate] on Keystone Q1 to Q4 (Q5 pending): precedence, granular writes, integrity, revision adoption."
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, keystone, charter, packs, precedence, integrity, adoption]
@@ -42,9 +42,8 @@ related:
 > **Standing.** Q1 to Q4 are each headed "Disposition: agreed". Q5 is
 > headed "Disposition: pending architectural confirmation" and says it "is
 > not yet a ruling". The handover says "Do not manufacture new decisions or
-> commissions from this handover". Under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 the Architect's stated direction applies from the moment it is given;
+> commissions from this handover". Under the [glossary](./glossary.md#authority-and-architectural-knowledge)
+> the Architect's stated direction applies from the moment it is given;
 > this record accepts no decision record and ratifies no page. Under the
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
 > position confers no architectural authority by itself. In Wayfinder's

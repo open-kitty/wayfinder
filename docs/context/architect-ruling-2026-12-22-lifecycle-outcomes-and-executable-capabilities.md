@@ -2,7 +2,7 @@
 title: "Lifecycle outcomes and executable capabilities: the Architect's ruling of 22 December 2026"
 description: "Optional author-defined terminal outcomes, no universal vocabulary; existing artefact kinds reused; Core's methodology-neutral primitives invoked only by the definition."
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, ruling, lifecycle, terminal-outcome, guards, executable-assets, definition-driven]
@@ -42,8 +42,7 @@ related:
 >
 > **Standing.** The Architect's direction, given first-hand, relayed, and
 > confirmed first-hand by the Operator.
-> Under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 it applies from the moment it is given. It accepts no decision record
+> Under the [glossary](./glossary.md#authority-and-architectural-knowledge) it applies from the moment it is given. It accepts no decision record
 > and approves no page. In its own words, it "answers ADR-0089 decision 12
 > / Q3 in direction". Charter's
 > [ADR-0089](https://github.com/open-kitty/spec-kitty-charter/blob/203b78a47f273fd8202450c03e621db70af07ee4/docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md)
