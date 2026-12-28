@@ -27,3 +27,7 @@ related:
   checked at source and mapped to what is decided and open.
 - **Worklist:** three rows under
   [questions from Core S1b-α](../plans/open-decisions.md#questions-from-core-s1b-α).
+- **Addendum, later the same day:**
+  [how Core pull request 8626 lands](../context/core-s1b-alpha-questions-2026-12-28.md#addendum-28-december-2026-how-8626-lands),
+  the Operator's ruling as recorded in Core, with notes on SA-2 and
+  candidate 2.
