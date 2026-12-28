@@ -1,7 +1,10 @@
 ---
 title: "Candidate design: execution domain decomposition and undertaking custody"
 description: "A candidate five-part split of work execution, including undertaking custody: an undertaking's identity and authored material, readable by consumers. Decides nothing."
-doc_status: draft
+doc_status: active
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T08:46:47Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -16,6 +19,10 @@ related:
   - adr/0006-component-contracts-and-semantic-authority
   - adr/0007-core-executes-work-and-consumes-established-governance
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
+  - context/architect-approval-2026-12-28-design-studio
+feedback:
+  comments:
+    number: 20 # its discussion in the Ideas category of the org hub
 ---
 
 # Candidate design: execution domain decomposition and undertaking custody
@@ -31,11 +38,11 @@ related:
 > [logical architecture](../architecture/logical-architecture.md) and
 > [placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md).
 
-**Discuss this design.** Its discussion is opened in the **System Design**
-category of the
-[Open Kitty community discussions](https://github.com/orgs/open-kitty/discussions),
-and is pinned here by number once it exists
-([design discussions](../operations/design-discussions.md)).
+**Discuss this design** in
+[its discussion](https://github.com/orgs/open-kitty/discussions/20), in the
+Ideas category of the Open Kitty community discussions. The discussion is
+pinned to this article by number, so it stays the article's if the article
+is renamed or moved ([design discussions](../operations/design-discussions.md)).
 
 ## The question
 
@@ -102,7 +109,7 @@ undertaking, and hands it out or refuses, with the reason.
 
 ## How it reads against the accepted architecture
 
-*A reading for discussion, not a mapping that is decided.* The
+**Candidate.** *A reading for discussion, not a mapping that is decided.* The
 [ten candidate responsibilities](../architecture/logical-architecture.md#the-responsibilities)
 are retained as candidates and "Neither the original seven nor the revised
 ten constitute a required decomposition" (**Decided**, Clear Deck
