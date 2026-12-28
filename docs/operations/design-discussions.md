@@ -30,7 +30,7 @@ nothing about the architecture
 | What | Category | How a page reaches it |
 |---|---|---|
 | Ordinary feedback on a page | **Page comments** | The site default. Doc Kitty's page comments (Doc Kitty ADR-0094) put a giscus thread after each published, non-draft page, found by the term `wayfinder:<slug>`. |
-| Deliberation on a candidate design | **System Design** | One discussion per [design article](../design/README.md), opened by a maintainer and pinned in the article by number. |
+| Deliberation on a candidate design | **Ideas** | One discussion per [design article](../design/README.md), opened by a maintainer and pinned in the article by number. |
 
 Architectural *questions* that ask for consideration, and actionable
 work, stay issues in this repository ([contributing](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md)).
@@ -52,7 +52,8 @@ Nothing requires a discussion to become an issue or an ADR.
 
 For a new design article, a maintainer:
 
-1. Opens a discussion in the **System Design** category. Its title is the
+1. Opens a discussion in the **Ideas** category. The Operator chose Ideas
+   over a category of its own on 28 December 2026. Its title is the
    article's title. Its body starts with the article's address on the
    site and its file on GitHub, then the candidate notice: *A candidate
    design, not accepted architecture. Discussion here decides nothing;
@@ -65,7 +66,7 @@ For a new design article, a maintainer:
    ```yaml
    feedback:
      comments:
-       number: 123 # the System Design discussion of this article
+       number: 123 # the Ideas discussion of this article
    ```
 
 The link in the text is what a reader on any page, draft or not, and on
@@ -100,10 +101,10 @@ publishes drafts, as this one does (Doc Kitty ADR-0094, decision 4). Every
 new design article starts as a draft, so:
 
 - a draft page carries no embedded thread; a design article carries its
-  authored link to its System Design discussion, which works the same on
+  authored link to its discussion, which works the same on
   the site and on GitHub;
 - an approved page carries the embedded thread: Page comments for an
-  ordinary page, and its pinned System Design discussion for a design
+  ordinary page, and its pinned discussion for a design
   article, with no further change.
 
 A design article can be approved while it stays a candidate. The

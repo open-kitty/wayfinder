@@ -2,7 +2,10 @@
 okf_version: "0.2"
 title: System Design
 description: "The design studio: candidate system designs with their alternatives, hypotheses and diagrams, each linked to its public discussion. Nothing here is accepted architecture."
-doc_status: draft
+doc_status: active
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T08:46:47Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Hub
@@ -13,6 +16,7 @@ related:
   - operations/design-discussions
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0003-wayfinder-scope-authority-and-views
+  - context/architect-approval-2026-12-28-design-studio
 ---
 
 # System Design
@@ -40,7 +44,7 @@ question, challenge or improve it.
 
 | Part | Owns | Does not own |
 |---|---|---|
-| A GitHub Discussion in the **System Design** category | The conversation: questions, objections, alternatives, who said what. | A decision. |
+| A GitHub Discussion in the **Ideas** category of the [community discussions](https://github.com/orgs/open-kitty/discussions) | The conversation: questions, objections, alternatives, who said what. | A decision. |
 | A design article here | The synthesis: the design as it now stands, with what the discussion and the research contributed. | Approval. |
 | [Research evidence](https://github.com/open-kitty/wayfinder/tree/main/docs/research/) | What was observed in existing implementations. | Intent. |
 | An issue | Actionable work, including a request to consider a design. | The design itself. |
@@ -56,7 +60,8 @@ design article.
   a candidate split of how work is executed, with a new candidate part
   that holds an undertaking's identity and its authored working material
   and lets consumers read it. From
-  [wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180).
+  [wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180);
+  [discussion #20](https://github.com/orgs/open-kitty/discussions/20).
 
 ## How a design is discussed
 

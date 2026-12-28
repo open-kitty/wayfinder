@@ -20,8 +20,9 @@ the published documentation a surface for architectural deliberation.
 
 - **[System Design](../design/README.md)**, a new section registered in
   `docs/_meta/sections.yaml` and the site's navigation. It holds candidate
-  designs only, each linked to its discussion in the **System Design**
-  category of the Open Kitty community discussions. It says, on the hub and
+  designs only, each linked to its discussion in the **Ideas** category of
+  the Open Kitty community discussions (the Operator's choice of 28 December,
+  instead of a category of its own). It says, on the hub and
   on every article, that a design is not accepted architecture and that a
   discussion decides nothing.
 - **[Execution domain decomposition and undertaking custody](../design/execution-domain-and-undertaking-custody.md)**,
@@ -30,7 +31,8 @@ the published documentation a surface for architectural deliberation.
   the consumer evidence of spec-kitty-events#455, a reading against the ten
   candidate responsibilities, hypotheses and open questions. The research
   commissioned on wayfinder#180 is separate; the article links it when it
-  is proposed.
+  is proposed. Its discussion is
+  [#20](https://github.com/orgs/open-kitty/discussions/20), pinned by number.
 - **[Design discussions and page comments](../operations/design-discussions.md)**:
   where the discussions live, where routing is configured, how to open and
   pin a design discussion, and how a renamed or moved page keeps its thread.
@@ -43,4 +45,12 @@ the published documentation a surface for architectural deliberation.
   design article links its discussion in its text instead. Under the
   Architect's ruling of 28 December that a page may be `active` with explicit
   Candidate marks (wayfinder#181), an approved design article carries its
-  pinned thread embedded; whether to approve one is put to the Architect.
+  pinned thread embedded.
+
+## Approved
+
+- The Architect approved the System Design hub and the first design article
+  as `active` under that ruling, on 28 December
+  ([source record](../context/architect-approval-2026-12-28-design-studio.md)).
+  The design itself stays Candidate. The operations page and this entry stay
+  drafts.
