@@ -76,8 +76,10 @@ Following the first two answers, the session then:
   announced;
 - named the Ideas category instead of System Design in the hub's table and
   the article's link sentence;
-- marked the article's reading against the ten responsibilities, and its
-  "custody is not a second authority" paragraph, explicitly **Candidate**.
+- marked the article's reading against the ten responsibilities explicitly
+  **Candidate**. (Its "custody is not a second authority" paragraph was
+  already marked Candidate in the text the Architect approved; corrected at
+  landing.)
 
 These changes are for the Architect to confirm when the pull request is
 landed.
