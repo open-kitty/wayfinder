@@ -670,6 +670,11 @@ slice read-only, as a CLI verb before an HTTP adapter (R5, §8).
 Each is a decision with options; the research's reading is marked [I]. They
 are recorded on the worklist and put to the Architect with this report.
 
+*Since put:* the Architect answered Q1 to Q3 and left Q5 undecided, on
+28 December 2026
+([source record](../../context/architect-answers-2026-12-28-left-luggage.md)).
+The text below is kept as written.
+
 1. **Q1. New capability or part of work context.** Is undertaking custody a
    new logical responsibility, or the holding part of the Decided
    work-context concern? [I] Part of work context.
