@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Left Luggage: the debrief"
-description: "How Core main at b003da20 resolves destinations, workspaces and artefact locations, where an undertaking's authored material is written, read and published, which defects trace to it, and what that means for the candidate custody and workspace decomposition of 28 December 2026. Evidence and advice."
+description: "Debrief: how Core at b003da20 resolves destinations, workspaces and artefact locations, where an undertaking's material moves, and what that means for the custody candidate."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context

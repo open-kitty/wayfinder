@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Left Luggage, lens 3: defects and demonstrations"
-description: "Defects and recurring difficulty in owned checkouts, linked worktrees, coordination branches, alternate working directories and fresh clones, traced to Core main's resolution mechanisms, with eight demonstrations on its own build."
+description: "Defects in owned checkouts, linked worktrees, coordination branches, other working directories and fresh clones, traced to Core's resolution, with eight demonstrations."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context

@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Left Luggage, lens 5 (opposed): the case against"
-description: "The opposed review of Operation Left Luggage: against the candidate custody decomposition, the commission's assumptions and the other four lenses, with thirteen spot checks in Core main at b003da20."
+description: "The opposed review of Operation Left Luggage, against the custody candidate, the commission's assumptions and the other lenses, with thirteen spot checks in Core at b003da20."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Context
