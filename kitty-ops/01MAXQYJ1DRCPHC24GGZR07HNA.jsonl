@@ -1,1 +1,2 @@
 {"event": "started", "invocation_id": "01MAXQYJ1DRCPHC24GGZR07HNA", "profile_id": "curator-carla", "action": "classify", "request_text": "Wayfinder needs a curation + publish pass, many pages are ready to be taken out draft.", "actor": "claude", "mode_of_work": "task_execution", "governance_context_hash": "5990c5a07ba8626d", "governance_context_available": true, "started_at": "2026-12-28T07:13:31.640449+00:00"}
+{"event": "completed", "invocation_id": "01MAXQYJ1DRCPHC24GGZR07HNA", "completed_at": "2026-12-28T08:04:20.110528+00:00", "outcome": "done", "closed_by": "agent"}
