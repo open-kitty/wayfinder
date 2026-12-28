@@ -164,6 +164,8 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('28 Dec · Partial landing and approval: answers', 'context/architect-answers-2026-12-28-landing-and-approval'),
+        page('28 Dec · Core S1b-α questions: evidence', 'context/core-s1b-alpha-questions-2026-12-28'),
         page('28 Dec · Design studio: landing confirmation', 'context/architect-confirmation-2026-12-28-design-studio-landing'),
         page('28 Dec · Design article refined: re-approval', 'context/architect-reapproval-2026-12-28-design-article-refinement'),
         page('28 Dec · Design studio: approval', 'context/architect-approval-2026-12-28-design-studio'),
@@ -445,6 +447,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-28 Core S1b-α questions reconciled', 'changelog/2026-12-28-core-s1b-alpha-questions'),
     page('2026-12-28 Events 13.0.0 evidence recorded', 'changelog/2026-12-28-events-13-evidence'),
     page('2026-12-28 Design article refined to the research', 'changelog/2026-12-28-design-article-refined'),
     page('2026-12-28 System Design section and design discussions', 'changelog/2026-12-28-system-design-section'),

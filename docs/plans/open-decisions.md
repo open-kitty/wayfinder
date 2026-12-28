@@ -27,6 +27,7 @@ related:
   - context/architect-rulings-2026-12-21-keystone-gaps
   - context/architect-answers-2026-12-21-keystone-reconciliation
   - context/architect-disposition-2026-12-22-crossroads
+  - context/architect-answers-2026-12-28-landing-and-approval
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
@@ -1713,6 +1714,21 @@ shared across repositories is not shown to be needed. For the
 since the rulings of 25 December, the three-way split is in effect taken for
 event facts; for authored material in the Coordination role the question
 stays open (Q9).
+
+### Questions from Core S1b-α
+
+**Source.** Core's reconstruction session S1b-α raised five questions on
+successor behaviour. They were
+[checked and mapped](../context/core-s1b-alpha-questions-2026-12-28.md)
+(evidence), and the Architect
+[answered two](../context/architect-answers-2026-12-28-landing-and-approval.md)
+on 28 December 2026. What stays open:
+
+| | Question | What is known | Who takes it up |
+|---|---|---|---|
+| SA-1 | Should undertakings land as a whole by default? If parts may land, what must hold first, what is finally accepted, and what happens to landed parts if the rest is abandoned? | Landing in parts is ruled for S1b-α only. The Architect questions "the 'all undertakings land as a whole' idea". A [Candidate](../architecture/domain/collaboration-catalogue.md) lets incorporation run "per Work Package or per arrangement". Joining S1b-α's lanes needed conflict resolutions that no work package's approval covers. | The Architect |
+| SA-2 | When approved work is carried onto a changed base, who judges whether something it depends on changed, and by what? What of work that was edited or reconciled on the way? | **Answered in direction:** for unedited work, the approval stands unless a dependency moved. An identical file tree does not show that. Core's accepted ADR 2026-10-04-5 binds approval to a commit and would need an amendment. | The Architect for who judges; Core for the mechanism |
+| SA-3 | Does a "consolidation" in the Events 13 `LandingFact` include a landing by pull request? | The schema accepts one per work package; its description speaks of "a consolidation", and it has no field for the pull request. Core's C-010 makes landing the action of the authored `approved -> done` edge, which a pull-request landing bypasses. | Events for the contract's meaning; Core as the producer |
 
 ## Deferred until a stated condition
 
