@@ -1,8 +1,11 @@
 ---
 title: Sense-making foundation, Charter's deterministic boundary and research consolidation
 description: "The Architect's instructions of 2026-12-12: the Sense-making model and terms, Charter as a purely deterministic service, and the continuation and research transfer."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, sense-making, environmental-forces, charter, deterministic, research-transfer]

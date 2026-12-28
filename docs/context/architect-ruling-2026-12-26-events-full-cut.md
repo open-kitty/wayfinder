@@ -1,8 +1,11 @@
 ---
 title: "Events 13.0.0 as a full architectural cut: the Architect's ruling of 26 December 2026"
 description: "Java services become the sole Events implementation behind authoritative OpenAPI contracts; the Python package is retired; Events serves factual projections."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, ruling, events, openapi, java, projections]

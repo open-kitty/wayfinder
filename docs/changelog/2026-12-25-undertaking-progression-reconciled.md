@@ -1,8 +1,11 @@
 ---
 title: "Undertaking progression: the worklist reconciled with the disposition of Events 402"
 description: "Step position decided, the Events write port decided in direction, the progression fact narrowed, the definition a row carries raised, and two architecture pages reconciled."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, progression, mission-level, record, open-decisions]

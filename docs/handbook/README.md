@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Design handbook
 description: How the Architect and an adviser develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Guide
 kind: Hub
 agent:

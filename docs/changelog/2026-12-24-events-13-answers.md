@@ -1,8 +1,11 @@
 ---
 title: "Events 13: the Architect's answers recorded"
 description: "The Architect's answers on Events 13 recorded and confirmed first-hand, with a pointer note on ADR-0008 and notes on contracts and the record's consistency."
-doc_status: draft
+doc_status: active
 updated: 2026-12-24T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, record, contract, adr-0008]

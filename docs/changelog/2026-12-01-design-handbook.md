@@ -1,8 +1,11 @@
 ---
 title: Design handbook and discussion agenda
 description: A design handbook on how the intended architecture is developed, a discussion agenda drawn from research questions, and the Operation Rosetta research evidence.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [design-handbook, discussion-agenda, operation-rosetta]

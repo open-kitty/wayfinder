@@ -1,8 +1,11 @@
 ---
 title: "The Architect's rulings on outstanding decisions recorded; the index page's decision-record count corrected"
 description: "A source record of the Architect's rulings of 2026-12-20 on #108, #109, #96, #93 and #97; the index page now lists the eight accepted decision records."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, rulings, landing, housekeeping]

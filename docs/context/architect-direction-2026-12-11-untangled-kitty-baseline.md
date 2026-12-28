@@ -1,8 +1,11 @@
 ---
 title: Untangled Kitty baseline acceptance and continuation
 description: The Architect's instruction of 2026-12-11 deciding Undertaking, asking for modelling restraint and authorising the landing of pull request 26 as a reference baseline.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, untangled-kitty, undertaking, baseline, decision]

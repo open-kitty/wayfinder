@@ -1,8 +1,11 @@
 ---
 title: "Architectural disposition: provisioning and product composition"
 description: "The Architect's disposition of 2026-12-19: composition, provisioning, operation and consumption; Charter installable alone; spec-kitty's two roles."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, provisioning, product-composition, distribution, charter, core]

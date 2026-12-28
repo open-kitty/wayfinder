@@ -1,8 +1,11 @@
 ---
 title: "Remaining live references to the spec-kitty organisation repointed"
 description: "Six links in two live pages repointed from the spec-kitty GitHub organisation to open-kitty; the original copyright notice added beside the current holder."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [publication, references]

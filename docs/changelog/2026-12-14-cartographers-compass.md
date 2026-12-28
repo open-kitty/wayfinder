@@ -1,8 +1,11 @@
 ---
 title: "Operation Cartographer's Compass"
 description: "The conceptual agreements of 2026-12-14 recorded and reconciled: Principle, Creed and Charter, Charter's boundary, authority, decision moments, coordination."
-doc_status: draft
+doc_status: active
 updated: 2026-12-14T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [principle, creed, charter, authority, coordination, source-record, diagrams]

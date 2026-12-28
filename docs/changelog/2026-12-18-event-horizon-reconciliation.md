@@ -1,8 +1,11 @@
 ---
 title: "Event Horizon reconciliation: record consistency, community-built interfaces and the reshaped interim"
 description: "Directions of 18 December recorded: legality apart from record consistency, interfaces reading Charter and the record, Events PR 331, and research on event patterns."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, events, lifecycle, record-consistency, presentation, event-horizon]

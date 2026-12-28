@@ -1,8 +1,11 @@
 ---
 title: "Operation Event Horizon: supplementary architectural references"
 description: "The operator's direction of 2026-12-18, typed into the recording session: four established event patterns to weigh for reconstruction, correction and reconciliation."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, events, reconstruction, reconciliation, event-horizon]

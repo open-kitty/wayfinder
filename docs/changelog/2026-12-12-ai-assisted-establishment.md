@@ -1,8 +1,11 @@
 ---
 title: Clarification on AI-assisted establishment
 description: "One source record added: the Architect's clarification of 12 December 2026 on AI-assisted establishment, values and Creeds, with its image."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [enlightened-kitty, source-record, ai-assisted, values, creeds]

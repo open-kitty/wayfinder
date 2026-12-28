@@ -1,8 +1,11 @@
 ---
 title: "After Operation Ancestral Debt: catalogue evidence, one candidate observation and one source record"
 description: "Evidence from Operation Ancestral Debt linked on five Common Ground entries, a candidate observation recorded, and a direction of 22 December kept as a source record."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, common-ground, ancestral-debt, source-record, charter, mission-type]

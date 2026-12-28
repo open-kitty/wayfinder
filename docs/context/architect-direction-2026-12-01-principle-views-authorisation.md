@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on the general principle, the three views and authorisation integrity
 description: The Architect's direction of 2026-12-01 adopting the wider principle of ADR-0004 with a qualification, on the three views, on authorisation integrity and on page length.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, adr-0004, assurance, authorisation]

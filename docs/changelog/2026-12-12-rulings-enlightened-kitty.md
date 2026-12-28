@@ -1,8 +1,11 @@
 ---
 title: Rulings and authorisation of Operation Enlightened Kitty
 description: "Eight source records added: the Architect's rulings and I-1 authorisation of 12 December 2026, the Enlightened Kitty commission, and an adviser's debriefs and transfer."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [enlightened-kitty, source-record, applicability, release]

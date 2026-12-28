@@ -1,8 +1,11 @@
 ---
 title: Architect's rulings on the inception review
 description: The Architect's rulings of 2026-11-29 on the inception review - editorial corrections, founding sources, inception versus completeness, order of elaboration.
-doc_status: draft
+doc_status: active
 updated: 2026-11-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record]

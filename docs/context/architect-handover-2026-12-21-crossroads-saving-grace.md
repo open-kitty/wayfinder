@@ -1,8 +1,11 @@
 ---
 title: "Crossroads and Saving Grace: research context of 21 December 2026"
 description: "Operation Crossroads opens by recovering the yardstick; a Saving Grace PR snapshot as evidence; Common Ground candidates; dispositions. Sections 1 and 4 confirmed first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, handover, crossroads, saving-grace, core, common-ground]

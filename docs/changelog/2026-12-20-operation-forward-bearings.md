@@ -1,8 +1,11 @@
 ---
 title: "Operation Forward Bearings: research recorded, and the dispositions of 20 December"
 description: "Forward Bearings kept as research, with the returns cited by commit; the dispositions of 20 December recorded as a source record."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, source-record, forward-bearings, release]

@@ -1,8 +1,11 @@
 ---
 title: Architect's answers to the First Assembly referral
 description: "The Architect's three answers of 2026-12-12 on custody and the operational record, on silence and takeover, and on silent overwrite and undo."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, first-assembly, decision]

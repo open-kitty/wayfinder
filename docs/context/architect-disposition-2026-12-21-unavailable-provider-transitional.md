@@ -1,8 +1,11 @@
 ---
 title: "Unavailable provider: the Architect's disposition of 21 December 2026 on Core #8334"
 description: "Core #8334's qualified behaviour kept for 4.0.0 as an explicitly transitional arrangement, recorded as a discrepancy against Keystone D7; confirmed first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, keystone, core, charter, unavailable-governance, transitional]

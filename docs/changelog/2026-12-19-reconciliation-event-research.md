@@ -1,8 +1,11 @@
 ---
 title: "A reconciliation event for diverging status records: research"
 description: "Research on a reconciliation event for diverging status records, with design alternatives, and the source record of the Architect's direction and selections."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, events, core, reconciliation, source-record]

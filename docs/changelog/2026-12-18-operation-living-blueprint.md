@@ -1,8 +1,11 @@
 ---
 title: "Operation Living Blueprint: discover the capability before building it"
 description: "A handbook pattern, ADR-0009 (accepted), the commission and the Architect's confirmation as a source record, and the Cloud Kitty coordination evidence."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [handbook, pattern, adr, agentic-learning-scaffold, agentic-reasoning-scaffold, living-blueprint]

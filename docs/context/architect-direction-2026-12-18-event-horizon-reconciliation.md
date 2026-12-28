@@ -1,8 +1,11 @@
 ---
 title: "Operation Event Horizon: reconciliation direction, as relayed"
 description: "Commission of 2026-12-18, relayed: legality apart from record consistency, community-built interfaces reading Charter and the record, the interim direction for Events #331."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, direction, events, core, charter, lifecycle, event-horizon, record-consistency, presentation]

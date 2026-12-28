@@ -1,8 +1,11 @@
 ---
 title: Engineering directive Purpose before proxy
 description: The engineering directive Purpose before proxy is recorded as the Architect's direction and adopted in the agent guidance and repository governance.
-doc_status: draft
+doc_status: active
 updated: 2026-12-08T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [governance, engineering]

@@ -1,8 +1,11 @@
 ---
 title: "G-11: the dispositions of 20 December recorded and reconciled"
 description: "The Architect's G-11 dispositions of 20 December 2026 recorded as relayed, and the register, glossary, domain pages and the G-11 research reconciled with them."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [g-11, establishment, interview, decisions, reconciliation]

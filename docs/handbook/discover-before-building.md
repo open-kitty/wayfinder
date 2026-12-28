@@ -1,8 +1,11 @@
 ---
 title: Discover the capability before building it
 description: "The operational variation of the Agentic Reasoning Scaffold: realise a capability with an agent and existing tools, learn from real work, then decide what to build, if anything."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Guide
 kind: Explanation
 tags: [handbook, pattern, agentic-learning-scaffold, agentic-reasoning-scaffold, evolution, capabilities, realisation, coordination]

@@ -1,8 +1,11 @@
 ---
 title: "Operation Crossroads: Core after Saving Grace, assessed"
 description: "Research added: what survives in Core after Saving Grace, what is worth keeping, and how adapting it compares with a smaller successor. Evidence, not decisions."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, crossroads, core, saving-grace, definition-driven, events]

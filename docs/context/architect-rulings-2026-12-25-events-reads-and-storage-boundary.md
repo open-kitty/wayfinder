@@ -1,8 +1,11 @@
 ---
 title: "Events reads and the storage boundary: the Architect's rulings of 25 December 2026"
 description: "Core reads status only through the Events read service and its client; Events 404 sets a configured storage root without git, an Events-owned lock and a stated read exception."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, read-service, storage, record]

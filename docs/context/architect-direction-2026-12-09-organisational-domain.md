@@ -1,8 +1,11 @@
 ---
 title: Organisational and accountability domain debrief
 description: The Architect's debrief of 2026-12-09 on the organisational and accountability domain - purpose, classification as supporting, responsibilities, boundaries and guarantees.
-doc_status: draft
+doc_status: active
 updated: 2026-12-09T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, organisational-domain, authority, accountability, classification]

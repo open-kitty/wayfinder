@@ -1,8 +1,11 @@
 ---
 title: "Lifecycle outcomes and executable capabilities: the Architect's ruling of 22 December 2026"
 description: "Optional author-defined terminal outcomes, no universal vocabulary; existing artefact kinds reused; Core's methodology-neutral primitives invoked only by the definition."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, ruling, lifecycle, terminal-outcome, guards, executable-assets, definition-driven]

@@ -1,8 +1,11 @@
 ---
 title: "Operation Native Kitty: harness adaptation and section navigation"
 description: "Harness adaptation reconciled with the Architect's disposition D1 to D4, two source records, the plans reconciled, and section titles prepared to open their overviews."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [harness, architecture, plans, navigation, site, research]

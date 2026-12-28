@@ -1,8 +1,11 @@
 ---
 title: Knowledge, establishment and guidance
 description: "Three draft pages on ways of working: the problem domain, its collaborations and existing realisations. Five candidate exchanges restated within the deterministic boundary."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [charter, open-packs, collaboration, environmental-forces, realisation]

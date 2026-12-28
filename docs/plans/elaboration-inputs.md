@@ -1,7 +1,7 @@
 ---
 title: Elaboration inputs
 description: Observations from the inception review about design not yet done, kept as historical review material grouped by the five steps of the superseded model. Not a backlog.
-doc_status: draft
+doc_status: deprecated
 updated: 2026-11-29T00:00:00Z
 type: Plan
 kind: Planning

@@ -1,8 +1,11 @@
 ---
 title: "Delivery and preservation: the Architect's principles incorporated"
 description: "Three principles on scope, quality, history and breaking change added to the Principles page, with Events 13 as the illustration."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [principles, delivery, compatibility]

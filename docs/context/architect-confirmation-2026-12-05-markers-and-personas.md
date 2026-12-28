@@ -1,8 +1,11 @@
 ---
 title: Architect's confirmation of the markers and approval of the personas
 description: The Architect's confirmation of 2026-12-05 of the ways-of-working approval markers in PR 7, and approval of the four reader personas.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, ratification, personas]

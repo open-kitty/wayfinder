@@ -1,8 +1,11 @@
 ---
 title: "Operation Open Reach: research on ecosystem capability access"
 description: "Research on how people, agents and external consumers can reach the ecosystem (MCP, plugins, hosting, installation), with evidence and six questions for the Architect."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, open-reach, mcp, distribution]

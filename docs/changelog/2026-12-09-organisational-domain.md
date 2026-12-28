@@ -1,8 +1,11 @@
 ---
 title: Organisational and accountability domain
 description: The organisational domain revised to the Architect's debrief of 9 December and classified as supporting; pages reconciled with the Crime Scene dossier.
-doc_status: draft
+doc_status: active
 updated: 2026-12-09T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [organisational-domain, classification, authority, research]

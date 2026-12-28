@@ -1,8 +1,11 @@
 ---
 title: "System context proposed; product lines retired; outstanding objectives carried forward"
 description: "A proposed system-context view of Core, notes retiring the product-line names, and the roadmap's still-outstanding objectives, from the Core docs reconnaissance."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [system-context, product-lines, roadmap, events, persistence]

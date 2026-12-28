@@ -1,8 +1,11 @@
 ---
 title: "The Events write contract: the Architect's rulings of 25 December 2026"
 description: "Service-minted event ids, Mission-level rows, declared markers for definition-less rows, an optional tail check, idempotency keys, and listing from the service's own storage."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, events, write-service, mission-level, definition]

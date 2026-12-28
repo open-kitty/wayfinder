@@ -1,8 +1,11 @@
 ---
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]

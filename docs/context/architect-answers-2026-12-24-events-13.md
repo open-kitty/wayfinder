@@ -1,8 +1,11 @@
 ---
 title: "Events 13: the Architect's answers of 24 December 2026"
 description: "Events 13's service contracts carry open state names, its write service records only, and the Events service is a Java backend with an OpenAPI and a generated client."
-doc_status: draft
+doc_status: active
 updated: 2026-12-24T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, answers, events, record, contract, openapi]

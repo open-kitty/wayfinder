@@ -1,8 +1,11 @@
 ---
 title: OCDD methodology debrief
 description: The methodology debrief of 2026-12-11 on Objective & Collaboration-Driven Development, attached to the supplementary commission, transcribed with its diagrams redrawn.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, untangled-kitty, ocdd, methodology, design-debrief]

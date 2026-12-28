@@ -1,8 +1,11 @@
 ---
 title: "G-11 dispositions of 20 December 2026, as relayed"
 description: 'Dispositions of 2026-12-20 headed "Authority: Operator / Architect" on the seven questions of Wayfinder pull request 93 (G-11), as relayed.'
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, g-11, establishment, interview, charter]

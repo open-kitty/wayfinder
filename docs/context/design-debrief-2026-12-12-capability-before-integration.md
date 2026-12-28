@@ -1,8 +1,11 @@
 ---
 title: "Capability before integration (architectural debrief)"
 description: "An adviser's architectural debrief of 2026-12-12 relaying the Architect's clarification: purpose, the library analogy, technical direction, evolution and integration."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, debrief, enlightened-kitty, charter, integration, library-analogy]

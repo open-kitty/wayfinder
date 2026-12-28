@@ -1,8 +1,11 @@
 ---
 title: Design from the problem
 description: Establish what the work means before choosing how a system coordinates it - domain before responsibilities, semantics before mechanisms, iteration without stage gates.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Guide
 kind: Explanation
 tags: [design-method, domain-design, elaboration]

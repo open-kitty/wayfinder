@@ -1,8 +1,11 @@
 ---
 title: Operation Charter Cartography
 description: The architectural approach, evolutionary assessment, research programme, terminology and the Charter domain, formalised from the commission and archive of 8 December.
-doc_status: draft
+doc_status: active
 updated: 2026-12-08T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [charter, domain-architecture, research, terminology, evolutionary-assessment]

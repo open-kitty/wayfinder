@@ -1,8 +1,11 @@
 ---
 title: Rulings on intellectual representation
 description: "The Architect's rulings D5 to D10 of 2026-12-12: facets, generalised applicability, considerations, force indicators, conditional steps and allowances."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, applicability, considerations, allowances, charter]

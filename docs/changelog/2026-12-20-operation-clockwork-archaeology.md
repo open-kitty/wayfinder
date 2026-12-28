@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork: implementation archaeology of Core and the Orchestrator"
 description: "The second part of Operation Clockwork added as research: Core at three pinned states and the Orchestrator read from source, with an assessment and execution traces."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, clockwork, core, orchestrator, lifecycle, saving-grace]

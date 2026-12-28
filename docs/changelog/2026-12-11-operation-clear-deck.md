@@ -1,8 +1,11 @@
 ---
 title: Operation Clear Deck
 description: The architectural reference is reconciled into one current account; ADR-0005 is recorded as accepted; one worklist replaces three registers; retired pages move to research.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [clear-deck, reconciliation, adr-0005, worklist]

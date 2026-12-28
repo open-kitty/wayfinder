@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork: research on undertakings at scale and four external systems"
 description: "Research added on how the intended domain describes, composes and executes undertakings at different scales, with Kestra, Garrison, Muster and Studio compared."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, clockwork, undertaking, recursion, external-systems]

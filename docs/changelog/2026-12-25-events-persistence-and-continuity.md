@@ -1,8 +1,11 @@
 ---
 title: "Events persistence and continuity: the Architect's rulings recorded"
 description: "Five rulings recorded, confirmed first-hand; they supersede the caller-named ledger location, the committed mission-events.jsonl and the configured root of issue 404."
-doc_status: draft
+doc_status: active
 updated: 2026-12-25T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, persistence, continuity, record]

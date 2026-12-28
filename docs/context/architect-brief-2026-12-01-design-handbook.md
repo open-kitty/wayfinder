@@ -1,8 +1,11 @@
 ---
 title: Architect's brief on evidence preservation and the design handbook
 description: The Architect's brief of 2026-12-01 closing Operation Rosetta, asking for a design handbook and a discussion agenda, with eight distinctions to preserve.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, design-handbook, operation-rosetta]

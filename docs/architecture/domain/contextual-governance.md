@@ -1,8 +1,11 @@
 ---
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]

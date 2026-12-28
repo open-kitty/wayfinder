@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door: orientation research and a candidate Receptionist"
 description: "Research on how agents entering the ecosystem orient themselves, a candidate Receptionist skill design, and the SDD framework as predecessor. No architecture changed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, harness, orientation, front-door]

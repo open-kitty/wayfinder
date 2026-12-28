@@ -1,8 +1,11 @@
 ---
 title: Untangled Kitty architectural design debrief
 description: The architectural design debrief of 2026-12-11 attached to the Operation Untangled Kitty commission, transcribed from the PDF with its fourteen figures redrawn.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, untangled-kitty, design-debrief, undertaking, operational-coordination]

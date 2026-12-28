@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 kind: Hub
 agent:
   priority: 1

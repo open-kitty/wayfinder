@@ -1,8 +1,11 @@
 ---
 title: Operation Clear Deck commission
 description: The Architect's commission of 2026-12-11 to reconcile the Wayfinder reference into one coherent current account of the intended architecture.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, clear-deck, reconciliation]

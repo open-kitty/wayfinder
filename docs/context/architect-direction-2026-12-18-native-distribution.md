@@ -1,8 +1,11 @@
 ---
 title: "Native distribution of the Java services: direction of 18 December 2026, as relayed"
 description: "The operator's words of 18 December 2026 on native and JVM distribution of the Charter and Events services, relayed verbatim with approximate times."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, distribution, native-build, graalvm, jvm, charter, events, release]

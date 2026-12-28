@@ -1,8 +1,11 @@
 ---
 title: "Saving Grace SG-6: ADR-0007 reconciled and accepted"
 description: "ADR-0007 restated for Operation Saving Grace, ADR-0004 A4 read with it, the glossary updated, and ADR-0007 accepted by the Architect. No other status changed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [adr, core, charter, release, source-record, saving-grace]

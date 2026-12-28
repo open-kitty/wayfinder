@@ -1,8 +1,11 @@
 ---
 title: "Operation Open Reach research landed"
 description: "The Open Reach research of 19 December 2026 lands as research on the Operator's instruction, with its descriptions shortened and a pointer to later MCP direction."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, open-reach, mcp]

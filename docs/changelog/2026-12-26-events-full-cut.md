@@ -1,8 +1,11 @@
 ---
 title: "Events 13.0.0 as a full architectural cut: the Architect's ruling recorded"
 description: "Java services become Events' sole implementation behind authoritative OpenAPI contracts; the Python domain package is retired; the in-process binding goes."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [events, openapi, java]

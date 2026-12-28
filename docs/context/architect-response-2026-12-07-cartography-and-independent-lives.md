@@ -1,8 +1,11 @@
 ---
 title: Response on Operation Cartography and commission of Operation Independent Lives
 description: The Architect's responses of 2026-12-07 to questions DA-01 to DA-21 and the research commission on undertakings, environments, contributions, evidence and dependencies.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, domain-architecture, research-commission]

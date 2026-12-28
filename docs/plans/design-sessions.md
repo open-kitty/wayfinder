@@ -1,7 +1,7 @@
 ---
 title: Design session companion
 description: The Architect's way of working, the first session on what a Mission is, and the question catalogue to challenge an emerging model against. Not a questionnaire.
-doc_status: draft
+doc_status: deprecated
 updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning

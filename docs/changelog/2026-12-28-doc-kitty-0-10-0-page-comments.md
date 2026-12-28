@@ -1,8 +1,11 @@
 ---
 title: Doc Kitty 0.10.0 and page comments
 description: The docs site runs on @open-kitty/doc-toolkit 0.10.0, its validate script passes --root .., and published pages offer comments through the org Discussions hub.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [site, ci, tooling]

@@ -1,8 +1,11 @@
 ---
 title: Strategic domain design brief
 description: The Architect's assignment of 2026-11-29 to prepare Wayfinder's documentation for strategic domain design, kept as a source record.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, strategic-design]

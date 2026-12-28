@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Audiences
 description: The reader personas Wayfinder writes for - who they are, what they want from the knowledge base, and what they are accountable for.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Hub
 related:

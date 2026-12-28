@@ -1,8 +1,11 @@
 ---
 title: "Operation Canary: producing an assurance signal is not using it"
 description: "Operation Canary's transferable findings on Charter's mutation testing recorded as research, and the Operator's disposition of 20 December recorded as a relayed source record."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, charter, assurance, mutation-testing, source-record]

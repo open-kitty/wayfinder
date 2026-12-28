@@ -1,8 +1,11 @@
 ---
 title: Collaborative execution
 description: The domain of performing work - what the performer of an Execution attempt owes, and why taking part in work confers no authority over it.
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:58:03Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, collaborative-execution, intended-architecture]

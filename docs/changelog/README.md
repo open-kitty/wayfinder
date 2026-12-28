@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-28 — Curation pass: 273 pages approved, six retired](./2026-12-28-curation-approvals.md)
 - [2026-12-28 — Curation pass: small fixes before publication](./2026-12-28-curation-pass.md)
 - [2026-12-28 — Doc Kitty 0.10.0 and page comments](./2026-12-28-doc-kitty-0-10-0-page-comments.md)
 - [2026-12-27 — Where the Kitty Variation doctrine lives: the Architect's correction recorded](./2026-12-27-kitty-variation-home-correction.md)

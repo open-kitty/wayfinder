@@ -1,8 +1,11 @@
 ---
 title: "Forward Bearings: operational and architectural dispositions, as relayed"
 description: 'Dispositions of 2026-12-20 headed "Authority: Operator / Architect": Core 4.0.0 qualification, release commitments, the interview, RC9 findings, review independence.'
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, forward-bearings, release, charter, core, review]

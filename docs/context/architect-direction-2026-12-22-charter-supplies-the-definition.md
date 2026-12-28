@@ -1,8 +1,11 @@
 ---
 title: "Charter supplies the Mission Type definition: the Architect's direction of 22 December 2026, as recorded on a pull request"
 description: "A direction given at the landing of Operation Clockwork's follow-up: Core's copy of the definition is to go, and Charter supplies it under the published contract."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, direction, charter, core, mission-type, definition-driven, clockwork]

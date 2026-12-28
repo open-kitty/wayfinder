@@ -1,8 +1,11 @@
 ---
 title: "Standing practice for implementing sessions: the Operator's runbook recorded, and research on where it lives"
 description: "The Operator's runbook for implementing sessions kept verbatim as a relayed source record, and research mapping it onto existing guidance with proposed homes."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, delegation, commissioning, landing, authority, source-record]

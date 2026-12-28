@@ -1,8 +1,11 @@
 ---
 title: "Wayfinder's labels follow the six-tracker conventions"
 description: "The label manifest adds home:doc-kitty and takes the shared wording for status:triage and priority:P2, matching the live labels the Operator's rulings of 27 December 2026 changed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-27T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [labels, repository-governance, tracker]

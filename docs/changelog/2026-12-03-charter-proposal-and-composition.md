@@ -1,8 +1,11 @@
 ---
 title: Charter proposal trial and Charter composition material
 description: A candidate charter, not adopted; the trial as research; Charter composition design material; the ways of working ratified and the reader personas approved (5 December 2026).
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [charter, composition, research, design-sessions]

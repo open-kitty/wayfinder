@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on Core, Charter and Events
 description: The Architect's direction of 2026-12-01 that Core is the adapting consumer of the intended Charter and Events contracts, and how an incompatibility is handled.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, architectural-direction, core, charter, events]

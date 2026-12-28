@@ -1,8 +1,11 @@
 ---
 title: "Where the Kitty Variation doctrine lives: the Architect's correction recorded"
 description: "A source record of the Architect's correction of 27 December 2026: Doc Kitty holds the Kitty Variation convention and Wayfinder holds no copy."
-doc_status: draft
+doc_status: active
 updated: 2026-12-27T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [correction, doc-kitty, open-packs, kitty-variation]

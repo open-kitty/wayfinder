@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone × Clockwork: commission of 20 December 2026, as relayed"
 description: "The Operator's commission of 2026-12-20 extending the Keystone squad to D5 to D9 and reconciling them with Wayfinder, as relayed; the handover it names is recorded apart."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, commission, keystone, clockwork, charter, execution, definitions]

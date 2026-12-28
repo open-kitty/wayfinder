@@ -1,8 +1,11 @@
 ---
 title: "Clockwork Q5: the Architect's answer of 20 December 2026"
 description: "The Architect's acceptance on 2026-12-20 of Clockwork Q5 (the glossary entry for Operation, and naming the register where R-1 is cited) with three corrections."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, clockwork, terminology, glossary]

@@ -1,8 +1,11 @@
 ---
 title: Operation Hidden Treasure
 description: The investigation record of the capability assessment and of the critical review of Wayfinder's reference is added under research, with its commission.
-doc_status: draft
+doc_status: active
 updated: 2026-12-11T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [hidden-treasure, research, capability-assessment, evolutionary-assessment]

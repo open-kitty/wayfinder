@@ -1,8 +1,11 @@
 ---
 title: "Release build margin and the cold-cache rule: research added"
 description: "Open questions from Charter's rc.5 native build timeout recorded as research; Spec Kitty Op evidence is no longer kept in the repository."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, charter, release, native-build, repository]

@@ -2,8 +2,11 @@
 okf_version: "0.2"
 title: Decision Records
 description: Architectural decisions for the Spec Kitty ecosystem, each accepted by the Architect, still proposed or withdrawn.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: ADR
 kind: Hub
 ---

@@ -1,8 +1,11 @@
 ---
 title: "Definition continuity, execution trust and API semantics: the reference reconciled"
 description: "The rulings of 21 December and the Crossroads context recorded and reconciled: work in flight, executable assets, incomplete resolution, shared HTTP conventions, Crossroads."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [reconciliation, definitions, executable-assets, governance-resolution, http, crossroads]

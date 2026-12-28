@@ -1,8 +1,11 @@
 ---
 title: "Clockwork Q5: the Architect's answer recorded"
 description: "A source record of the Architect's acceptance on 2026-12-20 of Clockwork Q5 with three corrections, given first-hand to the landing session."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, clockwork, terminology]

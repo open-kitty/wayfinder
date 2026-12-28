@@ -1,8 +1,11 @@
 ---
 title: "Operation Common Ground: the research catalogue"
 description: "The Common Ground research catalogue added to the research evidence, with its register moved out of the research programme."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, common-ground, patterns, catalogue]

@@ -1,8 +1,11 @@
 ---
 title: Rulings on the release runway
 description: "The Architect's rulings of 2026-12-12 on Doc Kitty 0.8.0, Charter rc.4 and applicable environments, Charter and Doc Kitty engineering, and delegated authority."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, release, charter, doc-kitty]

@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on where research evidence is kept
 description: The Architect's direction of 2026-12-01 that historical evidence lives in the Wayfinder repository under docs/research, clearly separated from guidance.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, research-evidence]

@@ -1,8 +1,11 @@
 ---
 title: Strategic direction and roadmap
 description: The Architect's strategic direction of 2026-12-01 recorded, with a roadmap, an account of dependencies for Charter stability and integration, and an experiment plan.
-doc_status: draft
+doc_status: active
 updated: 2026-12-01T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [strategic-direction, roadmap, charter, integration]

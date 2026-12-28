@@ -1,8 +1,11 @@
 ---
 title: "Outstanding Wayfinder decisions: rulings of 20 December 2026"
 description: "The Architect's rulings of 2026-12-20 on Wayfinder #108, #109, #96, #93 and #97 and on the index page's decision-record count, given first-hand to the landing session."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, clockwork, distribution, external-systems, landing]

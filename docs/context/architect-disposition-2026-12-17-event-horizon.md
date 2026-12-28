@@ -1,8 +1,11 @@
 ---
 title: Research disposition of Operation Event Horizon
 description: "The disposition of 2026-12-17 on Wayfinder #69, as relayed and then confirmed by the operator: D-1 to D-8 on lifecycles, event admissibility, progression, vocabulary and overrides."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, events, lifecycle, event-horizon]

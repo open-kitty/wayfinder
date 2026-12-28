@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork: the Operator's answers recorded, and candidate relationships"
 description: "The Operator's answers on the Clockwork research kept as a source record; a dated answers section and candidate relationships per system added to the research."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, source-record, clockwork, external-systems]

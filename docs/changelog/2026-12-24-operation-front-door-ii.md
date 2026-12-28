@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door II: administering Charter, Pack Composer and Kitty Studio"
 description: "Research added: Charter administration for people and agents, Pack Composer against Charter's API, a frontend architecture proposal and eleven worklist questions."
-doc_status: draft
+doc_status: active
 updated: 2026-12-24T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, front-door-ii, charter, pack-composer, kitty-studio]

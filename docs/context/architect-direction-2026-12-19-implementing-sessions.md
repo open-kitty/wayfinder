@@ -1,8 +1,11 @@
 ---
 title: "Standing guidance for implementing sessions: the Operator's runbook of 19 December 2026"
 description: "The Operator's runbook for implementing sessions of 2026-12-19, given to the Cloud Kitty Root Dispatcher and relayed to the Lab, kept verbatim with the request to reconcile it."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, delegation, commissioning, landing, authority, cloud-kitty]

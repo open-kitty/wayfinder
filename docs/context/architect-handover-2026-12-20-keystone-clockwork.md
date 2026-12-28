@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone × Clockwork: the Operator's dispositions and design handover"
 description: "The Operator and K4::Navigator's handover of 2026-12-20: dispositions D1 to D9 on Keystone's open decisions, Clockwork evidence and candidate research, verbatim."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, keystone, clockwork, charter, core, execution]

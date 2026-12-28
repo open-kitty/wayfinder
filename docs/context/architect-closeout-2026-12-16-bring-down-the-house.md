@@ -1,8 +1,11 @@
 ---
 title: "Operation Bring Down the House: research closeout"
 description: "The operator's closeout of 2026-12-16: the research accepted as \"a valuable foundation for Operation Saving Grace\"; D-1, D-1a, D-3 and D-10 are named as agreed direction."
-doc_status: draft
+doc_status: active
 updated: 2026-12-16T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [direction, source-record, core, charter, closeout, bring-down-the-house]

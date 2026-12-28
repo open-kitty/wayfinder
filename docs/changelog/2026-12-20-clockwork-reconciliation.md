@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork reconciliation: proposed reference amendments"
 description: "A research record proposing reference amendments for the Operator's answers to Clockwork's Q2 to Q5, for the Architect's review. Changes no reference page."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, proposal, clockwork, terminology]

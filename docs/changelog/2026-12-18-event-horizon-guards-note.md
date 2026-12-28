@@ -1,8 +1,11 @@
 ---
 title: "Event Horizon rulings: a note that guards attach to transitions"
 description: "A dated note on the rulings record of 17 December qualifies one relayed Charter item: added guards attach to lifecycle transitions, not to step-declared moves."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [source-record, lifecycle, charter, event-horizon]

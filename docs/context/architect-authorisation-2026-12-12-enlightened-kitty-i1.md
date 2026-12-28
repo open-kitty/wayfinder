@@ -1,8 +1,11 @@
 ---
 title: Authorisation of Enlightened Kitty I-1
 description: "The Architect's authorisation of 2026-12-12 to construct I-1: rc.4 inclusion with fallback, language staging option B, override limitation, Wayfinder alignment."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, authorisation, charter, release]

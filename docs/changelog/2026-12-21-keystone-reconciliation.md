@@ -1,8 +1,11 @@
 ---
 title: "Keystone: the reference reconciled with D1 to D9 and Q1 to Q8"
 description: "The consolidated Keystone handover and the Architect's answers recorded; the reference pages, glossary, roadmap, worklist and decision records reconciled with them."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [keystone, clockwork, charter, core, packs, execution, contracts, reconciliation]

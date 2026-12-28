@@ -1,8 +1,11 @@
 ---
 title: "Operation Clear Bearings: the open decisions reconciled"
 description: "Questions raised since 16 December registered, deferred questions given their conditions, decided entries moved out of the open sections, broken pointers fixed."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [decisions, open-decisions, clear-bearings, reconciliation]

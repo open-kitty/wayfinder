@@ -1,8 +1,11 @@
 ---
 title: "Rulings on B2 and B3: tokens, authority and composition"
 description: "The Architect's rulings of 2026-12-12 on token permissions and authority (B2) and on offering identity and composition (B3)."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, charter, security, authority, composition]

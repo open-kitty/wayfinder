@@ -1,8 +1,11 @@
 ---
 title: "First Contact's write rule and pointer schema"
 description: "Research record keeping two findings from Core PR #8257 (First Contact): the no-answer write rule with its negative test, and the pointer-schema drift with #8317."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, core, charter, integration, first-contact]

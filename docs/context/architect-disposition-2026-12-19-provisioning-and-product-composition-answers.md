@@ -1,8 +1,11 @@
 ---
 title: "Provisioning and product composition: the Architect's answers"
 description: "The Architect's second disposition of 2026-12-19: 4.0.0 is the Core CLI release; Charter integration gates it; foundation-pack registration; D3 refined; records."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, provisioning, product-composition, release, charter, core]

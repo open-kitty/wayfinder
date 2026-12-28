@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on the architectural reconciliation
 description: The Architect's direction of 2026-12-01 to reconcile a curated collection into Wayfinder, with the confirmed scope of ADR-0004 and the continuation of the coherence research.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, reconciliation, strategic-direction]

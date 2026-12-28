@@ -1,8 +1,11 @@
 ---
 title: Doc Kitty 0.9.1 and the Open Kitty theme
 description: The docs site and validation run on @open-kitty/doc-toolkit 0.9.1, the site wears the Open Kitty theme from @open-kitty/design 0.1.1, and the README shows the current banner.
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [site, ci, tooling]

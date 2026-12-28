@@ -1,8 +1,11 @@
 ---
 title: "Definition continuity, execution trust and API semantics: the Architect's rulings of 21 December 2026"
 description: "Running work keeps its recorded definition; executable-asset trust and authority kept apart; partial resolution reported truthfully; shared HTTP conventions. Confirmed first-hand."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, definitions, executable-assets, trust, governance-resolution, http, api]

@@ -1,8 +1,11 @@
 ---
 title: "Installer placement: the ruling of 18 December 2026"
 description: "The 2026-12-18 ruling that Charter provides an installation arrangement that provisions and registers the foundation pack, with its later qualifications."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter, provisioning, registration, foundation-pack]

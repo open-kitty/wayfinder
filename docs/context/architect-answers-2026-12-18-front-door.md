@@ -1,8 +1,11 @@
 ---
 title: "Operation Front Door: answers of 18 December 2026"
 description: "The Architect's answers of 2026-12-18 to five Front Door questions: referrals, Open Packs #425, the commissioning principle, a further trial and Wayfinder's governance."
-doc_status: draft
+doc_status: active
 updated: 2026-12-18T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, front-door, commissioning, orientation]

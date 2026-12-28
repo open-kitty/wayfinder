@@ -1,8 +1,11 @@
 ---
 title: "Operation Canary: the Operator's disposition, as relayed"
 description: "The Operator's disposition of 2026-12-20 on Charter's mutation testing after Operation Canary, relayed verbatim by the Cloud Kitty Root Dispatcher."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, direction, charter, assurance, mutation-testing, canary]

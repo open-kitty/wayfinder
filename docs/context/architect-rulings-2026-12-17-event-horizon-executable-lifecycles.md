@@ -1,8 +1,11 @@
 ---
 title: "Operation Event Horizon: rulings on executable lifecycles, as relayed"
 description: "Rulings of 2026-12-17, relayed and then confirmed by the operator: D-1b agreed (lifecycles are executable), declared terminal outcomes, contextual decomposition, what is deferred."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, lifecycle, charter, core, events, event-horizon]

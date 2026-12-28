@@ -1,8 +1,11 @@
 ---
 title: Rulings on applicable-environment semantics
 description: "The Architect's rulings D1 to D4 of 2026-12-12: conditional obligations, environmental information, undetermined applicability, adoption and operational applicability."
-doc_status: draft
+doc_status: active
 updated: 2026-12-12T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, applicability, environmental-forces, charter]

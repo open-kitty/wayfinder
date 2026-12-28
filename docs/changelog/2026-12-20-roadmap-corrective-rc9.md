@@ -1,8 +1,11 @@
 ---
 title: "Roadmap corrections after the RC9 debrief: the 4.0.0 gate and Charter's service releases"
 description: "Superseded release statements marked in three planning pages, and Charter's service releases since rc.3 recorded, after the RC9 debrief."
-doc_status: draft
+doc_status: active
 updated: 2026-12-20T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [roadmap, release, charter, core, corrections]

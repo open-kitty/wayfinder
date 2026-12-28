@@ -1,8 +1,11 @@
 ---
 title: Architectural inception
 description: Wayfinder's founding knowledge base, contribution conventions and repository governance; ADR-0001 accepted, the rest proposed.
-doc_status: draft
+doc_status: active
 updated: 2026-11-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [inception]

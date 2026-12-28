@@ -1,8 +1,11 @@
 ---
 title: "Standing orientation for cloud sessions: research record"
 description: "Research record of the SpecKitty cloud environment's standing orientation after Operation False Dawn, with a proposed ways-of-working amendment. Nothing approved."
-doc_status: draft
+doc_status: active
 updated: 2026-12-17T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, standing-orientation, cloud-environment, ways-of-working, false-dawn]

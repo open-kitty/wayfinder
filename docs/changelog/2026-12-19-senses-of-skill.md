@@ -1,8 +1,11 @@
 ---
 title: "The senses of \"skill\": research, the Architect's answers and a decided worklist entry"
 description: "Research on the senses of \"skill\" for charter#807, the Architect's answers S1 to S3 as a source record, a glossary entry and a decided worklist entry."
-doc_status: draft
+doc_status: active
 updated: 2026-12-19T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, skill, charter, glossary, decisions]

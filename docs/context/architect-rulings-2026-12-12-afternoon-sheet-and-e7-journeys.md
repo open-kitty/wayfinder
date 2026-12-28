@@ -1,8 +1,11 @@
 ---
 title: Revised rulings on the afternoon decision sheet and the E7 journeys
 description: "The Architect's revised rulings of 2026-12-12: development posture, A1 and N1 to N3 revised, the E7 journey analysis, qualification and the governing purpose."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, enlightened-kitty, applicability, journeys, integration]

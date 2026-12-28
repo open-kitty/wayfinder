@@ -1,8 +1,11 @@
 ---
 title: "Unavailable provider: a transitional arrangement for 4.0.0"
 description: "The Architect's disposition on Core #8334 recorded, and noted beside Keystone D7's availability table and on the worklist as a transitional discrepancy."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [keystone, core, unavailable-governance, transitional]

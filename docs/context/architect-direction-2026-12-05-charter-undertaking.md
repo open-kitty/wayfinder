@@ -1,8 +1,11 @@
 ---
 title: Architect's direction on the Charter undertaking
 description: The Architect-endorsed direction of 2026-12-05 - finish Wayfinder's ways of working, respect the compositional design, diagnose friction before remediation.
-doc_status: draft
+doc_status: active
 updated: 2026-12-07T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, direction, charter]

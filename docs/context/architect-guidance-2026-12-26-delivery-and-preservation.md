@@ -1,8 +1,11 @@
 ---
 title: "Delivery and preservation: the Architect's guidance of 26 December 2026"
 description: "Reduce scope, not engineering quality; historical availability is not a maintenance obligation; breaking changes are acceptable, broken software is not."
-doc_status: draft
+doc_status: active
 updated: 2026-12-26T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, guidance, principles, delivery, compatibility]

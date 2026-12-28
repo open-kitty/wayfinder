@@ -1,8 +1,11 @@
 ---
 title: "Operation Keystone reconciliation: the Architect's answers of 21 December 2026"
 description: "Eight answers given first-hand to the reconciliation session: explicit overrides, ADR pointer notes, #826 a target, D8's completion, two settlers, Q5 and E7-D4, notice."
-doc_status: draft
+doc_status: active
 updated: 2026-12-21T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Context
 kind: Reference
 tags: [source-record, answers, keystone, charter, packs, precedence, core, execution]

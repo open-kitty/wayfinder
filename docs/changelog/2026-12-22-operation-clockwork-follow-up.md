@@ -1,8 +1,11 @@
 ---
 title: "Operation Clockwork, follow-up: the surviving execution machinery and its boundaries"
 description: "Research added: what Core's executor does after Saving Grace, its readiness for Charter's lifecycle contract and its coupling with Events. Evidence, not decisions."
-doc_status: draft
+doc_status: active
 updated: 2026-12-22T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-28T07:56:50Z
 type: Changelog
 kind: Changelog
 tags: [research, clockwork, core, events, charter, orchestrator, definition-driven]
