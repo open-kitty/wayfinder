@@ -1731,12 +1731,104 @@ on 28 December 2026. What stays open:
 | SA-2 | When approved work is carried onto a changed base, who judges whether something it depends on changed, and by what? What of work that was edited or reconciled on the way? | **Answered in direction:** for unedited work, the approval stands unless a dependency moved. An identical file tree does not show that. Core's accepted ADR 2026-10-04-5 binds approval to a commit and would need an amendment. *Added 28 December:* the Operator ruled that Core pull request 8626 lands with its history cleaned, so its 8 approval-stamp commits will not be on `main` and the review of the integrated result takes their place ([addendum](../context/core-s1b-alpha-questions-2026-12-28.md#addendum-28-december-2026-how-8626-lands)). One instance, not a general rule: for that integrated landing, the review evidence attaches to the reviewed result, not to the lane-approval commits. The loss is chosen, so it is no case for approval keyed to content; that mechanism (candidate 2) is still not commissioned. | The Architect for who judges; Core for the mechanism |
 | SA-3 | Does a "consolidation" in the Events 13 `LandingFact` include a landing by pull request? | The schema accepts one per work package; its description speaks of "a consolidation", and it has no field for the pull request. Core's C-010 makes landing the action of the authored `approved -> done` edge, which a pull-request landing bypasses. | Events for the contract's meaning; Core as the producer |
 
+### Standing authority to land low-risk changes
+
+**Open.** Should a class of low-risk changes be allowed to land without a
+direct confirmation each time, and in which repositories?
+
+- **Today.** No such authority is granted. In Wayfinder only the Architect may
+  instruct a merge
+  ([repository governance](../operations/repository-governance.md#authority-to-instruct-merges));
+  asked on 28 December 2026 whether others may
+  ([#12](https://github.com/open-kitty/wayfinder/issues/12)), the Architect
+  answered "None for now". Other repositories set their own rules.
+- **Where the question comes from.** The
+  [trial of 28 December 2026](../context/architect-disposition-2026-12-28-constraint-aware-delivery.md),
+  as relayed, names it as "a candidate for the Operator to define and revoke
+  explicitly" and says it is "NOT granted". The Operator's
+  [requirements of the same day](../context/operator-requirements-2026-12-28-shared-context-and-authority.md),
+  first-hand, call it "a question for the Operator, not a grant".
+- **For.** Cloud Kitty's dispatcher, working on Core, proposes it: each
+  confirmation of a low-risk change costs the Operator a round trip
+  ([evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/constraint-aware-delivery-2026-12/README.md)).
+- **Against.** A change that touches only tests or continuous integration can
+  remove the sole protection of a critical guarantee, so kinds of file are a
+  poor test. The Custodian Lab's dispatcher, who also names the Operator's
+  attention as the limit, proposes grouping decisions instead.
+- **Terms the relayed text attaches.** Judge by consequences and actual scope.
+  Contracts, security, releases, overrides and consent that an environment
+  requires stay direct decisions.
+- **Who takes it up.** The Operator, for each repository; for Wayfinder, as
+  the Architect.
+
 ## Deferred until a stated condition
 
 Questions deliberately set aside. Each keeps its reasoning in its record
 and is taken up again when its condition is met. A deferred question is
 not an obligation in the meantime.
 
+
+### Shared operational context and authority
+
+**Deferred** until after Departure II, by the Operator's
+[instruction of 28 December 2026](../context/operator-requirements-2026-12-28-shared-context-and-authority.md):
+"Design only. Defer further investigation and implementation". It adds
+consumer requirements to two open issues, and chooses no design:
+[#162](https://github.com/open-kitty/wayfinder/issues/162), how governance and
+authority are provisioned, and
+[#163](https://github.com/open-kitty/wayfinder/issues/163), a shared canvas for
+people and agents in different harnesses.
+
+**What is already decided, and stays.**
+
+- A view of where work stands is derived, decides nothing and is never a
+  second source of truth
+  ([operational awareness](../architecture/domain/operational-awareness.md)).
+  The dashboard the requirements ask for is one realisation of that concern.
+- Who answers, decides and acts is the
+  [organisational domain's](../architecture/domain/organisational-domain.md)
+  question. When an authority provider cannot be reached, that is reported and
+  what needs it is refused
+  ([contracts and the direction of adaptation](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation)).
+- Charter, Core and Events keep the responsibilities they have
+  ([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem)),
+  and guidance still reaches an agent in its harness's own form
+  ([harness adaptation](../architecture/logical-architecture.md#harness-adaptation)).
+
+**The questions kept for then.**
+
+| | Question | For | Already open at |
+|---|---|---|---|
+| SC-1 | How does a participant find out who holds authority over a matter, its limits, what stays reserved, and whether a delegation was changed or withdrawn? | #162 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope) |
+| SC-2 | How are relayed information, a proposal, an authorised decision, a recorded fact and a consent a platform requires told apart where they are shown together? | Both | The same entry, for what is declared against what is established |
+| SC-3 | Should low-risk work have a delegation that can be revoked, judged by consequences? | #162 | [Standing authority to land low-risk changes](#standing-authority-to-land-low-risk-changes) |
+| SC-4 | What shared picture do people and agents in independent harnesses need (work, owners, dependencies, contested surfaces, blockers, decisions waiting, what limits the flow), and how does it show what is stale, unavailable or uncertain? | #163 | [What operational history is authoritative for](#what-operational-history-is-authoritative-for) |
+| SC-5 | How are updates, handoffs, revised instructions and acknowledgements attributed and recovered, so that the Operator is not the relay? | #163 | [Coordination needs behind the relay burden](#what-the-design-does-not-yet-answer) |
+| SC-6 | How is review evidence found, and its applicability to this contribution and its integration judged? | #163 | [SA-2](#questions-from-core-s1b-α) |
+
+**To settle when it is taken up.** Three points the reconciliation found:
+
+- *"Authorisation semantics".* The requirements place these with Charter. The
+  decided allocation gives Charter the semantics of established governance and
+  says that it does not own organisational authority. The two fit if the first
+  is meant; the wording should say so before a design relies on it.
+- *Departure II* is not described in Wayfinder, so nothing here says how to
+  tell that this condition is met.
+- *The "already proposed" experiments* across harnesses and with scoped
+  delegation, which the requirements would extend, were not found in
+  Wayfinder. Their source is needed first.
+
+**Bearing on other questions.** Where artefacts are kept
+([#164](https://github.com/open-kitty/wayfinder/issues/164)) and a shared Git
+and persistence library
+([#165](https://github.com/open-kitty/wayfinder/issues/165)) are related and
+not prejudged. The account of the messagebox test that #163 asks for still
+comes first there, within that experiment's distribution limits. The
+requirements rule out a mandatory scheduler, a new orchestrator, a permission
+engine, a custom hook stack, a universal event bus and a prescribed central
+database.
+
+Nothing here is a commission or a release prerequisite.
 
 ### Model Atlas and GapDB: deferred intellectual capital
 
@@ -3402,6 +3494,11 @@ being identical" agrees with what is decided there.
 allowance turns on delegation. Ask the Architect what "operational
 frames" means before it is used as a term.
 
+*Added 28 December 2026:* consumer requirements for finding, limiting and
+withdrawing delegated authority are
+[deferred](#shared-operational-context-and-authority), with
+[#162](https://github.com/open-kitty/wayfinder/issues/162).
+
 ### Applicability, suitability and authorised exceptions
 
 **Decided:** the five states of an obligation (12 December 2026, D1).
@@ -3711,7 +3808,14 @@ Besides those:
   mechanisms"; "No implementation authorised"
   ([Living Blueprint record](../context/architect-commission-2026-12-18-living-blueprint.md)).
   The evidence is on [discover before building](../handbook/discover-before-building.md).
-  The needs are not yet stated.
+  The needs are not yet stated. *Added 28 December 2026:* two dispatchers
+  report late and crossed messages, conflicting rulings by two routes, and
+  approvals relayed to sessions that could not act on them
+  ([evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/constraint-aware-delivery-2026-12/README.md),
+  testimony). The relayed trial asks that three things be kept apart: finding a decision that
+  was already made, holding a grant of authority, and giving a consent that a
+  platform requires. The consumer requirements that follow from this are
+  [deferred](#shared-operational-context-and-authority).
 - **Compatibility across the pack format, Charter's interface and
   Core.** Each owns its own contract version (D-11 is Charter's), but who
   declares which releases work together is not stated. ADR-0007's first

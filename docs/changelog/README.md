@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-28 — Assurance costs and constraint-aware delivery reconciled](./2026-12-28-constraint-aware-delivery.md)
 - [2026-12-28 — Core S1b-α's questions reconciled](./2026-12-28-core-s1b-alpha-questions.md)
 - [2026-12-28 — Events 13.0.0: evidence of the full cut recorded](./2026-12-28-events-13-evidence.md)
 - [2026-12-28 — The undertaking custody design article refined to the research](./2026-12-28-design-article-refined.md)

@@ -382,6 +382,20 @@ this points to: transferring competence through discoverable material rather
 than conversation history, so that what a successor needs is findable where
 it works, not carried in a predecessor's transcript.
 
+**Added on 28 December 2026: prompted and unprompted judgement.** Asked for
+their views, two dispatchers named faults in their own coordination: assuming
+that a commission means starting at once, escalating without need, repeating
+instructions, passing on stale status, and noticing late that a batch had
+grown too large ([accounts](../constraint-aware-delivery-2026-12/testimony.md)).
+
+- **[Observation, relayed]** They could recognise these when asked.
+- **[Interpretation]** That is not evidence that they would have done so
+  unasked, or that a later session will. The consultation drew it out.
+- **[Recommendation]** When this trial runs, note for each judgement whether
+  it was prompted. Keep a performer's conduct within its task apart from
+  judgement across undertakings, such as what to start, hold or hand over.
+  These are notes for the observer, not a scorecard, and add no new trial.
+
 **Related, not synonyms.** [Front Door](../operation-front-door-2026-12/README.md);
 [Living Blueprint](../operation-living-blueprint-2026-12/README.md)
 (the Agentic Learning Scaffold, operational variant);

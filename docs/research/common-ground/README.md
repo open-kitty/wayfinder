@@ -88,7 +88,7 @@ owners of that guidance to decide.
 | Page | What it holds |
 |---|---|
 | [Patterns and anti-patterns](./patterns-and-anti-patterns.md) | The capture convention, CG-PAT-001 to CG-PAT-015, and the patterns whose home is elsewhere |
-| [Behavioural observations, failure mechanisms and causal models](./mechanisms-and-models.md) | CG-MEC-001 to CG-MEC-020 (mechanisms, behavioural observations and hypotheses) with their causal models, and later evidence for mechanisms defined elsewhere |
+| [Behavioural observations, failure mechanisms and causal models](./mechanisms-and-models.md) | CG-MEC-001 to CG-MEC-022 (mechanisms, behavioural observations and hypotheses) with their causal models, and later evidence for mechanisms defined elsewhere |
 | [Remediation approaches and their trade-offs](./remediations.md) | CG-PRA-001 to CG-PRA-013, and the practices the research points to for agent behaviour, described, not prescribed |
 | [Experiments, findings and open hypotheses](./experiments-and-hypotheses.md) | CG-EXP-001 to CG-EXP-010, findings of related investigations, CG-HYP-001 to CG-HYP-005, open questions and the claims still to be validated |
 | [Sources, discrepancies and exclusions](./sources.md) | Where the catalogue comes from, how it cites, where sources disagree and what was left out |
@@ -116,7 +116,10 @@ they are not the register's either. CG-PAT-015 was added the same day on
 the Operator's yes, relayed by the dispatcher of the lab of
 [the Architect's delegate] to the research session of
 [Operation Clockwork's follow-up](../operation-clockwork-follow-up-2026-12/README.md);
-it is not the register's.
+it is not the register's. CG-MEC-021 and CG-MEC-022 were added on
+28 December 2026 from a commission relayed on the Architect's authority
+([research note](../constraint-aware-delivery-2026-12/README.md)); they are
+not the register's.
 
 **Standing.** Each entry has one of these:
 
@@ -190,6 +193,8 @@ causal model is a candidate: seeing each link once does not show the loop.
 | CG-MEC-018 | Capability attrition through migration | Hypothesis | Candidate |
 | CG-MEC-019 | Assurance-induced retention | Hypothesis | Candidate (Operator asked for capture) |
 | CG-MEC-020 | Obligation inertia | Observation | Candidate (Operator asked for capture) |
+| CG-MEC-021 | Assurance Bottleneck Migration | Hypothesis | Candidate |
+| CG-MEC-022 | Assurance Depreciation | Mechanism | Candidate |
 
 ### Causal models
 

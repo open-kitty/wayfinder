@@ -720,7 +720,11 @@ insufficient." That is the
 [recorded operational position](../context/glossary.md#enforcement-interaction).
 The archive's Charter record says "tree identity alone insufficient". Both are
 8 December and later than the account. Neither is ratified policy. Why tree equality is insufficient is not recorded
-in the archive, and it is not reconstructed here. **Open.**
+in the archive, and it is not reconstructed here. **Open.** *Added
+28 December 2026:* a later trial shows one way it fails: the approved files on
+a newer base silently undid someone else's fix
+([record](../context/core-s1b-alpha-questions-2026-12-28.md#the-candidates)).
+Whether that was the reason in December's record is not known.
 
 Source: transfer archive, `sources/supporting/orchestrator-friction-analysis.md`
 § 1–7.
