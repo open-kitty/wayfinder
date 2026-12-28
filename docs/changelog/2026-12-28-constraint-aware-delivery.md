@@ -8,6 +8,7 @@ kind: Changelog
 tags: [assurance, delivery, coordination, research, evidence]
 related:
   - context/architect-disposition-2026-12-28-constraint-aware-delivery
+  - context/operator-requirements-2026-12-28-shared-context-and-authority
   - handbook/delegating-to-specialists
   - plans/open-decisions
 ---

@@ -1783,9 +1783,6 @@ people and agents in different harnesses.
 
 - A view derived from authoritative information never competes with it
   ([INV-03](../architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information)).
-- Who answers, decides and acts is the
-  [organisational domain's](../architecture/domain/organisational-domain.md)
-  question.
 - When an established *governance* provider cannot be reached, that is
   reported and what needs it is refused, with a transitional exception for
   Core 4.0.0
@@ -1812,12 +1809,16 @@ concern Wayfinder already describes.
 | SC-6 | How is review evidence found, and its applicability to this contribution and its integration judged? | #163 | [SA-2](#questions-from-core-s1b-α) |
 | SC-7 | How do participants recover decisions, rationale, findings and correspondence, with source and supersession, and tell history, current authority and unverified recollection apart? Who may read what? | #163 | Not found |
 
+*A reading:* who answers, decides and acts is described under the
+[organisational domain](../architecture/domain/organisational-domain.md),
+a draft page.
+
 **To settle when it is taken up.** Three points the reconciliation found:
 
 - *"Authorisation semantics".* The requirements place these with Charter. The
   decided allocation gives Charter the semantics of established governance and
-  says that it does not own organisational authority. The two fit if the first
-  is meant; the wording should say so before a design relies on it.
+  says that it does not own organisational authority. Whether they fit depends
+  on which is meant; the Operator should say before a design relies on it.
 - *Departure II* is named in Wayfinder as an exercise by a consumer of the
   released ecosystem. Its scope and completion are not recorded here, so
   nothing says how to tell that this condition is met.
