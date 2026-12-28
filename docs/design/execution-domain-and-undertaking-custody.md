@@ -4,7 +4,7 @@ description: "A candidate five-part split of work execution, including undertaki
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T08:46:47Z
+  at: 2026-12-28T08:57:47Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -37,6 +37,20 @@ feedback:
 > decides nothing. The accepted architecture is in the
 > [logical architecture](../architecture/logical-architecture.md) and
 > [placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md).
+
+> [!NOTE]
+> **Research update, 28 December 2026.** The research commissioned on
+> wayfinder#180,
+> [Operation Left Luggage](https://github.com/open-kitty/wayfinder/pull/183)
+> (proposed, not yet landed), refines this candidate. Among its findings:
+> undertaking custody is largely the holding part of the Decided
+> [work context](../architecture/domain/work-context.md) concern;
+> `mission_id` identifies one Mission arrangement, not the Undertaking; it
+> proposes refinements R1 to R5, with an opposed dissent ("no new
+> capability yet"), and a read-only command-line first slice before any
+> HTTP adapter. Its nine questions to the Architect are open. This article
+> is to be revised to the refined candidate in a later change; until then,
+> read it together with that research.
 
 **Discuss this design** in
 [its discussion](https://github.com/orgs/open-kitty/discussions/20), in the
