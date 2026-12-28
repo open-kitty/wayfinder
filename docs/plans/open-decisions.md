@@ -1635,6 +1635,9 @@ service's own storage. That leaves the stated exception with nothing to
 cover; Mission display fields wait for the storage-domain decision. Custody of other
 artefacts and default coordination-record placement remain separate
 ([the default placement of coordination records](#the-default-placement-of-coordination-records)).
+*Since 28 December 2026:* how Core finds, writes and publishes those other
+artefacts today, and the questions that leaves, are in
+[the questions left by Operation Left Luggage](#questions-left-by-operation-left-luggage).
 
 **Future design, not a delivery prerequisite.** Events issue
 [417](https://github.com/open-kitty/spec-kitty-events/issues/417) is
@@ -1644,6 +1647,51 @@ location/type are the Architect's initial design direction. The authority
 to register, identity scope, isolation and storage guarantees remain to
 be designed before implementation. No shared-service requirement, new
 provider or new Charter dependency in the present rebuild.
+
+## Raised on 28 December 2026
+
+### Questions left by Operation Left Luggage
+
+**Source.** [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md)
+(research evidence) traced how Core `main` at `b003da20` resolves the
+destination roles, workspaces and an undertaking's authored material, and
+where that material is written, read and published. It did so for
+[wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180), against
+the candidate decomposition of 28 December 2026, which the Architect endorsed
+for further design only. It found no single resolution mechanism, identity
+and the Target inferred from where a command runs, and a reconstruction
+(Core issue 8538, S1b) that retires the status half of that machinery and
+not the artefact half. Its
+[debrief](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/debrief.md)
+proposes five refinements to the candidate (R1 to R5), keeps the opposed
+review's dissent beside them, lists ten simplification opportunities (LL-1
+to LL-10), and leaves the questions below. A line
+beginning **Recommendation** is the research session's, and nothing more.
+Nothing here is a commission, and no release prerequisite is added.
+
+| | Question | What the evidence shows | Bears on |
+|---|---|---|---|
+| Q1 | Is undertaking custody a new logical responsibility, or the holding part of the Decided work-context concern? | Custody's seat in work context is **Decided** ([custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability)), "No domain is added"; the candidate names undertaking custody next to coordination without saying which. The opposed review holds that no new capability is needed yet. **Recommendation:** part of work context. | [Custody, the operational record and the Coordination destination](#custody-the-operational-record-and-the-coordination-destination) |
+| Q2 | Does "undertaking identity" mean the Undertaking's identity, independent of its arrangement, or the Mission's `mission_id`? Are Governed Operations and their Op records in scope? | `mission_id` identifies one Mission arrangement; Governed Operations are keyed by invocation id under `kitty-ops/`; an Undertaking may see several arrangements in succession ([who is the authority for what](../architecture/domain/information-ownership.md#who-is-the-authority-for-what)). Core finds a Mission by its `meta.json` on disk here, the largest defect cluster found. **Recommendation:** the Undertaking's; `mission_id` as today's addressing identifier; the creator mints, custody holds the index and resolves. | Answering for an Undertaking |
+| Q3 | Wayfinder treats plan and task documents as derived from coordination's facts; Core derives Work Package facts from the documents. Which direction is intended? | Work Package identity comes from `wps.yaml` and `tasks/WP*.md` in Core; `tasks.md` is regenerated. A custody holding "authored working material" would hold Core's de facto authority over Work Packages. **Recommendation:** Wayfinder's direction, reached through the reconstruction's recorded definitions and facts, not through custody. | [Who is the authority for what](../architecture/domain/information-ownership.md#who-is-the-authority-for-what) |
+| Q4 | Does "keep today's file-based arrangement" mean committed objects at declared refs, with identity independent of the checked-out branch, or working-tree files? And where does an arrangement declare a shared custodian? | Core reads the working tree; a read of Missions from refs exists but only the doctor uses it. A local binding cannot be kept from bypassing a shared authority unless the arrangement says whether one exists. **Recommendation:** committed objects at declared refs, working-tree reads labelled; the Git remote is the shared authority until a hosted custodian is commissioned, declared in the arrangement statement. | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
+| Q5 | Is custody a module of the composed product (composition A) or an independent component (B, by the Events precedent), and is an HTTP adapter wanted before a consumer integrates? | The superseded in-process binding of Events was a second implementation of an independent component's authority, not an adapter over one. The earlier dashboard's artefact routes had a security record (#4249, #4768, #6422 in Core). **Recommendation:** a module with a published contract; a CLI verb with `--json` first, the loopback adapter when spec-kitty-events#455 integrates. | [Where an undertaking's records are kept](#where-an-undertakings-records-are-kept) |
+| Q6 | Does custody ingest what performers write in a working place, or do performers write through custody? | Agents write spec, plan, research and work-package bodies directly; Core scaffolds, validates and commits them, deciding the partition again by path. Concurrent authorship (#163) argues for a read-only first slice. **Recommendation:** ingest, and only after a read-only slice. | [Harness adaptation](../architecture/logical-architecture.md#harness-adaptation) |
+| Q7 | For a decision that cites an uncommitted artefact, is a content hash enough to keep the revision distinguishable, or must the revision be retained? | `spec.md` is uncommitted by design while empty, `meta.json` can stay untracked on a protected Target, and agents commit when they choose. **Recommendation:** a hash, with the arrangement saying that it does not retain. | [Presence](../architecture/domain/placement-and-lifetimes.md#presence) |
+| Q8 | May a non-eligible or credential-named artefact be answered as absent, or must the caller learn that something is withheld? | Events' earlier artefact read answered it as absent, so that it could not be used to find secret files; the commission asks to distinguish absent from inaccessible. **Recommendation:** absent, stated in the contract; inaccessible means a place that cannot be reached. | The first consumer slice |
+| Q9 | Are review narratives, acceptance and issue matrices and tracer files custody documents in the Coordination role, or facts for Events? Where do Op records belong: with the invoking checkout, with the project, or as Events facts? | They ride the coordination branch today and are projected onto the Target at consolidation; S4 replaces predicates over Git windows, not this placement. Op records follow whichever checkout ran the command and are found by searching every worktree; no reconstruction slice covers them. **Recommendation:** documents in custody, their verdicts facts; Op records decided separately. | [The Events write port and Core's append module](#the-events-write-port-and-cores-append-module) |
+
+**Bearing on related entries.** For [where an undertaking's records are
+kept](#where-an-undertakings-records-are-kept) (#164): the defects are in how
+authored material is found, not where it is stored, so moving it first is
+not indicated. For #165, a shared Git and persistence library: the need for
+shared primitives is shown inside Core, and the needs of Events (a configured
+root with no Git) and of custody in the Git arrangement differ, so a library
+shared across repositories is not shown to be needed. For the
+[Coordination destination's records](#custody-the-operational-record-and-the-coordination-destination):
+since the rulings of 25 December, the three-way split is in effect taken for
+event facts; for authored material in the Coordination role the question
+stays open (Q9).
 
 ## Deferred until a stated condition
 

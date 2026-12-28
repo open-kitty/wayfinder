@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-28 — Operation Left Luggage: undertaking custody and execution boundaries](./2026-12-28-operation-left-luggage.md)
 - [2026-12-28 — Curation pass: 273 pages approved, six retired](./2026-12-28-curation-approvals.md)
 - [2026-12-28 — Curation pass: small fixes before publication](./2026-12-28-curation-pass.md)
 - [2026-12-28 — Doc Kitty 0.10.0 and page comments](./2026-12-28-doc-kitty-0-10-0-page-comments.md)
