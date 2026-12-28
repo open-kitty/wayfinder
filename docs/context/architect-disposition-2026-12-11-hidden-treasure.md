@@ -2,7 +2,7 @@
 title: Architectural disposition of Operation Hidden Treasure
 description: "The Architect's disposition of 2026-12-11: the research is accepted, four architectural decisions are approved and supplementary direction is given."
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, hidden-treasure, decision, disposition]
@@ -24,6 +24,15 @@ related:
 > that its title line and section titles are headings one level lower. This
 > page is not edited to track later decisions. The decisions it approves are
 > stated in the current reference; this page is their source.
+
+> [!NOTE]
+> **Repointed on 16 December 2026** (this note added on 28 December 2026).
+> When the repositories moved to the `open-kitty` organisation, references to
+> the `spec-kitty` organisation inside the quoted text were changed to
+> `open-kitty`, in commit `73e3063`
+> ([changelog](../changelog/2026-12-16-open-kitty-org-move.md)). Where the text
+> now reads `open-kitty` in a repository reference or address, it read
+> `spec-kitty` before. That commit changed nothing else in the quoted text.
 
 ## Architectural disposition — Operation Hidden Treasure
 
