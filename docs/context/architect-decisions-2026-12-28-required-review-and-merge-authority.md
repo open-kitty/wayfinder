@@ -92,3 +92,13 @@ is on the page as approved. The option chosen read: "Approve the governance
 page as changed and the Context hub's new row; both get a new verified stamp
 citing this answer." Both pages carry a `verified` stamp of 2026-12-28T16:02:05Z, the time this
 record was written after the answer.
+
+## Re-approval at landing
+
+The lander asked, first-hand in its question dialog
+(`session_01E5wJU8tSDcj5XFeug4UgvZ`) on 28 December 2026, whether to drop the
+two notes on the [repository governance](../operations/repository-governance.md)
+page that still called it "a draft that the Architect has not verified",
+although it has been active since the curation pass. The Architect answered:
+"Fix it, I re-approve". Both notes were reworded, and the page carries a
+`verified` stamp of 2026-12-28T16:17:46Z.

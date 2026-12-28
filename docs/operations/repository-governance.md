@@ -5,7 +5,7 @@ doc_status: active
 updated: 2026-12-28T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T16:02:05Z
+  at: 2026-12-28T16:17:46Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -96,8 +96,7 @@ request but blocks nothing.
 > ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
 > It is the authoritative home for who may instruct merges; the
 > [ways of working](./ways-of-working.md) link here instead of repeating it.
-> The section records the Architect's direction, and the page itself is a
-> draft that the Architect has not verified; the ratified ways of working
+> The section records the Architect's direction; the ratified ways of working
 > point here for the allocation.
 
 **Authority, not permission.** Legitimate authority to instruct a merge is
@@ -136,7 +135,6 @@ same as authority to instruct a merge.
 > [!NOTE]
 > **Added 2026-12-08.** It records the Architect's direction of that day
 > ([Purpose before proxy](../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
-> The page itself remains a draft that the Architect has not verified.
 
 The engineering directive **Purpose before proxy** applies to all work in
 this repository, by people and agents: engineering practices exist to realise
