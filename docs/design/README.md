@@ -5,7 +5,7 @@ description: "The design studio: candidate system designs with their alternative
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T09:15:15Z
+  at: 2026-12-28T09:27:36Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Hub
@@ -17,6 +17,7 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0003-wayfinder-scope-authority-and-views
   - context/architect-approval-2026-12-28-design-studio
+  - context/architect-reapproval-2026-12-28-design-article-refinement
 ---
 
 # System Design

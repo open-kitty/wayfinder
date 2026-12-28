@@ -4,7 +4,7 @@ description: "A candidate split of work execution, refined by the #180 research:
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T09:15:15Z
+  at: 2026-12-28T09:27:36Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -20,6 +20,7 @@ related:
   - adr/0007-core-executes-work-and-consumes-established-governance
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
   - context/architect-approval-2026-12-28-design-studio
+  - context/architect-reapproval-2026-12-28-design-article-refinement
   - context/architect-answers-2026-12-28-left-luggage
   - architecture/domain/information-ownership
 feedback:
