@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -113,7 +113,7 @@ Problem before solution; what must hold before how it might be built.
    are on [qualities, invariants and guarantees](./domain/guarantees.md).
 6. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
    the tensions between them.
-7. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
+7. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-11`:
    checks at the level of the ecosystem. The journeys `UJ-01` to `UJ-17`
    are indexed on
    [representative scenarios](./domain/scenarios.md#the-journeys-uj-01-to-uj-17).
@@ -148,7 +148,8 @@ Decisions and their reasons are in the [decision records](../adr/README.md).
 
 ## Standing of statements
 
-All pages here are drafts. Only an accepted decision record is ratified
+A page here is a draft unless its metadata says otherwise. Only an
+accepted decision record or an approved page is ratified
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 Within the pages three marks are used, sparingly: **Decided**,
 **Candidate**, and a link to the one worklist for an open matter. They are

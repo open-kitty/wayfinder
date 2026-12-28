@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Design handbook
 description: How the Architect and an adviser develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Guide
 kind: Hub
 agent:
@@ -32,8 +32,9 @@ something designed does not become decided by being published.
 2. [Reasoning and evidence](./reasoning-and-evidence.md) — seven kinds of
    statement, and why a difference between them is not automatically a defect.
 3. [Distinctions to preserve](./distinctions.md) — conceptual distinctions
-   to keep during elaboration, and the diagram that relates objective,
-   Undertaking, Mission Type, active Charter and fulfilment.
+   to keep during elaboration, and the diagram that relates Objective,
+   Undertaking, coordination arrangement, Mission Type, applicable
+   governance and fulfilment.
 4. [Design sessions](./design-sessions.md) — the working approach, the
    question catalogue and the discussion agenda.
 5. [Architectural approach and evolutionary assessment](./evolutionary-assessment.md)

@@ -2,7 +2,7 @@
 title: Ecosystem portfolio and stewardship
 description: What Open Kitty maintains, incubates, archives or restricts; five stewardship decisions; deferred capital; the design identity and distribution transparency.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [portfolio, stewardship, ecosystem, design-identity, licensing, intended-architecture]
@@ -183,7 +183,9 @@ not intended architecture, and rights detail is withheld.
   both depend on Core's `orchestrator-api`. That interface is being
   withdrawn (spec-kitty#8569; the proposal is in
   [pull request 150](https://github.com/open-kitty/wayfinder/pull/150), not
-  yet decided).
+  yet decided when observed; the Architect approved the closure on
+  26 December 2026,
+  [record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md#the-architects-approval-first-hand)).
 - **References that still present the Orchestrator as live:**
   - Core's README ("Start here") and its `SECURITY-POSITION.md`;
   - a passage of Core's implement-review skill;

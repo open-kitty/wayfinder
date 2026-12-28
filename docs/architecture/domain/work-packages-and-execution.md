@@ -2,7 +2,7 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
@@ -403,7 +403,8 @@ moved on, the change is about an earlier state and is not applied.
 authority answers the second question and may be allowed to override the
 first, and it cannot answer the third. These are concerns, not
 components, and one party may answer all three. Who holds the first is
-[open](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing);
+[decided](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing):
+operational coordination (17 December 2026);
 whether an exceptional override may continue from a state the record has
 left "require[s] explicit reconciliation" (the same confirmation).
 

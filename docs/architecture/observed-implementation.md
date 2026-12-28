@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -69,6 +69,12 @@ supported is on the
 *Observation and a temporary arrangement. Neither is the intended
 architecture, which is on
 [operational coordination](./domain/operational-coordination.md#transition-authority).*
+
+*Since 26 December 2026:* the Architect ruled that Events 13.0.0 is a full
+architectural cut: Java services become the sole Events implementation, and
+the Python package is retired
+([ruling](../context/architect-ruling-2026-12-26-events-full-cut.md)). The
+rows and evidence below describe the arrangement before that ruling.
 
 | | What it is | Standing |
 |---|---|---|

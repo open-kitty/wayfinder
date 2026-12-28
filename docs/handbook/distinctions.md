@@ -2,7 +2,7 @@
 title: Distinctions to preserve
 description: Conceptual distinctions to keep during architectural elaboration, and a diagram relating Objective, Undertaking, coordination, governance and fulfilment.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-guidance, distinctions, undertaking, mission, charter, candidate]
@@ -131,8 +131,9 @@ lists each with its date.
 Open: who may establish an Undertaking and who assesses fulfilment
 ([who answers for an Undertaking](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result));
 and what a revision of a recipe or of the applicable Charter means for work
-under way
-([recipes and binding governance](../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
+under way, decided in part
+([whether work in flight keeps its definition](../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition);
+[recipes and binding governance](../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
 Goal and Project are defined in the
 [glossary](../context/glossary.md).
 
@@ -181,7 +182,8 @@ can be trusted.
 ## What is not settled here
 
 The detailed semantics of every term in the table, and which responsibility
-holds what, remain subject to design. Related open questions are kept in the
+holds what, remain subject to design. Related open questions are on the
+[worklist](../plans/open-decisions.md), the list of record, and earlier in the
 [design session companion](../plans/design-sessions.md), the
 [discussion agenda](../plans/discussion-agenda.md) and the
 [remaining uncertainties](../plans/strategic-design-conflicts.md#remaining-uncertainties).

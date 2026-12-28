@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-27T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -59,8 +59,7 @@ types above are in force, and `docs-validate` is the one required status check
 ([publication](#publication)) is not required yet. The Architect decided on
 2026-11-29 that it becomes a required check too
 ([closeout response](../context/architect-response-2026-11-29-closeout.md),
-section 5) and will arrange for it to be added to the ruleset. Not applied as of
-2026-12-06 (checked against ruleset 28340144). Update the table when that is done. The bypass list is not visible
+section 5) and will arrange for it to be added to the ruleset. Not applied as of 2026-12-28 (checked against the live rules for `main`). Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
 ## CODEOWNERS
@@ -220,8 +219,9 @@ readable from outside and is as the operator stated: GitHub Actions).
   mark. The toolkit makes the group's title the link to that page, does
   not list the page again, and gives the group a separate chevron to open
   and close it, at every depth. A hand-written sidebar can ask for this
-  from toolkit 0.8.3, the version the site pins, which contains Doc
+  from toolkit 0.8.3, which contains Doc
   Kitty's [pull request 493](https://github.com/open-kitty/doc-kitty/pull/493).
+  The version the site pins, 0.10.0 today, is in `site/package.json`.
   The navigation check reads a titled group as one group. No address
   changed. Evidence from a local build is with the
   [research record](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/evidence/navigation-verification.md).
@@ -262,7 +262,10 @@ readable from outside and is as the operator stated: GitHub Actions).
   a maintainer first reviews the diff, because the next run uses this
   repository's token, then pushes the fork's head to a branch of this
   repository and opens a pull request from that branch.
-- Mermaid diagrams render in the reader's browser; the build needs no browser.
+- **Diagrams are drawn at build time.** `docs-build` installs Playwright's
+  Chromium, runs a pinned PlantUML server, checks the committed diagram SVGs
+  against their `.puml` sources, and fails if any diagram is left undrawn
+  (`dockitty-assert-diagrams`).
 
 After adding or changing an ADR, regenerate the index and commit it. The
 command ships in the toolkit package. After `npm ci` in `site/`, run from `site/`:

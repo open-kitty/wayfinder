@@ -2,7 +2,7 @@
 title: Architectural elaboration
 description: The order of architectural elaboration, from domain decomposition to assurance, as design dependencies and priorities, not phase gates.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Plan
 kind: Planning
 tags: [elaboration, priorities]
@@ -117,7 +117,11 @@ system that coordinates it?"
 of the inception review ask to "Address D-06, D-07, and D-08 in the context of
 a coherent coordination model rather than as isolated administrative decisions"
 ([rulings](../context/architect-rulings-2026-11-29.md#4-architectural-elaboration),
-section 4).
+section 4). D-06 to D-08 are identifiers of the earlier register; their text
+is at
+[revision `173498b`](https://github.com/open-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/plans/open-decisions.md),
+and what became of each is in the
+[question triage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md).
 
 ## Inputs from the inception review
 
