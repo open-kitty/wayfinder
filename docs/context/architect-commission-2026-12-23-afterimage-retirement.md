@@ -2,7 +2,7 @@
 title: "Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed"
 description: "The Architect's and Operator's commission to retire what Afterimage found in Core, with the confirmed dispositions of its questions Q1 to Q10, as relayed."
 doc_status: draft
-updated: 2026-12-23T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, commission, disposition, afterimage, core, governance, mission-type, retirement]
@@ -40,9 +40,8 @@ related:
 > In the landing session of pull request 145
 > (`session_019C2Tk53DTh9D7u6SzgbjoQ`), on 23 December 2026, the Architect
 > confirmed dispositions Q1 to Q10 as recorded, first-hand, answering a
-> question that summarised them: "Yes, confirm first-hand". Under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 the Architect's stated direction applies from the moment it is given.
+> question that summarised them: "Yes, confirm first-hand". Under the [glossary](./glossary.md#authority-and-architectural-knowledge)
+> the Architect's stated direction applies from the moment it is given.
 > This record accepts no decision record and approves no page. Under the
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
 > position confers no architectural authority by itself. Not edited to

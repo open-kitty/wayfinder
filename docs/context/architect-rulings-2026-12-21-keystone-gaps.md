@@ -2,7 +2,7 @@
 title: "Operation Keystone: the Architect's rulings of 21 December 2026 on the six gaps"
 description: "Rulings A to C on the gaps Wayfinder #120 named, relayed, pasted by the Operator and confirmed first-hand: dependency precedence, the floor, modified packs."
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, keystone, charter, packs, precedence, presets, provenance]
@@ -42,8 +42,7 @@ related:
 >
 > **Standing.** The rulings are the Architect's direction, which applies
 > from the moment it is given
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2). They accept no decision record and ratify no page. Charter's
+> ([glossary](./glossary.md#authority-and-architectural-knowledge)). They accept no decision record and ratify no page. Charter's
 > evaluation in the same message is evidence: Charter Op
 > `01MABHPG6NFSV28P73QN89GMMH`, synthesis at
 > `spec-kitty-charter@6570088` (branch `ops/forward-bearings-charter`),

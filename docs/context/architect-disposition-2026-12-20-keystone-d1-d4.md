@@ -2,7 +2,7 @@
 title: "Operation Keystone: dispositions D1 to D4 of 20 December 2026, as relayed"
 description: 'Keystone dispositions D1 to D4 of 2026-12-20, "Agreed architectural direction": contract authority, activation, a pack is a pack, addressing. As relayed.'
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, disposition, keystone, charter, contract, activation, packs, addressing]
@@ -39,9 +39,8 @@ related:
 >
 > **Standing.** The text calls its four decisions "agreed architectural
 > direction" and commissions a squad to "challenge, refine and
-> reconcile their implications". Under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 the Architect's stated direction applies from the moment it is
+> reconcile their implications". Under the [glossary](./glossary.md#authority-and-architectural-knowledge)
+> the Architect's stated direction applies from the moment it is
 > given; it accepts no decision record and ratifies no page. Under the
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
 > position confers no architectural authority by itself; the record is

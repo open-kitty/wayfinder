@@ -2,7 +2,7 @@
 title: "Operation Crossroads: the dispositions of 22 December 2026 and the curation commission, as relayed"
 description: "After Crossroads, as relayed: Q1 and Q2 disposed, Q3 to Q11 handling directions, the qualification correction, the curation commission and the rulings on Charter #434."
 doc_status: draft
-updated: 2026-12-22T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, handover, crossroads, definition-driven, charter, core, qualification]
@@ -47,9 +47,8 @@ related:
 > There is no separate first-hand confirmation by the Architect of the
 > individual rows. The handover says that Q1 and Q2 are "explicit
 > dispositions" and Q3 to Q11 "directions on handling the queue, not
-> claims that all detailed semantics were newly decided". Under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2 the Architect's stated direction applies from the moment it is given.
+> claims that all detailed semantics were newly decided". Under the [glossary](./glossary.md#authority-and-architectural-knowledge)
+> the Architect's stated direction applies from the moment it is given.
 > This record accepts no decision record and approves no page. Under the
 > [glossary](./glossary.md#responsibility-and-authority), the Operator's
 > position confers no architectural authority by itself. Not edited to

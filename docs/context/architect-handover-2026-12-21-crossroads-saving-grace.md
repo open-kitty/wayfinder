@@ -2,7 +2,7 @@
 title: "Crossroads and Saving Grace: research context of 21 December 2026"
 description: "Operation Crossroads opens by recovering the yardstick; a Saving Grace PR snapshot as evidence; Common Ground candidates; dispositions. Sections 1 and 4 confirmed first-hand."
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, handover, crossroads, saving-grace, core, common-ground]
@@ -41,8 +41,7 @@ related:
 >
 > **Standing.** Sections 1 and 4 are the Architect's direction, which
 > applies from the moment it is given
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> §2). Section 2 is evidence: a snapshot of Core pull request 8393 taken
+> ([glossary](./glossary.md#authority-and-architectural-knowledge)). Section 2 is evidence: a snapshot of Core pull request 8393 taken
 > by [the Architect's delegate], "PR-reported changes, not independently
 > tested here". Section 3 names research candidates, not guidance. The
 > record authorises no implementation, publication or release gate. Not
