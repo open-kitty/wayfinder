@@ -1,8 +1,8 @@
 ---
 title: Acceptance scenarios
-description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, and how they relate to the journeys.
+description: The acceptance scenarios AS-01 to AS-11, ten candidate and one decided, by which anyone could observe that the architecture holds, and how they relate to the journeys.
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [acceptance, scenarios, register]
@@ -24,9 +24,10 @@ sidebar:
 *View: logical architecture.*
 
 An acceptance scenario describes behaviour by which anyone could observe
-that the architecture holds. This page holds ten, AS-01 to AS-10.
+that the architecture holds. This page holds eleven, AS-01 to AS-11.
 
-All ten are **Candidate**. They are inputs for review. They are not Product
+AS-01 to AS-10 are **Candidate**; AS-11 is **Decided** as an
+illustrative scenario ([notes](#scenario-notes)). They are inputs for review. They are not Product
 Promises, and they do not claim that any existing implementation conforms;
 obstacles observed in an implementation are
 [evidence](./observed-implementation.md) held outside Wayfinder.

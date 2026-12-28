@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-27T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -195,7 +195,7 @@ for two checks, made on 2026-11-29:
 
 ## Later rulings of the Architect
 
-Rulings and directions the Architect gave after the inception. They guide the work from the moment they are given.
+Rulings and directions given after the inception: by the Architect, or by the Operator or a delegate where the Author column says so. They guide the work from the moment they are given.
 Approving a page or a decision record remains the separate act of
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 

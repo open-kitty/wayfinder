@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -380,7 +380,7 @@ These pages hold the semantics that cross the domains.
 | [Placement, custody and recovery](./placement-and-lifetimes.md) | Placement roles, co-located and separated arrangements, custody, retirement and deletion, partial success. |
 | [Qualities, invariants and guarantees](./guarantees.md) | Design qualities D-01 to D-27, semantic invariants I-01 to I-08, and the four guarantees. |
 
-Four pages cut across all of them:
+Five pages cut across all of them:
 
 | Page | What it holds |
 |---|---|
