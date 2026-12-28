@@ -257,3 +257,14 @@ If yes, these would be the strongest first approvals:
   [question triage](../clear-deck/question-triage.md), so nothing is lost.
   ADR-0001 §5 has no route from a never-approved page to `deprecated`; this
   touches D-12 point 3 too.
+
+## Outcome
+
+The Architect answered all six questions first-hand on 28 December 2026.
+He approved batches B1, B2, B3 and B4 (273 pages) and the retirements of
+B5. For B1 he chose `active` with an accuracy stamp over a status of the
+records' own. His answers, and the rulings on D-12 that come with them,
+are in the
+[source record](../../context/architect-approvals-2026-12-28-curation-pass.md).
+The architecture hub was held back from B4, as the question said; every
+page not listed there stays a draft.
