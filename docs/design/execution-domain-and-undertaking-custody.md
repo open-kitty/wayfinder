@@ -4,7 +4,7 @@ description: "A candidate five-part split of work execution, including undertaki
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T08:57:47Z
+  at: 2026-12-28T09:02:57Z
 updated: 2026-12-28T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -48,9 +48,17 @@ feedback:
 > `mission_id` identifies one Mission arrangement, not the Undertaking; it
 > proposes refinements R1 to R5, with an opposed dissent ("no new
 > capability yet"), and a read-only command-line first slice before any
-> HTTP adapter. Its nine questions to the Architect are open. This article
-> is to be revised to the refined candidate in a later change; until then,
-> read it together with that research.
+> HTTP adapter. Of its nine questions to the Architect, three are
+> answered
+> ([answers of 28 December 2026](https://github.com/open-kitty/wayfinder/blob/research/undertaking-custody-boundaries/docs/context/architect-answers-2026-12-28-left-luggage.md)):
+> custody is part of the work-context concern, with no new domain (Q1);
+> undertaking identity is the Undertaking's own, not `mission_id` (Q2);
+> operational facts are authoritative over documents (Q3). The first
+> slice's composition (Q5) stays open and is discussed on
+> [discussion #20](https://github.com/orgs/open-kitty/discussions/20). The
+> other five are open. This article is to be revised to the refined
+> candidate in a later change; until then, read it together with that
+> research.
 
 **Discuss this design** in
 [its discussion](https://github.com/orgs/open-kitty/discussions/20), in the
