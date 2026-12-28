@@ -1,6 +1,6 @@
 ---
 title: "Operation Left Luggage: undertaking custody and execution boundaries"
-description: "Research added: how Core resolves destinations, workspaces and authored material, the defects that follow, and refinements to the candidate custody decomposition. Evidence only."
+description: "Research added on how Core resolves destinations, workspaces and authored material, and refinements to the candidate custody decomposition; the Architect's answers recorded."
 doc_status: draft
 updated: 2026-12-28T00:00:00Z
 type: Changelog
@@ -54,3 +54,14 @@ related:
   destination's records. The entry
   [where an undertaking's records are kept](../plans/open-decisions.md#where-an-undertakings-records-are-kept)
   gains a one-line pointer to it. No decision was changed.
+
+## Source record
+
+- [Undertaking custody, identity and authority: the Architect's answers of 28 December 2026](../context/architect-answers-2026-12-28-left-luggage.md),
+  given first-hand in the research session's question dialog. They answer
+  Q1 to Q3 in direction: undertaking custody is part of the work-context
+  concern; undertaking identity is the Undertaking's own; facts are
+  authoritative over documents. Q5, the first slice's composition, is
+  undecided, pending
+  [Open Kitty discussion 20](https://github.com/orgs/open-kitty/discussions/20).
+  The worklist rows note the answers. No reference page was changed.
