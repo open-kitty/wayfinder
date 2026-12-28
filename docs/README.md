@@ -135,6 +135,7 @@ architecture.
 | To read | What it holds | Where |
 |---|---|---|
 | **Current understanding** | The architecture as now understood. Pages are rewritten when understanding changes. | [Architecture](./architecture/README.md), [Vision](./context/vision.md), [Glossary](./context/glossary.md) |
+| **Candidate designs** | Designs worked out in the open, each with its public discussion. Candidates only; they decide nothing. | [System Design](./design/README.md) |
 | **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md) |
 | **Open decisions** | The consequential decisions not yet taken, in one worklist. | [Open decisions](./plans/open-decisions.md) |
 | **Source records** | Commissions, directions and debriefs, kept as given. | [Source records](./context/founding-sources.md) |
@@ -202,6 +203,7 @@ should be a compass, not a railway track."
 | What an arrangement declares it provides | [Arrangement statements](./architecture/arrangement-statements.md) |
 | The three views and the reading order | [Architecture](./architecture/README.md) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
+| Candidate designs and where to discuss them | [System Design](./design/README.md) |
 | The decisions still open | [Open decisions](./plans/open-decisions.md), the one worklist |
 | Which statements are decided, candidate or open | [Standing of statements](./architecture/README.md#standing-of-statements) |
 | The Architect's rulings of 29 November on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
