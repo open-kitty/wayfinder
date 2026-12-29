@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: active
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T16:27:14Z
+  at: 2026-12-29T08:29:56Z
 type: Context
 kind: Hub
 agent:
@@ -75,6 +75,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-29 | [Retirement order, compatibility and reachability: the Architect's clarifications](./architect-clarifications-2026-12-29-retirement-compatibility-reachability.md) | Given first-hand in the question dialog of a local session, on wording prepared from an engineering handover; direction, approving no page and commissioning no work |
 | 2026-12-28 | [Executing a lifecycle's transition actions in Core: the Operator's rulings](./operator-rulings-2026-12-28-core-transition-actions.md) | Given first-hand in Core's implementing session while it built Core pull request 8680, recorded there as four Decision Moments: `land` executed at consolidation, actions before the record with partial evidence kept, `emit` refused by name, the pre-target record accepted as interim; the Architect confirmed rulings 1 to 3 as worded and ruling 4 as the option chosen. SA-1 and SA-3 stay open |
 | 2026-12-28 | [Shared operational context and authority: the Operator's consumer requirements](./operator-requirements-2026-12-28-shared-context-and-authority.md) | Given first-hand in the session that wrote the record: requirements added to #162 and #163, design only, deferred until after Departure II; no design approved |
 | 2026-12-28 | [Constraint-aware delivery: the operational trial endorsed, as relayed](./architect-disposition-2026-12-28-constraint-aware-delivery.md) | Relayed by the Custodian Lab dispatcher; a trial, not a decision record: three kinds of adaptability kept apart, Drum-Buffer-Rope as a dispatcher's judgement lens, standing landing authority named as a candidate and not granted |

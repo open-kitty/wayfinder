@@ -2,7 +2,7 @@
 title: Ecosystem portfolio and stewardship
 description: What Open Kitty maintains, incubates, archives or restricts; five stewardship decisions; deferred capital; the design identity and distribution transparency.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [portfolio, stewardship, ecosystem, design-identity, licensing, intended-architecture]
@@ -126,8 +126,9 @@ that `COMPATIBILITY.md` lists what is no longer enforced.
     consumer contract still need.
 - **Historical rows** of removed types pass through unchanged and are no
   longer validated.
-- **Reported, pending
-  [spec-kitty-events#428](https://github.com/open-kitty/spec-kitty-events/pull/428):**
+- **Reported in
+  [spec-kitty-events#428](https://github.com/open-kitty/spec-kitty-events/pull/428),
+  merged on 26 December 2026:**
   legacy decision rows without a `definition` are to be refused. Core is to
   handle them for Missions from before its rebuild
   ([spec-kitty#8581](https://github.com/open-kitty/spec-kitty/issues/8581)).
@@ -143,6 +144,8 @@ that `COMPATIBILITY.md` lists what is no longer enforced.
 authorisation**, and none is done. The assessment uses findings "at the
 inspected revisions, not a fresh audit of current repository settings"
 (*research, as reported*).
+*Since:* the three proposed for public archival are archived
+([below](#what-operation-curator-observed)); the rest was not rechecked.
 
 | Repository | Capital worth keeping | Disposition | Dependency |
 |---|---|---|---|
@@ -172,7 +175,10 @@ not intended architecture, and rights detail is withheld.
 
 - **Visibility.** In `open-kitty`, spec-kitty-orchestrator, spec-kitty-mcp,
   pack-doctor, spec-kitty-analyzer and pack-composer are public, and none
-  is archived. model-atlas, gapdb and spec-kitty-design are public in the
+  is archived. *Since:* spec-kitty-orchestrator, spec-kitty-mcp and
+  pack-doctor are archived (read on 29 December 2026); the rest of this item
+  is as of 25 December. model-atlas, gapdb
+  and spec-kitty-design are public in the
   `spec-kitty` organisation. Who administers that organisation is not
   established.
 - **A name, not a successor.** Charter ships its own `pack-doctor` command

@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -62,8 +62,8 @@ Some names used on this page. **Charter** is the capability that determines
 which guidance and governance apply to a piece of work; see the
 [Charter overview](../architecture/domain/charter-domain.md). **Core** is the existing
 spec-kitty implementation, which today carries several responsibilities at
-once. **Legacy** is Core's 4.0 release line, and **rc9** is that line's
-current release candidate. The **successor** is the intended architecture
+once. **Legacy** is a historical name for Core's 4.0 release line. The
+**successor** is the intended architecture
 that Wayfinder describes. The [glossary](../context/glossary.md) has an entry
 for each.
 
@@ -176,6 +176,8 @@ Engineering progress approves nothing.
   the service (same source, section D). Intended authority transfers
   nothing until an authorised transition
   ([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+  *Since 21 December 2026* Core's `main` holds no such ledger and asks the
+  service ([what changed](../architecture/candidate-realisations.md#what-carries-the-responsibilities-today)).
   More on the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
 - **Governance is live.** When a pack is updated, the update takes effect for
   the projects that use it, and work in flight sees the change. This is the

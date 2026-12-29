@@ -2,7 +2,7 @@
 title: System context of Core
 description: "A proposed system-context view: Core, the Spec Kitty command line, with its users and the components around it - Charter, Open Packs, Events and Doc Kitty."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [system-context, ecosystem, core, charter, events, open-packs, doc-kitty, proposal]
@@ -61,6 +61,7 @@ flowchart TB
   people -- "run and steer work" --> core
   agent -- "perform attempts" --> core
   core -- "guidance, in the<br/>harness's native form" --> agent
+  agent -- "may ask what applies,<br/>without Core" --> charter
   core -- "consults governance and<br/>definitions (Charter's client)" --> charter
   packs -- "offers material for<br/>registration" --> charter
   core -- "writes and reads facts,<br/>only through the services' clients" --> events
@@ -77,7 +78,7 @@ D8). The dotted arrow is not a runtime relation of Core's.*
 | Element | What it is for | The boundary it keeps |
 |---|---|---|
 | **People**: adopters, the Operator, contributors, reviewers | Answer for undertakings; establish governance through Charter; take the decisions that are theirs | — |
-| **Agents, in their harnesses** | Perform attempts; receive guidance in the harness's native form ([harness adaptation](./logical-architecture.md#harness-adaptation)) | — |
+| **Agents, in their harnesses** | Perform attempts; receive guidance in the harness's native form ([harness adaptation](./logical-architecture.md#harness-adaptation)); may also consult Charter directly, without Core ([useful without a Mission](./logical-architecture.md#useful-without-a-mission)) | — |
 | **Core**, the Spec Kitty command line | "Executes work on supplied definitions"; owns operational failure handling and the operational decision on transitions | Supplies no governance; authors no methodology; holds no ledger of its own |
 | **Charter** (`spec-kitty-charter`) | Establishes and supplies applicable governance and executable definitions; publishes its technical contract for each release | Runs no machine; judges no outcome; is not a second authority for execution |
 | **Open Packs** and other authors | Author methodology, Mission Types, procedures and other reusable material | Acceptance and applicability are Charter's; whether a project adopts the material is the adopter's |

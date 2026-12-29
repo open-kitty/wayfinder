@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
@@ -549,9 +549,9 @@ how one named piece of material stands here; the answer is its standing,
 and asking adds nothing to what applies. Reading material with nothing
 established remains a complete use ([K-1](./guidance-collaborations.md#k-1-reading-what-is-on-offer-with-nothing-but-the-material)).
 
-**Evidence, not intended architecture.** Charter's service proposes one
-realisation in its ADR-0088 (*Proposed*, amended 16 December 2026; not
-accepted), on pull request 780 of `open-kitty/spec-kitty-charter`
+**Evidence, not intended architecture.** Charter's service has one
+realisation in its ADR-0088 (*Accepted*, 16 December 2026), first proposed
+on pull request 780 of `open-kitty/spec-kitty-charter`
 (evidence: spec-kitty-charter `docs/adr/0088-a-charter-is-consulted-without-a-mission.md`
 at `b04bc71`). Run over 19 Open Packs packs, it showed three things about the
 material rather than the service (evidence: spec-kitty-charter
@@ -562,6 +562,16 @@ its circumstances is told that nothing applies; profiles carry most of
 the guidance for ordinary work; and they require 12 to 18 artefacts
 that the presets do not adopt. What follows from that is
 [referred](../../plans/open-decisions.md#referred-by-operation-open-door-on-16-december-2026).
+
+*Since 29 December 2026* Charter's `main`, not yet in a release, also says
+which relationship reached an item, with the condition and reason its author
+wrote, and leaves judging the condition to the reader. An activation can name
+adopted items that hold for all of a project's work, so that an ordinary
+question lists them; naming an item lists it and adopts nothing (evidence:
+spec-kitty-charter pull requests
+[912](https://github.com/open-kitty/spec-kitty-charter/pull/912) and
+[913](https://github.com/open-kitty/spec-kitty-charter/pull/913), its
+ADR-0098).
 
 ## Responsibilities
 
@@ -821,7 +831,9 @@ weighs scope, timing, authority, exceptions and the cost of remediation.
   fact.
 - **Declared is not done.** What governance declares, what participants take
   it to mean, what mechanisms enforce and what was actually done can each
-  differ from the others.
+  differ from the others. Nor is shown done: listing applicable guidance
+  makes it no more binding and does not show that it was read, and reading
+  it does not show good judgement (*this page's reading*).
 - **Strictness has its place.** The aim is contextual expressiveness, not a
   preference for weak governance. Prescription and judgement are
   complementary (**Decided**, 14 December 2026:

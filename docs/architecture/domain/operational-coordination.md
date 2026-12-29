@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
@@ -272,6 +272,18 @@ the accountable party (answer 4).
   Declared conditions and actions are kept apart from the capabilities
   that implement them; "no arbitrary-code execution requirement or
   universal workflow language follows".
+- **Actions run before the progression is recorded.** Direction for Core's
+  implementation ([rulings of 28 December 2026](../../context/operator-rulings-2026-12-28-core-transition-actions.md),
+  2 to 4). Guards are evaluated; the authored actions are established as
+  executable; they run in authored order; their actual outcomes are recorded;
+  the progression is recorded "only once all required actions succeeded".
+  "An unchanged lifecycle state does not imply an unchanged world": recovery
+  recognises a `land` that already occurred "rather than executing it again".
+  An `emit` that nothing can carry yet is refused by name, before any other
+  action on that edge runs. *Interim:* where a Mission's record travels on a
+  coordination branch, recording a landing before the target holds the content is
+  accepted for now. What stays open is on the
+  [worklist](../../plans/open-decisions.md#questions-from-core-s1b-α).
 - **Completion is the definition's, fulfilment is not.** The executor
   judges only the definition's declared completion conditions. Whether
   the Objective is fulfilled stays with the accountable party (answer 4;
@@ -424,13 +436,11 @@ Work Package ended without reading its state's name, which Charter
 ADR-0089 decision 12 raises, is not ruled. They are on the
 [worklist](../../plans/open-decisions.md#questions-left-by-operation-crossroads).
 
-*Incumbent, as evidence.* At the revisions last read, neither link at the centre is built:
-Charter validates a lifecycle but cannot bind or serve it, and Core runs
-step lists without a supplied lifecycle. The evidence is on
+*Incumbent, as evidence.* What was observed of this chain, at stated
+revisions, and what has changed since is on
 [historical implementation evidence](../observed-implementation.md#definition-supply-and-consumption-after-saving-grace).
-The work that closes the gap, Charter's provision first and Core's receiving
-side after, is on the
-[roadmap](../../plans/roadmap.md#after-crossroads-the-next-work).
+The work itself is on the
+[roadmap](../../plans/roadmap.md#8-a-future-undertaking-definition-driven-transition-execution).
 
 ### Work in flight keeps its recorded definition
 

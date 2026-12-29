@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -400,6 +400,29 @@ may be distributed or included in a composed product offering" (A3).
 *Interpretation:* none of these answers the question left above; they
 make it a question about what Core may offer, not about what anything
 requires.
+
+### Reaching Charter, and keeping Events' records, from a short-lived environment
+
+**Open**, since 29 December 2026
+([clarification](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#3-reachability)).
+"That a service can be deployed independently does not show that every
+environment can reach it, or that what it stores outlives that
+environment." **Unclear**, as two separate questions:
+
+- **Charter:** "the smallest authorised way for a performer in a
+  short-lived remote environment to consult it".
+- **Events:** when its records have to outlive the environment they were
+  made in, and which persistence arrangement then serves.
+
+**Why it matters:** a performer that cannot reach Charter cannot ask what
+applies to its work, and records that end with the environment break the
+continuity that [Events persistence](../architecture/system-context.md#events-persistence)
+asks for. **Evidence** (read on 29 December 2026): Charter documents a
+container arrangement, to be published beyond the local machine only behind
+a proxy that ends TLS (spec-kitty-charter `docs/guides/run-in-a-container.md`
+at `22dd1c1e`). The Events services accept local connections only
+(spec-kitty-events at `3a1e9bb6`, `BindGuard.java`). "No hosting platform,
+public exposure or topology is chosen", and no work is commissioned.
 
 ### Who owns step position
 
@@ -2909,7 +2932,8 @@ Undertaking](../architecture/domain/charter-domain.md#consulting-a-charter-with-
 The work it reconciled left the matters below. None holds up that
 capability. Evidence is from `open-kitty/spec-kitty-charter` at
 `b04bc71779b62258c3ef0877e80ad58246b6c32d` (pull request 780, its
-ADR-0088 *Proposed*) and `open-kitty/open-packs` at `ce51f84`, and is
+ADR-0088 then *Proposed*, accepted later that day) and
+`open-kitty/open-packs` at `ce51f84`, and is
 evidence, not intended architecture. Every **Recommendation** is the
 preparing session's and nothing more.
 
@@ -2963,6 +2987,10 @@ a separate referral unless it directly compromises the correctness of
 this contribution". **Recommendation:** carry the condition and reason
 of the reaching relationship on each item; decide with
 [statement-level normative force](#statement-level-normative-force).
+*Since 29 December 2026* Charter's `main` does the first half: each item
+names the relationships that reached it, with the author's condition and
+reason ([spec-kitty-charter#782](https://github.com/open-kitty/spec-kitty-charter/issues/782),
+evidence). Statement-level force stays open.
 
 ### Governance for ordinary work in the offered material
 
@@ -2981,7 +3009,14 @@ arrangement contains is already an open design question
 ([initial establishment](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md#8-q8--initial-charter-establishment)).
 **Recommendation:** refer to Open Packs, with the congruence of profile
 text and relationships, and reconcile what profiles require with what
-presets adopt.
+presets adopt. *Since 29 December 2026* this is partly addressed
+(evidence): Open Packs corrected scopes that hid general guidance from
+ordinary work ([open-packs#550](https://github.com/open-kitty/open-packs/issues/550),
+[#554](https://github.com/open-kitty/open-packs/issues/554)), and a Charter
+activation can name what holds for all work
+([spec-kitty-charter#783](https://github.com/open-kitty/spec-kitty-charter/issues/783)).
+What profiles and procedures require, as against suggest, is still open in
+[open-packs#406](https://github.com/open-kitty/open-packs/issues/406).
 
 ## Referred on 14 December 2026
 

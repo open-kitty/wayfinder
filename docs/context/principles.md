@@ -2,7 +2,7 @@
 title: Principles
 description: The architectural principles that guide Spec Kitty decisions, each with its consequence for design and for this knowledge base.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Context
 kind: Explanation
 tags: [principles, intended-architecture]
@@ -159,6 +159,15 @@ Four things are kept apart:
 
 "Compatibility must be justified by an actual requirement, not presumed."
 
+*Since 29 December 2026* (the Architect's
+[clarification](./architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#2-compatibility), first-hand):
+"Compatibility obligations follow actual consumers, not version numbers."
+Publishing a release candidate or an intermediate pack version "creates no
+support commitment". A documented replacement or export is considered first;
+an automated migration, adapter or fallback "needs a demonstrated consumer
+need". Commitments actually made, security, data integrity and the safe
+handling of work in progress still hold.
+
 ### Breaking changes are acceptable; broken software is not
 
 "Deliberate withdrawal of an obsolete capability is fundamentally different
@@ -203,7 +212,7 @@ This is the page's reading.
 
 | Principle | How these read with it |
 |---|---|
-| [Preserve guarantees, not mechanisms](#principles-from-the-readme) | The same direction from the other side. A mechanism may be retired once its guarantee is assured another way. Its history stays available, but its maintenance does not continue. |
+| [Preserve guarantees, not mechanisms](#principles-from-the-readme) | The same direction from the other side. A mechanism may be retired once its guarantee is assured another way. Its history stays available, but its maintenance does not continue. Where it competes for authority with its successor, or bypasses it, it is retired before the transfer or together with it; the guarantee and a working route remain until the replacement is available, and where the old mechanism is the only route the change is made in one step ([clarification of 29 December 2026](./architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#1-retirement-order)). |
 | [Independent evolution](#principles-from-the-readme) | A component evolves within its contracts. A superseded contract is withdrawn honestly, not kept alive by default. |
 | [One authoritative home](#one-authoritative-home-per-knowledge-item) | Replaced decisions and compatibility mechanisms "do not keep authority silently". Historical availability keeps the lineage without the authority. |
 | [Deliberate friction](#deliberate-friction) and [architectural affordances](#architectural-affordances-for-agentic-engineering-candidate-guidance) | Consistent with "Remove unnecessary friction from legitimate work first … do not compensate for an unusable interface with more procedural enforcement". Neither principle introduces enforcement; quality is held by fitness for purpose. |
