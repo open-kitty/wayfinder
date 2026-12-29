@@ -267,12 +267,13 @@ that copy (evidence: Core pull requests
 28 December; `docs/architecture/definition-driven-execution.md` at `2afc26e3`,
 read on 29 December, not run). A Mission recorded without a lifecycle keeps
 the built-in one, and that page still names lifecycles it refuses and lists
-transition actions as still to come. For work packages, no step name selects
-behaviour; the planning steps `analyze`, `tasks` and `accept` are still keyed
-by name. A recorded definition that no longer matches its digest is refused,
-though some readers still fall back. The other rows were not rechecked.
+transition actions as still to come. Where a lifecycle is recorded,
+no step name selects work-package behaviour; the planning steps `analyze`,
+`tasks` and `accept` are still keyed by name. Every work-package move refuses
+a recorded definition that no longer matches its digest, though some readers
+still fall back. The other rows were not rechecked.
 
-These observations correct one earlier finding. Operation Clockwork's "a lifecycle
+The observations in the table correct one earlier finding. Operation Clockwork's "a lifecycle
 file that nothing reads" (above) stands in substance and is better worded
 *validated by Charter, consumed by nothing*.
 

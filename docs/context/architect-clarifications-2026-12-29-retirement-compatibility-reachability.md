@@ -60,6 +60,7 @@ marked `[...]`.
 ## The exchange
 
 "(Recommended)" is the session's own mark on the option it advised.
+The explanation shown with each option is not reproduced.
 
 | Question | Options offered | Answer |
 |---|---|---|

@@ -269,7 +269,9 @@ a working route remain until the replacement is available"; where the old
 mechanism is the only route, the change is made in one step. Unrelated
 clean-up "is scheduled on its own value".
 
-In the ruling's words: "Transfer the responsibility and its callers.
+In the words of the
+[ruling of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md):
+"Transfer the responsibility and its callers.
 Retire superseded mechanisms. Preserve relevant guarantees and
 intelligible failure behaviour." "Do not introduce a permanent shadow,
 competing authority or speculative integration framework." *Dispatch:* "A successful service
