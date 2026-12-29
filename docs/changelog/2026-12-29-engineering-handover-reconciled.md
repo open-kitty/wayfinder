@@ -17,8 +17,9 @@ related:
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every page changed is a draft, except two approved hubs, Context
-> and Changelog, which gain one row each with the Architect's approval.
+> nothing. Two approved hubs, Context and Changelog, gain one row each, and
+> six pages become active, all with the Architect's approval. The other pages
+> changed stay drafts.
 
 - **Source record:** the Architect's
   [clarifications](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md)
@@ -38,4 +39,14 @@ related:
   own page names; Charter's ADR-0088 is accepted;
   Charter explains why an item is listed; three inherited repositories are
   archived.
+- **Six pages are now active.** The Architect approved them in their
+  [review of pull request 193](https://github.com/open-kitty/wayfinder/pull/193#pullrequestreview-6546620843)
+  on 29 December, with the words "content is good":
+  [logical architecture](../architecture/logical-architecture.md),
+  [ecosystem portfolio](../architecture/ecosystem-portfolio.md),
+  [candidate realisation](../architecture/candidate-realisations.md),
+  [Charter domain](../architecture/domain/charter-domain.md),
+  [operational coordination](../architecture/domain/operational-coordination.md) and
+  [guarantees](../architecture/domain/guarantees.md). Statements marked
+  Candidate on them stay candidates.
 - **Not changed:** no invariant, quality attribute or decision record.

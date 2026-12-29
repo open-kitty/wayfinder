@@ -1,8 +1,11 @@
 ---
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-29T14:52:30Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]

@@ -1,8 +1,11 @@
 ---
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-29T14:52:30Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
