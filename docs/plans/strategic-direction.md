@@ -62,7 +62,8 @@ Some names used on this page. **Charter** is the capability that determines
 which guidance and governance apply to a piece of work; see the
 [Charter overview](../architecture/domain/charter-domain.md). **Core** is the existing
 spec-kitty implementation, which today carries several responsibilities at
-once. **Legacy** is a historical name for Core's 4.0 release line. The
+once. **Legacy** is a historical name for Core's 4.0 release line, and
+**rc9** is a release candidate of that line. The
 **successor** is the intended architecture
 that Wayfinder describes. The [glossary](../context/glossary.md) has an entry
 for each.

@@ -277,13 +277,16 @@ the accountable party (answer 4).
   2 to 4). Guards are evaluated; the authored actions are established as
   executable; they run in authored order; their actual outcomes are recorded;
   the progression is recorded "only once all required actions succeeded".
+  "An earlier success beside a later failure keeps its evidence beside the
+  refused progression."
   "An unchanged lifecycle state does not imply an unchanged world": recovery
   recognises a `land` that already occurred "rather than executing it again".
-  An `emit` that nothing can carry yet is refused by name, before any other
-  action on that edge runs. *Interim:* where a Mission's record travels on a
-  coordination branch, recording a landing before the target holds the content is
-  accepted for now. What stays open is on the
-  [worklist](../../plans/open-decisions.md#questions-from-core-s1b-α).
+  A transition whose `emit` nothing can carry yet is refused, naming the
+  action and the event, before any other action on that edge runs. *Interim:*
+  for coordination-backed Missions, recording a landing on the Mission branch
+  before it merges onto the target is accepted for now. What stays open is in
+  [the record](../../context/operator-rulings-2026-12-28-core-transition-actions.md#what-each-settles-and-leaves-open)
+  and on the [worklist](../../plans/open-decisions.md#questions-from-core-s1b-α).
 - **Completion is the definition's, fulfilment is not.** The executor
   judges only the definition's declared completion conditions. Whether
   the Objective is fulfilled stays with the accountable party (answer 4;

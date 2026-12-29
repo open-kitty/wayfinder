@@ -59,8 +59,8 @@ flowchart TB
 
   people -- "establish governance;<br/>decide" --> charter
   people -- "run and steer work" --> core
-  agent -- "perform attempts" --> core
-  core -- "guidance, in the<br/>harness's native form" --> agent
+  agent -- "perform<br/>attempts" --> core
+  core -- "guidance, in<br/>the harness's<br/>native form" --> agent
   agent -- "may ask what applies,<br/>without Core" --> charter
   core -- "consults governance and<br/>definitions (Charter's client)" --> charter
   packs -- "offers material for<br/>registration" --> charter
