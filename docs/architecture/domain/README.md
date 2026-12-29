@@ -441,8 +441,9 @@ starts from the [capability view](./capabilities-and-realisations.md).
 
 ## Standing of statements
 
-Every page in the reference is a draft. Three marks say what a statement
-rests on, and they are used sparingly.
+A page's metadata says whether it is approved or a draft. An approved page can
+still hold candidates: three marks say what a statement rests on, and they are
+used sparingly.
 
 | Mark | Means |
 |---|---|

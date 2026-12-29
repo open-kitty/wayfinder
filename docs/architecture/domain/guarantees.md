@@ -1,8 +1,11 @@
 ---
 title: Qualities, invariants and guarantees
 description: Design qualities D-01 to D-27, semantic invariants I-01 to I-08, and the four practicable guarantees with their common condition, responsible parties and breach tests.
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-29T14:52:30Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, guarantees, invariants, desiderata, intended-architecture]
