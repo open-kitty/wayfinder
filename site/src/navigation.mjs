@@ -164,6 +164,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('29 Dec · Retirement, compatibility, reachability', 'context/architect-clarifications-2026-12-29-retirement-compatibility-reachability'),
         page('28 Dec · Core transition actions: rulings', 'context/operator-rulings-2026-12-28-core-transition-actions'),
         page('28 Dec · Shared context and authority: requirements', 'context/operator-requirements-2026-12-28-shared-context-and-authority'),
         page('28 Dec · Constraint-aware delivery: trial', 'context/architect-disposition-2026-12-28-constraint-aware-delivery'),
@@ -451,6 +452,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-29 Engineering handover reconciled', 'changelog/2026-12-29-engineering-handover-reconciled'),
     page('2026-12-28 Assurance costs and constraint-aware delivery', 'changelog/2026-12-28-constraint-aware-delivery'),
     page('2026-12-28 Core S1b-α questions reconciled', 'changelog/2026-12-28-core-s1b-alpha-questions'),
     page('2026-12-28 Events 13.0.0 evidence recorded', 'changelog/2026-12-28-events-13-evidence'),

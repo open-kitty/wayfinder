@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-26T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -641,6 +641,16 @@ page's.
   already **Decided** for registration and establishment
   ([provision is not establishment](./domain/charter-domain.md#from-intellectual-material-to-practice));
   the disposition adds activation.
+
+**Deployable is not reachable** (the Architect's
+[clarification of 29 December 2026](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#3-reachability)).
+That a service can be deployed independently "does not show that every
+environment can reach it, or that what it stores outlives that environment".
+The two services differ: consulting Charter needs a way to reach it, while
+Events' records may also have to outlive the environment they were made in
+([Events persistence](./system-context.md#events-persistence)). "No hosting
+platform, public exposure or topology is chosen"; the questions are on the
+[worklist](../plans/open-decisions.md#reaching-charter-and-keeping-events-records-from-a-short-lived-environment).
 
 **How product composition is realised is open.** "It may initially
 consist of installation scripts, distribution manifests, documentation

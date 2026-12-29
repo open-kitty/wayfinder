@@ -2,7 +2,7 @@
 title: Roadmap
 description: "The order of work towards integrating Charter, reconciled twice on 14 December 2026: direction, current reality, obligations, open decisions and the first increment."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -164,7 +164,9 @@ Each is **Decided**, by the record named.
   must rely on a suitable established contract and qualified baseline."
   "No publication authority is implied."
 - **Events integration remains deferred** (same rulings, the follow-up
-  on R-2).
+  on R-2). *Since 25 December 2026* it is direction for Core's rebuild and
+  gates no release
+  ([section 9](#9-objectives-still-outstanding-25-december-2026)).
 - **The Legacy release and the successor integration are distinct
   undertakings.** Core's re-scoped release gate is ratified; "Qualified
   discretionary contributions may continue without becoming mandatory
@@ -214,6 +216,11 @@ Each is **Decided**, by the record named.
 
 *Observed*, by the direction check, unless marked.
 
+*Since 21 December 2026* the first three rows are history for Core: its
+`main` asks Charter through the generated client and holds no charter package
+of its own
+([what changed](../architecture/candidate-realisations.md#what-carries-the-responsibilities-today)).
+
 | | Core | Charter |
 |---|---|---|
 | Calls to the Charter service | None | — |
@@ -253,6 +260,14 @@ What an integration increment must do to count. **Accepted** (R-3), and
 - the mechanisms it supersedes are retired;
 - its guarantees are preserved;
 - unavailability and failure are communicated intelligibly.
+
+**When a superseded mechanism is retired** (the Architect's
+[clarification of 29 December 2026](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#1-retirement-order)): one
+that competes for authority with its successor, or bypasses it, "is retired
+before the transfer or together with it, not afterwards". "The guarantee and
+a working route remain until the replacement is available"; where the old
+mechanism is the only route, the change is made in one step. Unrelated
+clean-up "is scheduled on its own value".
 
 In the ruling's words: "Transfer the responsibility and its callers.
 Retire superseded mechanisms. Preserve relevant guarantees and
@@ -449,6 +464,12 @@ It is recorded here and not commissioned. It is not a step of section 7,
 and it authorises no implementation, service, merge or release. "Do not
 interrupt unrelated release or overhaul work."
 
+*Since 24 December 2026* the Operator has commissioned the undertaking in
+Core ([Core issue 8538](https://github.com/open-kitty/spec-kitty/issues/8538)).
+It is the destination and not a release prerequisite
+([section 9](#9-objectives-still-outstanding-25-december-2026)). How Core
+divides the work is Core's.
+
 **Widened on 21 December 2026** (**Decided**, Keystone D8,
 [consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md), confirmed first-hand as the Architect's
 direction). The undertaking is definition-driven *undertaking*
@@ -584,7 +605,9 @@ implementors in a
 [synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/crossroads-synthesis-2026-12.md),
 and as evidence on
 [historical implementation evidence](../architecture/observed-implementation.md#definition-supply-and-consumption-after-saving-grace).
-It is evidence and a recommendation, not a decision.
+It is evidence and a recommendation, not a decision. *Since 25 December
+2026* it is also history: Core's `main` executes a supplied work-package
+lifecycle (same page).
 
 **The dispositions of 22 December 2026**, written by [the Architect's
 delegate], relayed and endorsed by the Operator
@@ -665,19 +688,11 @@ milestone M2, A2 above).
   (read at Core `9d9cb7f1`).
   Crossroads' own earlier proposal not to wait for Charter's next change
   is superseded.
-- **The composition.** Read at source on 22 December, the issue names the
-  Charter release candidate that carries spec-kitty-charter#773, paired
-  with Open Packs v0.3.0, and says "rc.7 is not the baseline". *Relayed by
-  the Custodian Lab dispatcher, not yet on the issue, and held by no
-  source record here:* the only written account is the Crossroads
-  record's
-  ([operational viability](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/operational-viability.md#1-preconditions-checked-at-source),
-  "not yet read at source"). By that account the Operator has since
-  chosen a release candidate carrying both of Charter's next
-  changes, S1 (the built-in pack registers like any other,
-  spec-kitty-charter#773) and S2 (composition without levels), followed by
-  a later Open Packs release. Until the issue says so, the issue is the
-  record.
+- **The composition.** [Core issue 8410](https://github.com/open-kitty/spec-kitty/issues/8410)
+  is the record of which composition is to qualify, what has been exercised
+  and with what result. It holds the Operator's decisions of 21, 22 and 27
+  December 2026. By the last, a composition counts as qualified only through
+  recorded evidence that it was exercised, never because it was released.
 - **How it is run**, by the handover's qualification correction, as
   relayed: one coherent composition of the latest applicable landed Core,
   Charter and Open Packs, with the required provisioning done by real

@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -459,6 +459,16 @@ for are on the
 | **R7 Keeping history intelligible** | A revision and a fingerprint on each answer; digests and source references per pack (*read*). The fingerprint does not name its inputs, and a superseded revision is not retrievable (*relayed*; Charter ADR-0085 names the gap) | **Retain** the witnesses. **Introduce**, minimally: an honest answer to "what did this reference name?"; no mechanism chosen. *Since 21 December 2026* (**Decided**, [ruling C](../context/architect-rulings-2026-12-21-keystone-gaps.md)): a locally modified pack does not pass as an unchanged release ("modified since registered", derived on read, with restoring the release allowed, is Charter's realisation); proving that a pack is the upstream release (#773's digest) waits. Keystone ruling Q8 adds the authored-against version of dependent material, kept apart from the permitted range and the selected revision |
 | **R8 Using what applies** | Generated clients, Core, a person reading. A Java client generated from the published contract (*read*); Core does not consume the service (*relayed*) | Per consumer, in the research page |
 | *Delivering guidance to the performer* | Profile selection and model recommendation in the Charter service (*read*). The service serves a step's prompt and the fragments that fill its slots and does not render them: "The charter serves it and does not render" (spec-kitty-charter `contracts/charter/schemas/EffectiveStepPrompt.yaml` at `914d0e6`, *read*). Rendering is a consumer's. Corrected on 13 December 2026: this row had placed prompt rendering in the service. In Core, a provider model writes native commands and skills for 17 harnesses, instruction or rules files for 13 of them, native agent definitions for five and plugin bundles for four; six of fourteen consumer commands are shims to the command line, and projected agent profiles carry a name, a description, roles, purpose and focus only (*relayed*: a research agent's static reading of `open-kitty/spec-kitty` at `341cb19158` on 16 December 2026, partly re-read by the session that reported it: [Operation Native Kitty](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-native-kitty-2026-12/README.md)) | **Retain** the separation from the neutral answer, and the mechanism that knows each harness. Shims and pointers are legitimate (D2). **Adapt** where mediation is compulsory without need: what is delivered should be usable without the coordinating command line where a contributor can consume the capability directly, in proportion, and say what it left out (D4) ([harness adaptation](./logical-architecture.md#harness-adaptation)). Preparing, provisioning and composing may share an implementation (D3); product composition is not thereby Core's, and is not a responsibility of the Core execution engine ([disposition of 19 December 2026](../context/architect-disposition-2026-12-19-provisioning-and-product-composition.md)). The bounds are **Decided** ([disposition of 16 December 2026](../context/architect-disposition-2026-12-16-native-kitty.md)); the assessment is a reading, not a decision |
+
+*Since 21 December 2026* three rows describe an earlier state (*read* on 29
+December). **R5 and R6:** Core's `main` holds no activation ledger and no
+governance resolution of its own
+([Core pull request 8393](https://github.com/open-kitty/spec-kitty/pull/8393)).
+**R8:** Core consumes Charter through its generated client. A project that
+names no Charter activation runs ungoverned; one that names an activation gets
+nothing local in place of Charter's answer. Core's latest published release candidate,
+4.0.0rc9, predates that change. **R6** also calls Charter's ADR-0088
+*Proposed*; it was accepted on 16 December 2026.
 
 ### What is a consumer's own
 

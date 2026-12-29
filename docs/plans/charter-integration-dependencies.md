@@ -2,7 +2,7 @@
 title: Dependencies for Charter stability and initial integration
 description: A concise account of what bears on a stable, independently usable Charter and on a first integration, by kind of evidence, with what obstructs and what is deferred.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, integration, dependencies, strategic-direction]
@@ -397,6 +397,9 @@ only if that step's obligations cannot hold without it. The
 - **"The force of an item does not reach the answer"** (section 2) was
   true at the pin of 12 December. Enforcement is now served on effective
   reads (Check). Where force *comes from* is still open.
+- **That Core resolves guidance itself and does not call the service**
+  (section 2) was true until 21 December 2026
+  ([what changed](../architecture/candidate-realisations.md#what-carries-the-responsibilities-today)).
 
 ### What the evidence does not establish
 

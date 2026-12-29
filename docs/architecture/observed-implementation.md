@@ -2,7 +2,7 @@
 title: Historical implementation evidence
 description: Pointers to evidence about existing implementations, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -257,6 +257,20 @@ definition reader has since gained the `requirement_kinds` field.
 | Step position without work packages lives in one clone and returns to the first step on a fresh clone; no committed work was lost in the run | The same [Run] |
 | Events' published transition contract would not accept 7,458 of 32,107 moves in Core's own 863 logs, mostly for one missing key; all 863 fold. Core uses Events' legality answer only to mark a move `force`, and never refuses on it | [Experiments, X-C](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/experiments.md#x-c-the-core-side) [Run, Read] |
 | Of 90 sampled tests, one reader classified 11 as transferable with fixture changes, 37 as worth rewriting and 42 as not transferable; indicative, and inconclusive by its own criterion | [X-D](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-crossroads-2026-12/experiments.md#x-d-verification-assets) [Read] |
+
+*Since 25 December 2026* the first four rows are wholly or partly history. Charter serves a
+Mission Type's lifecycle and guards, and Core's `main` records a supplied
+work-package lifecycle and decides moves, guards and step completion from
+that copy (evidence: Core pull requests
+[8565](https://github.com/open-kitty/spec-kitty/pull/8565) and
+[8626](https://github.com/open-kitty/spec-kitty/pull/8626), merged on 25 and
+28 December; `docs/architecture/definition-driven-execution.md` at `2afc26e3`,
+read on 29 December, not run). A Mission recorded without a lifecycle keeps
+the built-in one, and that page still names lifecycles it refuses and lists
+transition actions as still to come. For work packages, no step name selects
+behaviour; the planning steps `analyze`, `tasks` and `accept` are still keyed
+by name. A recorded definition that no longer matches its digest is refused,
+though some readers still fall back. The other rows were not rechecked.
 
 These observations correct one earlier finding. Operation Clockwork's "a lifecycle
 file that nothing reads" (above) stands in substance and is better worded

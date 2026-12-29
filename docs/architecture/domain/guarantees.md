@@ -2,7 +2,7 @@
 title: Qualities, invariants and guarantees
 description: Design qualities D-01 to D-27, semantic invariants I-01 to I-08, and the four practicable guarantees with their common condition, responsible parties and breach tests.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-29T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, guarantees, invariants, desiderata, intended-architecture]
@@ -418,6 +418,10 @@ today stay binding until an explicit authorised decision changes them. A
 material change to an obligation, to the conditions under which it is
 supported or to an accepted risk needs explicit architectural
 consideration.
+
+How compatibility obligations arise, and what holds regardless, is on the
+principles page
+([historical availability is not a maintenance obligation](../../context/principles.md#historical-availability-is-not-a-maintenance-obligation)).
 
 The four guarantees above restate intent in a form that can be kept. They
 withdraw nothing. Where a product already promises more than the
