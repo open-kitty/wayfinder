@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 verified:
   by: human:stijn-dejongh
   at: 2026-12-29T08:29:56Z
@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-30 — Execution-service direction reconciled](./2026-12-30-execution-service-direction.md)
 - [2026-12-29 — Engineering handover reconciled](./2026-12-29-engineering-handover-reconciled.md)
 - [2026-12-28 — Assurance costs and constraint-aware delivery reconciled](./2026-12-28-constraint-aware-delivery.md)
 - [2026-12-28 — Core S1b-α's questions reconciled](./2026-12-28-core-s1b-alpha-questions.md)

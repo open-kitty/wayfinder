@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain that carries an Undertaking through under any arrangement - Work Packages, allocation, dependencies, what follows each ending, referral and outstanding obligations.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 verified:
   by: human:stijn-dejongh
   at: 2026-12-29T14:52:30Z
@@ -33,6 +33,7 @@ related:
   - context/architect-direction-2026-12-18-event-horizon-reconciliation
   - context/architect-handover-2026-12-21-keystone-consolidated
   - context/architect-answers-2026-12-21-keystone-reconciliation
+  - context/architect-disposition-2026-12-30-execution-service
   - architecture/observed-implementation
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decisions 1 and 3, and section 3.1.
@@ -183,7 +184,11 @@ generated duplicate state machines, runtime Charter lookup by Events for
 legality, or permanent compatibility validator"; a dependency from the
 record's keeper on Charter; and a new deployable service. "Events does
 not consult Charter to accept a progression fact, and Charter does not
-depend on Events."
+depend on Events." *Since 30 December 2026* the last exclusion is read with
+the Architect's later direction: "a persistent operational execution service"
+is the intended direction. The allocation in this section does not change
+([design article](../../design/execution-domain-and-undertaking-custody.md);
+[source record](../../context/architect-disposition-2026-12-30-execution-service.md)).
 
 **Left to design** by it: "The precise event representation, projection
 semantics, concurrency and delivery arrangement remain design work."

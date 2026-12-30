@@ -2,7 +2,7 @@
 title: System context of Core
 description: "A proposed system-context view: Core, the Spec Kitty command line, with its users and the components around it - Charter, Open Packs, Events and Doc Kitty."
 doc_status: draft
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [system-context, ecosystem, core, charter, events, open-packs, doc-kitty, proposal]
@@ -118,6 +118,13 @@ In this view it reads as follows:
 
 ## What the view leaves out
 
+- **The execution service.** *Since 30 December 2026* the direction is a
+  persistent operational execution service with Core's command line as one of
+  its consumers
+  ([source record](../context/architect-disposition-2026-12-30-execution-service.md)).
+  This view still draws Core and its command line as one element, because
+  where the service's boundary falls is
+  [open](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
 - **Product composition and provisioning.** Selecting, combining,
   acquiring, installing and configuring components is a product role, not
   a Core responsibility

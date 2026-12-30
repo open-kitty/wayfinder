@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -29,6 +29,7 @@ related:
   - context/architect-disposition-2026-12-22-crossroads
   - context/architect-answers-2026-12-28-landing-and-approval
   - context/architect-decisions-2026-12-28-required-review-and-merge-authority
+  - context/architect-disposition-2026-12-30-execution-service
   - context/architect-rulings-2026-12-25-events-ledger-and-write-route
   - context/architect-disposition-2026-12-25-events-402-undertaking-progression
   - context/architect-rulings-2026-12-25-events-reads-and-storage-boundary
@@ -60,6 +61,8 @@ Where to look: open questions for the Architect are under
 [raised on 23 December 2026](#raised-on-23-december-2026),
 [raised on 24 December 2026](#raised-on-24-december-2026) (resolved the same day),
 [raised on 25 December 2026](#raised-on-25-december-2026),
+[raised on 28 December 2026](#raised-on-28-december-2026),
+[raised on 30 December 2026](#raised-on-30-december-2026),
 [Candidate answer recorded](#candidate-answer-recorded),
 [can wait for solution design](#can-wait-for-solution-design) and the
 three sections of referrals; questions set aside until a condition is
@@ -1721,7 +1724,7 @@ Nothing here is a commission, and no release prerequisite is added.
 | Q2 | Does "undertaking identity" mean the Undertaking's identity, independent of its arrangement, or the Mission's `mission_id`? Are Governed Operations and their Op records in scope? | `mission_id` identifies one Mission arrangement; Governed Operations are keyed by invocation id under `kitty-ops/`; an Undertaking may see several arrangements in succession ([who is the authority for what](../architecture/domain/information-ownership.md#who-is-the-authority-for-what)). Core finds a Mission by its `meta.json` on disk here, the largest defect cluster found. **Recommendation:** the Undertaking's; `mission_id` as today's addressing identifier; the creator mints, custody holds the index and resolves. **Answered in direction on 28 December 2026** ([source record](../context/architect-answers-2026-12-28-left-luggage.md), first-hand): the Undertaking's own identity; Governed Operations in scope. | Answering for an Undertaking |
 | Q3 | Wayfinder treats plan and task documents as derived from coordination's facts; Core derives Work Package facts from the documents. Which direction is intended? | Work Package identity comes from `wps.yaml` and `tasks/WP*.md` in Core; `tasks.md` is regenerated. A custody holding "authored working material" would hold Core's de facto authority over Work Packages. **Recommendation:** Wayfinder's direction, reached through the reconstruction's recorded definitions and facts, not through custody. **Answered in direction on 28 December 2026** ([source record](../context/architect-answers-2026-12-28-left-luggage.md), first-hand): facts are authoritative. | [Who is the authority for what](../architecture/domain/information-ownership.md#who-is-the-authority-for-what) |
 | Q4 | Does "keep today's file-based arrangement" mean committed objects at declared refs, with identity independent of the checked-out branch, or working-tree files? And where does an arrangement declare a shared custodian? | Core reads the working tree; a read of Missions from refs exists but only the doctor uses it. A local binding cannot be kept from bypassing a shared authority unless the arrangement says whether one exists. **Recommendation:** committed objects at declared refs, working-tree reads labelled; the Git remote is the shared authority until a hosted custodian is commissioned, declared in the arrangement statement. | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
-| Q5 | Is custody a module of the composed product (composition A) or an independent component (B, by the Events precedent), and is an HTTP adapter wanted before a consumer integrates? | The superseded in-process binding of Events was a second implementation of an independent component's authority, not an adapter over one. The earlier dashboard's artefact routes had a security record (#4249, #4768, #6422 in Core). **Recommendation:** a module with a published contract; a CLI verb with `--json` first, the loopback adapter when spec-kitty-events#455 integrates. **Not answered on 28 December 2026**: "Undecided yet, pending investigation results, trade-off, and discussion" on [Open Kitty discussion 20](https://github.com/orgs/open-kitty/discussions/20) ([source record](../context/architect-answers-2026-12-28-left-luggage.md)). | [Where an undertaking's records are kept](#where-an-undertakings-records-are-kept) |
+| Q5 | Is custody a module of the composed product (composition A) or an independent component (B, by the Events precedent), and is an HTTP adapter wanted before a consumer integrates? | The superseded in-process binding of Events was a second implementation of an independent component's authority, not an adapter over one. The earlier dashboard's artefact routes had a security record (#4249, #4768, #6422 in Core). **Recommendation:** a module with a published contract; a CLI verb with `--json` first, the loopback adapter when spec-kitty-events#455 integrates. **Not answered on 28 December 2026**: "Undecided yet, pending investigation results, trade-off, and discussion" on [Open Kitty discussion 20](https://github.com/orgs/open-kitty/discussions/20) ([source record](../context/architect-answers-2026-12-28-left-luggage.md)). **Settled in part on 30 December 2026** ([source record](../context/architect-disposition-2026-12-30-execution-service.md)): no requirement to embed custody in Core's CLI first, so the recommendation's sequence is superseded, and the CLI is itself a consumer of the execution service. What stays open is [below](#the-execution-service-what-the-direction-leaves-to-design). | [Where an undertaking's records are kept](#where-an-undertakings-records-are-kept) |
 | Q6 | Does custody ingest what performers write in a working place, or do performers write through custody? | Agents write spec, plan, research and work-package bodies directly; Core scaffolds, validates and commits them, deciding the partition again by path. Concurrent authorship (#163) argues for a read-only first slice. **Recommendation:** ingest, and only after a read-only slice. | [Harness adaptation](../architecture/logical-architecture.md#harness-adaptation) |
 | Q7 | For a decision that cites an uncommitted artefact, is a content hash enough to keep the revision distinguishable, or must the revision be retained? | `spec.md` is uncommitted by design while empty, `meta.json` can stay untracked on a protected Target, and agents commit when they choose. **Recommendation:** a hash, with the arrangement saying that it does not retain. | [Presence](../architecture/domain/placement-and-lifetimes.md#presence) |
 | Q8 | May a non-eligible or credential-named artefact be answered as absent, or must the caller learn that something is withheld? | Events' earlier artefact read answered it as absent, so that it could not be used to find secret files; the commission asks to distinguish absent from inaccessible. **Recommendation:** absent, stated in the contract; inaccessible means a place that cannot be reached. | The first consumer slice |
@@ -1783,6 +1786,38 @@ direct confirmation each time, and in which repositories?
   requires stay direct decisions.
 - **Who takes it up.** The Operator, for each repository; for Wayfinder, as
   the Architect.
+
+## Raised on 30 December 2026
+
+### The execution service: what the direction leaves to design
+
+**Decided in direction**
+([disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md)):
+a persistent operational execution service, with execution and undertaking
+custody distinguished; a read-only custody capability first; Core's CLI as a
+consumer; responsibilities extracted step by step, without repairing the
+incumbent first. The candidate design is
+[execution domain decomposition and undertaking custody](../design/execution-domain-and-undertaking-custody.md).
+Nothing here is a commission or a prerequisite of the Core cutover.
+
+The disposition names the first five as design concerns. The last three are
+this page's, drawn from the evidence it accepts.
+
+| | Open | What is known |
+|---|---|---|
+| ES-1 | Implementation language | Nothing is chosen. |
+| ES-2 | Repository placement | Nothing is chosen. |
+| ES-3 | Deployment topology: one service or several, one per project or shared, who starts it, how a caller finds it, and what works offline | Execution and custody are distinguished as responsibilities, which does not make them two services. A caller that must first start a service is the cost Left Luggage found in composition B. The same questions are open [for Charter](#who-starts-the-charter-service). |
+| ES-4 | Revision semantics: which state a read answers from, and how a revision is named and kept | Q4 and Q7 [above](#questions-left-by-operation-left-luggage). |
+| ES-5 | Authoritative undertaking identity: who mints it, where it is recorded, and how it relates to `mission_id` | Answered in direction: the Undertaking's own identity, with `mission_id` as today's addressing identifier (Q2 above). Its realisation is open. |
+| ES-6 | Freshness and concurrency in a process that outlives one command | The experiment the disposition accepts "does not establish production readiness or concurrent execution correctness". Which observations may be reused within an operation, and which must be repeated immediately before a change, has to be said per guarantee. |
+| ES-7 | What is extracted after custody, and when each displaced path in Core is retired | [Retirement order](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#1-retirement-order) applies: a competing mechanism goes before the transfer or together with it, and a working route remains throughout. |
+| ES-8 | How far work depends on the service | Keystone D8 says to avoid "compulsory runtime mediation" ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)). The disposition says standalone operation "must not become a justification for retaining competing authoritative implementations". A design has to satisfy both. |
+
+**Bearing on related entries.** #164 (where authored material lives) and #165
+(a shared Git and persistence library) stay open. A custody capability that
+answers by identity can come first, because consumers then do not depend on
+where the material is kept.
 
 ## Deferred until a stated condition
 
