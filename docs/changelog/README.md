@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-30 — Operation Groundhog Day: research added](./2026-12-30-operation-groundhog-day.md)
 - [2026-12-30 — Execution-service direction reconciled](./2026-12-30-execution-service-direction.md)
 - [2026-12-29 — Engineering handover reconciled](./2026-12-29-engineering-handover-reconciled.md)
 - [2026-12-28 — Assurance costs and constraint-aware delivery reconciled](./2026-12-28-constraint-aware-delivery.md)
