@@ -43,6 +43,13 @@ recommendation. **Decided** and **Candidate** carry the meaning of the
 [domain hub](../../architecture/domain/README.md#standing-of-statements) and
 are used only for Wayfinder text that already has that standing.
 
+> [!NOTE]
+> **Superseded in part, 30 December 2026.** Wherever this debrief advises a
+> verb in Core's CLI as the first step, before or instead of a service
+> (sections 2, 7.3, 8, 9.2, 10 and Q5 in 11), that sequence is no longer the
+> preferred direction ([note in section 8](#8-composition-a-against-composition-b)).
+> The findings stand as evidence. The text is kept as written.
+
 ## 1. Baseline, method and the review actually performed
 
 - **Pins.** Core `open-kitty/spec-kitty` main at `b003da20` (27 December

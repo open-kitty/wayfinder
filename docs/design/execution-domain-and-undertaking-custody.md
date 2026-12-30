@@ -80,7 +80,8 @@ divided?
 
 ## The direction
 
-**Decided** in direction by the Architect
+**Decided** in direction by the Architect, with the Navigator and the
+Custodian, as relayed
 ([disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md),
 section 2):
 
@@ -101,12 +102,23 @@ operational coordination, today Core
 Charter still supplies definitions and governance, and Events still records
 facts and owns their persistence. The service takes over neither.
 
+**Open.** Whether the service is Core's own executor made persistent, or a
+component beside Core. The accepted architecture gives Core the execution of
+work and the operational decision on transitions
+([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem);
+[ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
+The first reading keeps that allocation. The second would need a decision
+that changes it.
+
 ### Extraction as remediation
 
-**Decided** in direction (the same disposition, section 3): the disposition favours
-"untangling the architecture through the incremental extraction of coherent
-capabilities" over untangling all of it first, "where practical". For each
-capability:
+**Decided** in direction (the same disposition, section 3): "untangling the
+architecture through the incremental extraction of coherent capabilities" is
+favoured, "where practical", over untangling all of it first. "Extract
+responsibilities, establish explicit execution context and contracts, migrate
+their consumers, and retire displaced implementation paths."
+
+**Candidate**, this page's reading of that sentence, for each capability:
 
 1. Name the responsibility, and the guarantees that go with it.
 2. Give it an explicit execution context and a contract. Nothing is inferred
@@ -198,10 +210,11 @@ first three; the last two remain the research's proposals.
 **The opposed view, kept beside them.** The research's opposed review held
 that no new logical capability is needed until there is a write path or a
 second consumer: "responsibilities must earn their existence through the
-work they perform". The direction of 30 December settles the condition:
-Core's own CLI is a consumer, and no further external one has to be shown.
-What stays useful is the warning behind the dissent. R1 still holds: custody
-is a grouping within a concern that already exists, not a new domain.
+work they perform". *This page's reading:* the direction of 30 December
+removes any wait for a further external consumer before work on the execution
+domain goes on. The dissent's other point stands, and the Architect's answer
+to Q1 agrees with it: custody is a grouping within a concern that already
+exists, not a new one.
 
 ## How it reads against the accepted architecture
 
@@ -255,7 +268,7 @@ design has to say:
 | A | The CLI and an HTTP API as adapters over one in-process domain service | Suits three of the four situations compared | Not required as a first stage |
 | B | The CLI consumes the service through its HTTP client | Gains only as a hosted shared service | Nearest to the direction, which makes the CLI a consumer. The transport is not decided |
 | C | Consumers read Git at a ref under a documented layout | Excluded: every consumer would re-implement Core's layout | Still excluded |
-| D | A CLI verb with `--json` only | Recommended as the first step | Superseded as the required first step |
+| D | A CLI verb with `--json` only | Recommended as the first step | Superseded as the recommended first step |
 
 Its findings on B are not refuted. A caller that must start a service, with
 its ports, tokens and lifecycle, is a real cost for local and offline work,
@@ -282,9 +295,13 @@ As the research sketches it:
 Whether a non-eligible name may be answered as absent, as Events did, is
 open (Q8).
 
-By the steps of [extraction](#extraction-as-remediation), the increment is
-complete when Core's CLI reads through the same contract and the paths it
-displaces are retired, not when an endpoint exists beside them.
+It has a precondition: a recorded index from identity to material that does
+not depend on the checked-out branch. Core did not have one when the research
+read it ([hypotheses](#hypotheses)).
+
+By the steps of [extraction](#extraction-as-remediation), Core's CLI then reads
+through the same contract. Which of its reads move first, and which paths they
+displace, is still to be determined.
 
 ### What consumers have asked for
 
@@ -344,7 +361,7 @@ The research's remaining questions to the Architect:
 - **Q9.** Are review narratives, matrices and tracer files custody
   documents or Events facts, and where do Op records belong?
 - **Q5**, the composition of the first slice, is settled in part by the
-  direction: not in Core's CLI first, and the CLI is a consumer. The rest
+  direction: it need not start in Core's CLI, and the CLI is a consumer. The rest
   continues on [discussion #20](https://github.com/orgs/open-kitty/discussions/20).
 
 They are on the worklist, under the
@@ -362,7 +379,9 @@ Also open:
   ([wayfinder#165](https://github.com/open-kitty/wayfinder/issues/165)).
   The research finds the need inside Core only.
 - ADR-0009 recommends realising a capability first with an agent, guidance
-  and existing tools. What would that first realisation of the slice be?
+  and existing tools, and makes durable software a contextual decision. The
+  direction names a persistent service. How the two are read together for the
+  first increment is open.
 
 ## Evidence
 
