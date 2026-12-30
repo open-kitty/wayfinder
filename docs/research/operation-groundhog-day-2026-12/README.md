@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: "Operation Groundhog Day: reusable engineering environments"
-description: "Would reusable environments, caches or a build image speed up delivery? Measured in six repositories and one cloud session: repair the cloud setup script, build no image."
+description: "Would reusable environments, caches or a build image speed up delivery? Measured in six repositories and one cloud session. Advice: repair the cloud setup script; build no image."
 doc_status: draft
 updated: 2026-12-30T00:00:00Z
 type: Context
@@ -13,16 +13,16 @@ related:
 
 # Operation Groundhog Day: reusable engineering environments
 
-*Research evidence and advice, 30 December 2026. It decides nothing. No
-workflow was changed. The Operator approved the setup script repair the same day.*
+*Research evidence and advice, 30 December 2026. It decides nothing. Part of the
+advice was carried out the same day: see [what followed](#what-followed).*
 
 *Corrected on 30 December: the first version called network failures in CI rare
 and recommended a mirror script that had passed by luck. Both are fixed below.*
 
 ## Conclusion
 
-**Do not build a shared image. Repair the cloud setup script, and stop CI from
-depending on Maven Central directly.**
+**Advice:** do not build a shared image. Repair the cloud setup script, and
+stop CI from depending on Maven Central directly.
 
 | | GitHub CI | Cloud agent sessions |
 | --- | --- | --- |
@@ -104,8 +104,8 @@ plus 76 that passed only after a re-run.
 | GitHub downloads | a few | Release files and one raw file |
 | PyPI and npm | none found | See the limits of this count below |
 
-- **Events suffers most.** Nine of its 28 runs that passed only on a re-run
-  had first failed on Maven Central.
+- **Events suffers most.** Of its 28 runs that passed only on a re-run, nine
+  had first failed on Maven Central (a separate count from the 28 above).
 - **Core's eight failures ask for the same file,** the version list of
   Cucumber's `query` library. Two Cucumber formatters declare it as a version
   range, so Gradle asks for the list again when its cached copy is stale.
@@ -253,15 +253,17 @@ step: it had not finished after about five minutes here.
    retries,** as
    [Charter's ADR-0079](https://github.com/open-kitty/spec-kitty-charter/blob/b4d475cf81/docs/adr/0079-dependencies-resolve-through-a-maven-central-mirror.md)
    did. Keep strict checksum verification, and expect the Spring descriptor
-   difference above. Pinning Cucumber's `query` library to one version removes
+   difference above ([Events 482](https://github.com/open-kitty/spec-kitty-events/pull/482)
+   trusts its two hashes with `also-trust`). Pinning Cucumber's `query` library to one version removes
    the request that fails in Core: tested, from 72 requests to Maven Central to
-   none. Proposed in Core pull request 8728 and Events pull request 482.
+   none.
 2. **Fetch history without old file contents in Core's comparison jobs**
    (`filter: blob:none`). Start with the shard matrix, the Packs change check, the
    prose scan and the diff-cover job. In this session a clone took 14 seconds
    that way against 27 in full. The first of these jobs holds up all test
    shards. Leave the test shards alone at first: some read old commits and
    would download the missing contents one request at a time.
+
 **Expected gain.** The mirror addresses the largest cause of network failures
 found here. The history filter is modest: the four comparison jobs spend about 35 minutes of the
 2,165 on checkout, so halving that saves about 1% of Core's runner time. The
@@ -273,6 +275,30 @@ useful part is the shorter wait before tests start, about 10 seconds or more.
 - more caching of Python packages;
 - larger or additional runners, until a busy day shows that waiting is still a
   problem. If it is, the 20-job limit is the constraint to look at first.
+
+## What followed
+
+On 30 December the Operator approved the repaired setup script for one cloud
+environment, first-hand in the session that wrote this record
+(`session_01E5wJUBcHShrHxgYit7PEmw`; confirmed to the Custodian Lab lander the
+same day), and these changes were merged:
+
+| Change | Where |
+| --- | --- |
+| Maven mirror first, five tries, Cucumber's `query` library pinned | [Core 8728](https://github.com/open-kitty/spec-kitty/pull/8728), [Events 482](https://github.com/open-kitty/spec-kitty-events/pull/482) |
+| Cloud guide corrected | [Core 8729](https://github.com/open-kitty/spec-kitty/pull/8729) |
+| First Core nightly with them: every acceptance job passed | [CI Nightly run 52733785805](https://github.com/open-kitty/spec-kitty/actions/runs/52733785805), 30 December, at `fa27c0be93`. One green run, not yet a trend |
+
+**Not proven yet:**
+
+- **Events:** a release build without a cache. The next release tag is the first.
+- **Cloud:** a fresh session on the repaired setup script.
+
+**Recommended, not yet put to its owners:** the core team's SpecKitty
+environment stores its own copy of the guide's script, and would need the same
+change in that environment's settings.
+
+The lighter Git fetch for Core was not taken up.
 
 ## Trust boundaries
 
@@ -313,7 +339,7 @@ Revisions read: Core `e9ec52eeff`, Events `4fd4024d56`, Charter `b4d475cf81`. Ex
 
 | Observation | Where |
 | --- | --- |
-| Maven Central 429 in Core's nightly | the `CI Nightly` run of 30 December, 07:29 UTC, job "Acceptance BDD @wip" |
-| Diagram check stopped by a 429 | Charter's `Docs cleanliness` run of 29 December, 20:16 UTC |
+| Maven Central 429 in Core's nightly | [`CI Nightly` run 52703397571](https://github.com/open-kitty/spec-kitty/actions/runs/52703397571) of 30 December, 07:29 UTC, job "Acceptance BDD @wip" (163108019737) |
+| Diagram check stopped by a 429 | [Charter's `Docs cleanliness` run 52605137946](https://github.com/open-kitty/spec-kitty-charter/actions/runs/52605137946) of 29 December, 20:16 UTC |
 | `uv.lock` edited by hand after the 401 | [Core pull request 8714](https://github.com/open-kitty/spec-kitty/pull/8714) |
 | Mirror and cache settings | `settings.gradle.kts` in Events and Charter; `acceptance-jvm/build.gradle` in Core |
