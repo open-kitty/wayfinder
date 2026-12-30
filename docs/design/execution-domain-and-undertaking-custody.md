@@ -254,7 +254,7 @@ design has to say:
 
 - how it is started and found, and what works offline;
 - what it may keep between requests, and what it checks again immediately
-  before a change;
+  before a change, since agents edit files and move branches directly;
 - how concurrent operations are kept correct;
 - how work goes on without compulsory mediation, and without a second
   authority.
@@ -392,7 +392,10 @@ Also open:
 | Repeated commands ran about five to six times faster in a resident process, with about 1 ms of local HTTP transport. `next` failed, because command registration depends on the process's first invocation. | The Operator's local assessment, as the [disposition](../context/architect-disposition-2026-12-30-execution-service.md) reports it (section 1); not read here. It "does not establish production readiness or concurrent execution correctness". |
 | `setup-plan` took 1.24 s, of which 0.79 s was loading modules. Its two service requests took about 2 ms. It read the recorded definition 10 to 12 times. | [Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725), on `main` at `e9ec52eeff`. One workstation and one small Mission; the split was taken with tracing on. |
 | One git read cache and one definition read for the whole command made `setup-plan` about 4% faster. | The same issue, on the branch of Core pull request 8716. |
-| One `move-task` ran `git worktree list` about 308 times. | The cloud performance investigation, as the disposition reports it (section 7); not read here. |
+| Over 15 commands of one small Mission, loading modules took 57% of the time, git and other subprocesses 14%, and calls to the Events services under 1%. | The [cloud performance assessment](https://github.com/open-kitty/spec-kitty/blob/7cb4b88ef5a174ea289ab9963a6063892edc38fa/docs/reports/ci-follow-up-directions-2026-12-30.md), section 3, on Core `main` at `78cde250`. One run on one machine; differences under about 15% are noise. |
+| `agent tasks status` took 1.4 s the first time in a process and 0.26 s after that. In a throwaway trial, loading less code cut a cold run from 1.60 s to 0.78 s. | The same assessment. The trial compared one command and ran no test suite. A thin client with a warm service is put at about 0.45 s, by arithmetic and not by measurement. |
+| One `move-task` started about 420 git processes, about 308 of them `git worktree list`. | The same assessment. This happens within one command, so "a service would inherit it" (section 4). |
+| Repeating one read of an Events service cost about 14 ms, about 11 ms of it finding and checking the service. | The same assessment, on Core pull request 8716 at `853e1dd1ae`, one run. It advises removing the repeated discovery and keeping each status read fresh. |
 | Core has no single way to resolve destinations, and infers identity and the Target from where a command runs. | [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md), Core at `b003da20`. |
 
 The disposition keeps six things apart that a single timing mixes: cold
@@ -401,7 +404,9 @@ repeated reconstruction of context; service communication; and production
 behaviour against test fixtures. *This page's reading:* a persistent process
 mainly saves start-up and import time on repeated commands. It does not by
 itself remove repeated work within an operation, which is addressed at its
-cause.
+cause. So speed is a side benefit, not the case for the service. The cloud
+assessment reaches the same view: its measurements "cannot confirm or refute"
+the architectural reasons.
 
 ## What this is not
 
@@ -411,6 +416,8 @@ set; this design and its first increment are still to be worked out.
 
 ## Sources
 
+- [Cloud performance assessment](https://github.com/open-kitty/spec-kitty/blob/7cb4b88ef5a174ea289ab9963a6063892edc38fa/docs/reports/ci-follow-up-directions-2026-12-30.md),
+  Core at `7cb4b88e`, on a branch not merged when read: evidence.
 - [The disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md):
   the direction, extraction as remediation and the accepted findings.
 - [Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725):
