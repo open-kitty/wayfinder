@@ -259,6 +259,16 @@ design has to say:
 - how work goes on without compulsory mediation, and without a second
   authority.
 
+### A contrary view, kept
+
+The [local assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md) shares the first increment and differs on
+execution. It advises leaving execution in Core until its rules no longer
+depend on the command line, the current directory and the process, and moving
+the CLI behind a service only for a consumer that needs it. The direction does
+not make either a condition. The obstacle it measured is real all the same: it
+is what step 2 of [extraction](#extraction-as-remediation), an explicit
+execution context, has to remove, capability by capability.
+
 ### The superseded sequence
 
 *Kept as history, not as advice.* Left Luggage compared four compositions:
@@ -301,32 +311,48 @@ read it ([hypotheses](#hypotheses)).
 
 By the steps of [extraction](#extraction-as-remediation), Core's CLI then reads
 through the same contract. Which of its reads move first, and which paths they
-displace, is still to be determined.
+displace, is still to be determined. If the callers that find Missions by
+walking folders do not move, the increment adds one more way of looking them up
+to the six families the research counted.
+
+A test proposed by the local assessment: Ocelle Studio shows a specification,
+and an earlier revision of it, from a clone where the Mission's branch is not
+checked out.
 
 ### What consumers have asked for
 
 *Evidence of need, not a specification.*
 
+**Ocelle Studio** is a desktop app and a web dashboard over spec-kitty
+undertakings. It asked in
 [spec-kitty-events#455](https://github.com/open-kitty/spec-kitty-events/issues/455)
-describes a desktop app and a loopback dashboard whose users open a Mission's
-specification, plan, tasks and reviews in a read-only viewer. The Events 13
-cut removed the routes they used, deliberately: Events keeps operational
-facts, not the material the work produced. The request asks for:
+and gave its requirements in
+[discussion #20](https://github.com/orgs/open-kitty/discussions/20#discussioncomment-20836913)
+on 28 December 2026. Its viewer showed a Mission's specification, plan, tasks
+and reviews until the Events 13 cut removed the routes, deliberately: Events
+keeps operational facts, not the material the work produced.
 
-- a flat, capped list of a Mission's eligible files, with path, kind, size,
-  modified time and whether each is readable;
-- the text of one file, with a distinct refusal for not found, not text, too
-  large, refused path and secret name;
-- read-only access on the local machine, behind the same guards as the rest
-  of the service: no writes, no locks, nothing executed;
-- any home for it: "a separate route group, a sibling service, or a
-  documented `--json` CLI verb".
+| It asks for | Bears on |
+|---|---|
+| "an HTTP contract we can pin", with its own launch contract. Any of the homes offered will do; a read-only capability, in Events or as a separate published service, comes first. | How the capability is offered; ES-3 |
+| To name an undertaking and an artefact and have the service find the material. The interface reads no tracking files from disk. | Custody's index by identity |
+| A list per undertaking: identifier, kind, media type, size, content hash and revision | The listing |
+| One artefact's content, optionally at a revision, as bytes with a media type | Reading |
+| An artefact's revisions, with time and the event or commit that produced each, so that reviewers see a document "as it was when a phase was reviewed" | Revision semantics; ES-4 |
+| The same token, handshake and health checks as Mission Status, and a jar that works on macOS | Deployment; ES-1 and ES-3 |
+| Read-only access. #455 adds caps on size, and distinct refusals for not found, not text, too large, refused path and secret name. | Refusals |
 
-The disposition names **Ocelle Studio** as the consumer whose
-interoperability needs the first increment addresses. Its own statement of
-requirements, and its offer to evaluate a candidate contract, are in the
-Operator's local assessment, which this page has not read. They are to be
-added from that source.
+A shared library "alone wouldn't help": it would still have to know the storage
+layout. This bears on
+[wayfinder#165](https://github.com/open-kitty/wayfinder/issues/165).
+
+**Its offer:** "Happy to test a candidate contract against Studio". A draft
+contract for the first increment can therefore be checked with a real consumer
+before anything is fixed. No draft exists yet.
+
+These are one consumer's requirements. They inform the contract and do not
+settle it: a jar, for example, is that consumer's need, while the
+implementation language stays open.
 
 ## Hypotheses
 
@@ -389,7 +415,8 @@ Also open:
 
 | Observation | Source and limits |
 |---|---|
-| Repeated commands ran about five to six times faster in a resident process, with about 1 ms of local HTTP transport. `next` failed, because command registration depends on the process's first invocation. | The Operator's local assessment, as the [disposition](../context/architect-disposition-2026-12-30-execution-service.md) reports it (section 1); not read here. It "does not establish production readiness or concurrent execution correctness". |
+| Repeated commands ran about five to six times faster in a resident process, with about 1 ms of local HTTP transport. `next` failed, because command registration depends on the process's first invocation. | The [local assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md), sections 4 and 5. One workstation, one small Mission, a throwaway process serving one request at a time. The disposition adds that it "does not establish production readiness or concurrent execution correctness". |
+| Much of Core assumes one command per process: outside its command-line package, 24 files use the current directory, 24 exit the process and 30 modules import that package. | The same assessment, section 4, on Core pull request 8716. Text-search counts: they show scale, not exact work. |
 | `setup-plan` took 1.24 s, of which 0.79 s was loading modules. Its two service requests took about 2 ms. It read the recorded definition 10 to 12 times. | [Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725), on `main` at `e9ec52eeff`. One workstation and one small Mission; the split was taken with tracing on. |
 | One git read cache and one definition read for the whole command made `setup-plan` about 4% faster. | The same issue, on the branch of Core pull request 8716. |
 | Over 15 commands of one small Mission, loading modules took 57% of the time, git and other subprocesses 14%, and calls to the Events services under 1%. | The [cloud performance assessment](https://github.com/open-kitty/spec-kitty/blob/7cb4b88ef5a174ea289ab9963a6063892edc38fa/docs/reports/ci-follow-up-directions-2026-12-30.md), section 3, on Core `main` at `78cde250`. One run on one machine; differences under about 15% are noise. |
@@ -416,6 +443,9 @@ set; this design and its first increment are still to be worked out.
 
 ## Sources
 
+- [Local assessment of the execution service](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md):
+  research evidence, kept whole.
+- [Ocelle Studio's requirements](https://github.com/orgs/open-kitty/discussions/20#discussioncomment-20836913), 28 December 2026.
 - [Cloud performance assessment](https://github.com/open-kitty/spec-kitty/blob/7cb4b88ef5a174ea289ab9963a6063892edc38fa/docs/reports/ci-follow-up-directions-2026-12-30.md),
   Core at `7cb4b88e`, on a branch not merged when read: evidence.
 - [The disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md):

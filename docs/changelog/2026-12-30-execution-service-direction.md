@@ -39,6 +39,11 @@ related:
   drew Core and its command line as one.
 - **Research kept as written:** Operation Left Luggage carries notes that say
   which of its recommendations are superseded.
+- **Evidence added:** the
+  [local assessment of the execution service](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md),
+  kept whole. The design article also cites the cloud performance assessment
+  and Ocelle Studio's requirements, with its offer to test a candidate
+  contract.
 - **Awaiting the Architect's approval:** six approved pages change, and their
   `verified` stamps still carry the earlier dates: the design article, the
   System Design hub, operational coordination, candidate realisation, and one
