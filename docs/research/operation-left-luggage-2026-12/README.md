@@ -69,8 +69,7 @@ means for the candidate decomposition of 28 December
 
 > [!NOTE]
 > **Superseded in part, 30 December 2026.** The last point's sequence, a
-> verb in Core's CLI first, is no longer the preferred direction, and the
-> dissent's condition of a second consumer is not required
+> verb in Core's CLI first, is no longer the preferred direction
 > ([source record](../../context/architect-disposition-2026-12-30-execution-service.md)).
 > The findings stand as evidence at their pin. The text is kept as written.
 

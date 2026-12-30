@@ -453,6 +453,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-30 Execution-service direction reconciled', 'changelog/2026-12-30-execution-service-direction'),
     page('2026-12-29 Engineering handover reconciled', 'changelog/2026-12-29-engineering-handover-reconciled'),
     page('2026-12-28 Assurance costs and constraint-aware delivery', 'changelog/2026-12-28-constraint-aware-delivery'),
     page('2026-12-28 Core S1b-α questions reconciled', 'changelog/2026-12-28-core-s1b-alpha-questions'),

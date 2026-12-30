@@ -39,4 +39,8 @@ related:
   drew Core and its command line as one.
 - **Research kept as written:** Operation Left Luggage carries notes that say
   which of its recommendations are superseded.
+- **Awaiting the Architect's approval:** six approved pages change, and their
+  `verified` stamps still carry the earlier dates: the design article, the
+  System Design hub, operational coordination, candidate realisation, and one
+  row each on the Context hub and the changelog.
 - **Not changed:** no invariant, quality attribute or decision record.

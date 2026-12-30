@@ -252,6 +252,9 @@ to introduce another deployable service."
 confirmed first-hand): "If a separate transition management capability
 is later useful, consider it on its own merits"
 ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)).
+*Since 30 December 2026* a persistent operational execution service is the
+intended direction; what it leaves open is
+[below](#the-execution-service-what-the-direction-leaves-to-design).
 
 The direction is gathered in the proposed
 [ADR-0008](../adr/0008-operational-coordination-decides-transitions-and-events-records-them.md),
@@ -1794,14 +1797,15 @@ direct confirmation each time, and in which repositories?
 **Decided in direction**
 ([disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md)):
 a persistent operational execution service, with execution and undertaking
-custody distinguished; a read-only custody capability first; Core's CLI as a
-consumer; responsibilities extracted step by step, without repairing the
-incumbent first. The candidate design is
+custody distinguished, and Core's CLI as a consumer. *Favoured* "where
+practical": extracting capabilities step by step over untangling the incumbent
+first. *Endorsed* as a first increment, not commissioned: read-only custody.
+The candidate design is
 [execution domain decomposition and undertaking custody](../design/execution-domain-and-undertaking-custody.md).
 Nothing here is a commission or a prerequisite of the Core cutover.
 
-The disposition names the first five as design concerns. The last three are
-this page's, drawn from the evidence it accepts.
+The disposition names the first five as design concerns. The other four are
+this page's.
 
 | | Open | What is known |
 |---|---|---|
@@ -1813,11 +1817,13 @@ this page's, drawn from the evidence it accepts.
 | ES-6 | Freshness and concurrency in a process that outlives one command | The experiment the disposition accepts "does not establish production readiness or concurrent execution correctness". Which observations may be reused within an operation, and which must be repeated immediately before a change, has to be said per guarantee. |
 | ES-7 | What is extracted after custody, and when each displaced path in Core is retired | [Retirement order](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#1-retirement-order) applies: a competing mechanism goes before the transfer or together with it, and a working route remains throughout. |
 | ES-8 | How far work depends on the service | Keystone D8 says to avoid "compulsory runtime mediation" ([definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution)). The disposition says standalone operation "must not become a justification for retaining competing authoritative implementations". A design has to satisfy both. |
+| ES-9 | Whether the service is Core's executor made persistent, or a component beside Core | [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md) and Keystone D8 give Core the execution of work and the operational decision ([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem)). The first reading keeps that; the second would need a decision that changes it. For the Architect. |
 
 **Bearing on related entries.** #164 (where authored material lives) and #165
-(a shared Git and persistence library) stay open. A custody capability that
-answers by identity can come first, because consumers then do not depend on
-where the material is kept.
+(a shared Git and persistence library) stay open. *This page's reading:* a
+custody capability that answers by identity could come before either, since its
+consumers would not depend on where the material is kept. That rests on a
+recorded identity index, which Core lacked at the research's pin.
 
 ## Deferred until a stated condition
 
