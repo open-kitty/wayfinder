@@ -4,7 +4,7 @@ description: "A candidate design for a persistent execution service: execution a
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T09:27:36Z
+  at: 2026-12-30T09:13:49Z
 updated: 2026-12-30T00:00:00Z
 type: Architecture
 kind: Explanation
@@ -21,6 +21,7 @@ related:
   - adr/0009-discover-the-operational-capability-before-its-software-realisation
   - context/architect-approval-2026-12-28-design-studio
   - context/architect-reapproval-2026-12-28-design-article-refinement
+  - context/architect-approval-2026-12-30-execution-service
   - context/architect-answers-2026-12-28-left-luggage
   - context/architect-disposition-2026-12-30-execution-service
   - context/architect-clarifications-2026-12-29-retirement-compatibility-reachability
@@ -102,14 +103,16 @@ operational coordination, today Core
 Charter still supplies definitions and governance, and Events still records
 facts and owns their persistence. The service takes over neither.
 
-**Open.** Whether the service is Core's own executor made persistent, or a
-component beside Core. The accepted architecture gives Core the execution of
-work and the operational decision on transitions
+**Decided** by the Architect on 30 December 2026
+([source record](../context/architect-approval-2026-12-30-execution-service.md)):
+the service is Core's own executor made persistent, not a component beside
+Core. Core keeps the execution of work and the operational decision on
+transitions
 ([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem);
-[ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
-The first reading keeps that allocation. The second would need a decision
-that changes it. This is ES-9 on the
-[worklist](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
+[ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)),
+now offered as a service, and its CLI becomes a client of it. A later split
+stays possible. Whether undertaking custody is offered by the same service is
+not settled by this: it falls under deployment topology (ES-3).
 
 ### Extraction as remediation
 
@@ -382,8 +385,7 @@ the research found.
 
 What the direction leaves to design (language, repository, topology, revision
 semantics, identity, freshness and concurrency, the order of extraction, how
-far work depends on the service, and whether it is Core's executor or a
-component beside Core) is on the worklist, under
+far work depends on the service) is on the worklist, under
 [the execution service](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
 
 The research's remaining questions to the Architect:

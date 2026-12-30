@@ -8,6 +8,7 @@ kind: Changelog
 tags: [execution, custody, extraction, design-studio]
 related:
   - context/architect-disposition-2026-12-30-execution-service
+  - context/architect-approval-2026-12-30-execution-service
   - design/execution-domain-and-undertaking-custody
   - plans/open-decisions
 ---
@@ -44,8 +45,10 @@ related:
   kept whole. The design article also cites the cloud performance assessment
   and Ocelle Studio's requirements, with its offer to test a candidate
   contract.
-- **Awaiting the Architect's approval:** six approved pages change, and their
-  `verified` stamps still carry the earlier dates: the design article, the
-  System Design hub, operational coordination, candidate realisation, and one
-  row each on the Context hub and the changelog.
+- **Approved by the Architect:** six approved pages changed and carry new
+  `verified` stamps: the design article, the System Design hub, operational
+  coordination, candidate realisation, the Context hub and the changelog
+  ([source record](../context/architect-approval-2026-12-30-execution-service.md)).
+- **Ruled:** the execution service is Core's own executor made persistent, not
+  a component beside Core. ADR-0007 stands.
 - **Not changed:** no invariant, quality attribute or decision record.

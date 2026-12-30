@@ -6,7 +6,7 @@ doc_status: active
 updated: 2026-12-30T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-29T08:29:56Z
+  at: 2026-12-30T09:13:49Z
 type: Context
 kind: Hub
 agent:
@@ -75,6 +75,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-30 | [Execution-service direction: the Architect's approval](./architect-approval-2026-12-30-execution-service.md) | Given first-hand in the question dialog of the alignment session: six changed pages approved as `active`, Candidate marks kept; the execution service is Core's own executor made persistent |
 | 2026-12-30 | [Execution service, custody and extraction as remediation: the disposition](./architect-disposition-2026-12-30-execution-service.md) | Given by the Architect, with the Navigator and the Custodian, relayed in full by the Custodian Lab dispatcher; direction: a persistent execution service, read-only custody first, Core's CLI as a consumer, extraction as remediation; approves no page and commissions no service |
 | 2026-12-29 | [Retirement order, compatibility and reachability: the Architect's clarifications](./architect-clarifications-2026-12-29-retirement-compatibility-reachability.md) | Given first-hand in the question dialog of a local session, on wording prepared from an engineering handover; direction, approving no page and commissioning no work |
 | 2026-12-28 | [Executing a lifecycle's transition actions in Core: the Operator's rulings](./operator-rulings-2026-12-28-core-transition-actions.md) | Given first-hand in Core's implementing session while it built Core pull request 8680, recorded there as four Decision Moments: `land` executed at consolidation, actions before the record with partial evidence kept, `emit` refused by name, the pre-target record accepted as interim; the Architect confirmed rulings 1 to 3 as worded and ruling 4 as the option chosen. SA-1 and SA-3 stay open |
