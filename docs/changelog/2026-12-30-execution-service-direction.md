@@ -38,6 +38,11 @@ related:
   [system context](../architecture/system-context.md) and the
   [roadmap](../plans/roadmap.md), where earlier text excluded a new service or
   drew Core and its command line as one.
+- **Not verified:** the quotations from
+  [discussion #20](https://github.com/orgs/open-kitty/discussions/20) rest on
+  the authoring session's reading. Review could not open the discussion; part
+  of what they say is corroborated by Spec Kitty Events issue 455 and the
+  relayed local assessment.
 - **Research kept as written:** Operation Left Luggage carries notes that say
   which of its recommendations are superseded.
 - **Evidence added:** the
