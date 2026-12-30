@@ -454,6 +454,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2026-12-30 Definition-driven execution: 17 runs', 'changelog/2026-12-30-definition-driven-execution-demonstration'),
     page('2026-12-30 Operation Groundhog Day: research added', 'changelog/2026-12-30-operation-groundhog-day'),
     page('2026-12-30 Execution-service direction reconciled', 'changelog/2026-12-30-execution-service-direction'),
     page('2026-12-29 Engineering handover reconciled', 'changelog/2026-12-29-engineering-handover-reconciled'),
