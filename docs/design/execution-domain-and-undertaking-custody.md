@@ -108,7 +108,8 @@ work and the operational decision on transitions
 ([who owns what](../architecture/logical-architecture.md#who-owns-what-in-the-ecosystem);
 [ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md)).
 The first reading keeps that allocation. The second would need a decision
-that changes it.
+that changes it. This is ES-9 on the
+[worklist](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
 
 ### Extraction as remediation
 
@@ -261,11 +262,19 @@ design has to say:
 
 ### A contrary view, kept
 
-The [local assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md) shares the first increment and differs on
-execution. It advises leaving execution in Core until its rules no longer
-depend on the command line, the current directory and the process, and moving
-the CLI behind a service only for a consumer that needs it. The direction does
-not make either a condition. The obstacle it measured is real all the same: it
+The [local assessment](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md) shares the first increment and differs in
+two ways.
+
+- **Execution.** It advises leaving execution in Core until its rules no
+  longer depend on the command line, the current directory and the process,
+  and moving the CLI behind a service "only for a reason other than speed": a
+  shared host, or work that must outlive the command.
+- **The CLI's own reads.** It has the CLI call the custody code directly, in
+  process: "The CLI's own reads must keep working with no service running."
+
+The direction makes neither a condition: the CLI is a consumer of the
+contract. The second point remains a real question about offline work, held
+under ES-3 and ES-8 on the worklist. The obstacle it measured is real all the same: it
 is what step 2 of [extraction](#extraction-as-remediation), an explicit
 execution context, has to remove, capability by capability.
 
@@ -297,6 +306,8 @@ As the research sketches it:
   or workspace-local state), *safe* (no dot segments, no symlinks, no
   credential names) and *kinded* by the recorded definition, never by a
   list of file kinds;
+- a read is optionally at a revision, which the test below needs; whether
+  listing an artefact's revisions belongs to this increment is open (ES-4);
 - every answer carries its revision and its source;
 - an unknown undertaking, an artefact that is not eligible, one that is
   not held and a place that cannot be reached each get a refusal with its
@@ -334,13 +345,13 @@ keeps operational facts, not the material the work produced.
 
 | It asks for | Bears on |
 |---|---|
-| "an HTTP contract we can pin", with its own launch contract. Any of the homes offered will do; a read-only capability, in Events or as a separate published service, comes first. | How the capability is offered; ES-3 |
+| "an HTTP contract we can pin", with its own launch contract. Any of the homes offered will do; a read-only capability, in Events or as a separate published service, comes first. Events is ruled out by its own scope, as above. | How the capability is offered; ES-3 |
 | To name an undertaking and an artefact and have the service find the material. The interface reads no tracking files from disk. | Custody's index by identity |
 | A list per undertaking: identifier, kind, media type, size, content hash and revision | The listing |
 | One artefact's content, optionally at a revision, as bytes with a media type | Reading |
 | An artefact's revisions, with time and the event or commit that produced each, so that reviewers see a document "as it was when a phase was reviewed" | Revision semantics; ES-4 |
 | The same token, handshake and health checks as Mission Status, and a jar that works on macOS | Deployment; ES-1 and ES-3 |
-| Read-only access. #455 adds caps on size, and distinct refusals for not found, not text, too large, refused path and secret name. | Refusals |
+| Read-only access. #455 adds caps on size, and distinct refusals for not found, not text, too large, refused path and secret name. #455 asks for decoded text and the later requirements for bytes; which the contract offers is open. | Refusals; reading |
 
 A shared library "alone wouldn't help": it would still have to know the storage
 layout. This bears on
@@ -371,7 +382,8 @@ the research found.
 
 What the direction leaves to design (language, repository, topology, revision
 semantics, identity, freshness and concurrency, the order of extraction, how
-far work depends on the service) is on the worklist, under
+far work depends on the service, and whether it is Core's executor or a
+component beside Core) is on the worklist, under
 [the execution service](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
 
 The research's remaining questions to the Architect:
