@@ -14,19 +14,22 @@ related:
 # Operation Groundhog Day: reusable engineering environments
 
 *Research evidence and advice, 30 December 2026. It decides nothing. No
-workflow, environment or infrastructure was changed.*
+workflow was changed. The Operator approved the setup script repair the same day.*
+
+*Corrected on 30 December: the first version called network failures in CI rare
+and recommended a mirror script that had passed by luck. Both are fixed below.*
 
 ## Conclusion
 
-**Do not build a shared image. Repair the cloud setup script, which is
-broken today.**
+**Do not build a shared image. Repair the cloud setup script, and stop CI from
+depending on Maven Central directly.**
 
 | | GitHub CI | Cloud agent sessions |
 | --- | --- | --- |
-| Main cost | Waiting for a runner, then the tests | Failures caused by an incomplete environment |
+| Main cost | Waiting for a runner, then the tests; runs broken by Maven Central | Failures caused by an incomplete environment |
 | Provisioning | About 5% of runner time; caches work | About 40 seconds, once per snapshot |
 | Shared image | Slower than what it would replace | Cannot be used as the base |
-| Do next | Fetch less Git history in Core; use the Maven mirror where it is missing | Three repairs to the setup script |
+| Do next | Use the Maven mirror, with retries, in Events and Core; then fetch less Git history | Three repairs to the setup script |
 
 The smallest useful increment is [below](#recommended-increment). It needs one
 edit to one environment setting and a matching correction to Core's guide.
@@ -90,14 +93,27 @@ comes from GitHub or from the session's proxy was not established.
 
 ### Failures caused by the network
 
-- **In CI they are rare in this sample.** Of 172 failed jobs, two failed on a 429: Core's
-  nightly acceptance job (Maven Central) and one Charter diagram check
-  (`raw.githubusercontent.com`). Ten more were SonarCloud scan failures. The
-  one read in full was a SonarCloud server error, and that report never blocks a merge.
-- **They were worse in Events.** Its
-  [issue 363](https://github.com/open-kitty/spec-kitty-events/issues/363)
-  lists five runs stopped by Maven Central. Keeping more in the Gradle cache
-  was the fix, and none recurred in this sample.
+The first count covered 172 recent failed jobs and missed runs that were re-run
+until they passed. A wider search covered 3,795 failed runs since 2 October,
+plus 76 that passed only after a re-run.
+
+| Source | Runs broken | Detail |
+| --- | --- | --- |
+| Maven Central | **28** | 18 in Events, 8 in Core, 2 in Charter, from 15 November to 30 December. 32 of the 33 failed jobs got a 429, one a 403 |
+| Ubuntu and Microsoft package servers | 18 | 11 of them in one outage on 11 November |
+| GitHub downloads | a few | Release files and one raw file |
+| PyPI and npm | none found | See the limits of this count below |
+
+- **Events suffers most.** Nine of its 28 runs that passed only on a re-run
+  had first failed on Maven Central.
+- **Core's eight failures ask for the same file,** the version list of
+  Cucumber's `query` library. Two Cucumber formatters declare it as a version
+  range, so Gradle asks for the list again when its cached copy is stale.
+- **Charter's build already names the mirror.**
+- **This is an undercount.** For Core, only part of the failed jobs in test and
+  gate steps were read. Lists of passed runs are capped by GitHub, and a retry
+  that succeeded inside a job leaves no failure. Slow downloads were not counted.
+
 - **Nightly failures are mostly something else.** Of the last 14 nightly runs,
   11 were red. A search of their acceptance and service jobs found a network
   error in one.
@@ -136,7 +152,7 @@ size and evictions are unknown.
 | Shared build image | **No:** see section 4 | Not possible as the base |
 | Caches that persist between sessions | GitHub's cache already does this | The snapshot does this, for about two days |
 | Published service binaries | In use, pinned and verified | In use once the script is repaired |
-| Shared repository proxy | Not warranted: Google's public mirror already covers the 429s | Same |
+| Shared repository proxy | Not warranted yet: try Google's public mirror with retries first | Same |
 | Execution on Catlena (Project LANTERN) | Never as a runner for these public repositories | A useful way to test before pushing, not a provisioning fix |
 
 - **Proxy.** It would need hosting, access control and upkeep, and it would
@@ -186,8 +202,8 @@ minutes to install.
 
 1. **Fetch the services.** Remove `make sync-packs`, and keep the steps
    independent so that one failure cannot hide the next.
-2. **Use a mirror script that works for Events.** Put the mirror first, but
-   leave Gradle's plugin descriptors to the portal.
+2. **Use a mirror script that works for Events.** Put the mirror first, leave
+   Spring's plugin descriptors to the portal, and retry refused downloads.
 3. **Refresh the environment in each session.** Run
    `uv sync --frozen --all-extras` before testing. When nothing changed it takes
    well under a second. This is an instruction, not a new mechanism.
@@ -196,21 +212,33 @@ The same outdated command is in Core's
 [cloud environment guide](https://github.com/open-kitty/spec-kitty/blob/e9ec52eeff/docs/development/how-to/cloud-environment-setup.md)
 (lines 202 to 206 and 299), so correct both together.
 
-**The mirror change was tested on Events:**
+**The mirror change was tested on Events.** Maven Central refused 2 of 6 plain
+requests from this session, so one passing build proves little:
 
 | Mirror script | Result |
 | --- | --- |
 | The environment's current one | Fails after 31 s: 429 from Maven Central |
 | The one in Charter's cloud guide | Fails: Events pins the portal's copy of a plugin descriptor, and the mirror's copy differs |
-| Mirror first, plugin descriptors from the portal | Builds. All downloads pass checksum verification |
+| Mirror first, all plugin descriptors from the portal | Built once, then failed twice on a 429: the portal redirects to Maven Central |
+| Mirror first, only Spring's descriptors from the portal | Three of three cold builds were configured, with **no request to Maven Central** |
+| The same, leaving alone a build that names the mirror itself, with five tries | Cold builds of Events and Charter were configured, again with no request to Maven Central. **Approved and saved** |
 
-The change to Charter's documented script is one filter on the mirror:
+The change to Charter's documented script is one filter on the mirror, plus retries:
 
 ```groovy
 def m = repos.maven {
     url = mirror; name = 'CentralMirror'
-    content { excludeModuleByRegex('.*', '.*\\.gradle\\.plugin') }
+    content { excludeModuleByRegex('(io\\.spring|org\\.springframework).*', '.*\\.gradle\\.plugin') }
 }
+```
+
+The tries are two lines in `~/.gradle/gradle.properties`. The property is
+`max.tentatives`: Gradle ignores `max.retries`, which an earlier version of this
+record and of the script used.
+
+```properties
+systemProp.org.gradle.internal.repository.max.tentatives=5
+systemProp.org.gradle.internal.repository.initial.backoff=2000
 ```
 
 **Optional: also download the Events dependencies in the setup script.** The
@@ -221,21 +249,23 @@ step: it had not finished after about five minutes here.
 
 ### GitHub CI: two small, separate changes
 
-1. **Fetch history without old file contents in Core's comparison jobs**
+1. **Use the Maven mirror in Events and in Core's `acceptance-jvm`, with
+   retries,** as
+   [Charter's ADR-0079](https://github.com/open-kitty/spec-kitty-charter/blob/b4d475cf81/docs/adr/0079-dependencies-resolve-through-a-maven-central-mirror.md)
+   did. Keep strict checksum verification, and expect the Spring descriptor
+   difference above. Pinning Cucumber's `query` library to one version removes
+   the request that fails in Core: tested, from 72 requests to Maven Central to
+   none. Proposed in Core pull request 8728 and Events pull request 482.
+2. **Fetch history without old file contents in Core's comparison jobs**
    (`filter: blob:none`). Start with the shard matrix, the Packs change check, the
    prose scan and the diff-cover job. In this session a clone took 14 seconds
    that way against 27 in full. The first of these jobs holds up all test
    shards. Leave the test shards alone at first: some read old commits and
    would download the missing contents one request at a time.
-2. **Use the Maven mirror in Events and in Core's `acceptance-jvm`,** as
-   [Charter's ADR-0079](https://github.com/open-kitty/spec-kitty-charter/blob/b4d475cf81/docs/adr/0079-dependencies-resolve-through-a-maven-central-mirror.md)
-   did. Keep strict checksum verification, and expect the plugin descriptor
-   difference above.
-
-**Expected gain: modest.** The four comparison jobs spend about 35 minutes of the
+**Expected gain.** The mirror addresses the largest cause of network failures
+found here. The history filter is modest: the four comparison jobs spend about 35 minutes of the
 2,165 on checkout, so halving that saves about 1% of Core's runner time. The
 useful part is the shorter wait before tests start, about 10 seconds or more.
-The mirror buys reliability, not speed.
 
 ### Not recommended now
 
@@ -264,9 +294,10 @@ The mirror buys reliability, not speed.
 - **Step names decided the categories,** so some steps may be misplaced.
 - **Cloud results come from one session.** Most build timings are single runs. The
   429s depend on shared addresses and may not occur every time.
-- **The repaired script was not run as a whole.** Its parts were tested
-  separately, on scratch copies, up to compiling the Events tests. The tests
-  themselves were not run.
+- **The repaired script ran as a whole** in a clean home folder (exit 0, 15 s),
+  with Java and the CLI already installed. No fresh session has used it yet.
+- **The final mirror version was tested up to configuring the Events build,**
+  not compiling it. The Events tests were not run.
 - **The history filter was not tested on a GitHub runner.**
 - **The sessions working on releases and landings were not consulted,** to
   leave the critical path alone. The CI session's published reports were used.
