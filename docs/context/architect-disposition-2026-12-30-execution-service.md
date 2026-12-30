@@ -232,8 +232,9 @@ The recording session's reading, not a ruling.
   Wayfinder records them and tracks nothing for them.
 
 "CATLENA_KITTY" is the designation of the Operator's local agent session
-working on Core. The two assessments the text refers to are cited where they
-are used, with what was and was not read.
+working on Core. Its assessment is kept as
+[research evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/execution-service-assessment-2026-12/README.md);
+the cloud assessment is cited from the design article.
 
 The design it bears on is
 [execution domain decomposition and undertaking custody](../design/execution-domain-and-undertaking-custody.md);
