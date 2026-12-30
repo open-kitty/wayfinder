@@ -1,11 +1,11 @@
 ---
 title: "Candidate design: execution domain decomposition and undertaking custody"
-description: "A candidate split of work execution, refined by the #180 research: custody of authored material sits within work context, keyed to the Undertaking. Decides nothing."
+description: "A candidate design for a persistent execution service: execution and undertaking custody kept distinct, read-only custody first, Core's CLI as a consumer. Decides nothing."
 doc_status: active
 verified:
   by: human:stijn-dejongh
   at: 2026-12-28T09:27:36Z
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [design-studio, candidate, custody, execution, work-context, undertaking]
@@ -22,6 +22,8 @@ related:
   - context/architect-approval-2026-12-28-design-studio
   - context/architect-reapproval-2026-12-28-design-article-refinement
   - context/architect-answers-2026-12-28-left-luggage
+  - context/architect-disposition-2026-12-30-execution-service
+  - context/architect-clarifications-2026-12-29-retirement-compatibility-reachability
   - architecture/domain/information-ownership
 feedback:
   comments:
@@ -33,23 +35,22 @@ feedback:
 *Architecture: design studio; logical decomposition. Candidate.*
 
 > [!IMPORTANT]
-> **Candidate design, not accepted architecture.** This article presents a
-> direction that was endorsed on 28 December 2026 *for further design only*
-> ([wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180)). It
-> allocates nothing to a component, commissions no implementation and
-> decides nothing. The accepted architecture is in the
+> **Candidate design, not accepted architecture.** The Architect has set a
+> direction for this design
+> ([30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md)).
+> The design itself is a candidate: it allocates nothing to a component,
+> commissions no implementation and is no prerequisite of a release or of the
+> current Core cutover. The accepted architecture is in the
 > [logical architecture](../architecture/logical-architecture.md) and
 > [placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md).
 
 > [!NOTE]
-> **Revised to the research, 28 December 2026.** This article now presents
-> the candidate as refined by
+> **Revised on 30 December 2026.** The earlier version recommended a verb in
+> Core's command line as the first step. That sequence is superseded; what
+> it said is kept under
+> [the superseded sequence](#the-superseded-sequence). The research behind it,
 > [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md),
-> the research commissioned on wayfinder#180, with the Architect's
-> [answers of 28 December 2026](../context/architect-answers-2026-12-28-left-luggage.md)
-> to four of its questions. The research is evidence, not direction; what
-> the answers settle is marked as such. Everything else here stays a
-> candidate.
+> stays as evidence.
 
 **Discuss this design** in
 [its discussion](https://github.com/orgs/open-kitty/discussions/20), in the
@@ -67,46 +68,103 @@ responsibilities that today resolve the Target, Contribution and
 Coordination destinations, execution workspaces and artefact locations be
 divided?
 
-## Why now
+## What has which standing
 
-A real consumer needs it.
-[spec-kitty-events#455](https://github.com/open-kitty/spec-kitty-events/issues/455)
-describes a desktop app and a loopback dashboard that show a Mission's
-specification, plan, tasks and reviews in a read-only viewer. The Events
-13 cut removed the read service's artefact routes, deliberately: they
-serve no record of the status log. A user interface that may read only
-through published contracts now has no way to show those documents. The
-consumer accepts any home for the capability.
+| Standing | What | Where |
+|---|---|---|
+| **Intended architecture** | A persistent operational execution service. Execution and undertaking custody are distinguished responsibilities. Core's CLI is a consumer of the service. | [The direction](#the-direction) |
+| **Preferred direction** | Extract responsibilities step by step, rather than repair the incumbent first. Favoured "where practical". | [Extraction as remediation](#extraction-as-remediation) |
+| **Proposed first increment** | A read-only custody capability. Endorsed as sensible; not commissioned. | [The first increment](#the-first-increment) |
+| **Remaining design choices** | Language, repository, topology, revision semantics, identity, and what follows from them. | [Open questions](#open-questions) |
+| **Empirical evidence** | What was measured or read in today's software. | [Evidence](#evidence) |
 
-*Evidence, not direction.* This shows a needed capability. It is not a
-reason to give Events back its knowledge of Core's file system: the record
-keeps operational facts, not the material the work produced
-([logical architecture](../architecture/logical-architecture.md#the-responsibilities),
-*Operational record*).
+## The direction
+
+**Decided** in direction by the Architect
+([disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md),
+section 2):
+
+- "The intended direction remains a persistent operational execution service,
+  with clearly distinguished execution and undertaking custody
+  responsibilities."
+- "Core's CLI is itself an intended consumer of the execution service."
+- The need does not wait for another external consumer. "Our existing human,
+  agent and harness interactions already establish a need for operational
+  execution capabilities." Ocelle Studio "supplies additional consumer
+  requirements rather than the sole justification".
+- Custody need not be embedded in the incumbent CLI first.
+
+**Candidate**, this page's reading: the direction says where the capability is
+offered, not who holds which decision. The operational decision stays with
+operational coordination, today Core
+([transition authority](../architecture/domain/operational-coordination.md#transition-authority)).
+Charter still supplies definitions and governance, and Events still records
+facts and owns their persistence. The service takes over neither.
+
+### Extraction as remediation
+
+**Decided** in direction (the same disposition, section 3): the disposition favours
+"untangling the architecture through the incremental extraction of coherent
+capabilities" over untangling all of it first, "where practical". For each
+capability:
+
+1. Name the responsibility, and the guarantees that go with it.
+2. Give it an explicit execution context and a contract. Nothing is inferred
+   from the directory a command ran in or from what the process did before.
+3. Move its consumers to the contract, Core's CLI among them.
+4. Retire the path it displaces, in the
+   [order the Architect clarified](../context/architect-clarifications-2026-12-29-retirement-compatibility-reachability.md#1-retirement-order):
+   what competes for authority goes before the transfer or together with it.
+
+"Extract responsibilities, not merely code." Two ways to get it wrong are
+named: reproducing "incumbent implementation assumptions inside a service",
+and an "extensive preliminary renovation of machinery we intend to retire".
+Integrity checks, freshness guarantees and concurrency semantics are kept.
+Independent fixes in Core stay worthwhile whatever happens to the service
+([Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725)).
 
 ## The candidate decomposition
 
 **Candidate.** A logical decomposition to validate. Each part is a
-responsibility, not a service, a process or a repository.
+responsibility, not a service, a process or a repository. The execution
+service would offer the capabilities inside the box; whether as one
+deployable or several is open.
 
 ```mermaid
 flowchart LR
-  consumer["Consumers<br/>(dashboard, desktop app, agents)"]
+  subgraph consumers["Consumers"]
+    cli["Core's CLI"]
+    ah["People, agents<br/>and harnesses"]
+    os["Ocelle Studio and<br/>other interfaces"]
+  end
   subgraph execution["Execution domain (candidate)"]
-    oc["Operational coordination<br/>interpret lifecycles, evaluate guards,<br/>decide progression"]
-    ec["Execution capabilities"]
-    ha["Harness adaptation"]
+    subgraph ox["Operational execution"]
+      oc["Operational coordination<br/>interpret lifecycles, evaluate guards,<br/>decide progression"]
+      ec["Execution capabilities"]
+      ha["Harness adaptation"]
+    end
     subgraph wc["Work context (Decided seat)"]
-      wi["Workspace infrastructure<br/>execution locations;<br/>file system and Git primitives"]
       uc["Undertaking custody<br/>index from identity to authored material;<br/>what is held; Git effects"]
+      wi["Workspace infrastructure<br/>execution locations;<br/>file system and Git primitives"]
     end
   end
-  consumer -- "read-only list and read" --> uc
-  oc -. "facts are authoritative; custody holds documents" .-> uc
-  ec --> wi
+  charter["Charter<br/>definitions and governance"]
+  events["Events<br/>facts and their persistence"]
+  ah --> cli
+  cli -- "operate" --> oc
+  ah -- "operate" --> oc
+  cli -- "list and read" --> uc
+  os -- "list and read" --> uc
+  oc --> ec
   ha --> ec
+  ec --> wi
   uc -- "uses primitives" --> wi
+  charter -- "supplies definitions" --> oc
+  oc -- "decided facts" --> events
 ```
+
+*Arrows are collaborations, not calls or transports. Consumers read status
+and history from Events, not through custody; that arrow is left out.*
 
 1. **Operational coordination**: interprets lifecycles, evaluates guards
    and decides progression.
@@ -137,13 +195,13 @@ first three; the last two remain the research's proposals.
 | R4 | Custody's Git effects are not workspace infrastructure's. A commit on a declared ref is at once the revision, the durability and the handing-in: custody's effect. Workspace infrastructure supplies the primitives; custody decides what is kept and where it is published. | **Candidate**, the research's proposal. |
 | R5 | Read and list first; publication is the hard part and stays open. A read-only first slice leaves Core's commit router as the custodian of writes, acceptable for a slice that only reads and not as an end state. Concurrent authorship of one document (#163) is the strongest reason to stay read-only. | **Candidate**, the research's proposal. Whether custody later ingests what performers write, or performers write through custody, is open (Q6). |
 
-**The opposed view, kept beside them.** The research's opposed review holds
+**The opposed view, kept beside them.** The research's opposed review held
 that no new logical capability is needed until there is a write path or a
 second consumer: "responsibilities must earn their existence through the
-work they perform". The research agrees that the first slice does not need
-one. R1 and its confirmation are consistent with that view: custody is read
-as a grouping within a concern that already exists, not as a new
-responsibility.
+work they perform". The direction of 30 December settles the condition:
+Core's own CLI is a consumer, and no further external one has to be shown.
+What stays useful is the warning behind the dissent. R1 still holds: custody
+is a grouping within a concern that already exists, not a new domain.
 
 ## How it reads against the accepted architecture
 
@@ -167,34 +225,48 @@ distinct from the recording and preservation of operational facts; their
 precise allocation is a matter for solution design
 ([placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability)).
 
-## Interaction
+## How consumers reach it
 
-**Candidate.** A documented command line with machine-readable output, and
-an HTTP API. The compositions compared:
+**Candidate.** One implementation of each responsibility, offered through a
+published contract. Core's CLI, like any other consumer, uses the contract. It
+keeps no second authoritative implementation behind it.
 
-- **(A)** the command line and the HTTP API are both adapters over one
-  in-process domain service;
-- **(B)** the command line consumes the service through its HTTP client;
-- **(D)** a command-line verb with `--json` only: (A) without its HTTP
-  adapter.
+Wrapping today's CLI in HTTP is not this design. In the resident-process
+experiment, `next` failed because Core registers its commands according to the
+first invocation the process meets. The disposition concludes that such a
+wrapper "would not constitute a meaningful architectural extraction".
 
-The research finds (A) suits three of the four situations it compared, and
-(B) gains only as a hosted shared service, which is not commissioned. It
-proposes (D) as the first step, with the HTTP adapter when spec-kitty-events#455
-integrates. It excludes a fourth, (C), consumers reading Git at a ref under a
-documented layout: every consumer would re-implement Core's layout, the
-knowledge Events was made to give up.
+A persistent service has costs that a command run on its own does not. A
+design has to say:
 
-**Open.** The composition and surface of the first slice are, in the
-Architect's words, "Undecided yet, pending investigation results,
-trade-off, and discussion" on
-[discussion #20](https://github.com/orgs/open-kitty/discussions/20) (Q5).
+- how it is started and found, and what works offline;
+- what it may keep between requests, and what it checks again immediately
+  before a change;
+- how concurrent operations are kept correct;
+- how work goes on without compulsory mediation, and without a second
+  authority.
 
-## The first consumer slice
+### The superseded sequence
 
-**Candidate, for later design.** List the eligible artefacts of an
-undertaking by its identity, and read their content, read-only, refusing
-safely. As the research sketches it:
+*Kept as history, not as advice.* Left Luggage compared four compositions:
+
+| | Composition | What the research said | Now |
+|---|---|---|---|
+| A | The CLI and an HTTP API as adapters over one in-process domain service | Suits three of the four situations compared | Not required as a first stage |
+| B | The CLI consumes the service through its HTTP client | Gains only as a hosted shared service | Nearest to the direction, which makes the CLI a consumer. The transport is not decided |
+| C | Consumers read Git at a ref under a documented layout | Excluded: every consumer would re-implement Core's layout | Still excluded |
+| D | A CLI verb with `--json` only | Recommended as the first step | Superseded as the required first step |
+
+Its findings on B are not refuted. A caller that must start a service, with
+its ports, tokens and lifecycle, is a real cost for local and offline work,
+and is now a question the design has to answer.
+
+## The first increment
+
+**Candidate, for later design.** A read-only custody capability: list the
+eligible artefacts of an undertaking by its identity, and read their content,
+refusing safely. The disposition endorses it as "a sensible first increment".
+As the research sketches it:
 
 - `list` and `read` by undertaking identity, addressed by `mission_id`
   today, with refs issued by the listing and never host paths;
@@ -210,6 +282,35 @@ safely. As the research sketches it:
 Whether a non-eligible name may be answered as absent, as Events did, is
 open (Q8).
 
+By the steps of [extraction](#extraction-as-remediation), the increment is
+complete when Core's CLI reads through the same contract and the paths it
+displaces are retired, not when an endpoint exists beside them.
+
+### What consumers have asked for
+
+*Evidence of need, not a specification.*
+
+[spec-kitty-events#455](https://github.com/open-kitty/spec-kitty-events/issues/455)
+describes a desktop app and a loopback dashboard whose users open a Mission's
+specification, plan, tasks and reviews in a read-only viewer. The Events 13
+cut removed the routes they used, deliberately: Events keeps operational
+facts, not the material the work produced. The request asks for:
+
+- a flat, capped list of a Mission's eligible files, with path, kind, size,
+  modified time and whether each is readable;
+- the text of one file, with a distinct refusal for not found, not text, too
+  large, refused path and secret name;
+- read-only access on the local machine, behind the same guards as the rest
+  of the service: no writes, no locks, nothing executed;
+- any home for it: "a separate route group, a sibling service, or a
+  documented `--json` CLI verb".
+
+The disposition names **Ocelle Studio** as the consumer whose
+interoperability needs the first increment addresses. Its own statement of
+requirements, and its offer to evaluate a candidate contract, are in the
+Operator's local assessment, which this page has not read. They are to be
+added from that source.
+
 ## Hypotheses
 
 Each is a claim the design depends on, with what would refute it and what
@@ -220,11 +321,17 @@ the research found.
 | Consumers can be served by undertaking identity alone, without knowing where material is kept. | A consumer needs a path, a branch or a workspace to find what it shows. | Holds only with a recorded identity index that does not depend on the checked-out branch; Core today finds Missions by walking the working tree. |
 | Custody can answer without asking coordination what the work's standing is. | Eligibility of an artefact turns out to depend on progression. | Eligibility comes from the recorded definition; not tested against progression. |
 | One custody serves Missions, Governed Operations and other arrangements. | An arrangement's material cannot be listed without arrangement-specific rules. | Governed Operations are in scope (Q2); their Op records are not in the first slice, and where they belong is open (Q9). |
+| Core's CLI can be served through the same contract as any other consumer. *Added 30 December 2026.* | The CLI needs a path, a shortcut or a decision that the contract does not offer, so a second authoritative implementation stays. | Not tested. The resident-process experiment kept Core's command layer, and `next` failed in it. |
 | Workspace infrastructure can be shared by custody and execution without either owning the other. | Custody needs to create or retire workspaces to answer. | Consistent with R4: primitives below, effects with custody. |
 
 ## Open questions
 
-The research's remaining questions to the Architect, not answered:
+What the direction leaves to design (language, repository, topology, revision
+semantics, identity, freshness and concurrency, the order of extraction, how
+far work depends on the service) is on the worklist, under
+[the execution service](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
+
+The research's remaining questions to the Architect:
 
 - **Q4.** Does "file-based" mean committed objects at declared refs, with
   identity independent of the checked-out branch, or working-tree files?
@@ -236,8 +343,9 @@ The research's remaining questions to the Architect, not answered:
   absent?
 - **Q9.** Are review narratives, matrices and tracer files custody
   documents or Events facts, and where do Op records belong?
-- **Q5**, the composition of the first slice, continues on
-  [discussion #20](https://github.com/orgs/open-kitty/discussions/20).
+- **Q5**, the composition of the first slice, is settled in part by the
+  direction: not in Core's CLI first, and the CLI is a consumer. The rest
+  continues on [discussion #20](https://github.com/orgs/open-kitty/discussions/20).
 
 They are on the worklist, under the
 [questions left by Operation Left Luggage](../plans/open-decisions.md#questions-left-by-operation-left-luggage).
@@ -256,14 +364,38 @@ Also open:
 - ADR-0009 recommends realising a capability first with an agent, guidance
   and existing tools. What would that first realisation of the slice be?
 
+## Evidence
+
+*Observations about today's software, not intended architecture.*
+
+| Observation | Source and limits |
+|---|---|
+| Repeated commands ran about five to six times faster in a resident process, with about 1 ms of local HTTP transport. `next` failed, because command registration depends on the process's first invocation. | The Operator's local assessment, as the [disposition](../context/architect-disposition-2026-12-30-execution-service.md) reports it (section 1); not read here. It "does not establish production readiness or concurrent execution correctness". |
+| `setup-plan` took 1.24 s, of which 0.79 s was loading modules. Its two service requests took about 2 ms. It read the recorded definition 10 to 12 times. | [Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725), on `main` at `e9ec52eeff`. One workstation and one small Mission; the split was taken with tracing on. |
+| One git read cache and one definition read for the whole command made `setup-plan` about 4% faster. | The same issue, on the branch of Core pull request 8716. |
+| One `move-task` ran `git worktree list` about 308 times. | The cloud performance investigation, as the disposition reports it (section 7); not read here. |
+| Core has no single way to resolve destinations, and infers identity and the Target from where a command runs. | [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md), Core at `b003da20`. |
+
+The disposition keeps six things apart that a single timing mixes: cold
+process start-up; unnecessary imports; repeated work within an operation;
+repeated reconstruction of context; service communication; and production
+behaviour against test fixtures. *This page's reading:* a persistent process
+mainly saves start-up and import time on repeated commands. It does not by
+itself remove repeated work within an operation, which is addressed at its
+cause.
+
 ## What this is not
 
-Not an implementation, an extraction, a new service or a prerequisite for
-any release. The work commissioned on wayfinder#180 is design and research
-only.
+Not an implementation, not a commission to extract anything, and not a
+prerequisite of any release or of the current Core cutover. The direction is
+set; this design and its first increment are still to be worked out.
 
 ## Sources
 
+- [The disposition of 30 December 2026](../context/architect-disposition-2026-12-30-execution-service.md):
+  the direction, extraction as remediation and the accepted findings.
+- [Core issue 8725](https://github.com/open-kitty/spec-kitty/issues/8725):
+  where the time goes in `setup-plan`, as evidence.
 - [wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180): the
   question and the candidate direction of 28 December 2026.
 - [spec-kitty-events#455](https://github.com/open-kitty/spec-kitty-events/issues/455):

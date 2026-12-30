@@ -6,7 +6,7 @@ doc_status: active
 verified:
   by: human:stijn-dejongh
   at: 2026-12-28T09:27:36Z
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [design-studio, candidate, discussion]
@@ -60,7 +60,9 @@ design article.
 - [Execution domain decomposition and undertaking custody](./execution-domain-and-undertaking-custody.md):
   a candidate split of how work is executed, in which undertaking custody,
   within the work-context concern, indexes an Undertaking's authored working
-  material and lets consumers read it. Refined by the research of
+  material and lets consumers read it. Since 30 December 2026 it follows the
+  direction of a persistent execution service with Core's CLI as a consumer.
+  Refined by the research of
   [Operation Left Luggage](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-left-luggage-2026-12/README.md). From
   [wayfinder#180](https://github.com/open-kitty/wayfinder/issues/180);
   [discussion #20](https://github.com/orgs/open-kitty/discussions/20).

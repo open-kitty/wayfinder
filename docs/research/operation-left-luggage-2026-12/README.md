@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Operation Left Luggage, December 2026
 description: "Where Core main at b003da20 resolves destinations, workspaces and an undertaking's material, where it moves, which defects trace to it, and how the custody candidate holds up."
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, left-luggage, custody, placement, workspace, core]
@@ -66,6 +66,13 @@ means for the candidate decomposition of 28 December
   identity on a protected Target, and one list-and-read verb with `--json`.
   That verb is composition A without its HTTP adapter; B gains only as a
   hosted shared service, which is not commissioned.
+
+> [!NOTE]
+> **Superseded in part, 30 December 2026.** The last point's sequence, a
+> verb in Core's CLI first, is no longer the preferred direction, and the
+> dissent's condition of a second consumer is not required
+> ([source record](../../context/architect-disposition-2026-12-30-execution-service.md)).
+> The findings stand as evidence at their pin. The text is kept as written.
 
 ## Contents
 

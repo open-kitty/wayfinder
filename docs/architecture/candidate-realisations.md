@@ -2,7 +2,7 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 verified:
   by: human:stijn-dejongh
   at: 2026-12-29T14:52:30Z
@@ -21,6 +21,7 @@ related:
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition
   - context/architect-disposition-2026-12-19-provisioning-and-product-composition-answers
   - context/architect-answers-2026-12-21-keystone-reconciliation
+  - context/architect-disposition-2026-12-30-execution-service
 sidebar:
   order: 8
 ---
@@ -171,6 +172,10 @@ state-transition management is later extracted from Core, prefer a
 dedicated operational module. This is not a decision to create another
 service." The full allocation, and what is ruled out, is on
 [operational coordination](./domain/operational-coordination.md#transition-authority).
+*Since 30 December 2026* a persistent operational execution service is the
+intended direction, with Core's CLI as one of its consumers
+([design article](../design/execution-domain-and-undertaking-custody.md);
+[source record](../context/architect-disposition-2026-12-30-execution-service.md)).
 
 That the interpreter is the mechanism stays a candidate realisation.
 *Since 21 December 2026*, for Core's executor only, a non-preconfigured,

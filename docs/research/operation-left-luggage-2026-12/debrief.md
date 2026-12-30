@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Operation Left Luggage: the debrief"
 description: "Debrief: how Core at b003da20 resolves destinations, workspaces and artefact locations, where an undertaking's material moves, and what that means for the custody candidate."
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-30T00:00:00Z
 type: Context
 kind: Explanation
 tags: [research, left-luggage, custody, placement, workspace, core, events]
@@ -521,6 +521,19 @@ definition by construction.
   417's registration questions. The dashboard's security record (§9.3)
   argues for not exposing HTTP before a consumer needs it.
 
+> [!NOTE]
+> **Superseded in part, 30 December 2026.** The Recommendation above, a CLI
+> verb first and composition B only once a hosted shared custodian is needed,
+> no longer states the preferred direction. The Architect does not accept "a
+> requirement to embed this capability within the incumbent CLI architecture
+> first", and names Core's CLI as "itself an intended consumer of the
+> execution service"
+> ([source record](../../context/architect-disposition-2026-12-30-execution-service.md)).
+> The comparison and its findings stay as evidence: what B costs offline and
+> locally is now something the service's design has to answer. The text is
+> kept as written. The current design is
+> [the design article](../../design/execution-domain-and-undertaking-custody.md).
+
 ### 8.1 Which records need shared custody, and which stay native
 
 [I] L4 §5 classifies each kind found in Core. In short:
@@ -605,6 +618,10 @@ opportunity without a shown consequence is marked as tidiness.
 | LL-9 | **One owner each for `kitty-ops`, `.kittify` and the merge-state directory** in `kernel/project_layout.py`, beside `KITTY_SPECS_DIR` (Switchyard SO-2, less what S1b retires); one atomic write primitive and one frontmatter codec. | none: **tidiness**, to be done inside other work | none |
 | LL-10 | **Report the new defect** that `agent tasks status` reads `mission_type: ""` once a coordination worktree exists. | [O] L3 D5b | — |
 
+*Since 30 December 2026:* LL-4's "first step of composition A" is superseded
+as a sequence, and "not proposed: a new service" below describes this
+research, not the direction ([note in section 8](#8-composition-a-against-composition-b)).
+
 Not proposed: a new service, a new store, a new logical capability for the
 first slice, a topology redesign, removing any refusal that protects
 integrity, removing the review-cycle read fallback (a recorded guarantee), or
@@ -673,7 +690,9 @@ are recorded on the worklist and put to the Architect with this report.
 *Since put:* the Architect answered Q1 to Q3 and left Q5 undecided, on
 28 December 2026
 ([source record](../../context/architect-answers-2026-12-28-left-luggage.md)).
-The text below is kept as written.
+The text below is kept as written. *Since 30 December 2026* the reading given
+under Q5 is superseded
+([note in section 8](#8-composition-a-against-composition-b)).
 
 1. **Q1. New capability or part of work context.** Is undertaking custody a
    new logical responsibility, or the holding part of the Decided
