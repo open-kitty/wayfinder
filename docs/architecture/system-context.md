@@ -122,9 +122,10 @@ In this view it reads as follows:
   persistent operational execution service with Core's command line as one of
   its consumers
   ([source record](../context/architect-disposition-2026-12-30-execution-service.md)).
-  This view still draws Core and its command line as one element, because
-  where the service's boundary falls is
-  [open](../plans/open-decisions.md#the-execution-service-what-the-direction-leaves-to-design).
+  This view still draws Core and its command line as one element. The service
+  is Core's own executor made persistent
+  ([approval](../context/architect-approval-2026-12-30-execution-service.md)),
+  and how this view should show that is not yet drawn.
 - **Product composition and provisioning.** Selecting, combining,
   acquiring, installing and configuring components is a product role, not
   a Core responsibility
