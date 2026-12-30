@@ -5,7 +5,7 @@ doc_status: active
 updated: 2026-12-30T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-29T14:52:30Z
+  at: 2026-12-30T09:13:49Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, intended-architecture]
