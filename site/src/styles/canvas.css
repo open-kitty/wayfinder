@@ -26,6 +26,8 @@
 /* ---- scope ---------------------------------------------------------------- */
 :root:has(.sl-markdown-content > h2#strategic-classification):has(.sl-markdown-content > h2#boundary-verification-and-observable-acceptance) {
   --dk-width-content: 78rem;
+  /* The panels were laid out for 16px text; Open Kitty Design 0.3.0 sets prose at 18px. */
+  --ok-prose-size: 1rem;
 }
 
 .sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) {
