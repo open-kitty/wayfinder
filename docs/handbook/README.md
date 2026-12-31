@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Design handbook
 description: How the Architect and an adviser develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
 doc_status: active
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-31T10:17:46Z
 type: Guide
 kind: Hub
 agent:
@@ -38,8 +38,8 @@ something designed does not become decided by being published.
    to keep during elaboration, and the diagram that relates Objective,
    Undertaking, coordination arrangement, Mission Type, applicable
    governance and fulfilment.
-4. [Design sessions](./design-sessions.md) — the working approach, the
-   question catalogue and the discussion agenda.
+4. [Design sessions](./design-sessions.md) — the working approach, and the
+   retired question catalogue and discussion agenda, kept as history.
 5. [Architectural approach and evolutionary assessment](./evolutionary-assessment.md)
    — from problem domain to deployed service; a capability need not mean new
    software; seven evolutionary alternatives, assessed with attention to bias.
@@ -75,6 +75,6 @@ It does not restate these; it points to them.
 | The seven-step elaboration model and its diagram | [Architectural elaboration](../plans/architectural-elaboration.md) |
 | Scope, authority and architectural views | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | Who approves, and how | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
-| The question catalogue for design sessions | [Design session companion](../plans/design-sessions.md) |
-| The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
+| The question catalogue for design sessions (retired, history) | [Design session companion](../plans/design-sessions.md) |
+| The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the retired [discussion agenda](../plans/discussion-agenda.md); what is open now is on the [worklist](../plans/open-decisions.md) |
 | Where semantic boundaries stand | [Logical architecture](../architecture/logical-architecture.md#semantic-boundaries) |

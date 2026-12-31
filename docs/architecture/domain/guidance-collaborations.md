@@ -2,7 +2,7 @@
 title: Collaborations around ways of working
 description: Seven collaborations around ways of working as semantic contracts with sequence diagrams, failure semantics and guarantees, and seven applicability scenarios.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, collaboration, semantic-contracts, applicability, scenarios, intended-architecture]
@@ -616,7 +616,15 @@ G-K4 below is read with it.
   For work on which binding expectations may bear, the cautious reading is
   to treat it as *not established* and refer it. For light work an asker
   may proceed on the last answer it holds, naming its revision. Which
-  reading holds is governance for the environment.
+  reading holds is governance for the environment. *Since 21 December 2026*
+  (**Decided**, [Keystone D7](../../context/architect-handover-2026-12-21-keystone-consolidated.md#d7--provider-discovery-and-unavailable-governance)):
+  an unavailable provider is reported and never treated as absent, an
+  operation that requires the unavailable input is refused, and unrelated
+  and recovery operations stay usable. "A recorded executable definition may
+  permit progression without a fresh Charter call if no applicable obligation
+  requires one." Whether an answer already held can
+  meet the need is not ruled
+  ([authority and local copies](./charter-domain.md#authority-and-local-copies)).
 - *The asker is interrupted after asking.* Nothing is owed. Asking changed
   nothing.
 - *An attempt is taken over.* The successor asks again: a new attempt and a
@@ -793,13 +801,13 @@ Who sends that notice, and how, is Charter's to decide; Wayfinder
 records only the guarantee that it is given (**Decided**,
 [the Architect's answer 8 of 21 December 2026](../../context/architect-answers-2026-12-21-keystone-reconciliation.md#8-notice-of-an-upstream-revision-is-charters-to-decide)).
 
-*Recipes.* Whether work in flight keeps the recipe revision it began with
-is [open](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
-"At a stated boundary" is where that question would be answered.
-*Since 21 December 2026*, in part: automatic adoption of guidance "does
-not by itself authorise swapping a running undertaking's recorded
-executable definition" (Keystone ruling Q4; see
-[whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)).
+*Recipes.* Work in flight ordinarily keeps the executable definition
+recorded when it was established; only an authorised decision moves it
+(**Decided**,
+[rulings of 21 December 2026](../../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md#2-in-flight-executable-definitions),
+section 2). That a recipe is such a definition is Wayfinder's reading. Who
+may authorise the move is open
+([whether work in flight keeps its definition](../../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)).
 
 *Fails or is interrupted when.* Nobody was told: the next answer carries a
 new reference, and a consumer that compares references notices. The change
@@ -984,8 +992,10 @@ It is walked through on
   force is established by whoever adopts, and X-74 is where they state
   it. The representation, and outcome against procedural obligations in
   particular, are open.
-- Who may add relationships (X-80), with what scope, how they are kept,
-  and what they do to resolution.
+- Who may add relationships (X-80), with what scope, how they are kept, and what
+  they do to resolution. For relationships between packs, that last point is
+  decided
+  ([composing packs](./knowledge-establishment-and-guidance.md#composing-packs)).
 - The grammar of conditions, the identity of a facet, and how
   considerations are carried: candidate mechanisms. The direction is
   decided; none of these is.

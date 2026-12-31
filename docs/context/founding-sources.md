@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -78,6 +78,7 @@ related:
   - context/architect-approvals-2026-12-28-curation-pass
   - context/architect-confirmation-2026-12-28-curation-landing
   - context/architect-answers-2026-12-28-left-luggage
+  - context/architect-direction-2026-12-31-information-outlives-applications
   - context/architect-disposition-2026-12-30-execution-service
   - context/architect-approval-2026-12-30-execution-service
   - context/architect-clarifications-2026-12-29-retirement-compatibility-reachability
@@ -142,7 +143,7 @@ related:
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: The approval act that turns a proposal into ratified knowledge.
   - ref: adr/0002-founding-logical-architecture
-    note: The proposal to ratify the founding baseline.
+    note: The proposal to ratify the founding baseline; withdrawn on 11 December 2026.
 ---
 
 # Source records
@@ -240,7 +241,7 @@ Approving a page or a decision record remains the separate act of
 | [Supporting material for Operation Independent Lives](./architect-notes-2026-12-07-independent-lives-supporting-material.md), 2026-12-07 | The Architect, from a design conversation with an adviser | Five screenshots sent to the same agent session; text transcribed unchanged; two diagrams redrawn to leave out advisers' designations, as the Architect instructed ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md), 2026-12-07 | An adviser; given and adopted by the Architect | Given to the agent session that had reviewed the site's navigation; the adviser's designation replaced by a neutral phrase, marked in place, as the Architect confirmed ([pull request #9](https://github.com/open-kitty/wayfinder/pull/9#issuecomment-7490675457)); text otherwise unchanged |
 | [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md), 2026-12-08 | The Architect | Given to the agent session that carried it out, in two messages; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)); otherwise unchanged except that section titles are headings, the boundaries of section 13 are a list, and the line "Explore neighbouring domains only to the extent necessary…" is set as its own paragraph (the record's note states these). The knowledge-transfer archive given with it is not reproduced: on the Architect's instruction, only pertinent extracted information enters derived pages |
-| [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md), 2026-12-08 | The Architect | An operator instruction relayed to an agent session and confirmed there as the Architect's direction; text unchanged; held here until the directive lands in Charter's foundation pack |
+| [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md), 2026-12-08 | The Architect | An operator instruction relayed to an agent session and confirmed there as the Architect's direction; text unchanged; the directive's home is now Charter's foundation pack, as `DIRECTIVE_056` |
 | [Organisational and accountability domain debrief](./architect-direction-2026-12-09-organisational-domain.md), 2026-12-09 | The Architect | Given to the agent session that carried out Operation Charter Cartography, with the instruction to update the documentation; text unchanged |
 | [Operation Untangled Kitty commission](./architect-direction-2026-12-11-untangled-kitty.md), 2026-12-11 | The Architect | Given to the agent session that carried it out; pasted twice and cut off both times in section 14, then supplied in full as a Markdown file with two diagrams; the record holds the full text, unchanged, with the diagrams redrawn |
 | [Untangled Kitty architectural design debrief](./design-debrief-2026-12-11-untangled-kitty.md), 2026-12-11 | An adviser, from a design discussion with the Architect; the Architect supplied it as the commission's source and it calls its conceptual direction approved by the Architect | Attached to the commission as a PDF; text transcribed unchanged, PDF not committed; fourteen figures redrawn as Mermaid; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/open-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
@@ -272,6 +273,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
 | [Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed](./architect-commission-2026-12-23-afterimage-retirement.md), 2026-12-23 | The Architect and the Operator, as the commission gives its authorisation | Given to the Root Dispatcher and relayed by it as verbatim to the Operation Afterimage session, which wrote the record; text as relayed in a literal block (SHA-256 of the recorded text stated; no original hash); the Architect confirmed the dispositions first-hand in the landing session of pull request 145 |
 | [Executing a lifecycle's transition actions in Core: the Operator's rulings of 28 December 2026](./operator-rulings-2026-12-28-core-transition-actions.md), 2026-12-28 | The Operator, first-hand; direction for Core's implementation, not an approval of any page | Given in a question dialog in Core's implementing session and recorded there as Decision Moments; copied word for word from Core's files (commits cited as evidence); prepared by the Custodian Lab and written by another session, in whose question dialog the Architect ruled that rulings 1 to 3 stand as worded and ruling 4 is the offered option chosen, its longer text the session's elaboration (answer quoted in a literal block, SHA-256 stated) |
+| [Information outlives applications: the Architect's direction of 31 December 2026](./architect-direction-2026-12-31-information-outlives-applications.md), 2026-12-31 | The Operator, as the Architect, first-hand; a guiding principle, and approval of 31 pages as `active` and 16 re-approved | Given in the conversation of the session that wrote it; message, question and answer kept in a literal block (SHA-256 stated) |
 | [Execution-service direction: the Architect's approval of 30 December 2026](./architect-approval-2026-12-30-execution-service.md), 2026-12-30 | The Operator, as the Architect, first-hand; approval of six pages as `active` and one ruling | Given in the question dialog of the session that wrote it; questions and answers kept in a literal block (SHA-256 stated) |
 | [Execution service, custody and extraction as remediation: the disposition of 30 December 2026](./architect-disposition-2026-12-30-execution-service.md), 2026-12-30 | The Architect, with the Navigator and the Custodian, as relayed; direction, not an approval of any page | Given by the Operator to the Custodian Lab dispatcher and relayed by it, in full, to the session that wrote it; kept whole in a literal block (SHA-256 stated) |
 | [Retirement order, compatibility and reachability: the Architect's clarifications of 29 December 2026](./architect-clarifications-2026-12-29-retirement-compatibility-reachability.md), 2026-12-29 | The Architect, first-hand; direction, not an approval of any page | Three texts prepared by a local agent session from an internal engineering handover, put to the Architect in its question dialog and confirmed there; one sentence left out at the Architect's choice |

@@ -2,7 +2,7 @@
 title: Design sessions
 description: How the Architect and an adviser work in design sessions - six steps, the role of the question catalogue and the discussion agenda, and non-software examples.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-method, design-sessions]
@@ -53,7 +53,9 @@ The brief sets no rule on their order.
 
 ## Questions support the sessions; they do not run them
 
-Three collections of questions exist. None sets the structure of a session,
+Three collections of questions exist. The first two were retired on
+28 December 2026 and are kept as history; the
+[worklist](../plans/open-decisions.md) is where open questions live. None sets the structure of a session,
 and none is a questionnaire, a backlog or a list of approvals to give.
 
 | Collection | What it is | Use |

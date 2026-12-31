@@ -1,8 +1,11 @@
 ---
 title: "Approvals of the curation pass: the Architect's answers of 28 December 2026"
 description: "The Architect approves 273 pages in five batches, rules that Candidate marks do not bar approval, settles D-12 points 1, 3 and 4 for these pages, and retires six."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, approval, d-12, curation, publication]

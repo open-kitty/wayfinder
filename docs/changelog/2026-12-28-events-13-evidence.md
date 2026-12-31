@@ -1,8 +1,11 @@
 ---
 title: "Events 13.0.0: evidence of the full cut recorded"
 description: "Four evidence notes from the Events 13.0.0 full cut at f141778e: one implementation and generated clients, record order and projections, CloudEvents, retired mechanisms."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [events, evidence]

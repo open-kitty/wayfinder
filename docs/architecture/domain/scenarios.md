@@ -2,7 +2,7 @@
 title: Representative scenarios
 description: Ten scenarios that put the domain distinctions under load, four of them with sequences, and an index of the journeys UJ-01 to UJ-17.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, scenarios, journeys, validation, intended-architecture]
@@ -52,7 +52,7 @@ software observation as evidence. The journeys' source says:
 "If our model works only for Git repositories, we have probably modelled the
 wrong domain."
 
-The scenarios of the logical architecture, AS-01 to AS-10, are a separate
+The scenarios of the logical architecture, AS-01 to AS-11, are a separate
 set on [acceptance scenarios](../acceptance-scenarios.md).
 
 ## 1. A direct correction: six misprints in a catalogue

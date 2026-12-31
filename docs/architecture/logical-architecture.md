@@ -2,10 +2,10 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-29T14:52:30Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -83,7 +83,8 @@ Notes on the table:
 - **Who keeps the Coordination destination's records** has two readings.
   Both are **Candidate**; the Architect left the question open for the first
   implementation to test. The table shows the three-way split as the working
-  Candidate, with the alternative beside it
+  Candidate, with the alternative beside it. For the operational facts that
+  Events records, persistence is Events' since 25 December 2026
   ([who keeps coordination records](./domain/information-ownership.md#who-keeps-coordination-records)).
 - **Decision and disposition holders are not among the ten.** The holder of
   a decision or of a disposition is an actor, such as a person, a role or a
@@ -566,15 +567,25 @@ Three things follow, each **Decided** by the same handover:
   ([same section](#contracts-and-the-direction-of-adaptation)).
 - **Execution** (D8). Charter supplies definitions, Core interprets and
   executes them, Events records the facts; the arrows are collaborations,
-  "not mandatory live calls for every operation". How far Core's present
-  machinery survives is assessed after Saving Grace
+  "not mandatory live calls for every operation". What survives of Core's
+  present machinery is chosen by concrete findings
   ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)).
+  *Since 30 December 2026* (**Decided**,
+  [approval](../context/architect-approval-2026-12-30-execution-service.md)): Core's executor is to be offered as a
+  persistent execution service, and Core's CLI becomes a client of it. It is
+  Core made persistent, not a component beside Core
+  ([design article](../design/execution-domain-and-undertaking-custody.md),
+  a candidate).
 
 **Incumbent, not intended.** Core today carries several responsibilities
 at once, among them a hard-coded software-development work-package
 lifecycle, as the
 [Clockwork archaeology](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-clockwork-2026-12/implementation-archaeology.md)
-reports at pinned revisions; Charter today keys several behaviours to pack
+reports at pinned revisions. *Since 25 December 2026* Core's `main` decides
+moves from a supplied lifecycle where a Mission records one, and keeps the
+built-in one otherwise
+([observed implementation](./observed-implementation.md#definition-supply-and-consumption-after-saving-grace)).
+Charter today keys several behaviours to pack
 levels ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
 Both are evidence of the as-is, not the design.
 
@@ -929,7 +940,7 @@ ownership of the meaning an event conveys. Publishing a schema does not make
 the publisher the authority for the concept the schema carries.
 
 **Decided** ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 3; reconciled with the accepted records in the proposed
+section 3; reconciled with the accepted records in
 [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)). "A component owns its
 technical contract. A domain responsibility owns the semantic meaning that
 the contract expresses." A component may determine its internal design,
@@ -954,7 +965,7 @@ where it is not already established.
 |---|---|---|---|
 | **Work progression**: what it means for intended work to be allocated, attempted, interrupted, completed, accepted or incorporated, and how an attempt differs from the work | Operational coordination, through the shared work semantics | [Work Packages and execution](./domain/work-packages-and-execution.md#three-things-kept-apart) | Derived representations. A named lifecycle, such as a nine-state software lifecycle, is a recipe's definition: its meaning belongs to whoever defines the recipe. A lane or state list held by an event package or a pack file is a copy. **Decided** ([disposition of 17 December 2026](../context/architect-disposition-2026-12-17-event-horizon.md), D-3): "Domain-aware projections may interpret historical records using the applicable recorded definition or authoritative operational results. They must not introduce a competing source of transition authority." |
 | **Event ordering**, two things under one name: (a) the order and correlation of operational facts; (b) the ordering and delivery of messages | (a) The domain in which the facts came to be true, and only as far as a guarantee needs it. (b) Whatever distributes the messages, as a technical contract. | (a) [Operational history](./domain/decisions-and-operational-history.md#authority-over-recorded-meanings). (b) Not in Wayfinder. | Distribution establishes no ordering of facts, and none is assumed. |
-| **Mission Type**: a reusable coordination recipe, not a prerequisite for work | The meaning is **Decided**. Holding and offering recipes is the Charter domain's, as Candidate. | [Undertakings and coordination](./domain/undertakings-and-coordination.md#mission-types) | The Charter domain page says how recipes are offered. A "Mission definition" handed to an interpreter is configuration that a recipe supplies ([candidate realisation](./candidate-realisations.md)). |
+| **Mission Type**: a reusable coordination recipe, not a prerequisite for work | The meaning is **Decided**. So is the supply of an executable definition to a governed project, through Charter ([ADR-0007](../adr/0007-core-executes-work-and-consumes-established-governance.md), section 2). Holding and offering recipes generally is the Charter domain's, as Candidate. | [Undertakings and coordination](./domain/undertakings-and-coordination.md#mission-types) | The Charter domain page says how recipes are offered. A "Mission definition" handed to an interpreter is configuration that a recipe supplies ([candidate realisation](./candidate-realisations.md)). |
 | **Governance artefacts**: charter, pack, directive, selection and activation, adherence, local copies | Content and resolution: the Charter domain. Who holds authority: the organisational domain. What is enforced on work: the consumer that enforces. | [Charter domain](./domain/charter-domain.md) and [contextual governance](./domain/contextual-governance.md#establishing-what-applies) | A local copy of governance is a derived representation, not a competing authority. Planning records link the domain page for meanings. |
 
 Where a domain home is still open, authority over the meaning is open with
@@ -1218,9 +1229,8 @@ existing contract vocabulary first.
 
 *Wayfinder's reading:* Keystone D4 and ruling Q7, below, are Charter's
 instance of these conventions. How capabilities are reached through MCP
-is a separate undertaking, Open Reach
-([pull request 97](https://github.com/open-kitty/wayfinder/pull/97), a
-draft).
+is a separate undertaking, Open Reach, whose research
+[landed on 26 December 2026](../changelog/2026-12-26-operation-open-reach-landed.md).
 
 ### Addressing and representations
 

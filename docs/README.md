@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: active
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T08:49:30Z
+  at: 2026-12-31T10:17:46Z
 kind: Hub
 agent:
   priority: 1
@@ -206,7 +206,7 @@ should be a compass, not a railway track."
 | Candidate designs and where to discuss them | [System Design](./design/README.md) |
 | The decisions still open | [Open decisions](./plans/open-decisions.md), the one worklist |
 | Which statements are decided, candidate or open | [Standing of statements](./architecture/README.md#standing-of-statements) |
-| The Architect's rulings of 29 November on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
+| The Architect's rulings of 29 November on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) (retired, kept as history) |
 | What a term means | [Glossary](./context/glossary.md) |
 | The Architect's directions and the founding records, as given | [Source records](./context/founding-sources.md) |
 | How this repository is protected and validated | [Operations](./operations/) |

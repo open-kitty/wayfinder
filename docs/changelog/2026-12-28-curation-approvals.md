@@ -1,8 +1,11 @@
 ---
 title: "Curation pass: 273 pages approved, six retired"
 description: "On the Architect's first-hand answers of 28 December 2026, 273 pages become active with his verified stamp and six pages are retired; D-12 points 3 and 4 decided, point 1 in part."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [approval, curation, publication, d-12]

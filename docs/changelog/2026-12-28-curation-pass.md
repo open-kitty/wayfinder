@@ -1,8 +1,11 @@
 ---
 title: "Curation pass: small fixes before publication"
 description: "Records disclose the 16 December repointing, cite the glossary and point to later records that supersede them; hubs and factual slips corrected. Every page stays draft."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [curation, source-records, navigation, publication]

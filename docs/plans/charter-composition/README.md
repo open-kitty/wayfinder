@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Preference-driven Charter composition
 description: Design-session material on preference-driven Charter composition - reconciliation, terminology, scenarios, candidate guarantees, questions and alternatives.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Hub
 tags: [charter, composition, design-sessions, candidate]
@@ -62,6 +62,18 @@ here is a candidate, an option or a question for the session.
 
 The Legacy CLI is not treated as a compatibility requirement. Where it
 appears, it is evidence of what the trial exercised.
+
+## Answered since
+
+*Note, 31 December 2026.* These pages were written between 3 and 7 December
+and are kept as written. Later rulings answer four of their points:
+
+| Here | Answered by |
+|---|---|
+| CQ-8 and scenario S6: whether a pack update needs a new adoption | The consumer's update preference decides; "For most end users automatic adoption is appropriate" (Keystone ruling Q4, [handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md)) |
+| CQ-19: who offers the interview | "No exclusive ownership of elicitation is assigned to Core or another component" ([disposition of 20 December 2026](../../context/architect-disposition-2026-12-20-g11.md)) |
+| CQ-2: an authored question bank | Allowed: "a useful addition to the intellectual offering" ([clarification of 12 December 2026](../../context/architect-clarification-2026-12-12-ai-assisted-establishment.md)) |
+| Adoption as a human act only | "An agent may prepare and, where authorised, establish material on behalf of another actor" (the same clarification) |
 
 ## Boundaries kept
 

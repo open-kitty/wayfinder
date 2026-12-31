@@ -2,7 +2,7 @@
 title: OCDD in practice
 description: Six illustrative applications of OCDD from a typo correction to a regulated release, how Wayfinder's own undertakings were run, and a critical challenge of the methodology.
 doc_status: draft
-updated: 2026-12-13T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Context
 kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, scenarios, critical-review, candidate]
@@ -47,7 +47,7 @@ definition is the current working definition
 approved.
 
 A *commission* is a written instruction from the Architect, kept unchanged as
-a source record. Three were given on 11 December 2026: the
+a source record. Several were given on 11 December 2026; three matter here: the
 [primary commission](./architect-direction-2026-12-11-untangled-kitty.md) on
 the architecture, the
 [supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD

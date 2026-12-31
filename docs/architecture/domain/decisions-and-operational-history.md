@@ -2,7 +2,7 @@
 title: Operational history, evidence and decisions
 description: Proportionate traceability, decisions and referrals, five things about history, historical evidence against current applicability, and authority over recorded meanings.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, traceability, decisions, operational-history, evidence, intended-architecture]
@@ -317,9 +317,14 @@ left open here on 17 December. The
 draws the line in principle (**Decided**, as relayed and confirmed); it
 is set out under
 [legality and the consistency of the record](#legality-and-the-consistency-of-the-record).
-Still **Candidate** and open: how a reducer that today does both is
-divided; the exact representation of a progression fact; and whether a
-refused request is kept.
+Still open: whether a refused request is kept. Two questions listed here
+earlier have moved on. The Python reducers that did both are retired with
+Events 13
+([ruling of 26 December 2026](../../context/architect-ruling-2026-12-26-events-full-cut.md)),
+and a progression fact is decided in direction: it records "the source,
+destination and triggering event of an actual transition", with its exact
+shape left to design
+([disposition of 25 December 2026](../../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), B2).
 
 **Beside the Chain of Accountability.** That model asks, of each step
 from a goal to a lasting effect, who is accountable for it, who

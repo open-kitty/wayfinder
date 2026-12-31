@@ -2,10 +2,10 @@
 title: Ecosystem portfolio and stewardship
 description: What Open Kitty maintains, incubates, archives or restricts; five stewardship decisions; deferred capital; the design identity and distribution transparency.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-29T14:52:30Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [portfolio, stewardship, ecosystem, design-identity, licensing, intended-architecture]
@@ -40,7 +40,7 @@ first-hand. Each statement below carries one of four markings:
 | **Endorsed** | Operator-endorsed direction, in the evaluation's words or close to them |
 | *Research, as reported* | A finding of the investigation the evaluation draws on. It was not read or verified here |
 | **Awaiting authorisation** | An action that needs an owner's approval, consent or verified rights. None is done |
-| **Demonstrated** | Shown working. Nothing on this page is demonstrated yet |
+| **Demonstrated** | Shown working. As of 31 December 2026 one item is: this site builds on the published Open Kitty Design package ([below](#what-operation-new-colours-prepared)) |
 
 On the Operator's instruction, rights questions are named here only as
 "pending rights clarification". The detail stays in restricted records.
@@ -346,6 +346,12 @@ beyond. Three things are not demonstrated:
 - publication to GitHub Packages;
 - any site deploy;
 - any consumer other than its own site.
+
+*Since:* the first and third are shown for one consumer. This site installs
+`@open-kitty/design` from GitHub Packages and extends its theme
+([entry of 26 December 2026](../changelog/2026-12-26-doc-kitty-0-9-1-open-kitty-theme.md);
+[`site/package.json`](https://github.com/open-kitty/wayfinder/blob/main/site/package.json),
+at 0.2.0 on 31 December).
 
 The points below were first reported from a local commit (`36f9df4`).
 

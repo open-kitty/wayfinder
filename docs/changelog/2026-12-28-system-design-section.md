@@ -1,8 +1,11 @@
 ---
 title: A System Design section and design discussions
 description: "A System Design section, the design studio, holds candidate designs with their discussions. Its first article presents the candidate of wayfinder#180."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [design-studio, discussion, site]

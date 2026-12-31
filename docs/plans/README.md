@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: active
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-31T10:17:46Z
 type: Plan
 kind: Hub
 agent:
@@ -27,10 +27,10 @@ the sidebar once.
 ## Direction and order of work
 
 - [Strategic direction](./strategic-direction.md): the Architect's direction
-  of 2026-12-01. Charter stability first, capability maturity before automated
-  composition, integration as a near-term objective.
+  of 2026-12-01, with dated notes where later rulings replaced it. Charter
+  integration is now a release gate for Core 4.0.0.
 - [Roadmap](./roadmap.md): the order of work, reconciled on 2026-12-14 and
-  updated to 25 December 2026.
+  kept current since with dated notes.
   What is established, where things stand, what an integration must do,
   what is undecided or obsolete, and the first increment of the Charter
   integration undertaking commissioned that day.

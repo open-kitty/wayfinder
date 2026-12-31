@@ -2,7 +2,7 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -130,8 +130,15 @@ mechanisms.
 This earlier entry is merged here. Where custody is seated is Decided
 above; who holds the Coordination destination's records follows.
 
-**Decision required.** Who holds the records of the Coordination
-destination. The Architect's
+**Decision required, in part.** Who holds the records of the Coordination
+destination. *Since 25 December 2026* Events keeps the operational facts it
+records
+([rulings](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary));
+and custody holds an Undertaking's authored documents
+([answers of 28 December](../context/architect-answers-2026-12-28-left-luggage.md)).
+What is left is the rest of the Coordination role
+([Q9 of Operation Left Luggage](#questions-left-by-operation-left-luggage)),
+and whether the first ruling also chooses the three-way split. The Architect's
 [answer of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record)
 leaves the question open for the first implementation to test. Both
 readings are **Candidate**. The reference writes the three-way split as the
@@ -230,8 +237,8 @@ obligation before it.
 
 | Question | Why it matters | Standing |
 |---|---|---|
-| The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, with Charter items L-1 to L-7 proposed for Charter's own records ([as relayed](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md#3-the-charter-items-as-relayed)). *Since:* Charter's ADR-0089, "The mission type references its work-package lifecycle", reads Accepted on 18 December 2026, with its questions 3 to 5 left open (evidence: `open-kitty/spec-kitty-charter` `docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md` at `956ec7184b`). What remains is the Open Packs side (issue 412, not verified here) and those three questions. *Since 22 December 2026:* not built in Charter's schema at `203b78a`; Charter's lifecycle provision undertaking (Charter issue 434) carries the build ([the next work](./roadmap.md#after-crossroads-the-next-work)) |
-| Where record-level continuity ends and lifecycle legality begins | Today's reducers do both: they compare `from` with what is held, and they also apply review-rollback and approval rules by state name. The first is the record's; the second is not | **Decided**, as a principle, on 18 December 2026 ([direction](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), as relayed and confirmed): "A → B" then "C → D" "is inconsistent unless an intervening transition establishes C", and detecting that is the record's; whether either move is permitted is coordination's ([legality and the consistency of the record](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)). Still open: how today's reducers are divided |
+| The representation by which a Mission Type specifies or references a Work Package lifecycle | Nothing can be definition-driven until it exists. "Establish the appropriate contract representation with Charter and Open Packs" | Open. Relayed as in hand in Open Packs issue 412, with Charter items L-1 to L-7 proposed for Charter's own records ([as relayed](../context/architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md#3-the-charter-items-as-relayed)). *Since:* Charter's ADR-0089, "The mission type references its work-package lifecycle", reads Accepted on 18 December 2026, with its questions 3 to 5 left open (evidence: `open-kitty/spec-kitty-charter` `docs/adr/0089-the-mission-type-references-its-work-package-lifecycle.md` at `956ec7184b`). What remains is the Open Packs side (issue 412, not verified here) and those three questions. *Since 25 December 2026* Charter serves a Mission Type's lifecycle and guards ([evidence](../architecture/observed-implementation.md#definition-supply-and-consumption-after-saving-grace)) |
+| Where record-level continuity ends and lifecycle legality begins | Today's reducers do both: they compare `from` with what is held, and they also apply review-rollback and approval rules by state name. The first is the record's; the second is not | **Decided**, as a principle, on 18 December 2026 ([direction](../context/architect-direction-2026-12-18-event-horizon-reconciliation.md), as relayed and confirmed): "A → B" then "C → D" "is inconsistent unless an intervening transition establishes C", and detecting that is the record's; whether either move is permitted is coordination's ([legality and the consistency of the record](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record)). How the reducers of that day are divided no longer needs an answer: the Python Events package that held them is retired with Events 13 ([ruling of 26 December 2026](../context/architect-ruling-2026-12-26-events-full-cut.md)) |
 | Record-level semantics for missing predecessors, duplicates, competing writes and historical recovery | "Distinguish established event order from delivery order. Missing predecessors, duplicate events, competing writes and historical recovery require appropriate record-level semantics." Reported: "Fully strict continuity changed 50 work packages and requires additional design decisions"; one package replay case, "a migration-seed authority case", "requires investigation of its intended guarantee"; "Historical forced repairs and migration seeds remain provisionally supported" | Open, narrowed on 25 December 2026: the ledger keeps record-level continuity, idempotency and concurrency checks, state-valued from/to, with previous-event preconditions only where a real consumer requires them, and reports inconsistencies without adjudicating them ([write port](#the-events-write-port-and-cores-append-module)). Added 18 December 2026; questions each answer must face are on [operational history](../architecture/domain/decisions-and-operational-history.md#legality-and-the-consistency-of-the-record). Whether an override written as a `force` flag keeps standing beyond the provisional support is tied to the override representation below |
 | The representation of a progression fact, of an override and of a refusal | "The precise event representation … remain[s] design work". An override must carry attribution, authority, scope, rationale and evidence | *Since 25 December 2026*, the progression fact is **decided in direction**, at every scope ([disposition of Events 402](../context/architect-disposition-2026-12-25-events-402-undertaking-progression.md), B and D): "Record the source, destination and triggering event of an actual transition, together with attribution and applicable definition provenance" (B2); "Distinguish step issuance, progression, reaching the end, acceptance, fulfilment and outcome. None automatically implies the others"; an authored backward transition or reopening "is ordinary lifecycle progression" (D4). The exact shape is solution design. **Still deferred:** exceptional overrides, "a separate concern" (D4). **Still open:** a refusal. And see [the definition a row carries](#the-definition-a-row-carries) |
 | Projection semantics for readers that do not know a lifecycle | No universal vocabulary is mandated, yet "completion, acceptance and cancellation may remain meaningful". How a reader learns them is unstated | Open, narrowed on 18 December 2026: a reader, such as a community-built interface, may learn "meaningful lifecycle and state descriptions" from Charter directly, and without Charter it can still read the record ([an interface built on the record and Charter](../architecture/logical-architecture.md#an-interface-built-on-the-record-and-charter)). What a definition must say about its states for that to work is, *Candidate*, Charter's and Open Packs' contract |
@@ -1303,13 +1310,13 @@ matter already lives.
 | Q1 | The route to definition-driven execution | **Disposed, as relayed:** the destination stands; adaptation or selective reconstruction is chosen by concrete findings from tracing supply and consumption | [The next work](./roadmap.md#after-crossroads-the-next-work) |
 | Q2 | A bounded pilot beside the incumbent | **Disposed, as relayed:** permissible in principle, "not warranted for this undertaking" | The same |
 | Q3 | "Key guards on step ids" beside D8 | Transitional, "not successor domain semantics"; reconcile the historical ruling with D8; "No additional method-name specialisations" | [Definition-driven execution](../architecture/domain/operational-coordination.md#definition-driven-execution): no hard-coded identifiers. The historical ruling and its standing are recorded [below](#the-ruling-key-guards-on-step-ids-and-its-standing). **Left:** the reconciliation with D8 itself |
-| Q4 | Who owns step position | Deferred until consumption work requires it; "A fresh clone must not silently imply a new undertaking history" | [Who owns step position](#who-owns-step-position), deferred. The nearest earlier entry, [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination), holds custody of results, not step position |
+| Q4 | Who owns step position | Deferred until consumption work requires it; "A fresh clone must not silently imply a new undertaking history" | [Who owns step position](#who-owns-step-position), **decided** on 25 December 2026. The nearest earlier entry, [custody and the operational record](#custody-the-operational-record-and-the-coordination-destination), holds custody of results, not step position |
 | Q5 | What the recorded-definition guarantee is | Addressed when recording and adopting supplied definitions; truthful provenance; authorised change kept apart from silent mutation; "Exact guarantee and evolution mechanics remain to be established" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) |
 | Q6 | Where the operational record lives | Deferred; "Git is not established as universal storage" | [The default placement of coordination records](#the-default-placement-of-coordination-records) |
 | Q7 | Executable definitions beyond software delivery | The general-purpose undertaking model stands; "Not all undertakings need executable definitions or work packages" | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md) |
 | Q8 | Confidentiality as a guarantee | Recover the applicable guarantees when implementing; "not a new unbounded requirement programme" | [Which existing guarantees are supported](#which-existing-guarantees-are-supported) |
 | Q9 | The Orchestrator's future | Deferred; reuse Clockwork and the higher-level coordination research; no presumption of retaining the loop or of a new service | [How higher-level coordination is realised, and the Orchestrator](#how-higher-level-coordination-is-realised-and-the-orchestrator), deferred. Clockwork's research and [operational coordination](../architecture/domain/operational-coordination.md) are the context. **Decided** by the Operator on 25 December 2026 and approved by the Architect first-hand on 26 December 2026: Core's machine interface is withdrawn and the Orchestrator archived ([source record](../context/operator-decisions-2026-12-25-orchestrator-api-withdrawal.md)). How higher-level coordination is realised stays deferred |
-| Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). For the write port and the append module: [the Events write port and Core's append module](#the-events-write-port-and-cores-append-module), deferred |
+| Q10 | Events and the append module | Reuse Event Horizon's role split; keep the append and continuity knowledge; "No competing legality authority" | [Who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing); in part [reconciling diverging records](#reconciling-diverging-records-of-progression). For the write port and the append module: [the Events write port and Core's append module](#the-events-write-port-and-cores-append-module), **decided in direction** on 25 December 2026 |
 | Q11 | Moving running work; a guard that cannot run | Reuse Keystone's decisions; escalate actual cases; "No silent fallback governance or invention of a parallel engine" | [Whether work in flight keeps its definition](#whether-work-in-flight-keeps-its-definition) and [who answers for an Undertaking](#who-answers-for-an-undertaking-and-who-accepts-a-result), for moving running work; [governance that is incomplete](#governance-that-is-incomplete-or-cannot-be-read), for a guard that cannot run |
 
 #### The ruling "Key guards on step ids", and its standing
@@ -1741,9 +1748,10 @@ shared primitives is shown inside Core, and the needs of Events (a configured
 root with no Git) and of custody in the Git arrangement differ, so a library
 shared across repositories is not shown to be needed. For the
 [Coordination destination's records](#custody-the-operational-record-and-the-coordination-destination):
-since the rulings of 25 December, the three-way split is in effect taken for
-event facts; for authored material in the Coordination role the question
-stays open (Q9).
+since the rulings of 25 December, *in Wayfinder's reading*, the three-way
+split is in effect taken for event facts, which is the Architect's to
+confirm; for the kinds of authored material Q9 names, the question stays
+open.
 
 ### Questions from Core S1b-α
 
@@ -2741,8 +2749,12 @@ adapts to is Charter's published release contract.
 **Decision required.** Two things were open. Whether the Charter
 service's design is the intended Charter contract that Core adapts to,
 and where that contract is described: answered for Charter by Keystone
-D1 (above). Who describes the Events contract, and what makes it
-sufficiently described: still open.
+D1 (above). For Events, *since 26 December 2026* the published OpenAPI
+contracts are authoritative
+([ruling](../context/architect-ruling-2026-12-26-events-full-cut.md)). Core uses the write and read clients of that service
+([rulings of 25 December](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)).
+Still open: who describes the semantic contract, and how ADR-0005's exemption
+is read beside this.
 
 **Why it matters.** Hidden Treasure reports that the Charter service and
 the running implementation differ in many recorded, deliberate ways. Until
@@ -2793,7 +2805,8 @@ undertaking is commissioned under Charter epic 768. R-3, which made
 authoritative offering reads the first increment, is superseded at
 closeout (below). "This does not waive the compatibility obligation." "The Legacy
 release undertaking remains independent. Events integration remains
-deferred." "No publication authority is implied." The
+deferred." "No publication authority is implied." *Since 25 December 2026*
+Events integration is direction for Core's rebuild and gates no release. The
 [roadmap](./roadmap.md#the-six-rulings) carries them.
 
 **Decided at closeout** ([closeout decisions of 14 December 2026](../context/architect-decisions-2026-12-14-first-contact-and-parallax-closeout.md),
@@ -3088,8 +3101,8 @@ In order of consequence:
 | 2 | [The vocabulary of intellectual relationships](#the-vocabulary-of-intellectual-relationships), with composition against adoption | With 1 |
 | 3 | [Statement-level normative force](#statement-level-normative-force) | Before force is represented beyond today's tokens |
 | 4 | [Charter's existing enforcement vocabulary against the boundary](#charters-existing-enforcement-vocabulary-against-the-boundary) | A confirmation; soon, since the boundary is ratified |
-| 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Four allocations to confirm; one of them concerns Events and bears on 5 |
-| 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | Before Events integration is taken up; not now. Admissibility against lifecycle legality was **decided** on 17 December 2026 ([who holds the legality](#who-holds-the-legality-of-a-change-of-standing)); decision-point semantics stay open |
+| 4a | [Responsibility leakage into Charter: what the evidence shows](#responsibility-leakage-into-charter-what-the-evidence-shows) | Two wordings to confirm; the two allocations that concern Events are decided |
+| 5 | [Decision-point semantics and event admissibility](#decision-point-semantics-and-event-admissibility) | "Before Events integration is taken up" was the trigger; it has been, for Core's rebuild, so the timing is due for the Architect's word. Admissibility against lifecycle legality was **decided** on 17 December 2026 ([who holds the legality](#who-holds-the-legality-of-a-change-of-standing)); decision-point semantics stay open |
 | 6 | [Authority sources and delegation scope](#authority-sources-and-delegation-scope), with accountability against decision authority | Before any organisational capability is designed; not now |
 | 7 | [Applicability, suitability and authorised exceptions](#applicability-suitability-and-authorised-exceptions) | With 3 or 6 |
 | 8 | [Creed composition and contextual inheritance](#creed-composition-and-contextual-inheritance) | Before a Creed is represented; not now |
@@ -3412,8 +3425,8 @@ contract, Charter's `role_pins` and its built-in guard list).
 | Mission commissioning and objective ownership | Charter holds no objectives, Missions or commissioning. Its glossary's "Charter-Mediated Selection" calls the project or organisation charter "the sole authority that decides which charter artifacts apply to a given mission run"; the entry is imported from the Core glossary and describes resolving the activated set. | 1; 4 for the wording | Contextual resolution. "Sole authority... for a given mission run" can be read as authority at the level of a run. |
 | Events: decision points and approval semantics | The decision-point reducer treats only a human Mission owner as able to resolve, on fields the producer asserts, and drops other resolutions from the reduced state as anomalies. Separately, the Events repository's write-service contract says: "The service is authoritative: it owns the lane state machine, the guards and dependency gating"; its lane machine is "ported from core" and its refusals include `reviewer_approval_required`. It does not read Charter's declared lifecycle. | 2 and 4, of Events and not of Charter | The repository that keeps the record also holds the rule for which change of standing is legal, and a rule for who may decide. The same lane machine and review guard are declared in Charter and enforced in the Events repository with no stated link between them. |
 
-**What is unclear.** Three allocations that the evidence does not
-settle, and a fourth settled at closeout.
+**What is unclear.** Two wordings. The other two items were settled at
+closeout and on 17 and 24 December 2026.
 
 - **Roles.** Whether saying that a role is filled by a human, or by a
   given profile, is governance (how this organisation works) or the
@@ -3421,27 +3434,28 @@ settle, and a fourth settled at closeout.
 - **"Allocation" in a selection answer.** Whether Charter's answer for a
   role is a candidate list, as its decisions say, or the allocation, as
   the word suggests.
-- **The lane machine, held twice.** Charter declares it; the Events
-  repository's write service enforces a hardcoded copy. This is the
-  matter already open as
-  [who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing),
-  seen from the other side.
+- **The lane machine, held twice.** **Decided.** Charter declared it, and
+  the Events repository's write service enforced a hardcoded copy. Operational
+  coordination decides
+  ([who holds the legality of a change of standing](#who-holds-the-legality-of-a-change-of-standing)),
+  and in Events 13 "legality stays in Core"
+  ([answers of 24 December 2026](../context/architect-answers-2026-12-24-events-13.md)).
 - **The write service in the Events repository.** **Decided** at
   closeout: the recording responsibility is distinguished "from the
   technical component realising it". So a service in that repository
   that refuses writes on domain grounds is not, for that reason, part of
-  the recording responsibility. Which responsibility it does realise is
-  the previous item.
+  the recording responsibility. The previous item settles the rest.
 
-**Why it matters.** The first two are small and are about words. The
-last two decide where "what may happen next" is authoritative, which the
-integration under way will meet as soon as it goes beyond reads.
+**Why it matters.** The two left are small and are about words. The
+other two decided where "what may happen next" is authoritative.
 
-**Alternatives and their consequences**, for the last two together.
+**Alternatives that were weighed**, for the last two together. *Wayfinder's
+reading:* the disposition of 17 December matches the second, with the
+definition supplied through Charter; it names no alternative itself.
 
 - *Record and legality are one responsibility.* The keeper of the record
   refuses illegal entries, so the record never holds one. This is what
-  exists. It gives the record's keeper a say over progression, which the
+  existed before Events 13. It gives the record's keeper a say over progression, which the
   supplement's sentence on Events reads against, and it loses the entry
   that shows an illegal thing was attempted.
 - *Legality belongs to coordination; the record admits on its own
@@ -3454,11 +3468,9 @@ integration under way will meet as soon as it goes beyond reads.
   Charter's boundary only while Charter declares and others enforce;
   the enforcing party is then the second alternative's question again.
 
-**Decision required now?** Not for authoritative offering reads. Before
-any increment in which a consumer writes changes of standing.
+**Decision required now?** No; the wordings can wait.
 
-**Recommendation.** None on the last two: the evidence describes what
-exists and does not choose. On the first two, ask Charter to say in its
+**Recommendation.** None is needed on the last two. On the first two, ask Charter to say in its
 own contract that a pin constrains candidates and assigns nobody, and
 that a selection answer is a proposal; both follow from decisions it has
 already made.
@@ -3908,8 +3920,10 @@ Besides those:
 - **Compatibility across the pack format, Charter's interface and
   Core.** Each owns its own contract version (D-11 is Charter's), but who
   declares which releases work together is not stated. ADR-0007's first
-  release condition is unmet: no Charter release reads current Open
-  Packs.
+  release condition was unmet when this was written; Charter has since
+  reported a release that reads Open Packs v0.2.1
+  ([entry of 20 December 2026](../changelog/2026-12-20-release-conditions-1-and-4.md)).
+  Whether the condition is met is the Architect's to say.
 - **Unexercised:** Objectives above Undertakings; nested Undertakings and
   delegated fulfilment; publication and preservation as dispositions;
   reflection into recipes; storage other than version control. Nobody is

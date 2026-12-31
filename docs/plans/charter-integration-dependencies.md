@@ -2,7 +2,7 @@
 title: Dependencies for Charter stability and initial integration
 description: A concise account of what bears on a stable, independently usable Charter and on a first integration, by kind of evidence, with what obstructs and what is deferred.
 doc_status: draft
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, integration, dependencies, strategic-direction]
@@ -78,8 +78,9 @@ something a component depends on. The
 "Usable on its own" is judged by scenario: "Any client, agent or human.
 Usability is determined by the scenario or "can this be used to achieve my
 goal/describe how to do it?"" (interview, answer 3). The five parts of the
-route, and who owns each, are in the
-[roadmap](./roadmap.md#now-charter-usable-on-its-own). What bears on them:
+route of 1 December, and who owned each, are in an
+[earlier revision of the roadmap](https://github.com/open-kitty/wayfinder/blob/173498b/docs/plans/roadmap.md).
+What bore on them:
 
 | Subject | What is known | Label |
 |---|---|---|
@@ -136,8 +137,11 @@ stated goal" (Assessment; [transfer](https://github.com/open-kitty/wayfinder/blo
 
 The same subject appears in two other places. First Light lists "update
 semantics" as a Charter product decision (section 3), and
-[D-07](./open-decisions.md#recipes-and-binding-governance-in-charter) asks whether a
-running Mission keeps the definition it started with. They relate as
+[D-07](./open-decisions.md#recipes-and-binding-governance-in-charter) asked whether a
+running Mission keeps the definition it started with. *Since 21 December
+2026* it does, unless an authorised decision moves it
+([work in flight](./open-decisions.md#whether-work-in-flight-keeps-its-definition)).
+They relate as
 follows: answer 5 gives the direction for governance; how the Charter
 service realises it is Charter's product decision; D-07 keeps what the answer
 leaves open.

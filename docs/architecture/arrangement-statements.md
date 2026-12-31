@@ -2,7 +2,7 @@
 title: Arrangement statements
 description: "What an arrangement declares so that guarantees can be quoted with it, worked for the existing Git arrangement, with the existing guarantees as six purposes."
 doc_status: draft
-updated: 2026-12-25T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [arrangements, guarantees, placement, git, evidence, candidate, intended-architecture]
@@ -121,6 +121,12 @@ beside it.
   gives each statement with its evidence label and probe;
   [operational evidence](https://github.com/open-kitty/wayfinder/blob/main/docs/research/hidden-treasure/operational-evidence.md)
   holds the probes.
+
+*Note, 31 December 2026:* Core writing and committing status records is what was
+observed at that baseline, not the direction. Keeping records beside the
+work stays permissible. Since 25 December 2026 Events owns the persistence of what it records, and Core does no Git work for
+status
+([rulings](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)).
 
 | The arrangement says | Git, co-located records (evidence) |
 |---|---|

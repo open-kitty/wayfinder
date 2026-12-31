@@ -1,8 +1,11 @@
 ---
 title: "Constraint-aware delivery: the operational trial endorsed on 28 December 2026, as relayed"
 description: "A trial, not a decision record: three kinds of adaptability, Drum-Buffer-Rope as a dispatcher's judgement lens, and no standing landing authority granted."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, delivery, coordination, assurance, trial]

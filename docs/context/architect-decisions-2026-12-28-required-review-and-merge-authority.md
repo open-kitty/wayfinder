@@ -1,8 +1,11 @@
 ---
 title: "Required review and merge authority: the Architect's decisions of 28 December 2026"
 description: "On Wayfinder #11 and #12: one required approving review and the admin bypass stay, the bypass accepted as routine; no maintainers are appointed yet to instruct merges."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, decision, ruleset, merge-authority, governance]

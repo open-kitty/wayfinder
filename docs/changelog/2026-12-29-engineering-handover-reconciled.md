@@ -1,8 +1,11 @@
 ---
 title: "Engineering handover reconciled"
 description: "Three first-hand clarifications recorded and carried to the pages that own them; statements about Core and Charter that had gone out of date corrected."
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [retirement, compatibility, deployment, charter, core, events]

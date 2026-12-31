@@ -2,10 +2,10 @@
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
 description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: active
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-30T09:13:49Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -304,7 +304,11 @@ commitment to build other providers now. Confirmed by the Architect on
 29 November 2026, and kept here as a statement about this arrangement: a
 configurable storage location never means untracked local files. In a
 Git-backed deployment, coordination records are still committed and
-pushed. Where records are placed, and what
+pushed. *Since 25 December 2026* (**Decided**,
+[persistence and checkout independence](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)),
+for the operational facts Events records: "Events owns persistence and its
+filesystem structure", the deployment's configuration selects the
+arrangement, and Core makes no status-specific Git commits. Where records are placed, and what
 each placement can and cannot guarantee, is on
 [placement, custody and recovery](./domain/placement-and-lifetimes.md#co-located-and-separated-arrangements).
 
@@ -571,8 +575,10 @@ and are not on the
   and what makes a report count as evidence.
 - **Transitions.** How far a transition is atomic, given that no placement
   gives universal atomicity; where guard evaluation starts and stops.
-- **Definitions.** Which revision of a definition binds work in flight
-  ([recipes and binding governance](../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
+- **Definitions.** How running work is deliberately moved to another
+  definition: the mechanism and the compatibility mapping. That it otherwise
+  keeps the definition recorded when it was established is **Decided**
+  ([work in flight](../plans/open-decisions.md#whether-work-in-flight-keeps-its-definition)).
 - **Delegation.** Identity, authority, failure propagation and acceptance
   between a parent Work Package and a child Mission.
 - **Readout.** What a neutral readout of state contains, and whether it

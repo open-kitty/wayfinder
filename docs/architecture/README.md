@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -33,9 +33,14 @@ describe one current direction. They do not describe the code as built.
   and limits.
 - Authority over a meaning follows domain responsibility, not the repository
   that holds a copy. State machines, event mediation and particular storage
-  are candidate mechanisms, with one direction decided: Core's executor is
+  are candidate mechanisms, with three directions decided. Core's executor is
   to run supplied definitions, with no preconfigured methodology
   ([definition-driven execution](./domain/operational-coordination.md#definition-driven-execution)).
+  It is to be offered as a persistent service, with Core's CLI as a client
+  ([approval of 30 December](../context/architect-approval-2026-12-30-execution-service.md)); its design is a candidate
+  and nothing is commissioned. Events owns the persistence
+  of what it records
+  ([rulings of 25 December](../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)).
 - The ecosystem is made of independently useful components. Open Packs and
   other authors write reusable material; Charter establishes and supplies
   governance and executable definitions and publishes its contract; Core
@@ -68,8 +73,8 @@ describe one current direction. They do not describe the code as built.
   revision is adopted by the consumer's choice
   ([composing packs](./domain/knowledge-establishment-and-guidance.md#composing-packs)).
 
-**How current this is.** The lines above include the Keystone dispositions
-and rulings of 20 and 21 December 2026, confirmed as the Architect's
+**How current this is.** The lines above run to 30 December 2026. They
+include the Keystone dispositions and rulings of 20 and 21 December, confirmed as the Architect's
 direction ([consolidated handover](../context/architect-handover-2026-12-21-keystone-consolidated.md)),
 and the [rulings of 21 December on definition continuity, execution trust and API semantics](../context/architect-rulings-2026-12-21-definition-continuity-execution-trust-api.md).
 Where an older record says otherwise, it carries a dated pointer. The page
