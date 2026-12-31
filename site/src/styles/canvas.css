@@ -75,7 +75,7 @@
 .sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > :is(ul, ol) li {
   margin-block: var(--dk-space-3xs);
 }
-.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > table {
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > .dk-table-scroll > table {
   display: table;
   width: 100%;
 }
@@ -127,8 +127,8 @@
 
   /* Inbound and outbound tables keep their natural row height instead of
      stretching to the tall middle column. */
-  .sl-markdown-content > h2#inbound-communication + table,
-  .sl-markdown-content > h2#outbound-communication + table { align-self: start; }
+  .sl-markdown-content > h2#inbound-communication + .dk-table-scroll,
+  .sl-markdown-content > h2#outbound-communication + .dk-table-scroll { align-self: start; }
 
   /* Rows: heading, then its body. Placement is explicit, so it does not depend
      on page order. */
