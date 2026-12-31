@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -230,10 +230,12 @@ and the domain pages elsewhere.
 The table states intended responsibilities. The responsibility of
 recording is not the component that realises it, so a repository named
 Events may hold more than a record without the responsibility changing.
-Where existing software differs, notably a write service in the Events
-repository that holds the rule for which changes of standing are legal,
-the difference is evidence and is set out on the
-[worklist](../../plans/open-decisions.md#responsibility-leakage-into-charter-what-the-evidence-shows).
+Where existing software differs, the difference is evidence. One case is
+past: before Events 13 a write service in the Events repository held the
+rule for which changes of standing are legal. Since then "legality stays in
+Core" (**Decided**,
+[answers of 24 December 2026](../../context/architect-answers-2026-12-24-events-13.md);
+[who holds the legality](../../plans/open-decisions.md#who-holds-the-legality-of-a-change-of-standing)).
 
 Four rules of the supplement govern every row.
 

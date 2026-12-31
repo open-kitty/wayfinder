@@ -140,7 +140,7 @@ It exists to provide direction, not to centralise control.
 
 ## Repository status
 
-Wayfinder is moving from architectural preparation to composing the ecosystem: Charter becomes stable and usable on its own first, and integration follows as a near-term objective. See [Status](docs/README.md#status) for what is accepted and what is still a draft.
+Wayfinder is moving from architectural preparation to composing the ecosystem from independently useful components. Core consumes the governance that Charter establishes, and Events records what happened. See [Status](docs/README.md#status) for what is accepted and what is still a draft.
 
 ## Navigating Wayfinder
 

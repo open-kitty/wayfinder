@@ -2,7 +2,7 @@
 title: Collaboration view and catalogue
 description: Who collaborates with whom in coordinated work, the kinds of exchange, what a semantic contract states, and ten principal interactions with their contracts and exchanges.
 doc_status: draft
-updated: 2026-12-20T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, contracts, candidate, intended-architecture]
@@ -176,7 +176,7 @@ Most of the exchanges are shown in sequence in the
 
 - **Purpose.** Lets anyone find out which expectations bear on a piece of
   work, in its context, without needing a particular tool; and lets whoever
-  chooses ways of working get advice.
+  chooses ways of working see what bears on the choice.
 - **Responsible.** Charter answers for ways of working. Whoever adopted any
   other expectation answers for its force
   ([establishing what applies](./contextual-governance.md#establishing-what-applies)).
@@ -247,7 +247,9 @@ X-42 and X-43) are listed on the
   a revision nor universal immediate adoption is assumed. What work under
   way does when expectations change is on
   [contextual governance](./contextual-governance.md#when-expectations-change-during-work);
-  whether a recipe binds work that follows it is
+  running work ordinarily keeps the definition it recorded
+  ([work in flight](./operational-coordination.md#work-in-flight-keeps-its-recorded-definition));
+  whether advisory recipes and binding governance follow one update rule is
   [open](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 
 | Id | Exchange | From → to | Kind | Meaning |

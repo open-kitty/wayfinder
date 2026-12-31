@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: active
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-30T09:13:49Z
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Hub
 ---
@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-31 — Alignment pass, and the principle that information outlives applications](./2026-12-31-alignment-pass-and-information-principle.md)
 - [2026-12-30 — Definition-driven execution: evidence of 17 runs added](./2026-12-30-definition-driven-execution-demonstration.md)
 - [2026-12-30 — Operation Groundhog Day: research added](./2026-12-30-operation-groundhog-day.md)
 - [2026-12-30 — Execution-service direction reconciled](./2026-12-30-execution-service-direction.md)

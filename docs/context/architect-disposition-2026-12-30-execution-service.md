@@ -1,8 +1,11 @@
 ---
 title: "Execution service, custody and extraction as remediation: the disposition of 30 December 2026"
 description: "The Architect, Navigator and Custodian on two investigations: a persistent execution service stays the direction, Core's CLI is a consumer of it, and extraction is remediation."
-doc_status: draft
+doc_status: active
 updated: 2026-12-30T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, disposition, execution, custody, extraction, performance]

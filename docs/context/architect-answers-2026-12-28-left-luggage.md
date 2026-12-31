@@ -1,8 +1,11 @@
 ---
 title: "Undertaking custody, identity and authority: the Architect's answers of 28 December 2026"
 description: "The Architect's first-hand answers to four Left Luggage questions: custody is in work context, identity is the Undertaking's, facts are authoritative; the first slice undecided."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [answers, source-record, operator, custody, identity, left-luggage]

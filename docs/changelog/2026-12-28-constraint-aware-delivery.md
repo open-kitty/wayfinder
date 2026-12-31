@@ -1,8 +1,11 @@
 ---
 title: "Assurance costs and constraint-aware delivery reconciled"
 description: "Two dispatchers' accounts of what limited delivery, checked at source; two candidate mechanisms; one operational trial recorded as relayed; one open question."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [assurance, delivery, coordination, research, evidence]

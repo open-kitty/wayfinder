@@ -1,8 +1,11 @@
 ---
 title: "Execution-service direction: the Architect's approval of 30 December 2026"
 description: "The Architect approves the six active pages changed for the execution-service direction, and rules that the service is Core's own executor made persistent."
-doc_status: draft
+doc_status: active
 updated: 2026-12-30T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, approval, execution, custody]

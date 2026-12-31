@@ -1,8 +1,11 @@
 ---
 title: Design discussions and page comments
 description: "Where Wayfinder's discussions live, where routing is configured, how a design article opens and pins its discussion, and why a draft shows a link, not comments."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Operations
 kind: How-To
 tags: [discussion, giscus, design-studio, site, feedback]

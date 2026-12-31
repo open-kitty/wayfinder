@@ -1,8 +1,11 @@
 ---
 title: "Execution-service direction reconciled"
 description: "The disposition of 30 December 2026 recorded and carried to the design article, the worklist and the pages it touches; the CLI-first recommendation marked superseded."
-doc_status: draft
+doc_status: active
 updated: 2026-12-30T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [execution, custody, extraction, design-studio]

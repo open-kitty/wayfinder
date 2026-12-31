@@ -1,8 +1,11 @@
 ---
 title: "Shared operational context and authority: the Operator's consumer requirements of 28 December 2026"
 description: "Consumer requirements added to Wayfinder #162 and #163, first-hand from the Operator: design only, deferred until after Departure II. Not an approved design."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, requirements, authority, delegation, shared-canvas, coordination]

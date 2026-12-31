@@ -2,10 +2,10 @@
 title: Collaborative execution
 description: The domain of performing work - what the performer of an Execution attempt owes, and why taking part in work confers no authority over it.
 doc_status: active
-updated: 2026-12-16T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:58:03Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, collaborative-execution, intended-architecture]
@@ -94,8 +94,8 @@ What the performer of an Execution attempt owes:
   done, or dropped. A refusal means that no attempt began; what follows is
   for coordination to decide
   ([endings and what follows](./work-packages-and-execution.md#endings-and-what-follows)).
-  How silence and lapse are told from refusal is
-  [open](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
+  Silence is not a refusal: it "establishes nothing" (**Decided**,
+  [silence, takeover and exclusivity](./work-packages-and-execution.md#silence-takeover-and-exclusivity)).
 - **Hand contributions into custody.** What the attempt produced is
   identified and passed on, so that it does not exist only in the
   environment that produced it

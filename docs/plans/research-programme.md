@@ -2,7 +2,7 @@
 title: Research programme and hypotheses
 description: The bodies of research behind current hypotheses, with their mechanisms, causal models, evidence categories and intervention horizons. Evidence, not guidance.
 doc_status: draft
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Planning
 tags: [research, hypotheses, evidence, causal-models, intervention-horizons, candidate]
@@ -63,7 +63,7 @@ authorises remediation, redesign, ratification or release.
 |---|---|
 | Purpose | Domain architecture elaboration: a structural view across domains and a page per domain ([commission](../context/architect-direction-2026-12-07-operation-cartography.md), 7 December 2026). |
 | Baseline | Wayfinder `main` at `9197bd3`, after its pull request merged. |
-| Status | Merged. Every page is `draft`. "Nothing in the domain architecture is ratified." The pages are not yet revised to follow the Architect's 7 December responses to the [domain questions](./open-decisions.md). |
+| Status | Merged. At 7 December every page was `draft`; several are now `active`. On that day: "Nothing in the domain architecture is ratified." The pages are not yet revised to follow the Architect's 7 December responses to the [domain questions](./open-decisions.md). |
 | What it produced | The [domain architecture](../architecture/domain/README.md). Its readings are the commissioned agent's, not findings of fact. One example: at 7 December, 20 of 29 seed capabilities cited realisations needing no new software, mostly in narrow Wayfinder cases; 22 cite a realisation now, two of them the existing Charter service ([capabilities and realisations](../architecture/domain/capabilities-and-realisations.md)). The archive adds: "this is not ecosystem-wide adequacy evidence". |
 | Stated limits | It drew no causal diagram ("Not commissioned"). It called nothing adequate or missing. Its diagrams were not visually checked. |
 

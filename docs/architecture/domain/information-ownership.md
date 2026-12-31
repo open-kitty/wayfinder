@@ -2,7 +2,7 @@
 title: Information ownership and worked collaborations
 description: "Who is the authority for each operational fact, who may change it and where it lives, with three worked collaborations as sequence diagrams."
 doc_status: draft
-updated: 2026-12-18T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, information-ownership, authority, collaboration, sequence-diagrams, intended-architecture]
@@ -156,8 +156,16 @@ Custody is seated in work context and is distinct from recording and
 preserving operational facts (**Decided**,
 [who is concerned with what](./placement-and-lifetimes.md#who-is-concerned-with-what)).
 
-Who keeps the records in the Coordination role is not decided. This is
-the one statement of the two readings. Both are **Candidate**; the
+For the operational facts Events records this is settled: "Events owns
+persistence and its filesystem structure" (**Decided**,
+[rulings of 25 December 2026](../../context/architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)).
+That allocates them to a component; whether it also chooses the three-way
+split below is the Architect's to say. The authored
+material of an Undertaking, such as its specification and plan, is content
+held by custody, in the work-context seat (**Decided**,
+[answers of 28 December 2026](../../context/architect-answers-2026-12-28-left-luggage.md)).
+The rest of the Coordination role, such as review narratives and Op records,
+is not decided. This is the one statement of the two readings. Both are **Candidate**; the
 Architect left the question open for the first implementation to test. The
 reference writes the three-way split as the working Candidate, with the
 alternative beside it

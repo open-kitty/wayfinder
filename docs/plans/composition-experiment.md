@@ -2,7 +2,7 @@
 title: Composition experiment
 description: Plan for an exploratory manual experiment on a non-software undertaking, to learn what must cross component boundaries before any integration is automated.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Planning
 tags: [experiment, charter, integration, composition]
@@ -28,7 +28,8 @@ related:
 This page plans a manual experiment: do a real piece of work by hand, taking
 the guidance for each step from Charter, and write down everything that has
 to pass between the guidance and the coordination of the work. The experiment
-comes before any automated integration. Any part of the plan may be changed.
+was planned to come before any automated integration; since 14 December 2026
+it no longer gates it ([roadmap](./roadmap.md)). Any part of the plan may be changed.
 
 ## Purpose
 
@@ -59,7 +60,7 @@ line.
 | "Permit provisional distributions for exploratory work, clearly distinguishing the results from qualification evidence." | May start on the provisional baseline below. Its record is marked exploratory. |
 | "Retain the independently qualified rc9 catfooding experiment as a separate opportunity." | Is not that experiment ("catfooding" means using our own products on real work). See [below](#the-separate-catfooding-opportunity). |
 | "Observe actual boundary interactions before committing to automated integration." | Records every crossing. |
-| "Leave the choice of first automated consumer open until informed by evidence." | Proposes no consumer. |
+| "Leave the choice of first automated consumer open until informed by evidence." | Proposes no consumer. *Since 14 December 2026* the choice is made: Core CLI (ruling R-3). |
 | "Existing Core limitations may be useful observations. They must not constrain the experiment's conceptual scope." | Notes a tooling limit when it meets one, and does not shape the undertaking around it. |
 
 ## The undertaking
@@ -198,8 +199,10 @@ authority and evidence were clear, point to where a small automation would
 help. Crossings where authority or evidence was unclear point to a question
 for a design session.
 
-The choice of the first automated consumer stays open until informed by this
-evidence. No threshold and no sign-off is set for moving on to automation:
+The first automated consumer is no longer open: "Core CLI is the initial
+consumer"
+([ruling R-3 of 14 December 2026](../context/architect-rulings-2026-12-14-roadmap-and-integration.md)),
+and the experiment is not a gate. No threshold and no sign-off is set for moving on to automation:
 "Proceed towards automation when the relevant interaction and guarantees are
 sufficiently understood."
 

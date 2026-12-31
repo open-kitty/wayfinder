@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction since 2026-12-01 - Charter stability first, a deterministic Charter deployed independently, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -306,7 +306,7 @@ compass support the navigator. They do not command the ship."
 | Kind | Example | Where it lives | Who settles it |
 |---|---|---|---|
 | **Strategic direction** | "Charter service stability, accessibility and practical utility constitute the immediate engineering priority." | This page and the [roadmap](./roadmap.md) | The Architect, by direction |
-| **Unresolved semantic decision** | Whether a running Mission's own definition may change while it runs. | The [discussion agenda](./discussion-agenda.md), the [design session companion](./design-sessions.md), the [open decisions](./open-decisions.md) | The Architect and an adviser in design sessions; ratified by ADR-0001 |
+| **Unresolved semantic decision** | Who holds the authority to move running work to another definition. | The [open decisions](./open-decisions.md) | The Architect and an adviser in design sessions; ratified by ADR-0001 |
 | **Implementation proposal** | A start script and a read script for the Charter service. | The component's own repository | That component, within its authority |
 
 A strategic direction does not answer a semantic question, and an
@@ -365,7 +365,11 @@ it and the steps to follow are in
 
 Since 11 December 2026 this is qualified for Events only: Core is not
 required to conform to an intended Events contract that has not been
-sufficiently described, and that contract is not yet described. The Charter
+sufficiently described. *Since 26 December 2026* the published OpenAPI
+contracts of Events are authoritative
+([ruling](../context/architect-ruling-2026-12-26-events-full-cut.md)); the semantic contract, which says who owns each
+meaning, is still not described
+([contracts](../architecture/logical-architecture.md#contracts-and-the-direction-of-adaptation)). The Charter
 obligation stands as written
 ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
 

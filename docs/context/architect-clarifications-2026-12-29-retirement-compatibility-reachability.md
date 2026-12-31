@@ -1,8 +1,11 @@
 ---
 title: "Retirement order, compatibility and reachability: the Architect's clarifications of 29 December 2026"
 description: "First-hand: competing mechanisms go before or with the transfer, compatibility follows actual consumers, and deployable does not mean reachable or durable."
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, clarification, retirement, compatibility, deployment, charter, events]

@@ -1,8 +1,11 @@
 ---
 title: "Operation Left Luggage: undertaking custody and execution boundaries"
 description: "Research added on how Core resolves destinations, workspaces and authored material, and refinements to the candidate custody decomposition; the Architect's answers recorded."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [research, left-luggage, custody, placement, core]

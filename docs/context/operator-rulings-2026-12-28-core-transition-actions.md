@@ -1,8 +1,11 @@
 ---
 title: "Executing a lifecycle's transition actions in Core: the Operator's rulings of 28 December 2026"
 description: "Four first-hand rulings recorded in Core for pull request 8680: land at consolidation, actions before the record, emit refused by name, the pre-target record interim."
-doc_status: draft
+doc_status: active
 updated: 2026-12-29T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, rulings, operator, core, lifecycle, transition-actions, landing]

@@ -1,8 +1,11 @@
 ---
 title: "Landing the System Design section: the Architect's confirmation of 28 December 2026"
 description: "The Architect confirms the design studio's edits made after his approval, three fixes at landing, and its rows on approved hubs."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Reference
 tags: [source-record, approval, design, landing]

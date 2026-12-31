@@ -2,10 +2,10 @@
 title: Distinctions to preserve
 description: Conceptual distinctions to keep during architectural elaboration, and a diagram relating Objective, Undertaking, coordination, governance and fulfilment.
 doc_status: active
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-31T10:17:46Z
 type: Guide
 kind: Explanation
 tags: [design-guidance, distinctions, undertaking, mission, charter, candidate]
@@ -186,7 +186,8 @@ can be trusted.
 
 The detailed semantics of every term in the table, and which responsibility
 holds what, remain subject to design. Related open questions are on the
-[worklist](../plans/open-decisions.md), the list of record, and earlier in the
+[worklist](../plans/open-decisions.md), the list of record, and earlier in three pages
+since retired and kept as history: the
 [design session companion](../plans/design-sessions.md), the
 [discussion agenda](../plans/discussion-agenda.md) and the
 [remaining uncertainties](../plans/strategic-design-conflicts.md#remaining-uncertainties).

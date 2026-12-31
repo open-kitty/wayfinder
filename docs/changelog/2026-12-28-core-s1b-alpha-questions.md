@@ -1,8 +1,11 @@
 ---
 title: "Core S1b-α's questions reconciled"
 description: "Core's questions on review evidence, partial landing and inherited checks kept as evidence and mapped; the Architect's answers recorded; three worklist rows added."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [core, reconstruction, landing, approval, evidence]

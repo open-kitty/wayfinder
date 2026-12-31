@@ -1,8 +1,11 @@
 ---
 title: The undertaking custody design article refined to the research
 description: "The design article on undertaking custody now presents the candidate as refined by Operation Left Luggage and the Architect's answers; re-approved as an active candidate."
-doc_status: draft
+doc_status: active
 updated: 2026-12-28T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [design-studio, custody, left-luggage]

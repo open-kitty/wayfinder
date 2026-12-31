@@ -2,7 +2,7 @@
 title: System context of Core
 description: "A proposed system-context view: Core, the Spec Kitty command line, with its users and the components around it - Charter, Open Packs, Events and Doc Kitty."
 doc_status: draft
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [system-context, ecosystem, core, charter, events, open-packs, doc-kitty, proposal]
@@ -149,10 +149,12 @@ In this view it reads as follows:
 
 Neither question is decided by this page.
 
-- **Is custody an external system or a responsibility?** If places of work
-  and custody are external systems, they belong in this view; if custody
-  is a responsibility, it does not
-  ([worklist](../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination)).
+- **Are places of work external systems?** If they are, they belong in this
+  view. Custody is not in question: it is a responsibility, seated in the
+  [work context](./domain/work-context.md) (**Decided**,
+  [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.3; for undertaking custody,
+  [answers of 28 December 2026](../context/architect-answers-2026-12-28-left-luggage.md)).
 - **Is the harness an actor or a system?** The view draws agents in their
-  harnesses as one actor
-  ([worklist](../plans/open-decisions.md#harness-adaptation-and-native-delivery)).
+  harnesses as one actor. Related, and decided:
+  [harness adaptation](../plans/open-decisions.md#harness-adaptation-and-native-delivery).

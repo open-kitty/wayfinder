@@ -4,8 +4,8 @@ description: "A candidate design for a persistent execution service: execution a
 doc_status: active
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-30T09:13:49Z
-updated: 2026-12-30T00:00:00Z
+  at: 2026-12-31T10:17:46Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [design-studio, candidate, custody, execution, work-context, undertaking]
@@ -143,8 +143,9 @@ Independent fixes in Core stay worthwhile whatever happens to the service
 
 **Candidate.** A logical decomposition to validate. Each part is a
 responsibility, not a service, a process or a repository. The execution
-service would offer the capabilities inside the box; whether as one
-deployable or several is open.
+service would offer the operational execution capabilities inside the box.
+Whether it also offers undertaking custody, and whether as one deployable or
+several, is open (ES-3).
 
 ```mermaid
 flowchart LR

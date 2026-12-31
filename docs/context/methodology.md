@@ -2,7 +2,7 @@
 title: Objective & Collaboration-Driven Development (OCDD)
 description: OCDD, Wayfinder's approved principal methodology - definition, seven principles, relation to other approaches and the architecture, application to Wayfinder, limits.
 doc_status: draft
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Context
 kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, historical-calcification, candidate]
@@ -510,7 +510,7 @@ presented as one.
 | Contract-first | Changes reach `main` through pull requests; merges happen on explicit instruction; each item has one authoritative home. These are stated expectations between contributors. |
 | Contextually governed | The practices are Wayfinder's local allocation, "not an ecosystem-wide rule"; a Charter may later carry them ([Charter](../operations/ways-of-working.md#charter)). |
 | Actor-centric | "Human and agent participants alike may fulfil roles"; decision rights are "allocated explicitly"; "Exercise judgement within the authority you were given." |
-| Proportionately coordinated | "Wayfinder prescribes no execution harness or coordination mechanism." "Don't open Ops or Missions just because an agent is doing the work". |
+| Proportionately coordinated | "Wayfinder prescribes no execution harness or coordination mechanism." Use an Op or a Mission "when it serves a real coordination, governance or execution need, not merely because an agent is doing the work". |
 | Evidence-informed | "In proportion to the claims made: apply evidence discipline"; three kinds of trace kept apart ([Tools, coordination and traceability](../operations/ways-of-working.md#tools-coordination-and-traceability)). |
 | Evolutionary | Gaps found in Charter "should inform Charter's development, not make Wayfinder compromise these practices." |
 
@@ -570,18 +570,19 @@ cell says so.
 | Wayfinder, this repository | "Establishes intended architecture, domain semantics, collaboration contracts and operational guarantees." | Architectural authority rests with the Architect ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). Lifetime not stated. |
 | Untangled Kitty, the undertaking that wrote this page | "Formalises and critically reviews the emerging operational coordination design." | A documentation undertaking under the two commissions of 11 December 2026. The debrief (section 05): "The Architect reviews the resulting reference before capability assessment." Lifetime not stated. |
 | Legacy and Switchyard | "Investigate existing implementation capabilities, restore operational guarantees and identify opportunities for more coherent responsibilities." | Not stated in the commission, which also does not say what either is. See the notes under the table. |
-| Hidden Treasure, a later assessment that has not started | "Will subsequently assess existing capabilities against the reviewed architectural reference." "Its purpose is to identify corroborating evidence, contradictory evidence, missing capabilities, misplaced responsibilities and potentially overlooked complexity." | "It remains explicitly held until the architectural reference has been reviewed." Its authority and lifetime are not stated. |
+| Hidden Treasure, then a later assessment; since completed ([disposition of 11 December 2026](./architect-disposition-2026-12-11-hidden-treasure.md)) | "Will subsequently assess existing capabilities against the reviewed architectural reference." "Its purpose is to identify corroborating evidence, contradictory evidence, missing capabilities, misplaced responsibilities and potentially overlooked complexity." | "It remains explicitly held until the architectural reference has been reviewed." Its authority and lifetime are not stated. |
 | Common Ground, a collection of transferable knowledge | "Captures transferable knowledge emerging from engineering, architectural research, pattern writing, education, authoring and actor collaboration." | Not stated. Wayfinder's [research programme](../plans/research-programme.md#emerging-patterns--experiments) describes it under the name Emerging Patterns & Experiments. |
 
 *Legacy.* Wayfinder's [strategic direction](../plans/strategic-direction.md#what-does-not-change)
-says "**Legacy** is Core's 4.0 release line", Core being the existing
+said on 11 December that "**Legacy** is Core's 4.0 release line", Core being the existing
 spec-kitty implementation, and that "The 4.0 line keeps its own track and its
 own qualification." (*Since 21 December 2026* that sentence is superseded:
 [the Architect's answer 7](./architect-answers-2026-12-21-keystone-reconciliation.md#7-the-40-line-keeps-its-own-track-and-capability-before-integration-are-superseded).) That the commission's "Legacy" initiative is the work on
 that release line is an identification made here, not a statement of the
 commission. *Switchyard.* The primary commission (section 1) names "Operation
-Switchyard" among the earlier work the design builds on. Its findings are not
-in Wayfinder; the debriefs relay parts of them. For all the initiatives the
+Switchyard" among the earlier work the design builds on. Its
+[synthesis](https://github.com/open-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)
+is now in Wayfinder as research evidence. For all the initiatives the
 debrief adds (section 04): "Independent initiative objectives, lifetimes and
 release authority remain intact."
 
@@ -606,8 +607,9 @@ text allows:
 
 - The arrows show what informs what. They are not stages of one lifecycle,
   and no initiative is a phase of another.
-- Hidden Treasure is drawn, but it has not started and this undertaking does
-  not start it.
+- Hidden Treasure is drawn as it stood in the commission, not started. It has
+  since been "accepted as a completed research undertaking"
+  ([disposition](./architect-disposition-2026-12-11-hidden-treasure.md)).
 - "Potential convergence" is the last box because it is the least certain,
   not because it is the destination. The next section says why.
 - The debrief (section 04) also says what three advisers and others each do.

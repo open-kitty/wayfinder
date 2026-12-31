@@ -2,7 +2,7 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-28T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
@@ -336,6 +336,10 @@ the current result
 **Candidate:** an acceptance names the identity of the content it
 accepted, and a contribution reconciled during incorporation has a new
 identity ([presence](./placement-and-lifetimes.md#presence)).
+**Decided:** an approval of work carried unedited onto a changed base stands,
+for the result too, unless something the work depends on changed
+([answers of 28 December 2026](../../context/architect-answers-2026-12-28-landing-and-approval.md)).
+Who judges that dependence is open.
 
 ## Endings and what follows
 

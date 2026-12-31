@@ -2,10 +2,10 @@
 title: Charter domain
 description: The domain of established ways of working - intellectual material, provision, establishment and consultation, what Charter answers for, evolution and collaboration.
 doc_status: active
-updated: 2026-12-29T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-29T14:52:30Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, values, enforcement, responsibility-boundary, intended-architecture]
@@ -116,8 +116,13 @@ rule, are on
 A Mission Type is a reusable coordination recipe, never a prerequisite for
 undertaking work (**Decided**; the concept is on
 [undertakings and coordination](./undertakings-and-coordination.md#mission-types)).
-**Candidate:** Charter holds and offers Mission Types, and a recipe is
-advisory unless governance requires it.
+**Decided:** "A governed project obtains its applicable definition through
+Charter" ([ADR-0007](../../adr/0007-core-executes-work-and-consumes-established-governance.md),
+section 2), and Charter "establishes and supplies applicable governance and
+executable definitions"
+([consolidated handover](../../context/architect-handover-2026-12-21-keystone-consolidated.md), section 1).
+**Candidate:** Charter holds and offers Mission Types beyond that, and a
+recipe is advisory unless governance requires it.
 Whether recipes and binding governance should be told apart inside Charter
 is an
 [open decision](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
@@ -219,7 +224,7 @@ execution apply them (**Candidate**).
 
 | | |
 |---|---|
-| **Included** | What could be selected (the offering), what has been selected (a Charter) and what is in force where (activation). Composing, selecting, activating and resolving guidance for a context. Support for choosing among ways of working. Principles, values and creeds as intellectual material, and the assessed effect of a way of working on a value. The adherence expected and the kind of enforcement a way of working calls for, as statements. Reusable recipes, the roles a recipe asks for, and vocabulary. |
+| **Included** | What is available (the offering), what has been selected from it, what has been established (a Charter) and what is in force where (activation). Composing, selecting, activating and resolving guidance for a context. Support for choosing among ways of working. Principles, values and creeds as intellectual material, and the assessed effect of a way of working on a value. The adherence expected and the kind of enforcement a way of working calls for, as statements. Reusable recipes, the roles a recipe asks for, and vocabulary. |
 | **Excluded** | Who holds a role or an authority, and what has been delegated to whom: the [organisational domain](./organisational-domain.md#decision-authority). A rule may say that a restart "needs supervisor approval"; it does not say who tonight's supervisor is. What to pursue: [strategic coordination](./strategic-coordination.md). Coordinating or performing work, including following a recipe for work in progress: [operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). Finding that work complied, and observing or enforcing conduct: applicability is not compliance. Applying, verifying and enforcing what applies: the consumer's. |
 
 Charter does not model the organisation. Packs are not tiers of
@@ -590,8 +595,10 @@ implied.
   a new recipe and not new machinery.
 - Let ways of working be composed from several sources without the sources
   having to know each other.
-- Support selection, at establishment and during work, with advice that
-  explains its trade-offs.
+- Support selection, at establishment and during work, with what the authors
+  say of trade-offs, the stated relationships and their deterministic
+  consequences. Recommending is the actor's
+  ([above](#a-deterministic-service-judgement-with-actors)).
 - Make changes to what is in force known, and keep what applied earlier
   reconstructible.
 - Stay useful on its own, to a person with no tooling at all.
@@ -981,14 +988,14 @@ work is under way.
 | [Organisational domain](./organisational-domain.md) | Who may select, activate, declare values, grant exceptions and decide referrals. Charter "may consume authoritative contextual information without owning the source of organisational authority" (14 December 2026). | Naming the *kind* of authority a rule requires, never the holder. |
 | [Strategic coordination](./strategic-coordination.md) | Direction; the authority to establish an Undertaking when a rule requires an investigation. | Guidance on how to plan and choose; reusable recipes. |
 | [Operational coordination](./operational-coordination.md) | What a change means for work in flight. | Recipes, applicable guidance with its force, and notice of changes. |
-| [Collaborative execution](./collaborative-execution.md) | Questions about what applies; requests for advice; preference answers; honest accounts of deviations. | Applicable guidance, recommendations and explanations, with the discretion each leaves. |
+| [Collaborative execution](./collaborative-execution.md) | Questions about what applies; preference answers; honest accounts of deviations. | Applicable guidance and explanations, with the discretion each leaves. |
 | [Work context](./work-context.md) | The context a question is asked in; the things guidance refers to. | Vocabulary for the organisation and its field. |
 | [Operational awareness](./operational-awareness.md) | Observed conduct and signals, as evidence for reassessment. | Knowing what applied when, so that an observation can be read against it. |
 
 The exchanges fall into the catalogue's four kinds:
 
-- **Queries.** What applies here; advice on a selection. The answers are
-  information or advice and put nothing in force.
+- **Queries.** What applies here; what bears on a selection. The answers are
+  information and put nothing in force.
 - **Commands that are authorised decisions.** Selecting a Charter;
   activating it or changing what is in force; declaring values. Each rests
   on an authority that the organisational domain locates.

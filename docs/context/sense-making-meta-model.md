@@ -2,10 +2,10 @@
 title: Sense-making meta model
 description: The Architect's Sense-making meta model, kept unchanged as a conceptual foundation, with a reading of its elements and relationships and an editable reconstruction.
 doc_status: active
-updated: 2026-12-14T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:58:03Z
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Explanation
 tags: [sense-making, conceptual-foundation, environmental-forces, values, creeds, methodology, charter]
@@ -44,7 +44,7 @@ values and fundamental laws drive what people believe and how they behave,
 and those behaviours, together with the circumstances and the laws, bring
 about effects. This page keeps the original, transcribes it, offers a
 reading and gives an editable reconstruction. Only the original is the
-Architect's model. The rest is this page's work, and the page is a draft.
+Architect's model. The rest is this page's reading, and stays *Candidate*.
 
 ## The original
 

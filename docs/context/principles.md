@@ -1,8 +1,11 @@
 ---
 title: Principles
 description: The architectural principles that guide Spec Kitty decisions, each with its consequence for design and for this knowledge base.
-doc_status: draft
-updated: 2026-12-29T00:00:00Z
+doc_status: active
+updated: 2026-12-31T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Context
 kind: Explanation
 tags: [principles, intended-architecture]
@@ -24,6 +27,8 @@ related:
   - context/methodology
   - ref: context/architect-guidance-2026-12-26-delivery-and-preservation
     note: The three delivery and preservation principles, confirmed first-hand.
+  - ref: context/architect-direction-2026-12-31-information-outlives-applications
+    note: The principle that information outlives applications, given first-hand.
 sources:
   - resource: https://github.com/open-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
     title: Evidence only - the steer of 2026-11-29, section 9, where the six operator-experience principles were first recorded. Not a founding source.
@@ -37,7 +42,8 @@ each one means for design. The repository
 states the first six in full. This page adds their consequences, the six
 operator-experience principles, two principles from the
 [inception dossier](./inception-dossier.md), the Architect's principles for
-[delivery and preservation](#delivery-and-preservation), and candidate
+[delivery and preservation](#delivery-and-preservation) and for the
+[preservation of information](#preservation-of-information), and candidate
 guidance on architectural affordances for agentic engineering.
 
 ## Principles from the README
@@ -217,6 +223,54 @@ This is the page's reading.
 | [One authoritative home](#one-authoritative-home-per-knowledge-item) | Replaced decisions and compatibility mechanisms "do not keep authority silently". Historical availability keeps the lineage without the authority. |
 | [Deliberate friction](#deliberate-friction) and [architectural affordances](#architectural-affordances-for-agentic-engineering-candidate-guidance) | Consistent with "Remove unnecessary friction from legitimate work first … do not compensate for an unusable interface with more procedural enforcement". Neither principle introduces enforcement; quality is held by fitness for purpose. |
 | [OCDD](./methodology.md) | Evidence-informed and evolutionary: trade-offs are explicit, and consumer utility is demonstrated rather than presumed. |
+
+## Preservation of information
+
+Given by the Architect first-hand on 31 December 2026
+([source record](./architect-direction-2026-12-31-information-outlives-applications.md)),
+in these words:
+
+### Information outlives applications
+
+> Information should outlive the applications entrusted with it.
+> Applications should possess sufficient authority to preserve its
+> integrity, but no unnecessary authority over its continued existence.
+
+- Distinguish information ownership, custody, domain authority,
+  physical persistence, interpretation and presentation.
+- Preserve meaningful information independently of the lifetime
+  of any particular application or implementation.
+- Prefer portability before pluggability. Establish viable access,
+  preservation, export, recovery and replacement before introducing
+  interchangeable persistence mechanisms.
+- Assurance follows authority. Verify guarantees at the responsibility
+  that establishes them, rather than duplicating assurance across
+  implementations and consumers.
+- Operator ownership does not imply unrestricted mutation or
+  circumvention of legitimate domain invariants.
+
+This principle establishes neither a preferred storage technology
+nor a requirement for universal persistence abstractions.
+Legitimate retention, confidentiality and deletion obligations remain.
+
+**How it reads with the rest.** This is the page's reading, not part of the
+principle.
+
+- *Preserve guarantees, not mechanisms* and *Historical availability is not a
+  maintenance obligation* are about implementations: they may go. This
+  principle is about what they held: it stays usable after they go. Keeping
+  information does not mean maintaining the application that wrote it.
+- *Portability* is wider here than in the
+  [rulings on Events persistence](./architect-rulings-2026-12-25-events-persistence-and-checkout-independence.md#2-confirmed-reading-and-immediate-boundary)
+  of 25 December 2026. There, "the history travels with a repository
+  clone and is usable without the original service or storage arrangement",
+  and whether it does depends on the arrangement chosen. Here it covers
+  access, preservation, export, recovery and replacement. Whether every
+  arrangement now owes a way out is the Architect's to say.
+- Who owns, keeps and decides each operational fact is on
+  [information ownership](../architecture/domain/information-ownership.md).
+  Independence from one storage arrangement is
+  [INV-05](../architecture/invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement).
 
 ## Architectural affordances for agentic engineering (candidate guidance)
 

@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Decision Records
 description: Architectural decisions for the Spec Kitty ecosystem, each accepted by the Architect, still proposed or withdrawn.
 doc_status: active
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:56:50Z
+  at: 2026-12-31T10:17:46Z
 type: ADR
 kind: Hub
 ---
@@ -17,8 +17,11 @@ An ADR's decision status is in its `## Status` section; its `doc_status` is the
 document lifecycle. A record is accepted only as described in
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md). An
 Accepted record's decision text and status are never edited: supersede it
-instead. The one exception is a dated pointer note under its Status, added
-on the Architect's authorisation. New records start from the
+instead. Two exceptions do not change the decision. A dated pointer
+note may be added under its Status, on the Architect's authorisation. An
+editorial correction that preserves the meaning is permitted, and the record
+logs it
+([rulings of 29 November 2026](../context/architect-rulings-2026-11-29.md), section 1). New records start from the
 [template](./template.md).
 
 | ID | Title | Status | Date |

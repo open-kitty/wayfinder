@@ -2,10 +2,10 @@
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
 doc_status: active
-updated: 2026-12-21T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-28T07:58:03Z
+  at: 2026-12-31T10:17:46Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]
@@ -311,9 +311,11 @@ alternatives.
 | Do the terms that an accountable party sets for an Undertaking bind? | They bind within the Undertaking, and cannot relax what a wider authority made binding. | They only select among what wider contexts offer. They bind only where a wider context empowers the accountable party to bind. |
 | What applies where nothing was selected? | Only what the offering itself scopes to this kind of work. | The whole catalogue applies. "Not established", until someone selects. |
 
-The existing ecosystem applies the whole catalogue where nothing was
-selected. That is evidence of current behaviour, which stays in force
-operationally until an authorised change.
+The existing ecosystem applied the whole catalogue where nothing was
+selected. That is evidence of behaviour, not intent. *Since 21 December 2026*
+Core's `main` no longer resolves governance itself, and a project that names
+no Charter activation runs ungoverned; the published 4.0.0rc9 predates that
+([evidence](../candidate-realisations.md#what-each-domain-responsibility-uses-today)).
 
 The answer is obtained for the work when it is stated and for each attempt
 when it starts. The attempt, and any acceptance, keeps a reference to the

@@ -1,8 +1,11 @@
 ---
 title: "Definition-driven execution: evidence of 17 runs added"
 description: "A research record of Core running Mission definitions it had never seen. It decides nothing."
-doc_status: draft
+doc_status: active
 updated: 2026-12-30T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-31T10:17:46Z
 type: Changelog
 kind: Changelog
 tags: [research, core, definition-driven-execution]
