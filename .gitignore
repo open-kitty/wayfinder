@@ -197,6 +197,7 @@ kitty-specs/*/.kittify/dossiers/
 .vibe/
 .pi/
 .letta/
+.devin/
 .github/copilot/
 .agents/skills/spec-kitty-*/
 .agents/skills/spec-kitty.*/
