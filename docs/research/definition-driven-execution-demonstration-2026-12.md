@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Core runs Mission definitions it has never seen: 17 runs"
 description: "17 runs of 30 December 2026 on definitions Core had never seen: what landed, what was refused and why, and what was not tried. Evidence, not direction."
 doc_status: draft
-updated: 2026-12-30T00:00:00Z
+updated: 2026-12-31T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, core, missions, lifecycle, definition-driven-execution]
@@ -140,14 +140,18 @@ At `ef99e356`:
 | Core's own description | [`docs/architecture/definition-driven-execution.md`](https://github.com/open-kitty/spec-kitty/blob/ef99e356059fe844eeaec8fbad6a5c6ac4817921/docs/architecture/definition-driven-execution.md) |
 
 The definitions, the scripts, the transcripts and the full account, failures
-included, are in Core at
-[`97ee9514`](https://github.com/open-kitty/spec-kitty/tree/97ee95145f69b63d443c7780a1d1c62acd41701d/kitty-ops/01MB1Y1ZCJPN6NHEBGP06Y11V9-unfamiliar-missions).
-Its README says how to run them again.
+included, are on Core's `main` at
+[`c4ae9ceb`](https://github.com/open-kitty/spec-kitty/tree/c4ae9ceb2040d6707b2a516091498a98ca59bfe2/kitty-ops/research/01MB1Y1ZCJPN6NHEBGP06Y11V9)
+([Core 8767](https://github.com/open-kitty/spec-kitty/pull/8767)). Its README
+says how to run them again.
 
-- **That commit is on an unmerged branch,** `claude/s1b-beta-unfamiliar-missions`.
-  The links last only as long as the branch is kept. On the Operator's ruling of
-  30 December the kit is to land in Core, and these links are to be re-pinned
-  then.
+- **The landed copy is not byte for byte the one that was run.** The runs used
+  the kit on an unmerged branch (`97ee9514`). In the landed copy the README was
+  revised, `inquiry.py` gained a lint comment, `walk.py` now refuses a directory
+  that already exists, and one temporary path in
+  `transcripts/slice-d-after-8734/research-inquiry.txt` differs. The README's
+  introduction says the last runs used Core `ef99e356`; they used `f3dd6a59`,
+  the final head of 8744, without 8751, as above and in its last section.
 - **The transcripts of the final runs were not kept.** The newest ones there are
   from the afternoon run on Slice D rebased locally onto 8734 before it landed
   (`0e19eaa7`), not from a head of 8744. The final 15 gallery transcripts matched
