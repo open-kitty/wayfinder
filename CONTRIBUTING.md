@@ -103,14 +103,14 @@ until the toolkit can group pages independently of folders.
 - **A new section** is added to `docs/_meta/sections.yaml` and to the module,
   with the same label and in the same order.
 
-The `docs-build` job checks this after the build. `npm run check:navigation`
+The `docs-build` job checks this after the build. `pnpm run check:navigation`
 reads the sidebar from the built pages and fails when a published page is
 missing from it, is listed twice, or is listed but does not exist. To run it
 locally, from `site/`:
 
 ```sh
-npm run build
-npm run check:navigation
+pnpm run build
+pnpm run check:navigation
 ```
 
 ### Validation
@@ -120,20 +120,22 @@ The `docs-validate` workflow checks every pull request with Doc Kitty's toolkit,
 ([repository governance](docs/operations/repository-governance.md#continuous-validation)).
 To run the same four checks locally, install the toolkit through the `site/`
 project (it is published to GitHub Packages; reading it needs a GitHub token in
-`~/.npmrc`) and run them from `site/`:
+`~/.npmrc`) and run them from `site/`. The site installs with
+[pnpm](https://pnpm.io/installation); its version is the `packageManager`
+field of `site/package.json`:
 
 ```sh
 cd site
-npm ci
-npm run validate
-npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --check
-npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --check-ids
+pnpm install --frozen-lockfile
+pnpm run validate
+pnpm exec dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --root .. --check
+pnpm exec dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --root .. --check-ids
 ```
 
 The knowledge base carries no build or package dependency: `docs/` is plain
 Markdown. The `site/` project only renders it for GitHub Pages
 ([publication](docs/operations/repository-governance.md#publication)); to preview
-locally, run `npm run build` in `site/` after the install above.
+locally, run `pnpm run build` in `site/` after the install above.
 
 ### Diagrams
 
@@ -147,8 +149,8 @@ and install Playwright's Chromium, from `site/`:
 docker run -d --name plantuml -p 127.0.0.1:8091:8080 \
   -e PLANTUML_SECURITY_PROFILE=SANDBOX \
   plantuml/plantuml-server:jetty-v1.2026.9@sha256:065c66adc6728ba6dd353a29d4ada73f8358b68549a0f710c4bf46b43c103618
-npx playwright install --with-deps chromium
-DK_DIAGRAM_BUILD_RENDER=build DK_PLANTUML_SERVER_URL=http://localhost:8091/svg/ npm run build
+pnpm exec playwright install --with-deps chromium
+DK_DIAGRAM_BUILD_RENDER=build DK_PLANTUML_SERVER_URL=http://localhost:8091/svg/ pnpm run build
 ```
 
 Without Chromium or the server, set `DK_DIAGRAM_BUILD_RENDER=client` instead.
