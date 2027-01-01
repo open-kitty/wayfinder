@@ -75,6 +75,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2027-01-01 | [What other services know a repository by: the ruling](./operator-ruling-2027-01-01-repository-external-identifier.md) | The Operator, first-hand: each repository has one UUID as its main external identifier, for registration in Charter, Events and others; it is the existing `project.uuid` |
 | 2027-01-01 | [Who starts the custody service, and work without it: the disposition](./operator-disposition-2027-01-01-custody-service-lifecycle.md) | The Operator, as relayed: Core reuses or starts the custody service on demand, refuses truthfully when it is unavailable, and keeps no permanent Python alternative; how the runtime is distributed stays open |
 | 2026-12-31 | [Information outlives applications: the Architect's direction](./architect-direction-2026-12-31-information-outlives-applications.md) | Given first-hand in the alignment session's conversation: a guiding principle, kept word for word; 31 pages approved as `active` and 16 re-approved |
 | 2026-12-30 | [Execution-service direction: the Architect's approval](./architect-approval-2026-12-30-execution-service.md) | Given first-hand in the question dialog of the alignment session: six changed pages approved as `active`, Candidate marks kept; the execution service is Core's own executor made persistent |
