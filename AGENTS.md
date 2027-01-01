@@ -12,7 +12,7 @@ Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
 - Where a Charter service is available, look there for an agent profile and guidance
   that fit the task. This repository has no activation of its own, so what you
   find is reference, not a rule. No Mission or Op is needed to read it.
-- `spec-kitty` ships no Mission Type since 4.0.0rc10 and is not connected to Charter
+- `spec-kitty` ships no Mission Type since 4.0.0 and is not connected to Charter
   here. To run a Mission, first add a type, as the
   [upgrade guide](https://open-kitty.github.io/spec-kitty/guides/how-to/installation/upgrade-to-4-0/) describes.
 - Work by the [ways of working](docs/operations/ways-of-working.md): who
