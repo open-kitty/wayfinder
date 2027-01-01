@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: active
-updated: 2026-12-31T00:00:00Z
+updated: 2027-01-01T00:00:00Z
 verified:
   by: human:stijn-dejongh
   at: 2026-12-31T10:17:46Z
@@ -189,7 +189,8 @@ The check is for presence only; that the entry names the Architect is still
 checked in review. The site build applies the same rule.
 
 It builds no site and publishes nothing. It installs the toolkit alone, into a
-temporary directory, without `site/package-lock.json`: the toolkit's version is
+temporary directory, with npm and without the site's lockfile
+(`site/pnpm-lock.yaml`): the toolkit's version is
 pinned, but the versions of the toolkit's own dependencies are resolved at
 install time. Reading the package uses the workflow's own token. If the package
 is not public on GitHub Packages, its settings must grant this repository read
@@ -242,16 +243,20 @@ readable from outside and is as the operator stated: GitHub Actions).
 - **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
   `scripts/`) are written as full repository URLs, because a relative link out
   of the docs tree does not exist on the site.
-- **Reproducible installs, for `docs-build` only.** `site/package-lock.json`
+- **Reproducible installs, for `docs-build` only.** `site/pnpm-lock.yaml`
   records every dependency of the site, and this workflow installs with
-  `npm ci`, so a build on `main` uses the same dependencies as the pull request
-  check did. `docs-validate` does not use the lockfile
-  ([continuous validation](#continuous-validation)). The toolkit version is
-  written in three places that must change together: `site/package.json`,
-  `site/package-lock.json` and `DOC_TOOLKIT_VERSION` in the `docs-validate`
-  workflow. After changing `site/package.json`, run `npm install` in `site/` (it
-  needs read access to the toolkit package) and commit the updated lockfile
-  with the change.
+  `pnpm install --frozen-lockfile`, so a build on `main` uses the same
+  dependencies as the pull request check did. The pnpm version is the
+  `packageManager` field of `site/package.json`. `docs-validate` does not use
+  the lockfile ([continuous validation](#continuous-validation)). The toolkit
+  version is written in three places that must change together:
+  `site/package.json`, `site/pnpm-lock.yaml` and `DOC_TOOLKIT_VERSION` in the
+  `docs-validate` workflow. After changing `site/package.json`, run
+  `pnpm install` in `site/` (it needs read access to the toolkit package) and
+  commit the updated lockfile with the change.
+- **No install scripts.** The workflow installs with `--ignore-scripts`, and
+  `site/pnpm-workspace.yaml` allows no dependency to run one: native packages
+  ship prebuilt.
 - **Pull requests from forks: expected to work, not tested, and resting on one
   unverified fact.** `docs-build` and `docs-validate` both install the toolkit
   from GitHub Packages with the workflow's own token, which is always read-only
@@ -282,10 +287,10 @@ readable from outside and is as the operator stated: GitHub Actions).
   (`dockitty-assert-diagrams`).
 
 After adding or changing an ADR, regenerate the index and commit it. The
-command ships in the toolkit package. After `npm ci` in `site/`, run from `site/`:
+command ships in the toolkit package. After `pnpm install --frozen-lockfile` in `site/`, run from `site/`:
 
 ```sh
-npx dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md
+pnpm exec dockitty-adr-index --dir ../docs/adr --readme ../docs/adr/README.md --root ..
 ```
 
 ## Labels

@@ -6,7 +6,7 @@
  * It compares the sidebar the BUILT site shows with the pages the built site
  * publishes. It reads the rendered sidebar from the HTML in dist/, so groups
  * generated from a folder are checked as they came out, not as they were
- * configured. Run it after `npm run build`:
+ * configured. Run it after `pnpm run build`:
  *
  *   node scripts/check-navigation.mjs dist --base /wayfinder --site https://open-kitty.github.io
  *
@@ -541,7 +541,7 @@ async function toolkit() {
   try {
     evalUrl = import.meta.resolve('@open-kitty/doc-toolkit/scripts/site-config-eval.mjs');
   } catch {
-    throw new Error('the Doc Kitty toolkit is not installed; run `npm ci` in site/ first');
+    throw new Error('the Doc Kitty toolkit is not installed; run `pnpm install --frozen-lockfile` in site/ first');
   }
   const { evaluateSiteConfig } = await import(evalUrl);
   const yaml = createRequire(evalUrl)('yaml');
@@ -580,7 +580,7 @@ async function main() {
 
   const distDir = path.resolve(options.dist);
   if (!existsSync(distDir) || !statSync(distDir).isDirectory()) {
-    console.error(`${TOOL}: ${options.dist} is not a built site. Run \`npm run build\` first.`);
+    console.error(`${TOOL}: ${options.dist} is not a built site. Run \`pnpm run build\` first.`);
     return 2;
   }
   const built = builtPages(distDir);

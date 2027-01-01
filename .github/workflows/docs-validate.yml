@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Bump together with site/package.json and site/package-lock.json (the docs-build
+  # Bump together with site/package.json and site/pnpm-lock.yaml (the docs-build
   # install), and with the doc-kitty commit cited in docs/README.md and CONTRIBUTING.md.
   # ADR-0001 cites the same commit in its References. It is an accepted record and
   # keeps the commit it was decided against: do not bump it there.

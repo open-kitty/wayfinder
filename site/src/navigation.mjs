@@ -29,7 +29,7 @@
  *      map.
  *   4. To keep a page out of the sidebar on purpose, add it to
  *      `excludedFromNavigation` below, with the reason, and link it from a hub.
- *   5. Run `npm run build` and then `npm run check:navigation`. The check reads
+ *   5. Run `pnpm run build` and then `pnpm run check:navigation`. The check reads
  *      the sidebar of the built site and fails when a published page is
  *      missing, listed twice, or listed but absent.
  *
@@ -456,6 +456,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2027-01-01 The docs site installs with pnpm', 'changelog/2027-01-01-docs-site-installs-with-pnpm'),
     page('2027-01-01 Custody service: who starts it', 'changelog/2027-01-01-custody-service-lifecycle'),
     page('2026-12-31 Alignment pass; information principle', 'changelog/2026-12-31-alignment-pass-and-information-principle'),
     page('2026-12-30 Definition-driven execution: 17 runs', 'changelog/2026-12-30-definition-driven-execution-demonstration'),
