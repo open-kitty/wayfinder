@@ -164,6 +164,8 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('1 Jan 2027 · Which documents go through custody', 'context/operator-ruling-2027-01-01-governance-documents-through-custody'),
+        page("1 Jan 2027 · A repository's external identifier", 'context/operator-ruling-2027-01-01-repository-external-identifier'),
         page('1 Jan 2027 · Custody service: who starts it', 'context/operator-disposition-2027-01-01-custody-service-lifecycle'),
         page('31 Dec · Information outlives applications', 'context/architect-direction-2026-12-31-information-outlives-applications'),
         page('30 Dec · Execution-service direction: approval', 'context/architect-approval-2026-12-30-execution-service'),
@@ -456,6 +458,8 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2027-01-01 Which documents go through custody', 'changelog/2027-01-01-governance-documents-through-custody'),
+    page("2027-01-01 A repository's external identifier", 'changelog/2027-01-01-repository-external-identifier'),
     page('2027-01-01 Custody service: who starts it', 'changelog/2027-01-01-custody-service-lifecycle'),
     page('2026-12-31 Alignment pass; information principle', 'changelog/2026-12-31-alignment-pass-and-information-principle'),
     page('2026-12-30 Definition-driven execution: 17 runs', 'changelog/2026-12-30-definition-driven-execution-demonstration'),
