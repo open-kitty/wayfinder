@@ -1,7 +1,7 @@
 @../AGENTS.md
 
 <!-- spec-kitty:orientation -->
-**Spec Kitty v4.0.0rc10** - project: wayfinder (healthy)
+**Spec Kitty v4.0.0** - project: wayfinder (healthy)
 
 Two usage patterns:
 - **Full mission** (spec -> plan -> tasks -> implement -> review -> merge):
