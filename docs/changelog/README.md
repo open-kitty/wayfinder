@@ -16,6 +16,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2027-01-01 — Which documents go through custody](./2027-01-01-governance-documents-through-custody.md)
 - [2027-01-01 — What other services know a repository by](./2027-01-01-repository-external-identifier.md)
 - [2027-01-01 — Custody service: who starts it, and work without it](./2027-01-01-custody-service-lifecycle.md)
 - [2026-12-31 — Alignment pass, and the principle that information outlives applications](./2026-12-31-alignment-pass-and-information-principle.md)
