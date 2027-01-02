@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2027-01-01T00:00:00Z
+updated: 2027-01-02T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -81,6 +81,7 @@ related:
   - context/architect-direction-2026-12-31-information-outlives-applications
   - context/architect-disposition-2026-12-30-execution-service
   - context/operator-disposition-2027-01-01-custody-service-lifecycle
+  - context/architect-disposition-2027-01-02-ecosystem-field-study
   - context/architect-approval-2026-12-30-execution-service
   - context/architect-clarifications-2026-12-29-retirement-compatibility-reachability
   - context/operator-rulings-2026-12-28-core-transition-actions
@@ -274,6 +275,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Event Horizon: rulings on executable lifecycles, as relayed](./architect-rulings-2026-12-17-event-horizon-executable-lifecycles.md), 2026-12-17 | The Architect, by the operator's confirmation; relayed as rulings of a commissioning authority | Two messages relayed by a dispatching agent session, the second quoting a comment on an Open Packs issue that the recording session cannot read; the session did not act on the relay; the operator confirmed in the recording session with the word "yes"; text unchanged apart from designations |
 | [Operation Afterimage: the retirement commission and dispositions Q1 to Q10 of 23 December 2026, as relayed](./architect-commission-2026-12-23-afterimage-retirement.md), 2026-12-23 | The Architect and the Operator, as the commission gives its authorisation | Given to the Root Dispatcher and relayed by it as verbatim to the Operation Afterimage session, which wrote the record; text as relayed in a literal block (SHA-256 of the recorded text stated; no original hash); the Architect confirmed the dispositions first-hand in the landing session of pull request 145 |
 | [Executing a lifecycle's transition actions in Core: the Operator's rulings of 28 December 2026](./operator-rulings-2026-12-28-core-transition-actions.md), 2026-12-28 | The Operator, first-hand; direction for Core's implementation, not an approval of any page | Given in a question dialog in Core's implementing session and recorded there as Decision Moments; copied word for word from Core's files (commits cited as evidence); prepared by the Custodian Lab and written by another session, in whose question dialog the Architect ruled that rulings 1 to 3 stand as worded and ruling 4 is the offered option chosen, its longer text the session's elaboration (answer quoted in a literal block, SHA-256 stated) |
+| [The ecosystem field study: the Architect's assessment and disposition of 2 January 2027](./architect-disposition-2027-01-02-ecosystem-field-study.md), 2027-01-02 | The Architect and the Navigator, as the message is signed; direction, not an approval of any page | Given first-hand by the Operator, who also holds the Architect role, as their own message in the session that coordinated the field study and wrote the record; kept in a literal block with two marked omissions; the summary of the field study's observations is the recording session's own |
 | [Who starts the custody service, and work without it: the disposition of 1 January 2027](./operator-disposition-2027-01-01-custody-service-lifecycle.md), 2027-01-01 | The Operator, as relayed; direction on ES-3 and ES-8, not an approval of any page | One section of a commission, relayed as verbatim by another agent session to the Core session that wrote it; kept in a literal block (SHA-256 stated) |
 | [Information outlives applications: the Architect's direction of 31 December 2026](./architect-direction-2026-12-31-information-outlives-applications.md), 2026-12-31 | The Operator, as the Architect, first-hand; a guiding principle, and approval of 31 pages as `active` and 16 re-approved | Given in the conversation of the session that wrote it; message, question and answer kept in a literal block (SHA-256 stated) |
 | [Execution-service direction: the Architect's approval of 30 December 2026](./architect-approval-2026-12-30-execution-service.md), 2026-12-30 | The Operator, as the Architect, first-hand; approval of six pages as `active` and one ruling | Given in the question dialog of the session that wrote it; questions and answers kept in a literal block (SHA-256 stated) |

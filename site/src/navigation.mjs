@@ -164,6 +164,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('2 Jan 2027 · Ecosystem field study: disposition', 'context/architect-disposition-2027-01-02-ecosystem-field-study'),
         page('1 Jan 2027 · Custody service: who starts it', 'context/operator-disposition-2027-01-01-custody-service-lifecycle'),
         page('31 Dec · Information outlives applications', 'context/architect-direction-2026-12-31-information-outlives-applications'),
         page('30 Dec · Execution-service direction: approval', 'context/architect-approval-2026-12-30-execution-service'),
@@ -456,6 +457,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under the overview.
   group('Changelog', [
     overview('changelog'),
+    page('2027-01-02 Ecosystem field study: disposition', 'changelog/2027-01-02-ecosystem-field-study-disposition'),
     page('2027-01-01 The docs site installs with pnpm', 'changelog/2027-01-01-docs-site-installs-with-pnpm'),
     page('2027-01-01 Custody service: who starts it', 'changelog/2027-01-01-custody-service-lifecycle'),
     page('2026-12-31 Alignment pass; information principle', 'changelog/2026-12-31-alignment-pass-and-information-principle'),

@@ -2,11 +2,12 @@
 title: Open decisions
 description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2027-01-01T00:00:00Z
+updated: 2027-01-02T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
 related:
+  - context/architect-disposition-2027-01-02-ecosystem-field-study
   - context/architect-ruling-2026-12-26-events-full-cut
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
@@ -1832,6 +1833,34 @@ this page's.
 custody capability that answers by identity could come before either, since its
 consumers would not depend on where the material is kept. That rests on a
 recorded identity index, which Core lacked at the research's pin.
+
+## Raised on 2 January 2027
+
+### The field-study disposition: what the direction leaves to design
+
+**Decided in direction**
+([disposition of 2 January 2027](../context/architect-disposition-2027-01-02-ecosystem-field-study.md)):
+the instrument follows the undertaking; expectations about Missions and Ops
+belong to repository governance; discovery across a repository does not permit
+mutation of other sessions' work; records say what happened. *Envisaged*: a
+baseline governance check-in through Charter, provisioned with each
+activation. *Preferred*: Charter-provisioned material as the applicable
+guidance authority. *Favoured*: an undertaking ULID with a readable name,
+resolved through the Execution service. Nothing here is a commission.
+
+The disposition names the check-in interaction, provenance, freshness and
+offline behaviour as design concerns (FS-1, FS-3, FS-4) and says the
+relationship in FS-2 "needs to be explicit". The projection part of FS-3, and
+FS-5 and FS-6, are this page's.
+
+| # | Question | What bears on it |
+|---|---|---|
+| FS-1 | The check-in interaction: what a performer asks, what it gets back, and through which surface | The disposition lists five things it should establish. It "must be available independently of an undertaking's lifecycle" and "should not itself require an elaborate tracked procedure". Whether it needs anything beyond what an activation and the existing read surface already give is not settled. |
+| FS-2 | How repository-authored guidance relates to Charter-provisioned material | "Repository-specific authored guidance remains legitimate. Its relationship to Charter needs to be explicit." |
+| FS-3 | Provenance and freshness of provisioned guidance, and of any projection generated from it | Named as design concerns. A generated projection must not become a second, hand-kept source; the field study found the same fact kept by hand in several places and drifting. |
+| FS-4 | Offline behaviour | Named as a design concern. The same question is open for [reaching Charter from a short-lived environment](#reaching-charter-and-keeping-events-records-from-a-short-lived-environment). |
+| FS-5 | Where the five identities are carried, and who resolves an undertaking's identity | Repository identity, undertaking identity, workspace or checkout, mutation target and revision, and authority are to be kept apart. The ULID through the Execution service is favoured, not decided; see [the execution service](#the-execution-service-what-the-direction-leaves-to-design). |
+| FS-6 | How a maintenance operation states its scope across workspaces and shows its effects | "Maintenance operations affecting multiple workspaces must be explicitly scoped and their effects made visible." The component owns the design. |
 
 ## Deferred until a stated condition
 
