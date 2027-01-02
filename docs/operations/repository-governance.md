@@ -5,7 +5,7 @@ doc_status: active
 updated: 2027-01-01T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-31T10:17:46Z
+  at: 2027-01-02T08:22:50Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
