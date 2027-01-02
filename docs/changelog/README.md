@@ -3,10 +3,10 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: active
-updated: 2026-12-31T00:00:00Z
+updated: 2027-01-01T00:00:00Z
 verified:
   by: human:stijn-dejongh
-  at: 2026-12-31T10:17:46Z
+  at: 2027-01-02T08:22:50Z
 type: Changelog
 kind: Hub
 ---
